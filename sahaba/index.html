@@ -149,6 +149,8 @@ svg.has-sel .ln:not(.sel){opacity:.28}
 .scene .t{font-family:var(--font-display);font-weight:600;font-size:1rem;margin:2px 0}
 .scene .d{font-size:.86rem;color:var(--ink)}
 .todo{margin:0;padding:10px 12px;border:1px dashed var(--rule);border-radius:12px;color:var(--ink-soft);font-size:.86rem}
+.readtog{display:block;width:100%;margin:8px 0 0;padding:9px 14px;font:inherit;font-size:.88rem;font-weight:700;border:1px solid var(--rule);border-radius:12px;background:var(--paper-2);color:var(--ink-soft);cursor:pointer}
+.readtog[aria-pressed="true"]{color:var(--green);border-color:var(--green)}
 .go{display:block;width:100%;margin:12px 0 0;padding:12px 16px;font:inherit;font-family:var(--font-display);font-weight:700;font-size:1.05rem;border:0;border-radius:14px;background:var(--ink);color:var(--paper);cursor:pointer}
 body.story-open{overflow:hidden}
 .story{position:fixed;inset:0;z-index:60;background:var(--paper);display:flex;flex-direction:column;padding-top:env(safe-area-inset-top,0px);visibility:hidden;opacity:0;transition:opacity .2s ease,visibility 0s .2s}
@@ -1026,6 +1028,19 @@ body.src-open{overflow:hidden}
     for(var j=0;j<nm.length;j++){nm[j].classList.toggle('sel',id!==null&&nm[j].getAttribute('data-id')===id)}
     LAYERS.forEach(function(L){L.svg.classList.toggle('has-sel',id!==null)});
   }
+  /* Mark or unmark a story as read, by hand. Finishing a story also marks it. Saved on this device. */
+  function readBtn(id){
+    var on=readSet()[id]===1;
+    return '<button class="readtog" type="button" data-read="'+id+'" aria-pressed="'+on+'">'+(on?'✓ I have read this story · tap to unmark':'Mark this story as read')+'</button>';
+  }
+  sheetBody.addEventListener('click',function(e){
+    var b=e.target.closest('[data-read]'); if(!b){return}
+    var id=b.getAttribute('data-read'), R=readSet();
+    if(R[id]===1){delete R[id]}else{R[id]=1}
+    try{localStorage.setItem('sahabaRead',JSON.stringify(R))}catch(err){}
+    b.outerHTML=readBtn(id);
+    window.dispatchEvent(new Event('sahaba-read'));
+  });
   function openSheet(p){
     state.sel=p.id;
     markSelected(p.id);
@@ -1035,6 +1050,7 @@ body.src-open{overflow:hidden}
     if(p.wife){tag='<p class="meta"><strong>Mother of the Believers, wife of the Prophet ﷺ</strong></p>'}
     var h='<button class="close" type="button" aria-label="Close" id="closeBtn">&times;</button>';
     h+='<div class="who"><span class="swatch bg-'+p.g+'"></span><div><div class="ar" lang="ar" dir="rtl">'+p.ar+'</div><h2>'+p.en+'</h2><p class="father">'+fatherLine(p)+'</p>'+tag+'<p class="meta">'+GROUPS[p.g].label+' · '+span(p)+'</p><p class="meta">'+islamLine(p)+'</p></div></div>'+(STORY[p.id]?'<button class="go" type="button" data-page="0">Start '+STORY[p.id].short+"'s story</button>":'');
+    if(STORY[p.id]&&!p.prophet){h+=readBtn(p.id)}
     h+='<h3>Where was '+(p.fem?'she':'he')+' when it happened?</h3><ul class="evlist">';
     EVENTS.forEach(function(e){
       var note,on=false;
