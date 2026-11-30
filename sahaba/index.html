@@ -947,10 +947,12 @@ body.src-open{overflow:hidden}
         el('path',{class:'ln gold','data-id':p.id,'stroke-width':2.8,opacity:'0.75',d:helix(p,Y(p.born),Y(p.died),false)},g);
       }
       if(p.bornAlt){
-        /* Sources differ on the birth year: dashed until the later possible year, then solid. */
-        var yA=Y(p.bornAlt), dA=pathFor(p,Y(p.born),yA), dB=pathFor(p,yA,Y(p.died));
-        el('path',{class:'ln c-'+p.g,'data-id':p.id,'stroke-width':w,style:'stroke-linecap:butt','stroke-dasharray':'6 5',d:dA},g);
-        el('path',{class:'ln c-'+p.g,'data-id':p.id,'stroke-width':w,d:dB},g);
+        /* Sources differ on the birth year: the line fades in slowly from the earlier year to the later one, then is solid. */
+        var yE=Y(p.born), yA=Y(p.bornAlt), nf=Math.max(6,Math.round((yA-yE)/4)), xf=p.x+wobAt(p.i,0);
+        for(var kf=0;kf<nf;kf++){
+          el('path',{class:'ln c-'+p.g,'data-id':p.id,'stroke-width':w,style:'stroke-linecap:butt',opacity:(0.08+0.92*kf/nf).toFixed(2),d:'M'+xf.toFixed(1)+' '+(yE+(yA-yE)*kf/nf).toFixed(1)+'L'+xf.toFixed(1)+' '+(yE+(yA-yE)*(kf+1)/nf).toFixed(1)},g);
+        }
+        el('path',{class:'ln c-'+p.g,'data-id':p.id,'stroke-width':w,d:pathFor(p,yA,Y(p.died))},g);
       }else{
         el('path',{class:'ln c-'+p.g,'data-id':p.id,'stroke-width':w,d:d},g);
       }
@@ -998,9 +1000,6 @@ body.src-open{overflow:hidden}
   var lk=document.createElement('li');
   lk.innerHTML='<i class="dots"></i>A fading end: we are not sure exactly when they were born or died, so ages are approximate';
   keylist.appendChild(lk);
-  var ld=document.createElement('li');
-  ld.innerHTML='<i style="height:4px;background:repeating-linear-gradient(90deg,var(--rose) 0 6px,transparent 6px 11px)"></i>A dashed start: the books give two different birth years (Khadijah)';
-  keylist.appendChild(ld);
   var lt=document.createElement('li');
   lt.innerHTML='<i style="height:9px;background:var(--ink-soft)"></i>Thicker line: the ten promised Paradise, and the wives of the Prophet ﷺ';
   keylist.appendChild(lt);
@@ -1126,8 +1125,11 @@ body.src-open{overflow:hidden}
     var evAll=EVENTS.every(function(e){return e.v<p.born});
     if(evAll){h+='<p class="meta" style="margin-top:12px">All the big events on the timeline happened before '+(p.fem?'she':'he')+' was born.</p><ul class="evlist" hidden>'}
     else{h+='<h3>Where was '+(p.fem?'she':'he')+' when it happened?</h3><ul class="evlist">'}
-    EVENTS.forEach(function(e){
+    var evIn=EVENTS.map(function(e,i){return e.v>=p.born&&e.v<=p.died?i:-1}).filter(function(i){return i>=0}),
+        evA=evIn.length?evIn[0]-1:-1, evB=evIn.length?evIn[evIn.length-1]+1:-1;
+    EVENTS.forEach(function(e,ei){
       if(evAll){return}
+      if(evIn.indexOf(ei)<0&&ei!==evA&&ei!==evB){return}
       var note,on=false;
       if(e.v<p.born){note='not yet born'}
       else if(e.v>p.died){note='had passed away'}
@@ -1149,7 +1151,7 @@ body.src-open{overflow:hidden}
     }else{
       h+='<p class="todo">The scenes for this life will be taken from the book, page '+p.page+'. Each scene will jump the timeline to the year it happened.</p>';
     }
-    h+='<h3>About these dates</h3><p class="todo">Birth: '+(p.bornNote?'sources differ: '+p.bornNote+'. The line is dashed between the two possible years':'an estimate')+'. Death: '+(p.dApprox?'approximate':'fairly well recorded')+'. The year each person became Muslim is often an estimate too, and the order of the very first Muslims differs between sources.</p>';
+    h+='<h3>About these dates</h3><p class="todo">Birth: '+(p.bornNote?'sources differ: '+p.bornNote+'. The line fades in between the two possible years':'an estimate')+'. Death: '+(p.dApprox?'approximate':'fairly well recorded')+'. The year each person became Muslim is often an estimate too, and the order of the very first Muslims differs between sources.</p>';
     if(p.page){h+='<p class="meta" style="margin-top:12px">Suwar min Hayat al-Sahaba · page '+p.page+'</p>'}
     else if(p.src){h+='<p class="meta" style="margin-top:12px">'+p.src+'</p>'}
     sheetBody.innerHTML=h;
