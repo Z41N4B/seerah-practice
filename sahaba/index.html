@@ -45,12 +45,13 @@ body.sheet-open{padding-bottom:54vh}
 h1{font-family:var(--font-display);font-weight:700;font-size:2rem;line-height:1.1;margin:10px 0 4px;text-wrap:balance}
 h2{font-family:var(--font-display);font-weight:700;font-size:1.3rem;line-height:1.15;margin:0}
 h3{font-family:var(--font-display);font-weight:600;font-size:1rem;margin:18px 0 8px}
-.lede{margin:0 0 10px;color:var(--ink-soft);max-width:46ch}
+.lede{margin:0 0 6px;color:var(--ink-soft);font-size:.92rem}
+.lede strong{color:var(--ink)}
 .note{margin:0 0 12px;padding:8px 12px;border:1px dashed var(--rule);border-radius:10px;font-size:.82rem;color:var(--ink-soft);background:var(--paper-2)}
 .ar{font-family:var(--font-ar)}
-.ayah{margin:8px 0 12px;padding:12px 14px;border:1px solid var(--rule);border-radius:12px;background:var(--paper-2);text-align:center}
-.ayah .ar{font-size:1.45rem;line-height:1.9;margin:0 0 8px}
-.ayah .en{margin:0 0 6px;font-size:.95rem;line-height:1.5}
+.ayah{margin:6px 0 10px;padding:10px 12px;border:1px solid var(--rule);border-radius:12px;background:var(--paper-2);text-align:center}
+.ayah .ar{font-size:1.2rem;line-height:1.8;margin:0 0 4px}
+.ayah .en{margin:0 0 4px;font-size:.82rem;line-height:1.45}
 .ayah figcaption{font-size:.8rem;color:var(--ink-soft)}
 
 .bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:30;background:var(--paper);border-bottom:1px solid var(--rule);padding-block:8px 8px}
@@ -69,8 +70,9 @@ button:focus-visible,input:focus-visible{outline:2px solid var(--ink);outline-of
 
 .legend{list-style:none;margin:14px 0 6px;padding:0;display:flex;flex-wrap:wrap;gap:6px 16px;font-size:.8rem;color:var(--ink-soft)}
 .legend li{display:flex;align-items:center;gap:8px}
-.lgbtn{display:flex;align-items:center;gap:8px;font:inherit;color:inherit;background:none;border:1px solid transparent;border-radius:999px;padding:2px 8px 2px 4px;margin:-3px -9px -3px -5px;cursor:pointer}
-.lgbtn:hover{border-color:var(--rule)}
+.lgbtn{display:flex;align-items:center;gap:6px;font:inherit;font-size:.78rem;color:inherit;background:var(--paper-2);border:1px solid var(--rule);border-radius:999px;padding:4px 10px 4px 8px;cursor:pointer;white-space:nowrap}
+.lgbtn i{width:14px!important}
+.lgbtn:hover{border-color:var(--ink-soft)}
 .lgbtn[aria-pressed="true"]{border-color:var(--ink-soft);background:var(--paper-2);color:var(--ink);font-weight:700}
 .legend.filtered .lgbtn[aria-pressed="false"]{opacity:.45}
 .viewbar{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin:2px 0 8px;font-size:.8rem;color:var(--ink-soft)}
@@ -79,7 +81,16 @@ button:focus-visible,input:focus-visible{outline:2px solid var(--ink);outline-of
 .legend i{display:block;width:22px;border-radius:4px}
 .legend i.dots{height:8px;background:linear-gradient(90deg,var(--ink-soft),transparent);border-radius:0}
 .hint{margin:0 0 6px;font-size:.8rem;color:var(--ink-soft)}
-.find{position:relative;margin:2px 0 10px;max-width:320px}
+.find{position:relative;margin:0;flex:1 1 170px;max-width:340px}
+.tools{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:12px 0 8px}
+.showrow{display:flex;align-items:center;gap:6px;margin:0 0 6px;overflow-x:auto;scrollbar-width:none;padding-bottom:2px}
+.showrow::-webkit-scrollbar{display:none}
+.showlab{font-size:.78rem;color:var(--ink-soft);white-space:nowrap}
+.showrow .legend{margin:0;flex-wrap:nowrap;gap:6px}
+.viewnote{margin:0 0 6px;font-size:.8rem;color:var(--ink-soft)}
+.keymore{margin:0 0 8px;font-size:.8rem;color:var(--ink-soft)}
+.keymore summary{cursor:pointer;font-weight:700;padding:4px 0}
+.keylist{flex-direction:column;gap:6px;margin:6px 0 6px}
 .find input{width:100%;box-sizing:border-box;font:inherit;font-size:.85rem;color:var(--ink);background:var(--paper-2);border:1px solid var(--rule);border-radius:999px;padding:6px 12px 6px 32px;-webkit-appearance:none;appearance:none}
 .find input:focus{outline:2px solid var(--gold);outline-offset:1px}
 .find svg{position:absolute;left:11px;top:50%;width:14px;height:14px;transform:translateY(-50%);pointer-events:none}
@@ -240,8 +251,7 @@ body.src-open{overflow:hidden}
     <p class="en">And the first forerunners among the Muhājireen and the Anṣār and those who followed them with good conduct - Allāh is pleased with them and they are pleased with Him, and He has prepared for them gardens beneath which rivers flow, wherein they will abide forever. That is the great attainment.</p>
     <figcaption>Surat at-Tawbah 9:100 (English: Sahih International)</figcaption>
   </figure>
-  <p class="lede">Every line is one life, in the order they became Muslim, earliest on the left. Slide through time and see who was alive, and roughly how old they were.</p>
-  <p class="note"><strong>Dates are approximate.</strong> Sources differ and many births were never recorded, so a fading end means "we are not sure exactly". The stories come from <span class="ar" lang="ar" dir="rtl">صور من حياة الصحابة</span>, and others from Abdul Wahid Hamid's English book <i>Companions of the Prophet</i> Mahmood Ahmad Ghadanfar's <i>Great Women of Islam</i> and al-Suyuti's <span class="ar" lang="ar" dir="rtl">تاريخ الخلفاء</span>.</p>
+  <p class="lede">Each line is one Companion's life, in the order they became Muslim. Slide through the years to see who was alive, and roughly how old they were. <strong>All dates are approximate.</strong></p>
 </header>
 
 <div class="bar" id="bar">
@@ -253,10 +263,17 @@ body.src-open{overflow:hidden}
 </div>
 
 <main class="wrap">
-  <ul class="legend" id="legend"></ul>
-  <div class="viewbar"><span id="viewnote">Tap a colour to see only those Companions.</span><button type="button" class="vbtn" id="showall" hidden>Show everyone</button><button type="button" class="vbtn" id="hideread" aria-pressed="false">Hide the stories I have read</button></div>
-  <p class="hint">Swipe sideways to see everyone. The Prophet ﷺ stays in view. Tap a line to open their story.</p>
-  <div class="find" role="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 L21 21"/></svg><input id="find" type="search" placeholder="Find a Companion" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Find a Companion by name" aria-controls="findList" aria-expanded="false"><ul class="findlist" id="findList" hidden></ul></div>
+  <div class="tools">
+    <div class="find" role="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 L21 21"/></svg><input id="find" type="search" placeholder="Find a Companion" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Find a Companion by name" aria-controls="findList" aria-expanded="false"><ul class="findlist" id="findList" hidden></ul></div>
+    <button type="button" class="vbtn" id="hideread" aria-pressed="false">Hide read stories</button>
+  </div>
+  <div class="showrow"><span class="showlab">Show only:</span><ul class="legend" id="legend"></ul><button type="button" class="vbtn" id="showall" hidden>Show everyone</button></div>
+  <p class="viewnote" id="viewnote" hidden></p>
+  <details class="keymore"><summary>What the lines and dots mean</summary>
+    <ul class="legend keylist" id="keylist"></ul>
+    <p class="hint">Swipe sideways to see everyone. The Prophet ﷺ stays in view. Tap a line to open their story.</p>
+  </details>
+
   <div class="chart">
     <svg id="rsvg" aria-hidden="true"></svg>
     <svg id="psvg" role="group" aria-label="The Prophet's life, always in view."></svg>
@@ -915,25 +932,25 @@ body.src-open{overflow:hidden}
   drawPeople();
 
   /* legend */
-  var legend=document.getElementById('legend');
+  var legend=document.getElementById('legend'), keylist=document.getElementById('keylist');
   Object.keys(GROUPS).forEach(function(k){
     var li=document.createElement('li');
-    if(k==='green'){li.innerHTML='<i class="bg-'+k+'" style="height:'+GROUPS[k].w+'px"></i>'+GROUPS[k].label}
+    if(k==='green'){li.innerHTML='<i class="bg-'+k+'" style="height:'+GROUPS[k].w+'px"></i>'+GROUPS[k].label;keylist.appendChild(li);return}
     else{li.innerHTML='<button type="button" class="lgbtn" data-g="'+k+'" aria-pressed="false" title="Show only these"><i class="bg-'+k+'" style="height:'+GROUPS[k].w+'px"></i>'+GROUPS[k].label+'</button>'}
     legend.appendChild(li);
   });
   var lm=document.createElement('li');
   lm.innerHTML='<b class="lgdot"></b>Became Muslim (no dot if they were a child then)';
-  legend.appendChild(lm);
+  keylist.appendChild(lm);
   var lu=document.createElement('li');
   lu.innerHTML='<b class="lgdot unsure"></b>Lighter dot: the year they became Muslim is not sure';
-  legend.appendChild(lu);
+  keylist.appendChild(lu);
   var lk=document.createElement('li');
-  lk.innerHTML='<i class="dots"></i>Not sure exactly · ages are approximate';
-  legend.appendChild(lk);
+  lk.innerHTML='<i class="dots"></i>A fading end: we are not sure exactly when they were born or died, so ages are approximate';
+  keylist.appendChild(lk);
   var lt=document.createElement('li');
   lt.innerHTML='<i style="height:9px;background:var(--ink-soft)"></i>Thicker line: the ten promised Paradise, and the wives of the Prophet ﷺ';
-  legend.appendChild(lt);
+  keylist.appendChild(lt);
 
   /* Show only one colour, and hide the stories already read. */
   var showAll=document.getElementById('showall'), hideReadBtn=document.getElementById('hideread'), viewNote=document.getElementById('viewnote');
@@ -944,12 +961,12 @@ body.src-open{overflow:hidden}
     legend.classList.toggle('filtered',!!VIEW.g);
     var nr=nRead();
     hideReadBtn.setAttribute('aria-pressed',String(VIEW.hideRead));
-    hideReadBtn.textContent=VIEW.hideRead?'Show the stories I have read ('+nr+')':'Hide the stories I have read'+(nr?' ('+nr+')':'');
+    hideReadBtn.textContent=VIEW.hideRead?'Show read stories ('+nr+')':'Hide read stories'+(nr?' ('+nr+')':'');
     showAll.hidden=!VIEW.g&&!VIEW.hideRead;
     var parts=[];
     if(VIEW.g){parts.push('Showing only: '+GROUPS[VIEW.g].label)}
     if(VIEW.hideRead){parts.push(nr?'stories you have read are hidden':'you have not finished any stories yet')}
-    viewNote.textContent=parts.length?parts.join(' · ')+(nShown?'':' · no one left to show'):'Tap a colour to see only those Companions.';
+    viewNote.textContent=parts.length?parts.join(' · ')+(nShown?'':' · no one left to show'):'';viewNote.hidden=!parts.length;
   }
   function applyView(){
     try{localStorage.setItem('sahabaView',JSON.stringify(VIEW))}catch(e){}
