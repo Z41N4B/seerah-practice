@@ -257,7 +257,7 @@ body.src-open{overflow:hidden}
 <div class="bar" id="bar">
   <div class="wrap">
     <div class="readout"><strong id="yr">Hijra</strong><span class="evt" id="evt"></span><span class="count" id="count"></span></div>
-    <input id="slider" type="range" min="-58" max="76" step="1" value="0" aria-label="Year, counted from the Hijra">
+    <input id="slider" type="range" min="-75" max="76" step="1" value="0" aria-label="Year, counted from the Hijra">
     <div class="chips" id="chips"></div>
   </div>
 </div>
@@ -342,7 +342,8 @@ body.src-open{overflow:hidden}
 
 <script>
 (function(){
-  var TOP=30, PX=6, VMIN=-58, VMAX=76, STEP=40, EDGE=10, H=950, PW=36;
+  var TOP=30, PX=6, VMIN=-75, VMAX=76, STEP=40, EDGE=10, PW=36;
+  var H=TOP+(VMAX-VMIN)*PX+130; /* room below the last year for the names */
   var NS='http://www.w3.org/2000/svg';
   var GROUPS={
     teal:{label:'Teachers & scholars',w:5},
@@ -444,7 +445,7 @@ body.src-open{overflow:hidden}
     {id:'salim',en:'Salim, mawla of Abu Hudhayfah',lab:'Salim, mawla of Abu Hudhayfah',ar:'سالم مولى أبي حذيفة',born:-25,died:12,dApprox:true,g:'teal',page:null,src:"From Abdul Wahid Hamid's book Companions of the Prophet"},
     {id:'suhayl',en:'Suhayl ibn Amr',lab:'Suhayl ibn Amr',ar:'سهيل بن عمرو',born:-50,died:18,dApprox:true,g:'brown',page:null,src:"From Abdul Wahid Hamid's book Companions of the Prophet"},
     {id:'ubayy',en:"Ubayy ibn Ka'b",lab:"Ubayy ibn Ka'b al-Ansari",ar:'أبي بن كعب',born:-30,died:29,dApprox:true,g:'teal',page:null,src:"From Abdul Wahid Hamid's book Companions of the Prophet"},
-    {id:'khadijah',en:'Khadijah bint Khuwaylid',lab:'Khadijah bint Khuwaylid',ar:'خديجة بنت خويلد',born:-68,died:-3,dApprox:true,g:'rose',page:null,src:"From Mahmood Ahmad Ghadanfar's book Great Women of Islam",fem:true,wife:true},
+    {id:'khadijah',en:'Khadijah bint Khuwaylid',lab:'Khadijah bint Khuwaylid',ar:'خديجة بنت خويلد',born:-68,bornAlt:-56,bornNote:'most reports say she was 40 when she married the Prophet ﷺ, so born about 68 BH; some say she was 28, so born about 56 BH',died:-3,dApprox:true,g:'rose',page:null,src:"From Mahmood Ahmad Ghadanfar's book Great Women of Islam",fem:true,wife:true},
     {id:'sawdah',en:"Sawdah bint Zam'ah",lab:"Sawdah bint Zam'ah",ar:'سودة بنت زمعة',born:-57,died:23,dApprox:true,g:'rose',page:null,src:"From Mahmood Ahmad Ghadanfar's book Great Women of Islam",fem:true,wife:true},
     {id:'hafsah',en:'Hafsah bint Umar',lab:'Hafsah bint Umar ibn al-Khattab',ar:'حفصة بنت عمر',born:-18,died:45,dApprox:true,g:'rose',page:null,src:"From Mahmood Ahmad Ghadanfar's book Great Women of Islam",fem:true,wife:true},
     {id:'zaynab-k',en:'Zaynab bint Khuzaymah',lab:'Zaynab bint Khuzaymah',ar:'زينب بنت خزيمة',born:-26,died:4,dApprox:true,g:'rose',page:null,src:"From Mahmood Ahmad Ghadanfar's book Great Women of Islam",fem:true,wife:true},
@@ -878,7 +879,7 @@ body.src-open{overflow:hidden}
     var rPast=el('rect',{x:0,y:0,width:w,height:0},el('clipPath',{id:'cpPast'+uid},defs));
     var rFut=el('rect',{x:0,y:0,width:w,height:H},el('clipPath',{id:'cpFut'+uid},defs));
     var gRuler=el('g',{},s);
-    for(var t=-50;t<=70;t+=10){el('line',{class:'tick',x1:0,x2:w,y1:Y(t),y2:Y(t)},gRuler)}
+    for(var t=-70;t<=VMAX;t+=10){el('line',{class:'tick',x1:0,x2:w,y1:Y(t),y2:Y(t)},gRuler)}
     EVENTS.forEach(function(e){el('line',{class:'evline',x1:0,x2:w,y1:Y(e.v),y2:Y(e.v)},gRuler)});
     var gFut=el('g',{'clip-path':'url(#cpFut'+uid+')',opacity:'0.4'},s);
     var gPast=el('g',{'clip-path':'url(#cpPast'+uid+')'},s);
@@ -895,7 +896,7 @@ body.src-open{overflow:hidden}
 
   /* year ruler, fixed at the far left */
   rsvg.setAttribute('width',58); rsvg.setAttribute('height',H); rsvg.setAttribute('viewBox','0 0 58 '+H);
-  for(var t=-50;t<=70;t+=10){
+  for(var t=-70;t<=VMAX;t+=10){
     var tx=el('text',{class:'rlabel',x:50,y:Y(t)+3},rsvg);
     tx.textContent=label(t);
   }
@@ -932,7 +933,13 @@ body.src-open{overflow:hidden}
         el('path',{class:'ln gold','data-id':p.id,'stroke-width':24,opacity:'0.2',d:d},g);
         el('path',{class:'ln gold','data-id':p.id,'stroke-width':2.8,opacity:'0.75',d:helix(p,Y(p.born),Y(p.died),false)},g);
       }
-      el('path',{class:'ln c-'+p.g,'data-id':p.id,'stroke-width':w,d:d},g);
+      if(p.bornAlt){
+        /* Sources differ on the birth year: lighter until the later possible year, then solid. */
+        el('path',{class:'ln c-'+p.g,'data-id':p.id,'stroke-width':w,opacity:'0.35',d:d},g);
+        el('path',{class:'ln c-'+p.g,'data-id':p.id,'stroke-width':w,'stroke-dasharray':'0 '+(Y(p.bornAlt)-Y(p.born)).toFixed(1)+' 99999',d:d},g);
+      }else{
+        el('path',{class:'ln c-'+p.g,'data-id':p.id,'stroke-width':w,d:d},g);
+      }
       if(p.prophet){el('path',{class:'ln gold','data-id':p.id,'stroke-width':2.8,d:helix(p,Y(p.born),Y(p.died),true)},g)}
       fade(g,p,w,p.x+wobAt(p.i,0),Y(p.born),-1);
       if(p.dApprox){
@@ -1065,6 +1072,7 @@ body.src-open{overflow:hidden}
   function personById(id){return PEOPLE.filter(function(p){return p.id===id})[0]}
   function span(p){
     var b='about '+label(p.born), d=(p.dApprox?'about ':'')+label(p.died);
+    if(p.bornAlt){return 'Born about '+label(p.born)+' or '+label(p.bornAlt)+', died '+d+' (about '+Math.round(p.died-p.born)+' or '+Math.round(p.died-p.bornAlt)+' years)'}
     return 'Born '+b+', died '+d+' (about '+Math.round(p.died-p.born)+' years)';
   }
   function markSelected(id){
@@ -1102,7 +1110,7 @@ body.src-open{overflow:hidden}
       var note,on=false;
       if(e.v<p.born){note='not yet born'}
       else if(e.v>p.died){note='had passed away'}
-      else{note='aged about '+Math.round(e.v-p.born);on=true}
+      else{note='aged about '+Math.round(e.v-p.born)+(p.bornAlt&&e.v>p.bornAlt?' or '+Math.round(e.v-p.bornAlt):'');on=true}
       h+='<li class="'+(on?'':'off')+'"><button class="evbtn" type="button" data-v="'+e.v+'"><span class="pip'+(on?' on':'')+'"></span><span class="name">'+e.n+' <small>('+label(e.v)+')</small></span><em>'+note+'</em></button></li>';
     });
     h+='</ul>';
@@ -1120,7 +1128,7 @@ body.src-open{overflow:hidden}
     }else{
       h+='<p class="todo">The scenes for this life will be taken from the book, page '+p.page+'. Each scene will jump the timeline to the year it happened.</p>';
     }
-    h+='<h3>About these dates</h3><p class="todo">Birth: an estimate. Death: '+(p.dApprox?'approximate':'fairly well recorded')+'. The year each person became Muslim is often an estimate too, and the order of the very first Muslims differs between sources.</p>';
+    h+='<h3>About these dates</h3><p class="todo">Birth: '+(p.bornNote?'sources differ: '+p.bornNote+'. The line is lighter between the two possible years':'an estimate')+'. Death: '+(p.dApprox?'approximate':'fairly well recorded')+'. The year each person became Muslim is often an estimate too, and the order of the very first Muslims differs between sources.</p>';
     if(p.page){h+='<p class="meta" style="margin-top:12px">Suwar min Hayat al-Sahaba · page '+p.page+'</p>'}
     else if(p.src){h+='<p class="meta" style="margin-top:12px">'+p.src+'</p>'}
     sheetBody.innerHTML=h;
