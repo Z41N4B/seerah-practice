@@ -915,15 +915,22 @@ body.src-open{overflow:hidden}
   try{var sv=JSON.parse(localStorage.getItem('sahabaView')||'null');if(sv){VIEW.g=GROUPS[sv.g]?sv.g:null;VIEW.hideRead=sv.hideRead===true}}catch(e){}
   function readSet(){try{return JSON.parse(localStorage.getItem('sahabaRead')||'{}')||{}}catch(e){return {}}}
   function layoutPeople(){
-    var R=readSet(), k=0;
+    /* Each line gets a column. The tabi'een, born long after the Hijra, go in the first column
+       that is free by then, under a Companion whose line and name have already ended. */
+    var R=readSet(), cols=[], n=0;
     PEOPLE.forEach(function(p){
       p.hide=!p.prophet&&((VIEW.g&&p.g!==VIEW.g)||(VIEW.hideRead&&R[p.id]===1));
-      if(!p.prophet&&!p.hide){p.x=EDGE+STEP*(k+0.5);k++}
+      if(p.prophet||p.hide){return}
+      n++;
+      var end=Y(p.died)+(p.dApprox?28:10)+(p.lab||'').length*5.6+30, c=cols.length;
+      if(p.born>=20){for(var i=0;i<cols.length;i++){if(cols[i]<Y(p.born)-40){c=i;break}}}
+      cols[c]=end; p.x=EDGE+STEP*(c+0.5);
     });
+    var k=cols.length;
     var w=EDGE*2+STEP*Math.max(0,k-1)+EXTRA+STEP;
     W=Math.max(w,scroller.clientWidth);
     LM.svg.setAttribute('width',W); LM.svg.setAttribute('viewBox','0 0 '+W+' '+H);
-    return k;
+    return n;
   }
   function drawPeople(){
     LAYERS.forEach(function(L){[L.gFut,L.gPast,L.gNames,L.gHit].forEach(function(g){while(g.firstChild){g.removeChild(g.firstChild)}})});
@@ -939,14 +946,15 @@ body.src-open{overflow:hidden}
         el('path',{class:'ln gold','data-id':p.id,'stroke-width':2.8,opacity:'0.75',d:helix(p,Y(p.born),Y(p.died),false)},g);
       }
       if(p.bornAlt){
-        /* Sources differ on the birth year: lighter until the later possible year, then solid. */
-        el('path',{class:'ln c-'+p.g,'data-id':p.id,'stroke-width':w,opacity:'0.35',d:d},g);
-        el('path',{class:'ln c-'+p.g,'data-id':p.id,'stroke-width':w,'stroke-dasharray':'0 '+(Y(p.bornAlt)-Y(p.born)).toFixed(1)+' 99999',d:d},g);
+        /* Sources differ on the birth year: dashed until the later possible year, then solid. */
+        var yA=Y(p.bornAlt), dA=pathFor(p,Y(p.born),yA), dB=pathFor(p,yA,Y(p.died));
+        el('path',{class:'ln c-'+p.g,'data-id':p.id,'stroke-width':w,style:'stroke-linecap:butt','stroke-dasharray':'6 5',d:dA},g);
+        el('path',{class:'ln c-'+p.g,'data-id':p.id,'stroke-width':w,d:dB},g);
       }else{
         el('path',{class:'ln c-'+p.g,'data-id':p.id,'stroke-width':w,d:d},g);
       }
       if(p.prophet){el('path',{class:'ln gold','data-id':p.id,'stroke-width':2.8,d:helix(p,Y(p.born),Y(p.died),true)},g)}
-      fade(g,p,w,p.x+wobAt(p.i,0),Y(p.born),-1);
+      if(!p.bornAlt){fade(g,p,w,p.x+wobAt(p.i,0),Y(p.born),-1)}
       if(p.dApprox){
         fade(g,p,w,p.x+wobAt(p.i,nSeg(Y(p.born),Y(p.died))),Y(p.died),1);
       }
@@ -989,6 +997,9 @@ body.src-open{overflow:hidden}
   var lk=document.createElement('li');
   lk.innerHTML='<i class="dots"></i>A fading end: we are not sure exactly when they were born or died, so ages are approximate';
   keylist.appendChild(lk);
+  var ld=document.createElement('li');
+  ld.innerHTML='<i style="height:4px;background:repeating-linear-gradient(90deg,var(--rose) 0 6px,transparent 6px 11px)"></i>A dashed start: the books give two different birth years (Khadijah)';
+  keylist.appendChild(ld);
   var lt=document.createElement('li');
   lt.innerHTML='<i style="height:9px;background:var(--ink-soft)"></i>Thicker line: the ten promised Paradise, and the wives of the Prophet ﷺ';
   keylist.appendChild(lt);
@@ -1133,7 +1144,7 @@ body.src-open{overflow:hidden}
     }else{
       h+='<p class="todo">The scenes for this life will be taken from the book, page '+p.page+'. Each scene will jump the timeline to the year it happened.</p>';
     }
-    h+='<h3>About these dates</h3><p class="todo">Birth: '+(p.bornNote?'sources differ: '+p.bornNote+'. The line is lighter between the two possible years':'an estimate')+'. Death: '+(p.dApprox?'approximate':'fairly well recorded')+'. The year each person became Muslim is often an estimate too, and the order of the very first Muslims differs between sources.</p>';
+    h+='<h3>About these dates</h3><p class="todo">Birth: '+(p.bornNote?'sources differ: '+p.bornNote+'. The line is dashed between the two possible years':'an estimate')+'. Death: '+(p.dApprox?'approximate':'fairly well recorded')+'. The year each person became Muslim is often an estimate too, and the order of the very first Muslims differs between sources.</p>';
     if(p.page){h+='<p class="meta" style="margin-top:12px">Suwar min Hayat al-Sahaba · page '+p.page+'</p>'}
     else if(p.src){h+='<p class="meta" style="margin-top:12px">'+p.src+'</p>'}
     sheetBody.innerHTML=h;
