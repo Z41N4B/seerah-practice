@@ -19,7 +19,7 @@
 - Type a name in the "Find a Companion" box to jump straight to that Companion.
 - A "Sources & dua" button at the top lists the books used and their authors, with a dua for them.
 - Tap the Prophet's line, peace be upon him, for the Seerah told through the Companions: every scene from their stories in which they are with him, in time order, with scenes that follow each other from the same Companion's story on one page, each linking back to that Companion's whole story.
-- An ayah (at-Tawbah 9:100) sits at the top of the page, and the Mothers of the Believers have their own dusty rose line. Majza'ah ibn Thawr, counted by many scholars among the Tabi'een (the next generation), has a dull purple line.
+- An ayah (at-Tawbah 9:100) sits at the top of the page, and the Mothers of the Believers have their own dusty rose line. The tabi'een (the next generation) have a dull purple line, and each sits between the Companions' lines, next to the Companion they learned from or spent the most time with. A list of everyone's names, in their groups, opens from the search box.
 - Dates are approximate.
 
 ## Links

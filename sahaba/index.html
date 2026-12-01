@@ -93,8 +93,15 @@ button:focus-visible,input:focus-visible{outline:2px solid var(--ink);outline-of
 .keylist{flex-direction:column;gap:6px;margin:6px 0 6px}
 .find input{width:100%;box-sizing:border-box;font:inherit;font-size:.85rem;color:var(--ink);background:var(--paper-2);border:1px solid var(--rule);border-radius:999px;padding:6px 12px 6px 32px;-webkit-appearance:none;appearance:none}
 .find input:focus{outline:2px solid var(--gold);outline-offset:1px}
-.find svg{position:absolute;left:11px;top:50%;width:14px;height:14px;transform:translateY(-50%);pointer-events:none}
-.find svg *{fill:none;stroke:var(--ink-soft);stroke-width:2.2;stroke-linecap:round}
+.find>svg{position:absolute;left:11px;top:50%;width:14px;height:14px;transform:translateY(-50%);pointer-events:none}
+.find>svg *{fill:none;stroke:var(--ink-soft);stroke-width:2.2;stroke-linecap:round}
+.find input{padding-right:38px}
+.findall{position:absolute;right:3px;top:50%;transform:translateY(-50%);width:32px;height:28px;border:0;border-radius:999px;background:none;color:var(--ink-soft);cursor:pointer;display:flex;align-items:center;justify-content:center}
+.findall:hover,.findall[aria-expanded="true"]{background:var(--rule)}
+.findall svg{width:16px;height:16px}
+.findall svg *{fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.findlist .grp{font-size:.72rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--ink-soft);padding:10px 8px 4px;position:sticky;top:-4px;background:var(--sheet)}
+.findlist.all{max-height:min(60vh,460px)}
 .findlist{position:absolute;left:0;right:0;top:calc(100% + 4px);z-index:31;list-style:none;margin:0;padding:4px;background:var(--sheet);border:1px solid var(--rule);border-radius:12px;box-shadow:0 8px 24px rgba(0,0,0,.16);max-height:260px;overflow-y:auto}
 .findlist button{display:flex;align-items:center;gap:8px;width:100%;font:inherit;font-size:.85rem;text-align:left;color:var(--ink);background:none;border:0;border-radius:8px;padding:7px 8px;cursor:pointer}
 .findlist button:hover,.findlist button.on{background:var(--paper-2)}
@@ -119,7 +126,7 @@ html.pblue .ln.c-green[data-id="prophet"],html.pblue .dotc[data-id="prophet"]{st
 .heartbtn[aria-pressed="true"] path{fill:#3a78c8}
 .bg-teal{background:var(--teal)} .bg-brown{background:var(--brown)} .bg-orange{background:var(--orange)} .bg-green{background:var(--green)} .bg-purple{background:var(--purple)} .bg-rose{background:var(--rose)}
 svg.has-sel .ln:not(.sel){opacity:.28}
-.hit{fill:none;stroke:transparent;stroke-width:26;cursor:pointer}
+.hit{fill:none;stroke:transparent;stroke-width:20;cursor:pointer}
 .life{outline:none}
 .life:focus-visible .hit{stroke:var(--ink);stroke-opacity:.15}
 .tick{stroke:var(--rule);stroke-width:1;stroke-dasharray:2 4}
@@ -234,6 +241,7 @@ body.story-open{overflow:hidden}
 .srccard{position:relative;max-width:560px;width:100%;background:var(--paper);color:var(--ink);border-radius:16px;padding:18px 18px 8px;box-shadow:0 10px 40px rgba(0,0,0,.25);font-size:.92rem;line-height:1.5}
 .srccard h2{font-family:var(--font-display);margin:0 40px 8px 0;font-size:1.4rem}
 .srccard h3{font-size:.95rem;margin:14px 0 4px}
+.srccard h4{font-size:.8rem;margin:10px 0 2px;color:var(--ink-soft);text-transform:uppercase;letter-spacing:.04em}
 .srccard p{margin:0 0 10px}
 .srclist{margin:0 0 6px;padding-left:18px}
 .srclist li{margin:0 0 6px}
@@ -264,7 +272,7 @@ body.src-open{overflow:hidden}
 
 <main class="wrap">
   <div class="tools">
-    <div class="find" role="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 L21 21"/></svg><input id="find" type="search" placeholder="Find a Companion" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Find a Companion by name" aria-controls="findList" aria-expanded="false"><ul class="findlist" id="findList" hidden></ul></div>
+    <div class="find" role="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 L21 21"/></svg><input id="find" type="search" placeholder="Find or choose a person" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Find a person by name" aria-controls="findList" aria-expanded="false"><button type="button" class="findall" id="findAll" aria-label="Show everyone's names" aria-controls="findList" aria-expanded="false" title="Show everyone's names"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9 L12 15 L18 9"/></svg></button><ul class="findlist" id="findList" hidden></ul></div>
     <button type="button" class="vbtn" id="hideread" aria-pressed="false">Hide read stories</button>
   </div>
   <div class="showrow"><span class="showlab">Show only:</span><ul class="legend" id="legend"></ul><button type="button" class="vbtn" id="showall" hidden>Show everyone</button></div>
@@ -284,22 +292,30 @@ body.src-open{overflow:hidden}
   <div class="srccard" role="dialog" aria-modal="true" aria-labelledby="srcTitle">
     <button class="close" type="button" id="srcClose" aria-label="Close">&times;</button>
     <h2 id="srcTitle">Sources &amp; dua</h2>
-    <h3>List of books used and the names of their authors</h3>
+    <h3>Books used, and their authors</h3>
+    <h4>About the Companions</h4>
     <ul class="srclist">
       <li><span class="ar" lang="ar" dir="rtl">صور من حياة الصحابة</span> (Images from the Lives of the Companions), by Dr Abd al-Rahman Ra'fat al-Basha <span class="ar" lang="ar" dir="rtl">الدكتور عبد الرحمن رأفت الباشا</span></li>
       <li><i>Companions of the Prophet</i>, by Abdul Wahid Hamid</li>
       <li><i>Great Women of Islam</i>, by Mahmood Ahmad Ghadanfar</li>
-      <li><span class="ar" lang="ar" dir="rtl">تاريخ الخلفاء</span> (Tarikh al-Khulafa, The History of the Caliphs), by Jalal al-Din al-Suyuti <span class="ar" lang="ar" dir="rtl">جلال الدين السيوطي</span>, edited by Ibrahim Salih</li>
       <li><span class="ar" lang="ar" dir="rtl">فضائل الصحابة</span> (Fada'il al-Sahabah, The Virtues of the Companions), by Imam Ahmad ibn Hanbal <span class="ar" lang="ar" dir="rtl">الإمام أحمد بن حنبل</span></li>
+      <li><span class="ar" lang="ar" dir="rtl">تاريخ الخلفاء</span> (Tarikh al-Khulafa, The History of the Caliphs), by Jalal al-Din al-Suyuti <span class="ar" lang="ar" dir="rtl">جلال الدين السيوطي</span>, edited by Ibrahim Salih. It covers the caliphs from Abu Bakr onwards, including Umar ibn Abd al-Aziz.</li>
+    </ul>
+    <h4>About the tabi'een and the scholars after them</h4>
+    <ul class="srclist">
+      <li><span class="ar" lang="ar" dir="rtl">حياة التابعين</span> (Hayat al-Tabi'in, The Lives of the Tabi'een), by Yasir al-Hamadani <span class="ar" lang="ar" dir="rtl">ياسر الحمداني</span>: a selection from <span class="ar" lang="ar" dir="rtl">سير أعلام النبلاء</span> (Siyar A'lam al-Nubala, The Lives of the Noble Scholars) by Imam Shams al-Din al-Dhahabi <span class="ar" lang="ar" dir="rtl">الإمام شمس الدين الذهبي</span></li>
       <li><span class="ar" lang="ar" dir="rtl">سيرة عمر بن عبد العزيز</span> (Sirat Umar ibn Abd al-Aziz), by Abdullah ibn Abd al-Hakam <span class="ar" lang="ar" dir="rtl">عبد الله بن عبد الحكم</span>, as reported from Imam Malik and his companions</li>
-      <li><span class="ar" lang="ar" dir="rtl">حياة التابعين</span> (Hayat al-Tabi'in), by Yasir al-Hamadani <span class="ar" lang="ar" dir="rtl">ياسر الحمداني</span>: a selection from <span class="ar" lang="ar" dir="rtl">سير أعلام النبلاء</span> (Siyar A'lam al-Nubala) by Imam al-Dhahabi</li>
-      <li>The books of hadith and seerah used to check the quotations: Sahih al-Bukhari, Sahih Muslim, Musnad Ahmad, Sunan al-Tirmidhi, Sunan al-Darimi, the Sirah of Ibn Hisham and al-Tabaqat al-Kubra of Ibn Sa'd</li>
+    </ul>
+    <h4>Used to check the quotations</h4>
+    <ul class="srclist">
+      <li>The books of hadith: Sahih al-Bukhari, Sahih Muslim, Musnad Ahmad, Sunan al-Tirmidhi and Sunan al-Darimi</li>
+      <li>The books of seerah and history: the Sirah of Ibn Hisham and al-Tabaqat al-Kubra of Ibn Sa'd</li>
       <li>The English meanings of the Qur'an: Sahih International</li>
     </ul>
     <h3>Where these stories come from</h3>
-    <p>The stories in this app are retold from books written by scholars and authors of the Sahaba's lives. The quotations of the Prophet ﷺ and the Companions are checked against the Arabic of the books of hadith and seerah, and translated as closely as English allows. Any mistakes in the retelling or the translation are mine, not theirs. The dates are approximate.</p>
+    <p>The stories in this app are retold in simple words from the books above. They tell the lives of the Companions of the Prophet ﷺ, of the tabi'een who learned from them, and of the scholars who came after. The words of the Prophet ﷺ, the Companions and the tabi'een are checked against the Arabic of the books of hadith, seerah and history, and translated as closely as English allows. Where a story is a report from history rather than a hadith, it says so. Any mistakes in the retelling or the translation are mine, not the authors'. The dates are approximate.</p>
     <h3>Dua for the authors</h3>
-    <p>O Allah, reward the authors of these books on our behalf with the best of rewards. Have mercy on those of them who have passed away, bless those of them who remain, place their books in the scales of their good deeds, let people benefit from them, and gather us with the Prophet ﷺ and the noble Companions in the gardens of bliss.</p>
+    <p>O Allah, reward the authors of these books on our behalf with the best of rewards. Have mercy on those of them who have passed away, bless those of them who remain, place their books in the scales of their good deeds, let people benefit from them, and gather us with the Prophet ﷺ, the noble Companions and those who followed them in goodness, in the gardens of bliss.</p>
   </div>
 </div>
 <script>
@@ -419,7 +435,7 @@ body.src-open{overflow:hidden}
     {id:'thabit-q',en:'Thabit ibn Qays',lab:'Thabit ibn Qays al-Ansari',ar:'ثابت بن قيس الأنصاري',born:-30,died:12,dApprox:true,g:'teal',page:456},
     {id:'said-amir',en:"Sa'id ibn Amir",lab:"Sa'id ibn Amir al-Jumahi",ar:'سعيد بن عامر الجمحي',born:-10,died:20,dApprox:true,g:'orange',page:7},
     {id:'zayd-khayr',en:'Zayd al-Khayr',lab:'Zayd al-Khayr, son of Muhalhil',ar:'زيد الخير',born:-40,died:9,dApprox:true,g:'brown',page:124},
-    {id:'majzaa',en:"Majza'ah ibn Thawr",lab:"Majza'ah ibn Thawr as-Sadusi",ar:'مجزأة بن ثور السدوسي',born:-30,died:20,dApprox:true,g:'purple',page:156},
+    {id:'majzaa',en:"Majza'ah ibn Thawr",lab:"Majza'ah ibn Thawr as-Sadusi",ar:'مجزأة بن ثور السدوسي',born:-30,died:20,dApprox:true,g:'brown',page:156},
     {id:'usayd',en:'Usayd ibn Hudayr',lab:'Usayd ibn Hudayr',ar:'أسيد بن حضير',born:-30,died:20,dApprox:true,g:'teal',page:164},
     {id:'numan',en:"al-Nu'man ibn Muqarrin",lab:"al-Nu'man ibn Muqarrin al-Muzani",ar:'النعمان بن مقرن المزني',born:-30,died:21,dApprox:true,g:'brown',page:187},
     {id:'umayr-s',en:"Umayr ibn Sa'd",lab:"Umayr ibn Sa'd al-Ansari",ar:'عمير بن سعد الأنصاري',born:-3,died:22,dApprox:true,g:'orange',page:238},
@@ -1027,20 +1043,41 @@ body.src-open{overflow:hidden}
   var VIEW={g:null,hideRead:false};
   try{var sv=JSON.parse(localStorage.getItem('sahabaView')||'null');if(sv){VIEW.g=GROUPS[sv.g]?sv.g:null;VIEW.hideRead=sv.hideRead===true}}catch(e){}
   function readSet(){try{return JSON.parse(localStorage.getItem('sahabaRead')||'{}')||{}}catch(e){return {}}}
+  /* The Companion each of the tabi'een spent the most time with, or learned the most from.
+     They sit in the gap next to that person's line. */
+  var NEAR={'said-musayyib':'abu-hurayra',urwah:'aisha','hasan-basri':'umm-salama','ibn-sirin':'abu-hurayra','said-jubayr':'abbas','zayn-abidin':'husayn',
+    mujahid:'abbas',qatadah:'hasan-basri',shabi:'numan',shurayh:'umar',qasim:'aisha','ikrimah-ia':'abbas','abu-uthman-n':'salman','abu-aliyah':'ubayy',
+    'thabit-b':'hasan-basri',mutarrif:'ali','rabi-khuthaym':'masud','ala-ziyad':'hasan-basri',zuhri:'said-musayyib',amash:'shabi','rabiah-ray':'qasim',
+    'ayyub-s':'ibn-sirin','ibn-munkadir':'ibn-umar','amr-dinar':'abbas','sulayman-t':'hasan-basri','ibn-awn':'ibn-sirin','safwan-s':'ibn-umar','umar-aziz':'ibn-umar'};
   function layoutPeople(){
-    /* Each line gets a column. The tabi'een, born long after the Hijra, go in the first column
-       that is free by then, under a Companion whose line and name have already ended. */
-    var R=readSet(), cols=[], n=0;
+    /* Each Companion gets a column. The tabi'een go in the gaps between two Companions' lines,
+       next to the Companion they were closest to, so their lives can be seen running alongside. */
+    var R=readSet(), k=0, n=0, gaps=[], tab=[], byId={};
+    function endOf(p){return Y(p.died)+(p.dApprox?28:10)+(p.lab||'').length*5.6+30}
     PEOPLE.forEach(function(p){
       p.hide=!p.prophet&&((VIEW.g&&p.g!==VIEW.g)||(VIEW.hideRead&&R[p.id]===1));
       if(p.prophet||p.hide){return}
-      n++;
-      var end=Y(p.died)+(p.dApprox?28:10)+(p.lab||'').length*5.6+30, c=cols.length;
-      if(p.born>11){for(var i=0;i<cols.length;i++){if(cols[i]<Y(p.born)-40){c=i;break}}}
-      cols[c]=end; p.x=EDGE+STEP*(c+0.5);
+      n++; byId[p.id]=p;
+      if(p.g==='purple'){tab.push(p);return}
+      p.x=EDGE+STEP*(k+0.5); k++;
     });
-    var k=cols.length;
-    var w=EDGE*2+STEP*Math.max(0,k-1)+EXTRA+STEP;
+    /* With no Companions on show, the tabi'een simply get a column each, packed as tightly as they fit. */
+    var half=k>0, base=half?EDGE+STEP:EDGE+STEP*0.5;
+    tab.forEach(function(p){
+      var top=Y(p.born)-30, bot=endOf(p), want=NEAR[p.id]&&byId[NEAR[p.id]]&&byId[NEAR[p.id]].x!=null?byId[NEAR[p.id]].x:null;
+      function free(i){return (gaps[i]||[]).every(function(r){return bot<r[0]||top>r[1]})}
+      var best=-1, bd=1e9, lim=Math.max(gaps.length,half?k-1:0)+1;
+      for(var i=0;i<lim;i++){
+        if(!free(i)){continue}
+        var gx=base+STEP*i, d=want==null?i:Math.abs(gx-want);
+        if(d<bd){bd=d;best=i}
+      }
+      (gaps[best]=gaps[best]||[]).push([top,bot]);
+      p.x=base+STEP*best;
+    });
+    var maxX=EDGE;
+    PEOPLE.forEach(function(p){if(!p.prophet&&!p.hide&&p.x>maxX){maxX=p.x}});
+    var w=maxX+STEP*0.5+EDGE+EXTRA;
     W=Math.max(w,scroller.clientWidth);
     LM.svg.setAttribute('width',W); LM.svg.setAttribute('viewBox','0 0 '+W+' '+H);
     return n;
@@ -1306,30 +1343,50 @@ body.src-open{overflow:hidden}
 
   /* ===== Find a Companion by name ===== */
   (function(){
-    var inp=document.getElementById('find'),list=document.getElementById('findList'),hits=[],cur=-1;
+    var inp=document.getElementById('find'),list=document.getElementById('findList'),allBtn=document.getElementById('findAll'),hits=[],cur=-1,lim=30;
     function norm(t){return t.toLowerCase().replace(/[\u2018\u2019'`\u02bf\u02be]/g,'').replace(/\b(al|ad|ar|as|an|at|az|ash|adh|ath)-/g,'').replace(/[^a-z\u0600-\u06ff ]+/g,' ').replace(/[\u064b-\u0652]/g,'').replace(/(\w)h\b/g,'$1').replace(/(\w)\1/g,'$1').replace(/\s+/g,' ').trim()}
     PEOPLE.forEach(function(p){p.key=norm(p.en+' '+p.lab+' '+p.ar)});
+    function row(p,i){return '<li><button type="button" data-id="'+p.id+'"'+(i===cur?' class="on"':'')+'><span class="sw bg-'+p.g+'"></span>'+p.lab+'<span class="ar" lang="ar" dir="rtl">'+p.ar+'</span></button></li>'}
+    /* Everyone's names, in their colour groups, A to Z within each group. */
+    function showAll(){
+      /* The Prophet ﷺ first. Usamah also has a green line; in the list he goes with the commanders. */
+      var order=['green'].concat(Object.keys(GROUPS).filter(function(g){return g!=='green'})), h='';
+      function lg(p){return p.prophet?'green':(p.g==='green'?'brown':p.g)}
+      hits=[];
+      order.forEach(function(g){
+        var ps=PEOPLE.filter(function(p){return lg(p)===g}).sort(function(a,b){return norm(a.lab).localeCompare(norm(b.lab))});
+        if(!ps.length){return}
+        h+='<li class="grp" aria-hidden="true">'+GROUPS[g].label+(g==='green'?'':' ('+ps.length+')')+'</li>';
+        ps.forEach(function(p){h+=row(p,hits.length);hits.push(p)});
+      });
+      cur=-1;lim=hits.length;
+      list.innerHTML=h;list.classList.add('all');list.hidden=false;list.scrollTop=0;
+      inp.setAttribute('aria-expanded','true');allBtn.setAttribute('aria-expanded','true');
+    }
     function show(){
       var q=norm(inp.value);
-      if(!q){hide();return}
+      if(!q){showAll();return}
+      list.classList.remove('all');allBtn.setAttribute('aria-expanded','false');lim=30;
       var words=q.split(' ');
       hits=PEOPLE.filter(function(p){return words.every(function(w){return p.key.indexOf(w)>=0})});
       hits.sort(function(a,b){return (a.key.indexOf(words[0])===0?0:1)-(b.key.indexOf(words[0])===0?0:1)||a.lab.localeCompare(b.lab)});
       cur=hits.length?0:-1;
       var h=hits.length?'':'<li class="none">No one with that name yet</li>';
-      hits.slice(0,30).forEach(function(p,i){h+='<li><button type="button" data-id="'+p.id+'"'+(i===cur?' class="on"':'')+'><span class="sw bg-'+p.g+'"></span>'+p.lab+'<span class="ar" lang="ar" dir="rtl">'+p.ar+'</span></button></li>'});
+      hits.slice(0,30).forEach(function(p,i){h+=row(p,i)});
       list.innerHTML=h;list.hidden=false;inp.setAttribute('aria-expanded','true');
     }
-    function hide(){list.hidden=true;inp.setAttribute('aria-expanded','false')}
+    function hide(){list.hidden=true;inp.setAttribute('aria-expanded','false');allBtn.setAttribute('aria-expanded','false')}
     var bar=document.querySelector('.bar'),wrap=inp.parentNode,chart=document.querySelector('.chart');
     function scrollUnderBar(node){window.scrollTo({top:Math.max(0,node.getBoundingClientRect().top+window.pageYOffset-bar.offsetHeight-8),behavior:'smooth'})}
     function pick(p){inp.value='';hide();inp.blur();if(p.hide){VIEW.g=null;VIEW.hideRead=false;applyView()}scrollUnderBar(chart);openSheet(p)}
     inp.addEventListener('input',show);
-    inp.addEventListener('focus',function(){scrollUnderBar(wrap);if(inp.value){show()}});
+    inp.addEventListener('focus',function(){scrollUnderBar(wrap);show()});
+    allBtn.addEventListener('mousedown',function(e){e.preventDefault()});
+    allBtn.addEventListener('click',function(){if(!list.hidden&&list.classList.contains('all')){hide()}else{inp.value='';scrollUnderBar(wrap);showAll()}});
     inp.addEventListener('keydown',function(e){
       if(e.key==='Enter'&&cur>=0){e.preventDefault();pick(hits[cur])}
       else if(e.key==='Escape'){inp.value='';hide()}
-      else if((e.key==='ArrowDown'||e.key==='ArrowUp')&&hits.length){e.preventDefault();cur=(cur+(e.key==='ArrowDown'?1:-1)+Math.min(hits.length,30))%Math.min(hits.length,30);[].forEach.call(list.querySelectorAll('button'),function(b,i){b.classList.toggle('on',i===cur);if(i===cur){b.scrollIntoView({block:'nearest'})}})}
+      else if((e.key==='ArrowDown'||e.key==='ArrowUp')&&hits.length){e.preventDefault();var m=Math.min(hits.length,lim);cur=cur<0?(e.key==='ArrowDown'?0:m-1):(cur+(e.key==='ArrowDown'?1:-1)+m)%m;[].forEach.call(list.querySelectorAll('button'),function(b,i){b.classList.toggle('on',i===cur);if(i===cur){b.scrollIntoView({block:'nearest'})}})}
     });
     list.addEventListener('mousedown',function(e){e.preventDefault()});
     list.addEventListener('click',function(e){var b=e.target.closest('button');if(b){pick(personById(b.getAttribute('data-id')))}});
