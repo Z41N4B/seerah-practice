@@ -1,0 +1,220 @@
+{
+ "short": "Zaynab bint Jahsh",
+ "name": "Zaynab bint Jahsh",
+ "ar": "زينب بنت جحش",
+ "born": -33,
+ "died": 20,
+ "noAge": true,
+ "rad": "رضي الله عنها",
+ "cover": {
+  "art": "zj_cover",
+  "kid": "Meet Zaynab bint Jahsh, the Prophet's ﷺ cousin and a Mother of the Believers! Allah Himself arranged her marriage to the Prophet ﷺ, in verses of the Qur'an. She worked with her own hands and gave what she earned to the poor. The Prophet ﷺ once told his wives: {q} Come and follow her story, one scene at a time.",
+  "adult": "Zaynab bint Jahsh, the Prophet's ﷺ cousin through his aunt Umaymah bint Abd al-Muttalib, was of a noble family of Quraysh and among the early Muslims. Her marriage to the Prophet ﷺ was decreed in the Qur'an, and she would say that Allah had married her from above the seven heavens. She was devout and truthful, and spent the earnings of her own handiwork on the poor. The Prophet ﷺ told his wives: {q}",
+  "facts": [
+   "Cousin of the Prophet ﷺ",
+   "A Mother of the Believers",
+   "Her marriage is mentioned in the Qur'an",
+   "The first of his wives to pass away after him"
+  ],
+  "quotes": [
+   {
+    "ar": "أَسْرَعُكُنَّ لَحَاقًا بِي أَطْوَلُكُنَّ يَدًا",
+    "en": "The first of you to join me will be the one of you with the longest hand.",
+    "by": "The Prophet ﷺ, to his wives (Sahih Muslim 2452)"
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "v": -12,
+   "when": "About 12 BH to 1 BH (worked out: in Makkah; the book gives no year)",
+   "title": "A noble cousin",
+   "art": "as_kaaba",
+   "kid": "Zaynab was the daughter of the Prophet's ﷺ aunt Umaymah, so she was his cousin. Her family was noble and respected in Makkah. When the Prophet ﷺ called people to Islam, Zaynab and her brothers, like Abdullah ibn Jahsh, believed early. Later the whole family left their home in Makkah and made the hijrah to Madinah.",
+   "adult": "Zaynab was the daughter of Jahsh ibn Ri'ab and of Umaymah bint Abd al-Muttalib, the Prophet's ﷺ aunt, and so of high lineage. She and her brothers, among them Abdullah ibn Jahsh, accepted Islam early, and the whole family later emigrated to Madinah, leaving their homes in Makkah behind.",
+   "word": [
+    "Silat ar-rahim",
+    "Keeping close to your relatives."
+   ],
+   "think": "Zaynab's whole family made the hijrah together. How can families help each other to do good?",
+   "pg": ""
+  },
+  {
+   "v": 4,
+   "when": "About 3 AH to 5 AH (worked out: in Madinah)",
+   "title": "Everyone is equal in Islam",
+   "art": "zh_choice",
+   "kid": "The Prophet ﷺ wanted to show that in Islam a person is not better because of their family or money, but only because of their faith. So he asked Zaynab, from a noble family, to marry Zayd ibn Harithah, a man who had once been a slave. Zaynab was not keen at first, but when Allah sent a verse saying that believers should follow what Allah and His Messenger decide, she agreed. But the marriage was not a happy one, and after some time they parted.",
+   "adult": "To show that nobility in Islam lies in faith and not lineage, the Prophet ﷺ asked for Zaynab's hand for Zayd ibn Harithah, his freed slave and adopted son. She and her family were reluctant at first, but when the verse of Surat al-Ahzab (33:36) was revealed, that when Allah and His Messenger decide a matter no believing man or woman has any choice in it, she accepted. The marriage did not bring them happiness, and Zayd at last divorced her.",
+   "word": [
+    "Musawah",
+    "Equality: everyone is the same in Allah's eyes, except in faith and good deeds."
+   ],
+   "think": "In Islam, a person is not better because of their family. What really makes a person great in Allah's eyes?",
+   "pg": ""
+  },
+  {
+   "v": 5,
+   "when": "About 5 AH (worked out: before the Trench)",
+   "title": "Married from above the heavens",
+   "art": "ms_night",
+   "quotes": [
+    {
+     "ar": "زَوَّجَكُنَّ أَهَالِيكُنَّ، وَزَوَّجَنِي اللَّهُ تَعَالَى مِنْ فَوْقِ سَبْعِ سَمَاوَاتٍ",
+     "en": "Your families married you off, but Allah the Most High married me from above the seven heavens.",
+     "by": "Zaynab, to the other wives (Sahih al-Bukhari 7420)"
+    }
+   ],
+   "kid": "In the days before Islam, people treated an adopted son just like a real son, and a man could never marry the woman his adopted son had married. Allah wanted to change this rule. So Allah sent verses of the Qur'an (Surat al-Ahzab 33:37) telling the Prophet ﷺ that He had married Zaynab to him. Zaynab was very happy, and she used to tell the other wives: {q} When the Prophet ﷺ married her, he gave a big meal of bread and meat for the people.",
+   "adult": "Among the Arabs an adopted son was treated as a son by blood, and his former wife could never marry the man who had adopted him. Allah abolished this, and in Surat al-Ahzab (33:37) told the Prophet ﷺ that He had married her to him after Zayd had ended his marriage, so that there would be no difficulty for the believers concerning the wives of their adopted sons. Zaynab would proudly say to the Prophet's ﷺ other wives: {q} At the wedding feast the Prophet ﷺ fed the people bread and meat, and it was then that the verse of the hijab was revealed (Sahih al-Bukhari 4791).",
+   "word": [
+    "Walimah",
+    "The wedding meal."
+   ],
+   "think": "Zaynab was proud that Allah Himself chose her marriage. What makes you happy about being close to Allah?",
+   "pg": ""
+  },
+  {
+   "v": 6,
+   "when": "About 5 AH to 6 AH (worked out: after the campaign of Banu al-Mustaliq)",
+   "title": "Speaking the truth",
+   "art": "jh_book",
+   "quotes": [
+    {
+     "ar": "يَا رَسُولَ اللَّهِ، أَحْمِي سَمْعِي وَبَصَرِي، وَاللَّهِ مَا عَلِمْتُ عَلَيْهَا إِلَّا خَيْرًا",
+     "en": "O Messenger of Allah, I guard my hearing and my sight. By Allah, I know nothing about her but good.",
+     "by": "Zaynab, about Aishah (Sahih al-Bukhari 2661)"
+    }
+   ],
+   "kid": "Once some people spread a false story about Aishah. Zaynab and Aishah were sometimes a little jealous of each other, so Zaynab could have said something unkind. But when the Prophet ﷺ asked her, Zaynab said: {q} Aishah never forgot it, and said that Allah protected Zaynab because she was so careful to be good.",
+   "adult": "When the slander against Aishah spread, the Prophet ﷺ asked Zaynab what she knew. Though she was the one among his wives who vied with Aishah in his affection, she said: {q} Aishah said of her: she was the one who rivalled me, but Allah protected her through her scrupulous piety.",
+   "word": [
+    "Wara'",
+    "Being very careful to stay away from anything wrong."
+   ],
+   "think": "Zaynab told the truth even about someone she felt jealous of. Why is that so hard, and so good?",
+   "pg": ""
+  },
+  {
+   "v": 20,
+   "when": "About 20 AH (worked out: Umar's caliphate)",
+   "title": "The longest hand",
+   "art": "tf_cotton",
+   "quotes": [
+    {
+     "ar": "أَسْرَعُكُنَّ لَحَاقًا بِي أَطْوَلُكُنَّ يَدًا",
+     "en": "The first of you to join me will be the one of you with the longest hand.",
+     "by": "The Prophet ﷺ, to his wives (Sahih Muslim 2452)"
+    },
+    {
+     "ar": "فَكَانَتْ أَطْوَلَنَا يَدًا زَيْنَبُ، لِأَنَّهَا كَانَتْ تَعْمَلُ بِيَدِهَا وَتَصَدَّقُ",
+     "en": "The one of us with the longest hand was Zaynab, because she used to work with her hands and give in charity.",
+     "by": "Aishah (Sahih Muslim 2452)"
+    }
+   ],
+   "kid": "The Prophet ﷺ once told his wives: {q} The wives measured their hands to see whose was longest! But after the Prophet ﷺ passed away, Zaynab was the first of them to pass away too. Then they understood what he meant. Aishah said: {q} Zaynab passed away in about 20 AH, in the time of Umar, and was buried in al-Baqi'.",
+   "adult": "The Prophet ﷺ had told his wives: {q} They used to measure to see whose hand was longest. Zaynab was the first of them to die after him, and they understood. Aishah said: {q} She tanned and sewed with her own hands and gave the earnings away. When Umar sent her stipend she had it all distributed among relatives and orphans, and prayed not to live to receive another. She died in about 20 AH, aged about fifty, and Umar led the funeral prayer; she was buried in al-Baqi'. (The stipend report is in the books of history.)",
+   "word": [
+    "Sadaqah",
+    "Charity: giving for the sake of Allah."
+   ],
+   "think": "The 'longest hand' meant the one who gave the most. How could your hands be 'long' with giving?",
+   "pg": ""
+  }
+ ],
+ "lessons": [
+  {
+   "t": "All are equal in Islam",
+   "d": "Faith matters, not family or money."
+  },
+  {
+   "t": "Accept Allah's choice",
+   "d": "Zaynab followed what Allah and His Messenger decided."
+  },
+  {
+   "t": "Be fair, even to rivals",
+   "d": "She spoke only good about Aishah."
+  },
+  {
+   "t": "Work and give",
+   "d": "She gave away what she earned with her hands."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "How was Zaynab related to the Prophet ﷺ?",
+   "o": [
+    "She was his aunt",
+    "She was his cousin",
+    "She was his sister",
+    "She was his niece"
+   ],
+   "a": 1,
+   "why": "Her mother was his aunt Umaymah."
+  },
+  {
+   "q": "Who married Zaynab to the Prophet ﷺ?",
+   "o": [
+    "Allah, in the Qur'an",
+    "Her brother",
+    "Abu Bakr",
+    "Umar"
+   ],
+   "a": 0,
+   "why": "She said Allah married her from above the seven heavens."
+  },
+  {
+   "q": "What did Zaynab say about Aishah?",
+   "o": [
+    "She was jealous",
+    "She did not know her",
+    "I know nothing about her but good",
+    "She was too young"
+   ],
+   "a": 2,
+   "why": "She was careful to speak only the truth."
+  },
+  {
+   "q": "What did \"the longest hand\" mean?",
+   "o": [
+    "The tallest",
+    "The strongest",
+    "The fastest",
+    "The one who gave the most"
+   ],
+   "a": 3,
+   "why": "Zaynab worked with her hands and gave in charity."
+  }
+ ],
+ "order": [
+  {
+   "t": "A noble cousin",
+   "y": "In Makkah"
+  },
+  {
+   "t": "Everyone is equal in Islam",
+   "y": "In Madinah"
+  },
+  {
+   "t": "Married from above the heavens",
+   "y": "About 5 AH"
+  },
+  {
+   "t": "Speaking the truth",
+   "y": "About 6 AH"
+  },
+  {
+   "t": "The longest hand",
+   "y": "About 20 AH"
+  }
+ ],
+ "orderShow": [
+  2,
+  4,
+  0,
+  3,
+  1
+ ],
+ "src": "Great Women of Islam",
+ "tnote": "Retold in simple words from Mahmood Ahmad Ghadanfar's English book Great Women of Islam. Where the Arabic words were found in the books of hadith and seerah, they are shown too."
+}

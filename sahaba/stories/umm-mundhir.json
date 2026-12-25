@@ -1,0 +1,148 @@
+{
+ "short": "Umm al-Mundhir",
+ "name": "Umm al-Mundhir, Salma bint Qays",
+ "ar": "أم المنذر سلمى بنت قيس",
+ "born": -30,
+ "died": 30,
+ "noAge": true,
+ "rad": "رضي الله عنها",
+ "cover": {
+  "art": "um2_cover",
+  "kid": "Meet Umm al-Mundhir, a lady of the Ansar from the tribe of Banu an-Najjar, the Prophet's ﷺ relatives in Madinah! She prayed with him when the qiblah changed to the Ka'bah, she saved a man's life by asking for mercy, and she cooked healthy food for Ali when he was ill, when the Prophet ﷺ told him: {q} Come and follow her story, one scene at a time.",
+  "adult": "Salma bint Qays, Umm al-Mundhir, of Banu Adi ibn an-Najjar, was of the Prophet's ﷺ maternal kin in Madinah and sister of Salit ibn Qays, who fought at Badr. She prayed towards both qiblahs, gave the pledge, and is remembered for an act of mercy and for a homely scene in which the Prophet ﷺ cared for Ali's health. He told Ali at her table: {q}",
+  "facts": [
+   "A lady of Banu an-Najjar, the Prophet's ﷺ relatives",
+   "Prayed towards both qiblahs",
+   "Gave the pledge to the Prophet ﷺ",
+   "Saved a man's life by asking for mercy"
+  ],
+  "quotes": [
+   {
+    "ar": "مَهْ، إِنَّكَ نَاقِهٌ",
+    "en": "Stop! You are still getting better.",
+    "by": "The Prophet ﷺ, to Ali (Musnad Ahmad 27051)"
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "v": 2,
+   "when": "About 2 AH (worked out: the change of the qiblah)",
+   "title": "Facing the Ka'bah",
+   "art": "zh_kaaba",
+   "kid": "Umm al-Mundhir was from Banu an-Najjar, the family of the Prophet's ﷺ great-grandmother, so she was a distant aunt of his, and he loved her people. At first the Muslims in Madinah prayed facing Jerusalem. Then Allah sent verses telling them to face the Ka'bah in Makkah instead (Surat al-Baqarah 2:144). The book says Umm al-Mundhir was praying with the Muslims when the change came.",
+   "adult": "Umm al-Mundhir belonged to Banu Adi ibn an-Najjar, the clan of Salma bint Amr, mother of Abd al-Muttalib, so she was a distant maternal aunt of the Prophet ﷺ, who honoured her clan and would visit its sick. She is said to have been among those who prayed towards both qiblahs, Jerusalem and then the Ka'bah, after the verse of Surat al-Baqarah (2:144) was revealed in about 2 AH.",
+   "word": [
+    "Qiblah",
+    "The direction Muslims face when they pray: the Ka'bah."
+   ],
+   "think": "The Muslims turned to face the Ka'bah as soon as Allah told them. Why is it good to obey Allah quickly?",
+   "pg": ""
+  },
+  {
+   "v": 5,
+   "when": "About 5 AH (worked out: after Banu Qurayzah)",
+   "title": "A life spared",
+   "art": "sf_fort",
+   "kid": "After a battle, some prisoners were going to be punished. One of them, a man called Rifa'ah ibn Samaw'al, had once been kind to Umm al-Mundhir's family. Umm al-Mundhir asked the Prophet ﷺ to spare his life, and the Prophet ﷺ agreed. Later, Rifa'ah became a Muslim! One act of mercy changed his whole life.",
+   "adult": "After the judgement on Banu Qurayzah, Umm al-Mundhir asked the Prophet ﷺ to spare Rifa'ah ibn Samaw'al al-Qurazi, who had sought her protection, saying he would pray and eat camel meat, that is, become Muslim. The Prophet ﷺ granted him to her, and Rifa'ah later accepted Islam. (A report in the books of seerah.)",
+   "word": [
+    "Shafa'ah",
+    "Speaking up to ask for kindness for someone else."
+   ],
+   "think": "Umm al-Mundhir spoke up to save someone. When could you speak up for someone who needs help?",
+   "pg": ""
+  },
+  {
+   "v": 6,
+   "when": "About 2 AH to 10 AH (worked out: in the Prophet's ﷺ lifetime; the book gives no year)",
+   "title": "Dates and barley",
+   "art": "sl_dates",
+   "quotes": [
+    {
+     "ar": "مَهْ، إِنَّكَ نَاقِهٌ",
+     "en": "Stop! You are still getting better.",
+     "by": "The Prophet ﷺ, to Ali (Musnad Ahmad 27051)"
+    }
+   ],
+   "kid": "One day the Prophet ﷺ came to visit Umm al-Mundhir with Ali, who had just been ill. Bunches of dates were hanging up in her house, and the Prophet ﷺ began to eat some. Ali started to eat too, but the Prophet ﷺ said: {q} Ali stopped. Then Umm al-Mundhir cooked some barley with beet leaves, and the Prophet ﷺ told Ali to eat that instead, because it was better for him. He cared about Ali's health!",
+   "adult": "Umm al-Mundhir related that the Prophet ﷺ came to her with Ali, who was convalescing from an illness, and there were bunches of dates hanging up. The Prophet ﷺ began to eat from them, and Ali too, but the Prophet ﷺ kept saying to Ali: {q} until he stopped. She prepared barley and chard and brought it, and the Prophet ﷺ told Ali to eat of that, for it was better for him. (Musnad Ahmad 27051; also in Sunan Abi Dawud and Sunan at-Tirmidhi.)",
+   "word": [
+    "Sihhah",
+    "Good health: a blessing to look after."
+   ],
+   "think": "The Prophet ﷺ told Ali to eat what was best for his health. How can you take care of your body?",
+   "pg": ""
+  }
+ ],
+ "lessons": [
+  {
+   "t": "Obey Allah quickly",
+   "d": "The Muslims turned to the Ka'bah at once."
+  },
+  {
+   "t": "Speak up for mercy",
+   "d": "She saved a man's life."
+  },
+  {
+   "t": "Look after your health",
+   "d": "The Prophet ﷺ cared for Ali's recovery."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Which tribe was Umm al-Mundhir from?",
+   "o": [
+    "Quraysh",
+    "Banu an-Najjar",
+    "Thaqif",
+    "Hawazin"
+   ],
+   "a": 1,
+   "why": "They were the Prophet's ﷺ relatives in Madinah."
+  },
+  {
+   "q": "What did the Prophet ﷺ tell Ali about the dates?",
+   "o": [
+    "Stop, you are still getting better",
+    "Eat them all",
+    "Take them home",
+    "Give them away"
+   ],
+   "a": 0,
+   "why": "Ali had just been ill."
+  },
+  {
+   "q": "What did Umm al-Mundhir ask the Prophet ﷺ for?",
+   "o": [
+    "Gold",
+    "A house",
+    "To spare a man's life",
+    "A horse"
+   ],
+   "a": 2,
+   "why": "Rifa'ah later became Muslim."
+  }
+ ],
+ "order": [
+  {
+   "t": "Facing the Ka'bah",
+   "y": "About 2 AH"
+  },
+  {
+   "t": "A life spared",
+   "y": "About 5 AH"
+  },
+  {
+   "t": "Dates and barley",
+   "y": "In Madinah"
+  }
+ ],
+ "orderShow": [
+  1,
+  2,
+  0
+ ],
+ "src": "Great Women of Islam",
+ "tnote": "Retold in simple words from Mahmood Ahmad Ghadanfar's English book Great Women of Islam. Where the Arabic words were found in the books of hadith and seerah, they are shown too."
+}

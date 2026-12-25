@@ -1,0 +1,145 @@
+{
+ "short": "Qutaybah",
+ "cover": {
+  "art": "qt_cover",
+  "quotes": [
+   {
+    "ar": "انْحَدَرتُ إِلَى العِرَاقِ أَوَّلَ مَرَّةٍ سَنَةَ اثْنَتَيْنِ وَسَبْعِيْنَ، وَكُنْتُ يَوْمَئِذٍ ابْنَ ثَلاَثٍ وَعِشْرِيْنَ سَنَةً",
+    "en": "I first went down to Iraq in the year 172, and I was twenty-three years old.",
+    "by": "Qutaybah (a report in al-Dhahabi's Siyar A'lam al-Nubala)"
+   }
+  ],
+  "kid": "Meet Qutaybah of Baghlan, a village in the mountains near Balkh! As a young man he travelled far to learn from Imam Malik and al-Layth. He lived to be about ninety, and five of the six great hadith imams came to learn from him: al-Bukhari, Muslim, Abu Dawud, al-Tirmidhi and al-Nasa'i! He said: {q} Come and follow his story, one scene at a time.",
+  "adult": "Qutaybah ibn Sa'id ibn Jamil al-Thaqafi by clientage, Abu Raja' of Baghlan near Balkh, shaykh al-Islam, the imam, trustworthy traveller and great narrator, was born in 150 AH (148 or 149 are also given). He travelled in 172 and carried a great deal from Malik, al-Layth, Hammad ibn Zayd and many others. Al-Bukhari, Muslim, Abu Dawud, al-Nasa'i and al-Tirmidhi all narrated from him in their books, and a lot. Ibn Ma'in, al-Nasa'i and Abu Hatim called him trustworthy. He said: {q}",
+  "facts": [
+   "Born about 150 AH",
+   "Learnt from Malik and al-Layth",
+   "Teacher of five of the six great imams",
+   "Died about 240 AH"
+  ]
+ },
+ "scenes": [
+  {
+   "v": 175,
+   "when": "About 172 AH to 179 AH (worked out: before Malik died)",
+   "title": "From the mountains to Madinah",
+   "art": "ah_road",
+   "kid": "Qutaybah grew up far away in the mountains of Khurasan. When he was twenty-three, he set off to learn hadith. He travelled to Iraq, to Madinah where he learnt from Imam Malik, and to Egypt where he learnt from al-Layth ibn Sa'd. He wrote down so much that the book says it could not be described! He said: I left opinion, and turned to the hadith.",
+   "adult": "Al-Dhahabi says Qutaybah travelled in search of knowledge in 172 AH and wrote more than can be described, carrying a great deal from Malik, al-Layth, Sharik, Hammad ibn Zayd, Abu Awanah, Ibn Lahi'ah and many others. He said: I first went down to Iraq in 172, and I was twenty-three that day. Abdullah ibn Ahmad ibn Shabbuyah heard him say: I left opinion and turned to the narrations. (Reports in al-Dhahabi's Siyar A'lam al-Nubala.)",
+   "word": [
+    "Rihlah",
+    "A journey to seek knowledge."
+   ],
+   "pg": ""
+  },
+  {
+   "v": 216,
+   "when": "About 216 AH",
+   "title": "Red marks and green marks",
+   "art": "zt_scrolls",
+   "quotes": [
+    {
+     "ar": "مَا رَأَيْتَ فِي كِتَابِي مِنْ عَلاَمَةِ الحُمْرَةِ، فَهُوَ علاَمَةُ أَحْمَدَ بنِ حَنْبَلٍ، وَمَا رَأَيْتَ مِنْ الخُضْرَةِ، فَهُوَ عَلاَمَةُ يَحْيَى بنِ مَعِيْنٍ",
+     "en": "Whatever red marks you see in my book are the marks of Ahmad ibn Hanbal, and whatever green marks you see are the marks of Yahya ibn Ma'in.",
+     "by": "Qutaybah (a report in al-Dhahabi's Siyar A'lam al-Nubala)"
+    }
+   ],
+   "kid": "In the year 216, Qutaybah came to Baghdad. Imam Ahmad and Yahya ibn Ma'in came straight to him! They went through his books and picked out the hadith they wanted to hear, and marked them. Later Qutaybah told a student: {q}",
+   "adult": "Abu Dawud said: Qutaybah came to Baghdad in 216, and Ahmad and Yahya came to him. Abu Hatim said: I was with him in Baghdad when Ahmad came and asked him about hadith, and he narrated them to him. Ahmad ibn Muhammad al-Karmini said Qutaybah told him: {q} (Reports in al-Dhahabi's Siyar A'lam al-Nubala.)",
+   "word": [
+    "Kitab",
+    "A book. The scholars wrote their hadith in books."
+   ],
+   "pg": ""
+  },
+  {
+   "v": 230,
+   "when": "About 230 AH",
+   "title": "A whole year with Qutaybah",
+   "art": "halaqa",
+   "kid": "Students came from everywhere to the little village of Baghlan to learn from old Qutaybah. In the year 230, young al-Nasa'i travelled there and stayed with him for a whole year, writing down his hadith! The great teacher Ishaq ibn Rahawayh told one father: Let your son go to Qutaybah. He has things that we do not have. Qutaybah passed away in Baghlan in about 240 AH, when he was about ninety.",
+   "adult": "Al-Dhahabi says al-Nasa'i's journey to Qutaybah was in 230, and he stayed with him a whole year and wrote from him. Ahmad ibn Salamah said his father made a meal and invited Ishaq ibn Rahawayh, and asked him whether his son should go to Qutaybah; Ishaq said: he has written much from me, and Abu Raja' has what we do not have, so I think you should let him go. Ahmad ibn Sayyar said he died on the second of Sha'ban 240 AH, about ninety years old. (Reports in al-Dhahabi's Siyar A'lam al-Nubala.)",
+   "word": [
+    "Ustadh",
+    "A teacher."
+   ],
+   "pg": ""
+  }
+ ],
+ "lessons": [
+  {
+   "t": "Travel to learn",
+   "d": "Qutaybah went from the mountains to Madinah and Egypt."
+  },
+  {
+   "t": "Keep careful records",
+   "d": "He knew whose marks were in his book."
+  },
+  {
+   "t": "Share what you know",
+   "d": "Students came to him for a whole year."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Where did Qutaybah live?",
+   "o": [
+    "Baghlan, near Balkh",
+    "Makkah",
+    "Cairo",
+    "Damascus"
+   ],
+   "a": 0,
+   "why": "A village in the mountains of Khurasan."
+  },
+  {
+   "q": "Whose marks were red in Qutaybah's book?",
+   "o": [
+    "Al-Layth's",
+    "Imam Ahmad's",
+    "Malik's",
+    "His father's"
+   ],
+   "a": 1,
+   "why": "Yahya ibn Ma'in's were green."
+  },
+  {
+   "q": "How long did al-Nasa'i stay with Qutaybah?",
+   "o": [
+    "A day",
+    "A week",
+    "A whole year",
+    "Ten years"
+   ],
+   "a": 2,
+   "why": "He wrote down his hadith."
+  }
+ ],
+ "order": [
+  {
+   "t": "From the mountains to Madinah",
+   "y": "172 AH"
+  },
+  {
+   "t": "Red marks and green marks",
+   "y": "216 AH"
+  },
+  {
+   "t": "A whole year with Qutaybah",
+   "y": "230 AH"
+  }
+ ],
+ "orderShow": [
+  1,
+  2,
+  0
+ ],
+ "rad": "رحمه الله",
+ "tnote": "Retold in simple words from Imam al-Dhahabi's سير أعلام النبلاء (Siyar A'lam al-Nubala). These are reports in the books of history, and the Arabic is as the book gives it. All dates are approximate.",
+ "src": "Siyar A'lam al-Nubala",
+ "born": 150,
+ "died": 240,
+ "noAge": true,
+ "name": "Qutaybah ibn Sa'id",
+ "ar": "قتيبة بن سعيد"
+}

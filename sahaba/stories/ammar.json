@@ -1,0 +1,152 @@
+{
+ "short": "Ammar",
+ "name": "Ammar ibn Yasir",
+ "ar": "عمار بن ياسر",
+ "born": -56,
+ "died": 37,
+ "noAge": true,
+ "rad": "رضي الله عنه",
+ "cover": {
+  "art": "am3_cover",
+  "kid": "Meet Ammar ibn Yasir, the son of Sumayyah! He and his parents were among the very first Muslims, and they suffered terribly for it in Makkah. Ammar grew up to be a hard worker and a brave Companion. When the Muslims built the Prophet's ﷺ mosque, Abu Sa'id said: {q} Come and follow his story, one scene at a time.",
+  "adult": "Ammar ibn Yasir, son of Yasir and Sumayyah, was among the first seven to declare Islam, and with his parents bore the worst of the Makkan persecution. He made the hijrah, fought in every battle, and later governed Kufa under Umar. Abu Sa'id said of the building of the mosque: {q}",
+  "facts": [
+   "Son of Sumayyah, the first martyr",
+   "One of the first seven to declare Islam",
+   "Governor of Kufa under Umar",
+   "Lived to over ninety"
+  ],
+  "quotes": [
+   {
+    "ar": "كُنَّا نَحْمِلُ لَبِنَةً لَبِنَةً، وَعَمَّارٌ لَبِنَتَيْنِ لَبِنَتَيْنِ",
+    "en": "We were carrying one brick at a time, and Ammar was carrying two bricks at a time.",
+    "by": "Abu Sa'id al-Khudri (Sahih al-Bukhari 447)"
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "v": -10,
+   "when": "About 12 BH to 7 BH (worked out: the hard years in Makkah)",
+   "title": "Patience, family of Yasir",
+   "art": "kh_sun",
+   "kid": "Ammar, his father Yasir and his mother Sumayyah had no strong tribe to protect them, so the enemies of Islam hurt them badly in the hot sun of Makkah. The Prophet ﷺ told them: Be patient, family of Yasir! Your meeting place is Paradise. His mother Sumayyah became the first martyr in Islam. (Her story tells more.)",
+   "adult": "Without a protecting clan, Ammar and his parents were tortured on the burning ground of Makkah. The Prophet ﷺ passed them and said: be patient, family of Yasir, your promised meeting place is Paradise (Ibn Hisham). His mother Sumayyah was killed by Abu Jahl, the first martyr in Islam, and his father died under the persecution. (See Sumayyah's story.)",
+   "word": [
+    "Sabr",
+    "Patience."
+   ],
+   "pg": ""
+  },
+  {
+   "v": 1,
+   "when": "About 1 AH (worked out: building the mosque in Madinah)",
+   "title": "Two bricks at a time",
+   "art": "ad_mosque",
+   "kid": "In Madinah, everyone helped to build the Prophet's ﷺ mosque, carrying mud bricks. Abu Sa'id said: {q} The Prophet ﷺ saw Ammar covered in dust, and gently brushed the dust off him.",
+   "adult": "When the Muslims built the mosque in Madinah, Abu Sa'id al-Khudri said: {q} The Prophet ﷺ saw him and began to shake the dust from him. (Sahih al-Bukhari 447.)",
+   "word": [
+    "Amal",
+    "Work done for Allah."
+   ],
+   "quotes": [
+    {
+     "ar": "كُنَّا نَحْمِلُ لَبِنَةً لَبِنَةً، وَعَمَّارٌ لَبِنَتَيْنِ لَبِنَتَيْنِ",
+     "en": "We were carrying one brick at a time, and Ammar was carrying two bricks at a time.",
+     "by": "Abu Sa'id al-Khudri (Sahih al-Bukhari 447)"
+    }
+   ],
+   "pg": ""
+  },
+  {
+   "v": 20,
+   "when": "About 1 AH to 37 AH (worked out: after the Prophet ﷺ)",
+   "title": "Protected from Shaytan",
+   "art": "ib_council",
+   "kid": "Years later, a man came to Syria and asked Abu ad-Darda about the Companions. Abu ad-Darda asked him: {q} He meant Ammar! Umar later made Ammar the governor of Kufa. Ammar lived to be over ninety, and was killed at the Battle of Siffin in 37 AH.",
+   "adult": "Alqamah related that when he came to Syria, Abu ad-Darda asked him: {q} meaning Ammar. Umar appointed him governor of Kufa. He lived past ninety, and was killed at Siffin in 37 AH, fighting on Ali's side. (Sahih al-Bukhari 3287; the rest are reports in the books of history.)",
+   "word": [
+    "Hifz",
+    "Allah's protection."
+   ],
+   "quotes": [
+    {
+     "ar": "أَفِيكُمُ الَّذِي أَجَارَهُ اللَّهُ مِنَ الشَّيْطَانِ عَلَى لِسَانِ نَبِيِّهِ ﷺ؟",
+     "en": "Is there not among you the man whom Allah protected from Shaytan, on the tongue of His Prophet ﷺ?",
+     "by": "Abu ad-Darda, about Ammar (Sahih al-Bukhari 3287)"
+    }
+   ],
+   "pg": ""
+  }
+ ],
+ "lessons": [
+  {
+   "t": "Patience brings Paradise",
+   "d": "The family of Yasir were promised Paradise."
+  },
+  {
+   "t": "Work hard for good",
+   "d": "Ammar carried two bricks at a time."
+  },
+  {
+   "t": "Allah protects the faithful",
+   "d": "Ammar was protected from Shaytan."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Who was Ammar's mother?",
+   "o": [
+    "Khadijah",
+    "Sumayyah",
+    "Asma",
+    "Fatimah"
+   ],
+   "a": 1,
+   "why": "She was the first martyr in Islam."
+  },
+  {
+   "q": "How many bricks did Ammar carry at a time?",
+   "o": [
+    "Two",
+    "One",
+    "Ten",
+    "None"
+   ],
+   "a": 0,
+   "why": "Others carried one."
+  },
+  {
+   "q": "Which city did Ammar govern?",
+   "o": [
+    "Makkah",
+    "Madinah",
+    "Kufa",
+    "Cairo"
+   ],
+   "a": 2,
+   "why": "Umar appointed him."
+  }
+ ],
+ "order": [
+  {
+   "t": "Patience, family of Yasir",
+   "y": "About 12 BH to 7 BH"
+  },
+  {
+   "t": "Two bricks at a time",
+   "y": "About 1 AH"
+  },
+  {
+   "t": "Protected from Shaytan",
+   "y": "About 1 AH to 37 AH"
+  }
+ ],
+ "orderShow": [
+  1,
+  0,
+  2
+ ],
+ "src": "Fada'il al-Sahabah",
+ "tnote": "Retold in simple words from Imam Ahmad ibn Hanbal's book فضائل الصحابة (Fada'il al-Sahabah, The Virtues of the Companions). The quotations used are ones that are also in Sahih al-Bukhari, Sahih Muslim or Musnad Ahmad; reports from the history books are marked. All dates are approximate."
+}

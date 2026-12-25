@@ -1,0 +1,133 @@
+{
+ "short": "Amr",
+ "cover": {
+  "art": "tb_ad",
+  "quotes": [
+   {
+    "ar": "مَا كَانَ عِنْدَنَا أَحَدٌ أَفْقَهُ مِنْ عَمْرِو بْنِ دِينَارٍ وَلَا أَعْلَمُ وَلَا أَحْفَظُ مِنْهُ",
+    "en": "There was no one among us with more understanding than Amr ibn Dinar, nor more knowledge, nor a better memory.",
+    "by": "Sufyan ibn Uyaynah (a report in al-Dhahabi's Siyar A'lam al-Nubala)"
+   }
+  ],
+  "kid": "Meet Amr ibn Dinar of Makkah! He was born in the time of Mu'awiyah, and learnt from Ibn Abbas, Jabir, Ibn Umar and Anas. He answered people's questions about Islam in Makkah for thirty years. His student said: {q}",
+  "adult": "Amr ibn Dinar al-Jumahi, of Persian descent, was born in 45 or 46 AH and heard from Ibn Abbas, Jabir, Ibn Umar, Anas, Abu Sa'id and others. Ali ibn al-Madini said he was older than al-Zuhri and heard from Jabir, whom al-Zuhri did not. Al-Dhahabi said he was a vessel of knowledge and gave fatwa in Makkah for thirty years. Sufyan ibn Uyaynah said: {q}",
+  "facts": [
+   "Learnt from Ibn Abbas and Jabir",
+   "Gave fatwa in Makkah for thirty years",
+   "Very careful with hadith",
+   "Died about 126 AH"
+  ]
+ },
+ "scenes": [
+  {
+   "v": 90,
+   "when": "About 80 AH to 126 AH (the book gives no single date)",
+   "title": "Three parts of the night",
+   "art": "ah_night",
+   "kid": "Amr ibn Dinar split his night into three parts: one part to sleep, one part to go over the hadith he knew, and one part to pray. That way he rested, learnt and worshipped every single night!",
+   "adult": "Sufyan al-Thawri said: Amr ibn Dinar divided the night into three parts: a third he slept, a third he studied his hadith, and a third he prayed.",
+   "word": [
+    "Nizam",
+    "Having a good plan for your time."
+   ],
+   "pg": ""
+  },
+  {
+   "v": 105,
+   "when": "About 80 AH to 114 AH (worked out: before Ata died)",
+   "title": "Follow Amr",
+   "art": "um_kaaba",
+   "kid": "When people asked the great scholar Ata of Makkah: Who should we learn from? he said: Amr ibn Dinar! Muhammad al-Baqir, the great-grandson of Ali, said that meeting Amr ibn Dinar made him love going on Hajj even more!",
+   "adult": "They asked Ata: whom do you direct us to? He said: to Amr ibn Dinar. Muhammad al-Baqir said: what adds to my desire for Hajj is meeting Amr ibn Dinar. Shu'bah said: I have not seen anyone firmer in hadith than Amr ibn Dinar, and Ibn Uyaynah called him trustworthy three times over.",
+   "word": [
+    "Thiqah",
+    "Trustworthy."
+   ],
+   "pg": ""
+  },
+  {
+   "v": 126,
+   "when": "About 126 AH",
+   "title": "One tooth left",
+   "art": "ad_dusk",
+   "kid": "When Amr was very old, he had lost almost all his teeth, and only one was left! It was hard to understand him, but his students listened very carefully, because what he said was so precious. He passed away in Makkah in about 126 AH.",
+   "adult": "Abd al-Warith said he sat with him and could not understand his speech; Sufyan ibn Uyaynah said: he is right; we met Amr when his teeth had fallen out and only one canine remained, and had we not sat with him long we would not have understood him. Al-Dhahabi said the report is sound. He died in 126 AH.",
+   "word": [
+    "Sabr",
+    "Patience."
+   ],
+   "pg": ""
+  }
+ ],
+ "lessons": [
+  {
+   "t": "Plan your time",
+   "d": "Sleep, study and pray."
+  },
+  {
+   "t": "Point people to good teachers",
+   "d": "Ata sent people to Amr."
+  },
+  {
+   "t": "Listen carefully",
+   "d": "Knowledge is worth the effort."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Into how many parts did Amr split his night?",
+   "o": [
+    "Three",
+    "Two",
+    "Five",
+    "Ten"
+   ],
+   "a": 0,
+   "why": "Sleep, study and prayer."
+  },
+  {
+   "q": "Where did Amr give fatwa for thirty years?",
+   "o": [
+    "Basra",
+    "Makkah",
+    "Kufa",
+    "Damascus"
+   ],
+   "a": 1,
+   "why": "By the Ka'bah."
+  },
+  {
+   "q": "How many teeth did Amr have left when he was old?",
+   "o": [
+    "All of them",
+    "Ten",
+    "One",
+    "None"
+   ],
+   "a": 2,
+   "why": "But his students still listened!"
+  }
+ ],
+ "order": [
+  {
+   "t": "Three parts of the night",
+   "y": "In Makkah"
+  },
+  {
+   "t": "One tooth left",
+   "y": "About 126 AH"
+  }
+ ],
+ "orderShow": [
+  1,
+  0
+ ],
+ "src": "Hayat al-Tabi'in",
+ "tnote": "Retold in simple words from the book حياة التابعين (Hayat al-Tabi'in), Yasir al-Hamadani's selection from Imam al-Dhahabi's سير أعلام النبلاء (Siyar A'lam al-Nubala). These are reports in the books of history, and the Arabic is as the book gives it. All dates are approximate.",
+ "born": 46,
+ "died": 126,
+ "noAge": true,
+ "rad": "رحمه الله",
+ "name": "Amr ibn Dinar",
+ "ar": "عمرو بن دينار"
+}

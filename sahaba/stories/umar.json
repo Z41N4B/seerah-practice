@@ -1,0 +1,208 @@
+{
+ "short": "Umar",
+ "name": "Umar ibn al-Khattab",
+ "ar": "عمر بن الخطاب",
+ "born": -40,
+ "died": 23,
+ "rad": "رضي الله عنه",
+ "cover": {
+  "art": "um3_cover",
+  "kid": "Meet Umar ibn al-Khattab! He was big, strong and brave, and at first he was against Islam. But when he became Muslim, everything changed for the Muslims. Later he became the second caliph, famous for being fair and for caring about everyone he looked after. Ibn Mas'ud said: {q} Come and follow his story, one scene at a time.",
+  "adult": "Umar ibn al-Khattab of Banu Adi of Quraysh, al-Faruq, was at first a fierce opponent of Islam. His conversion in about the sixth year of the mission gave the Muslims new strength. He was one of the ten promised Paradise, the second caliph, under whom Iraq, Syria and Egypt were opened, and a byword for justice and fear of Allah. Ibn Mas'ud said: {q}",
+  "facts": [
+   "The second caliph",
+   "Called al-Faruq",
+   "One of the ten promised Paradise",
+   "Father of Hafsah and Abdullah ibn Umar"
+  ],
+  "quotes": [
+   {
+    "ar": "مَا زِلْنَا أَعِزَّةً مُنْذُ أَسْلَمَ عُمَرُ",
+    "en": "We have been strong ever since Umar became Muslim.",
+    "by": "Abdullah ibn Mas'ud (Sahih al-Bukhari 3684)"
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "v": -7,
+   "when": "About 7 BH (worked out: the sixth year of the mission)",
+   "title": "An answer to a dua",
+   "art": "zh_kaaba",
+   "quotes": [
+    {
+     "ar": "اللَّهُمَّ أَعِزَّ الإِسْلَامَ بِأَحَبِّ هَذَيْنِ الرَّجُلَيْنِ إِلَيْكَ: بِعُمَرَ بْنِ الخَطَّابِ، أَوْ بِأَبِي جَهْلِ بْنِ هِشَامٍ",
+     "en": "O Allah, strengthen Islam through whichever of these two men is dearer to You: Umar ibn al-Khattab or Abu Jahl ibn Hisham.",
+     "by": "The Prophet ﷺ (Sunan al-Tirmidhi 3681, as quoted by al-Suyuti)"
+    },
+    {
+     "ar": "مَا زِلْنَا أَعِزَّةً مُنْذُ أَسْلَمَ عُمَرُ",
+     "en": "We have been strong ever since Umar became Muslim.",
+     "by": "Abdullah ibn Mas'ud (Sahih al-Bukhari 3684)"
+    }
+   ],
+   "kid": "At first, Umar was very angry with the Muslims. The Prophet ﷺ made a special dua: {q} Allah answered his dua: Umar became Muslim! After that, the Muslims felt strong and brave enough to pray at the Ka'bah. Ibn Mas'ud said: {q}",
+   "adult": "Al-Suyuti cites from at-Tirmidhi that the Prophet ﷺ prayed: {q} Umar was the answer. He became Muslim in about the sixth year of the mission, and from then on the Muslims could worship openly at the Ka'bah. Ibn Mas'ud said: {q}",
+   "word": [
+    "Izzah",
+    "Strength and honour that come from Allah."
+   ],
+   "pg": ""
+  },
+  {
+   "v": 2,
+   "when": "About 1 AH to 10 AH (in the Prophet's ﷺ lifetime)",
+   "title": "Knowledge and strength",
+   "art": "ah_milk",
+   "quotes": [
+    {
+     "ar": "بَيْنَا أَنَا نَائِمٌ أُتِيتُ بِقَدَحِ لَبَنٍ، فَشَرِبْتُ حَتَّى إِنِّي لَأَرَى الرِّيَّ يَخْرُجُ فِي أَظْفَارِي، ثُمَّ أَعْطَيْتُ فَضْلِي عُمَرَ بْنَ الخَطَّابِ",
+     "en": "While I was asleep, I was given a cup of milk, and I drank until I could see the fullness coming out of my nails. Then I gave what was left to Umar ibn al-Khattab.",
+     "by": "The Prophet ﷺ (Sahih al-Bukhari 82). Asked what it meant, he said: knowledge."
+    },
+    {
+     "ar": "وَالَّذِي نَفْسِي بِيَدِهِ، مَا لَقِيَكَ الشَّيْطَانُ قَطُّ سَالِكًا فَجًّا إِلَّا سَلَكَ فَجًّا غَيْرَ فَجِّكَ",
+     "en": "By the One in whose hand is my soul, Shaytan never meets you walking along a path without taking a different path from yours.",
+     "by": "The Prophet ﷺ, to Umar (Sahih al-Bukhari 3294)"
+    }
+   ],
+   "kid": "The Prophet ﷺ told his Companions about a dream: {q} They asked what it meant, and he said: knowledge. Umar was given lots of knowledge! He was so strong in his faith that the Prophet ﷺ once told him: {q}",
+   "adult": "The Prophet ﷺ said: {q} He was asked how he interpreted it, and said: knowledge. Several times the Qur'an came down agreeing with Umar's opinion. The Prophet ﷺ once said to him: {q}",
+   "word": [
+    "Ilm",
+    "Knowledge, especially of the religion."
+   ],
+   "pg": ""
+  },
+  {
+   "v": 13,
+   "when": "About 13 AH to 23 AH (his caliphate)",
+   "title": "A fair caliph",
+   "art": "ub_tents",
+   "quotes": [
+    {
+     "ar": "اللَّهُمَّ ارْزُقْنِي شَهَادَةً فِي سَبِيلِكَ، وَاجْعَلْ مَوْتِي فِي بَلَدِ رَسُولِكَ ﷺ",
+     "en": "O Allah, grant me martyrdom in Your way, and make my death in the city of Your Messenger ﷺ.",
+     "by": "Umar (Sahih al-Bukhari 1890)"
+    }
+   ],
+   "kid": "Before Abu Bakr passed away, he chose Umar to be the next leader. Umar was the first to be called Amir al-Mu'minin, the Commander of the Believers. In his time Islam spread to Iraq, Syria, Egypt and Jerusalem. Umar lived simply, worked hard to be fair to everyone, and was afraid of being unfair to anyone, even an animal. He often made this dua: {q}",
+   "adult": "Abu Bakr appointed Umar as his successor, and he was the first to be called Amir al-Mu'minin. During his ten years Iraq, Syria, Egypt and Jerusalem were opened, and he organised the state, set up the diwan of stipends and began the Islamic calendar from the Hijrah. Al-Suyuti gathers many reports of his simple life, his fear of Allah and his care for his people. He used to pray: {q}",
+   "word": [
+    "Adl",
+    "Justice: being fair to everyone."
+   ],
+   "pg": ""
+  },
+  {
+   "v": 23,
+   "when": "About 23 AH",
+   "title": "Beside his two companions",
+   "art": "ab_dusk",
+   "quotes": [
+    {
+     "ar": "كُنْتُ أُرِيدُهُ لِنَفْسِي، وَلَأُوثِرَنَّ بِهِ اليَوْمَ عَلَى نَفْسِي",
+     "en": "I wanted it for myself, but today I will give it to him rather than keep it for myself.",
+     "by": "Aishah (Sahih al-Bukhari 3700)"
+    }
+   ],
+   "kid": "Umar's dua was answered. While he was leading the Fajr prayer in Madinah, a man attacked him, and he was badly hurt. Before he passed away, he sent his son Abdullah to Aishah, to ask humbly if he could be buried beside the Prophet ﷺ and Abu Bakr, in her room. Aishah said: {q} So Umar was buried beside his two dear companions.",
+   "adult": "In 23 AH, as he led the dawn prayer, Umar was stabbed by Abu Lu'lu'ah, a slave of al-Mughirah. As he lay dying, he sent his son Abdullah to Aishah, telling him not to say 'the Commander of the Believers', and to ask leave for Umar ibn al-Khattab to be buried with his two companions. She was weeping, and said: {q} He named six men to choose the next caliph, and was buried beside the Prophet ﷺ and Abu Bakr.",
+   "word": [
+    "Shahid",
+    "A martyr."
+   ],
+   "pg": ""
+  }
+ ],
+ "lessons": [
+  {
+   "t": "Allah answers dua",
+   "d": "The Prophet's ﷺ dua for Umar was answered."
+  },
+  {
+   "t": "Seek knowledge",
+   "d": "Umar was given knowledge."
+  },
+  {
+   "t": "Be fair",
+   "d": "He was famous for his justice."
+  },
+  {
+   "t": "Be humble",
+   "d": "He asked Aishah, not as a ruler but as Umar."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What did the Prophet ﷺ make dua for?",
+   "o": [
+    "Rain",
+    "That Allah strengthen Islam with Umar or Abu Jahl",
+    "A big house",
+    "Gold"
+   ],
+   "a": 1,
+   "why": "Umar became Muslim."
+  },
+  {
+   "q": "What did the milk in the Prophet's ﷺ dream mean?",
+   "o": [
+    "Knowledge",
+    "Wealth",
+    "Food",
+    "Strength"
+   ],
+   "a": 0,
+   "why": "He gave what was left to Umar."
+  },
+  {
+   "q": "What title was Umar the first to have?",
+   "o": [
+    "Siddiq",
+    "Sayyid",
+    "Amir al-Mu'minin, Commander of the Believers",
+    "Abu Turab"
+   ],
+   "a": 2,
+   "why": "He was the second caliph."
+  },
+  {
+   "q": "Where was Umar buried?",
+   "o": [
+    "In Makkah",
+    "In Syria",
+    "In Jerusalem",
+    "Beside the Prophet ﷺ and Abu Bakr"
+   ],
+   "a": 3,
+   "why": "Aishah gave him the place."
+  }
+ ],
+ "order": [
+  {
+   "t": "An answer to a dua",
+   "y": "About 7 BH"
+  },
+  {
+   "t": "Knowledge and strength",
+   "y": "In Madinah"
+  },
+  {
+   "t": "A fair caliph",
+   "y": "From 13 AH"
+  },
+  {
+   "t": "Beside his two companions",
+   "y": "About 23 AH"
+  }
+ ],
+ "orderShow": [
+  2,
+  0,
+  3,
+  1
+ ],
+ "src": "Tarikh al-Khulafa",
+ "tnote": "Retold in simple words from Jalal al-Din al-Suyuti's book تاريخ الخلفاء (Tarikh al-Khulafa, The History of the Caliphs). The Arabic quotations are checked against the books of hadith; reports from the history books are marked. All dates are approximate."
+}

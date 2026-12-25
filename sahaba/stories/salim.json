@@ -1,0 +1,196 @@
+{
+ "short": "Salim",
+ "name": "Salim, mawla of Abu Hudhayfah",
+ "ar": "سالم مولى أبي حذيفة",
+ "born": -25,
+ "died": 12,
+ "noAge": true,
+ "rad": "رضي الله عنه",
+ "cover": {
+  "art": "sm_cover",
+  "kid": "Meet Salim! He had been a slave, and nobody even knew who his father was. But Islam raised him up: he knew the Qur'an so well that he led the first Muslims in prayer, and the Prophet ﷺ told people to learn the Qur'an from him. He and his friend Abu Hudhayfah, a nobleman of Quraysh, were like brothers all their lives. The Prophet ﷺ said: {q} Come and follow his story, one scene at a time.",
+  "adult": "Salim had been a slave, and did not know who his father was. When he accepted Islam he was taken as a son by Abu Hudhayfah ibn Utbah, formerly a nobleman of Quraysh; when adoption was abolished he became his mawla, brother and companion. Through Islam he rose to high esteem by his conduct and piety, and the Prophet ﷺ named him among the four from whom the Qur'an should be learnt: {q} His dates are not known, so this story does not show his age.",
+  "facts": [
+   "A freed slave who became a leader",
+   "Mawla and brother of Abu Hudhayfah",
+   "A master of the Qur'an",
+   "Martyred at al-Yamamah"
+  ],
+  "quotes": [
+   {
+    "ar": "اسْتَقْرِئُوا الْقُرْآنَ مِنْ أَرْبَعَةٍ: مِنْ عَبْدِ اللَّهِ بْنِ مَسْعُودٍ، وَسَالِمٍ مَوْلَى أَبِي حُذَيْفَةَ، وَأُبَيِّ بْنِ كَعْبٍ، وَمُعَاذِ بْنِ جَبَلٍ",
+    "en": "Learn the Qur'an from four: Abdullah ibn Mas'ud, Salim the mawla of Abu Hudhayfah, Ubayy ibn Ka'b and Mu'adh ibn Jabal.",
+    "by": "The Prophet ﷺ (Sahih al-Bukhari 3758, Sahih Muslim 2464)"
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "v": -10,
+   "when": "About 13 BH to 5 BH (worked out: the early years in Makkah; the book gives no year)",
+   "title": "Two brothers in Islam",
+   "art": "pr_cover",
+   "kid": "Salim and Abu Hudhayfah became Muslim early. Abu Hudhayfah did it even though his father, Utbah ibn Rabi'ah, was a fierce enemy of the Prophet ﷺ. Abu Hudhayfah took Salim as his son. Later, Allah revealed that adopted children should be called by their real father's name. Zayd ibn Muhammad became Zayd ibn Harithah again. But Salim did not know who his father was! So he was called Salim, mawla of Abu Hudhayfah, meaning the man under his care. They stayed closer than brothers all their lives. In Islam, a former slave and a nobleman were equals.",
+   "adult": "Both Salim and Abu Hudhayfah accepted Islam early, Abu Hudhayfah in the face of bitter opposition from his father Utbah ibn Rabi'ah. When the verse abolishing adoption was revealed, adopted sons had to be called after their natural fathers: Zayd ibn Muhammad became Zayd ibn Harithah again. Salim did not know his father, but he remained under Abu Hudhayfah's protection and so became known as Salim, mawla of Abu Hudhayfah. (Scholars say he had first been freed by a woman of the Ansar, then joined Abu Hudhayfah.) The bond between the Qurayshi nobleman and the former slave shows that background and rank count for nothing with Allah, only faith and taqwa: the most honoured of you with Allah is the most God-fearing (Surat al-Hujurat 49:13).",
+   "word": [
+    "Mawla",
+    "Someone under another's care and protection, often a freed slave."
+   ],
+   "think": "In Islam, a former slave and a nobleman were brothers. Why does Islam say that taqwa matters more than family or money?",
+   "pg": ""
+  },
+  {
+   "v": -1,
+   "when": "About 1 BH (worked out: before the Prophet ﷺ reached Madinah)",
+   "title": "Imam of the first emigrants",
+   "art": "su_quba",
+   "quotes": [
+    {
+     "ar": "كَانَ يَؤُمُّهُمْ سَالِمٌ مَوْلَى أَبِي حُذَيْفَةَ، وَكَانَ أَكْثَرَهُمْ قُرْآنًا",
+     "en": "Salim, the mawla of Abu Hudhayfah, used to lead them in prayer, and he knew the most Qur'an of them all.",
+     "by": "Abdullah ibn Umar (Sahih al-Bukhari 692)"
+    }
+   ],
+   "kid": "When the first Muslims moved from Makkah to Madinah, they stopped at Quba, before the Prophet ﷺ arrived. Who led them in prayer? Not a rich leader, but Salim, the former slave! Abdullah ibn Umar said: {q} Great Companions like Abu Bakr and Umar prayed behind him.",
+   "adult": "When the first Muhajirun reached al-Usbah, a place at Quba, before the Prophet ﷺ arrived, Abdullah ibn Umar said: {q} In another narration (Sahih al-Bukhari 7175) he names among those he led Abu Bakr, Umar, Abu Salamah and Zayd. A former slave, through his knowledge of the Book of Allah, stood in front of the greatest men of Quraysh.",
+   "word": [
+    "Imam",
+    "The person who leads the prayer. The one who knows the most Qur'an leads."
+   ],
+   "think": "Salim led the prayer because he knew the most Qur'an, not because he was rich. How can learning the Qur'an raise you up?",
+   "pg": ""
+  },
+  {
+   "v": 8,
+   "when": "About 8 AH (worked out: after Makkah was opened)",
+   "title": "Speaking up for what is right",
+   "art": "tl_field",
+   "quotes": [
+    {
+     "ar": "اللَّهُمَّ إِنِّي أَبْرَأُ إِلَيْكَ مِمَّا صَنَعَ خَالِدٌ",
+     "en": "O Allah, I am free before You of what Khalid has done.",
+     "by": "The Prophet ﷺ, twice (Sahih al-Bukhari 4339)"
+    }
+   ],
+   "kid": "After Makkah was opened, the Prophet ﷺ sent Khalid ibn al-Walid to the tribe of Banu Jadhimah to invite them to Islam, not to fight. They tried to say they had become Muslim, but used the wrong words, and Khalid made a serious mistake and attacked them. Abdullah ibn Umar refused to follow that order, and, according to the books of seerah, Salim spoke up strongly and told Khalid he had done wrong. When the Prophet ﷺ heard, he raised his hands and said: {q} Salim did not stay quiet just because Khalid was a great leader. He spoke up for what was right, with sincere advice.",
+   "adult": "After the opening of Makkah, the Prophet ﷺ sent some Companions to the tribes around the city to invite them to Islam, not to fight. Khalid ibn al-Walid went to Banu Jadhimah; they wanted to say they had become Muslim but said saba'na (we have changed religion), and Khalid took them for enemies and killed some of them. Abdullah ibn Umar refused to kill his captive (Sahih al-Bukhari 4339), and the books of seerah say Salim, who was with them, reprimanded Khalid and stood his ground. When the Prophet ﷺ heard, he raised his hands and said: {q} He then paid compensation to the tribe. Salim did not look on Khalid as a slave looks on a nobleman, nor did he oppose him out of passion; he gave sincere advice, for the Prophet ﷺ said: religion is sincere advice (Sahih Muslim 55).",
+   "word": [
+    "Nasihah",
+    "Sincere advice: telling someone the truth because you want good for them."
+   ],
+   "think": "Salim told a great leader when he was wrong. How can we give advice kindly and honestly?",
+   "pg": ""
+  },
+  {
+   "v": 12,
+   "when": "About 11 AH to 12 AH (worked out: the Battle of al-Yamamah)",
+   "title": "Together at al-Yamamah",
+   "art": "bs_pass",
+   "quotes": [
+    {
+     "ar": "بئس حامل القرآن أنا إن أتيتم من قبلي",
+     "en": "What a terrible carrier of the Qur'an I would be, if the Muslims were attacked from my side!",
+     "by": "Salim, at al-Yamamah (a report in Ibn Sa'd, al-Tabaqat al-Kubra)"
+    }
+   ],
+   "kid": "After the Prophet ﷺ passed away, Musaylimah the Liar gathered a big army, and the Muslims went to fight him at al-Yamamah. Salim and Abu Hudhayfah went together, and promised each other to fight for Allah to the end. Abu Hudhayfah called out: People of the Qur'an, decorate the Qur'an with your actions! Salim called out: {q} When the banner-carrier fell, Salim picked up the banner and fought on until he was badly wounded. As he lay dying, he asked: What happened to Abu Hudhayfah? They said he had been martyred. Salim said: Then lay me down beside him. They told him Abu Hudhayfah was right there next to him. Salim smiled, and spoke no more. They became Muslim together, lived together and were martyred together. (A report in the books of history.)",
+   "adult": "When the Prophet ﷺ had passed away, Abu Bakr had to face the apostates, which led to the terrible battle of al-Yamamah, and Salim and his brother Abu Hudhayfah marched with the Muslim army. After early setbacks, Khalid ibn al-Walid regrouped the Muslims. Abu Hudhayfah and Salim embraced and vowed to seek martyrdom. Abu Hudhayfah called: people of the Qur'an, adorn the Qur'an with your deeds! And Salim called: {q} When Zayd ibn al-Khattab, standard-bearer of the Muhajirin, fell, Salim took up the standard and fought on (the English book says he recited Al Imran 3:146), until he was overwhelmed. After the battle they found him dying. He asked what had become of Abu Hudhayfah; told he was martyred, he said: lay me beside him. He is near you, they said; he was martyred in this same place. Salim smiled and spoke no more. Umar, as he lay dying years later, is reported to have said that if Salim were alive he would have appointed him. (Reports in the books of history.)",
+   "word": [
+    "Ahl al-Qur'an",
+    "The people of the Qur'an: those who learn it and live by it."
+   ],
+   "think": "Salim and Abu Hudhayfah stayed together until the very end. What makes a true friend?",
+   "pg": ""
+  }
+ ],
+ "lessons": [
+  {
+   "t": "Taqwa matters, not rank",
+   "d": "A former slave led the greatest Companions in prayer."
+  },
+  {
+   "t": "Learn the Qur'an",
+   "d": "The Prophet ﷺ told people to learn it from Salim."
+  },
+  {
+   "t": "Give sincere advice",
+   "d": "Salim spoke up when a leader made a mistake."
+  },
+  {
+   "t": "True brotherhood",
+   "d": "Salim and Abu Hudhayfah were together until the end."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Why was Salim called \"mawla of Abu Hudhayfah\"?",
+   "o": [
+    "He was his cousin",
+    "He did not know his father",
+    "He was a king",
+    "He was from Persia"
+   ],
+   "a": 1,
+   "why": "Adopted children had to be called by their real father's name."
+  },
+  {
+   "q": "Why did Salim lead the first emigrants in prayer?",
+   "o": [
+    "He was the oldest",
+    "He was rich",
+    "He knew the most Qur'an",
+    "He was the tallest"
+   ],
+   "a": 2,
+   "why": "Abu Bakr and Umar prayed behind him."
+  },
+  {
+   "q": "Who did the Prophet ﷺ say to learn the Qur'an from?",
+   "o": [
+    "Four, including Salim",
+    "Only Abu Bakr",
+    "Only Umar",
+    "No one"
+   ],
+   "a": 0,
+   "why": "Ibn Mas'ud, Salim, Ubayy and Mu'adh."
+  },
+  {
+   "q": "Where were Salim and Abu Hudhayfah martyred?",
+   "o": [
+    "Badr",
+    "Uhud",
+    "Mu'tah",
+    "Al-Yamamah"
+   ],
+   "a": 3,
+   "why": "They fought against Musaylimah the Liar."
+  }
+ ],
+ "order": [
+  {
+   "t": "Two brothers in Islam",
+   "y": "In Makkah"
+  },
+  {
+   "t": "Imam of the first emigrants",
+   "y": "About 1 BH"
+  },
+  {
+   "t": "Speaking up for what is right",
+   "y": "About 8 AH"
+  },
+  {
+   "t": "Together at al-Yamamah",
+   "y": "About 12 AH"
+  }
+ ],
+ "orderShow": [
+  2,
+  0,
+  3,
+  1
+ ],
+ "src": "Hamid's book",
+ "tnote": "Retold in simple words from Abdul Wahid Hamid's English book Companions of the Prophet. Where the Arabic words were found in the books of hadith and seerah, they are shown too."
+}

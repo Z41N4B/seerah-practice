@@ -1,0 +1,182 @@
+{
+ "short": "Al-Abbas",
+ "name": "Al-Abbas ibn Abd al-Muttalib",
+ "ar": "العباس بن عبد المطلب",
+ "born": -56,
+ "died": 32,
+ "noAge": true,
+ "rad": "رضي الله عنه",
+ "cover": {
+  "art": "ab2_cover",
+  "kid": "Meet al-Abbas, the Prophet's ﷺ uncle! He was only about two years older than the Prophet ﷺ, and he looked after him and his family. The Prophet ﷺ loved and honoured him, and said: {q} Come and follow his story, one scene at a time.",
+  "adult": "Al-Abbas ibn Abd al-Muttalib, the Prophet's ﷺ uncle and father of Abdullah ibn Abbas, was a respected man of Quraysh who stood by his nephew even before he declared his Islam. He was with the Prophet ﷺ at Hunayn, and the Muslims later prayed for rain through his dua. The Prophet ﷺ said: {q}",
+  "facts": [
+   "The Prophet's ﷺ uncle",
+   "Father of Abdullah ibn Abbas",
+   "Husband of Umm al-Fadl, Maymunah's sister",
+   "Lived until 32 AH"
+  ],
+  "quotes": [
+   {
+    "ar": "يَا عُمَرُ، أَمَا شَعَرْتَ أَنَّ عَمَّ الرَّجُلِ صِنْوُ أَبِيهِ؟",
+    "en": "Umar, do you not realise that a man's uncle is like his father?",
+    "by": "The Prophet ﷺ (Sahih Muslim 983)"
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "v": -1,
+   "when": "About 1 BH (worked out: the second pledge of al-Aqabah)",
+   "title": "At al-Aqabah",
+   "art": "aqaba",
+   "kid": "Before he openly became Muslim, al-Abbas still stood by his nephew. On the night of the second pledge of al-Aqabah, he came with the Prophet ﷺ to meet the Muslims of Madinah. He told them they must truly protect the Prophet ﷺ if they took him to their city, or else leave him with his family, who were protecting him in Makkah.",
+   "adult": "Though not yet openly Muslim, al-Abbas accompanied the Prophet ﷺ to the second pledge of al-Aqabah, and was the first to speak, telling the Ansar that Muhammad was protected by his clan, and that unless they were sure they would defend him, they should leave him now. (A report in Sirat Ibn Hisham.)",
+   "word": [
+    "Himayah",
+    "Protecting someone."
+   ],
+   "pg": ""
+  },
+  {
+   "v": 8,
+   "when": "About 8 AH (worked out: the opening of Makkah and Hunayn)",
+   "title": "A loud voice at Hunayn",
+   "art": "ar_tabuk",
+   "kid": "Al-Abbas made the hijrah just before Makkah was opened, and was with the Prophet ﷺ at the Battle of Hunayn. Al-Abbas held the reins of the Prophet's ﷺ white mule. When the Muslims were surprised and ran back, the Prophet ﷺ rode forward towards the enemy, and said to al-Abbas, who had a very loud voice: {q} The people of the Tree were the Companions who had made the promise under the tree at al-Hudaybiyyah. Al-Abbas called out as loudly as he could, and he said: {q} The Muslims won the battle.",
+   "adult": "Al-Abbas declared his Islam and made the hijrah shortly before the opening of Makkah (some say he was Muslim earlier and kept it hidden). At Hunayn he and Abu Sufyan ibn al-Harith stayed close to the Prophet ﷺ, al-Abbas holding back the bridle of his white mule as he urged it towards the enemy, and Abu Sufyan holding his stirrup. When the Muslims fell back, the Prophet ﷺ said: {q} that is, those who had pledged under the acacia tree at al-Hudaybiyyah. Al-Abbas, a man with a powerful voice, called at the top of his voice: where are the people of the Tree? He said: {q} The call went out to the Ansar, the fighting grew fierce, the Prophet ﷺ threw a handful of pebbles towards the enemy, and they were routed.",
+   "word": [
+    "Nida'",
+    "A call."
+   ],
+   "pg": "",
+   "quotes": [
+    {
+     "ar": "أَيْ عَبَّاسُ، نَادِ أَصْحَابَ السَّمُرَةِ",
+     "en": "Abbas, call out to the people of the Tree!",
+     "by": "The Prophet ﷺ, at Hunayn (Sahih Muslim 1775)"
+    },
+    {
+     "ar": "فَوَاللَّهِ لَكَأَنَّ عَطْفَتَهُمْ حِينَ سَمِعُوا صَوْتِي عَطْفَةُ البَقَرِ عَلَى أَوْلَادِهَا، فَقَالُوا: يَا لَبَّيْكَ، يَا لَبَّيْكَ",
+     "en": "By Allah, when they heard my voice they turned back to us like cows turning back to their calves, saying: Here we are! Here we are!",
+     "by": "Al-Abbas (Sahih Muslim 1775)"
+    }
+   ]
+  },
+  {
+   "v": 9,
+   "when": "About 9 AH (in the Prophet's ﷺ lifetime)",
+   "title": "Like a father",
+   "art": "ab_sacks",
+   "kid": "When Umar was collecting zakah, he said al-Abbas had not paid. The Prophet ﷺ said he would take care of al-Abbas's share himself, and explained: {q}",
+   "adult": "When Umar was sent to collect the zakah and reported that al-Abbas had not paid, the Prophet ﷺ said he would take responsibility for al-Abbas's share and as much again, and added: {q}",
+   "word": [
+    "Sinw",
+    "A twin branch from the same root: so close."
+   ],
+   "quotes": [
+    {
+     "ar": "يَا عُمَرُ، أَمَا شَعَرْتَ أَنَّ عَمَّ الرَّجُلِ صِنْوُ أَبِيهِ؟",
+     "en": "Umar, do you not realise that a man's uncle is like his father?",
+     "by": "The Prophet ﷺ (Sahih Muslim 983)"
+    }
+   ],
+   "pg": ""
+  },
+  {
+   "v": 18,
+   "when": "About 18 AH (worked out: the Year of Ramadah)",
+   "title": "Prayer for rain",
+   "art": "ar_dusk",
+   "kid": "In Umar's time there was a terrible drought. Umar went out with the people to pray for rain, and asked al-Abbas, the Prophet's ﷺ uncle, to make dua. Umar said: {q} And Allah sent the rain. Al-Abbas passed away in 32 AH, in the time of Uthman.",
+   "adult": "In the drought of the Year of Ramadah, Umar would go out to pray for rain and ask al-Abbas to make dua, saying: {q} And they were given rain. Al-Abbas died in Madinah in 32 AH, in Uthman's caliphate. (Sahih al-Bukhari 1010.)",
+   "word": [
+    "Istisqa'",
+    "Praying for rain."
+   ],
+   "quotes": [
+    {
+     "ar": "اللَّهُمَّ إِنَّا كُنَّا نَتَوَسَّلُ إِلَيْكَ بِنَبِيِّنَا فَتَسْقِينَا، وَإِنَّا نَتَوَسَّلُ إِلَيْكَ بِعَمِّ نَبِيِّنَا فَاسْقِنَا",
+     "en": "O Allah, we used to ask You through our Prophet's dua, and You gave us rain. Now we ask You through the dua of our Prophet's uncle, so give us rain.",
+     "by": "Umar ibn al-Khattab (Sahih al-Bukhari 1010)"
+    }
+   ],
+   "pg": ""
+  }
+ ],
+ "lessons": [
+  {
+   "t": "Stand by your family",
+   "d": "Al-Abbas protected his nephew."
+  },
+  {
+   "t": "Honour your elders",
+   "d": "An uncle is like a father."
+  },
+  {
+   "t": "Ask good people to make dua",
+   "d": "Umar asked al-Abbas."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "How was al-Abbas related to the Prophet ﷺ?",
+   "o": [
+    "His cousin",
+    "His uncle",
+    "His brother",
+    "His grandfather"
+   ],
+   "a": 1,
+   "why": "Abd al-Muttalib was father to both al-Abbas and the Prophet's ﷺ father."
+  },
+  {
+   "q": "What did the Prophet ﷺ say an uncle is like?",
+   "o": [
+    "Like a father",
+    "Like a friend",
+    "Like a king",
+    "Like a guest"
+   ],
+   "a": 0,
+   "why": "Sinw: from the same root."
+  },
+  {
+   "q": "Why did Umar ask al-Abbas to make dua?",
+   "o": [
+    "For a horse",
+    "For gold",
+    "For rain in a drought",
+    "For a house"
+   ],
+   "a": 2,
+   "why": "Allah sent the rain."
+  }
+ ],
+ "order": [
+  {
+   "t": "At al-Aqabah",
+   "y": "About 1 BH"
+  },
+  {
+   "t": "A loud voice at Hunayn",
+   "y": "About 8 AH"
+  },
+  {
+   "t": "Like a father",
+   "y": "About 9 AH"
+  },
+  {
+   "t": "Prayer for rain",
+   "y": "About 18 AH"
+  }
+ ],
+ "orderShow": [
+  3,
+  2,
+  1,
+  0
+ ],
+ "src": "Fada'il al-Sahabah",
+ "tnote": "Retold in simple words from Imam Ahmad ibn Hanbal's book فضائل الصحابة (Fada'il al-Sahabah, The Virtues of the Companions). The quotations used are ones that are also in Sahih al-Bukhari, Sahih Muslim or Musnad Ahmad; reports from the history books are marked. All dates are approximate."
+}

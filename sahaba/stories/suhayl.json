@@ -1,0 +1,197 @@
+{
+ "short": "Suhayl",
+ "name": "Suhayl ibn Amr",
+ "ar": "سهيل بن عمرو",
+ "born": -50,
+ "died": 18,
+ "noAge": true,
+ "rad": "رضي الله عنه",
+ "cover": {
+  "art": "sh_cover",
+  "kid": "Meet Suhayl ibn Amr! He was the great speaker of Quraysh, and for years he was an enemy of Islam. He was the man Quraysh sent to make the Treaty of Hudaybiyyah with the Prophet ﷺ. But when Makkah was opened and the Prophet ﷺ forgave his old enemies, Suhayl's heart changed. He became Muslim, and used his powerful words to keep the Muslims of Makkah strong. Come and follow his story, one scene at a time.",
+  "adult": "Suhayl ibn Amr was a prominent man of Quraysh, clever and articulate, whose opinion carried weight among his people; he was known as their khatib, their spokesman and orator. He negotiated the Treaty of Hudaybiyyah for Quraysh, became Muslim when Makkah was opened, and spent the rest of his life in worship and striving, dying in Syria in the plague of Amwas. The book gives no year for his birth, so this story does not show his age.",
+  "facts": [
+   "The orator of Quraysh",
+   "Made the Treaty of Hudaybiyyah for Quraysh",
+   "Became Muslim when Makkah was opened",
+   "Died in the plague of Amwas, 18 AH"
+  ],
+  "quotes": []
+ },
+ "scenes": [
+  {
+   "v": 6,
+   "when": "About 6 AH (the book says: the end of the sixth year)",
+   "title": "Coming in peace",
+   "art": "sh_cover",
+   "kid": "In the sixth year after the Hijrah, the Prophet ﷺ and about fifteen hundred Companions set out from Madinah to Makkah to do umrah. To show they came in peace, they carried only travellers' swords, and they brought animals to sacrifice. But Quraysh swore they would never let them into Makkah. They sent men to find out why the Muslims had come. One of them, Urwah ibn Mas'ud, went back amazed at how much the Companions loved and respected the Prophet ﷺ. He told Quraysh: I have seen Kisra and Caesar in their kingdoms, but I have never seen a king among his people like Muhammad among his companions.",
+   "adult": "Towards the end of the sixth year, the Prophet ﷺ and about fifteen hundred Companions left Madinah for Makkah to perform umrah. To show they came in peace they carried only travellers' swords, and they drove sacrificial animals with them. Quraysh vowed never to let them enter Makkah and sent Khalid ibn al-Walid with cavalry to cut them off, but a guide took the Muslims by another route, and the Prophet ﷺ camped at al-Hudaybiyah. Quraysh sent envoys: Budayl ibn Warqa', then al-Hulays, chief of the Ahabish, who seeing the sacrificial animals said these people must not be kept from the House, and then Urwah ibn Mas'ud of Ta'if. Urwah saw how the Companions hurried to obey the Prophet ﷺ, lowered their voices before him and would not look him in the eye out of respect, and he told Quraysh: I have been to Kisra and to Caesar, but I have never seen a king among his people like Muhammad among his companions (Sahih al-Bukhari 2731–2732).",
+   "word": [
+    "Umrah",
+    "The lesser pilgrimage to Makkah."
+   ],
+   "think": "Urwah was amazed at how the Companions loved the Prophet ﷺ. How can we show our love for him today?",
+   "pg": ""
+  },
+  {
+   "v": 6,
+   "when": "About 6 AH",
+   "title": "The Treaty of Hudaybiyyah",
+   "art": "th_letter",
+   "quotes": [
+    {
+     "ar": "والله إني لرسول الله، وإن كذبتموني، اكتب محمد بن عبد الله",
+     "en": "By Allah, I am the Messenger of Allah even if you deny me. Write: Muhammad son of Abdullah.",
+     "by": "The Prophet ﷺ (Sahih al-Bukhari 2731)"
+    }
+   ],
+   "kid": "Then Quraysh sent Suhayl ibn Amr to make peace. When the Prophet ﷺ saw him coming, he knew Quraysh wanted an agreement. They talked for a long time and agreed: no fighting for ten years, and the Muslims would go home this year and come back for umrah the next year. Then Ali began to write. The Prophet ﷺ said: Write, Bismillah ir-Rahman ir-Rahim. Suhayl said: We don't know ar-Rahman. Write, Bismika Allahumma (In Your name, O Allah). The Prophet ﷺ agreed. Then he said: Write, this is what Muhammad, the Messenger of Allah, has agreed. Suhayl said: If we believed you were the Messenger of Allah, we would not have stopped you! Write your name and your father's name. The Prophet ﷺ said: {q} Some Companions, like Umar, were upset by the terms, but the Prophet ﷺ was patient, and later the treaty turned out to be a great opening for Islam.",
+   "adult": "Quraysh then sent Suhayl ibn Amr to negotiate, chosen for his persuasiveness, toughness and alertness. Seeing him approach, the Prophet ﷺ understood that Quraysh now wanted a settlement. After long talks they agreed in principle: war would be suspended for ten years; the Muslims would return this year and come for umrah the next; anyone of Quraysh who came to Muhammad without his guardian's permission would be sent back, but anyone who went from Muhammad to Quraysh would not be returned. Umar and others were deeply upset, seeing the terms as harmful; the Prophet ﷺ assured them he would not go against Allah's command. When Ali began to write Bismillah ir-Rahman ir-Rahim, Suhayl objected that he did not know ar-Rahman, and asked for Bismika Allahumma; the Prophet ﷺ agreed. When he dictated, this is what Muhammad the Messenger of Allah has agreed, Suhayl said that if they believed he was the Messenger of Allah they would not have barred him from the House, and asked for his name and his father's name. The Prophet ﷺ said: {q} Even Suhayl's own son, Abu Jandal, who had become Muslim, came to the camp in chains that day, and under the treaty had to be sent back (Sahih al-Bukhari 2731). Suhayl had won what he could for Quraysh, helped by the Prophet's ﷺ generous patience.",
+   "word": [
+    "Sulh",
+    "A peace treaty."
+   ],
+   "think": "The Prophet ﷺ let some words be changed to make peace. Why can giving way on small things lead to something better?",
+   "pg": ""
+  },
+  {
+   "v": 8,
+   "when": "About 8 AH (worked out: the opening of Makkah)",
+   "title": "\"Go, you are free\"",
+   "art": "um_kaaba",
+   "quotes": [
+    {
+     "ar": "اذهبوا فأنتم الطلقاء",
+     "en": "Go, for you are free.",
+     "by": "The Prophet ﷺ, to Quraysh (a report in Sirat Ibn Hisham)"
+    }
+   ],
+   "kid": "Two years later, Quraysh broke the treaty by helping an attack on the Prophet's ﷺ allies. So the Prophet ﷺ marched on Makkah with ten thousand Muslims, and the city gave in without a battle. The leaders of Quraysh, who had hurt and fought the Muslims for years, waited to hear what would happen to them. The Prophet ﷺ asked: People of Quraysh, what do you think I will do with you? Suhayl said: Good! You are a noble brother, and the son of a noble brother. The Prophet ﷺ smiled and said: {q} Suhayl was so moved by this forgiveness that he became Muslim.",
+   "adult": "Two years into the treaty, in 8 AH, Quraysh broke its terms by backing Banu Bakr in an attack on Khuza'ah, the Prophet's ﷺ allies. The Prophet ﷺ marched on Makkah with ten thousand Muslims in Ramadan, and the city surrendered. Those who had persecuted the Muslims, driven them from their homes and made war on them were at his mercy. He asked: people of Quraysh, what do you think I will do with you? The English book says it was Suhayl who answered: good; a noble brother, son of a noble brother. The Prophet ﷺ said: {q} At this moment of forgiveness Suhayl announced his Islam; not, as his later life showed, the Islam of a defeated man, but of a man won over by the greatness of the Prophet ﷺ and his religion. Those who became Muslim that day were called at-tulaqa', the freed ones.",
+   "word": [
+    "Afw",
+    "Forgiveness, even when you could punish."
+   ],
+   "think": "The Prophet ﷺ forgave the people who had hurt him for years. How can forgiving someone change their heart?",
+   "pg": ""
+  },
+  {
+   "v": 11,
+   "when": "About 11 AH (worked out: when the Prophet ﷺ passed away)",
+   "title": "Keeping Makkah steady",
+   "art": "ad_mosque",
+   "kid": "After Suhayl became Muslim, he changed completely. He became known for kindness, generosity, praying a lot, fasting, reading the Qur'an, and crying out of love and fear of Allah. When the Prophet ﷺ passed away, the Muslims in Makkah were shocked and confused. In Madinah, Abu Bakr calmed the people. In Makkah, it was Suhayl who gathered the Muslims and reminded them with his powerful words that Muhammad ﷺ truly was the Messenger of Allah, that he had delivered the message completely, and that now they must follow his way. The great speaker of Quraysh now spoke for Islam! (A report in the books of history.)",
+   "adult": "Islam moulded Suhayl anew. He became known for kindness, generosity, frequent prayer, fasting, reciting the Qur'an and weeping for fear of Allah. When the Prophet ﷺ died and the news reached Makkah, the Muslims there were plunged into confusion, as in Madinah, where Abu Bakr calmed them with his words. In Makkah, Suhayl played the same role: he called the Muslims together and affirmed to them that Muhammad was indeed the Messenger of Allah, that he had not died until he had fulfilled his trust and conveyed the message, and that it was their duty to follow his way. (A report in the books of history.)",
+   "word": [
+    "Thabat",
+    "Standing firm in faith when things are hard."
+   ],
+   "think": "Suhayl once spoke against Islam, but later used his words to keep Muslims strong. How can you use your talents for good?",
+   "pg": ""
+  },
+  {
+   "v": 15,
+   "when": "About 13 AH to 18 AH (worked out: the wars in Sham)",
+   "title": "A murabit in Sham",
+   "art": "sz_yarmuk",
+   "kid": "Suhayl promised himself to give as much for Islam as he had once given against it. Before, he spent long hours in front of idols; now he stood long in prayer before Allah. Before, he fought against the Muslims; now he went with the Muslim armies to Sham, and fought at the great Battle of Yarmuk. He loved Makkah, his home, very much, but he decided to stay guarding the lands of the Muslims for the rest of his life. He passed away in Sham, in the plague of Amwas, in about 18 AH.",
+   "adult": "When Suhayl became a Muslim he vowed to strive and spend for Islam at least as much as he had for the idolaters. Where he had stood long before idols, he now stood long in prayer and fasting before Allah; where he had fought against Islam, he now fought in the Muslim ranks. He went to Syria with the Muslim armies and took part in the ferocious Battle of Yarmuk. Though he loved Makkah dearly, he would not return to it after the victories in Syria, vowing to remain a murabit, guarding the frontier in the way of Allah, until he died. He died in the plague of Amwas, near Jerusalem, in about 18 AH.",
+   "word": [
+    "Ribat",
+    "Guarding the borders of the Muslims for the sake of Allah."
+   ],
+   "think": "Suhayl gave Islam as much as he once gave against it. What good things can you do to make up for mistakes?",
+   "pg": ""
+  }
+ ],
+ "lessons": [
+  {
+   "t": "Peace can be a victory",
+   "d": "The Treaty of Hudaybiyyah opened the way for Islam."
+  },
+  {
+   "t": "Forgiveness changes hearts",
+   "d": "Suhayl became Muslim when the Prophet ﷺ forgave Quraysh."
+  },
+  {
+   "t": "Use your gifts for good",
+   "d": "Suhayl used his speaking to keep Muslims strong."
+  },
+  {
+   "t": "Make up for the past",
+   "d": "He gave Islam as much as he once gave against it."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What was Suhayl famous for?",
+   "o": [
+    "Archery",
+    "Speaking for Quraysh",
+    "Trading",
+    "Farming"
+   ],
+   "a": 1,
+   "why": "He was the orator of Quraysh."
+  },
+  {
+   "q": "Which treaty did Suhayl make with the Prophet ﷺ?",
+   "o": [
+    "Aqabah",
+    "Badr",
+    "Hudaybiyyah",
+    "Khaybar"
+   ],
+   "a": 2,
+   "why": "It stopped the fighting for a time."
+  },
+  {
+   "q": "What did the Prophet ﷺ say to Quraysh when Makkah was opened?",
+   "o": [
+    "Go, for you are free",
+    "Leave Makkah",
+    "Pay a fine",
+    "Stay in prison"
+   ],
+   "a": 0,
+   "why": "Suhayl became Muslim after this forgiveness."
+  },
+  {
+   "q": "What did Suhayl do when the Prophet ﷺ passed away?",
+   "o": [
+    "He left Islam",
+    "He ran away",
+    "He stayed silent",
+    "He calmed the Muslims of Makkah"
+   ],
+   "a": 3,
+   "why": "He reminded them to follow the Prophet's ﷺ way."
+  }
+ ],
+ "order": [
+  {
+   "t": "The Treaty of Hudaybiyyah",
+   "y": "6 AH"
+  },
+  {
+   "t": "\"Go, you are free\"",
+   "y": "8 AH"
+  },
+  {
+   "t": "Keeping Makkah steady",
+   "y": "11 AH"
+  },
+  {
+   "t": "A murabit in Sham",
+   "y": "Later"
+  }
+ ],
+ "orderShow": [
+  2,
+  0,
+  3,
+  1
+ ],
+ "src": "Hamid's book",
+ "tnote": "Retold in simple words from Abdul Wahid Hamid's English book Companions of the Prophet. Where the Arabic words were found in the books of hadith and seerah, they are shown too."
+}

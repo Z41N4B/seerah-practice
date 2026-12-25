@@ -1,0 +1,177 @@
+{
+ "short": "Bilal",
+ "cover": {
+  "art": "bl_cover",
+  "quotes": [
+   {
+    "ar": "أَبُو بَكْرٍ سَيِّدُنَا، وَأَعْتَقَ سَيِّدَنَا",
+    "en": "Abu Bakr is our master, and he freed our master.",
+    "by": "Umar, about Bilal (Sahih al-Bukhari 3754)"
+   }
+  ],
+  "kid": "Meet Bilal, the one who called the adhan for the Prophet ﷺ! He was a slave in Makkah, and was hurt terribly for believing in Allah, but he never gave up. Abu Bakr set him free. Umar said: {q} Come and follow his story, one scene at a time.",
+  "adult": "Bilal ibn Rabah, the freed slave of Abu Bakr, was the muezzin of the Messenger of Allah ﷺ, one of the first forerunners who were tortured for Allah. He was at Badr, and the Prophet ﷺ named him as one of the people of Paradise. His mother was Hamamah; it is said he was Abyssinian, or born in the Hijaz. Ibn Umar, Abu Uthman al-Nahdi and others narrated from him. Umar used to say: {q} He lived some sixty years and died in Syria.",
+  "facts": [
+   "The Prophet's ﷺ muezzin",
+   "Tortured in Makkah, freed by Abu Bakr",
+   "His footsteps were heard in Paradise",
+   "Died in Syria about 20 AH"
+  ]
+ },
+ "scenes": [
+  {
+   "v": -11,
+   "when": "About 12 BH to 10 BH (worked out: the first years of Islam)",
+   "title": "Ahad, Ahad",
+   "art": "ar_dusk",
+   "quotes": [
+    {
+     "ar": "أَحَدٌ أَحَدٌ",
+     "en": "One! One! (Allah is One!)",
+     "by": "Bilal, while he was being hurt (a report in al-Dhahabi's Siyar A'lam al-Nubala)"
+    }
+   ],
+   "kid": "Bilal was one of the first seven people in Makkah to show they were Muslim. His cruel masters laid him in the burning sun and put heavy stones on him, and told him to worship their idols. But Bilal only said: {q} Abu Bakr came and bought him and set him free. The masters said: We would have sold him for much less! Abu Bakr said: I would have paid even a hundred times more!",
+   "adult": "Ibn Mas'ud said the first to show their Islam were seven: the Messenger of Allah ﷺ, Abu Bakr, Ammar, his mother Sumayyah, Bilal, Suhayb and al-Miqdad; Allah protected the first two through their people, and the rest the idolaters took and tortured. Ibn Sirin said Bilal's masters stretched him out in the sun saying: your god is al-Lat and al-Uzza, and he said: {q} Qays said: Abu Bakr bought Bilal while he was buried under stones, for five uqiyahs of gold. They said: had you refused to pay more than one, we would have sold him. He said: had you refused less than a hundred, I would have taken him. Al-Dhahabi says its chain is strong.",
+   "word": [
+    "Tawhid",
+    "Believing that Allah is One."
+   ],
+   "pg": ""
+  },
+  {
+   "v": 1,
+   "when": "About 1 AH (worked out: just after the Hijrah)",
+   "title": "Missing Makkah",
+   "art": "sl_palms",
+   "kid": "When the Muslims first came to Madinah, Bilal fell ill with a fever. Whenever the fever left him, he sang out sadly, missing the valleys of Makkah, with their sweet grasses and springs. He loved his home, even though he had suffered there.",
+   "adult": "Aishah said: when the Messenger of Allah ﷺ came to Madinah, Abu Bakr and Bilal fell ill with fever. When the fever left Bilal, he would raise his voice and say: Would that I knew whether I will spend a night in a valley with idhkhir and jalil grass around me, and whether one day I will come to the waters of Majannah, and whether Shamah and Tafil will appear to me (Sahih al-Bukhari 1889). It is reported that he was the first to give the adhan.",
+   "word": [
+    "Adhan",
+    "The call to prayer."
+   ],
+   "pg": ""
+  },
+  {
+   "v": 9,
+   "when": "About 8 AH to 10 AH (the book gives no year)",
+   "title": "Footsteps in Paradise",
+   "art": "ab_mosque",
+   "quotes": [
+    {
+     "ar": "حَدِّثْنِي بِأَرْجَى عَمَلٍ عَمِلْتَهُ فِي الإِسْلَامِ، فَإِنِّي سَمِعْتُ دَفَّ نَعْلَيْكَ بَيْنَ يَدَيَّ فِي الجَنَّةِ",
+     "en": "Tell me about the deed you have done in Islam that you have most hope in, for I heard the sound of your sandals ahead of me in Paradise.",
+     "by": "The Prophet ﷺ, to Bilal (Sahih al-Bukhari 1149)"
+    }
+   ],
+   "kid": "One morning at Fajr, the Prophet ﷺ said to Bilal: {q} What had Bilal done? He said: Whenever I make wudu, day or night, I pray as much as Allah wills for me with it. Such a small, steady habit, and it took him to Paradise! On the day Makkah was opened, it is reported that Bilal climbed onto the Ka'bah and called the adhan.",
+   "adult": "Abu Hurayrah reported that the Prophet ﷺ said to Bilal at the Fajr prayer: {q} He said: I have done no deed I hope more from than this: I have not purified myself at any hour of night or day without praying with that purification whatever was written for me to pray (Sahih al-Bukhari 1149). Urwah reported that the Messenger of Allah ﷺ told Bilal at the Opening of Makkah to call the adhan on top of the Ka'bah (a report in the books of history).",
+   "word": [
+    "Wudu",
+    "Washing for the prayer."
+   ],
+   "pg": ""
+  },
+  {
+   "v": 17,
+   "when": "About 11 AH to 20 AH (worked out: after the Prophet ﷺ died)",
+   "title": "Let me go for Allah",
+   "art": "zt_jabiya",
+   "quotes": [
+    {
+     "ar": "إِنْ كُنْتَ إِنَّمَا اشْتَرَيْتَنِي لِنَفْسِكَ فَأَمْسِكْنِي، وَإِنْ كُنْتَ إِنَّمَا اشْتَرَيْتَنِي لِلَّهِ فَدَعْنِي وَعَمَلَ اللَّهِ",
+     "en": "If you bought me for yourself, then keep me; but if you bought me for Allah, then leave me to the work of Allah.",
+     "by": "Bilal, to Abu Bakr (Sahih al-Bukhari 3755)"
+    }
+   ],
+   "kid": "After the Prophet ﷺ passed away, Bilal could not bear to give the adhan any more. He wanted to go and strive for Allah in Syria. He said to Abu Bakr: {q} So he went. Years later, when Umar visited Syria, the people begged Bilal to give the adhan just once more. When they heard his voice, they remembered the Prophet ﷺ, and everyone cried. Bilal passed away in Syria in about 20 AH.",
+   "adult": "Qays reported that Bilal said to Abu Bakr: {q} (Sahih al-Bukhari 3755). Reports say he would not give the adhan for anyone after the Messenger of Allah ﷺ, and went to Syria; when Umar came to al-Jabiyah, the Muslims asked Umar to ask Bilal to give the adhan for them, and he did one day, and no day was seen with more weeping, as they remembered the Prophet ﷺ. Aslam said the same. Of the reports on his death, one is that he died at Darayya near Damascus in 20 AH.",
+   "word": [
+    "Shawq",
+    "Longing, like the longing for the Prophet ﷺ."
+   ],
+   "pg": ""
+  }
+ ],
+ "lessons": [
+  {
+   "t": "Stand firm for the truth",
+   "d": "Bilal said Ahad, Ahad."
+  },
+  {
+   "t": "Keep small good habits",
+   "d": "Two rak'ahs after every wudu."
+  },
+  {
+   "t": "Free people for Allah",
+   "d": "Abu Bakr spent his wealth to free Bilal."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What did Bilal say while he was being hurt?",
+   "o": [
+    "Ahad, Ahad",
+    "I give up",
+    "Help me",
+    "Nothing"
+   ],
+   "a": 0,
+   "why": "Allah is One."
+  },
+  {
+   "q": "Who set Bilal free?",
+   "o": [
+    "Umar",
+    "Abu Bakr",
+    "Uthman",
+    "Ali"
+   ],
+   "a": 1,
+   "why": "He paid for him with gold."
+  },
+  {
+   "q": "What did Bilal do after every wudu?",
+   "o": [
+    "Slept",
+    "Ate",
+    "Prayed",
+    "Ran"
+   ],
+   "a": 2,
+   "why": "And his footsteps were heard in Paradise!"
+  }
+ ],
+ "order": [
+  {
+   "t": "Ahad, Ahad",
+   "y": "In Makkah"
+  },
+  {
+   "t": "Missing Makkah",
+   "y": "1 AH"
+  },
+  {
+   "t": "Footsteps in Paradise",
+   "y": "Later"
+  },
+  {
+   "t": "Let me go for Allah",
+   "y": "After 11 AH"
+  }
+ ],
+ "orderShow": [
+  3,
+  1,
+  0,
+  2
+ ],
+ "src": "Siyar A'lam al-Nubala",
+ "tnote": "Retold in simple words from Imam al-Dhahabi's سير أعلام النبلاء (Siyar A'lam al-Nubala). The words of the Prophet ﷺ and the Companions are checked against Sahih al-Bukhari and Sahih Muslim, and given with their numbers. Reports from the books of history are marked. All dates are approximate.",
+ "born": -43,
+ "died": 20,
+ "noAge": true,
+ "rad": "رضي الله عنه",
+ "name": "Bilal ibn Rabah",
+ "ar": "بلال بن رباح"
+}

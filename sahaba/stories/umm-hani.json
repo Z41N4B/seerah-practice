@@ -1,0 +1,145 @@
+{
+ "short": "Umm Hani",
+ "cover": {
+  "art": "uh3_cover",
+  "quotes": [
+   {
+    "ar": "قَدْ أَجَرْنَا مَنْ أَجَرْتِ يَا أُمَّ هَانِئٍ",
+    "en": "We give protection to whoever you have given protection to, Umm Hani.",
+    "by": "The Prophet ﷺ (Sahih al-Bukhari 357)"
+   }
+  ],
+  "kid": "Meet Umm Hani, the cousin of the Prophet ﷺ and the sister of Ali and Ja'far! On the day Makkah was opened, she promised to keep a man safe, and the Prophet ﷺ said: {q} Come and follow her story, one scene at a time.",
+  "adult": "Umm Hani bint Abi Talib al-Hashimiyyah of Makkah, named Fakhitah, or Hind, was the daughter of the Prophet's ﷺ uncle Abu Talib and the sister of Ali and Ja'far. She was married to Hubayrah ibn Amr al-Makhzumi, and became Muslim on the day of the Opening of Makkah. She narrated hadith, and Kurayb, Mujahid, Ata and Urwah narrated from her. The Prophet ﷺ said to her: {q}",
+  "facts": [
+   "Cousin of the Prophet ﷺ",
+   "Sister of Ali and Ja'far",
+   "The Prophet ﷺ prayed Duha in her house",
+   "Lived until after 50 AH"
+  ]
+ },
+ "scenes": [
+  {
+   "v": 8,
+   "when": "About 8 AH (worked out: the Opening of Makkah)",
+   "title": "Welcome, Umm Hani",
+   "art": "um_kaaba",
+   "quotes": [
+    {
+     "ar": "مَرْحَبًا بِأُمِّ هَانِئٍ",
+     "en": "Welcome, Umm Hani!",
+     "by": "The Prophet ﷺ (Sahih al-Bukhari 357)"
+    }
+   ],
+   "kid": "On the day the Muslims came back into Makkah, Umm Hani went to see the Prophet ﷺ. Fatimah was holding up a cloth to give him privacy while he washed. Umm Hani said salam. He asked: Who is this? She said: I am Umm Hani, the daughter of Abu Talib. He said: {q} Then he prayed eight rak'ahs in the morning. It was the Duha prayer.",
+   "adult": "Umm Hani said: I went to the Messenger of Allah ﷺ in the year of the Opening and found him bathing, with Fatimah his daughter screening him with a garment. I gave the salam and he said: who is this? I said: Umm Hani bint Abi Talib. He said: {q} When he had finished bathing he stood and prayed eight rak'ahs, wrapped in a single garment (Sahih al-Bukhari 357). Al-Dhahabi says he came into her house on the day of the Opening and prayed eight rak'ahs of Duha there.",
+   "word": [
+    "Duha",
+    "The prayer in the morning, after sunrise."
+   ],
+   "pg": ""
+  },
+  {
+   "v": 8,
+   "when": "About 8 AH (worked out: the Opening of Makkah)",
+   "title": "A promise of safety",
+   "art": "ah_door",
+   "kid": "Umm Hani had given her word to keep a man from her husband's family safe. But her brother Ali said he would still fight him! So Umm Hani told the Prophet ﷺ. He did not let her promise be broken. He said: We give protection to whoever you have given protection to, Umm Hani. A woman's promise of safety counted, just like a man's!",
+   "adult": "When he had finished praying, she said: Messenger of Allah, the son of my mother, meaning Ali, claims that he will kill a man to whom I have given protection, so-and-so the son of Hubayrah. The Messenger of Allah ﷺ said: we give protection to whoever you have given protection to, Umm Hani. She said: and that was at Duha (Sahih al-Bukhari 357).",
+   "word": [
+    "Aman",
+    "A promise of safety."
+   ],
+   "pg": ""
+  },
+  {
+   "v": 9,
+   "when": "About 8 AH to 10 AH (the book gives no year)",
+   "title": "Her children came first",
+   "art": "aj_house",
+   "kid": "Umm Hani's husband ran away from Makkah, and he never became Muslim. It is said that the Prophet ﷺ then asked to marry her. But she had young children to look after, and she said so. The Prophet ﷺ understood, and said no more about it. She lived a long life, until after 50 AH.",
+   "adult": "Her husband Hubayrah fled on the day of the Opening to Najran, and al-Dhahabi says no one reports that he became Muslim. It is said that when Islam separated her from Hubayrah, the Messenger of Allah ﷺ proposed to her, and she said: I am a woman with young children; and he said no more. Her son Ja'dah was made governor of Khurasan by his uncle Ali. Her narrations number forty-six. She lived until after 50 AH. (Reports in the books of history.)",
+   "word": [
+    "Ummahat",
+    "Mothers, who care for their children."
+   ],
+   "pg": ""
+  }
+ ],
+ "lessons": [
+  {
+   "t": "Keep your promises",
+   "d": "The Prophet ﷺ honoured Umm Hani's promise."
+  },
+  {
+   "t": "Pray Duha",
+   "d": "He prayed eight rak'ahs in her house."
+  },
+  {
+   "t": "Care for your children",
+   "d": "Umm Hani put them first."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Who were Umm Hani's brothers?",
+   "o": [
+    "Ali and Ja'far",
+    "Abu Bakr and Umar",
+    "Hamzah and Abbas",
+    "Zayd and Usamah"
+   ],
+   "a": 0,
+   "why": "They were all children of Abu Talib."
+  },
+  {
+   "q": "What prayer did the Prophet ﷺ pray in her house?",
+   "o": [
+    "Isha",
+    "Duha",
+    "Witr",
+    "Eid"
+   ],
+   "a": 1,
+   "why": "Eight rak'ahs in the morning."
+  },
+  {
+   "q": "What did the Prophet ﷺ say about her promise of safety?",
+   "o": [
+    "It does not count",
+    "Ask Ali",
+    "We give protection to whoever you gave it",
+    "Wait until tomorrow"
+   ],
+   "a": 2,
+   "why": "He honoured her word."
+  }
+ ],
+ "order": [
+  {
+   "t": "Welcome, Umm Hani",
+   "y": "8 AH"
+  },
+  {
+   "t": "A promise of safety",
+   "y": "8 AH"
+  },
+  {
+   "t": "Her children came first",
+   "y": "Later"
+  }
+ ],
+ "orderShow": [
+  2,
+  0,
+  1
+ ],
+ "src": "Siyar A'lam al-Nubala",
+ "tnote": "Retold in simple words from Imam al-Dhahabi's سير أعلام النبلاء (Siyar A'lam al-Nubala). The words of the Prophet ﷺ and the Companions are checked against Sahih al-Bukhari and Sahih Muslim, and given with their numbers. Reports from the books of history are marked. All dates are approximate.",
+ "born": -30,
+ "died": 51,
+ "noAge": true,
+ "rad": "رضي الله عنها",
+ "name": "Umm Hani bint Abi Talib",
+ "ar": "أم هانئ بنت أبي طالب"
+}

@@ -1,0 +1,135 @@
+{
+ "short": "Fatimah bint Asad",
+ "name": "Fatimah bint Asad",
+ "ar": "فاطمة بنت أسد",
+ "born": -60,
+ "died": 4,
+ "noAge": true,
+ "rad": "رضي الله عنها",
+ "cover": {
+  "art": "fs_cover",
+  "kid": "Meet Fatimah bint Asad, the mother of Ali and Ja'far! When the Prophet ﷺ was a little orphan boy, she looked after him in her home as if he were her own son, and he loved her like a mother. When he became a Prophet, she believed in him. Come and follow her story, one scene at a time.",
+  "adult": "Fatimah bint Asad ibn Hashim was the wife of Abu Talib and mother of Ali, Ja'far and Aqil, and mother-in-law of the Prophet's ﷺ daughter Fatimah. When the orphaned Muhammad ﷺ came into Abu Talib's care, she looked after him like her own child, and he honoured her as a mother all his life. She accepted Islam, bore the boycott, and made the hijrah to Madinah.",
+  "facts": [
+   "Wife of Abu Talib",
+   "Mother of Ali and Ja'far",
+   "Cared for the Prophet ﷺ as a boy",
+   "Made the hijrah to Madinah"
+  ],
+  "quotes": []
+ },
+ "scenes": [
+  {
+   "v": -45,
+   "when": "About 45 BH (worked out: the Prophet ﷺ was about eight)",
+   "title": "A mother for an orphan",
+   "art": "ib_cradle",
+   "kid": "The Prophet ﷺ lost his father before he was born, and his mother when he was six. Then his grandfather Abd al-Muttalib looked after him, but he passed away too, when the Prophet ﷺ was about eight. So his uncle Abu Talib took him home, and Abu Talib's wife, Fatimah bint Asad, cared for him like her own son. Abu Talib noticed that whenever young Muhammad ﷺ ate with the children, there was enough food for everyone!",
+   "adult": "When Abd al-Muttalib died, the guardianship of the eight-year-old orphan Muhammad ﷺ passed to his uncle Abu Talib, and Abu Talib's wife Fatimah bint Asad, herself of Banu Hashim, cared for him through his boyhood and youth as if he were her own. The book reports that he remembered later how she would go hungry so that he could eat, and that he would rise to greet her and call her mother; and that Abu Talib held up his good manners and cleanliness as an example to his own children. (Reports in the books of seerah.)",
+   "word": [
+    "Yatim",
+    "An orphan: a child whose father has died."
+   ],
+   "think": "Fatimah bint Asad cared for an orphan as if he were her own. How can we be kind to children who have lost a parent?",
+   "pg": ""
+  },
+  {
+   "v": -12,
+   "when": "About 12 BH to 3 BH (worked out: in Makkah; the book gives no year)",
+   "title": "A believing mother",
+   "art": "jf_court",
+   "kid": "When the Prophet ﷺ began calling his family to Islam, Fatimah bint Asad believed in him. Her son Ali was one of the very first Muslims. Her son Ja'far, whom she loved dearly, had to leave for Abyssinia with his wife Asma to be safe, and she missed him very much. Then she lived through the hard years of the boycott in the valley, patient and strong.",
+   "adult": "When the Prophet ﷺ called his kin to Islam, Fatimah bint Asad accepted. Her son Ali was among the first Muslims, and her son Ja'far, whom she loved especially, led the emigrants to Abyssinia with his wife Asma bint Umays, and won over the Negus with his eloquence. She bore the separation for the sake of Islam, and endured the three years of the boycott in Shi'b Abi Talib with fortitude.",
+   "word": [
+    "Sabr",
+    "Patience in hard times."
+   ],
+   "think": "Fatimah bint Asad let her son go far away to keep his faith safe. Why was that brave?",
+   "pg": ""
+  },
+  {
+   "v": 1,
+   "when": "About 1 AH to 4 AH (worked out: after the Hijrah; sources differ on when she died)",
+   "title": "A hijrah in old age",
+   "art": "su_road",
+   "kid": "Even though she was old, Fatimah bint Asad made the long hijrah to Madinah with the other Muslims. There she saw her son Ali marry the Prophet's ﷺ daughter Fatimah, so now there were two Fatimahs in the family! She passed away in Madinah, and the Prophet ﷺ was very sad to lose the lady who had been like a mother to him.",
+   "adult": "Though advanced in years, Fatimah bint Asad was among the emigrants to Madinah. There her son Ali married the Prophet's ﷺ daughter Fatimah, so that mother-in-law and daughter-in-law shared the same name. She died in Madinah (sources differ on the year), and the Prophet ﷺ grieved for the woman who had mothered him in his childhood.",
+   "word": [
+    "Hijrah",
+    "Leaving home for the sake of Allah."
+   ],
+   "think": "Fatimah bint Asad made a long journey even when she was old. What good things can older people teach us?",
+   "pg": ""
+  }
+ ],
+ "lessons": [
+  {
+   "t": "Care for orphans",
+   "d": "She raised the Prophet ﷺ like her own son."
+  },
+  {
+   "t": "Believe and be patient",
+   "d": "She stayed strong in the boycott."
+  },
+  {
+   "t": "Never too old to do good",
+   "d": "She made the hijrah in old age."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Who was Fatimah bint Asad's husband?",
+   "o": [
+    "Hamzah",
+    "Abu Talib",
+    "al-Abbas",
+    "Abu Lahab"
+   ],
+   "a": 1,
+   "why": "He was the Prophet's ﷺ uncle."
+  },
+  {
+   "q": "Which of her sons went to Abyssinia?",
+   "o": [
+    "Ja'far",
+    "Ali",
+    "Aqil",
+    "Talib"
+   ],
+   "a": 0,
+   "why": "He went with his wife Asma bint Umays."
+  },
+  {
+   "q": "What did she do for the Prophet ﷺ when he was a boy?",
+   "o": [
+    "She taught him to read",
+    "She sent him to Syria",
+    "She cared for him like her own son",
+    "She gave him a horse"
+   ],
+   "a": 2,
+   "why": "He was an orphan in Abu Talib's home."
+  }
+ ],
+ "order": [
+  {
+   "t": "A mother for an orphan",
+   "y": "About 45 BH"
+  },
+  {
+   "t": "A believing mother",
+   "y": "In Makkah"
+  },
+  {
+   "t": "A hijrah in old age",
+   "y": "After the Hijrah"
+  }
+ ],
+ "orderShow": [
+  1,
+  2,
+  0
+ ],
+ "src": "Great Women of Islam",
+ "tnote": "Retold in simple words from Mahmood Ahmad Ghadanfar's English book Great Women of Islam. Where the Arabic words were found in the books of hadith and seerah, they are shown too."
+}

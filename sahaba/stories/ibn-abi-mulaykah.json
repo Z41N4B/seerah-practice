@@ -1,0 +1,133 @@
+{
+ "short": "Ibn Abi Mulaykah",
+ "cover": {
+  "art": "tb_im",
+  "quotes": [
+   {
+    "ar": "أَدْرَكْتُ ثَلاَثِينَ مِنْ أَصْحَابِ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ، كُلُّهُمْ يَخَافُ النِّفَاقَ عَلَى نَفْسِهِ",
+    "en": "I met thirty of the Companions of the Prophet ﷺ, and every one of them feared hypocrisy for himself.",
+    "by": "Ibn Abi Mulaykah (Sahih al-Bukhari, the chapter on the believer fearing his deeds may be lost)"
+   }
+  ],
+  "kid": "Meet Ibn Abi Mulaykah of Makkah! He was born around the time of Ali, and he met about thirty Companions of the Prophet ﷺ. He gave the adhan in Makkah and was a judge there. He said: {q} He meant that even the best people never felt too sure of themselves.",
+  "adult": "Abdullah ibn Ubaydullah ibn Abi Mulaykah al-Qurashi al-Taymi of Makkah, the imam, proof and hafiz, was born in the caliphate of Ali or before. He narrated from Aishah, Asma, Ibn Abbas, Ibn Umar, Ibn az-Zubayr, Abdullah ibn Amr and al-Miswar, and from him narrated Ata, Amr ibn Dinar, Ayyub, Ibn Jurayj and al-Layth. Al-Bukhari gives his words: {q}",
+  "facts": [
+   "From Makkah",
+   "Met about thirty Companions",
+   "Muezzin and judge for Ibn az-Zubayr",
+   "Died about 117 AH"
+  ]
+ },
+ "scenes": [
+  {
+   "v": 66,
+   "when": "About 64 AH to 73 AH (worked out: when Ibn az-Zubayr ruled Makkah)",
+   "title": "The muezzin of Makkah",
+   "art": "um_kaaba",
+   "kid": "When Abdullah ibn az-Zubayr ruled from Makkah, he chose Ibn Abi Mulaykah to give the adhan, and also to be a judge, deciding between people fairly. Imagine calling the adhan near the Ka'bah!",
+   "adult": "Al-Dhahabi says he was a scholar and mufti, a man of hadith and precision, counted in the generation of Ata, and that he served Ibn az-Zubayr as judge and as muezzin. Abu Zur'ah and Abu Hatim called him trustworthy.",
+   "word": [
+    "Adhan",
+    "The call to prayer."
+   ],
+   "pg": ""
+  },
+  {
+   "v": 80,
+   "when": "About 50 AH to 117 AH (the book gives no single date)",
+   "title": "Thirty Companions",
+   "art": "halaqa",
+   "kid": "Ibn Abi Mulaykah learnt from Aishah and her sister Asma, from Ibn Abbas, Ibn Umar and many more. He noticed something special about all of them: even though they were the best of people, they were always worried about not being sincere enough. None of them said: My faith is as strong as the angels'!",
+   "adult": "Al-Bukhari reports him saying that he met thirty Companions of the Prophet ﷺ, all of whom feared hypocrisy for themselves, and none of whom said that he had the faith of Jibril and Mika'il (Sahih al-Bukhari, the chapter on the believer fearing his deeds may be lost without his knowing).",
+   "word": [
+    "Ikhlas",
+    "Sincerity: doing good only for Allah."
+   ],
+   "pg": ""
+  },
+  {
+   "v": 117,
+   "when": "About 117 AH",
+   "title": "A hadith about Fatimah",
+   "art": "ad_dusk",
+   "kid": "Ibn Abi Mulaykah passed on many hadith. One of them is in the story of Fatimah in this app: the Prophet ﷺ said that Fatimah is a part of him. That hadith came to us through Ibn Abi Mulaykah! He lived to be over eighty, and passed away in about 117 AH.",
+   "adult": "The hadith \"Fatimah is a part of me\", given in Fatimah's story in this timeline (Sahih al-Bukhari 3714), comes through Ibn Abi Mulaykah from al-Miswar ibn Makhramah. Al-Bukhari and others said he died in 117 AH; al-Dhahabi says he was in his eighties.",
+   "word": [
+    "Isnad",
+    "The chain that carries a hadith to us."
+   ],
+   "pg": ""
+  }
+ ],
+ "lessons": [
+  {
+   "t": "Never feel too sure of yourself",
+   "d": "Even the Companions feared for their sincerity."
+  },
+  {
+   "t": "Learn from the best",
+   "d": "He met about thirty Companions."
+  },
+  {
+   "t": "Serve your community",
+   "d": "He gave the adhan and judged fairly."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "About how many Companions did Ibn Abi Mulaykah meet?",
+   "o": [
+    "Thirty",
+    "Two",
+    "A thousand",
+    "None"
+   ],
+   "a": 0,
+   "why": "And all of them feared for their sincerity."
+  },
+  {
+   "q": "What did he do for Ibn az-Zubayr in Makkah?",
+   "o": [
+    "Sold dates",
+    "Gave the adhan and judged",
+    "Built ships",
+    "Taught swimming"
+   ],
+   "a": 1,
+   "why": "He was the muezzin and a judge."
+  },
+  {
+   "q": "Which story in this app has a hadith that came through him?",
+   "o": [
+    "Bilal's",
+    "Khalid's",
+    "Fatimah's",
+    "Salman's"
+   ],
+   "a": 2,
+   "why": "Fatimah is a part of me."
+  }
+ ],
+ "order": [
+  {
+   "t": "The muezzin of Makkah",
+   "y": "Ibn az-Zubayr's time"
+  },
+  {
+   "t": "A hadith about Fatimah",
+   "y": "About 117 AH"
+  }
+ ],
+ "orderShow": [
+  1,
+  0
+ ],
+ "src": "Siyar A'lam al-Nubala",
+ "tnote": "Retold in simple words from Imam al-Dhahabi's سير أعلام النبلاء (Siyar A'lam al-Nubala). These are reports in the books of history, and the Arabic is as the book gives it. Where words are also in Sahih al-Bukhari or Sahih Muslim, the number is given. All dates are approximate.",
+ "born": 35,
+ "died": 117,
+ "noAge": true,
+ "rad": "رحمه الله",
+ "name": "Ibn Abi Mulaykah",
+ "ar": "عبد الله بن أبي مليكة"
+}

@@ -1,0 +1,133 @@
+{
+ "short": "Umm al-Fadl",
+ "cover": {
+  "art": "uf_cover",
+  "quotes": [
+   {
+    "ar": "كُنْتُ أَنَا وَأُمِّي مِنَ المُسْتَضْعَفِينَ: أَنَا مِنَ الوِلْدَانِ، وَأُمِّي مِنَ النِّسَاءِ",
+    "en": "My mother and I were among the weak: I among the children, and my mother among the women.",
+    "by": "Ibn Abbas (Sahih al-Bukhari 1357)"
+   }
+  ],
+  "kid": "Meet Umm al-Fadl, the wife of the Prophet's ﷺ uncle al-Abbas, and the mother of Ibn Abbas! She became Muslim in the very early days in Makkah. Her son Ibn Abbas said: {q} Come and follow her story, one scene at a time.",
+  "adult": "Umm al-Fadl Lubabah bint al-Harith al-Hilaliyyah was the wife of al-Abbas, the mother of his six noble sons, the sister of Maymunah, Mother of the Believers, and the aunt of Khalid ibn al-Walid. Al-Dhahabi says she was an early Muslim, and it is said that no woman became Muslim before her after Khadijah. Her son Abdullah said: {q} Al-Dhahabi says this shows she and her son became Muslim before al-Abbas, and could not emigrate.",
+  "facts": [
+   "Wife of al-Abbas",
+   "Mother of Ibn Abbas and al-Fadl",
+   "Sister of Maymunah",
+   "Died in the time of Uthman"
+  ]
+ },
+ "scenes": [
+  {
+   "v": -8,
+   "when": "About 12 BH to 8 AH (worked out: the Makkah years)",
+   "title": "Among the weak believers",
+   "art": "as_kaaba",
+   "kid": "Umm al-Fadl believed in the Prophet ﷺ very early, but she could not leave Makkah to make the hijrah. She and her young son Abdullah were among the believers who were too weak to get away. Allah praised such people in the Qur'an, in Surat an-Nisa (4:98).",
+   "adult": "Ibn Abbas said: my mother and I were among the weak, I among the children and my mother among the women (Sahih al-Bukhari 1357), referring to those excused in Surat an-Nisa (4:98). After the Opening of Makkah, al-Abbas moved with her to Madinah. Al-Dhahabi calls her one of the most noble women.",
+   "word": [
+    "Mustad'afin",
+    "The weak, who could not escape harm."
+   ],
+   "pg": ""
+  },
+  {
+   "v": 10,
+   "when": "About 10 AH (worked out: the Day of Arafah)",
+   "title": "A cup of milk at Arafah",
+   "art": "ah_milk",
+   "kid": "On the Day of Arafah, during the Prophet's ﷺ last Hajj, people near Umm al-Fadl were arguing: Is the Prophet ﷺ fasting today, or not? Umm al-Fadl had a clever idea. She sent him a cup of milk while he sat on his camel. He drank it in front of everyone, and so they all knew he was not fasting that day!",
+   "adult": "Umm al-Fadl said that people disagreed in her presence on the Day of Arafah about whether the Prophet ﷺ was fasting; some said he was, and some said he was not. She sent him a cup of milk while he was standing on his camel, and he drank it (Sahih al-Bukhari 1661).",
+   "word": [
+    "Arafah",
+    "The great day of Hajj, on the plain of Arafat."
+   ],
+   "pg": ""
+  },
+  {
+   "v": 25,
+   "when": "About 12 AH to 35 AH (the book gives no single date)",
+   "title": "A mother of great sons",
+   "art": "ae_lamp",
+   "kid": "Umm al-Fadl was the mother of six fine sons, among them al-Fadl and Abdullah ibn Abbas, who became one of the greatest scholars of Islam. She sent her helper Kurayb on a journey to Syria, and you can read about that in Kurayb's story! She passed away in the time of the caliph Uthman.",
+   "adult": "Al-Dhahabi calls her the mother of al-Abbas's six noble sons. She narrated hadith, and her sons Abdullah and Tammam and Anas ibn Malik narrated from her; she has about thirty narrations, one of them in both Sahih al-Bukhari and Sahih Muslim. She sent Kurayb to Mu'awiyah in Syria (Sahih Muslim 1087, in Kurayb's story). Al-Dhahabi thinks she died in the caliphate of Uthman.",
+   "word": [
+    "Tarbiyah",
+    "Bringing up children well."
+   ],
+   "pg": ""
+  }
+ ],
+ "lessons": [
+  {
+   "t": "Hold on to your faith when you are weak",
+   "d": "Umm al-Fadl believed early in Makkah."
+  },
+  {
+   "t": "Find a wise way to answer",
+   "d": "A cup of milk settled the question."
+  },
+  {
+   "t": "Raise good children",
+   "d": "Her son became a great scholar."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Who was Umm al-Fadl's husband?",
+   "o": [
+    "Al-Abbas",
+    "Abu Talib",
+    "Hamzah",
+    "Abu Lahab"
+   ],
+   "a": 0,
+   "why": "The Prophet's ﷺ uncle."
+  },
+  {
+   "q": "What did Umm al-Fadl send the Prophet ﷺ at Arafah?",
+   "o": [
+    "Dates",
+    "A cup of milk",
+    "Water",
+    "Bread"
+   ],
+   "a": 1,
+   "why": "Then everyone knew he was not fasting."
+  },
+  {
+   "q": "Which famous scholar was her son?",
+   "o": [
+    "Ibn Umar",
+    "Ibn Mas'ud",
+    "Ibn Abbas",
+    "Abu Hurayrah"
+   ],
+   "a": 2,
+   "why": "Abdullah ibn Abbas."
+  }
+ ],
+ "order": [
+  {
+   "t": "Among the weak believers",
+   "y": "In Makkah"
+  },
+  {
+   "t": "A cup of milk at Arafah",
+   "y": "10 AH"
+  }
+ ],
+ "orderShow": [
+  1,
+  0
+ ],
+ "src": "Siyar A'lam al-Nubala",
+ "tnote": "Retold in simple words from Imam al-Dhahabi's سير أعلام النبلاء (Siyar A'lam al-Nubala). The words of the Prophet ﷺ and the Companions are checked against Sahih al-Bukhari and Sahih Muslim, and given with their numbers. Reports from the books of history are marked. All dates are approximate.",
+ "born": -35,
+ "died": 30,
+ "noAge": true,
+ "rad": "رضي الله عنها",
+ "name": "Umm al-Fadl, Lubabah bint al-Harith",
+ "ar": "أم الفضل لبابة بنت الحارث"
+}

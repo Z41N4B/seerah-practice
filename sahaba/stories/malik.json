@@ -1,0 +1,178 @@
+{
+ "short": "Malik",
+ "cover": {
+  "art": "mk2_cover",
+  "quotes": [
+   {
+    "ar": "جُنَّةُ العَالِمِ: لاَ أَدْرِي، فَإِذَا أَغفَلَهَا أُصِيْبَتْ مَقَاتِلُهُ",
+    "en": "The shield of a scholar is to say \"I don't know\". If he forgets it, he gets hurt where it matters most.",
+    "by": "Imam Malik (a report in al-Dhahabi's Siyar A'lam al-Nubala)"
+   }
+  ],
+  "kid": "Meet Imam Malik, the great imam of Madinah! He was born in 93 AH, the year Anas ibn Malik passed away, and he taught in the city of the Prophet ﷺ for about sixty years. He wrote a famous book of hadith called al-Muwatta. He was not ashamed to say: I don't know! He said: {q} Come and follow his story, one scene at a time.",
+  "adult": "Malik ibn Anas al-Asbahi of Madinah, the imam of Dar al-Hijrah, was born, by the soundest report, in 93 AH, the year Anas died. He learnt from Nafi', Sa'id al-Maqburi, al-Zuhri, Rabi'ah and many others, and camels were ridden hard to him from every land. His al-Muwatta is one of the earliest books of hadith and law. He said: {q}",
+  "facts": [
+   "Born in Madinah, 93 AH",
+   "Wrote al-Muwatta",
+   "Taught in the Prophet's ﷺ city",
+   "Died 179 AH"
+  ]
+ },
+ "scenes": [
+  {
+   "v": 115,
+   "when": "About 110 AH to 120 AH (the book gives no single date)",
+   "title": "Seventy scholars said yes",
+   "art": "ab_mosque",
+   "quotes": [
+    {
+     "ar": "مَا أَفْتَيتُ حَتَّى شَهِدَ لِي سَبْعُوْنَ أَنِّي أَهْلٌ لِذَلِكَ",
+     "en": "I did not give fatwa until seventy people testified that I was fit for it.",
+     "by": "Imam Malik (a report in al-Dhahabi's Siyar A'lam al-Nubala)"
+    }
+   ],
+   "kid": "Malik learnt from the scholars of Madinah, like Rabi'ah and Nafi'. When he grew up, he did not just start answering people's questions. He said: {q} And he only taught hadith when he had wudu, out of respect for the words of the Prophet ﷺ.",
+   "adult": "Abu Mus'ab heard Malik say: {q} Abu Mus'ab said: Malik would not narrate hadith except in a state of purity, out of reverence for hadith. When Malik first thought of leaving Rabi'ah's circle to sit on his own, Rabi'ah came to him and told him to return to his place. (Reports in the books of history.)",
+   "word": [
+    "Adab",
+    "Good manners, especially with knowledge."
+   ],
+   "pg": ""
+  },
+  {
+   "v": 120,
+   "when": "About 115 AH to 124 AH (worked out: before al-Zuhri died)",
+   "title": "Forty hadith from yesterday",
+   "art": "halaqa",
+   "quotes": [
+    {
+     "ar": "مَا كُنْتُ أَرَى أَنَّهُ بَقِيَ مَنْ يَحْفَظُ هَذَا غَيْرِي",
+     "en": "I did not think anyone was left who remembered all this, except me!",
+     "by": "al-Zuhri (a report in al-Dhahabi's Siyar A'lam al-Nubala)"
+    }
+   ],
+   "kid": "When Malik was a young student, the great scholar al-Zuhri came to Madinah, and taught Malik and his friends more than forty hadith. The next day al-Zuhri asked: How much of what I taught you yesterday do you still have? Malik's teacher Rabi'ah said: Here is someone who can say it all back to you! And young Malik recited forty of the hadith from memory. Al-Zuhri said: {q} Malik loved the hadith so much that once he would not learn from a teacher, because the students there were writing hadith standing up. He felt the words of the Prophet ﷺ deserved to be learnt sitting down, with respect.",
+   "adult": "Malik said: al-Zuhri came to us, and we went to him, with Rabi'ah among us, and he told us forty-odd hadith. We came back the next day and he said: look in a book so that I can tell you from it; what do you have in your hands of what I told you yesterday? Rabi'ah said: here is one who can repeat to you what you told us yesterday. He said: who is he? He said: Ibn Abi Amir. He said: go on. And I recited forty of them to him. Al-Zuhri said: {q} Ibn al-Qasim said Malik was asked why he did not learn from Amr ibn Dinar; he said: I went to him and found them taking from him standing, and I held the hadith of the Messenger of Allah ﷺ in too much honour to take it standing. (Reports in the books of history.)",
+   "word": [
+    "Ihtiram",
+    "Respect."
+   ],
+   "pg": ""
+  },
+  {
+   "v": 135,
+   "when": "About 120 AH to 179 AH (the book gives no single date)",
+   "title": "I don't know",
+   "art": "halaqa",
+   "kid": "A man once came to Imam Malik with forty-eight questions. Malik answered some of them, but to thirty-two of them he said: I don't know! He was the greatest scholar of Madinah, yet he was never too proud to say it. His student said he could have filled his notebooks with Malik saying: I don't know.",
+   "adult": "Al-Haytham ibn Jamil said: I heard Malik asked forty-eight questions, and to thirty-two of them he answered: I don't know. Khalid ibn Khidash said: I came to Malik with forty questions, and he answered me only five. Ibn Wahb said: if I wished to fill my tablets with Malik saying \"I don't know\", I could. Malik said a scholar should make his students inherit \"I don't know\", so that it becomes a principle they turn to. (Reports in the books of history.)",
+   "word": [
+    "Tawadu'",
+    "Humility."
+   ],
+   "pg": ""
+  },
+  {
+   "v": 150,
+   "when": "About 140 AH to 158 AH (worked out: when al-Mansur made Hajj)",
+   "title": "Leave people to what they have",
+   "art": "zt_scrolls",
+   "kid": "The caliph al-Mansur said to Malik: I want to copy your book, al-Muwatta, and send it to every city, and make everyone follow only that! Malik could have been proud. But he said: Please don't. People in every city have learnt hadith from different Companions. Leave them to what they have.",
+   "adult": "Malik said: when al-Mansur made Hajj, he called me, and said: I have decided to order these books of yours, meaning al-Muwatta, to be copied, and to send a copy to every city, and to order them to act by what is in it and leave everything else. I said: Commander of the Believers, do not do it; people have already received sayings, heard hadith and narrated reports, and each people has taken what reached them and acted on it, from the differing views of the Companions of the Messenger of Allah ﷺ; so leave the people of every land to what they have chosen. (Ibn Sa'd, as al-Dhahabi gives it.)",
+   "word": [
+    "Hikmah",
+    "Wisdom."
+   ],
+   "pg": ""
+  },
+  {
+   "v": 170,
+   "when": "About 170 AH to 179 AH",
+   "title": "The caliph comes to learn",
+   "art": "ad_dusk",
+   "kid": "The caliph Harun al-Rashid came to Malik's house with his sons and asked Malik to read hadith to them in private. Malik said that knowledge should not be kept from ordinary people just for the rich and powerful. So the caliph and his sons sat and listened like everyone else. Imam Malik passed away in Madinah in 179 AH.",
+   "adult": "Harun al-Rashid asked Malik, in his house with his sons, to read to them. He said: I have not read to anyone for a long time; it is read to me. Harun said: then send the people out, so that I can read to you. Malik said: when the public are kept out for the sake of a few, the few do not benefit; and he had Ma'n ibn Isa read to him. In about 147 AH he was flogged by the governor of Madinah; reports differ on the reason. He died on the morning of 14 Rabi' al-Awwal 179 AH.",
+   "word": [
+    "Izzat al-ilm",
+    "The honour of knowledge."
+   ],
+   "pg": ""
+  }
+ ],
+ "lessons": [
+  {
+   "t": "Say \"I don't know\" when you don't",
+   "d": "Even the great Imam Malik did."
+  },
+  {
+   "t": "Respect knowledge",
+   "d": "He taught hadith only with wudu."
+  },
+  {
+   "t": "Be fair to others",
+   "d": "He let each city keep what it had learnt."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What is the name of Imam Malik's famous book?",
+   "o": [
+    "al-Muwatta",
+    "The Musnad",
+    "The Sahih",
+    "The Sunan"
+   ],
+   "a": 0,
+   "why": "One of the oldest books of hadith and fiqh."
+  },
+  {
+   "q": "How many people said Malik was ready to give fatwa?",
+   "o": [
+    "Two",
+    "Seventy",
+    "Ten",
+    "A thousand"
+   ],
+   "a": 1,
+   "why": "He waited until they did."
+  },
+  {
+   "q": "What did Malik say to 32 of 48 questions?",
+   "o": [
+    "Yes",
+    "Ask someone else",
+    "I don't know",
+    "Come back tomorrow"
+   ],
+   "a": 2,
+   "why": "He was humble and careful."
+  }
+ ],
+ "order": [
+  {
+   "t": "Seventy scholars said yes",
+   "y": "As a young man"
+  },
+  {
+   "t": "Leave people to what they have",
+   "y": "Al-Mansur's time"
+  },
+  {
+   "t": "The caliph comes to learn",
+   "y": "Harun's time"
+  }
+ ],
+ "orderShow": [
+  2,
+  0,
+  1
+ ],
+ "rad": "رحمه الله",
+ "tnote": "Retold in simple words from Imam al-Dhahabi's سير أعلام النبلاء (Siyar A'lam al-Nubala). These are reports in the books of history, and the Arabic is as the book gives it. All dates are approximate.",
+ "src": "Siyar A'lam al-Nubala",
+ "born": 93,
+ "died": 179,
+ "noAge": true,
+ "name": "Imam Malik ibn Anas",
+ "ar": "الإمام مالك بن أنس"
+}

@@ -1,0 +1,169 @@
+{
+ "short": "Mutarrif",
+ "cover": {
+  "art": "tb_mt",
+  "quotes": [
+   {
+    "ar": "إِنَّ هَذَا المَوْتَ قَدْ أَفْسَدَ عَلَى أَهْلِ النَّعِيمِ نَعِيمَهُمْ، فَاطْلُبُوا نَعِيمًا لَا مَوْتَ فِيهِ",
+    "en": "Death has spoilt the pleasures of the people who enjoy this world, so look for a joy that has no death in it.",
+    "by": "Mutarrif (a report in al-Dhahabi's Siyar A'lam al-Nubala)"
+   }
+  ],
+  "kid": "Meet Mutarrif! His father was a Companion, and he was born around the time of the Battle of Badr. He lived in Basra, and was wise and calm when people were fighting. He said: {q} He meant Paradise.",
+  "adult": "Mutarrif ibn Abdullah ibn al-Shikhkhir al-Harashi of Basra was, by al-Dhahabi's reckoning, born around the year of Badr or Uhud, and may have heard from Umar and Ubayy. He narrated from his father, Ali, Ammar, Abu Dharr, Uthman, Aishah and others. Sulayman ibn Harb said his supplication was answered. He said: {q}",
+  "facts": [
+   "Son of a Companion",
+   "Kept away from the fighting between Muslims",
+   "Kind about other people's feelings",
+   "Died about 86 AH"
+  ]
+ },
+ "scenes": [
+  {
+   "v": 20,
+   "when": "About 15 AH to 25 AH (worked out: when he was a boy)",
+   "title": "The boy who would not sign",
+   "art": "ub_letter",
+   "kid": "When Mutarrif was a boy, some men wrote a paper saying: Whoever is with us, we will help, and whoever is against us, we will fight. Each man was asked to agree. When they came to Mutarrif, he said: No. Allah has already taken a promise from me in His Book, and I will not make any other promise. In the end, all thirty men changed their minds and none of them signed!",
+   "adult": "He said they used to visit Zayd ibn Suhan, and one day a group wrote a document: Allah is our Lord, Muhammad our Prophet, the Qur'an our leader; whoever is with us, we are with him, and whoever opposes us, our hand is against him. It was put to each man in turn; when they came to me, a boy, I said no: Allah has taken a covenant from me in His Book, and I will not make any covenant besides it. Every one of them, about thirty, withdrew. He meant the verse of the covenant: And when your Lord took from the children of Adam (al-A'raf 7:172).",
+   "word": [
+    "Ahd",
+    "A promise."
+   ],
+   "pg": ""
+  },
+  {
+   "v": 70,
+   "when": "About 60 AH to 86 AH (the book gives no single date)",
+   "title": "Only one soul",
+   "art": "ib_tents",
+   "quotes": [
+    {
+     "ar": "لَوْ كَانَ لِي نَفْسَانِ بَايَعْتُكُمْ بِإِحْدَاهُمَا وَأَمْسَكْتُ الأُخْرَى... وَلَكِنْ هِيَ نَفْسٌ وَاحِدَةٌ لَا أُغَرِّرُ بِهَا",
+     "en": "If I had two souls, I would follow you with one of them and keep the other... But I have only one soul, and I will not gamble with it.",
+     "by": "Mutarrif, to the Kharijites (a report in al-Dhahabi's Siyar A'lam al-Nubala)"
+    }
+   ],
+   "kid": "Some people called the Khawarij, who fought other Muslims, came to Mutarrif and asked him to join them. He said: {q} When there was fighting and trouble between Muslims, he stayed at home until it was over. He was one of the very few in Basra who kept out of a big rebellion.",
+   "adult": "When the Haruriyyah came to call him to their view, he said: {q} if what you say is guidance, I would send the other after it, and if it is misguidance, one soul would perish and I would still have one. When people were stirred up he kept to his house until it cleared; al-Ijli said only he and Ibn Sirin in Basra escaped the fitnah of Ibn al-Ash'ath.",
+   "word": [
+    "Fitnah",
+    "A time of trouble and fighting."
+   ],
+   "pg": ""
+  },
+  {
+   "v": 80,
+   "when": "About 60 AH to 86 AH (the book gives no single date)",
+   "title": "Write it on a paper",
+   "art": "zt_pen",
+   "quotes": [
+    {
+     "ar": "إِذَا كَانَتْ لَكَ حَاجَةٌ فَلَا تُكَلِّمْنِي وَاكْتُبْهَا فِي رُقْعَةٍ، فَإِنِّي أَكْرَهُ أَنْ أَرَى فِي وَجْهِكَ ذُلَّ السُّؤَالِ",
+     "en": "If you need something, don't tell me: write it on a piece of paper, because I don't want to see in your face the embarrassment of asking.",
+     "by": "Mutarrif, to a friend (a report in al-Dhahabi's Siyar A'lam al-Nubala)"
+    }
+   ],
+   "kid": "Mutarrif cared about how people felt. He said to a friend: {q} He did not want his friend to feel shy or ashamed when he needed help.",
+   "adult": "He said to one of his brothers: {q} He used to pray: O Allah, be pleased with us, and if You are not pleased with us, then pardon us, for a master may pardon his servant even when he is not pleased with him.",
+   "word": [
+    "Haya'",
+    "Shyness and modesty."
+   ],
+   "pg": ""
+  },
+  {
+   "v": 86,
+   "when": "About 86 AH",
+   "title": "Be careful, and trust Allah",
+   "art": "ad_dusk",
+   "kid": "Mutarrif said: No one should jump off a mountain and say: Allah decided it for me! Instead you should be careful and do your best, and then if something happens, know that it was what Allah wrote for you. He passed away in Basra in about 86 AH.",
+   "adult": "He said: no one should climb up and throw himself from a peak and say: my Lord decreed it for me; rather he should be careful, strive and take precautions, and if something befalls him, know that nothing would befall him except what Allah had written for him. He died in about 86 AH.",
+   "word": [
+    "Tawakkul",
+    "Doing your best and trusting Allah."
+   ],
+   "pg": ""
+  }
+ ],
+ "lessons": [
+  {
+   "t": "Keep only Allah's promise",
+   "d": "He would not join a group against others."
+  },
+  {
+   "t": "Protect your soul",
+   "d": "Stay out of fighting between Muslims."
+  },
+  {
+   "t": "Care about feelings",
+   "d": "Write your need on a paper."
+  },
+  {
+   "t": "Be careful and trust Allah",
+   "d": "Do your best, then trust."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What did Mutarrif say to the paper as a boy?",
+   "o": [
+    "Yes",
+    "No, I have Allah's promise already",
+    "Maybe",
+    "Let me think"
+   ],
+   "a": 1,
+   "why": "And everyone else changed their minds."
+  },
+  {
+   "q": "Why did Mutarrif ask his friend to write his need on a paper?",
+   "o": [
+    "So he would not feel embarrassed",
+    "He could not hear",
+    "To keep a list",
+    "He liked paper"
+   ],
+   "a": 0,
+   "why": "He cared about feelings."
+  },
+  {
+   "q": "What did he say about jumping off a mountain?",
+   "o": [
+    "It is fun",
+    "Allah wants it",
+    "Be careful, do your best, then trust Allah",
+    "Try it"
+   ],
+   "a": 2,
+   "why": "Tawakkul is not being careless."
+  }
+ ],
+ "order": [
+  {
+   "t": "The boy who would not sign",
+   "y": "A boy"
+  },
+  {
+   "t": "Only one soul",
+   "y": "Later"
+  },
+  {
+   "t": "Be careful, and trust Allah",
+   "y": "About 86 AH"
+  }
+ ],
+ "orderShow": [
+  2,
+  0,
+  1
+ ],
+ "src": "Hayat al-Tabi'in",
+ "tnote": "Retold in simple words from the book حياة التابعين (Hayat al-Tabi'in), Yasir al-Hamadani's selection from Imam al-Dhahabi's سير أعلام النبلاء (Siyar A'lam al-Nubala). These are reports in the books of history, and the Arabic is as the book gives it. All dates are approximate.",
+ "born": 2,
+ "died": 86,
+ "noAge": true,
+ "rad": "رحمه الله",
+ "name": "Mutarrif ibn Abdullah",
+ "ar": "مطرف بن عبد الله بن الشخير"
+}

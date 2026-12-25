@@ -1,0 +1,185 @@
+{
+ "short": "Masruq",
+ "cover": {
+  "art": "tb_ms",
+  "quotes": [
+   {
+    "ar": "مَا عَلِمْتُ أَنَّ أَحَداً كَانَ أَطْلَبَ لِلْعِلْمِ فِي أُفُقٍ مِنَ الآفَاقِ مِنْ مَسْرُوْقٍ",
+    "en": "I do not know of anyone, in any land, who searched for knowledge harder than Masruq.",
+    "by": "al-Sha'bi (a report in al-Dhahabi's Siyar A'lam al-Nubala)"
+   }
+  ],
+  "kid": "Meet Masruq of Kufa! He came from Yemen, prayed behind Abu Bakr, and learnt from Umar, Ali, Ibn Mas'ud and Aishah, who loved him like a son. He became one of the great teachers of Kufa. His student al-Sha'bi said: {q}",
+  "adult": "Masruq ibn al-Ajda' al-Wadi'i al-Hamdani, Abu Aishah, of Kufa, was one of the senior tabi'een and one of the mukhadramun who became Muslim in the Prophet's ﷺ lifetime without meeting him. He narrated from Abu Bakr, Umar, Ali, Ibn Mas'ud, Ubayy, Mu'adh and Aishah, and from him narrated al-Sha'bi, Ibrahim al-Nakha'i, Abu Wa'il and Abu Ishaq. Ali ibn al-Madini said: I put none of Ibn Mas'ud's companions before Masruq. Al-Sha'bi said: {q}",
+  "facts": [
+   "From Yemen, then Kufa",
+   "Prayed behind Abu Bakr",
+   "Aishah treated him like a son",
+   "Died about 63 AH"
+  ]
+ },
+ "scenes": [
+  {
+   "v": -3,
+   "when": "About 15 BH to 1 BH (the book gives no year)",
+   "title": "The boy who was found",
+   "art": "ah_door",
+   "kid": "Masruq means \"the one who was stolen\". It is said that when he was a little boy, someone stole him away from his family. Then, alhamdulillah, he was found again, and so people called him Masruq! His father al-Ajda' was the best horseman in Yemen, and he became Muslim too.",
+   "adult": "Al-Khatib said: it is said that he was stolen as a small child and then found, and so he was named Masruq. His father al-Ajda' became Muslim; Abu Dawud said al-Ajda' was the finest horseman in Yemen, and that Masruq was the nephew of Amr ibn Ma'dikarib. (Reports in the books of history.)",
+   "word": [
+    "Shukr",
+    "Being thankful to Allah for His blessings."
+   ],
+   "pg": ""
+  },
+  {
+   "v": 12,
+   "when": "About 11 AH to 13 AH (worked out: the time of Abu Bakr)",
+   "title": "A son to Aishah",
+   "art": "ab_mosque",
+   "kid": "Masruq came to Madinah and prayed behind the caliph Abu Bakr. He learnt from the greatest Companions: Umar, Ali, Ibn Mas'ud, and Aishah, the Mother of the Believers. Aishah loved him like her own son, and he named his daughter Aishah after her. Later, in Kufa, he was one of the students of Ibn Mas'ud who taught people the Qur'an and the Sunnah.",
+   "adult": "Masruq said: I prayed behind Abu Bakr. Ali ibn al-Madini said he prayed behind Abu Bakr and met Umar and Ali. Aishah said to him: Masruq, you are one of my children, and one of the dearest of them to me. Al-Sha'bi said Aishah had taken him as a son, so he named his daughter Aishah. Ibrahim al-Nakha'i said the companions of Ibn Mas'ud who taught people the Qur'an and the Sunnah were Alqamah, al-Aswad, Abidah, Masruq, al-Harith ibn Qays and Amr ibn Shurahbil. (Reports in the books of history.)",
+   "word": [
+    "Adab",
+    "Good manners with teachers and elders."
+   ],
+   "pg": ""
+  },
+  {
+   "v": 40,
+   "when": "About 20 AH to 63 AH (the book gives no single date)",
+   "title": "Prayer until his feet swelled",
+   "art": "ah_night",
+   "quotes": [
+    {
+     "ar": "مَا بَقِيَ شَيْءٌ يُرْغَبُ فِيْهِ، إِلاَّ أَنْ نُعَفِّرَ وُجُوْهَنَا فِي التُّرَابِ، وَمَا آسَى عَلَى شَيْءٍ إِلاَّ السُّجُوْدِ للهِ تَعَالَى",
+     "en": "Nothing is left worth longing for, except putting our faces in the dust in sujud; and I will miss nothing except prostrating to Allah.",
+     "by": "Masruq, to Sa'id ibn Jubayr (a report in al-Dhahabi's Siyar A'lam al-Nubala)"
+    }
+   ],
+   "kid": "Masruq prayed at night for so long that his feet swelled up. His wife sometimes sat and cried, seeing how hard he worked. When he went on Hajj, he only slept while lying in sujud, all the way there and back! He said: {q}",
+   "adult": "His wife said: Masruq used to pray until his feet swelled, and sometimes I sat weeping at what I saw him doing to himself. Abu Ishaq said: Masruq went on Hajj and did not sleep, except prostrate on his face, until he returned. Sa'id ibn Jubayr reported that Masruq said to him: {q}",
+   "word": [
+    "Sujud",
+    "Putting your forehead on the ground in prayer."
+   ],
+   "pg": ""
+  },
+  {
+   "v": 55,
+   "when": "About 40 AH to 63 AH (the book gives no single date)",
+   "title": "An axe without a handle",
+   "art": "dd_axe",
+   "quotes": [
+    {
+     "ar": "إِنَّا للهِ، اسْتَعَرْنَاهَا، نَسِيْنَا نَرُدُّهَا",
+     "en": "Inna lillah! We borrowed it, and forgot to give it back.",
+     "by": "Masruq (a report in al-Dhahabi's Siyar A'lam al-Nubala)"
+    }
+   ],
+   "kid": "Masruq was put in charge of a town for two years. When he came home, his family opened his bag, hoping for something nice. All they found was the iron head of an axe, without a handle! They said: You were away all that time, and you bring us an axe with no handle? He said: {q} Another time, a governor sent him thirty thousand coins as a gift. Masruq needed money, but he still said no.",
+   "adult": "Abu al-Duha said: Masruq was away for two years as governor of al-Silsilah. When he came back, his family looked in his saddlebag and found an axe-head. They said: you were away, and you bring us an axe with no handle! He said: {q} Ibrahim ibn Muhammad ibn al-Muntashir said that Khalid ibn Abdullah ibn Usayd, governor of Basra, sent his uncle Masruq thirty thousand as a gift while he was in need, and he would not accept it. He also took no pay for judging.",
+   "word": [
+    "Amanah",
+    "Honesty with what you are trusted with."
+   ],
+   "pg": ""
+  },
+  {
+   "v": 62,
+   "when": "About 60 AH to 63 AH",
+   "title": "Fasting on a hot day",
+   "art": "ad_dusk",
+   "quotes": [
+    {
+     "ar": "يَا بُنَيَّةُ، إِنَّمَا طَلَبْتُ الرِّفْقَ لِنَفْسِي فِي يَوْمٍ كَانَ مِقْدَارُهُ خَمْسِيْنَ أَلْفَ سَنَةٍ",
+     "en": "My little daughter, I only wanted ease for myself on a Day that is as long as fifty thousand years.",
+     "by": "Masruq, to his daughter Aishah (a report in al-Dhahabi's Siyar A'lam al-Nubala)"
+    }
+   ],
+   "kid": "One very hot summer day, old Masruq was fasting, and he fainted. His daughter Aishah ran to him and said: Father, break your fast and have a drink! He asked: What did you want for me, my daughter? She said: To make things easy for you. He said: {q} He meant the Day of Judgement. Masruq passed away in about 63 AH.",
+   "adult": "Al-Sha'bi said: Masruq fainted on a summer's day while fasting. His daughter, whom he never refused anything, came down to him and said: father, break your fast and drink. He said: what did you want for me, my daughter? She said: kindness to you. He said: {q} He also said: it is knowledge enough for a man to fear Allah, and ignorance enough for him to be pleased with his own deeds. He died in 62 or 63 AH.",
+   "word": [
+    "Akhirah",
+    "The life after this one."
+   ],
+   "pg": ""
+  }
+ ],
+ "lessons": [
+  {
+   "t": "Search for knowledge",
+   "d": "Masruq learnt from the greatest Companions."
+  },
+  {
+   "t": "Be honest with what you are trusted with",
+   "d": "He came home with only a borrowed axe-head."
+  },
+  {
+   "t": "Think about the akhirah",
+   "d": "He fasted on a hot day for the Day of Judgement."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What does the name Masruq mean?",
+   "o": [
+    "The one who was stolen",
+    "The brave one",
+    "The happy one",
+    "The traveller"
+   ],
+   "a": 0,
+   "why": "It is said he was stolen as a child, then found."
+  },
+  {
+   "q": "Who loved Masruq like a son?",
+   "o": [
+    "Hafsah",
+    "Aishah",
+    "Fatimah",
+    "Umm Salamah"
+   ],
+   "a": 1,
+   "why": "He named his daughter after her."
+  },
+  {
+   "q": "What did Masruq bring home after two years in charge of a town?",
+   "o": [
+    "A bag of gold",
+    "A horse",
+    "A borrowed axe-head",
+    "Nothing"
+   ],
+   "a": 2,
+   "why": "He had forgotten to give it back!"
+  }
+ ],
+ "order": [
+  {
+   "t": "A son to Aishah",
+   "y": "Abu Bakr's time"
+  },
+  {
+   "t": "An axe without a handle",
+   "y": "Later"
+  },
+  {
+   "t": "Fasting on a hot day",
+   "y": "About 63 AH"
+  }
+ ],
+ "orderShow": [
+  2,
+  0,
+  1
+ ],
+ "src": "Siyar A'lam al-Nubala",
+ "tnote": "Retold in simple words from Imam al-Dhahabi's سير أعلام النبلاء (Siyar A'lam al-Nubala). These are reports in the books of history, and the Arabic is as the book gives it. All dates are approximate.",
+ "born": -8,
+ "died": 63,
+ "noAge": true,
+ "rad": "رحمه الله",
+ "name": "Masruq",
+ "ar": "مسروق بن الأجدع"
+}

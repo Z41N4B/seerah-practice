@@ -1,0 +1,158 @@
+{
+ "short": "Mujahid",
+ "cover": {
+  "art": "tb_mj",
+  "quotes": [
+   {
+    "ar": "عَرَضْتُ القُرْآنَ عَلَى ابْنِ عَبَّاسٍ ثَلَاثَ عَرْضَاتٍ، أُوقِفُهُ عَلَى كُلِّ آيَةٍ أَسْأَلُهُ فِيمَ نَزَلَتْ وَكَيْفَ",
+    "en": "I went through the whole Qur'an with Ibn Abbas three times, stopping him at every verse to ask him what it was revealed about, and how.",
+    "by": "Mujahid (al-Hakim, al-Mustadrak 3105; al-Dhahabi said it is sahih) (a report in al-Dhahabi's Siyar A'lam al-Nubala)"
+   }
+  ],
+  "kid": "Meet Mujahid! He lived in Makkah and was the student of Ibn Abbas, the Companion who knew the meaning of the Qur'an best. Mujahid wanted to understand every single verse. He said: {q} Qatadah said that Mujahid knew the Qur'an better than anyone left alive.",
+  "adult": "Mujahid ibn Jabr of Makkah took the Qur'an, its tafsir and fiqh from Ibn Abbas, and narrated from Abu Hurayrah, Aishah, Sa'd, Ibn Umar and others. The reading of Ibn Kathir, one of the seven readings, goes back through him to Ibn Abbas. He said: {q} and in another report that he read it to him thirty times. Qatadah said: the most learned in tafsir of those who remain is Mujahid.",
+  "facts": [
+   "Student of Ibn Abbas",
+   "A great explainer of the Qur'an",
+   "Ibn Umar used to serve him",
+   "Died in sujud, about 104 AH"
+  ]
+ },
+ "scenes": [
+  {
+   "v": 45,
+   "when": "About 40 AH to 68 AH (worked out: before Ibn Abbas died)",
+   "title": "Every verse, three times",
+   "art": "ib_books",
+   "kid": "Mujahid sat with Ibn Abbas and read him the whole Qur'an, stopping at every verse to ask: What was this about? How did it come down? He did this three times! Some reports say thirty times. That is why he understood the Qur'an so well. He said at first he did not have a big intention in learning, and then Allah gave him the right intention.",
+   "adult": "He read the Qur'an to Ibn Abbas, stopping at each verse to ask about the occasion and manner of its revelation. He said: we sought this knowledge without much intention, and then Allah granted the intention afterwards. Qatadah said: the most learned in halal and haram is al-Zuhri, and in the Qur'an, Mujahid.",
+   "word": [
+    "Tafsir",
+    "Explaining the meaning of the Qur'an."
+   ],
+   "pg": ""
+  },
+  {
+   "v": 60,
+   "when": "About 50 AH to 73 AH (worked out: before Ibn Umar died)",
+   "title": "Served by a Companion",
+   "art": "af_mule",
+   "quotes": [
+    {
+     "ar": "صَحِبْتُ ابْنَ عُمَرَ وَأَنَا أُرِيدُ أَنْ أَخْدُمَهُ فَكَانَ يَخْدُمُنِي",
+     "en": "I travelled with Ibn Umar wanting to serve him, but he was the one who served me.",
+     "by": "Mujahid (a report in al-Dhahabi's Siyar A'lam al-Nubala)"
+    }
+   ],
+   "kid": "Mujahid travelled with the Companion Ibn Umar. He wanted to help Ibn Umar, but Ibn Umar kept helping him! Mujahid said: {q} Sometimes Ibn Umar even held his stirrup for him while he got on his animal.",
+   "adult": "He said: {q} and: sometimes Ibn Umar held my stirrup for me. Such was the honour the Companions gave to students of knowledge.",
+   "word": [
+    "Khidmah",
+    "Serving and helping others."
+   ],
+   "pg": ""
+  },
+  {
+   "v": 80,
+   "when": "About 60 AH to 104 AH (the book gives no single date)",
+   "title": "Pearls from his mouth",
+   "art": "ms_books",
+   "kid": "Mujahid did not look important. Al-A'mash said he looked like a porter who carries heavy loads, but when he spoke, pearls came out of his mouth! He also said: Don't praise me in front of people. He said he did not know which blessing was greater: that Allah guided him to Islam, or that Allah kept him safe from wrong ideas.",
+   "adult": "Al-A'mash said Mujahid looked like a porter in his plain dress, but when he spoke, pearls came out of his mouth. He would say: do not make much of me before people. He said: I do not know which of the two blessings is greater, that He guided me to Islam, or that He kept me safe from these desires, meaning, as al-Dhahabi explains, sects like the Rafidah, the Qadariyyah and the Jahmiyyah.",
+   "word": [
+    "Tawadu'",
+    "Humility."
+   ],
+   "pg": ""
+  },
+  {
+   "v": 104,
+   "when": "About 104 AH",
+   "title": "In sujud",
+   "art": "ab_mosque",
+   "kid": "Mujahid passed away in Makkah in about 104 AH, at over eighty years old. The scholars said: Mujahid died while he was in sujud!",
+   "adult": "Abu Nu'aym, al-Mada'ini and al-Haytham ibn Adi said: Mujahid died while in prostration. He died in about 104 AH, in his eighties.",
+   "word": [
+    "Sujud",
+    "Putting your forehead on the ground for Allah."
+   ],
+   "pg": ""
+  }
+ ],
+ "lessons": [
+  {
+   "t": "Ask questions",
+   "d": "He asked about every verse."
+  },
+  {
+   "t": "Respect students",
+   "d": "Ibn Umar served him."
+  },
+  {
+   "t": "Don't show off",
+   "d": "He asked people not to praise him."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Who was Mujahid's teacher?",
+   "o": [
+    "Ibn Abbas",
+    "Abu Bakr",
+    "Bilal",
+    "Salman"
+   ],
+   "a": 0,
+   "why": "He read the Qur'an to him."
+  },
+  {
+   "q": "What did Mujahid ask about each verse?",
+   "o": [
+    "How long it is",
+    "What it was about and how it came down",
+    "Who wrote it",
+    "Nothing"
+   ],
+   "a": 1,
+   "why": "He wanted to understand it."
+  },
+  {
+   "q": "How did Mujahid die?",
+   "o": [
+    "In battle",
+    "At sea",
+    "In sujud",
+    "In the market"
+   ],
+   "a": 2,
+   "why": "What a beautiful end."
+  }
+ ],
+ "order": [
+  {
+   "t": "Every verse, three times",
+   "y": "Young"
+  },
+  {
+   "t": "Served by a Companion",
+   "y": "Before 73 AH"
+  },
+  {
+   "t": "In sujud",
+   "y": "About 104 AH"
+  }
+ ],
+ "orderShow": [
+  2,
+  1,
+  0
+ ],
+ "src": "Hayat al-Tabi'in",
+ "tnote": "Retold in simple words from the book حياة التابعين (Hayat al-Tabi'in), Yasir al-Hamadani's selection from Imam al-Dhahabi's سير أعلام النبلاء (Siyar A'lam al-Nubala). These are reports in the books of history, and the Arabic is as the book gives it. All dates are approximate.",
+ "born": 21,
+ "died": 104,
+ "noAge": true,
+ "rad": "رحمه الله",
+ "name": "Mujahid ibn Jabr",
+ "ar": "مجاهد بن جبر"
+}

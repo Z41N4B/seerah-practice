@@ -1,0 +1,152 @@
+{
+ "short": "Sa'd ibn Mu'adh",
+ "name": "Sa'd ibn Mu'adh",
+ "ar": "سعد بن معاذ",
+ "born": -31,
+ "died": 5,
+ "noAge": true,
+ "rad": "رضي الله عنه",
+ "cover": {
+  "art": "sm_cover2",
+  "kid": "Meet Sa'd ibn Mu'adh, the chief of his tribe in Madinah! When he became Muslim, his whole tribe followed him. He was brave, fair and loyal to the Prophet ﷺ, and when he passed away, the Prophet ﷺ said: {q} Come and follow his story, one scene at a time.",
+  "adult": "Sa'd ibn Mu'adh, chief of Banu Abd al-Ashhal of the Aws, accepted Islam through Mus'ab ibn Umayr and brought his whole clan into Islam in a single day. He fought at Badr, Uhud and the Trench, and his judgement on Banu Qurayzah was the last great act of his life. The Prophet ﷺ said: {q}",
+  "facts": [
+   "Chief of Banu Abd al-Ashhal",
+   "Son of Kabshah bint Rafi'",
+   "Fought at Badr, Uhud and the Trench",
+   "The Throne shook at his death"
+  ],
+  "quotes": [
+   {
+    "ar": "اهْتَزَّ العَرْشُ لِمَوْتِ سَعْدِ بْنِ مُعَاذٍ",
+    "en": "The Throne shook at the death of Sa'd ibn Mu'adh.",
+    "by": "The Prophet ﷺ (Sahih al-Bukhari 3803)"
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "v": -2,
+   "when": "About 2 BH to 1 BH (worked out: Mus'ab ibn Umayr in Madinah)",
+   "title": "A whole tribe in one day",
+   "art": "sa_garden",
+   "kid": "Sa'd went angrily to Mus'ab ibn Umayr, who was teaching Islam in Madinah. Mus'ab asked him kindly to sit and listen, and when Sa'd heard the Qur'an, his face changed and he became Muslim. He went back to his people and said he would not speak to any of them until they believed. By evening, the whole tribe had become Muslim! (His mother Kabshah's story tells this too.)",
+   "adult": "Sent by Usayd ibn Hudayr, Sa'd came to Mus'ab ibn Umayr in anger, but Mus'ab asked him to sit and listen, recited the Qur'an, and Sa'd accepted Islam. He told his clan that speaking to any of them was forbidden to him until they believed in Allah and His Messenger, and by evening all of Banu Abd al-Ashhal had accepted Islam. (A report in the books of seerah; see Kabshah's story.)",
+   "word": [
+    "Qa'id",
+    "A leader."
+   ],
+   "pg": ""
+  },
+  {
+   "v": 5,
+   "when": "About 5 AH (worked out: after the Trench)",
+   "title": "\"Stand for your chief\"",
+   "art": "nu_trench",
+   "kid": "At the Battle of the Trench, Sa'd was hit by an arrow in his arm. He prayed that Allah would let him live long enough to see justice done to Banu Qurayzah, a tribe that had betrayed the Muslims. Later the Prophet ﷺ asked Sa'd to judge them. When Sa'd arrived, the Prophet ﷺ told the Ansar: {q} Sa'd gave his judgement, and the Prophet ﷺ said he had judged by the judgement of Allah.",
+   "adult": "At the Trench an arrow struck Sa'd in the arm, and he prayed to live until he saw Banu Qurayzah, who had broken their treaty in the Muslims' hour of greatest danger, brought to account. When they surrendered and agreed to his judgement, he was brought on a donkey, and the Prophet ﷺ said to the Ansar: {q} He gave his judgement, and the Prophet ﷺ said he had judged according to the judgement of Allah (Sahih al-Bukhari 3043).",
+   "word": [
+    "Hakam",
+    "A judge chosen by both sides."
+   ],
+   "quotes": [
+    {
+     "ar": "قُومُوا إِلَى سَيِّدِكُمْ",
+     "en": "Stand up for your chief.",
+     "by": "The Prophet ﷺ (Sahih al-Bukhari 3043)"
+    }
+   ],
+   "pg": ""
+  },
+  {
+   "v": 5,
+   "when": "About 5 AH",
+   "title": "The Throne shook",
+   "art": "ms_night",
+   "kid": "Soon after, Sa'd's wound opened again and he passed away in a tent in the mosque, where the Prophet ﷺ had been caring for him. The Prophet ﷺ said: {q} Imagine: the Throne of Allah shook with joy at the arrival of Sa'd's soul!",
+   "adult": "His wound reopened and he died in the tent pitched for him in the mosque so that the Prophet ﷺ could visit him. The Prophet ﷺ said: {q} When a fine silk garment was later admired, he told the Companions that Sa'd's handkerchiefs in Paradise were better (Sahih al-Bukhari 3802).",
+   "word": [
+    "Arsh",
+    "The Throne of Allah."
+   ],
+   "quotes": [
+    {
+     "ar": "اهْتَزَّ العَرْشُ لِمَوْتِ سَعْدِ بْنِ مُعَاذٍ",
+     "en": "The Throne shook at the death of Sa'd ibn Mu'adh.",
+     "by": "The Prophet ﷺ (Sahih al-Bukhari 3803)"
+    }
+   ],
+   "pg": ""
+  }
+ ],
+ "lessons": [
+  {
+   "t": "Listen before judging",
+   "d": "Sa'd sat and listened to Mus'ab."
+  },
+  {
+   "t": "Lead people to good",
+   "d": "His whole tribe followed him."
+  },
+  {
+   "t": "Be fair",
+   "d": "He judged by Allah's judgement."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Who taught Sa'd about Islam?",
+   "o": [
+    "Umar",
+    "Mus'ab ibn Umayr",
+    "Ali",
+    "Bilal"
+   ],
+   "a": 1,
+   "why": "Sa'd sat and listened."
+  },
+  {
+   "q": "What did the Prophet ﷺ say when Sa'd arrived to judge?",
+   "o": [
+    "Stand up for your chief",
+    "Sit down",
+    "Go home",
+    "Be quiet"
+   ],
+   "a": 0,
+   "why": "He honoured him."
+  },
+  {
+   "q": "What shook when Sa'd died?",
+   "o": [
+    "The mountains",
+    "The sea",
+    "The Throne of Allah",
+    "The mosque"
+   ],
+   "a": 2,
+   "why": "Allah honoured him."
+  }
+ ],
+ "order": [
+  {
+   "t": "A whole tribe in one day",
+   "y": "About 2 BH to 1 BH"
+  },
+  {
+   "t": "\"Stand for your chief\"",
+   "y": "About 5 AH"
+  },
+  {
+   "t": "The Throne shook",
+   "y": "About 5 AH"
+  }
+ ],
+ "orderShow": [
+  1,
+  0,
+  2
+ ],
+ "src": "Fada'il al-Sahabah",
+ "tnote": "Retold in simple words from Imam Ahmad ibn Hanbal's book فضائل الصحابة (Fada'il al-Sahabah, The Virtues of the Companions). The quotations used are ones that are also in Sahih al-Bukhari, Sahih Muslim or Musnad Ahmad; reports from the history books are marked. All dates are approximate."
+}

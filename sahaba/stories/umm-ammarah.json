@@ -1,0 +1,155 @@
+{
+ "short": "Umm Ammarah",
+ "name": "Umm Ammarah, Nusaybah bint Ka'b",
+ "ar": "أم عمارة نسيبة بنت كعب",
+ "born": -30,
+ "died": 15,
+ "noAge": true,
+ "rad": "رضي الله عنها",
+ "cover": {
+  "art": "ua_cover",
+  "kid": "Meet Umm Ammarah, one of the bravest women of the Ansar! She was one of only two women at the great pledge of al-Aqabah, and at the Battle of Uhud, when danger came close to the Prophet ﷺ, she stood by him to protect him. It is reported that he said: {q} Come and follow her story, one scene at a time.",
+  "adult": "Nusaybah bint Ka'b, Umm Ammarah, of Banu Mazin ibn an-Najjar, was one of the two women who gave the pledge at the second Aqabah, and her courage at Uhud became famous. She took part in other campaigns, and after the Prophet ﷺ went to al-Yamamah, where her son Habib had been killed by Musaylimah. Of Uhud it is reported that the Prophet ﷺ said: {q}",
+  "facts": [
+   "One of two women at the second pledge of al-Aqabah",
+   "Defended the Prophet ﷺ at Uhud",
+   "Mother of Habib ibn Zayd",
+   "Fought at al-Yamamah"
+  ],
+  "quotes": [
+   {
+    "ar": "مَا الْتَفَتُّ يَمِينًا وَلَا شِمَالًا إِلَّا وَأَنَا أَرَاهَا تُقَاتِلُ دُونِي",
+    "en": "I did not turn right or left without seeing her fighting to protect me.",
+    "by": "The Prophet ﷺ, on the day of Uhud (a report in Ibn Sa'd, al-Tabaqat al-Kubra)"
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "v": -1,
+   "when": "About 1 BH (worked out: the second pledge of al-Aqabah)",
+   "title": "A pledge at night",
+   "art": "aqaba",
+   "quotes": [
+    {
+     "ar": "وَمَعَنَا امْرَأَتَانِ مِنْ نِسَائِنَا: نُسَيْبَةُ بِنْتُ كَعْبٍ، أُمُّ عُمَارَةَ … وَأَسْمَاءُ بِنْتُ عَمْرِو بْنِ عَدِيٍّ",
+     "en": "And with us were two of our women: Nusaybah bint Ka'b, Umm Ammarah … and Asma bint Amr ibn Adi.",
+     "by": "Ka'b ibn Malik (a report in Sirat Ibn Hisham, from Ibn Ishaq)"
+    }
+   ],
+   "kid": "One night during the Hajj season, seventy-three men from Madinah crept quietly out of their camp at Mina to meet the Prophet ﷺ at a place called al-Aqabah, and promised to protect him if he came to Madinah. Ka'b ibn Malik said: {q} Umm Ammarah was one of only two women there, and she kept her promise all her life.",
+   "adult": "At the second pledge of al-Aqabah, the Muslims of Yathrib slipped out of their camp by night to meet the Prophet ﷺ in the valley by al-Aqabah. Ka'b ibn Malik said: we were seventy-three men, {q} Nusaybah came with her husband Zayd ibn Asim and her sons, and pledged herself to the cause.",
+   "word": [
+    "Bay'ah",
+    "A pledge: a solemn promise."
+   ],
+   "think": "Umm Ammarah kept her promise to the Prophet ﷺ all her life. Why is keeping promises so important?",
+   "pg": ""
+  },
+  {
+   "v": 3,
+   "when": "About 3 AH (worked out: the Battle of Uhud)",
+   "title": "A shield at Uhud",
+   "art": "ar_uhud",
+   "quotes": [
+    {
+     "ar": "مَا الْتَفَتُّ يَمِينًا وَلَا شِمَالًا إِلَّا وَأَنَا أَرَاهَا تُقَاتِلُ دُونِي",
+     "en": "I did not turn right or left without seeing her fighting to protect me.",
+     "by": "The Prophet ﷺ, on the day of Uhud (a report in Ibn Sa'd, al-Tabaqat al-Kubra)"
+    }
+   ],
+   "kid": "At the Battle of Uhud, Umm Ammarah came to bring water to the thirsty fighters and to look after the wounded. But when the Muslims were in trouble and enemies came close to the Prophet ﷺ, she stood near him with her husband and sons and helped to protect him, and she was wounded many times. It is reported that the Prophet ﷺ said: {q}",
+   "adult": "Umm Ammarah went out to Uhud to give water to the fighters and tend the wounded. When the archers left their post and the Muslims were routed, and the enemy pressed towards the Prophet ﷺ, she joined the few who stood around him, with her husband and her sons, and was wounded many times, one deep wound in her shoulder taking a year to heal. Umar is reported to have heard the Prophet ﷺ say: {q} (Reports in the books of history.)",
+   "word": [
+    "Shaja'ah",
+    "Courage: being brave for what is right."
+   ],
+   "think": "Umm Ammarah protected the Prophet ﷺ when it was most dangerous. Who do you think needs your help and protection?",
+   "pg": ""
+  },
+  {
+   "v": 12,
+   "when": "About 11 AH to 12 AH (worked out: al-Yamamah)",
+   "title": "At al-Yamamah",
+   "art": "ys_cover",
+   "kid": "Umm Ammarah's son, Habib ibn Zayd, was sent by the Prophet ﷺ with a letter to Musaylimah, the man who falsely said he was a prophet. Musaylimah killed Habib because he would not say Musaylimah was a prophet. Later, when the Muslims went to fight Musaylimah at al-Yamamah, Umm Ammarah went too, although she was older. She was badly hurt and lost her hand, but she was patient. She lived on for some years after.",
+   "adult": "Her son Habib ibn Zayd was sent by the Prophet ﷺ to Musaylimah the Liar, who had him killed when he refused to acknowledge him as a prophet. When Abu Bakr sent the army against Musaylimah, Umm Ammarah went to al-Yamamah, though no longer young. She received many wounds and lost her hand, and bore it with patience. (Reports in the books of history.) She lived some years more, and died in the time of the rightly guided caliphs; the year is not known.",
+   "word": [
+    "Thabat",
+    "Standing firm."
+   ],
+   "think": "Umm Ammarah stayed strong even after losing her son. Where do you think her strength came from?",
+   "pg": ""
+  }
+ ],
+ "lessons": [
+  {
+   "t": "Keep your promises",
+   "d": "She was true to her pledge at al-Aqabah."
+  },
+  {
+   "t": "Be brave for what is right",
+   "d": "She protected the Prophet ﷺ at Uhud."
+  },
+  {
+   "t": "Stand firm",
+   "d": "She stayed strong through loss."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "How many women were at the second pledge of al-Aqabah?",
+   "o": [
+    "Ten",
+    "Two",
+    "None",
+    "Twenty"
+   ],
+   "a": 1,
+   "why": "Umm Ammarah was one of them."
+  },
+  {
+   "q": "What did Umm Ammarah do at Uhud?",
+   "o": [
+    "She protected the Prophet ﷺ",
+    "She stayed home",
+    "She ran away",
+    "She hid"
+   ],
+   "a": 0,
+   "why": "She was wounded many times."
+  },
+  {
+   "q": "Who was Umm Ammarah's son, killed by Musaylimah?",
+   "o": [
+    "Anas",
+    "Zayd",
+    "Habib ibn Zayd",
+    "Usamah"
+   ],
+   "a": 2,
+   "why": "He would not say Musaylimah was a prophet."
+  }
+ ],
+ "order": [
+  {
+   "t": "A pledge at night",
+   "y": "About 1 BH"
+  },
+  {
+   "t": "A shield at Uhud",
+   "y": "About 3 AH"
+  },
+  {
+   "t": "At al-Yamamah",
+   "y": "About 12 AH"
+  }
+ ],
+ "orderShow": [
+  1,
+  2,
+  0
+ ],
+ "src": "Great Women of Islam",
+ "tnote": "Retold in simple words from Mahmood Ahmad Ghadanfar's English book Great Women of Islam. Where the Arabic words were found in the books of hadith and seerah, they are shown too."
+}

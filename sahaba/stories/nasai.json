@@ -1,0 +1,158 @@
+{
+ "short": "al-Nasa'i",
+ "cover": {
+  "art": "ns_cover",
+  "quotes": [
+   {
+    "ar": "أَبُو عَبْدِ الرَّحْمَنِ مُقَدَّمٌ عَلَى كُلِّ مَنْ يُذْكَرُ بِهَذَا العِلْمِ مِنْ أَهْلِ عَصْرِهِ",
+    "en": "Abu Abd al-Rahman comes before everyone known for this knowledge in his time.",
+    "by": "al-Daraqutni (a report in al-Dhahabi's Siyar A'lam al-Nubala)"
+   }
+  ],
+  "kid": "Meet Imam al-Nasa'i, from the town of Nasa! He wrote the Sunan of al-Nasa'i, one of the six famous books of hadith, and he lived in Egypt for many years. The great scholar al-Daraqutni said: {q} Come and follow his story, one scene at a time.",
+  "adult": "Ahmad ibn Shu'ayb ibn Ali al-Khurasani al-Nasa'i, Abu Abd al-Rahman, the imam, hafiz, shaykh al-Islam and critic of hadith, author of the Sunan, was born in Nasa in 215 AH. Al-Dhahabi calls him one of the oceans of knowledge, with understanding, precision, insight, criticism of narrators and fine writing. Al-Daraqutni said: {q}",
+  "facts": [
+   "Born in Nasa, 215 AH",
+   "Stayed over a year with his teacher Qutaybah",
+   "Very strict about narrators",
+   "Died 303 AH"
+  ]
+ },
+ "scenes": [
+  {
+   "v": 230,
+   "when": "About 230 AH",
+   "title": "A year with his teacher",
+   "art": "ah_road",
+   "quotes": [
+    {
+     "ar": "أَقَمْتُ عِنْدَ قُتَيْبَةَ بنِ سَعِيْدٍ سَنَةً وَشَهْرَيْنِ",
+     "en": "I stayed with Qutaybah ibn Sa'id for a year and two months.",
+     "by": "Imam al-Nasa'i (a report in al-Dhahabi's Siyar A'lam al-Nubala)"
+    }
+   ],
+   "kid": "Al-Nasa'i started learning when he was young. When he was about fifteen, he travelled to a great teacher called Qutaybah, and stayed with him to learn. He said: {q} Later he travelled to many lands, and then made his home in Egypt.",
+   "adult": "Al-Dhahabi says he sought knowledge when young, and travelled to Qutaybah in 230 AH. He said: {q} He then went to Khurasan, the Hijaz, Egypt, Iraq, the Jazirah and Syria, and settled in Egypt, living in the Lane of the Lamps.",
+   "word": [
+    "Ustadh",
+    "A teacher."
+   ],
+   "pg": ""
+  },
+  {
+   "v": 270,
+   "when": "About 250 AH to 300 AH (the book gives no single date)",
+   "title": "Stricter than al-Bukhari",
+   "art": "halaqa",
+   "kid": "Al-Nasa'i was very, very careful about who he took hadith from. Once a student asked a scholar about a man who passed on hadith. The scholar said he was trustworthy. The student said: But al-Nasa'i said he was weak! The scholar said: My son, al-Nasa'i's rules for people are even stricter than al-Bukhari's and Muslim's!",
+   "adult": "Ibn Tahir said: I asked Sa'd ibn Ali al-Zanjani about a man, and he declared him reliable. I said: al-Nasa'i declared him weak. He said: my son, Abu Abd al-Rahman has a condition for narrators stricter than that of al-Bukhari and Muslim. Al-Dhahabi says: he spoke the truth, for he weakened some of the narrators of the two Sahihs. Al-Hakim said: al-Nasa'i's words on the fiqh of hadith are many, and whoever looks into his Sunan is amazed at how good his words are. (Reports in the books of history.)",
+   "word": [
+    "Naqd",
+    "Checking carefully."
+   ],
+   "pg": ""
+  },
+  {
+   "v": 290,
+   "when": "About 280 AH to 302 AH (the book gives no single date)",
+   "title": "Brave and humble",
+   "art": "ab_mosque",
+   "kid": "The scholars of Egypt said al-Nasa'i worshipped Allah day and night. Once he went out with the governor of Egypt to free Muslim prisoners. He was brave, and he followed the Sunnah in everything. But he kept away from the governor's grand parties, and he ate simply.",
+   "adult": "Muhammad ibn al-Muzaffar said: I heard our shaykhs in Egypt describe al-Nasa'i's striving in worship night and day, and that he went out with the governor of Egypt to ransom captives, and was described as brave, upholding the Sunnah in the ransoming of the Muslims, and keeping away from the gatherings of the ruler he went out with. (A report in the books of history.)",
+   "word": [
+    "Ibadah",
+    "Worship."
+   ],
+   "pg": ""
+  },
+  {
+   "v": 303,
+   "when": "About 303 AH",
+   "title": "His last journey",
+   "art": "ad_dusk",
+   "kid": "Near the end of his life, al-Nasa'i set out for Hajj. On the way, in Damascus, some people treated him very badly and hurt him. He asked to be carried on to Makkah. He passed away in 303 AH, aged about eighty-eight.",
+   "adult": "Al-Daraqutni said: he set out for Hajj, was put through a trial in Damascus, and attained martyrdom; he said: carry me to Makkah; he was carried there and died, and was buried between al-Safa and al-Marwah, in Sha'ban 303 AH. Al-Dhahabi says the more correct report is that he was carried to al-Ramlah in Palestine and died there. Ibn Yunus said he left Egypt in Dhu al-Qa'dah 302 AH. (Reports in the books of history.)",
+   "word": [
+    "Shahid",
+    "A martyr."
+   ],
+   "pg": ""
+  }
+ ],
+ "lessons": [
+  {
+   "t": "Stay with good teachers",
+   "d": "Al-Nasa'i stayed over a year with Qutaybah."
+  },
+  {
+   "t": "Be careful what you pass on",
+   "d": "His rules were very strict."
+  },
+  {
+   "t": "Be brave and humble",
+   "d": "He helped free prisoners but kept away from luxury."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Which country did al-Nasa'i make his home?",
+   "o": [
+    "Spain",
+    "Egypt",
+    "India",
+    "Yemen"
+   ],
+   "a": 1,
+   "why": "He lived in Egypt for many years."
+  },
+  {
+   "q": "How long did al-Nasa'i stay with his teacher Qutaybah?",
+   "o": [
+    "A year and two months",
+    "One day",
+    "A week",
+    "Ten years"
+   ],
+   "a": 0,
+   "why": "He wanted to learn everything he could."
+  },
+  {
+   "q": "What did al-Nasa'i go out with the governor of Egypt to do?",
+   "o": [
+    "Hunt",
+    "Trade",
+    "Free Muslim prisoners",
+    "Build a palace"
+   ],
+   "a": 2,
+   "why": "He was brave and followed the Sunnah."
+  }
+ ],
+ "order": [
+  {
+   "t": "A year with his teacher",
+   "y": "About 230 AH"
+  },
+  {
+   "t": "Brave and humble",
+   "y": "In Egypt"
+  },
+  {
+   "t": "His last journey",
+   "y": "303 AH"
+  }
+ ],
+ "orderShow": [
+  1,
+  2,
+  0
+ ],
+ "rad": "رحمه الله",
+ "tnote": "Retold in simple words from Imam al-Dhahabi's سير أعلام النبلاء (Siyar A'lam al-Nubala). These are reports in the books of history, and the Arabic is as the book gives it. All dates are approximate.",
+ "src": "Siyar A'lam al-Nubala",
+ "born": 215,
+ "died": 303,
+ "noAge": true,
+ "name": "Imam al-Nasa'i",
+ "ar": "أحمد بن شعيب النسائي"
+}

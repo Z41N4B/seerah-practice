@@ -1,0 +1,222 @@
+{
+ "short": "Abu Talhah",
+ "name": "Abu Talhah al-Ansari (Zayd ibn Sahl)",
+ "ar": "أبو طلحة الأنصاري (زيد بن سهل)",
+ "born": -35,
+ "died": 34,
+ "noAge": true,
+ "rad": "رضي الله عنه",
+ "pages": "316–323",
+ "cover": {
+  "art": "at_cover",
+  "kid": "Meet Abu Talhah al-Ansari! His name was Zayd ibn Sahl, from Banu al-Najjar in Madinah. He was a rich man, a horseman, and one of the best archers of Madinah. He married Umm Sulaym with the most special dowry ever: his Islam. The women of Madinah used to say: {q} Come and follow his story, one scene at a time.",
+  "adult": "Zayd ibn Sahl al-Najjari, known by the kunya Abu Talhah. At the head of the chapter are the words of the women of Madinah: {q} The book gives no year for his birth or his death, so this story does not show his age.",
+  "facts": [
+   "Zayd ibn Sahl, of Banu al-Najjar",
+   "Married Umm Sulaym, mother of Anas",
+   "Shielded the Prophet ﷺ at Uhud",
+   "Book pages 316–323"
+  ],
+  "quotes": [
+   {
+    "ar": "ما عرفنا مهراً أكرم من مهر أبي طلحة لأم سليم... فلقد كان صداقها الإسلام",
+    "en": "We have never known a more precious dowry than the one Abu Talhah gave Umm Sulaym... her dowry was Islam.",
+    "by": "The women of Madinah"
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "v": -2,
+   "when": "About 2 BH (worked out: Mus'ab ibn Umayr was in Madinah)",
+   "pg": "316–317",
+   "title": "Not gold, not silver",
+   "art": "ah_gold",
+   "quotes": [
+    {
+     "ar": "بل إني أشهدك يا أبا طلحة، وأشهد الله ورسوله، أنك إن أسلمت رضيت بك زوجاً من غير ذهب ولا فضة، وجعلت إسلامك لي مهراً",
+     "en": "No. I call you to witness, Abu Talhah, and I call Allah and His Messenger to witness, that if you become Muslim, I will accept you as a husband with no gold and no silver, and I will make your Islam my dowry.",
+     "by": "Umm Sulaym"
+    }
+   ],
+   "kid": "Zayd ibn Sahl, called Abu Talhah, heard that Umm Sulaym had become a widow. He was delighted, because she was a good, wise woman with fine qualities, and he wanted to ask to marry her before anyone else did. He felt sure she would choose him: he was a fine, respected, rich man, a horseman of Banu al-Najjar and one of the best archers of Madinah. On the way to her house, he remembered that Umm Sulaym had listened to Mus'ab ibn Umayr, the teacher from Makkah, and had believed in Muhammad. But he told himself: So what? Her husband who died was still on the religion of his forefathers. When he arrived, her son Anas was there. He asked to marry her. She said: A man like you, Abu Talhah, is not turned down. But I will not marry you, because you are a disbeliever. Abu Talhah thought she was just making excuses, and had chosen a richer man. He asked: What is stopping you? Gold and silver? She said: Gold and silver?! He said: Yes. She said: {q}",
+   "adult": "Zayd ibn Sahl al-Najjari, known as Abu Talhah, learned that al-Rumaysa' bint Milhan al-Najjariyya, known as Umm Sulaym, had become without a husband after her husband died, and he was almost flying with joy at the news. No wonder: Umm Sulaym was a chaste, composed lady, of sound mind and complete qualities. He resolved to hurry to ask for her before anyone who wished for women like her got there first. Abu Talhah was confident that Umm Sulaym would not prefer any of her suitors to him: he was a man of complete manhood, high standing that people looked up to, and great wealth, besides being the horseman of Banu al-Najjar and one of the renowned archers of Yathrib. Abu Talhah went to Umm Sulaym's house, and on the way he remembered that Umm Sulaym had heard the words of this preacher from Makkah, Mus'ab ibn Umayr, believed in Muhammad and followed his religion. But before long he said to himself: and what of that? Was her husband who died not holding to the religion of his fathers, turning away from Muhammad and his call?! Abu Talhah reached Umm Sulaym's house and asked permission to come in; she permitted him, her son Anas being present, and he offered himself to her. She said: a man like you, Abu Talhah, is not turned down; but I will not marry you, for you are a disbelieving man. Abu Talhah thought she was making excuses, and that she had preferred another man to him, richer or of a mightier tribe. He said to her: by Allah, this is not what stops you from me, Umm Sulaym. She said: then what stops me?! He said: the yellow and the white... gold and silver. She said: gold and silver?! He said: yes. She said: {q}",
+   "word": [
+    "Mahr",
+    "The gift a husband gives his bride when they marry."
+   ],
+   "think": "Umm Sulaym wanted Abu Talhah's Islam more than any gold. What did she care about most?"
+  },
+  {
+   "v": -1,
+   "when": "About 2 BH to 1 BH",
+   "pg": "318–319",
+   "title": "Worshipping a tree trunk?",
+   "art": "dd_axe",
+   "quotes": [
+    {
+     "ar": "ألست تعلم يا أبا طلحة أن إلهك الذي تعبده من دون الله قد نبت من الأرض؟!... أفلا تشعر بالخجل وأنت تعبد جذع شجرة جعلت بعضه لك إلهاً، بينما جعل غيرك بعضه الآخر وقوداً يصطلي له بناره أو يخبز عليه عجينه؟",
+     "en": "Don't you know, Abu Talhah, that the god you worship instead of Allah grew out of the ground?!... Aren't you ashamed to worship a tree trunk, when you made part of it into a god for yourself, while someone else made the other part into firewood to warm himself at, or to bake his bread on?",
+     "by": "Umm Sulaym"
+    }
+   ],
+   "kid": "As soon as Abu Talhah heard this, he thought of the idol he had made from fine wood, as the leaders of his people did. Umm Sulaym wanted to strike while the iron was hot, so she went on: {q} He said: Yes. She said: If you become Muslim, Abu Talhah, I will accept you as my husband, and I want no other dowry from you except Islam. He asked: Who will teach me Islam? She said: I will. He asked: How? She said: Say the word of truth: bear witness that there is no god but Allah and that Muhammad is the Messenger of Allah. Then go home, break your idol and throw it away. Abu Talhah's face lit up with joy, and he said: I bear witness that there is no god but Allah, and I bear witness that Muhammad is the Messenger of Allah. Then he married Umm Sulaym. The Muslims used to say: We have never heard of a more precious dowry than Umm Sulaym's: she made her dowry Islam. From that day, Abu Talhah gave all his great gifts to serving Islam. He was one of the seventy who pledged to the Prophet ﷺ at al-Aqabah, with his wife Umm Sulaym, and one of the twelve leaders the Prophet ﷺ chose that night over the Muslims of Madinah.",
+   "adult": "As soon as Abu Talhah heard Umm Sulaym's words, his mind turned to his idol, which he had made from precious wood and kept for himself, as the masters of his people did. But Umm Sulaym wanted to strike the iron while it was still hot, so she went on: {q} He said: yes. She said: if you become Muslim, Abu Talhah, I will accept you as a husband, and I want from you no dowry but Islam. He said: and who will bring me to Islam? She said: I will. He said: how? She said: speak the word of truth: bear witness that there is no god but Allah and that Muhammad is the Messenger of Allah, then go to your house, smash your idol and throw it away. Abu Talhah's face lit up with joy, and he said: I bear witness that there is no god but Allah, and I bear witness that Muhammad is the Messenger of Allah. Then he married Umm Sulaym, and the Muslims used to say: we have never heard of a dowry more precious than Umm Sulaym's, for she made her dowry Islam. From that day Abu Talhah came under the banner of Islam and put all his outstanding abilities in its service. He was one of the seventy who pledged to the Messenger of Allah ﷺ at the pledge of al-Aqabah (the pledge made at Mina before the Hijra), with his wife Umm Sulaym; and he was one of the twelve leaders whom the Messenger ﷺ put in charge that night over the Muslims of Yathrib. Then he was present with the Messenger of Allah ﷺ at all his battles, and did his very best in them.",
+   "word": [
+    "Bay'ah",
+    "A pledge: a promise of loyalty, made by shaking hands."
+   ],
+   "think": "Umm Sulaym used clever, simple words to help Abu Talhah think. How can we explain the truth kindly and wisely?"
+  },
+  {
+   "v": 3,
+   "when": "About 3 AH (worked out: Uhud)",
+   "pg": "319–321",
+   "title": "My chest before your chest",
+   "art": "sd_bows",
+   "quotes": [
+    {
+     "ar": "انثر سهامك بين يدي أبي طلحة، ولا تمض بها هارباً",
+     "en": "Scatter your arrows in front of Abu Talhah, and do not run away with them.",
+     "by": "The Prophet ﷺ"
+    },
+    {
+     "ar": "بأبي أنت وأمي، لا تشرف عليهم فيصيبوك، إن نحري دون نحرك، وصدري دون صدرك، وجعلت فداك",
+     "en": "May my father and mother be your ransom! Do not look out at them, or they will hit you. My throat is in front of your throat, and my chest in front of your chest. May I be your ransom.",
+     "by": "Abu Talhah"
+    }
+   ],
+   "kid": "Abu Talhah loved the Prophet ﷺ with a love that filled every part of his heart. He could never look at him enough, and never get tired of listening to him. When he was alone with him, he would kneel in front of him and say: My life for your life, and my face to protect your face. On the day of Uhud, when the Muslims scattered and the idolaters attacked the Prophet ﷺ from every side, breaking his tooth and wounding his face, and liars shouted that Muhammad had been killed, only a few stayed firm with him, and Abu Talhah was at the front of them. He stood in front of the Prophet ﷺ like a mountain, while the Prophet ﷺ stood behind him, using him as a shield. He strung his bow, which never missed, and shot arrow after arrow at the enemy, defending the Prophet ﷺ. When a Muslim soldier ran past with a bag of arrows, the Prophet ﷺ called out to him: {q} The Prophet ﷺ would lean out from behind Abu Talhah to see where his arrows were landing, and Abu Talhah would push him back, afraid for him, saying: {q} Abu Talhah kept defending the Prophet ﷺ until he had broken three bows. Then the battle was over, and Allah kept His Prophet ﷺ safe.",
+   "adult": "Abu Talhah loved the Messenger of Allah ﷺ with a love that reached the depths of his heart and ran through his veins with the blood. He could never have his fill of looking at him, nor quench his thirst for listening to his sweet talk. If he was alone with him, he would kneel before him and say to him: my life for your life, and my face as a shield for your face. When it was the day of Uhud, and the Muslims fell away from the Messenger of Allah ﷺ, and the idolaters came at him from every side, broke his tooth, split his forehead and wounded his lip, and made the blood flow on his face, until the rumour-mongers spread the false claim that Muhammad had been killed, the Muslims grew weaker still and turned their backs to the enemies of Allah. At that, only a small group remained firm with the Messenger of Allah ﷺ, at their head Abu Talhah. Abu Talhah set himself in front of the Messenger of Allah ﷺ like a firm mountain, while the Prophet ﷺ stood behind him, using him as a shield. Then Abu Talhah strung his bow, which never let him down, set on it his arrows that never missed, and began defending the Messenger of Allah with them and shooting the soldiers of the idolaters one after another. The Prophet ﷺ would lean out from behind Abu Talhah to see where his arrows landed, and he would push him back, out of fear for him, and say to him: {q} One of the Muslim soldiers would pass by the Messenger of Allah ﷺ in flight, with a quiver of arrows with him, and the Prophet would call to him: {q} Abu Talhah kept defending the Messenger of Allah ﷺ until he had broken three bows, and killed of the idolater soldiers as many as Allah willed him to kill. Then the battle cleared, and Allah kept His Prophet safe and protected him with His protection.",
+   "word": [
+    "Fida'",
+    "Giving yourself to protect someone else."
+   ],
+   "think": "Abu Talhah used his own body to shield the Prophet ﷺ. How do we show love for the Prophet ﷺ today?"
+  },
+  {
+   "v": 34,
+   "when": "About 24 AH to 35 AH (worked out: Uthman was caliph)",
+   "pg": "322–323",
+   "title": "Light or heavy",
+   "art": "at_island",
+   "quotes": [
+    {
+     "ar": "انْفِرُوا خِفَافًا وَثِقَالًا",
+     "en": "Go forth, whether light or heavy...",
+     "by": "Allah, in the Qur'an: Surat at-Tawbah 9:41 (English: Sahih International)"
+    }
+   ],
+   "kid": "Abu Talhah lived his life fasting and striving, and died fasting and striving. It is said that after the Prophet ﷺ passed away, he fasted for about thirty years, except on the days of Eid when fasting is not allowed. He lived until he was a very old man, but his age did not stop him from going out for Allah. When Uthman ibn Affan was the leader, the Muslims set out on a sea journey to fight, and Abu Talhah got ready to go with them. His sons said: May Allah have mercy on you, father! You are a very old man now. You fought alongside the Messenger of Allah ﷺ, Abu Bakr and Umar. Why not rest, and let us fight in your place? He said: Allah, the Mighty and Majestic, says: {q} He has called all of us out, old and young, and did not give us an age limit. And he insisted on going. While the old man was on the ship with the Muslim army in the middle of the sea, he became very ill and passed away. The Muslims looked for an island to bury him on, but did not find one for seven days, and all that time Abu Talhah lay among them as if he were asleep, with nothing about him changed. In the middle of the sea, far from his family and his home, Abu Talhah was buried. But how could being far from people hurt him, when he was close to Allah?",
+   "adult": "Abu Talhah lived his life fasting and striving, and died likewise fasting and striving. It is reported of him that he stayed fasting for about thirty years after the death of the Messenger of Allah ﷺ, not breaking his fast except on the days of the Eids, when fasting is forbidden; and that his life lasted until he became a very old man, but his old age did not stand in the way of his continuing to strive in the way of Allah, travelling the wide lands of the earth to raise His word and honour His religion. One example of that is that the Muslims resolved on a campaign at sea in the caliphate of Uthman ibn Affan, and Abu Talhah began preparing to go out with the Muslim army. His sons said to him: may Allah have mercy on you, father; you have become a very old man, you fought with the Messenger of Allah ﷺ, Abu Bakr and Umar; why do you not settle into rest and leave us to fight for you? He said: Allah, Mighty and Majestic, says: {q} He has called us all out, old and young, and has not set us an age. Then he refused anything but going out. While the very old man Abu Talhah was aboard the ship with the soldiers of the Muslims in the middle of the sea, he fell ill with a severe illness and left life. The Muslims began looking for an island to bury him on, and did not come across one until after seven days, while Abu Talhah lay laid out among them as if asleep, nothing about him having changed. In the middle of the sea, far from family and homeland, far from kin and home, Abu Talhah was buried. And how could his being far from people harm him, as long as he was near to Allah, Mighty and Majestic?",
+   "word": [
+    "Sawm",
+    "Fasting: not eating or drinking from dawn until sunset, for Allah."
+   ],
+   "think": "Abu Talhah said Allah gave no age limit for doing good. What good things can you do at your age?"
+  }
+ ],
+ "lessons": [
+  {
+   "t": "Faith is worth more than gold",
+   "d": "Umm Sulaym's dowry was Abu Talhah's Islam."
+  },
+  {
+   "t": "Explain the truth wisely",
+   "d": "She helped him see his idol was only wood."
+  },
+  {
+   "t": "Love the Prophet ﷺ",
+   "d": "\"My chest before your chest.\""
+  },
+  {
+   "t": "Give your best for Allah",
+   "d": "Abu Talhah gave his life and his wealth in the way of Allah."
+  },
+  {
+   "t": "No age limit for good",
+   "d": "Very old, he still went out for Allah."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What was Umm Sulaym's dowry?",
+   "o": [
+    "Gold",
+    "Abu Talhah's Islam",
+    "A garden",
+    "A camel"
+   ],
+   "a": 1,
+   "why": "She said: I will make your Islam my dowry."
+  },
+  {
+   "q": "What was Abu Talhah's idol made from?",
+   "o": [
+    "Wood from a tree",
+    "Gold",
+    "Stone",
+    "Silver"
+   ],
+   "a": 0,
+   "why": "Umm Sulaym said someone else might burn the rest of that tree as firewood."
+  },
+  {
+   "q": "What did Abu Talhah do at Uhud?",
+   "o": [
+    "Stayed in Madinah",
+    "Ran away",
+    "Shielded the Prophet ﷺ and shot arrows",
+    "Looked after the camels"
+   ],
+   "a": 2,
+   "why": "He broke three bows defending the Prophet ﷺ."
+  },
+  {
+   "q": "Where did Abu Talhah and Umm Sulaym pledge to the Prophet ﷺ?",
+   "o": [
+    "In Yemen",
+    "At Badr",
+    "In the market",
+    "At al-Aqabah"
+   ],
+   "a": 3,
+   "why": "They were among the seventy at the pledge of al-Aqabah."
+  },
+  {
+   "q": "Where was Abu Talhah buried?",
+   "o": [
+    "On an island, during a sea journey",
+    "In Madinah",
+    "At Uhud",
+    "In Makkah"
+   ],
+   "a": 0,
+   "why": "After seven days, he was found unchanged, as if asleep."
+  }
+ ],
+ "order": [
+  {
+   "t": "Not gold, not silver",
+   "y": "About 2 BH"
+  },
+  {
+   "t": "Worshipping a tree trunk?",
+   "y": "About 1 BH"
+  },
+  {
+   "t": "My chest before your chest",
+   "y": "About 3 AH"
+  },
+  {
+   "t": "Light or heavy",
+   "y": "In Uthman's time"
+  }
+ ],
+ "orderShow": [
+  2,
+  0,
+  3,
+  1
+ ]
+}

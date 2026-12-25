@@ -1,0 +1,343 @@
+{
+ "short": "Umm Salamah",
+ "name": "Umm Salamah",
+ "ar": "أم سلمة",
+ "born": -25,
+ "died": 60,
+ "rad": "رضي الله عنها",
+ "pages": "47–55",
+ "cover": {
+  "art": "us_cover",
+  "kid": "Meet Umm Salamah! Her real name was Hind. Her father was so generous that people called him the Traveller's Food, because anyone who travelled with him never needed to bring food. Umm Salamah and her husband, Abu Salamah, were some of the very first Muslims. She was patient through some of the hardest days anyone could have, and in the end Allah made her a Mother of the Believers. Come and follow her story, one scene at a time.",
+  "adult": "Umm Salamah, and what will make you know who Umm Salamah is?! Her father was one of the chiefs of Makhzum, the well-regarded clan, and one of the famous generous men of the Arabs, so much so that he was called Zad al-Rakib, the Traveller's Provision, because riders never needed to take provisions if they headed for his home or travelled in his company. Her husband was Abdullah ibn Abd al-Asad, one of the ten who were first to Islam: before him only Abu Bakr al-Siddiq and a small group, not even as many as the fingers of two hands, had become Muslim. Her name was Hind, but she was called by the kunya Umm Salamah, and the kunya won out over her name.",
+  "facts": [
+   "Daughter of Abu Umayyah",
+   "From Makkah, of Banu Makhzum",
+   "Her name was Hind",
+   "Book pages 47–55"
+  ],
+  "quotes": []
+ },
+ "scenes": [
+  {
+   "v": -11,
+   "when": "About 11 BH",
+   "pg": "47",
+   "title": "Among the first",
+   "art": "zh_kaaba",
+   "kid": "Umm Salamah became Muslim together with her husband, Abu Salamah, so she was one of the very first women to believe too. As soon as people heard, the Quraysh went wild with anger and started to hurt them. Their cruelty could shake solid rocks! But Umm Salamah and her husband did not get weak, and they did not give in.",
+   "adult": "Umm Salamah became Muslim with her husband, so she too was one of the women who were first to Islam. No sooner had the news of the Islam of Umm Salamah and her husband spread than Quraysh flared up in fury, and began pouring on them a cruelty that would shake solid rocks. But they did not weaken, nor give in, nor hesitate.",
+   "word": [
+    "Sabiqun",
+    "The first ones: the people who became Muslim very early."
+   ],
+   "think": "What helps someone stay strong when others are unkind to them?"
+  },
+  {
+   "v": -8,
+   "when": "About 8 BH (worked out: the first move to Abyssinia)",
+   "pg": "48",
+   "title": "Far away in Abyssinia",
+   "art": "ar_sea",
+   "kid": "When things became too hard, the Prophet ﷺ let his companions move to Abyssinia, and Umm Salamah and her husband were among the first to go. She left behind her big house in Makkah, her family and her people's honour, all for Allah. The king of Abyssinia, the Najashi, kept them safe. But she missed Makkah, where the revelation came down, and she longed for the Prophet ﷺ.",
+   "adult": "When the harm grew severe and the Messenger ﷺ gave his companions permission to emigrate to Abyssinia, they were in the vanguard of the emigrants. Umm Salamah and her husband went to lands of exile, leaving behind in Makkah her lofty house, her high standing and her ancient lineage, counting all of that with Allah, and holding it small beside His pleasure. Even with the protection that Umm Salamah and her companions found with the Najashi (may Allah brighten his face in Paradise), longing for Makkah, where the revelation came down, and yearning for the Messenger of Allah ﷺ, the source of guidance, tore at her heart and at her husband's.",
+   "word": [
+    "Hijra",
+    "Leaving your home and moving somewhere else for the sake of Allah."
+   ],
+   "think": "Umm Salamah gave up her nice home for Allah. What does that show about her?"
+  },
+  {
+   "v": -7,
+   "when": "About 7 BH (worked out: after Hamzah and Umar became Muslim)",
+   "pg": "48",
+   "title": "Back to Makkah",
+   "art": "ub_makkah",
+   "kid": "Then news reached Abyssinia that there were many more Muslims in Makkah now, that Hamzah and Umar had become Muslim, and that the Quraysh had stopped hurting them. So some of the Muslims, Umm Salamah and her husband among them, went home. But the news was not really true. The Quraysh became even crueller than before.",
+   "adult": "Then news kept reaching the emigrants in Abyssinia that the Muslims in Makkah had grown many, that the Islam of Hamzah ibn Abd al-Muttalib and Umar ibn al-Khattab had made them strong, and that Quraysh had held back some of its harm. A group of them resolved to return to Makkah, driven by longing, and Umm Salamah and her husband were in the vanguard of those who returned. But the returners soon found that the news was exaggerated, and that the leap the Muslims had made after the Islam of Hamzah and Umar had been met by Quraysh with a bigger attack. The idolaters invented new ways to torment and terrify the Muslims, and made them taste a violence they had never known before.",
+   "word": [
+    "Rumour",
+    "News that people pass on, which may not be true."
+   ],
+   "think": "Why is it important to check if news is true?"
+  },
+  {
+   "v": -1,
+   "when": "About 1 BH (worked out: just before the Hijra)",
+   "pg": "49–50",
+   "title": "Torn apart",
+   "art": "us_split",
+   "quotes": [
+    {
+     "ar": "ففرق بيني وبين زوجي وبين ابني في ساعة",
+     "en": "So I was parted from my husband and from my son, in one single hour.",
+     "by": "Umm Salamah"
+    }
+   ],
+   "kid": "When the Prophet ﷺ let the Muslims move to Madinah, Umm Salamah and her husband wanted to be the first to go. Abu Salamah got a camel ready, put Umm Salamah on it with their little son Salamah in her lap, and led the camel out. But men from Umm Salamah's family stopped them. They said Abu Salamah could go, but he could not take their daughter, and they pulled her away. Then Abu Salamah's family got angry and said they would take the little boy, because he was their son. They pulled little Salamah between them until his arm was hurt, and they took him. Abu Salamah had to go to Madinah alone. Umm Salamah said: {q}",
+   "adult": "When the Messenger ﷺ gave his companions permission to emigrate to Madinah, Umm Salamah and her husband resolved to be the first of the emigrants, fleeing with their religion and escaping the harm of Quraysh. But their emigration was not as easy as they imagined; it left behind it a tragedy beside which every tragedy seems small. Umm Salamah told the story. When Abu Salamah resolved to go to Madinah, he prepared a camel for her, lifted her onto it, put their little child Salamah in her lap, and set off leading the camel, stopping for nothing. Before they left Makkah, men of her people, Banu Makhzum, saw them, blocked their way and said to Abu Salamah that he could do as he liked with himself, but what about this wife of his? She was their daughter, so why should they let him take her from them and travel through the lands with her? They leapt on him and tore her away from him. When her husband's people, Banu Abd al-Asad, saw them taking her and her child, they became furious and said that, by Allah, they would not leave the child with her after they had torn her away from their man; he was their son and they had more right to him. They began pulling her child Salamah between them in front of her, until they pulled his arm out of place, and took him. In moments she found herself torn apart and alone: her husband heading to Madinah, fleeing with his religion and himself; her child snatched by Banu Abd al-Asad from her hands, hurt and broken; and she herself held by her people Banu Makhzum. She said: {q}",
+   "word": [
+    "Sabr",
+    "Patience: staying calm and trusting Allah when something is very hard."
+   ],
+   "think": "Umm Salamah lost her husband and her son in one hour. How do you think she kept going?"
+  },
+  {
+   "v": 0,
+   "when": "About 1 BH to 1 AH (worked out: she says a year, or nearly a year)",
+   "pg": "50–51",
+   "title": "A year of tears",
+   "art": "zh_dawn",
+   "quotes": [
+    {
+     "ar": "ألا تطلقون هذه المسكينة؟! فرقتم بينها وبين زوجها وبين ولدها",
+     "en": "Won't you let this poor woman go?! You have parted her from her husband and from her child.",
+     "by": "A man of her father's family, to her people"
+    }
+   ],
+   "kid": "From that day on, every morning Umm Salamah went out to the place where it had happened, in a valley called al-Abtah. She sat there and remembered, and cried until night came. She did this for a whole year, or nearly a year. Then a man from her own family passed by, felt sorry for her, and said to her people: {q} He kept talking to them until their hearts softened. They told her she could go to her husband if she wanted. Kind people also spoke to Abu Salamah's family, and they gave her little son back to her.",
+   "adult": "From that day she went out every morning to al-Abtah and sat in the place that had seen her tragedy, calling back the picture of the moments when she was cut off from her child and her husband, and she would go on weeping until night covered her. She stayed like that for a year, or nearly a year, until a man of her cousins passed by, was pained by her state and felt mercy for her, and said to her people: {q} He kept on softening their hearts and drawing out their sympathy until they told her to join her husband if she wished. But how could she join her husband in Madinah and leave her child, a piece of her heart, in Makkah with Banu Abd al-Asad? How could her grief calm down or her tears dry, while she was in the land of the Hijra and her little child was in Makkah and she knew nothing of him? Some people saw the grief she was suffering, their hearts softened towards her, and they spoke to Banu Abd al-Asad about her, and won their sympathy for her, and they gave her son Salamah back to her.",
+   "word": [
+    "Rahma",
+    "Mercy: feeling sorry for someone and wanting to help them."
+   ],
+   "think": "The man who felt sorry for Umm Salamah spoke up for her. When could you speak up for someone?"
+  },
+  {
+   "v": 1,
+   "when": "About 1 AH",
+   "pg": "51–52",
+   "title": "A kind guide",
+   "art": "us_camel",
+   "quotes": [
+    {
+     "ar": "فوالله ما صحبت رجلاً من العرب قط أكرم منه ولا أشرف",
+     "en": "By Allah, I never travelled with any man of the Arabs more noble than him, or more honourable.",
+     "by": "Umm Salamah, about Uthman ibn Talhah"
+    }
+   ],
+   "kid": "Umm Salamah did not want to wait for someone to travel with. She got her camel ready, put her son in her lap, and set off for Madinah all alone, with nobody else at all. At a place called al-Tan'im she met Uthman ibn Talhah. He was not a Muslim yet. He asked where she was going, and when he heard she was alone except for Allah and her little son, he said he would not leave her until she reached Madinah. He took her camel's rope and led it. Whenever they stopped, he made the camel kneel and went away behind a tree so she could get down in private. When it was time to go on, he got the camel ready, stepped away, and came back to lead it once she was on. Umm Salamah said: {q} When they could see the village of Quba, near Madinah, he told her that her husband was there, and he went back to Makkah.",
+   "adult": "She did not wait in Makkah to find someone to travel with, fearing that something unexpected would hold her back from joining her husband. So she hurried to prepare her camel, put her child in her lap, and set out towards Madinah, wanting her husband, with not one of Allah's creatures with her. As soon as she reached al-Tan'im (a place three miles from Makkah) she met Uthman ibn Talhah (he was keeper of the House of Allah before Islam; he became Muslim with Khalid ibn al-Walid, was at the conquest of Makkah, and the Messenger gave him the key of the Ka'bah; on the day he went with Umm Salamah he was an idolater). He asked her where she was going, daughter of Zad al-Rakib. She said she wanted her husband in Madinah. He asked whether anyone was with her. She said no, by Allah, except Allah, and then this little son of hers. He swore he would never leave her until she reached Madinah, took the halter of her camel and set off leading her. She said: {q} When he reached a stopping place he would make her camel kneel and then move away from her, until when she had got down and stood on the ground he would come, take the load off the camel, lead it to a tree and tie it there, then go off to another tree and lie down in its shade. When it was time to move on he would get the camel ready, bring it to her, then move away and tell her to ride, and when she was settled on it he would come and lead it. He did this every day until they reached Madinah. When he looked at a village in Quba of Banu Amr ibn Awf (a village on the edge of Madinah, two miles away), he told her that her husband was in this village, to enter it with the blessing of Allah, and then he turned back to Makkah.",
+   "word": [
+    "Khitam",
+    "A camel's halter: the rope you use to lead it."
+   ],
+   "think": "Uthman was kind to Umm Salamah even before he was Muslim. What can we learn from him?"
+  },
+  {
+   "v": 3,
+   "when": "About 2 AH to 3 AH",
+   "pg": "52",
+   "title": "Badr, then Uhud",
+   "art": "ar_uhud",
+   "kid": "The family was together again after such a long time apart, and Umm Salamah was so happy. Then things happened quickly. Abu Salamah fought at Badr, and the Muslims won. Then he fought bravely at Uhud, but he was badly wounded. He looked after the wound, and it seemed to get better, but it was not really healed inside. It opened again, and Abu Salamah became ill in bed.",
+   "adult": "The scattered family came together after a long separation; Umm Salamah's eyes were gladdened by her husband, and Abu Salamah was happy with his wife and child. Then events began to pass quickly, like the blink of an eye. Here was Badr: Abu Salamah was present at it and came back with the Muslims, who had won a clear victory. And here was Uhud: he plunged into it after Badr and fought there with great courage, but came out of it with a serious wound. He kept treating it until it seemed to have healed, but the wound had closed over something bad underneath. Before long it opened again and kept Abu Salamah in bed.",
+   "word": [
+    "Jurh",
+    "A wound: a cut or injury to the body."
+   ],
+   "think": "How do you think Umm Salamah helped Abu Salamah when he was ill?"
+  },
+  {
+   "v": 4,
+   "when": "About 4 AH (worked out: some time after Uhud)",
+   "pg": "52–53",
+   "title": "What the Prophet ﷺ taught",
+   "art": "us_lamp",
+   "quotes": [
+    {
+     "ar": "لا تصيب أحداً مصيبة، فيسترجع عند ذلك ويقول: اللهم عندك احتسبت مصيبتي هذه. اللهم أخلفني خيراً منها، إلا أعطاه الله عز وجل...",
+     "en": "No hardship strikes anyone who then says \"To Allah we belong and to Him we return\", and says: O Allah, with You I seek the reward for this hardship of mine; O Allah, give me something better than it in its place, except that Allah, Mighty and Majestic, gives it to him...",
+     "by": "The Prophet ﷺ, as Abu Salamah told Umm Salamah"
+    },
+    {
+     "ar": "اللهم اغفر لأبي سلمة، وارفع درجته في المقربين. واخلفه في عقبه في الغابرين. واغفر لنا وله يا رب العالمين. وأفسح له في قبره، ونور له فيه",
+     "en": "O Allah, forgive Abu Salamah, and raise his rank among those brought near. Care, in his place, for those he leaves behind. Forgive us and him, O Lord of the worlds. Make his grave wide for him, and give him light in it.",
+     "by": "The Prophet ﷺ, at Abu Salamah's side"
+    }
+   ],
+   "kid": "While Abu Salamah was ill, he told Umm Salamah something he had heard the Prophet ﷺ say: {q} Abu Salamah stayed in bed for some days. One morning the Prophet ﷺ came to visit him, and before he had even left the house, Abu Salamah passed away. The Prophet ﷺ gently closed his eyes, looked up to the sky and said: {q}",
+   "adult": "While Abu Salamah was being treated for his wound, he said to his wife that he had heard the Messenger of Allah ﷺ say: {q} (Istirja' is saying: To Allah we belong and to Him we return.) Abu Salamah stayed in his sickbed for some days. One morning the Messenger of Allah ﷺ came to visit him, and his visit had hardly ended, and he had hardly passed the door of the house, when Abu Salamah left this life. The Prophet ﷺ closed his companion's eyes with his own noble hands, raised his gaze to the sky and said: {q} (The line about those he leaves behind means: be a replacement for him to his children and family.)",
+   "word": [
+    "Istirja'",
+    "Saying: inna lillahi wa inna ilayhi raji'un, \"To Allah we belong and to Him we return.\""
+   ],
+   "think": "What can we say when something sad happens to us?"
+  },
+  {
+   "v": 4,
+   "when": "About 4 AH (worked out)",
+   "pg": "53–54",
+   "title": "Who could be better?",
+   "art": "us_night",
+   "quotes": [
+    {
+     "ar": "اللهم عندك أحتسب مصيبتي هذه...",
+     "en": "O Allah, with You I seek the reward for this hardship of mine...",
+     "by": "Umm Salamah"
+    }
+   ],
+   "kid": "Umm Salamah remembered what Abu Salamah had told her from the Prophet ﷺ, and she said: {q} But she found the next part hard: O Allah, give me something better than it. She kept asking herself: who could be better than Abu Salamah? But soon she finished the whole dua. All the Muslims were very sad for her, and they called her the widow of the Arabs. In Madinah she had nobody from her family except her little children, like baby birds with no feathers yet.",
+   "adult": "As for Umm Salamah, she remembered what Abu Salamah had told her from the Messenger of Allah ﷺ, and said: {q} But her heart was not at ease to say: O Allah, give me something better than it in its place, because she kept asking herself who could be better than Abu Salamah. Yet before long she completed the dua. The Muslims grieved for Umm Salamah's loss as they had grieved for no one's before, and they called her Ayyim al-Arab (an ayyim is a woman who has lost her husband), for she had no one of her own in Madinah except little children, like the chicks of the sandgrouse (chicks that have not yet grown their feathers).",
+   "word": [
+    "Dua",
+    "Asking Allah for something."
+   ],
+   "think": "Umm Salamah made the dua even when it was hard to believe. What does that teach us about trusting Allah?"
+  },
+  {
+   "v": 4,
+   "when": "About 4 AH (worked out: after her time of waiting)",
+   "pg": "54–55",
+   "title": "Mother of the Believers",
+   "art": "zh_door",
+   "quotes": [
+    {
+     "ar": "يا رسول الله، إن في خلالاً ثلاثاً: فأنا امرأة شديدة الغيرة فأخاف أن ترى مني شيئاً يغضبك فيعذبني الله به. وأنا امرأة قد دخلت في السن. وأنا امرأة ذات عيال",
+     "en": "O Messenger of Allah, there are three things in me. I am a very jealous woman, and I fear you will see something from me that angers you, and Allah will punish me for it. And I am a woman who has grown older. And I am a woman with children.",
+     "by": "Umm Salamah"
+    },
+    {
+     "ar": "أما ما ذكرت من غيرتك فإني أدعو الله عز وجل أن يذهبها عنك. وأما ما ذكرت من السن فقد أصابني مثل الذي أصابك. وأما ما ذكرت من العيال، فإنما عيالك عيالي",
+     "en": "As for what you said about your jealousy, I will ask Allah, Mighty and Majestic, to take it away from you. As for what you said about age, what has happened to you has happened to me too. And as for what you said about children, your children are my children.",
+     "by": "The Prophet ﷺ"
+    }
+   ],
+   "kid": "The Muslims of Makkah and Madinah all felt they should help Umm Salamah. When her time of waiting after Abu Salamah's death was nearly over, Abu Bakr asked to marry her, but she said no. Then Umar asked, and she said no to him too. Then the Prophet ﷺ himself asked to marry her! She said: {q} The Prophet ﷺ answered: {q} So the Prophet ﷺ married Umm Salamah, and Allah answered her dua and gave her someone better than Abu Salamah. From that day she was not only Salamah's mother: she became a mother for all the believers.",
+   "adult": "The Muhajirun and the Ansar alike felt Umm Salamah's right over them. Her time of mourning for Abu Salamah had hardly ended when Abu Bakr al-Siddiq came forward to ask for her in marriage for himself, and she would not accept. Then Umar ibn al-Khattab came forward, and she turned him down as she had turned down his companion. Then the Messenger of Allah ﷺ came forward, and she said to him: {q} He ﷺ said: {q} Then the Messenger of Allah ﷺ married Umm Salamah, and Allah answered her dua and gave her in place of Abu Salamah someone better than him. From that day Hind al-Makhzumiyya was no longer the mother of Salamah alone; she became a mother of all the believers. May Allah brighten the face of Umm Salamah in Paradise, and be pleased with her and please her.",
+   "word": [
+    "Umm al-Muminin",
+    "Mother of the Believers: the title of each of the Prophet's ﷺ wives."
+   ],
+   "think": "How did Allah answer Umm Salamah's dua?"
+  },
+  {
+   "v": 6,
+   "when": "About 6 AH (worked out: al-Hudaybiyyah)",
+   "title": "Wise advice at al-Hudaybiyyah",
+   "art": "zk_tent",
+   "quotes": [
+    {
+     "ar": "يَا نَبِيَّ اللَّهِ، أَتُحِبُّ ذَلِكَ؟ اخْرُجْ ثُمَّ لَا تُكَلِّمْ أَحَدًا مِنْهُمْ كَلِمَةً، حَتَّى تَنْحَرَ بُدْنَكَ، وَتَدْعُوَ حَالِقَكَ فَيَحْلِقَكَ",
+     "en": "O Prophet of Allah, do you want them to do that? Go out, and do not say a word to any of them until you have sacrificed your animals and called your barber to shave your head.",
+     "by": "Umm Salamah (Sahih al-Bukhari 2731)"
+    }
+   ],
+   "kid": "At al-Hudaybiyyah, the Muslims were very sad that they could not go into Makkah that year. The Prophet ﷺ told them to sacrifice their animals and shave their heads, but they were so upset that nobody moved, even when he said it three times. He went into his tent and told Umm Salamah. She gave him wise advice: {q} He did just that, and when the people saw him, they all got up and did the same!",
+   "adult": "When the treaty of al-Hudaybiyyah was concluded, the Prophet ﷺ told his Companions to sacrifice and shave, but not one of them rose, though he said it three times. He went in to Umm Salamah and told her what had happened. She said: {q} He went out, spoke to no one, sacrificed his animals and called his barber; and when they saw it, they rose, sacrificed and began shaving one another. (Great Women of Islam tells this too.)",
+   "word": [
+    "Mashwarah",
+    "Asking for advice, and giving good advice."
+   ],
+   "pg": ""
+  }
+ ],
+ "lessons": [
+  {
+   "t": "Be patient",
+   "d": "Umm Salamah waited a whole year for her family, and never gave up on Allah."
+  },
+  {
+   "t": "Say the dua for hard times",
+   "d": "The Prophet ﷺ taught: To Allah we belong and to Him we return; O Allah, reward me and give me something better."
+  },
+  {
+   "t": "Trust Allah",
+   "d": "She could not imagine anyone better than Abu Salamah, but she said the dua, and Allah gave her the Prophet ﷺ."
+  },
+  {
+   "t": "Be kind to people in trouble",
+   "d": "Her cousin spoke up for her, and Uthman ibn Talhah guided her safely to Madinah."
+  },
+  {
+   "t": "Allah comes before comfort",
+   "d": "She left her fine home and her family twice for the sake of Allah."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What was Umm Salamah's real name?",
+   "o": [
+    "Hind",
+    "Ramlah",
+    "Asma",
+    "Zaynab"
+   ],
+   "a": 0,
+   "why": "Her name was Hind, but everyone called her Umm Salamah."
+  },
+  {
+   "q": "What happened when she tried to leave for Madinah with her husband?",
+   "o": [
+    "They lost their way",
+    "A storm stopped them",
+    "Their families pulled them apart",
+    "Their camel ran away"
+   ],
+   "a": 2,
+   "why": "Her family took her, his family took their son, and Abu Salamah had to go on alone."
+  },
+  {
+   "q": "Who led her camel all the way to Madinah?",
+   "o": [
+    "Abu Bakr",
+    "Uthman ibn Talhah",
+    "Her brother",
+    "Umar"
+   ],
+   "a": 1,
+   "why": "Uthman ibn Talhah, who was not yet a Muslim, led her camel and was kind and respectful the whole way."
+  },
+  {
+   "q": "What did Abu Salamah teach her from the Prophet ﷺ?",
+   "o": [
+    "A poem",
+    "A song for travelling",
+    "How to ride a camel",
+    "A dua to say when something sad happens"
+   ],
+   "a": 3,
+   "why": "To say: To Allah we belong and to Him we return, and to ask Allah for something better."
+  },
+  {
+   "q": "What did the Prophet ﷺ say about her children?",
+   "o": [
+    "They should stay in Makkah",
+    "Your children are my children",
+    "They were too many",
+    "They should go to Abyssinia"
+   ],
+   "a": 1,
+   "why": "He told her: your children are my children."
+  }
+ ],
+ "order": [
+  {
+   "t": "Far away in Abyssinia",
+   "y": "About 8 BH"
+  },
+  {
+   "t": "Torn apart",
+   "y": "About 1 BH"
+  },
+  {
+   "t": "A kind guide",
+   "y": "About 1 AH"
+  },
+  {
+   "t": "Badr, then Uhud",
+   "y": "About 2 AH to 3 AH"
+  },
+  {
+   "t": "Mother of the Believers",
+   "y": "About 4 AH"
+  }
+ ],
+ "orderShow": [
+  2,
+  4,
+  0,
+  3,
+  1
+ ]
+}

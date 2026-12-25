@@ -1,0 +1,140 @@
+{
+ "short": "Zayd",
+ "cover": {
+  "art": "tb_za2",
+  "quotes": [
+   {
+    "ar": "لَقَدْ رَأَيْتُنَا فِي مَجْلِسِ زَيْدِ بنِ أَسْلَمَ أَرْبَعِيْنَ فَقِيْهاً، أَدْنَى خَصلَةٍ فِيْنَا التَّوَاسِي بِمَا فِي أَيْدِيْنَا",
+    "en": "There were forty scholars of us in the circle of Zayd ibn Aslam, and the least of our qualities was sharing whatever we had with one another.",
+    "by": "Abu Hazim (a report in al-Dhahabi's Siyar A'lam al-Nubala)"
+   }
+  ],
+  "kid": "Meet Zayd ibn Aslam of Madinah! His father Aslam had been the freed slave of the caliph Umar. Zayd taught in the Prophet's ﷺ mosque, and great scholars, even Ali Zayn al-Abidin and Imam Malik, sat and learnt with him. His friend Abu Hazim said: {q}",
+  "adult": "Zayd ibn Aslam al-Adawi al-Umari of Madinah, the imam, proof and faqih, narrated from his father Aslam, the freed slave of Umar, and from Ibn Umar, Jabir, Salamah ibn al-Akwa' and Anas, and from Ata ibn Yasar, Ali ibn al-Husayn and Ibn al-Musayyib. From him narrated Malik, al-Thawri, al-Awza'i, Ibn Uyaynah and his sons. He had a circle of learning in the Prophet's ﷺ mosque. Abu Hazim said: {q} His birth year is not given, so it is only a guess.",
+  "facts": [
+   "Son of Umar's freed slave",
+   "Taught in the Prophet's ﷺ mosque",
+   "Teacher of Imam Malik",
+   "Died about 136 AH"
+  ]
+ },
+ "scenes": [
+  {
+   "v": 75,
+   "when": "About 60 AH to 78 AH (worked out: before Jabir died)",
+   "title": "The son of Umar's helper",
+   "art": "ab_mosque",
+   "kid": "Zayd's father Aslam had served the caliph Umar ibn al-Khattab and been set free by him. Aslam taught his son everything he remembered about Umar. Zayd also learnt from the Companions Abdullah ibn Umar, Jabir ibn Abdullah and Anas ibn Malik.",
+   "adult": "Zayd narrated from his father Aslam, the freed slave of Umar, and from Abdullah ibn Umar, Jabir ibn Abdullah, Salamah ibn al-Akwa' and Anas ibn Malik. (Al-Dhahabi gives his teachers; the dates are worked out.)",
+   "word": [
+    "Wala'",
+    "The bond between a freed slave and the one who freed him."
+   ],
+   "pg": ""
+  },
+  {
+   "v": 110,
+   "when": "About 90 AH to 136 AH (the book gives no single date)",
+   "title": "A circle with no arguing",
+   "art": "halaqa",
+   "quotes": [
+    {
+     "ar": "إِنَّمَا يَجْلِسُ الرَّجُلُ إِلَى مَنْ يَنْفَعُه فِي دِيْنِه",
+     "en": "A man sits with whoever benefits him in his religion.",
+     "by": "Ali ibn al-Husayn, when asked why he sat with Zayd (a report in al-Dhahabi's Siyar A'lam al-Nubala)"
+    }
+   ],
+   "kid": "Zayd's circle in the Prophet's ﷺ mosque was full of scholars, and they shared everything they had with each other. Abu Hazim said he never saw two of them arguing about something useless! Ali Zayn al-Abidin, the great-grandson of the Prophet ﷺ, used to sit with Zayd. When people asked him why, he said: {q}",
+   "adult": "Abu Hazim said he never saw two people in Zayd's gathering disputing, nor quarrelling over a hadith that did not benefit them. Al-Bukhari said: Ali ibn al-Husayn used to sit with Zayd ibn Aslam, and was spoken to about it, and said: {q} Zayd also had a tafsir of the Qur'an, passed on by his son Abd al-Rahman.",
+   "word": [
+    "Majlis",
+    "A gathering for learning."
+   ],
+   "pg": ""
+  },
+  {
+   "v": 136,
+   "when": "About 136 AH",
+   "title": "A friend's grief",
+   "art": "ad_dusk",
+   "kid": "Abu Hazim loved Zayd so much that he used to say: May Allah never show me the day Zayd dies! There is no one left I trust more with my religion. When the news of Zayd's death came, Abu Hazim was so struck with grief that he could not even go to the funeral. Zayd passed away in about 136 AH.",
+   "adult": "Abu Hazim used to say: may Allah not show me the day of Zayd ibn Aslam; there is no one left whom I am more content with for my religion and myself. When the news of Zayd's death came he was struck down, and could not attend. Zayd's son dated his death to Dhu al-Hijjah 136 AH. More than two hundred of his hadith are known.",
+   "word": [
+    "Ukhuwwah",
+    "Brotherhood for the sake of Allah."
+   ],
+   "pg": ""
+  }
+ ],
+ "lessons": [
+  {
+   "t": "Sit with people who help your deen",
+   "d": "Even Zayn al-Abidin sat with Zayd."
+  },
+  {
+   "t": "Share what you have",
+   "d": "His students shared everything."
+  },
+  {
+   "t": "Don't argue over useless things",
+   "d": "Zayd's circle stayed peaceful."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Whose freed slave was Zayd's father?",
+   "o": [
+    "Umar ibn al-Khattab",
+    "Abu Bakr",
+    "Ali",
+    "Uthman"
+   ],
+   "a": 0,
+   "why": "His name was Aslam."
+  },
+  {
+   "q": "Where did Zayd teach?",
+   "o": [
+    "In a palace",
+    "In the Prophet's ﷺ mosque",
+    "In a market",
+    "In Kufa"
+   ],
+   "a": 1,
+   "why": "In Madinah."
+  },
+  {
+   "q": "What did Zayd's students never do?",
+   "o": [
+    "Smile",
+    "Share",
+    "Argue over useless things",
+    "Learn"
+   ],
+   "a": 2,
+   "why": "They shared everything instead."
+  }
+ ],
+ "order": [
+  {
+   "t": "The son of Umar's helper",
+   "y": "As a young man"
+  },
+  {
+   "t": "A friend's grief",
+   "y": "About 136 AH"
+  }
+ ],
+ "orderShow": [
+  1,
+  0
+ ],
+ "src": "Siyar A'lam al-Nubala",
+ "tnote": "Retold in simple words from Imam al-Dhahabi's سير أعلام النبلاء (Siyar A'lam al-Nubala). These are reports in the books of history, and the Arabic is as the book gives it. Where words are also in Sahih al-Bukhari or Sahih Muslim, the number is given. All dates are approximate.",
+ "born": 50,
+ "died": 136,
+ "noAge": true,
+ "rad": "رحمه الله",
+ "name": "Zayd ibn Aslam",
+ "ar": "زيد بن أسلم"
+}

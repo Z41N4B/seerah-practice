@@ -1,0 +1,133 @@
+{
+ "short": "Ibn Awn",
+ "cover": {
+  "art": "tb_ia",
+  "quotes": [
+   {
+    "ar": "صَحِبْتُ ابْنَ عَوْنٍ أَرْبَعًا وَعِشْرِينَ سَنَةً، فَمَا أَعْلَمُ أَنَّ المَلَائِكَةَ كَتَبَتْ عَلَيْهِ خَطِيئَةً",
+    "en": "I was with Ibn Awn for twenty-four years, and I do not know of a single sin the angels wrote against him.",
+    "by": "Kharijah ibn Mus'ab (a report in al-Dhahabi's Siyar A'lam al-Nubala)"
+   }
+  ],
+  "kid": "Meet Abdullah ibn Awn of Basra! He learnt from al-Hasan, Ibn Sirin, al-Sha'bi and many more. He was so good that his friend said: {q} That means he never saw him do anything wrong or speak badly about anyone.",
+  "adult": "Abdullah ibn Awn ibn Artaban al-Muzani of Basra, born in 66 AH, narrated from al-Sha'bi, al-Hasan, Ibn Sirin, al-Qasim, Mujahid and others. Al-Dhahabi said he had no equal in his time in asceticism and righteousness, and Ibn Mahdi said no one in Iraq knew the Sunnah better. Kharijah ibn Mus'ab said: {q}",
+  "facts": [
+   "Student of Ibn Sirin and al-Hasan",
+   "Never heard backbiting anyone",
+   "A hidden hero in battle",
+   "Died about 151 AH"
+  ]
+ },
+ "scenes": [
+  {
+   "v": 100,
+   "when": "About 90 AH to 151 AH (the book gives no single date)",
+   "title": "The hidden hero",
+   "art": "ib_tents",
+   "kid": "Ibn Awn went to fight in the land of the Romans. A Roman soldier came out and called for someone to fight him one to one. A Muslim rider went out and beat him, then quietly went back into the crowd with his helmet on, so no one would know who he was. A man followed him, and when the rider took off his helmet to wipe his face, it was Ibn Awn! He did not want any praise.",
+   "adult": "Mufaddal ibn Lahiq said: we were in the land of the Romans, and a Roman came out calling for single combat. A man went out and killed him, then went back among the people. I kept close to him to find out who he was, with his helmet on; then he took off the helmet to wipe his face, and it was Ibn Awn.",
+   "word": [
+    "Ikhlas",
+    "Doing good only for Allah."
+   ],
+   "pg": ""
+  },
+  {
+   "v": 120,
+   "when": "About 90 AH to 151 AH (the book gives no single date)",
+   "title": "He would not speak badly",
+   "art": "ib_council",
+   "kid": "A governor called Bilal had been very unfair to Ibn Awn. Everyone was talking about how bad Bilal was, but Ibn Awn would not join in. He said that a person who keeps talking about how he was wronged can end up being the one in the wrong! He would rather leave it to Allah.",
+   "adult": "People spoke much about Bilal ibn Abi Burdah and his injustice, but Ibn Awn refused to join in, though Bilal had treated him badly; he said a man may be wronged and keep speaking about it until he becomes the wrongdoer. Qurrah ibn Khalid said: we used to marvel at the scrupulousness of Ibn Sirin, until Ibn Awn made us forget it.",
+   "word": [
+    "Hifz al-lisan",
+    "Guarding your tongue."
+   ],
+   "pg": ""
+  },
+  {
+   "v": 151,
+   "when": "About 151 AH",
+   "title": "A happy dream",
+   "art": "ad_dusk",
+   "kid": "Ibn Awn always wished to see the Prophet ﷺ in a dream. He did not see him until a little before he died, and he was so, so happy! He passed away in Basra in about 151 AH.",
+   "adult": "Bakkar ibn Muhammad said: I accompanied him for a long time and never heard him swear an oath, true or false; he smelled good and wore soft clothes, and he longed to see the Prophet ﷺ in a dream, and did not see him until shortly before his death, and was overjoyed. He died in 151 AH.",
+   "word": [
+    "Shawq",
+    "Longing for someone you love."
+   ],
+   "pg": ""
+  }
+ ],
+ "lessons": [
+  {
+   "t": "Hide your good deeds",
+   "d": "He hid his face after the fight."
+  },
+  {
+   "t": "Don't speak badly about people",
+   "d": "Even those who wronged you."
+  },
+  {
+   "t": "Love the Prophet ﷺ",
+   "d": "He longed to see him."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Why did Ibn Awn keep his helmet on after the fight?",
+   "o": [
+    "So no one would praise him",
+    "It was cold",
+    "He forgot",
+    "To look strong"
+   ],
+   "a": 0,
+   "why": "He wanted reward only from Allah."
+  },
+  {
+   "q": "What would Ibn Awn not do?",
+   "o": [
+    "Pray",
+    "Speak badly about people",
+    "Read",
+    "Help others"
+   ],
+   "a": 1,
+   "why": "He guarded his tongue."
+  },
+  {
+   "q": "Who did Ibn Awn wish to see in a dream?",
+   "o": [
+    "A king",
+    "His teacher",
+    "The Prophet ﷺ",
+    "A friend"
+   ],
+   "a": 2,
+   "why": "And he did, before he died."
+  }
+ ],
+ "order": [
+  {
+   "t": "The hidden hero",
+   "y": "In the land of the Romans"
+  },
+  {
+   "t": "A happy dream",
+   "y": "About 151 AH"
+  }
+ ],
+ "orderShow": [
+  1,
+  0
+ ],
+ "src": "Hayat al-Tabi'in",
+ "tnote": "Retold in simple words from the book حياة التابعين (Hayat al-Tabi'in), Yasir al-Hamadani's selection from Imam al-Dhahabi's سير أعلام النبلاء (Siyar A'lam al-Nubala). These are reports in the books of history, and the Arabic is as the book gives it. All dates are approximate.",
+ "born": 66,
+ "died": 151,
+ "noAge": true,
+ "rad": "رحمه الله",
+ "name": "Abdullah ibn Awn",
+ "ar": "عبد الله بن عون"
+}

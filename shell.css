@@ -1,0 +1,85 @@
+/* Shared look for every page: colours, text, header, menu, buttons, settings.
+   Dark colours follow the device, unless the reader picks Light or Dark in Settings (data-theme). */
+:root{
+  color-scheme:light;
+  --paper:#f7f2e9; --paper-2:#eee5d3; --ink:#2b2620; --ink-soft:#6a6053; --rule:#ddd2c0; --sheet:#fffaf1;
+  --orange:#e8922a; --brown:#8b5a30; --teal:#1d9a93; --green:#2f8f57; --gold:#d9a521; --purple:#8a6f9e; --rose:#c07587; --navy:#2f62c0; --indigo:#4b4fa8;
+  --accent:#237a45; --on-accent:#fff; --accent-soft:#e3efdf; --gold-text:#805800; --star:#b27a00;
+  --tint:black;
+  --shadow:0 1px 2px rgba(70,50,20,.06),0 6px 20px rgba(70,50,20,.07);
+  --font-display:'Baloo 2','Trebuchet MS',sans-serif;
+  --font-body:'Nunito',system-ui,-apple-system,'Segoe UI',sans-serif;
+  --font-ar:'Amiri','Traditional Arabic','Geeza Pro',serif;
+  --tabbar:0px;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    color-scheme:dark;
+    --paper:#1c1814; --paper-2:#2a241d; --ink:#efe6d6; --ink-soft:#b3a694; --rule:#3a3229; --sheet:#26211b;
+    --orange:#f2a549; --brown:#c28c5a; --teal:#3dbdb5; --green:#46b574; --gold:#f0c040; --purple:#b49ac6; --rose:#dc98a8; --navy:#5b8ae0; --indigo:#8f93e6;
+    --accent:#5cc487; --on-accent:#10221a; --accent-soft:#22352a; --gold-text:#f0c040; --star:#f0c040; --tint:white;
+    --shadow:0 1px 2px rgba(0,0,0,.3),0 6px 20px rgba(0,0,0,.25);
+  }
+}
+:root[data-theme="dark"]{
+  color-scheme:dark;
+  --paper:#1c1814; --paper-2:#2a241d; --ink:#efe6d6; --ink-soft:#b3a694; --rule:#3a3229; --sheet:#26211b;
+  --orange:#f2a549; --brown:#c28c5a; --teal:#3dbdb5; --green:#46b574; --gold:#f0c040; --purple:#b49ac6; --rose:#dc98a8; --navy:#5b8ae0; --indigo:#8f93e6;
+  --accent:#5cc487; --on-accent:#10221a; --accent-soft:#22352a; --gold-text:#f0c040; --star:#f0c040; --tint:white;
+  --shadow:0 1px 2px rgba(0,0,0,.3),0 6px 20px rgba(0,0,0,.25);
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--font-body);line-height:1.5}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer;-webkit-tap-highlight-color:transparent}
+[hidden]{display:none!important}
+.i{width:1.5em;height:1.5em;flex:none;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.skip{position:absolute;left:-999px;top:8px;z-index:99;background:var(--ink);color:var(--paper);padding:10px 16px;border-radius:12px}
+.skip:focus{left:8px}
+
+/* Header and menu. On phones the menu is a bar at the bottom of the screen. */
+.top{display:flex;align-items:center;gap:8px;max-width:1120px;margin:0 auto;padding:calc(10px + env(safe-area-inset-top,0px)) max(16px,env(safe-area-inset-right,0px)) 10px max(16px,env(safe-area-inset-left,0px))}
+.top .brand{display:flex;align-items:center;gap:10px;margin-right:auto;min-height:44px;font-family:var(--font-display);font-weight:700;font-size:1.2rem;color:var(--ink);text-decoration:none}
+.top .brand img{width:36px;height:36px;border-radius:10px;border:1px solid var(--rule)}
+.menu{display:flex;gap:4px}
+.menu a{display:flex;align-items:center;gap:8px;min-height:44px;padding:0 14px;border-radius:999px;color:var(--ink-soft);font-weight:700;font-size:.95rem;text-decoration:none}
+.menu a:hover{color:var(--ink);background:var(--paper-2)}
+.menu a[aria-current]{color:var(--accent);background:var(--accent-soft)}
+.iconbtn{display:grid;place-items:center;width:44px;height:44px;padding:0;border:0;border-radius:50%;background:none;color:var(--ink-soft)}
+.iconbtn:hover{background:var(--paper-2);color:var(--ink)}
+@media (max-width:760px){
+  :root{--tabbar:calc(60px + env(safe-area-inset-bottom,0px))}
+  .menu{position:fixed;inset:auto 0 0;z-index:44;gap:0;height:var(--tabbar);padding:0 6px env(safe-area-inset-bottom,0px);background:var(--sheet);border-top:1px solid var(--rule)}
+  .menu a,.menu a:hover{flex:1;flex-direction:column;justify-content:center;gap:1px;padding:0;border-radius:0;background:none;font-size:.75rem}
+  .menu a[aria-current]{background:none}
+  .menu .i{width:24px;height:24px}
+}
+
+/* Buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:10px 20px;border:1px solid transparent;border-radius:14px;background:var(--accent);color:var(--on-accent);font-weight:700;text-decoration:none;transition:transform .1s,background .15s,border-color .15s}
+.btn:hover{background:color-mix(in srgb,var(--accent) 88%,var(--tint))}
+.btn:active{transform:scale(.98)}
+.btn.quiet{background:var(--sheet);color:var(--ink);border-color:var(--rule)}
+.btn.quiet:hover{border-color:var(--ink-soft)}
+.btn[aria-pressed="true"]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.btn:disabled{opacity:.55;cursor:default}
+.seg{display:inline-flex;gap:2px;padding:3px;border-radius:14px;background:var(--paper-2)}
+.seg button{min-width:44px;min-height:40px;padding:4px 12px;border:0;border-radius:11px;background:none;font-weight:700;font-size:.92rem}
+.seg button[aria-pressed="true"]{background:color-mix(in srgb,var(--sheet) 91%,white);box-shadow:0 1px 3px rgba(0,0,0,.18);color:var(--accent)}
+
+/* Settings */
+dialog{color:var(--ink)}
+dialog:modal{overscroll-behavior:contain}
+dialog::backdrop{background:rgba(20,14,6,.5);overflow:hidden;overscroll-behavior:contain}
+.panel{width:min(480px,calc(100vw - 24px));max-height:min(88dvh,760px);padding:20px;border:1px solid var(--rule);border-radius:22px;background:var(--sheet);box-shadow:0 20px 60px rgba(0,0,0,.3)}
+.panel h1{margin:0;font-family:var(--font-display);font-size:1.5rem;line-height:1.2}
+.panel h2{margin:20px 0 4px;font-family:var(--font-display);font-size:1.08rem}
+.panel p{margin:0 0 10px;color:var(--ink-soft);font-size:.95rem}
+.panelhead{display:flex;align-items:center;justify-content:space-between}
+.panel .row{display:flex;flex-wrap:wrap;gap:8px}
+.panel progress{width:100%;height:8px;accent-color:var(--accent)}
+.toast{position:fixed;left:50%;bottom:calc(var(--tabbar) + 88px);z-index:90;transform:translateX(-50%);width:max-content;max-width:calc(100vw - 32px);padding:12px 18px;border-radius:14px;background:var(--ink);color:var(--paper);font-weight:700;box-shadow:0 8px 28px rgba(0,0,0,.3)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{transition-duration:.01ms!important;animation-duration:.01ms!important;scroll-behavior:auto!important}}

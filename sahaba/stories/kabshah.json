@@ -1,0 +1,148 @@
+{
+ "short": "Kabshah",
+ "name": "Kabshah bint Rafi', Umm Sa'd",
+ "ar": "كبشة بنت رافع (أم سعد)",
+ "born": -50,
+ "died": 6,
+ "noAge": true,
+ "rad": "رضي الله عنها",
+ "cover": {
+  "art": "kb_cover",
+  "kid": "Meet Kabshah, the mother of the great leader Sa'd ibn Mu'adh! She became Muslim with her whole tribe in Madinah, and she gave two sons for the sake of Allah. When Sa'd passed away, the Prophet ﷺ said: {q} Come and follow her story, one scene at a time.",
+  "adult": "Kabshah bint Rafi', Umm Sa'd, of the Khazraj, was the mother of Sa'd ibn Mu'adh, chief of Banu Abd al-Ashhal, and of Amr ibn Mu'adh. Ibn Sa'd counts her among the women who gave the pledge. She lost Amr at Uhud and Sa'd after the Trench, and bore both losses with patience. Of Sa'd the Prophet ﷺ said: {q}",
+  "facts": [
+   "Mother of Sa'd ibn Mu'adh",
+   "Gave the pledge to the Prophet ﷺ",
+   "Her son Amr was martyred at Uhud",
+   "A mother of great patience"
+  ],
+  "quotes": [
+   {
+    "ar": "اهْتَزَّ العَرْشُ لِمَوْتِ سَعْدِ بْنِ مُعَاذٍ",
+    "en": "The Throne shook at the death of Sa'd ibn Mu'adh.",
+    "by": "The Prophet ﷺ (Sahih al-Bukhari 3803)"
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "v": -2,
+   "when": "About 2 BH to 1 BH (worked out: Mus'ab ibn Umayr in Madinah)",
+   "title": "A whole tribe becomes Muslim",
+   "art": "sa_garden",
+   "kid": "When Mus'ab ibn Umayr came to Madinah to teach Islam, Kabshah's son Sa'd ibn Mu'adh, the chief of their tribe, went to him angrily. But Mus'ab asked him kindly to sit and listen, and when Sa'd heard the Qur'an, he became Muslim. He went back to his people and said he would not speak to any of them until they believed in Allah and His Messenger ﷺ. By the evening, the whole tribe of Banu Abd al-Ashhal had become Muslim, and Kabshah was among them!",
+   "adult": "After Usayd ibn Hudayr accepted Islam through Mus'ab ibn Umayr, he sent Sa'd ibn Mu'adh to him, and Sa'd too was won over by Mus'ab's courtesy and the recitation of the Qur'an. Returning to his clan, Sa'd told them that he would not speak to man or woman among them until they believed in Allah and His Messenger, and by evening every man and woman of Banu Abd al-Ashhal had accepted Islam. (A report in the books of seerah.) Kabshah, his mother, became one of the women who pledged allegiance.",
+   "word": [
+    "Qa'id",
+    "A leader: someone people follow."
+   ],
+   "think": "Sa'd's people followed him into Islam. How can we lead others to good by our example?",
+   "pg": ""
+  },
+  {
+   "v": 3,
+   "when": "About 3 AH (worked out: the Battle of Uhud)",
+   "title": "Patient at Uhud",
+   "art": "ar_uhud",
+   "kid": "At the Battle of Uhud, Kabshah's son Amr ibn Mu'adh was martyred. When the army came back to Madinah, Kabshah ran out to see if the Prophet ﷺ was safe. Seeing that he was alive, she found the strength to be patient about her own son. She knew that Amr was a martyr, in Paradise.",
+   "adult": "At Uhud, Kabshah's son Amr ibn Mu'adh was martyred. When the Prophet ﷺ returned to Madinah, she came out hurrying to see him, and on finding him safe is reported to have said that, having seen him safe, her own loss was made light; he comforted her over the martyrs of her family. (A report in the books of history.)",
+   "word": [
+    "Ihtisab",
+    "Being patient and hoping for reward from Allah."
+   ],
+   "think": "Kabshah cared about the Prophet ﷺ even when she had lost her son. What helped her to be patient?",
+   "pg": ""
+  },
+  {
+   "v": 5,
+   "when": "About 5 AH (worked out: after the Trench and Banu Qurayzah)",
+   "title": "The Throne shook",
+   "art": "ms_night",
+   "quotes": [
+    {
+     "ar": "اهْتَزَّ العَرْشُ لِمَوْتِ سَعْدِ بْنِ مُعَاذٍ",
+     "en": "The Throne shook at the death of Sa'd ibn Mu'adh.",
+     "by": "The Prophet ﷺ (Sahih al-Bukhari 3803)"
+    }
+   ],
+   "kid": "At the Battle of the Trench, Sa'd ibn Mu'adh was hit by an arrow in his arm. He was looked after in a tent in the Prophet's ﷺ mosque, but soon afterwards he passed away. Kabshah wept for her son. The Prophet ﷺ told everyone how great Sa'd was in Allah's sight: {q} Imagine: the Throne of Allah shook with joy for Sa'd's soul!",
+   "adult": "Sa'd ibn Mu'adh was struck by an arrow in the arm at the Trench, and after the judgement on Banu Qurayzah his wound reopened and he died. His mother mourned him, and the Prophet ﷺ spoke of his rank with Allah: {q} When a fine silk garment was later admired by the Companions, he told them that Sa'd's handkerchiefs in Paradise were better (Sahih al-Bukhari 3802). The year of Kabshah's own death is not known.",
+   "word": [
+    "Arsh",
+    "The Throne of Allah."
+   ],
+   "think": "Sa'd was so loved by Allah that the Throne shook. What good deeds do you think made him so special?",
+   "pg": ""
+  }
+ ],
+ "lessons": [
+  {
+   "t": "Lead by example",
+   "d": "Her son brought a whole tribe to Islam."
+  },
+  {
+   "t": "Be patient in loss",
+   "d": "She bore the loss of two sons."
+  },
+  {
+   "t": "Allah honours the righteous",
+   "d": "The Throne shook for Sa'd."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Who was Kabshah's famous son?",
+   "o": [
+    "Abu Bakr",
+    "Sa'd ibn Mu'adh",
+    "Mus'ab",
+    "Bilal"
+   ],
+   "a": 1,
+   "why": "He was the chief of Banu Abd al-Ashhal."
+  },
+  {
+   "q": "Who taught Islam to Sa'd in Madinah?",
+   "o": [
+    "Mus'ab ibn Umayr",
+    "Umar",
+    "Ali",
+    "Abu Hurayrah"
+   ],
+   "a": 0,
+   "why": "Mus'ab asked him kindly to sit and listen."
+  },
+  {
+   "q": "What did the Prophet ﷺ say when Sa'd died?",
+   "o": [
+    "The sun stopped",
+    "It rained",
+    "The Throne shook",
+    "The mountains moved"
+   ],
+   "a": 2,
+   "why": "It shows how much Allah honoured him."
+  }
+ ],
+ "order": [
+  {
+   "t": "A whole tribe becomes Muslim",
+   "y": "Before the Hijrah"
+  },
+  {
+   "t": "Patient at Uhud",
+   "y": "About 3 AH"
+  },
+  {
+   "t": "The Throne shook",
+   "y": "About 5 AH"
+  }
+ ],
+ "orderShow": [
+  1,
+  2,
+  0
+ ],
+ "src": "Great Women of Islam",
+ "tnote": "Retold in simple words from Mahmood Ahmad Ghadanfar's English book Great Women of Islam. Where the Arabic words were found in the books of hadith and seerah, they are shown too."
+}

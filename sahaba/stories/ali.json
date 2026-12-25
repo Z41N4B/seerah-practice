@@ -1,0 +1,227 @@
+{
+ "short": "Ali",
+ "name": "Ali ibn Abi Talib",
+ "ar": "علي بن أبي طالب",
+ "born": -23,
+ "died": 40,
+ "rad": "رضي الله عنه",
+ "cover": {
+  "art": "al2_cover",
+  "kid": "Meet Ali ibn Abi Talib, the Prophet's ﷺ cousin! He grew up in the Prophet's ﷺ home and believed in him when he was still a boy. He was brave, wise and full of knowledge, he married the Prophet's ﷺ daughter Fatimah, and he became the fourth caliph. The Prophet ﷺ told him: {q} Come and follow his story, one scene at a time.",
+  "adult": "Ali ibn Abi Talib, the Prophet's ﷺ cousin, was raised in his household and accepted Islam as a boy. He married Fatimah and was the father of al-Hasan and al-Husayn; he was famed for his courage at Khaybar, his knowledge and his judgement, and was one of the ten promised Paradise and the fourth caliph. The Prophet ﷺ told him: {q}",
+  "facts": [
+   "The Prophet's ﷺ cousin",
+   "Husband of Fatimah",
+   "One of the ten promised Paradise",
+   "The fourth caliph"
+  ],
+  "quotes": [
+   {
+    "ar": "أَمَا تَرْضَى أَنْ تَكُونَ مِنِّي بِمَنْزِلَةِ هَارُونَ مِنْ مُوسَى",
+    "en": "Are you not pleased to be to me what Harun was to Musa?",
+    "by": "The Prophet ﷺ, to Ali (Sahih al-Bukhari 3706)"
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "v": -12,
+   "when": "About 12 BH (worked out: the first revelation)",
+   "title": "A boy who believed",
+   "art": "kj_cover",
+   "kid": "When Ali was a little boy, there was a hard year in Makkah, and the Prophet ﷺ took him into his own home to help his uncle Abu Talib. So Ali grew up with the Prophet ﷺ and Khadijah. When the first revelation came, Ali was about ten years old, and he believed straight away. He was the first boy to become Muslim.",
+   "adult": "In a year of hardship the Prophet ﷺ took Ali, the young son of his uncle Abu Talib, into his own household, and he grew up there. When revelation began he was about ten, and he accepted Islam at once; he is counted the first of the boys to believe. (Reports in the books of seerah, cited by al-Suyuti.)",
+   "word": [
+    "Sabiq",
+    "One who is early to do good."
+   ],
+   "pg": ""
+  },
+  {
+   "v": 0,
+   "when": "About year 0 (the Hijrah)",
+   "title": "In the Prophet's ﷺ bed",
+   "art": "ib_mat",
+   "kid": "On the night the Prophet ﷺ left Makkah for the Hijrah, his enemies waited outside his house to attack him. The Prophet ﷺ asked Ali to sleep in his bed, wrapped in his green cloak, so they would think he was still there. Ali bravely did it! The Prophet ﷺ slipped away safely. In the morning, Ali gave back to the people of Makkah all the things they had left with the Prophet ﷺ to keep safe, and then he too went to Madinah.",
+   "adult": "On the night of the Hijrah, when Quraysh posted men at his door, the Prophet ﷺ told Ali to lie in his bed wrapped in his green Hadrami cloak, and went out unseen. Ali stayed behind in Makkah to return to their owners the things people had left in the Prophet's ﷺ safekeeping, and then made the hijrah himself. (Reports in the books of seerah.)",
+   "word": [
+    "Amanah",
+    "Something trusted to you, to keep safe and give back."
+   ],
+   "pg": ""
+  },
+  {
+   "v": 2,
+   "when": "About 2 AH (worked out: after his marriage to Fatimah)",
+   "title": "\"Get up, Abu Turab!\"",
+   "art": "ad_mosque",
+   "quotes": [
+    {
+     "ar": "قُمْ أَبَا تُرَابٍ، قُمْ أَبَا تُرَابٍ",
+     "en": "Get up, Abu Turab! Get up, Abu Turab!",
+     "by": "The Prophet ﷺ, to Ali (Sahih al-Bukhari 441)"
+    }
+   ],
+   "kid": "Ali married the Prophet's ﷺ daughter Fatimah. One day the Prophet ﷺ came to their house and could not find Ali. He was told Ali was asleep in the mosque. The Prophet ﷺ went and found him lying there, with dust all over him because his cloak had slipped off. The Prophet ﷺ gently wiped the dust off him, saying: {q} It means Father of Dust! Ali loved this nickname more than any other.",
+   "adult": "After his marriage to Fatimah, the Prophet ﷺ came to her house one day and did not find Ali; she said there had been some disagreement and he had gone out. Someone found him asleep in the mosque, and the Prophet ﷺ came to him as he lay with his cloak fallen from his side and dust on him, and began wiping it off him, saying: {q} Sahl ibn Sa'd said that no name was dearer to Ali.",
+   "word": [
+    "Kunyah",
+    "A nickname that begins with Abu or Umm."
+   ],
+   "pg": ""
+  },
+  {
+   "v": 7,
+   "when": "About 7 AH (worked out: Khaybar)",
+   "title": "The banner at Khaybar",
+   "art": "jf_khaybar",
+   "quotes": [
+    {
+     "ar": "لَأُعْطِيَنَّ الرَّايَةَ غَدًا رَجُلًا يُفْتَحُ عَلَى يَدَيْهِ، يُحِبُّ اللَّهَ وَرَسُولَهُ، وَيُحِبُّهُ اللَّهُ وَرَسُولُهُ",
+     "en": "Tomorrow I will give the banner to a man through whose hands Allah will give victory. He loves Allah and His Messenger, and Allah and His Messenger love him.",
+     "by": "The Prophet ﷺ, at Khaybar (Sahih al-Bukhari 3009)"
+    }
+   ],
+   "kid": "At Khaybar, the Muslims found the forts very hard to open. The Prophet ﷺ said: {q} Everyone spent the night hoping it would be them! In the morning, the Prophet ﷺ asked: Where is Ali? Ali had sore eyes, but the Prophet ﷺ made dua for him and he was healed. Ali took the banner, and Allah gave the Muslims victory.",
+   "adult": "At Khaybar, when the forts held out, the Prophet ﷺ said: {q} The people spent the night wondering who it would be, and each hoped for it. In the morning he asked for Ali, who was suffering from his eyes; the Prophet ﷺ applied his saliva to them and prayed, and he was cured, and took the banner, and the fortress was taken.",
+   "word": [
+    "Rayah",
+    "A banner, carried in front of an army."
+   ],
+   "pg": ""
+  },
+  {
+   "v": 9,
+   "when": "About 9 AH (worked out: Tabuk)",
+   "title": "Like Harun to Musa",
+   "art": "ad_road",
+   "quotes": [
+    {
+     "ar": "أَمَا تَرْضَى أَنْ تَكُونَ مِنِّي بِمَنْزِلَةِ هَارُونَ مِنْ مُوسَى",
+     "en": "Are you not pleased to be to me what Harun was to Musa?",
+     "by": "The Prophet ﷺ, to Ali (Sahih al-Bukhari 3706)"
+    }
+   ],
+   "kid": "When the Prophet ﷺ set out on the long journey to Tabuk, he left Ali behind in Madinah to look after his family. Ali was sad to be left with the women and children while everyone else went. The Prophet ﷺ comforted him: {q} When Prophet Musa went away, he left his brother Harun to look after his people. What an honour for Ali!",
+   "adult": "When the Prophet ﷺ marched to Tabuk he left Ali in charge of his family in Madinah. Ali was troubled to be left among the women and children, and the Prophet ﷺ said: {q} adding, in other narrations, except that there is no Prophet after me.",
+   "word": [
+    "Khalifah",
+    "Someone left in charge in your place."
+   ],
+   "pg": ""
+  },
+  {
+   "v": 40,
+   "when": "About 35 AH to 40 AH (his caliphate)",
+   "title": "The fourth caliph",
+   "art": "ub_judge",
+   "kid": "After Uthman, Ali became the fourth caliph. These were very hard and sad years, with arguments and fighting among the Muslims, and Ali tried hard to put things right. He lived simply, and judged with great wisdom. In 40 AH, while he was going to lead the Fajr prayer in Kufa, a man attacked him, and he passed away. He was the last of the four rightly guided caliphs.",
+   "adult": "Ali was given the pledge as caliph after Uthman's death in 35 AH, in a time of great trial among the Muslims. He governed from Kufa, lived austerely and was renowned for his judgements; Umar had said Ali was the best judge among them. In Ramadan 40 AH, as he went out to the dawn prayer, he was struck by Abd al-Rahman ibn Muljam, one of the Khawarij, and died of the wound. (Reports in the books of history.)",
+   "word": [
+    "Al-Khulafa' ar-Rashidun",
+    "The four rightly guided caliphs: Abu Bakr, Umar, Uthman and Ali."
+   ],
+   "pg": ""
+  }
+ ],
+ "lessons": [
+  {
+   "t": "Believe early",
+   "d": "Ali believed as a boy."
+  },
+  {
+   "t": "Be brave and trustworthy",
+   "d": "He slept in the Prophet's ﷺ bed and returned the trusts."
+  },
+  {
+   "t": "Love Allah and His Messenger",
+   "d": "And they loved him."
+  },
+  {
+   "t": "Seek wisdom",
+   "d": "He was famous for his judgement."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "How was Ali related to the Prophet ﷺ?",
+   "o": [
+    "His uncle",
+    "His cousin",
+    "His brother",
+    "His grandfather"
+   ],
+   "a": 1,
+   "why": "His father was Abu Talib."
+  },
+  {
+   "q": "What did Ali do on the night of the Hijrah?",
+   "o": [
+    "He slept in the Prophet's ﷺ bed",
+    "He went to Abyssinia",
+    "He hid in a cave",
+    "He went to Ta'if"
+   ],
+   "a": 0,
+   "why": "So the enemies would think the Prophet ﷺ was still there."
+  },
+  {
+   "q": "What does Abu Turab mean?",
+   "o": [
+    "Father of Gold",
+    "Father of Lions",
+    "Father of Dust",
+    "Father of Books"
+   ],
+   "a": 2,
+   "why": "The Prophet ﷺ wiped the dust off him."
+  },
+  {
+   "q": "Who did the Prophet ﷺ compare Ali to?",
+   "o": [
+    "Yusuf",
+    "Ibrahim",
+    "Nuh",
+    "Harun, the brother of Musa"
+   ],
+   "a": 3,
+   "why": "He left Ali in charge, as Musa left Harun."
+  }
+ ],
+ "order": [
+  {
+   "t": "A boy who believed",
+   "y": "About 12 BH"
+  },
+  {
+   "t": "In the Prophet's ﷺ bed",
+   "y": "The Hijrah"
+  },
+  {
+   "t": "\"Get up, Abu Turab!\"",
+   "y": "About 2 AH"
+  },
+  {
+   "t": "The banner at Khaybar",
+   "y": "About 7 AH"
+  },
+  {
+   "t": "Like Harun to Musa",
+   "y": "About 9 AH"
+  },
+  {
+   "t": "The fourth caliph",
+   "y": "35 AH to 40 AH"
+  }
+ ],
+ "orderShow": [
+  3,
+  0,
+  5,
+  2,
+  4,
+  1
+ ],
+ "src": "Tarikh al-Khulafa",
+ "tnote": "Retold in simple words from Jalal al-Din al-Suyuti's book تاريخ الخلفاء (Tarikh al-Khulafa, The History of the Caliphs). The Arabic quotations are checked against the books of hadith; reports from the history books are marked. All dates are approximate."
+}

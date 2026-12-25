@@ -1,0 +1,140 @@
+{
+ "short": "Abu Dujanah",
+ "cover": {
+  "art": "ad2_cover",
+  "quotes": [
+   {
+    "ar": "أَنَا آخُذُهُ بِحَقِّهِ",
+    "en": "I will take it, with its right.",
+    "by": "Abu Dujanah (Sahih Muslim 2470)"
+   }
+  ],
+  "kid": "Meet Abu Dujanah of the Ansar! At the Battle of Uhud, the Prophet ﷺ held up a sword and asked who would take it and use it as it deserved. Everyone went quiet, until Abu Dujanah said: {q} Come and follow his story, one scene at a time.",
+  "adult": "Abu Dujanah Simak ibn Kharashah al-Ansari al-Sa'idi wore a red headband at Uhud. Al-Waqidi said he stood firm with the Prophet ﷺ at Uhud and pledged to fight to the death; he took part in killing Musaylimah the liar, and was martyred that day at al-Yamamah. When the Prophet ﷺ offered a sword, he said: {q}",
+  "facts": [
+   "One of the Ansar",
+   "Took the Prophet's ﷺ sword at Uhud",
+   "Wore a red headband in battle",
+   "Martyred at al-Yamamah, 12 AH"
+  ]
+ },
+ "scenes": [
+  {
+   "v": 3,
+   "when": "About 3 AH (worked out: the Battle of Uhud)",
+   "title": "Who will take this sword?",
+   "art": "ar_uhud",
+   "kid": "On the day of Uhud, the Prophet ﷺ took a sword and asked: Who will take this from me? Everyone held out their hands: Me! Me! Then he asked: Who will take it with its right? Suddenly everyone went quiet. Abu Dujanah said: What is its right? The Prophet ﷺ said: to fight with it for Allah. And Abu Dujanah said: I will take it, with its right! He tied on his red headband, and fought bravely with it.",
+   "adult": "Anas reported that the Messenger of Allah ﷺ took a sword on the day of Uhud and said: who will take this from me? They stretched out their hands, each saying: I, I. He said: then who will take it with its right? The people held back. Simak ibn Kharashah Abu Dujanah said: I will take it with its right; and he took it, and split the heads of the idolaters with it (Sahih Muslim 2470).",
+   "word": [
+    "Haqq",
+    "The right of something: what it is owed."
+   ],
+   "pg": ""
+  },
+  {
+   "v": 3,
+   "when": "About 3 AH (worked out: the Battle of Uhud)",
+   "title": "A proud walk, just this once",
+   "art": "sd_sword",
+   "kid": "Abu Dujanah walked out towards the enemy with his head held high, proud and swaggering, wearing his red headband. It is reported that the Prophet ﷺ said: That is a way of walking that Allah dislikes, except here! Being proud is wrong, except to frighten the enemies of Islam in battle. And when the fighting became very hard, Abu Dujanah stood firm by the Prophet ﷺ.",
+   "adult": "In the report al-Dhahabi gives from the books of seerah, Abu Dujanah went out with the sword drawn, swaggering, wearing only a shirt and a red turban bound round his head, reciting verses, and the Messenger of Allah ﷺ said: that is a gait Allah and His Messenger dislike, except in a place like this. Al-Waqidi said he stood firm with the Prophet ﷺ at Uhud and pledged to him to the death. (Reports in the books of history.)",
+   "word": [
+    "Shaja'ah",
+    "Courage."
+   ],
+   "pg": ""
+  },
+  {
+   "v": 12,
+   "when": "About 11 AH to 12 AH (worked out: the Battle of al-Yamamah)",
+   "title": "A face shining with light",
+   "art": "ad_dusk",
+   "quotes": [
+    {
+     "ar": "كُنْتُ لاَ أَتَكَلَّمُ فِيْمَا لاَ يَعْنِيْنِي، وَالأُخْرَى فَكَانَ قَلْبِي لِلْمُسْلِمِيْنَ سَلِيْماً",
+     "en": "I never talked about what did not concern me; and the other: my heart was always clean towards the Muslims.",
+     "by": "Abu Dujanah (a report in al-Dhahabi's Siyar A'lam al-Nubala)"
+    }
+   ],
+   "kid": "Once when Abu Dujanah was ill, his face was shining with happiness. People asked him why. He said that he trusted two of his deeds more than anything: {q} At the Battle of al-Yamamah, against the false prophet Musaylimah, Abu Dujanah jumped over the wall into the enemy's garden and hurt his leg, but he kept on fighting until he was martyred.",
+   "adult": "Zayd ibn Aslam said people visited Abu Dujanah when he was ill, and his face was shining; asked why, he said: no deed of mine is more reliable to me than two: {q} Anas said: Abu Dujanah threw himself into the garden on the day of al-Yamamah and broke his leg, and fought on with his leg broken until he was killed. (Reports in the books of history.)",
+   "word": [
+    "Qalb salim",
+    "A clean heart, free of hate."
+   ],
+   "pg": ""
+  }
+ ],
+ "lessons": [
+  {
+   "t": "Do things properly",
+   "d": "Abu Dujanah took the sword with its right."
+  },
+  {
+   "t": "Mind your own business",
+   "d": "He never talked about what did not concern him."
+  },
+  {
+   "t": "Keep a clean heart",
+   "d": "He held no grudge against any Muslim."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What did the Prophet ﷺ hold up at Uhud?",
+   "o": [
+    "A sword",
+    "A flag",
+    "A shield",
+    "A spear"
+   ],
+   "a": 0,
+   "why": "And asked who would take it with its right."
+  },
+  {
+   "q": "What colour was Abu Dujanah's headband?",
+   "o": [
+    "Green",
+    "Red",
+    "White",
+    "Black"
+   ],
+   "a": 1,
+   "why": "Everyone knew it in battle."
+  },
+  {
+   "q": "Which two deeds did Abu Dujanah trust most?",
+   "o": [
+    "Fasting and Hajj",
+    "Wealth and fame",
+    "Not talking about what didn't concern him, and a clean heart",
+    "Fighting and winning"
+   ],
+   "a": 2,
+   "why": "Two simple, beautiful habits."
+  }
+ ],
+ "order": [
+  {
+   "t": "Who will take this sword?",
+   "y": "3 AH"
+  },
+  {
+   "t": "A face shining with light",
+   "y": "12 AH"
+  }
+ ],
+ "orderShow": [
+  1,
+  0
+ ],
+ "src": "Siyar A'lam al-Nubala",
+ "tnote": "Retold in simple words from Imam al-Dhahabi's سير أعلام النبلاء (Siyar A'lam al-Nubala). The words of the Prophet ﷺ and the Companions are checked against Sahih al-Bukhari and Sahih Muslim, and given with their numbers. Reports from the books of history are marked. All dates are approximate.",
+ "born": -30,
+ "died": 12,
+ "noAge": true,
+ "rad": "رضي الله عنه",
+ "name": "Abu Dujanah",
+ "ar": "أبو دجانة سماك بن خرشة"
+}

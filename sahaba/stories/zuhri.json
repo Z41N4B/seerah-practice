@@ -1,0 +1,169 @@
+{
+ "short": "al-Zuhri",
+ "cover": {
+  "art": "tb_zh",
+  "quotes": [
+   {
+    "ar": "عَلَيْكُمْ بِابْنِ شِهَابٍ هَذَا، فَإِنَّكُمْ لَا تَلْقَوْنَ أَحَدًا أَعْلَمَ بِالسُّنَّةِ المَاضِيَةِ مِنْهُ",
+    "en": "Stick to this Ibn Shihab, for you will not meet anyone who knows the Sunnah better than he does.",
+    "by": "Umar ibn Abd al-Aziz (a report in al-Dhahabi's Siyar A'lam al-Nubala)"
+   }
+  ],
+  "kid": "Meet Ibn Shihab al-Zuhri! He was from Quraysh and lived in Madinah and Syria. He was one of the very first people to write down the hadith of the Prophet ﷺ in books, so that they would never be lost. Umar ibn Abd al-Aziz said: {q}",
+  "adult": "Muhammad ibn Muslim ibn Shihab al-Zuhri of Quraysh, born in 51 AH, saw Ibn Umar and others, sat with Sa'id ibn al-Musayyib for eight years, and learnt from Urwah, Salim, al-Qasim, Ali ibn al-Husayn and many more. Al-Darawardi said he was the first to record knowledge in writing. Makhul, asked who was the most learned he had met, said three times: Ibn Shihab. Umar ibn Abd al-Aziz said: {q}",
+  "facts": [
+   "One of the first to write down hadith",
+   "Learnt from Sa'id ibn al-Musayyib for eight years",
+   "Very generous",
+   "Died 124 AH"
+  ]
+ },
+ "scenes": [
+  {
+   "v": 75,
+   "when": "About 70 AH to 94 AH (worked out: his years of learning)",
+   "title": "A sea that never runs dry",
+   "art": "ae_cover",
+   "kid": "Al-Zuhri loved learning so much. The scholar al-Qasim told him: Go to Amrah bint Abd al-Rahman, she grew up with Aishah! Al-Zuhri went to her and found her like a sea that never runs dry. He learnt from many teachers, and even woke up his sleepy servant girl at night to tell her the new hadith he had heard, just so he could remember it! She said: What do I need this for? He said: I know it won't help you, but I just heard it and want to remember it.",
+   "adult": "Al-Qasim ibn Muhammad said to him: I see you eager for knowledge; shall I show you its vessel? Go to Amrah bint Abd al-Rahman, who grew up in the care of Aishah. He went, and found her a sea that could not be drained. Ya'qub ibn Abd al-Rahman said that when al-Zuhri learnt from Urwah and others, he would wake a servant girl of his and tell her: so-and-so told me this; she would say: what is this to me? and he would say: I know it is no use to you, but I have just heard it and want to fix it in my mind.",
+   "word": [
+    "Hifz",
+    "Learning by heart."
+   ],
+   "pg": ""
+  },
+  {
+   "v": 100,
+   "when": "About 99 AH to 124 AH (worked out: from the time of Umar ibn Abd al-Aziz)",
+   "title": "Writing it down",
+   "art": "ab_pages",
+   "quotes": [
+    {
+     "ar": "أَتَرْقَى السَّطْحَ بِلَا سُلَّمٍ؟",
+     "en": "Would you climb onto the roof without a ladder?",
+     "by": "al-Zuhri, when asked to tell a hadith without its chain of narrators (a report in al-Dhahabi's Siyar A'lam al-Nubala)"
+    }
+   ],
+   "kid": "Al-Zuhri wrote down so much knowledge that after one caliph died, books of his knowledge were carried out of the palace on animals! When someone asked him to tell a hadith without saying who passed it on, he said: {q} He meant: the chain of people is the ladder that takes us safely back to the Prophet ﷺ.",
+   "adult": "Ma'mar said: we thought we had taken a great deal from al-Zuhri, until al-Walid was killed and notebooks were carried out of his stores on beasts, of al-Zuhri's knowledge. When Sufyan ibn Uyaynah asked him to give a hadith without its isnad, he said: {q} He said: I travelled between the Hijaz and Syria for forty-five years and never found a hadith that was new to me.",
+   "word": [
+    "Isnad",
+    "The chain of people who passed on a hadith, back to the Prophet ﷺ."
+   ],
+   "pg": ""
+  },
+  {
+   "v": 110,
+   "when": "About 90 AH to 124 AH (the book gives no single date)",
+   "title": "The turban",
+   "art": "ar_purses",
+   "kid": "Al-Zuhri was one of the most generous people ever. Once a poor Bedouin came to him when he had nothing left, so he took his friend Uqayl's turban and gave it to the man, saying: Uqayl, I'll give you a better one! Another time, he heard of eighteen old women who had no one to help them, so he borrowed money and bought each of them a helper.",
+   "adult": "Al-Layth said he was the most generous man he had seen; when he ran out he would borrow from his own slaves. Uqayl said a Bedouin came when he had nothing left, so al-Zuhri took Uqayl's turban, gave it to him, and said: I will give you better. When the people at a watering place complained of eighteen very old women with no servant, he borrowed eighteen thousand and gave each a servant. When warned to keep his money, he said: the generous man is not changed by experience.",
+   "word": [
+    "Karam",
+    "Generosity."
+   ],
+   "pg": ""
+  },
+  {
+   "v": 124,
+   "when": "About 124 AH",
+   "title": "A truthful man",
+   "art": "ad_dusk",
+   "quotes": [
+    {
+     "ar": "وَاللهِ لَوْ نَادَى مُنَادٍ مِنَ السَّمَاءِ: إِنَّ اللهَ أَحَلَّ الكَذِبَ، مَا كَذَبْتُ",
+     "en": "By Allah, even if someone called from the sky that Allah had allowed lying, I still would not lie.",
+     "by": "al-Zuhri (a report in al-Dhahabi's Siyar A'lam al-Nubala)"
+    }
+   ],
+   "kid": "Al-Zuhri said: {q} He passed away in Ramadan, in about 124 AH, at over seventy years old.",
+   "adult": "He said: {q} On a journey he fasted the day of Ashura though he did not fast Ramadan while travelling, saying: Ramadan can be made up on other days, but Ashura passes. He died in Ramadan 124 AH, aged about seventy-two.",
+   "word": [
+    "Sidq",
+    "Truthfulness."
+   ],
+   "pg": ""
+  }
+ ],
+ "lessons": [
+  {
+   "t": "Write down what you learn",
+   "d": "Al-Zuhri kept the hadith safe in books."
+  },
+  {
+   "t": "Check where knowledge comes from",
+   "d": "The isnad is the ladder."
+  },
+  {
+   "t": "Be generous",
+   "d": "He gave even when he had little."
+  },
+  {
+   "t": "Never lie",
+   "d": "Not even if it were allowed!"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What was al-Zuhri one of the first to do?",
+   "o": [
+    "Write down the hadith",
+    "Build a ship",
+    "Make a map",
+    "Grow dates"
+   ],
+   "a": 0,
+   "why": "So they would not be lost."
+  },
+  {
+   "q": "What did al-Zuhri compare the isnad to?",
+   "o": [
+    "A river",
+    "A ladder to the roof",
+    "A tree",
+    "A door"
+   ],
+   "a": 1,
+   "why": "It takes us safely back to the Prophet ﷺ."
+  },
+  {
+   "q": "What did al-Zuhri give the poor Bedouin?",
+   "o": [
+    "His horse",
+    "A book",
+    "His friend's turban",
+    "A sword"
+   ],
+   "a": 2,
+   "why": "He had nothing else left!"
+  }
+ ],
+ "order": [
+  {
+   "t": "A sea that never runs dry",
+   "y": "Young"
+  },
+  {
+   "t": "Writing it down",
+   "y": "From 99 AH"
+  },
+  {
+   "t": "A truthful man",
+   "y": "About 124 AH"
+  }
+ ],
+ "orderShow": [
+  2,
+  0,
+  1
+ ],
+ "src": "Hayat al-Tabi'in",
+ "tnote": "Retold in simple words from the book حياة التابعين (Hayat al-Tabi'in), Yasir al-Hamadani's selection from Imam al-Dhahabi's سير أعلام النبلاء (Siyar A'lam al-Nubala). These are reports in the books of history, and the Arabic is as the book gives it. All dates are approximate.",
+ "born": 51,
+ "died": 124,
+ "noAge": true,
+ "rad": "رحمه الله",
+ "name": "Ibn Shihab al-Zuhri",
+ "ar": "محمد بن مسلم ابن شهاب الزهري"
+}

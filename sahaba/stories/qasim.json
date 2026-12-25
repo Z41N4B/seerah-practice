@@ -1,0 +1,140 @@
+{
+ "short": "al-Qasim",
+ "cover": {
+  "art": "tb_qs",
+  "quotes": [
+   {
+    "ar": "مَا أَدْرَكْنَا بِالمَدِينَةِ أَحَدًا نُفَضِّلُهُ عَلَى القَاسِمِ بْنِ مُحَمَّدٍ",
+    "en": "We did not find anyone in Madinah we would put above al-Qasim ibn Muhammad.",
+    "by": "Yahya ibn Sa'id (a report in al-Dhahabi's Siyar A'lam al-Nubala)"
+   }
+  ],
+  "kid": "Meet al-Qasim! He was the grandson of Abu Bakr al-Siddiq. When he was a little boy, his father died, and his aunt Aishah, the Mother of the Believers, brought him up and taught him. He became one of the great scholars of Madinah. People said: {q}",
+  "adult": "Al-Qasim, son of Muhammad ibn Abi Bakr al-Siddiq, was raised in the care of his aunt Aishah and learnt fiqh from her, narrating much from her as well as from Ibn Abbas, Ibn Umar and Abu Hurayrah. Ibn Sa'd called him trustworthy, learned, a faqih, an imam, scrupulous and rich in hadith; he was one of the seven fuqaha of Madinah. Yahya ibn Sa'id said: {q}",
+  "facts": [
+   "Grandson of Abu Bakr al-Siddiq",
+   "Brought up by Aishah",
+   "One of the seven scholars of Madinah",
+   "Died about 106 AH"
+  ]
+ },
+ "scenes": [
+  {
+   "v": 40,
+   "when": "About 38 AH to 58 AH (worked out: his childhood with Aishah)",
+   "title": "Raised by Aishah",
+   "art": "ae_cover",
+   "kid": "Al-Qasim grew up in the house of his aunt Aishah. She taught him the hadith of the Prophet ﷺ and the fiqh of the religion. Later, people said the three who knew Aishah's hadith best were al-Qasim, Urwah and Amrah.",
+   "adult": "He was brought up in the lap of his aunt, the Mother of the Believers Aishah, and learnt fiqh from her. Sufyan ibn Uyaynah said: the most knowledgeable of people in the hadith of Aishah were three: al-Qasim, Urwah and Amrah. He narrated hadith word for word, as Ibn Awn noted.",
+   "word": [
+    "Tarbiyah",
+    "Bringing up a child well."
+   ],
+   "pg": ""
+  },
+  {
+   "v": 80,
+   "when": "About 60 AH to 106 AH (the book gives no single date)",
+   "title": "The best of his time",
+   "art": "ab_mosque",
+   "kid": "Al-Qasim was so good that Imam al-Bukhari wrote in his Sahih that he was the best person of his time. Umar ibn Abd al-Aziz said that if it were up to him, he would have made al-Qasim the next caliph! He only answered questions when the answer was clear, and he once gave up a hundred thousand dirhams even though it was halal for him.",
+   "adult": "Al-Bukhari records in his Sahih that he was the best of the people of his time (Sahih al-Bukhari, after hadith 1754). Malik reported that Umar ibn Abd al-Aziz said: if I had any say in this matter, I would have entrusted it to none but al-Qasim. Ayyub said he left a hundred thousand that were lawful for him. Abu al-Zinad said he answered only in what was clear.",
+   "word": [
+    "Fadl",
+    "Goodness and excellence."
+   ],
+   "pg": ""
+  },
+  {
+   "v": 106,
+   "when": "About 106 AH",
+   "title": "Shroud me like Abu Bakr",
+   "art": "ub_dusk",
+   "quotes": [
+    {
+     "ar": "كَفِّنُونِي فِي ثِيَابِيَ الَّتِي كُنْتُ أُصَلِّي فِيهَا: قَمِيصِي وَرِدَائِي، هَكَذَا كُفِّنَ أَبُو بَكْرٍ",
+     "en": "Shroud me in the clothes I used to pray in: my shirt and my cloak. That is how Abu Bakr was shrouded.",
+     "by": "al-Qasim, before he died (a report in al-Dhahabi's Siyar A'lam al-Nubala)"
+    }
+   ],
+   "kid": "Al-Qasim passed away at Qudayd, between Makkah and Madinah, in about 106 AH. Before he died, he said: {q} He wanted to be simple, just like his grandfather.",
+   "adult": "He died at Qudayd, between Makkah and Madinah, in about 106 AH, saying: {q} and he asked that nothing be built over his grave. Among his sayings: Allah has made in the loyal friend who comes close a replacement for the relative who cuts you off and turns away.",
+   "word": [
+    "Kafan",
+    "The cloth a Muslim is buried in."
+   ],
+   "pg": ""
+  }
+ ],
+ "lessons": [
+  {
+   "t": "Learn from family",
+   "d": "Aishah taught him."
+  },
+  {
+   "t": "Only speak when sure",
+   "d": "He answered only what was clear."
+  },
+  {
+   "t": "Keep it simple",
+   "d": "He wanted a plain shroud like Abu Bakr."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Who brought al-Qasim up?",
+   "o": [
+    "His aunt Aishah",
+    "Umar",
+    "His uncle",
+    "A teacher"
+   ],
+   "a": 0,
+   "why": "The Mother of the Believers."
+  },
+  {
+   "q": "Who was al-Qasim's grandfather?",
+   "o": [
+    "Umar",
+    "Abu Bakr al-Siddiq",
+    "Uthman",
+    "Ali"
+   ],
+   "a": 1,
+   "why": "His father was Muhammad ibn Abi Bakr."
+  },
+  {
+   "q": "How did al-Qasim want to be shrouded?",
+   "o": [
+    "In silk",
+    "In new clothes",
+    "In the clothes he prayed in",
+    "In gold"
+   ],
+   "a": 2,
+   "why": "Like Abu Bakr."
+  }
+ ],
+ "order": [
+  {
+   "t": "Raised by Aishah",
+   "y": "Young"
+  },
+  {
+   "t": "Shroud me like Abu Bakr",
+   "y": "About 106 AH"
+  }
+ ],
+ "orderShow": [
+  1,
+  0
+ ],
+ "src": "Hayat al-Tabi'in",
+ "tnote": "Retold in simple words from the book حياة التابعين (Hayat al-Tabi'in), Yasir al-Hamadani's selection from Imam al-Dhahabi's سير أعلام النبلاء (Siyar A'lam al-Nubala). These are reports in the books of history, and the Arabic is as the book gives it. All dates are approximate.",
+ "born": 36,
+ "died": 106,
+ "noAge": true,
+ "rad": "رحمه الله",
+ "name": "al-Qasim ibn Muhammad",
+ "ar": "القاسم بن محمد بن أبي بكر"
+}

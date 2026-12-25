@@ -1,0 +1,140 @@
+{
+ "short": "Rabi'ah",
+ "cover": {
+  "art": "tb_rr",
+  "quotes": [
+   {
+    "ar": "العِلْمُ وَسِيلَةٌ إِلَى كُلِّ فَضِيلَةٍ",
+    "en": "Knowledge is the way to every good quality.",
+    "by": "Rabi'ah (a report in al-Dhahabi's Siyar A'lam al-Nubala)"
+   }
+  ],
+  "kid": "Meet Rabi'ah! He was a great scholar in Madinah, and one of the teachers of Imam Malik. He was so good at understanding hard questions that people called him Rabi'ah al-Ra'y, Rabi'ah of good thinking. He said: {q}",
+  "adult": "Rabi'ah ibn Abi Abd al-Rahman Farrukh al-Taymi, the mufti of Madinah, narrated from Anas ibn Malik, Sa'id ibn al-Musayyib, al-Qasim, Salim and others, and was a teacher of Imam Malik. When al-Qasim was asked about something not in the Book or the Sunnah, he would say: ask Rabi'ah or Salim. He said: {q}",
+  "facts": [
+   "The mufti of Madinah",
+   "A teacher of Imam Malik",
+   "Spent a fortune on his friends",
+   "Died about 136 AH"
+  ]
+ },
+ "scenes": [
+  {
+   "v": 105,
+   "when": "About 100 AH to 124 AH (worked out: when al-Zuhri visited Madinah)",
+   "title": "From morning till Asr",
+   "art": "ib_council",
+   "kid": "Once the great scholar al-Zuhri came to Madinah. He took Rabi'ah by the hand, and they went into a room together to talk about knowledge. They did not come out until the Asr prayer! Al-Zuhri said: I did not think there was anyone like you in Madinah! And Rabi'ah said: I did not think anyone had as much knowledge as al-Zuhri!",
+   "adult": "Malik said: Ibn Shihab came to Madinah, took Rabi'ah by the hand and went into the house of the diwan, and they did not come out until Asr. Ibn Shihab came out saying: I did not think there was anyone like you in Madinah; and Rabi'ah came out saying: I did not think anyone had reached the knowledge Ibn Shihab has.",
+   "word": [
+    "Mudhakarah",
+    "Studying together and testing each other."
+   ],
+   "pg": ""
+  },
+  {
+   "v": 120,
+   "when": "About 100 AH to 136 AH (the book gives no single date)",
+   "title": "Forty thousand dinars",
+   "art": "ar_coins",
+   "kid": "Rabi'ah was so generous that he spent forty thousand gold dinars on his friends! When his money ran out, he kept asking his friends to help other friends. Once the caliph offered him a gift, but he did not take it.",
+   "adult": "Ibn Wahb said Rabi'ah spent forty thousand dinars on his brothers, and then went on asking his brothers on behalf of his brothers. Abd al-Rahman ibn Zayd said no one in Madinah was more generous with what he had to a friend or a friend's son. Malik said that when he came to the caliph and was given a slave girl and then five thousand to buy one, he refused both.",
+   "word": [
+    "Ithar",
+    "Putting others before yourself."
+   ],
+   "pg": ""
+  },
+  {
+   "v": 136,
+   "when": "About 136 AH",
+   "title": "The sweetness of fiqh",
+   "art": "ad_dusk",
+   "quotes": [
+    {
+     "ar": "ذَهَبَتْ حَلَاوَةُ الفِقْهِ مُنْذُ مَاتَ رَبِيعَةُ",
+     "en": "The sweetness of fiqh has gone since Rabi'ah died.",
+     "by": "Imam Malik (a report in al-Dhahabi's Siyar A'lam al-Nubala)"
+    }
+   ],
+   "kid": "Rabi'ah passed away in Madinah in about 136 AH. His student Imam Malik missed him very much and said: {q}",
+   "adult": "He died in 136 AH. Imam Malik said: {q} Abd al-Aziz ibn Abi Salamah said: you call him Rabi'ah of opinion, but by Allah I never saw anyone who knew the Sunnah better.",
+   "word": [
+    "Fiqh",
+    "Understanding the rules of Islam."
+   ],
+   "pg": ""
+  }
+ ],
+ "lessons": [
+  {
+   "t": "Knowledge leads to good",
+   "d": "It is the way to every virtue."
+  },
+  {
+   "t": "Respect other scholars",
+   "d": "Al-Zuhri and Rabi'ah praised each other."
+  },
+  {
+   "t": "Be generous to friends",
+   "d": "He spent a fortune on them."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Which famous imam was Rabi'ah's student?",
+   "o": [
+    "Imam Malik",
+    "Imam al-Bukhari",
+    "Imam Muslim",
+    "Imam Ahmad"
+   ],
+   "a": 0,
+   "why": "In Madinah."
+  },
+  {
+   "q": "Until which prayer did al-Zuhri and Rabi'ah talk?",
+   "o": [
+    "Fajr",
+    "Asr",
+    "Isha",
+    "Maghrib"
+   ],
+   "a": 1,
+   "why": "They loved knowledge."
+  },
+  {
+   "q": "What did Malik say went when Rabi'ah died?",
+   "o": [
+    "The rain",
+    "The gold",
+    "The sweetness of fiqh",
+    "The books"
+   ],
+   "a": 2,
+   "why": "He missed him."
+  }
+ ],
+ "order": [
+  {
+   "t": "From morning till Asr",
+   "y": "With al-Zuhri"
+  },
+  {
+   "t": "The sweetness of fiqh",
+   "y": "About 136 AH"
+  }
+ ],
+ "orderShow": [
+  1,
+  0
+ ],
+ "src": "Hayat al-Tabi'in",
+ "tnote": "Retold in simple words from the book حياة التابعين (Hayat al-Tabi'in), Yasir al-Hamadani's selection from Imam al-Dhahabi's سير أعلام النبلاء (Siyar A'lam al-Nubala). These are reports in the books of history, and the Arabic is as the book gives it. All dates are approximate.",
+ "born": 65,
+ "died": 136,
+ "noAge": true,
+ "rad": "رحمه الله",
+ "name": "Rabi'ah al-Ra'y",
+ "ar": "ربيعة الرأي"
+}

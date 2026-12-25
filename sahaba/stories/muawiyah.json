@@ -1,0 +1,169 @@
+{
+ "short": "Mu'awiyah",
+ "name": "Mu'awiyah ibn Abi Sufyan",
+ "ar": "معاوية بن أبي سفيان",
+ "born": -18,
+ "died": 60,
+ "rad": "رضي الله عنه",
+ "cover": {
+  "art": "mw_cover",
+  "kid": "Meet Mu'awiyah, the son of Abu Sufyan and the brother of Umm Habibah, a Mother of the Believers! He became Muslim around the opening of Makkah, and he wrote things down for the Prophet ﷺ. Later he governed Syria for many years and sent out the first Muslim ships. The scholar Ibn Abbas said about him: {q} Come and follow his story, one scene at a time.",
+  "adult": "Mu'awiyah ibn Abi Sufyan of Banu Umayyah, brother of the Mother of the Believers Umm Habibah, accepted Islam at about the time of the opening of Makkah and served as one of the Prophet's ﷺ scribes. He governed Syria for some twenty years under Umar and Uthman, launched the first Muslim fleet, and after al-Hasan made peace with him in 41 AH ruled as caliph until 60 AH. Ibn Abbas said of him: {q}",
+  "facts": [
+   "Son of Abu Sufyan ibn Harb",
+   "Brother of Umm Habibah",
+   "A scribe of the Prophet ﷺ",
+   "Caliph from 41 AH to 60 AH"
+  ],
+  "quotes": [
+   {
+    "ar": "أَصَابَ، إِنَّهُ فَقِيهٌ",
+    "en": "He was right. He is a man of understanding in the religion.",
+    "by": "Abdullah ibn Abbas, about Mu'awiyah (Sahih al-Bukhari 3765)"
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "v": 8,
+   "when": "About 7 AH to 8 AH (worked out: the opening of Makkah; sources differ)",
+   "title": "A new Muslim",
+   "art": "zh_kaaba",
+   "kid": "Mu'awiyah grew up in an important family of Makkah. His father, Abu Sufyan, was a leader of Quraysh who fought against the Muslims for many years. When Makkah was opened in 8 AH, Abu Sufyan and his family became Muslim, and Mu'awiyah with them. Some reports say Mu'awiyah had already believed a little earlier and kept it quiet.",
+   "adult": "Mu'awiyah's father, Abu Sufyan ibn Harb, led Quraysh against the Muslims for years, and his sister Umm Habibah had long been a Muslim and the Prophet's ﷺ wife. Al-Suyuti says that he and his father accepted Islam on the day Makkah was opened, in 8 AH, and that he was at Hunayn. Other books report that he had accepted it earlier and kept it hidden.",
+   "word": [
+    "Fath",
+    "Opening: the peaceful opening of Makkah in 8 AH."
+   ],
+   "pg": ""
+  },
+  {
+   "v": 9,
+   "when": "About 8 AH to 11 AH (in the Prophet's ﷺ lifetime)",
+   "title": "A writer for the Prophet ﷺ",
+   "art": "zt_pen",
+   "quotes": [
+    {
+     "ar": "وَمُعَاوِيَةُ، تَجْعَلُهُ كَاتِبًا بَيْنَ يَدَيْكَ؟ قَالَ: نَعَمْ",
+     "en": "And Mu'awiyah: will you make him a writer for you? He said: Yes.",
+     "by": "Abu Sufyan and the Prophet ﷺ (Sahih Muslim 2501, narrated by Ibn Abbas)"
+    }
+   ],
+   "kid": "After he became Muslim, Abu Sufyan asked the Prophet ﷺ for some things. One was: {q} So Mu'awiyah became one of the people who wrote down letters and other writing for the Prophet ﷺ in Madinah.",
+   "adult": "Ibn Abbas related that Abu Sufyan, after his Islam, asked the Prophet ﷺ for three things, one of them being: {q} Mu'awiyah thus became one of those who wrote for the Prophet ﷺ.",
+   "word": [
+    "Katib",
+    "A writer or scribe."
+   ],
+   "pg": ""
+  },
+  {
+   "v": 28,
+   "when": "About 18 AH to 40 AH (worked out: governor of Syria)",
+   "title": "Governor of Syria",
+   "art": "am2_ship",
+   "kid": "Umar made Mu'awiyah the governor of Syria, and Uthman kept him there. He looked after the land well and protected it from the Roman army. He built the first Muslim ships, and the Muslims sailed across the sea to the island of Cyprus, just as the Prophet ﷺ had told Umm Haram they would!",
+   "adult": "Umar appointed Mu'awiyah governor of Syria after the death of his brother Yazid, and Uthman confirmed and widened his authority. He defended the frontier against Byzantium and, in Uthman's time, built the first Muslim fleet; the expedition to Cyprus in about 28 AH, in which Umm Haram sailed, fulfilled the Prophet's ﷺ words to her. (See Umm Haram's story.)",
+   "word": [
+    "Wali",
+    "A governor: someone put in charge of a land."
+   ],
+   "pg": ""
+  },
+  {
+   "v": 41,
+   "when": "About 41 AH to 60 AH (his caliphate)",
+   "title": "The Year of Unity",
+   "art": "ar_dusk",
+   "quotes": [
+    {
+     "ar": "أَصَابَ، إِنَّهُ فَقِيهٌ",
+     "en": "He was right. He is a man of understanding in the religion.",
+     "by": "Abdullah ibn Abbas, about Mu'awiyah (Sahih al-Bukhari 3765)"
+    }
+   ],
+   "kid": "After Uthman was killed, the Muslims could not agree on what should be done first, and sadly there was fighting between them. Then, in 41 AH, al-Hasan ibn Ali made peace and let Mu'awiyah be the leader, so the Muslims were united again. Mu'awiyah ruled for nearly twenty years, and passed away in Damascus in 60 AH. Once someone complained to Ibn Abbas that Mu'awiyah prayed witr with just one rak'ah. Ibn Abbas said: {q}",
+   "adult": "After Uthman's death the Muslims differed over what should come first, and there was fighting among them, a trial that Ahl as-Sunnah speak of with restraint, honouring the Companions on both sides. In 41 AH al-Hasan made peace and handed over the caliphate, and Mu'awiyah ruled until his death in Damascus in 60 AH. When Ibn Abbas was told that Mu'awiyah prayed witr with a single rak'ah, he said: {q}",
+   "word": [
+    "Ijtihad",
+    "Doing your best to work out the right ruling."
+   ],
+   "pg": ""
+  }
+ ],
+ "lessons": [
+  {
+   "t": "It is never too late",
+   "d": "Mu'awiyah's family became Muslim after years of fighting Islam."
+  },
+  {
+   "t": "Serve with your skills",
+   "d": "He wrote for the Prophet ﷺ."
+  },
+  {
+   "t": "Unity is a blessing",
+   "d": "The Muslims came together in the Year of Unity."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Who was Mu'awiyah's sister?",
+   "o": [
+    "Aishah",
+    "Umm Habibah",
+    "Hafsah",
+    "Fatimah"
+   ],
+   "a": 1,
+   "why": "She was a Mother of the Believers."
+  },
+  {
+   "q": "What job did Mu'awiyah do for the Prophet ﷺ?",
+   "o": [
+    "He wrote for him",
+    "He cooked",
+    "He kept his sheep",
+    "He carried his sword"
+   ],
+   "a": 0,
+   "why": "Abu Sufyan asked for this, and the Prophet ﷺ agreed."
+  },
+  {
+   "q": "What was 41 AH called?",
+   "o": [
+    "The Year of Sadness",
+    "The Year of the Elephant",
+    "The Year of Unity",
+    "The Year of Delegations"
+   ],
+   "a": 2,
+   "why": "Al-Hasan made peace, and the Muslims were united."
+  }
+ ],
+ "order": [
+  {
+   "t": "A new Muslim",
+   "y": "About 8 AH"
+  },
+  {
+   "t": "A writer for the Prophet ﷺ",
+   "y": "In Madinah"
+  },
+  {
+   "t": "Governor of Syria",
+   "y": "From 18 AH"
+  },
+  {
+   "t": "The Year of Unity",
+   "y": "41 AH"
+  }
+ ],
+ "orderShow": [
+  2,
+  0,
+  3,
+  1
+ ],
+ "src": "Tarikh al-Khulafa",
+ "tnote": "Retold in simple words from Jalal al-Din al-Suyuti's book تاريخ الخلفاء (Tarikh al-Khulafa, The History of the Caliphs). The Arabic quotations are checked against the books of hadith; reports from the history books are marked. All dates are approximate."
+}

@@ -1,0 +1,145 @@
+{
+ "short": "Ibn Majah",
+ "cover": {
+  "art": "im_cover",
+  "quotes": [
+   {
+    "ar": "قَدْ كَانَ ابْنُ مَاجَهْ حَافِظاً نَاقِداً صَادِقاً، وَاسِعَ العِلْمِ",
+    "en": "Ibn Majah was a hafiz, a careful critic, truthful, with wide knowledge.",
+    "by": "Imam al-Dhahabi (a report in al-Dhahabi's Siyar A'lam al-Nubala)"
+   }
+  ],
+  "kid": "Meet Ibn Majah, from the city of Qazwin, in the mountains! He wrote the Sunan of Ibn Majah, one of the six famous books of hadith. Imam al-Dhahabi said: {q} Come and follow his story, one scene at a time.",
+  "adult": "Muhammad ibn Yazid al-Rab'i, Abu Abdullah ibn Majah of Qazwin, the great hafiz and mufassir, author of the Sunan, a Tarikh and a Tafsir, was born in 209 AH. Majah was the name his father Yazid was known by. Al-Khalili called him trustworthy and great, agreed upon, a man of knowledge and memory. Al-Dhahabi said: {q}",
+  "facts": [
+   "Born in Qazwin, 209 AH",
+   "Travelled to Iraq, Makkah, Syria and Egypt",
+   "His Sunan has about 4,000 hadith",
+   "Died 273 AH"
+  ]
+ },
+ "scenes": [
+  {
+   "v": 235,
+   "when": "About 230 AH to 250 AH (the book gives no single date)",
+   "title": "From the mountains to Egypt",
+   "art": "ah_road",
+   "kid": "Ibn Majah grew up in Qazwin, a city in the mountains. When he was a young man, he set off to learn hadith from the best teachers. He travelled to Iraq, to Makkah, to Syria and to Egypt. That is a very long way, on a camel or on foot!",
+   "adult": "Al-Khalili said: he travelled to the two Iraqs, Makkah, Syria, Egypt and Rayy to write hadith. He learnt most from the hafiz Ali ibn Muhammad al-Tanafisi, and among his early teachers was Jubarah ibn al-Mughallis.",
+   "word": [
+    "Rihlah",
+    "Travelling to seek knowledge."
+   ],
+   "pg": ""
+  },
+  {
+   "v": 255,
+   "when": "About 250 AH to 264 AH (worked out: before Abu Zur'ah died)",
+   "title": "Showing his book to Abu Zur'ah",
+   "art": "halaqa",
+   "quotes": [
+    {
+     "ar": "أَظُنُّ إِنْ وَقَعَ هَذَا فِي أَيْدِي النَّاسِ تَعَطَّلَتْ هَذِهِ الجَوَامِعُ، أَوْ أَكْثَرُهَا",
+     "en": "I think that if this falls into people's hands, these other collections, or most of them, will be left aside.",
+     "by": "Abu Zur'ah al-Razi (a report in al-Dhahabi's Siyar A'lam al-Nubala)"
+    }
+   ],
+   "kid": "When Ibn Majah finished his book, the Sunan, he showed it to the great scholar Abu Zur'ah. Abu Zur'ah read it and was amazed. He said: {q} He meant it was so useful that people would read it instead of other books!",
+   "adult": "Ibn Majah said: I showed this Sunan to Abu Zur'ah al-Razi, and he looked at it and said: {q} Then he said: perhaps there are not even thirty hadith in it with weakness in the chain, or words to that effect. Al-Dhahabi notes that some of its hadith are in fact weak. (A report in the books of history.)",
+   "word": [
+    "Sunan",
+    "A book of hadith arranged by topics, like prayer and fasting."
+   ],
+   "pg": ""
+  },
+  {
+   "v": 273,
+   "when": "About 273 AH",
+   "title": "A book for all time",
+   "art": "ad_dusk",
+   "kid": "Ibn Majah's Sunan has about four thousand hadith in fifteen hundred chapters. He passed away in Ramadan, in 273 AH, aged sixty-four. Today his book is one of the six books of hadith that students all over the world study.",
+   "adult": "Abu al-Hasan al-Qattan said: the Sunan has one thousand five hundred chapters, and about four thousand hadith in all. Ibn Majah died in Ramadan 273 AH, and it is also said 275 AH, but the first is more correct; he lived sixty-four years.",
+   "word": [
+    "Kutub Sittah",
+    "The Six Books of hadith."
+   ],
+   "pg": ""
+  }
+ ],
+ "lessons": [
+  {
+   "t": "Go far to learn",
+   "d": "Ibn Majah travelled from the mountains to Egypt."
+  },
+  {
+   "t": "Ask experts to check your work",
+   "d": "He showed his book to Abu Zur'ah."
+  },
+  {
+   "t": "Leave something useful behind",
+   "d": "His book is still read today."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Which city was Ibn Majah from?",
+   "o": [
+    "Qazwin",
+    "Madinah",
+    "Basra",
+    "Damascus"
+   ],
+   "a": 0,
+   "why": "A city in the mountains."
+  },
+  {
+   "q": "Who did Ibn Majah show his book to?",
+   "o": [
+    "The caliph",
+    "Abu Zur'ah",
+    "His mother",
+    "A merchant"
+   ],
+   "a": 1,
+   "why": "A great scholar of hadith."
+  },
+  {
+   "q": "About how many hadith are in the Sunan of Ibn Majah?",
+   "o": [
+    "Ten",
+    "One hundred",
+    "About four thousand",
+    "A million"
+   ],
+   "a": 2,
+   "why": "In fifteen hundred chapters."
+  }
+ ],
+ "order": [
+  {
+   "t": "From the mountains to Egypt",
+   "y": "Young man"
+  },
+  {
+   "t": "Showing his book to Abu Zur'ah",
+   "y": "Later"
+  },
+  {
+   "t": "A book for all time",
+   "y": "273 AH"
+  }
+ ],
+ "orderShow": [
+  2,
+  0,
+  1
+ ],
+ "rad": "رحمه الله",
+ "tnote": "Retold in simple words from Imam al-Dhahabi's سير أعلام النبلاء (Siyar A'lam al-Nubala). These are reports in the books of history, and the Arabic is as the book gives it. All dates are approximate.",
+ "src": "Siyar A'lam al-Nubala",
+ "born": 209,
+ "died": 273,
+ "noAge": true,
+ "name": "Ibn Majah",
+ "ar": "ابن ماجه"
+}

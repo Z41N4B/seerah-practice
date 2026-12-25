@@ -1,0 +1,241 @@
+{
+ "short": "Abbad",
+ "name": "Abbad ibn Bishr",
+ "ar": "عباد بن بشر",
+ "born": -27,
+ "died": 12,
+ "noAge": true,
+ "rad": "رضي الله عنه",
+ "pages": "348–353",
+ "cover": {
+  "art": "bs_pass",
+  "kid": "Meet Abbad ibn Bishr of the Ansar! He loved the Qur'an so much that people called him the friend of the Qur'an. He was a devoted worshipper who stood in prayer at night, a brave fighter, and an honest man trusted with the Muslims' money. Aishah, the Mother of the Believers, said: {q} Come and follow his story, one scene at a time.",
+  "adult": "Abbad ibn Bishr is a radiant name in the history of the Muhammadan call. If you look for him among the worshippers, you find him the pure, God-fearing one who stood the night with portions of the Qur'an. If you look for him among the heroes, you find him the brave champion who plunged into battles to raise the word of Allah. And if you search for him among the governors, you see him the strong one trusted with the wealth of the Muslims. So that Aishah, the Mother of the Believers, said of him and two others of his people: {q}",
+  "facts": [
+   "Of Banu Abd al-Ashhal, of the Ansar",
+   "The friend of the Qur'an",
+   "Martyred at al-Yamamah",
+   "Book pages 348–353"
+  ],
+  "quotes": [
+   {
+    "ar": "ثلاثة من الأنصار لم يكن أحد يسمو عليهم فضلاً: سعد بن معاذ، وأسيد بن حضير، وعباد بن بشر",
+    "en": "Three of the Ansar had no one above them in virtue: Sa'd ibn Mu'adh, Usayd ibn Hudayr and Abbad ibn Bishr.",
+    "by": "Aishah, the Mother of the Believers"
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "v": -2,
+   "when": "About 2 BH (worked out: Mus'ab ibn Umayr was in Madinah)",
+   "pg": "348–349",
+   "title": "The friend of the Qur'an",
+   "art": "sa_cover",
+   "kid": "When the first rays of the Prophet's ﷺ guidance shone over Madinah, Abbad ibn Bishr was a young man in the bloom of his youth, and you could see goodness, purity and the calm wisdom of an older man on his face, though he was not yet twenty-five. He went to Mus'ab ibn Umayr, the young teacher from Makkah, and soon their hearts were joined by faith. Abbad listened to Mus'ab reciting the Qur'an in his moving voice and beautiful, slow way, and the words of Allah filled his heart with love. He made the Qur'an the thing that kept him busy all the time. He recited it night and day, at home and on journeys, until the companions knew him as the imam and the friend of the Qur'an.",
+   "adult": "Abbad ibn Bishr al-Ashhali was, when the first rays of Muhammad's guidance shone over the horizons of Yathrib, a young man of full youth, with lowered gaze, on whose face you could see the radiance of chastity and purity, and in whose conduct shone the calm composure of older men, though he had not then passed twenty-five of his happy life. He came to the young Makkan preacher Mus'ab ibn Umayr, and before long the bonds of faith joined their two hearts, and the noble qualities and fine traits united their two souls. He listened to Mus'ab as he recited the Qur'an in his warm, flowing voice and his moving, enchanting tones, and he fell deeply in love with the words of Allah, and opened for it a wide place in the depths of his heart, and made it what occupied him. He repeated it night and day, at home and travelling, until he was known among the Companions as the imam, and the friend of the Qur'an.",
+   "word": [
+    "Tilawa",
+    "Reciting the Qur'an."
+   ],
+   "think": "Abbad was called the friend of the Qur'an. How can you become a friend of the Qur'an?"
+  },
+  {
+   "v": 5,
+   "when": "About 1 AH to 10 AH (the book gives no year)",
+   "pg": "349",
+   "title": "That is Abbad's voice",
+   "art": "ms_lamp",
+   "quotes": [
+    {
+     "ar": "يا عائشة، هذا صوت عباد بن بشر؟!",
+     "en": "Aishah, is that the voice of Abbad ibn Bishr?!",
+     "by": "The Prophet ﷺ"
+    },
+    {
+     "ar": "اللهم اغفر له",
+     "en": "O Allah, forgive him.",
+     "by": "The Prophet ﷺ"
+    }
+   ],
+   "kid": "One night, the Prophet ﷺ was praying at night in Aishah's room, which was next to the mosque. He heard the voice of Abbad ibn Bishr reciting the Qur'an, fresh, just as Jibril had brought it down to his heart. He asked: {q} Aishah said: Yes, O Messenger of Allah. He said: {q}",
+   "adult": "The Messenger of Allah ﷺ was praying the night prayer one night in the house of Aishah, which was next to the mosque, and he heard the voice of Abbad ibn Bishr reciting the Qur'an, fresh, as Jibril had brought it down on his heart. He said: {q} She said: yes, O Messenger of Allah. He said: {q}",
+   "word": [
+    "Qiyam al-layl",
+    "Standing in prayer at night, when most people are asleep."
+   ],
+   "think": "The Prophet ﷺ made dua for Abbad when he heard him reciting. What does that show about how Allah loves the Qur'an?"
+  },
+  {
+   "v": 4,
+   "when": "About 4 AH (worked out: Dhat al-Riqa')",
+   "pg": "349–351",
+   "title": "Guarding the valley",
+   "art": "bs_pass",
+   "quotes": [
+    {
+     "ar": "من يحرسنا في ليلتنا هذه؟",
+     "en": "Who will guard us tonight?",
+     "by": "The Prophet ﷺ"
+    },
+    {
+     "ar": "كنت في سورة أقرؤها، فلم أحب أن أقطعها حتى أفرغ منها، وايم الله، لولا خوفي من أن أضيع ثغراً أمرني رسول الله ﷺ بحفظه، لكان قطع نفسي أحب إلي من قطعها",
+     "en": "I was reciting a sura, and I did not want to stop until I had finished it. By Allah, if I had not been afraid of leaving open a gap the Messenger of Allah ﷺ told me to guard, I would rather have lost my life than stopped my recitation.",
+     "by": "Abbad ibn Bishr, to Ammar ibn Yasir"
+    }
+   ],
+   "kid": "Abbad was with the Prophet ﷺ in all his battles, and in each one he did something worthy of a carrier of the Qur'an. On the way back from the expedition of Dhat al-Riqa', the Prophet ﷺ and the Muslims stopped for the night in a narrow mountain valley. During the expedition a Muslim had taken captive the wife of an idolater who was away. When the husband came back and found her gone, he swore by al-Lat and al-Uzza to chase Muhammad and his companions, and not to go home until he had hurt them. As soon as the Muslims made their camels kneel in the valley, the Prophet ﷺ asked: {q} Abbad ibn Bishr and Ammar ibn Yasir stood up and said: We will, O Messenger of Allah. The Prophet ﷺ had made them brothers when the Muhajirun came to Madinah. When they went to the mouth of the valley, Abbad asked his brother: Which half of the night do you want to sleep, the first or the last? Ammar said: I will sleep the first half, and lay down not far away. The night was calm and quiet. The stars, the trees and the rocks all seemed to be praising their Lord. Abbad longed to worship, and his heart longed for the Qur'an. He turned to the qibla and began to pray, and recited Surat al-Kahf in his sweet voice. While he was swimming in that beautiful light, the angry husband came hurrying up. He saw Abbad standing at the mouth of the valley from far off, and knew the Prophet ﷺ was inside and that this was the guard. He strung his bow and shot an arrow, and it struck Abbad. Abbad pulled it out and kept on reciting, lost in his prayer. The man shot a second arrow, and a third, and each time Abbad pulled it out. Then he crawled close to his brother and woke him: Get up, the wounds have made me weak! When the man saw the two of them, he ran away. Ammar saw the blood pouring from Abbad's three wounds and said: SubhanAllah! Why didn't you wake me at the first arrow? Abbad said: {q}",
+   "adult": "Abbad ibn Bishr was present with the Messenger of Allah ﷺ at all his battles, and in each of them had a stand fit for a carrier of the Qur'an. One example: when the Messenger ﷺ was returning from the battle of Dhat al-Riqa', he camped with the Muslims in one of the mountain passes to spend the night there. One of the Muslims had, during the battle, taken captive a woman of the idolaters while her husband was away. When the husband came and did not find his wife, he swore by al-Lat and al-Uzza to catch up with Muhammad and his companions, and not to return unless he had shed blood among them. Hardly had the Muslims made their mounts kneel in the pass before the Messenger ﷺ said to them: {q} Abbad ibn Bishr and Ammar ibn Yasir stood and said: we will, O Messenger of Allah; and the Prophet had made them brothers when the Muhajirun came to Madinah. When they went out to the mouth of the pass, Abbad ibn Bishr said to his brother Ammar ibn Yasir: which of the two halves of the night would you prefer to sleep in: its first or its last? Ammar said: rather, I will sleep in its first; and lay down not far from him. The night was still and calm, and the stars, the trees and the stones glorified their Lord's praise and declared Him holy. Abbad ibn Bishr's soul longed for worship and his heart yearned for the Qur'an; and the sweetest moment for him with the Qur'an was when he recited it standing in prayer, joining the pleasure of prayer to the pleasure of recitation. So he faced the qibla, entered the prayer, and began reciting Surat al-Kahf in his warm, sweet, moist voice. While he was swimming in this lofty divine light, drowning in the radiance of its glow, the man came hurrying. When he saw from afar Abbad standing at the mouth of the pass, he knew that the Prophet was inside it and that he was its guard. He strung his bow, took an arrow from his quiver and shot him with it, and placed it in him. Abbad pulled it from his body and went on flowing in his recitation, drowned in his prayer. The man shot him with another and placed it in him; he pulled it out as he had pulled out the first. The man shot him a third, and he pulled it out as he had the two before, and crawled until he was near his companion, and woke him, saying: get up, the wounds have weakened me. When the man saw them both, he turned and fled. Ammar turned to Abbad and saw the blood pouring abundantly from his three wounds, and said to him: SubhanAllah! Why did you not wake me at the first arrow he shot you with?! Abbad said: {q}",
+   "word": [
+    "Hirasa",
+    "Guarding: keeping watch so others can be safe."
+   ],
+   "think": "Abbad did not want to stop reciting, but he did his duty as a guard. How can we balance what we love with what we must do?"
+  },
+  {
+   "v": 12,
+   "when": "About 11 AH to 12 AH (worked out: al-Yamamah)",
+   "pg": "351–352",
+   "title": "The sky opened",
+   "art": "ys_cover",
+   "quotes": [
+    {
+     "ar": "والله إنها الشهادة يا أبا سعيد",
+     "en": "By Allah, it means martyrdom, Abu Sa'id.",
+     "by": "Abbad ibn Bishr, to Abu Sa'id al-Khudri"
+    }
+   ],
+   "kid": "When the wars against those who left Islam broke out in Abu Bakr's time, Abu Bakr got a big army ready to end the trouble of Musaylimah the Liar and bring back those who had left Islam. Abbad was at the front of that army. During the battles, which the Muslims did not win, Abbad noticed that the Muhajirun and the Ansar were each leaving it to the other, and he heard them blaming each other. It filled him with sadness and anger. He was sure the Muslims would not succeed in these terrible battles unless each group stood on its own, so that each would carry its own responsibility, and the truly patient fighters would be known. On the night before the decisive battle, Abbad saw in a dream that the sky opened for him, and when he went in, it closed around him and shut its door on him. In the morning he told Abu Sa'id al-Khudri about his dream, and said: {q}",
+   "adult": "When the wars of apostasy broke out in the time of Abu Bakr, may Allah be pleased with him, al-Siddiq prepared a dense army to end the trial of Musaylimah the Liar, subdue the apostates who backed him, and bring them back to the fold of Islam. Abbad ibn Bishr was in the vanguard of that army. During the battles in which the Muslims did not achieve a victory worth mentioning, Abbad saw the Ansar leaving it to the Muhajirun, and the Muhajirun leaving it to the Ansar, and his chest filled with grief and anger at that, and he heard of their blaming one another what filled his ears with thorns. He became sure that there would be no success for the Muslims in these crushing battles unless each of the two sides stood apart from the other, so that each would bear its own responsibility alone, and so that the truly patient fighters would be known. On the night before the decisive battle, Abbad ibn Bishr saw in his sleep that the sky opened for him, and when he went in, it held him to itself and shut its door on him. In the morning he told Abu Sa'id al-Khudri his dream and said: {q}",
+   "word": [
+    "Ru'ya",
+    "A true dream, which can be a sign from Allah."
+   ],
+   "think": "Abbad saw that the Muslims had to stop blaming each other. Why does blaming each other make a team weak?"
+  },
+  {
+   "v": 12,
+   "when": "About 11 AH to 12 AH (worked out: al-Yamamah)",
+   "pg": "352–353",
+   "title": "Ansar, stand out!",
+   "art": "br_wall",
+   "quotes": [
+    {
+     "ar": "يا معشر الأنصار، تميزوا من الناس... واحطموا جفون السيوف... ولا تتركوا الإسلام يؤتى من قبلكم",
+     "en": "People of the Ansar, stand out from the others... break your sword sheaths... and do not let Islam be attacked from your side.",
+     "by": "Abbad ibn Bishr, at al-Yamamah"
+    }
+   ],
+   "kid": "When day broke and the fighting began again, Abbad climbed onto a high place and shouted: {q} He kept calling until about four hundred men gathered around him, led by Thabit ibn Qays, al-Bara ibn Malik and Abu Dujanah, who had carried the sword of the Messenger of Allah ﷺ. Abbad ibn Bishr went forward with them, cutting through the enemy's rows, until they broke the strength of Musaylimah's army and drove them into the Garden of Death. There, by the walls of the garden, Abbad ibn Bishr fell as a martyr, with so many wounds that people only recognised him by a mark on his body.",
+   "adult": "When the day rose and the fighting started again, Abbad ibn Bishr climbed onto a raised piece of ground and began shouting: {q} He kept repeating that call until about four hundred men gathered round him, at their head Thabit ibn Qays, al-Bara ibn Malik, and Abu Dujanah, the bearer of the sword of the Messenger of Allah ﷺ. Abbad ibn Bishr went on with those with him, splitting the ranks with his sword and meeting death with his chest, until the might of Musaylimah the Liar was broken, and he and those with him were driven into the Garden of Death. There, by the walls of the garden, Abbad ibn Bishr fell a martyr, stained with his blood. On him were so many sword blows, spear thrusts and arrow wounds that they did not recognise him except by a mark that was on his body.",
+   "word": [
+    "Shahid",
+    "A martyr: someone who gives his life for the sake of Allah."
+   ],
+   "think": "Abbad called his people to take responsibility for their part. What is your part, at home or at school?"
+  }
+ ],
+ "lessons": [
+  {
+   "t": "Love the Qur'an",
+   "d": "He was called the friend of the Qur'an."
+  },
+  {
+   "t": "Do your duty",
+   "d": "He would not leave his post, even when he was hurt."
+  },
+  {
+   "t": "Pray at night",
+   "d": "The Prophet ﷺ made dua for him when he heard him reciting."
+  },
+  {
+   "t": "Don't blame each other",
+   "d": "He saw that blaming made the Muslims weak."
+  },
+  {
+   "t": "Take responsibility",
+   "d": "\"Do not let Islam be attacked from your side.\""
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What were people calling Abbad?",
+   "o": [
+    "The trader",
+    "The friend of the Qur'an",
+    "The poet",
+    "The traveller"
+   ],
+   "a": 1,
+   "why": "He recited the Qur'an night and day."
+  },
+  {
+   "q": "Who guarded the valley with Abbad?",
+   "o": [
+    "Ammar ibn Yasir",
+    "Abu Bakr",
+    "Umar",
+    "Bilal"
+   ],
+   "a": 0,
+   "why": "The Prophet ﷺ had made them brothers."
+  },
+  {
+   "q": "Which sura was Abbad reciting when he was hit by arrows?",
+   "o": [
+    "Al-Fatihah",
+    "Yasin",
+    "Al-Kahf",
+    "Al-Mulk"
+   ],
+   "a": 2,
+   "why": "He did not want to stop until he finished."
+  },
+  {
+   "q": "Why did Abbad wake Ammar in the end?",
+   "o": [
+    "He was bored",
+    "He was cold",
+    "He wanted to sleep",
+    "He was afraid of leaving his guard post open"
+   ],
+   "a": 3,
+   "why": "He did not want to leave a gap the Prophet ﷺ told him to guard."
+  },
+  {
+   "q": "What did Abbad see in his dream before al-Yamamah?",
+   "o": [
+    "The sky opening for him",
+    "A river",
+    "A horse",
+    "A city"
+   ],
+   "a": 0,
+   "why": "He said: by Allah, it means martyrdom."
+  }
+ ],
+ "order": [
+  {
+   "t": "The friend of the Qur'an",
+   "y": "About 2 BH"
+  },
+  {
+   "t": "Guarding the valley",
+   "y": "About 4 AH"
+  },
+  {
+   "t": "The sky opened",
+   "y": "About 12 AH"
+  },
+  {
+   "t": "Ansar, stand out!",
+   "y": "About 12 AH"
+  }
+ ],
+ "orderShow": [
+  2,
+  0,
+  3,
+  1
+ ]
+}

@@ -1,0 +1,152 @@
+{
+ "short": "Al-Husayn",
+ "name": "Al-Husayn ibn Ali",
+ "ar": "الحسين بن علي",
+ "born": 4,
+ "died": 61,
+ "noAge": true,
+ "rad": "رضي الله عنه",
+ "cover": {
+  "art": "hn_cover",
+  "kid": "Meet al-Husayn, the younger grandson of the Prophet ﷺ, the son of Ali and Fatimah, and the brother of al-Hasan! The Prophet ﷺ played with him and loved him dearly, and said: {q} Come and follow his story, one scene at a time.",
+  "adult": "Al-Husayn ibn Ali, the Prophet's ﷺ younger grandson through Fatimah, was born in Madinah in about 4 AH. The Prophet ﷺ loved him and his brother dearly. He grew up devout and generous, and was martyred at Karbala in 61 AH, a loss the Ummah has grieved ever since. The Prophet ﷺ said: {q}",
+  "facts": [
+   "Grandson of the Prophet ﷺ",
+   "Son of Ali and Fatimah",
+   "Brother of al-Hasan",
+   "Martyred at Karbala in 61 AH"
+  ],
+  "quotes": [
+   {
+    "ar": "حُسَيْنٌ مِنِّي وَأَنَا مِنْ حُسَيْنٍ، أَحَبَّ اللَّهُ مَنْ أَحَبَّ حُسَيْنًا",
+    "en": "Husayn is from me and I am from Husayn. Allah loves whoever loves Husayn.",
+    "by": "The Prophet ﷺ (Musnad Ahmad 17561)"
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "v": 5,
+   "when": "About 4 AH to 11 AH (worked out: his childhood)",
+   "title": "\"Husayn is from me\"",
+   "art": "ae_dolls",
+   "kid": "One day the Prophet ﷺ was walking with his Companions when he saw little al-Husayn playing in the street. The Prophet ﷺ went ahead of the people and held out his arms, and al-Husayn ran this way and that, and the Prophet ﷺ laughed until he caught him! Then he kissed him and said: {q}",
+   "adult": "Ya'la ibn Murrah related that they went out with the Prophet ﷺ to a meal they had been invited to, and found al-Husayn playing in the road. The Prophet ﷺ hurried ahead and opened his arms, and the boy ran here and there while the Prophet ﷺ made him laugh, until he caught him, put one hand under his chin and the other behind his head, kissed him and said: {q}",
+   "word": [
+    "Hubb",
+    "Love."
+   ],
+   "quotes": [
+    {
+     "ar": "حُسَيْنٌ مِنِّي وَأَنَا مِنْ حُسَيْنٍ، أَحَبَّ اللَّهُ مَنْ أَحَبَّ حُسَيْنًا",
+     "en": "Husayn is from me and I am from Husayn. Allah loves whoever loves Husayn.",
+     "by": "The Prophet ﷺ (Musnad Ahmad 17561)"
+    }
+   ],
+   "pg": ""
+  },
+  {
+   "v": 8,
+   "when": "About 4 AH to 11 AH (his childhood)",
+   "title": "Two sweet flowers",
+   "art": "hs_cover",
+   "kid": "The Prophet ﷺ loved both his grandsons, al-Hasan and al-Husayn. He called them: {q} Sometimes they climbed on his back while he was praying, and he waited gently for them.",
+   "adult": "The Prophet ﷺ said of al-Hasan and al-Husayn: {q} Al-Hasan's story tells more of the Prophet's ﷺ love for them.",
+   "word": [
+    "Rayhanah",
+    "A sweet-smelling flower."
+   ],
+   "quotes": [
+    {
+     "ar": "هُمَا رَيْحَانَتَايَ مِنَ الدُّنْيَا",
+     "en": "They are my two sweet-smelling flowers of this world.",
+     "by": "The Prophet ﷺ (Sahih al-Bukhari 3753)"
+    }
+   ],
+   "pg": ""
+  },
+  {
+   "v": 61,
+   "when": "About 61 AH",
+   "title": "Karbala",
+   "art": "ad_dusk",
+   "kid": "Many years later, al-Husayn set out from Makkah for Iraq with his family. At a place called Karbala, an army stopped them. Al-Husayn and many of his family were martyred there, on the day of Ashura in 61 AH. It was one of the saddest days for the Muslims, and they still remember him with love. Allah honours the martyrs.",
+   "adult": "In 61 AH, invited by people of Kufa, al-Husayn set out from Makkah with his family. At Karbala he was surrounded by an army sent by the governor Ubaydullah ibn Ziyad, and on the day of Ashura he was killed with many of his family and companions. Ahl as-Sunnah regard him as a martyr and his killing as a grave crime; Ibn Umar, asked about killing a fly, wept that people asked such questions after killing the son of the Prophet's ﷺ daughter (Sahih al-Bukhari 3753). (The details are in the books of history.)",
+   "word": [
+    "Shahid",
+    "A martyr."
+   ],
+   "pg": ""
+  }
+ ],
+ "lessons": [
+  {
+   "t": "Show love to children",
+   "d": "The Prophet ﷺ played with al-Husayn."
+  },
+  {
+   "t": "Love the Prophet's ﷺ family",
+   "d": "Allah loves whoever loves Husayn."
+  },
+  {
+   "t": "Remember the martyrs",
+   "d": "Allah honours them."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Who was al-Husayn's brother?",
+   "o": [
+    "Ali",
+    "Al-Hasan",
+    "Ja'far",
+    "Zayd"
+   ],
+   "a": 1,
+   "why": "Both were the Prophet's ﷺ grandsons."
+  },
+  {
+   "q": "What did the Prophet ﷺ say about al-Husayn?",
+   "o": [
+    "Husayn is from me and I am from Husayn",
+    "He is noisy",
+    "He is tall",
+    "He is a poet"
+   ],
+   "a": 0,
+   "why": "And Allah loves whoever loves him."
+  },
+  {
+   "q": "Where was al-Husayn martyred?",
+   "o": [
+    "Makkah",
+    "Madinah",
+    "Karbala",
+    "Syria"
+   ],
+   "a": 2,
+   "why": "On the day of Ashura, 61 AH."
+  }
+ ],
+ "order": [
+  {
+   "t": "\"Husayn is from me\"",
+   "y": "About 4 AH to 11 AH"
+  },
+  {
+   "t": "Two sweet flowers",
+   "y": "About 4 AH to 11 AH"
+  },
+  {
+   "t": "Karbala",
+   "y": "About 61 AH"
+  }
+ ],
+ "orderShow": [
+  1,
+  0,
+  2
+ ],
+ "src": "Fada'il al-Sahabah",
+ "tnote": "Retold in simple words from Imam Ahmad ibn Hanbal's book فضائل الصحابة (Fada'il al-Sahabah, The Virtues of the Companions). The quotations used are ones that are also in Sahih al-Bukhari, Sahih Muslim or Musnad Ahmad; reports from the history books are marked. All dates are approximate."
+}

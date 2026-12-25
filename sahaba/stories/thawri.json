@@ -1,0 +1,178 @@
+{
+ "short": "Sufyan",
+ "cover": {
+  "art": "th2_cover",
+  "quotes": [
+   {
+    "ar": "اذْهبْ، فَاطْلُبِ العِلْمَ، حَتَّى أَعُولَكَ بِمِغْزَلِي",
+    "en": "Go and seek knowledge, and I will support you with my spinning.",
+    "by": "The mother of Sufyan, to her son (a report in al-Dhahabi's Siyar A'lam al-Nubala)"
+   }
+  ],
+  "kid": "Meet Sufyan al-Thawri of Kufa! His mother was poor, but she wanted her son to be a scholar. She said to him: {q} He grew up to be one of the greatest imams of hadith, and scholars called him the Commander of the Believers in hadith. Come and follow his story, one scene at a time.",
+  "adult": "Sufyan ibn Sa'id al-Thawri of Kufa, the shaykh al-Islam, imam of the hafiz scholars and master of the scholars who acted on their knowledge in his time, the mujtahid and author of al-Jami', was born in about 97 AH. It is said he had six hundred teachers; Shu'bah, Ibn Uyaynah, Ibn Ma'in and others called him the Commander of the Believers in hadith. Ibn al-Mubarak said: I wrote from 1,100 shaykhs, and wrote from none better than Sufyan. His mother told him: {q}",
+  "facts": [
+   "Born about 97 AH in Kufa",
+   "His mother supported him by spinning",
+   "Called the Commander of the Believers in hadith",
+   "Died in hiding in Basra, 161 AH"
+  ]
+ },
+ "scenes": [
+  {
+   "v": 112,
+   "when": "About 105 AH to 120 AH (worked out: when he was young)",
+   "title": "Ten hadith at a time",
+   "art": "fa_mill",
+   "quotes": [
+    {
+     "ar": "فَإِذَا كَتَبتَ عِدَّةَ عَشْرَةِ أَحَادِيْثَ، فَانْظُرْ هَلْ تَجِدُ فِي نَفْسِكَ زِيَادَةً، فَاتَّبِعْهُ، وَإِلاَّ فَلاَ تَتَعَنَّ",
+     "en": "When you have written ten hadith, look and see whether you find yourself any better. If so, carry on; if not, don't tire yourself.",
+     "by": "The mother of Sufyan (a report in al-Dhahabi's Siyar A'lam al-Nubala)"
+    }
+   ],
+   "kid": "Sufyan's mother spun wool to earn money, so that her son could spend his time learning. She gave him wise advice: {q} She meant that knowledge should make you a better person, not just a cleverer one!",
+   "adult": "Waki' said: Sufyan's mother said to him: go and seek knowledge, and I will support you with my spindle. {q} (A report in the books of history.)",
+   "word": [
+    "Ilm",
+    "Knowledge that makes you better."
+   ],
+   "pg": ""
+  },
+  {
+   "v": 120,
+   "when": "About 115 AH to 125 AH (worked out: when he was a young man)",
+   "title": "Al-Thawri has come!",
+   "art": "ah_road",
+   "quotes": [
+    {
+     "ar": "مَا اسْتَوْدَعْتُ قَلْبِي شَيْئاً قَطُّ، فَخَانَنِي",
+     "en": "I never trusted my heart to keep anything, and it let me down.",
+     "by": "Sufyan al-Thawri (a report in al-Dhahabi's Siyar A'lam al-Nubala)"
+    }
+   ],
+   "kid": "Sufyan became famous while he was still very young. People in a faraway city shouted: Al-Thawri has come! Al-Thawri has come! A man went out to look, and saw just a young man with his first beard! Sufyan had an amazing memory. He said: {q} He meant he never forgot what he learnt.",
+   "adult": "Abu al-Muthanna said: I heard them in Marw saying: al-Thawri has come, al-Thawri has come; I went out to look, and he was a youth with his first beard. Al-Dhahabi says he was celebrated when young for his intelligence and memory, and taught hadith as a young man. Sufyan said: {q} Abu Ishaq al-Sabi'i saw him coming and recited: and We gave him wisdom while still a child (Surat Maryam 19:12).",
+   "word": [
+    "Hifz",
+    "Memorising."
+   ],
+   "pg": ""
+  },
+  {
+   "v": 150,
+   "when": "About 140 AH to 161 AH (the book gives no single date)",
+   "title": "One long sujud",
+   "art": "um_kaaba",
+   "kid": "Sufyan loved to pray. Once, in the Haram in Makkah, he prayed Maghrib, then went down into sujud, and stayed there, not lifting his head, until the adhan was called for Isha! He said that a person with real understanding counts hard times as a blessing.",
+   "adult": "Ibn Wahb said: I saw al-Thawri in the Haram after Maghrib; he prayed, then prostrated once, and did not raise his head until the call to Isha. He said: he is not a faqih who does not count trial a blessing and ease a calamity. Al-Awza'i said there remained no one on whom the people agreed with contentment except one man in Kufa, meaning Sufyan. (Reports in the books of history.)",
+   "word": [
+    "Sujud",
+    "Prostration."
+   ],
+   "pg": ""
+  },
+  {
+   "v": 158,
+   "when": "About 158 AH to 161 AH (worked out: when he was hiding in Basra)",
+   "title": "The orchard guard",
+   "art": "sl_palms",
+   "kid": "When Sufyan was hiding from the caliph in Basra, he took a job guarding a date orchard. A tax collector came by and asked: Old man, which dates are sweeter, the dates of Basra or the dates of Kufa? Sufyan said: I have not tasted the dates of Basra. The man said: What a liar! Everyone is eating dates at this time of year, good people, bad people, and even the dogs! But it was true. Sufyan would not eat the dates he was paid to guard. When the governor heard the story, he said: If that is true, it must be Sufyan al-Thawri! Go and get him! But when they went back, Sufyan was gone.",
+   "adult": "Abd al-Rahman ibn Mahdi said: Sufyan came to Basra while the ruler was looking for him, and went to an orchard and hired himself out to guard its fruit. One of the tax collectors passed and said: who are you, old man? He said: from the people of Kufa. He said: are the fresh dates of Basra sweeter, or those of Kufa? He said: I have not tasted the dates of Basra. He said: what a liar you are! The good and the wicked and the dogs are all eating dates at this time. He went back to the governor to amuse him with it, and the governor said: may your mother lose you! Catch him; if you are telling the truth, he is Sufyan al-Thawri; take him, so we can win the favour of the Commander of the Believers. He went back to look for him, and could not find him. (A report in the books of history.)",
+   "word": [
+    "Amanah",
+    "Being trustworthy with what is not yours."
+   ],
+   "pg": ""
+  },
+  {
+   "v": 161,
+   "when": "About 158 AH to 161 AH",
+   "title": "The little bird",
+   "art": "at_bird",
+   "kid": "At the end of his life Sufyan had to hide in Basra from the caliph, who wanted to force him to be a judge. He stayed in a friend's house, where the friend's son kept a little songbird in a cage. Sufyan said: Why is this bird locked up? Let it go! He paid the boy a dinar for it and set it free. It is said that the bird kept coming back to the house in the evenings, and when Sufyan died, it followed his funeral. He passed away in 161 AH.",
+   "adult": "Abu Mansur, with whom Sufyan hid in Basra after leaving the house of Abd al-Rahman ibn Mahdi, said: Sufyan spent the night in this room, and my son had a nightingale here. He said: why is this kept caged? if only it were let go. I said: it is my son's, and he gives it to you. He said: no, but I will give him a dinar; and he took it and set it free. It would go out to feed and come back in the evening; when Sufyan died, it followed his bier and fluttered over his grave. (A report in Abu Nu'aym's Hilyah, as al-Dhahabi gives it.) Waki' said he was born in 97 AH and died aged sixty-three or so.",
+   "word": [
+    "Rahmah",
+    "Mercy, even to a little bird."
+   ],
+   "pg": ""
+  }
+ ],
+ "lessons": [
+  {
+   "t": "Let knowledge make you better",
+   "d": "Sufyan's mother told him to check himself."
+  },
+  {
+   "t": "Thank Allah in hard times",
+   "d": "Sufyan counted trials as blessings."
+  },
+  {
+   "t": "Be kind to animals",
+   "d": "He set the little bird free."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "How did Sufyan's mother support him?",
+   "o": [
+    "By spinning",
+    "By farming",
+    "By trading",
+    "By sewing shoes"
+   ],
+   "a": 0,
+   "why": "So he could study."
+  },
+  {
+   "q": "What should you check after every ten hadith?",
+   "o": [
+    "How tired you are",
+    "Whether you have become better",
+    "How fast you wrote",
+    "The weather"
+   ],
+   "a": 1,
+   "why": "Knowledge should change you."
+  },
+  {
+   "q": "What did Sufyan set free?",
+   "o": [
+    "A camel",
+    "A horse",
+    "A little bird",
+    "A cat"
+   ],
+   "a": 2,
+   "why": "He paid a dinar for it."
+  }
+ ],
+ "order": [
+  {
+   "t": "Ten hadith at a time",
+   "y": "As a boy"
+  },
+  {
+   "t": "Al-Thawri has come!",
+   "y": "As a young man"
+  },
+  {
+   "t": "The little bird",
+   "y": "161 AH"
+  }
+ ],
+ "orderShow": [
+  2,
+  0,
+  1
+ ],
+ "rad": "رحمه الله",
+ "tnote": "Retold in simple words from Imam al-Dhahabi's سير أعلام النبلاء (Siyar A'lam al-Nubala). These are reports in the books of history, and the Arabic is as the book gives it. All dates are approximate.",
+ "src": "Siyar A'lam al-Nubala",
+ "born": 97,
+ "died": 161,
+ "noAge": true,
+ "name": "Sufyan al-Thawri",
+ "ar": "سفيان الثوري"
+}

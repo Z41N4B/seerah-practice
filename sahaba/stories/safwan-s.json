@@ -1,0 +1,133 @@
+{
+ "short": "Safwan",
+ "cover": {
+  "art": "tb_sf",
+  "quotes": [
+   {
+    "ar": "مِنَ الثِّقَاتِ، يُسْتَشْفَى بِحَدِيثِهِ، وَيَنْزِلُ القَطْرُ مِنَ السَّمَاءِ بِذِكْرِهِ",
+    "en": "He is one of the trustworthy. People find healing in his hadith, and rain comes down from the sky at the mention of him.",
+    "by": "Imam Ahmad ibn Hanbal (a report in al-Dhahabi's Siyar A'lam al-Nubala)"
+   }
+  ],
+  "kid": "Meet Safwan ibn Sulaym of Madinah! He learnt from the Companions Ibn Umar, Anas and Jabir. He was one of the most devoted worshippers of his time. Imam Ahmad said about him: {q}",
+  "adult": "Safwan ibn Sulaym of Madinah, born in 60 AH, narrated from Ibn Umar, Anas and Jabir, and from Ata ibn Yasar, Tawus, Sa'id ibn al-Musayyib and al-Qasim. Malik said he was one of the devoted, striving worshippers. Imam Ahmad said: {q}",
+  "facts": [
+   "Learnt from Ibn Umar, Anas and Jabir",
+   "Turned down the caliph's gold",
+   "Cried when the Prophet ﷺ was mentioned",
+   "Died about 132 AH"
+  ]
+ },
+ "scenes": [
+  {
+   "v": 97,
+   "when": "About 97 AH (worked out: the caliph Sulayman's visit to Madinah)",
+   "title": "The bag of gold",
+   "art": "ab_sacks",
+   "kid": "The caliph Sulayman came to Madinah and saw Safwan praying so beautifully that he sent a servant with a bag of five hundred gold dinars for him. Safwan finished his prayer and said: You must have the wrong person! The servant said: Aren't you Safwan ibn Sulaym? He said: Yes. Then the gold is for you! Safwan said: Go and check again. While the servant was away, Safwan put on his sandals and left Madinah, and did not come back until the caliph had gone!",
+   "adult": "When Sulayman ibn Abd al-Malik came to Madinah, with Umar ibn Abd al-Aziz as its governor, he prayed Dhuhr with the people and then, looking out, noticed Safwan at prayer, and sent a servant with a purse of five hundred dinars: the Commander of the Believers says: use this for your needs and your family. Safwan said: I am not the one you were sent to. Are you not Safwan ibn Sulaym? Yes. Then you are the one. He said: go and make sure. When the servant turned away, Safwan took his sandals and left, and was not seen in Madinah until Sulayman had gone.",
+   "word": [
+    "Qana'ah",
+    "Being content with what you have."
+   ],
+   "pg": ""
+  },
+  {
+   "v": 115,
+   "when": "About 90 AH to 132 AH (the book gives no single date)",
+   "title": "Visiting the graves",
+   "art": "ub_dusk",
+   "kid": "Safwan often went to al-Baqi', the graveyard of Madinah, and sat crying by the graves. A man followed him and thought they were his family's graves. But Muhammad ibn al-Munkadir explained: All the Muslims there are his family and his brothers! He visits them to soften his heart and remember the Hereafter. Imam Malik said that whenever the Prophet ﷺ was mentioned near Safwan, he cried until people left him.",
+   "adult": "Muhammad ibn Salih said Safwan used to go to al-Baqi' every few days; he followed him and saw him sit by a grave, head covered, weeping until he pitied him, and another time by a different grave. Ibn al-Munkadir said: all of them are his family and brothers; he is a man who moves his heart by remembering the dead. Malik said: when the Prophet ﷺ was mentioned before him he would weep until the people got up and left him.",
+   "word": [
+    "Dhikr al-mawt",
+    "Remembering death to stay good."
+   ],
+   "pg": ""
+  },
+  {
+   "v": 132,
+   "when": "About 132 AH",
+   "title": "A promise kept to the end",
+   "art": "ad_dusk",
+   "kid": "Safwan made a promise to Allah to spend his nights in prayer and not lie down to sleep in his bed. He kept that promise his whole life. When he was dying, people asked him to lie down, but he said he would not break his promise. He passed away sitting up, in Madinah, in about 132 AH, at about seventy-two.",
+   "adult": "He said: I give Allah a covenant that I will not lay my side on a bed until I meet my Lord. When death came and he was told to lie down, he said: then I would not have kept my covenant with Allah; so he was propped up, and remained so until his soul departed. He died in 132 AH at seventy-two.",
+   "word": [
+    "Wafa'",
+    "Keeping your promise."
+   ],
+   "pg": ""
+  }
+ ],
+ "lessons": [
+  {
+   "t": "Be content",
+   "d": "He did not want the caliph's gold."
+  },
+  {
+   "t": "Remember the Hereafter",
+   "d": "He visited the graves to soften his heart."
+  },
+  {
+   "t": "Keep your promises to Allah",
+   "d": "Right to the very end."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What did the caliph send Safwan?",
+   "o": [
+    "Five hundred gold dinars",
+    "A horse",
+    "A house",
+    "A sword"
+   ],
+   "a": 0,
+   "why": "But he did not take it."
+  },
+  {
+   "q": "What did Safwan do while the servant went to check?",
+   "o": [
+    "Waited",
+    "Left Madinah",
+    "Spent it",
+    "Hid it"
+   ],
+   "a": 1,
+   "why": "He did not want it."
+  },
+  {
+   "q": "Why did Safwan visit al-Baqi'?",
+   "o": [
+    "To find gold",
+    "To meet friends",
+    "To remember the Hereafter",
+    "To sleep"
+   ],
+   "a": 2,
+   "why": "To soften his heart."
+  }
+ ],
+ "order": [
+  {
+   "t": "The bag of gold",
+   "y": "About 97 AH"
+  },
+  {
+   "t": "A promise kept to the end",
+   "y": "About 132 AH"
+  }
+ ],
+ "orderShow": [
+  1,
+  0
+ ],
+ "src": "Hayat al-Tabi'in",
+ "tnote": "Retold in simple words from the book حياة التابعين (Hayat al-Tabi'in), Yasir al-Hamadani's selection from Imam al-Dhahabi's سير أعلام النبلاء (Siyar A'lam al-Nubala). These are reports in the books of history, and the Arabic is as the book gives it. All dates are approximate.",
+ "born": 60,
+ "died": 132,
+ "noAge": true,
+ "rad": "رحمه الله",
+ "name": "Safwan ibn Sulaym",
+ "ar": "صفوان بن سليم"
+}

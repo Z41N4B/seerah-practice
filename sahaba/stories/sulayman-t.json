@@ -1,0 +1,133 @@
+{
+ "short": "Sulayman",
+ "cover": {
+  "art": "tb_st",
+  "quotes": [
+   {
+    "ar": "لَوْ أَخَذْتَ بِرُخْصَةِ كُلِّ عَالِمٍ اجْتَمَعَ فِيكَ الشَّرُّ كُلُّهُ",
+    "en": "If you took the easiest opinion of every scholar, all the bad would come together in you.",
+    "by": "Sulayman al-Taymi (a report in al-Dhahabi's Siyar A'lam al-Nubala)"
+   }
+  ],
+  "kid": "Meet Sulayman al-Taymi of Basra! He learnt from the Companion Anas ibn Malik and from Abu Uthman al-Nahdi. He was the imam of the big mosque of Basra for forty years. He gave this wise advice: {q} He meant: don't just pick the easiest answer every time, follow what is right.",
+  "adult": "Sulayman ibn Tarkhan al-Taymi of Basra, born in 46 AH, narrated from Anas ibn Malik, Abu Uthman al-Nahdi, Tawus, al-Hasan, Thabit and Qatadah. Shu'bah said: the doubt of Ibn Awn and Sulayman al-Taymi is certainty; al-Ijli called him one of the best of the people of Basra. He said: {q}",
+  "facts": [
+   "Learnt from Anas ibn Malik",
+   "Imam of the great mosque of Basra for forty years",
+   "Gave something in charity every hour",
+   "Died about 143 AH"
+  ]
+ },
+ "scenes": [
+  {
+   "v": 100,
+   "when": "About 100 AH to 143 AH (the book gives no single date)",
+   "title": "Every hour, a good deed",
+   "art": "ar_purses",
+   "kid": "Sulayman did not let a single hour go by without giving something in charity. If he had nothing to give, he prayed two rak'ahs instead! His son said that for forty years he fasted every other day, and he prayed so much at night that he prayed Fajr with the wudu he had made for Isha.",
+   "adult": "Jarir said: not an hour passed over Sulayman al-Taymi but that he gave something in charity, and if he had nothing, he prayed two rak'ahs. His son Mu'tamir said: my father fasted every other day for forty years and prayed Fajr with the wudu of Isha. Ibn al-Mubarak said he was imam of the great mosque of Basra for forty years.",
+   "word": [
+    "Sadaqah",
+    "Charity: and a prayer is a charity too."
+   ],
+   "pg": ""
+  },
+  {
+   "v": 125,
+   "when": "About 100 AH to 143 AH (the book gives no single date)",
+   "title": "His face changed colour",
+   "art": "ab_mosque",
+   "kid": "Shu'bah said he never saw anyone more truthful than Sulayman. When Sulayman told a hadith of the Prophet ﷺ, his face changed colour, because he was so careful and respectful. Hammad said: Whenever we visited him at a time of worship, we found him worshipping. We felt he did not even know how to disobey Allah!",
+   "adult": "Shu'bah said: I never saw anyone more truthful than Sulayman al-Taymi; when he narrated from the Prophet ﷺ his colour changed. Hammad ibn Salamah said: we never came to him at a time when Allah is obeyed but that we found him obeying, and we used to think he did not know how to disobey Allah. Yahya ibn Sa'id said: I never sat with anyone who feared Allah more.",
+   "word": [
+    "Adab",
+    "Good manners and respect."
+   ],
+   "pg": ""
+  },
+  {
+   "v": 143,
+   "when": "About 143 AH",
+   "title": "Afraid of one salam",
+   "art": "ad_dusk",
+   "kid": "When Sulayman was ill, he cried. Someone asked why. He said he had once said salam to a man who spread wrong ideas about Islam, and he was afraid Allah would ask him about it. He passed away in Basra in about 143 AH.",
+   "adult": "When he fell ill he wept, and said: I passed by a Qadari and greeted him, and I fear the reckoning over it. He also said: a man commits a sin and wakes in the morning with its humiliation upon him. He died in 143 AH.",
+   "word": [
+    "Muhasabah",
+    "Checking your own deeds."
+   ],
+   "pg": ""
+  }
+ ],
+ "lessons": [
+  {
+   "t": "Do not just pick the easy answer",
+   "d": "Follow what is right."
+  },
+  {
+   "t": "Do a good deed every hour",
+   "d": "Charity, or two rak'ahs."
+  },
+  {
+   "t": "Respect the hadith",
+   "d": "His face changed colour."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What did Sulayman do every hour?",
+   "o": [
+    "Gave charity, or prayed two rak'ahs",
+    "Slept",
+    "Ate",
+    "Went to market"
+   ],
+   "a": 0,
+   "why": "No hour without a good deed."
+  },
+  {
+   "q": "Which Companion did Sulayman learn from?",
+   "o": [
+    "Bilal",
+    "Anas ibn Malik",
+    "Umar",
+    "Abu Bakr"
+   ],
+   "a": 1,
+   "why": "In Basra."
+  },
+  {
+   "q": "How long was he the imam of the mosque of Basra?",
+   "o": [
+    "One year",
+    "Ten years",
+    "Forty years",
+    "One day"
+   ],
+   "a": 2,
+   "why": "A long time!"
+  }
+ ],
+ "order": [
+  {
+   "t": "Every hour, a good deed",
+   "y": "In Basra"
+  },
+  {
+   "t": "Afraid of one salam",
+   "y": "About 143 AH"
+  }
+ ],
+ "orderShow": [
+  1,
+  0
+ ],
+ "src": "Hayat al-Tabi'in",
+ "tnote": "Retold in simple words from the book حياة التابعين (Hayat al-Tabi'in), Yasir al-Hamadani's selection from Imam al-Dhahabi's سير أعلام النبلاء (Siyar A'lam al-Nubala). These are reports in the books of history, and the Arabic is as the book gives it. All dates are approximate.",
+ "born": 46,
+ "died": 143,
+ "noAge": true,
+ "rad": "رحمه الله",
+ "name": "Sulayman al-Taymi",
+ "ar": "سليمان بن طرخان التيمي"
+}

@@ -1,0 +1,165 @@
+{
+ "short": "al-Shafi'i",
+ "cover": {
+  "art": "sf_cover",
+  "quotes": [
+   {
+    "ar": "كَانَ كَالشَّمْسِ لِلدُّنْيَا، وَكَالعَافِيَةِ لِلنَّاسِ",
+    "en": "He was like the sun for the world, and like good health for the people.",
+    "by": "Imam Ahmad, about al-Shafi'i (a report in al-Dhahabi's Siyar A'lam al-Nubala)"
+   }
+  ],
+  "kid": "Meet Imam al-Shafi'i! He grew up as a poor orphan, but he became one of the four great imams of fiqh, and millions of Muslims follow his school today. He learnt from Imam Malik and Sufyan ibn Uyaynah, and he taught Imam Ahmad. Imam Ahmad's son asked him why he made so much du'a for al-Shafi'i, and he said: {q} Come and follow his story, one scene at a time.",
+  "adult": "Muhammad ibn Idris ibn al-Abbas ibn Uthman ibn Shafi' al-Muttalibi al-Qurashi, Abu Abdullah, of Makkah, born in Gaza, was a relative of the Messenger of Allah ﷺ through al-Muttalib ibn Abd Manaf. He learnt in Makkah from Muslim ibn Khalid al-Zanji, Sufyan ibn Uyaynah and others, carried the Muwatta from Malik, and wrote a camel-load from Muhammad ibn al-Hasan in Baghdad. Ahmad ibn Hanbal, al-Humaydi, Abu Ubayd and many others narrated from him. He wrote on the principles of fiqh and its branches, and his fame spread far. Imam Ahmad said: {q}",
+  "facts": [
+   "Born in Gaza in 150 AH",
+   "Grew up an orphan in Makkah",
+   "Student of Malik, teacher of Ahmad",
+   "Died in Egypt in 204 AH"
+  ]
+ },
+ "scenes": [
+  {
+   "v": 160,
+   "when": "About 152 AH to 170 AH (worked out: his childhood in Makkah)",
+   "title": "An orphan who wrote on bones",
+   "art": "zt_tablet",
+   "quotes": [
+    {
+     "ar": "كُنْتُ يَتِيْماً فِي حَجْرِ أُمِّي، وَلَمْ يَكُنْ لَهَا مَا تُعْطِينِي لِلْمُعَلِّمِ",
+     "en": "I was an orphan in my mother's care, and she had nothing to pay the teacher.",
+     "by": "al-Shafi'i (a report in al-Dhahabi's Siyar A'lam al-Nubala)"
+    }
+   ],
+   "kid": "Al-Shafi'i was born in Gaza in 150 AH, and his mother took him to Makkah when he was little. His father had died, and they were poor. He said: {q} So the teacher let him look after the other children when he was away, instead of paying! Al-Shafi'i had no paper, so he wrote on bones and on the backs of old papers that he asked for at the government office. He also loved archery, and could hit the target nine times out of ten!",
+   "adult": "Ibn Abd al-Hakam reported him saying: I was born in Gaza in 150 AH and carried to Makkah at the age of two. Al-Humaydi reported him saying: {q} and the teacher was content to have me look after the children when he was away, and lighten his load. He said: I used to write on shoulder blades and bones, and go to the government office and ask for the backs of papers to write on. Al-Rabi' reported him saying: I kept at archery until the doctor said he feared I would fall ill from standing so long in the heat; and I hit nine out of ten. (Reports in al-Dhahabi's Siyar A'lam al-Nubala.)",
+   "word": [
+    "Yatim",
+    "An orphan, a child whose father has died."
+   ],
+   "pg": ""
+  },
+  {
+   "v": 172,
+   "when": "About 170 AH to 179 AH (worked out: before Malik died)",
+   "title": "Reading the Muwatta to Malik",
+   "art": "halaqa",
+   "kid": "When al-Shafi'i was a young man, he travelled to Madinah to learn from Imam Malik. He had already learnt Malik's whole book, the Muwatta, by heart! Malik told him: Find someone to read it to you. Al-Shafi'i said: Please just listen to me read it! When he read, Malik sometimes asked him to repeat a part, and he said it again from memory. Malik liked him very much.",
+   "adult": "Al-Rabi' reported al-Shafi'i saying: I came to Malik, having memorised the Muwatta by heart, and said: I want to hear it. He said: find someone to read it for you. I said: it is no trouble for you to hear my reading; if it is easy for you, I will read it myself. In another report he said: I read to him, and sometimes he said of something that had passed: repeat it; and I repeated it from memory, and it seemed to please him. Al-Dhahabi says he travelled to Madinah in his twenties, already giving fatwa, and carried the Muwatta from Malik. (Reports in al-Dhahabi's Siyar A'lam al-Nubala.)",
+   "word": [
+    "Muwatta",
+    "Imam Malik's famous book of hadith and fiqh."
+   ],
+   "pg": ""
+  },
+  {
+   "v": 185,
+   "when": "About 180 AH to 199 AH (the book gives no single date)",
+   "title": "A tent full of gold",
+   "art": "ub_tents",
+   "kid": "Al-Shafi'i was the most generous of people. Once he came to Sana'a in Yemen with ten thousand gold dinars, and a tent was put up for him. People came and asked him for help, and he gave and gave. By the time the tent was taken down, he had nothing left! And when a young scholar, Abd al-Rahman ibn Mahdi, asked him to write a book explaining how to understand the Qur'an and the Sunnah, he wrote al-Risalah, the first book on the principles of fiqh.",
+   "adult": "Al-Humaydi said: al-Shafi'i came to Sana'a, and a tent was pitched for him, and he had ten thousand dinars with him; people came and asked him, and the tent was not taken down while he still had anything of it. Amr ibn Sawwad said he was the most generous of people with dinars, dirhams and food. Abd al-Rahman ibn Mahdi wrote to al-Shafi'i when he was young, asking him to write a book on the meanings of the Qur'an, the acceptance of reports, the proof of consensus, and the abrogating and abrogated; so he wrote al-Risalah for him. (Reports in al-Dhahabi's Siyar A'lam al-Nubala.)",
+   "word": [
+    "Karam",
+    "Generosity."
+   ],
+   "pg": ""
+  },
+  {
+   "v": 204,
+   "when": "About 199 AH to 204 AH (worked out: his years in Egypt)",
+   "title": "Not to win, but to learn",
+   "art": "uq_nile",
+   "quotes": [
+    {
+     "ar": "مَا نَاظَرْتُ أَحَداً قَطُّ عَلَى الغَلَبَةِ",
+     "en": "I never once debated anyone just to beat them.",
+     "by": "al-Shafi'i (a report in al-Dhahabi's Siyar A'lam al-Nubala)"
+    }
+   ],
+   "kid": "In his last years al-Shafi'i lived in Egypt, teaching. When he was very ill, his student al-Rabi' told him that his students were arguing. Al-Shafi'i said: {q} And he said he wished that all people would learn the knowledge in his books, without any of it being named after him! He passed away a few days later, in 204 AH. Imam Ahmad made du'a for him every night before Fajr.",
+   "adult": "Al-Rabi' ibn Sulayman said: I visited al-Shafi'i when he was ill, and he asked me about our companions. I said: they are disputing. He said: {q} and I wish that all people learnt this book, meaning his books, on condition that nothing of it was attributed to me. He said this on Sunday and died on Thursday, and we came back from his funeral on the night of Friday and saw the new moon of Sha'ban in 204 AH; he was in his fifties. Al-Maymuni heard Ahmad say: six people I pray for before dawn, one of them al-Shafi'i. (Reports in al-Dhahabi's Siyar A'lam al-Nubala.)",
+   "word": [
+    "Ikhlas",
+    "Doing things only for Allah, not for fame."
+   ],
+   "pg": ""
+  }
+ ],
+ "lessons": [
+  {
+   "t": "Being poor cannot stop you learning",
+   "d": "Al-Shafi'i wrote on bones."
+  },
+  {
+   "t": "Give generously",
+   "d": "He gave away a tent full of gold."
+  },
+  {
+   "t": "Discuss to find the truth",
+   "d": "Not just to win."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What did young al-Shafi'i write on, because he had no paper?",
+   "o": [
+    "Bones",
+    "Leaves",
+    "Sand",
+    "Walls"
+   ],
+   "a": 0,
+   "why": "And the backs of old papers."
+  },
+  {
+   "q": "Which book did al-Shafi'i know by heart before meeting Malik?",
+   "o": [
+    "Sahih al-Bukhari",
+    "The Muwatta",
+    "The Seerah",
+    "Kitab al-Ayn"
+   ],
+   "a": 1,
+   "why": "Malik's own book!"
+  },
+  {
+   "q": "What did al-Shafi'i do with the ten thousand dinars in Sana'a?",
+   "o": [
+    "Built a house",
+    "Bought horses",
+    "Gave it all away",
+    "Hid it"
+   ],
+   "a": 2,
+   "why": "Before the tent was taken down."
+  }
+ ],
+ "order": [
+  {
+   "t": "An orphan who wrote on bones",
+   "y": "As a boy"
+  },
+  {
+   "t": "Reading the Muwatta to Malik",
+   "y": "Before 179 AH"
+  },
+  {
+   "t": "Not to win, but to learn",
+   "y": "204 AH"
+  }
+ ],
+ "orderShow": [
+  2,
+  0,
+  1
+ ],
+ "rad": "رحمه الله",
+ "tnote": "Retold in simple words from Imam al-Dhahabi's سير أعلام النبلاء (Siyar A'lam al-Nubala). These are reports in the books of history, and the Arabic is as the book gives it. All dates are approximate.",
+ "src": "Siyar A'lam al-Nubala",
+ "born": 150,
+ "died": 204,
+ "noAge": true,
+ "name": "Imam al-Shafi'i",
+ "ar": "محمد بن إدريس الشافعي"
+}

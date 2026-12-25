@@ -1,0 +1,295 @@
+{
+ "short": "Anas",
+ "name": "Anas ibn Malik",
+ "ar": "أنس بن مالك",
+ "born": -10,
+ "died": 93,
+ "rad": "رضي الله عنه",
+ "src": "Siyar A'lam al-Nubala",
+ "tnote": "Retold in simple words from Imam al-Dhahabi's سير أعلام النبلاء (Siyar A'lam al-Nubala). The words of the Prophet ﷺ and the Companions are checked against Sahih al-Bukhari and Sahih Muslim, and given with their numbers. Reports from the books of history are marked. All dates are approximate.",
+ "cover": {
+  "art": "an_cover",
+  "quotes": [
+   {
+    "ar": "خَدَمْتُ النَّبِيَّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ عَشْرَ سِنِينَ، فَمَا قَالَ لِي: أُفٍّ، وَلَا: لِمَ صَنَعْتَ؟ وَلَا: أَلَّا صَنَعْتَ",
+    "en": "I served the Prophet ﷺ for ten years, and he never once said to me 'Uff!', nor 'Why did you do that?', nor 'Why didn’t you do that?'",
+    "by": "Anas ibn Malik (Sahih al-Bukhari 6038)"
+   }
+  ],
+  "kid": "Meet Anas ibn Malik of Madinah! When he was only about ten years old, his mother Umm Sulaym gave him to the Prophet ﷺ as a helper. He stayed by the Prophet's ﷺ side for ten years, at home, on journeys, and everywhere. Many years later he said: {q} Anas lived to be more than a hundred, and taught the Prophet's ﷺ words to a great many students. Come and follow his story, one scene at a time.",
+  "adult": "Anas ibn Malik ibn an-Nadr al-Ansari, of Banu an-Najjar, was the servant of the Messenger of Allah ﷺ, related to him through the women of his family, his student and his follower. Al-Dhahabi calls him the imam, the mufti, the reciter, the muhaddith, the narrator of Islam, and the last of the Prophet's ﷺ Companions to die. He said: {q} Al-Dhahabi says his birth ten years before the Hijrah is established, and that the soundest date of his death is 93 AH.",
+  "facts": [
+   "Served the Prophet ﷺ for ten years",
+   "Son of Umm Sulaym",
+   "Narrated more than 2,000 hadith",
+   "The last of the Companions to die, in about 93 AH"
+  ]
+ },
+ "scenes": [
+  {
+   "v": 1,
+   "when": "About 1 AH (worked out: when the Prophet ﷺ came to Madinah)",
+   "title": "A gift for the Prophet ﷺ",
+   "art": "ah_door",
+   "quotes": [
+    {
+     "ar": "اللَّهُمَّ أَكْثِرْ مَالَهُ وَوَلَدَهُ، وَبَارِكْ لَهُ فِيمَا أَعْطَيْتَهُ",
+     "en": "O Allah, give him much wealth and many children, and bless him in what You give him.",
+     "by": "The Prophet ﷺ (Sahih Muslim 2480)"
+    }
+   ],
+   "kid": "When the Prophet ﷺ came to Madinah, Anas was about ten years old. The women of his family kept telling him: Go and help the Prophet ﷺ! His mother, Umm Sulaym, had nothing rich to give the Prophet ﷺ, so she gave him the most precious thing she had: her son. She brought Anas to him and said: Messenger of Allah, here is Anas, your little helper. Make dua for him. The Prophet ﷺ said: {q}",
+   "adult": "Anas said: the Prophet ﷺ came to Madinah when I was ten, and died when I was twenty, and the women of my family used to urge me to serve him (Sahih Muslim 2029). His mother Umm Sulaym brought him and said: Messenger of Allah, your servant Anas, make dua to Allah for him. He said: {q}",
+   "word": [
+    "Khidmah",
+    "Serving and helping someone."
+   ]
+  },
+  {
+   "v": 4,
+   "when": "About 1 AH to 10 AH (the book gives no year)",
+   "title": "A secret kept",
+   "art": "rb_door",
+   "quotes": [
+    {
+     "ar": "لَا تُحَدِّثَنَّ بِسِرِّ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ أَحَدًا",
+     "en": "Do not tell anyone the secret of the Messenger of Allah ﷺ.",
+     "by": "Umm Sulaym, to Anas (Sahih Muslim 2482)"
+    }
+   ],
+   "kid": "One day Anas was playing with the other boys when the Prophet ﷺ came by. He said salam to them, and sent Anas off on a job for him. Anas got home late, and his mother asked: What kept you? He said: The Prophet ﷺ sent me on a job. What job? she asked. It's a secret, he said. His mother did not get cross. She said: {q} And Anas never told anyone, not even his mother. Years later he said to his student Thabit: By Allah, if I had told anyone, I would have told you!",
+   "adult": "Anas said: the Messenger of Allah ﷺ came to me while I was playing with the boys. He greeted us, and sent me on an errand, so I was late back to my mother. When I came she said: what kept you? I said: the Messenger of Allah ﷺ sent me on an errand. She said: what was it? I said: it is a secret. She said: {q} Anas said: by Allah, if I had told it to anyone I would have told you, Thabit. In another report he said: the Prophet ﷺ told me a secret, and I have told no one since; Umm Sulaym asked me about it and I did not tell her.",
+   "word": [
+    "Amanah",
+    "A trust: something you must keep safe, like a secret."
+   ]
+  },
+  {
+   "v": 6,
+   "when": "About 1 AH to 10 AH (the book gives no year)",
+   "title": "Did you go, little Anas?",
+   "art": "ar_market",
+   "quotes": [
+    {
+     "ar": "يَا أُنَيْسُ، أَذَهَبْتَ حَيْثُ أَمَرْتُكَ؟",
+     "en": "Little Anas, did you go where I told you to?",
+     "by": "The Prophet ﷺ (Sahih Muslim 2310)"
+    }
+   ],
+   "kid": "Another day, the Prophet ﷺ sent Anas on a job. Anas said: By Allah, I won't go! But inside, he meant to go. He went out, and on the way he passed some boys playing in the market, and stopped. Suddenly someone held him gently by the back of the neck. He looked up, and it was the Prophet ﷺ, laughing! He said: {q} Anas said: Yes, I'm going now, Messenger of Allah! Anas said that in all his years with the Prophet ﷺ, he never once asked him: Why did you do this? or Why didn't you do that?",
+   "adult": "Anas said: the Messenger of Allah ﷺ was the best of people in character. He sent me one day on an errand, and I said: by Allah, I will not go, while in my heart I meant to go to do what the Prophet of Allah ﷺ had told me. I went out until I passed some boys playing in the market, and then the Messenger of Allah ﷺ took hold of the back of my neck from behind. I looked at him and he was laughing, and he said: {q} I said: yes, I am going, Messenger of Allah. Anas said: by Allah, I served him nine years, and I never knew him to say of something I had done: why did you do such-and-such? or of something I had left: why didn't you do such-and-such?",
+   "word": [
+    "Husn al-khuluq",
+    "Good character: being kind and gentle with people."
+   ]
+  },
+  {
+   "v": 12,
+   "when": "About 11 AH to 13 AH (worked out: in the time of Abu Bakr)",
+   "title": "Clever, and able to write",
+   "art": "ar_caravan",
+   "kid": "After the Prophet ﷺ passed away, the caliph Abu Bakr wanted to send Anas to Bahrain to collect the zakah. Anas was still a young man. Umar said: Send him, he is clever, and he can write! So Anas went. When he came back, Abu Bakr had passed away, and Umar was the new caliph. Before giving Umar what he had collected, Anas said: First, the pledge! and gave Umar his promise of loyalty. Then Umar let Anas keep the money he had earned for his work.",
+   "adult": "Musa ibn Anas said: Abu Bakr as-Siddiq sent for Anas to send him to Bahrain as a collector of zakah. Umar came in, and Abu Bakr said: I want to send this one to Bahrain, and he is a young man. Umar said: send him, for he is intelligent and can write. When Abu Bakr died, Anas came to Umar, who said: bring what you have brought. He said: Commander of the Believers, the pledge first. And Umar held out his hand. In another report Umar told him the money he had brought for himself was his, and it was four thousand. (These are reports in the books of history.)",
+   "word": [
+    "Bay'ah",
+    "A pledge: promising to follow a leader."
+   ]
+  },
+  {
+   "v": 20,
+   "when": "About 17 AH to 20 AH (worked out: the opening of Tustar)",
+   "title": "A prisoner for Umar",
+   "art": "br_fort",
+   "kid": "Anas was in the Muslim army at the great city of Tustar in Persia, where Majza'ah ibn Thawr swam through the secret tunnel. After the city was opened, Anas took the Persian commander, al-Hurmuzan, all the way to Umar in Madinah. Al-Hurmuzan became Muslim, and he was a good Muslim after that.",
+   "adult": "Al-Dhahabi says: Anas was present at the opening of Tustar, and brought its ruler al-Hurmuzan to Umar; he became Muslim, and his Islam was good. (This is a report in the books of history.)",
+   "word": [
+    "Fath",
+    "Opening: when a city opens to Islam."
+   ]
+  },
+  {
+   "v": 50,
+   "when": "About 20 AH to 58 AH (worked out: before Abu Hurayrah died)",
+   "title": "Praying like the Prophet ﷺ",
+   "art": "ab_mosque",
+   "quotes": [
+    {
+     "ar": "مَا رَأَيْتُ أَحَدًا أَشْبَهَ بِصَلَاةِ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ مِنِ ابْنِ أُمِّ سُلَيْمٍ",
+     "en": "I have not seen anyone whose prayer is more like the prayer of the Messenger of Allah ﷺ than the son of Umm Sulaym.",
+     "by": "Abu Hurayrah, about Anas (a report in al-Dhahabi's Siyar A'lam al-Nubala)"
+    }
+   ],
+   "kid": "Anas had watched the Prophet ﷺ pray thousands of times, and he prayed just like him. Abu Hurayrah said: {q} Anas later moved to Basra in Iraq, and people there said he prayed more beautifully than anyone, at home and on journeys. Sometimes he stood in prayer for so long that his feet hurt.",
+   "adult": "Thabit al-Bunani reported that Abu Hurayrah said: {q} Anas ibn Sirin said: Anas ibn Malik was the best of people in prayer, at home and when travelling. Thumamah said: Anas used to pray until his feet cracked and bled, from standing so long. (These are reports in the books of history; al-Dhahabi's editors say the narrators of the first are trustworthy.)",
+   "word": [
+    "Khushu'",
+    "Calm and humble focus in prayer."
+   ]
+  },
+  {
+   "v": 80,
+   "when": "About 60 AH to 90 AH (the book gives no year)",
+   "title": "The dua came true",
+   "art": "sl_palms",
+   "quotes": [
+    {
+     "ar": "فَوَاللَّهِ إِنَّ مَالِي لَكَثِيرٌ، وَإِنَّ وَلَدِي وَوَلَدَ وَلَدِي لَيَتَعَادُّونَ عَلَى نَحْوِ الْمِائَةِ الْيَوْمَ",
+     "en": "By Allah, my wealth is great, and my children and grandchildren number about a hundred today.",
+     "by": "Anas ibn Malik (Sahih Muslim 2481)"
+    }
+   ],
+   "kid": "Remember the dua the Prophet ﷺ made for little Anas? Allah answered it! Anas grew rich, and had a garden whose trees gave fruit twice a year, with sweet plants that smelled of musk. And he had a huge family. When he was old, he said: {q} Once his gardener came and said: Your land is dry! Anas went out, prayed and made dua, and a cloud came up and rained over his land until his water tank was full, even though it was summer.",
+   "adult": "Anas said: {q} Abu al-Aliyah said: he served him ten years and he made dua for him, and he had a garden that bore fruit twice a year, in which were sweet herbs that gave off the scent of musk (Sunan al-Tirmidhi 3833, graded hasan). Thabit al-Bunani said that the keeper of Anas's land came and said: your land is thirsty. Anas put on his cloak, went out into the open, prayed and made dua; a cloud rose up, covered his land and rained until it filled his cistern, in summer; and when he sent someone to look, it had hardly gone past his land. Al-Dhahabi said this was established by two chains. (A report in the books of history.)",
+   "word": [
+    "Barakah",
+    "Blessing from Allah: when a little becomes a lot."
+   ]
+  },
+  {
+   "v": 83,
+   "when": "About 81 AH to 83 AH (worked out: the time of Ibn al-Ash'ath)",
+   "title": "A letter to the caliph",
+   "art": "ub_letter",
+   "quotes": [
+    {
+     "ar": "إِنِّي خَدَمْتُ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ تِسْعَ سِنِينَ، وَاللَّهِ لَوْ أَنَّ النَّصَارَى أَدْرَكُوا رَجُلًا خَدَمَ نَبِيَّهُمْ لَأَكْرَمُوهُ",
+     "en": "I served the Messenger of Allah ﷺ for nine years. By Allah, if the Christians found a man who had served their prophet, they would honour him.",
+     "by": "Anas ibn Malik, in a letter to Abd al-Malik (a report in al-Dhahabi's Siyar A'lam al-Nubala)"
+    }
+   ],
+   "kid": "When Anas was very old, the harsh governor of Iraq, al-Hajjaj, spoke to him very rudely in front of people. Anas wrote a letter to the caliph, Abd al-Malik, saying: {q} The caliph was upset, and wrote to al-Hajjaj: Go to Anas and say sorry to him! So al-Hajjaj had to go and apologise to Anas.",
+   "adult": "Al-A'mash said that when al-Hajjaj harmed him, Anas wrote to Abd al-Malik ibn Marwan: {q} Abd al-Malik had his secretary write to al-Hajjaj: woe to you; when my letter reaches you, go to Anas and apologise to him. When the letter came, al-Hajjaj said to the messenger: did the Commander of the Believers write this? He said: yes, by Allah, and what was in his face was harsher than this. Al-Hajjaj said: I hear and obey, and went to Anas to apologise. (A report in the books of history, from Tarikh Dimashq.)",
+   "word": [
+    "Ikram",
+    "Honouring someone and treating them with respect."
+   ]
+  },
+  {
+   "v": 93,
+   "when": "About 90 AH to 93 AH",
+   "title": "The last of the Companions",
+   "art": "ad_dusk",
+   "quotes": [
+    {
+     "ar": "لَمْ يَبْقَ مِمَّنْ صَلَّى الْقِبْلَتَيْنِ غَيْرِي",
+     "en": "No one is left of those who prayed towards both qiblahs except me.",
+     "by": "Anas ibn Malik (Sahih al-Bukhari 4489)"
+    }
+   ],
+   "kid": "Anas lived in Basra and taught the hadith of the Prophet ﷺ to a great many students, like al-Hasan al-Basri, Ibn Sirin, Thabit al-Bunani, Qatadah and Sulayman al-Taymi. When he was very old, he said: {q} He meant he had prayed towards Jerusalem and then towards the Ka'bah, with the Prophet ﷺ. He told his students that every night he saw his beloved, the Prophet ﷺ, in his dreams, and then he cried. When he became too old and weak to fast in Ramadan, he fed a poor person every day instead. He passed away in Basra in about 93 AH, more than a hundred years old.",
+   "adult": "Sulayman al-Taymi heard him say: {q} meaning he had prayed towards Jerusalem and towards the Ka'bah. Al-Muthanna ibn Sa'id heard him say: there is not a night but that I see my beloved in it; then he wept (Ibn Sa'd, with trustworthy narrators). When he grew old and could not fast, he fed a poor person bread and meat every day for a year or two (Sahih al-Bukhari, before hadith 4505). Al-Dhahabi says his death is disputed, and the soundest is 93 AH, making him 103; he narrated 2,286 hadith, 180 of them in both Sahih al-Bukhari and Sahih Muslim, and his trustworthy students lived on past 150 AH.",
+   "word": [
+    "Qiblah",
+    "The direction Muslims face when they pray."
+   ]
+  }
+ ],
+ "lessons": [
+  {
+   "t": "Help others with a good heart",
+   "d": "Anas served the Prophet ﷺ for ten years."
+  },
+  {
+   "t": "Keep secrets",
+   "d": "He never told the Prophet's ﷺ secret, not even to his mother."
+  },
+  {
+   "t": "Be gentle",
+   "d": "The Prophet ﷺ never told him off, even when he dawdled."
+  },
+  {
+   "t": "Pray well",
+   "d": "His prayer was most like the Prophet's ﷺ."
+  },
+  {
+   "t": "Dua is powerful",
+   "d": "Allah answered the Prophet's ﷺ dua for Anas."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Who brought Anas to help the Prophet ﷺ?",
+   "o": [
+    "His uncle",
+    "His mother, Umm Sulaym",
+    "Abu Bakr",
+    "His teacher"
+   ],
+   "a": 1,
+   "why": "She gave the Prophet ﷺ her most precious gift: her son."
+  },
+  {
+   "q": "What did Anas say when his mother asked about the Prophet's ﷺ job?",
+   "o": [
+    "He told her everything",
+    "He forgot",
+    "It's a secret",
+    "He made something up"
+   ],
+   "a": 2,
+   "why": "And his mother told him to keep it!"
+  },
+  {
+   "q": "How many years did Anas serve the Prophet ﷺ?",
+   "o": [
+    "About ten",
+    "One",
+    "Forty",
+    "Two"
+   ],
+   "a": 0,
+   "why": "From when he was about ten until he was about twenty."
+  },
+  {
+   "q": "What did the Prophet ﷺ do when he found Anas watching the boys play?",
+   "o": [
+    "He shouted at him",
+    "He laughed, and asked if he had gone",
+    "He sent him home",
+    "He punished him"
+   ],
+   "a": 1,
+   "why": "He was always gentle with Anas."
+  },
+  {
+   "q": "How many times a year did Anas's garden give fruit?",
+   "o": [
+    "Once",
+    "Never",
+    "Ten times",
+    "Twice"
+   ],
+   "a": 3,
+   "why": "Because of the Prophet's ﷺ dua."
+  }
+ ],
+ "order": [
+  {
+   "t": "A gift for the Prophet ﷺ",
+   "y": "About 1 AH"
+  },
+  {
+   "t": "Did you go, little Anas?",
+   "y": "In Madinah"
+  },
+  {
+   "t": "Clever, and able to write",
+   "y": "Abu Bakr's time"
+  },
+  {
+   "t": "A letter to the caliph",
+   "y": "About 83 AH"
+  },
+  {
+   "t": "The last of the Companions",
+   "y": "About 93 AH"
+  }
+ ],
+ "orderShow": [
+  3,
+  0,
+  4,
+  1,
+  2
+ ]
+}

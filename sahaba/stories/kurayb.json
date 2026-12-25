@@ -1,0 +1,140 @@
+{
+ "short": "Kurayb",
+ "cover": {
+  "art": "tb_ku",
+  "quotes": [
+   {
+    "ar": "لَا، هَكَذَا أَمَرَنَا رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ",
+    "en": "No: this is what the Messenger of Allah ﷺ commanded us.",
+    "by": "Ibn Abbas, to Kurayb (Sahih Muslim 1087)"
+   }
+  ],
+  "kid": "Meet Kurayb! He was the helper of Ibn Abbas, the cousin of the Prophet ﷺ, and Ibn Abbas set him free. Kurayb carried messages for Ibn Abbas and his family, and he looked after a whole camel-load of Ibn Abbas's books! Once, when Kurayb asked him a question, Ibn Abbas said: {q}",
+  "adult": "Kurayb ibn Abi Muslim, Abu Rishdin, the freed slave of Ibn Abbas, lived in the time of Uthman and narrated from Ibn Abbas, his mother Umm al-Fadl, her sister Maymunah, Usamah, Umm Salamah, Zayd ibn Thabit and Ibn Umar. From him narrated Abu Salamah, al-Zuhri, Musa ibn Uqbah and others; Ibn Ma'in and al-Nasa'i called him trustworthy. Ibn Abbas's account of his night at Maymunah's house, in the story of Ibn Abbas in this timeline, comes through Kurayb (Sahih al-Bukhari 138). When Kurayb asked whether Mu'awiyah's sighting of the moon was not enough, Ibn Abbas said: {q} His birth year is not given, so it is only a guess.",
+  "facts": [
+   "Freed slave of Ibn Abbas",
+   "Carried messages to Aishah and Umm Salamah",
+   "Kept a camel-load of Ibn Abbas's books",
+   "Died about 98 AH"
+  ]
+ },
+ "scenes": [
+  {
+   "v": 50,
+   "when": "About 41 AH to 60 AH (worked out: the time of Mu'awiyah)",
+   "title": "The new moon in Syria",
+   "art": "ub_dusk",
+   "kid": "Umm al-Fadl, the mother of Ibn Abbas, sent Kurayb to Syria on a job. While he was there, Ramadan began: he and the people there saw the new moon on Thursday evening, and started fasting. When he got back to Madinah, Ibn Abbas asked him about it and said: But here we saw it on Friday evening! So we will keep fasting until we finish thirty days, or see the next moon. Kurayb asked: Isn't the caliph Mu'awiyah's sighting enough? And Ibn Abbas said: No: this is what the Messenger of Allah ﷺ commanded us.",
+   "adult": "Kurayb said that Umm al-Fadl sent him to Mu'awiyah in Syria. Ramadan began while he was there, and he saw the new moon on the night of Friday. He returned to Madinah at the end of the month, and Ibn Abbas asked him when they had seen it. He said: on the night of Friday, and the people saw it, and fasted, and Mu'awiyah fasted. Ibn Abbas said: but we saw it on the night of Saturday, so we will keep fasting until we complete thirty, or see it. Kurayb said: is Mu'awiyah's sighting and fasting not enough? He said: no; this is what the Messenger of Allah ﷺ commanded us (Sahih Muslim 1087).",
+   "word": [
+    "Hilal",
+    "The new crescent moon."
+   ],
+   "pg": ""
+  },
+  {
+   "v": 55,
+   "when": "About 41 AH to 58 AH (worked out: before Aishah died)",
+   "title": "Ask Umm Salamah",
+   "art": "ah_door",
+   "quotes": [
+    {
+     "ar": "سَلْ أُمَّ سَلَمَةَ",
+     "en": "Ask Umm Salamah.",
+     "by": "Aishah, to Kurayb (Sahih al-Bukhari 1233)"
+    }
+   ],
+   "kid": "Ibn Abbas and two other scholars sent Kurayb to Aishah with their salam and a question: Did the Prophet ﷺ pray two rak'ahs after Asr? Aishah said: {q} So Kurayb went to Umm Salamah, who explained: the Prophet ﷺ had been busy with visitors, so he prayed afterwards the two rak'ahs he usually prayed after Zuhr. Kurayb carried messages carefully between the great scholars!",
+   "adult": "Ibn Abbas, al-Miswar ibn Makhramah and Abd al-Rahman ibn Azhar sent Kurayb to Aishah: give her our salam, and ask her about the two rak'ahs after Asr. She said: {q} They sent him on to Umm Salamah, who said she had heard the Prophet ﷺ forbid them, then saw him pray them after Asr; when asked, he said people from Abd al-Qays had kept him from the two rak'ahs after Zuhr, and these were those two (Sahih al-Bukhari 1233).",
+   "word": [
+    "Amanah",
+    "Carrying a message faithfully."
+   ],
+   "pg": ""
+  },
+  {
+   "v": 95,
+   "when": "About 70 AH to 98 AH (the book gives no single date)",
+   "title": "A camel-load of books",
+   "art": "zt_scrolls",
+   "kid": "Kurayb kept a whole camel-load of Ibn Abbas's writings! When Ibn Abbas's son Ali wanted one of them, he would write to Kurayb: Send me such-and-such a scroll! And Kurayb would copy it out and send it to him. Kurayb passed away in about 98 AH.",
+   "adult": "Musa ibn Uqbah said: Kurayb left with us a camel-load of the books of Ibn Abbas; when Ali ibn Abdullah ibn Abbas wanted a book, he wrote to him: send me such-and-such a sheet, and he would copy it and send him one of the copies. Al-Waqidi, al-Mada'ini and Khalifah said he died in 98 AH.",
+   "word": [
+    "Kitabah",
+    "Writing, to keep knowledge safe."
+   ],
+   "pg": ""
+  }
+ ],
+ "lessons": [
+  {
+   "t": "Follow what the Prophet ﷺ taught",
+   "d": "Ibn Abbas followed the moon as he was told."
+  },
+  {
+   "t": "Carry messages faithfully",
+   "d": "Kurayb took questions between scholars."
+  },
+  {
+   "t": "Look after knowledge",
+   "d": "He kept Ibn Abbas's books safe."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Whose freed slave was Kurayb?",
+   "o": [
+    "Ibn Abbas",
+    "Ibn Umar",
+    "Abu Hurayrah",
+    "Ali"
+   ],
+   "a": 0,
+   "why": "The cousin of the Prophet ﷺ."
+  },
+  {
+   "q": "Where did Kurayb see the Ramadan moon early?",
+   "o": [
+    "Yemen",
+    "Syria",
+    "Egypt",
+    "Makkah"
+   ],
+   "a": 1,
+   "why": "He was there on a job for Umm al-Fadl."
+  },
+  {
+   "q": "How many books did Kurayb look after?",
+   "o": [
+    "One",
+    "Ten",
+    "A whole camel-load",
+    "None"
+   ],
+   "a": 2,
+   "why": "The books of Ibn Abbas."
+  }
+ ],
+ "order": [
+  {
+   "t": "The new moon in Syria",
+   "y": "Mu'awiyah's time"
+  },
+  {
+   "t": "A camel-load of books",
+   "y": "Later"
+  }
+ ],
+ "orderShow": [
+  1,
+  0
+ ],
+ "src": "Siyar A'lam al-Nubala",
+ "tnote": "Retold in simple words from Imam al-Dhahabi's سير أعلام النبلاء (Siyar A'lam al-Nubala). These are reports in the books of history, and the Arabic is as the book gives it. Where words are also in Sahih al-Bukhari or Sahih Muslim, the number is given. All dates are approximate.",
+ "born": 20,
+ "died": 98,
+ "noAge": true,
+ "rad": "رحمه الله",
+ "name": "Kurayb",
+ "ar": "كريب مولى ابن عباس"
+}

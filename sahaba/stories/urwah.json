@@ -1,0 +1,182 @@
+{
+ "short": "Urwah",
+ "cover": {
+  "art": "tb_ur",
+  "quotes": [
+   {
+    "ar": "رَأَيْتُ عُرْوَةَ بَحْرًا لَا تُكَدِّرُهُ الدِّلَاءُ",
+    "en": "I saw that Urwah was a sea that buckets could never make muddy.",
+    "by": "al-Zuhri (a report in al-Dhahabi's Siyar A'lam al-Nubala)"
+   }
+  ],
+  "kid": "Meet Urwah ibn az-Zubayr! His father was az-Zubayr, his mother was Asma bint Abi Bakr, and his aunt was Aishah, the Mother of the Believers. He learnt so much from Aishah that he became one of the great scholars of Madinah. His student said: {q} That means however much people took from his knowledge, there was always more.",
+  "adult": "Urwah, son of az-Zubayr ibn al-Awwam and Asma bint Abi Bakr, was born in the caliphate of Uthman and stayed close to his aunt Aishah, learning fiqh from her. He became one of the seven fuqaha of Madinah. Umar ibn Abd al-Aziz said he knew no one more learned, and al-Zuhri said: {q}",
+  "facts": [
+   "Son of az-Zubayr and Asma bint Abi Bakr",
+   "Nephew and student of Aishah",
+   "One of the great scholars of Madinah",
+   "Died about 94 AH"
+  ]
+ },
+ "scenes": [
+  {
+   "v": 50,
+   "when": "About 40 AH to 58 AH (worked out: before Aishah died)",
+   "title": "Learning from Aishah",
+   "art": "ae_cover",
+   "quotes": [
+    {
+     "ar": "لَوْ مَاتَتِ اليَوْمَ مَا نَدِمْتُ عَلَى حَدِيثٍ عِنْدَهَا إِلَّا وَقَدْ وَعَيْتُهُ",
+     "en": "If she died today, I would not regret any hadith she knew, because I have learnt them all.",
+     "by": "Urwah, about his aunt Aishah, four years before she died (a report in al-Dhahabi's Siyar A'lam al-Nubala)"
+    }
+   ],
+   "kid": "Urwah spent lots of time with his aunt Aishah, learning hadith and fiqh from her. Four years before she died, he said: {q} If he heard a Companion knew a hadith, he went to his house, and if the man was resting, Urwah sat at his door and waited patiently to ask him.",
+   "adult": "Urwah kept close to Aishah and learnt fiqh from her. He said that four years before her death he could say: {q} When a hadith reached him from a Companion, he would go to him, and if he found him taking his midday rest he would sit at his door until he could ask. Even Companions, said Humayd, used to ask Urwah.",
+   "word": [
+    "Talab al-ilm",
+    "Seeking knowledge."
+   ],
+   "pg": ""
+  },
+  {
+   "v": 60,
+   "when": "About 60 AH (worked out: in the time of Ibn Umar)",
+   "title": "Four wishes at the Ka'bah",
+   "art": "as_kaaba",
+   "kid": "One day Urwah sat by the Ka'bah with his brothers Abdullah and Mus'ab and the Companion Ibn Umar. They said: Let's each make a wish! Abdullah wished to be caliph. Mus'ab wished to rule Iraq. Urwah wished that people would learn knowledge from him. Ibn Umar wished for Allah's forgiveness. Each of them got what they wished for! What would you wish for?",
+   "adult": "Abu al-Zinad reported that Mus'ab, Abdullah and Urwah, the sons of az-Zubayr, and Ibn Umar met in the Hijr by the Ka'bah and said: make a wish. Abdullah wished for the caliphate; Urwah wished that knowledge would be taken from him; Mus'ab wished for the governorship of Iraq; and Ibn Umar wished for forgiveness. They all reached what they wished for, and perhaps Ibn Umar was forgiven. (A report in the books of history.)",
+   "word": [
+    "Niyyah",
+    "Your intention: what you really want."
+   ],
+   "pg": ""
+  },
+  {
+   "v": 70,
+   "when": "About 40 AH to 94 AH (the book gives no single date)",
+   "title": "An open garden",
+   "art": "tl_field",
+   "kid": "Urwah read a quarter of the Qur'an every day from the mushaf, and prayed with it at night. When his dates were ripe, he opened a gap in his garden wall and let everyone come in to eat and take dates home. He also dug a well in Madinah. People said no water in Madinah was sweeter than the water of Bir Urwah!",
+   "adult": "He recited a quarter of the Qur'an each day from the mushaf and stood with it at night. In the season of fresh dates he opened his garden wall and let people in to eat and carry away. Ibn Khallikan said it was he who dug Bir Urwah in Madinah, and there was no sweeter water there.",
+   "word": [
+    "Karam",
+    "Generosity."
+   ],
+   "pg": ""
+  },
+  {
+   "v": 93,
+   "when": "About 93 AH (worked out: his journey to al-Walid)",
+   "title": "He took one, and left many",
+   "art": "ub_tents",
+   "quotes": [
+    {
+     "ar": "اللَّهُمَّ أَخَذْتَ عُضْوًا وَتَرَكْتَ أَعْضَاءً، وَأَخَذْتَ ابْنًا وَتَرَكْتَ أَبْنَاءً",
+     "en": "O Allah, You took one limb and left me others, and You took one son and left me other sons.",
+     "by": "Urwah (a report in al-Dhahabi's Siyar A'lam al-Nubala)"
+    }
+   ],
+   "kid": "On a journey to Syria, Urwah's foot became badly infected, and the doctor said his leg must be cut off. They offered him a drink to make him sleep, but he said no. He stayed so calm that no one heard a sound. On the same journey, one of his sons died after falling among horses. Urwah did not complain. He said: {q} He thanked Allah for all that was left. And that night, he still read his part of the Qur'an.",
+   "adult": "On his journey to al-Walid, gangrene struck his leg and the physician said it must be cut. He refused a drink that would take away his mind; the saw was put to his knee and they heard no sound from him. He said: if You have taken, You have also left; if You have tested, You have also kept me well. And he did not leave his portion of the Qur'an that night. On the same journey his son Muhammad was killed in a stable by the animals' hooves. When someone came to console him, he said: {q} Looking at his leg in the basin, he said: Allah knows I never walked with you to a sin.",
+   "word": [
+    "Sabr",
+    "Patience when something hurts."
+   ],
+   "pg": ""
+  },
+  {
+   "v": 94,
+   "when": "About 94 AH",
+   "title": "Fasting to the end",
+   "art": "ad_dusk",
+   "kid": "Urwah passed away in about 94 AH, the same year as many great scholars of Madinah. He was fasting on the day he died, and even when people told him to break his fast, he kept fasting.",
+   "adult": "His son Hisham said his father died while fasting; they urged him to break his fast and he would not. He died in about 94 AH, and so many scholars of Madinah died that year that it was called the year of the fuqaha.",
+   "word": [
+    "Sawm",
+    "Fasting."
+   ],
+   "pg": ""
+  }
+ ],
+ "lessons": [
+  {
+   "t": "Learn from your family",
+   "d": "Urwah learnt from his aunt Aishah."
+  },
+  {
+   "t": "Wish for good things",
+   "d": "He wished that people would learn from him."
+  },
+  {
+   "t": "Share what you have",
+   "d": "He opened his garden to everyone."
+  },
+  {
+   "t": "Thank Allah in hard times",
+   "d": "He thanked Allah for what was left."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Who was Urwah's aunt?",
+   "o": [
+    "Fatimah",
+    "Aishah",
+    "Khadijah",
+    "Hafsah"
+   ],
+   "a": 1,
+   "why": "He learnt from her."
+  },
+  {
+   "q": "What did Urwah wish for at the Ka'bah?",
+   "o": [
+    "To be caliph",
+    "To rule Iraq",
+    "That people would learn knowledge from him",
+    "To be rich"
+   ],
+   "a": 2,
+   "why": "And he got his wish."
+  },
+  {
+   "q": "What did Urwah say when he lost his leg and his son?",
+   "o": [
+    "He complained",
+    "He thanked Allah for what was left",
+    "He blamed the doctor",
+    "He stopped praying"
+   ],
+   "a": 1,
+   "why": "He was patient."
+  }
+ ],
+ "order": [
+  {
+   "t": "Learning from Aishah",
+   "y": "Young"
+  },
+  {
+   "t": "He took one, and left many",
+   "y": "About 93 AH"
+  },
+  {
+   "t": "Fasting to the end",
+   "y": "About 94 AH"
+  }
+ ],
+ "orderShow": [
+  1,
+  2,
+  0
+ ],
+ "src": "Hayat al-Tabi'in",
+ "tnote": "Retold in simple words from the book حياة التابعين (Hayat al-Tabi'in), Yasir al-Hamadani's selection from Imam al-Dhahabi's سير أعلام النبلاء (Siyar A'lam al-Nubala). These are reports in the books of history, and the Arabic is as the book gives it. All dates are approximate.",
+ "born": 23,
+ "died": 94,
+ "noAge": true,
+ "rad": "رحمه الله",
+ "name": "Urwah ibn az-Zubayr",
+ "ar": "عروة بن الزبير"
+}

@@ -1,0 +1,133 @@
+{
+ "short": "al-Rabi'",
+ "cover": {
+  "art": "tb_rk",
+  "quotes": [
+   {
+    "ar": "يَا أَبَا يَزِيدَ، لَوْ رَآكَ رَسُولُ اللهِ لَأَحَبَّكَ، وَمَا رَأَيْتُكَ إِلَّا ذَكَرْتُ المُخْبِتِينَ",
+    "en": "Abu Yazid, if the Messenger of Allah had seen you, he would have loved you. Whenever I see you, I remember the humble ones.",
+    "by": "Abdullah ibn Mas'ud, to al-Rabi' (al-Tabarani, al-Kabir; al-Haythami said its narrators are trustworthy) (a report in al-Dhahabi's Siyar A'lam al-Nubala)"
+   }
+  ],
+  "kid": "Meet al-Rabi' ibn Khuthaym! He lived at the time of the Prophet ﷺ, but never met him. He was the student of Abdullah ibn Mas'ud in Kufa, who loved him and said: {q}",
+  "adult": "Al-Rabi' ibn Khuthaym al-Thawri of Kufa lived in the time of the Prophet ﷺ and narrated from Ibn Mas'ud and Abu Ayyub; he narrated little, but was of great standing. Al-Sha'bi said he was the most scrupulous of the companions of Ibn Mas'ud. Ibn Mas'ud said to him: {q}",
+  "facts": [
+   "Student of Ibn Mas'ud",
+   "Lived in the Prophet's ﷺ time, but never met him",
+   "Gave away his money",
+   "Died about 63 AH"
+  ]
+ },
+ "scenes": [
+  {
+   "v": 40,
+   "when": "About 20 AH to 63 AH (the book gives no single date)",
+   "title": "But Allah knows",
+   "art": "jf_pot",
+   "kid": "One day al-Rabi' was feeding a sweet dessert to a man who was ill in his mind. Someone said: Why give him something so nice? He doesn't even know what he is eating! Al-Rabi' said: But Allah knows. He also gave away his money as soon as he got it, keeping only what he needed.",
+   "adult": "Mundhir al-Thawri said al-Rabi' was feeding a man who was afflicted in his mind khabis, a sweet dish. He was asked: what does he know of what he is eating? He said: but Allah knows. When he received his stipend, he gave it away and kept only what would suffice him.",
+   "word": [
+    "Ihsan",
+    "Doing good as if you see Allah."
+   ],
+   "pg": ""
+  },
+  {
+   "v": 55,
+   "when": "About 20 AH to 63 AH (the book gives no single date)",
+   "title": "\"How can I sleep?\"",
+   "art": "ah_night",
+   "kid": "Al-Rabi's daughter used to see him praying at night and say: Father, won't you go to sleep? He would answer that he was afraid of death coming at night before he was ready. When someone asked him how he was in the morning, he said: Weak, with sins, eating the food Allah gives us, and waiting for our time to come.",
+   "adult": "His daughter said: I used to say, father, will you not sleep? and he would say: how can one sleep who fears being overtaken at night? When asked how he was in the morning, he said: weak and sinful, eating our provision and awaiting our appointed time.",
+   "word": [
+    "Muhasabah",
+    "Checking yourself."
+   ],
+   "pg": ""
+  },
+  {
+   "v": 63,
+   "when": "About 63 AH",
+   "title": "The best of their time",
+   "art": "ad_dusk",
+   "kid": "Al-Sha'bi said he had never seen people with more knowledge, more gentleness, or less love of this world than the students of Ibn Mas'ud, and al-Rabi' was the most careful of them all. He passed away in Kufa in about 63 AH.",
+   "adult": "Al-Sha'bi said: I never saw people of more knowledge, greater forbearance, or more restraint from this world than the companions of Abdullah ibn Mas'ud; were it not for the Companions' precedence, we would put no one before them. He died in about 63 AH.",
+   "word": [
+    "Hilm",
+    "Gentleness and patience."
+   ],
+   "pg": ""
+  }
+ ],
+ "lessons": [
+  {
+   "t": "Do good even if no one knows",
+   "d": "Allah knows."
+  },
+  {
+   "t": "Be ready for death",
+   "d": "He prayed at night."
+  },
+  {
+   "t": "Give what you don't need",
+   "d": "He kept only enough."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Who was al-Rabi's teacher?",
+   "o": [
+    "Ibn Mas'ud",
+    "Abu Bakr",
+    "Khalid",
+    "Bilal"
+   ],
+   "a": 0,
+   "why": "In Kufa."
+  },
+  {
+   "q": "What did al-Rabi' say when told the man did not know what he was eating?",
+   "o": [
+    "Then stop",
+    "But Allah knows",
+    "Give him bread",
+    "Ask him"
+   ],
+   "a": 1,
+   "why": "He did good for Allah."
+  },
+  {
+   "q": "What did al-Rabi' do with his money?",
+   "o": [
+    "Kept it all",
+    "Buried it",
+    "Gave it away, keeping what he needed",
+    "Lost it"
+   ],
+   "a": 2,
+   "why": "He did not love this world."
+  }
+ ],
+ "order": [
+  {
+   "t": "But Allah knows",
+   "y": "In Kufa"
+  },
+  {
+   "t": "The best of their time",
+   "y": "About 63 AH"
+  }
+ ],
+ "orderShow": [
+  1,
+  0
+ ],
+ "src": "Hayat al-Tabi'in",
+ "tnote": "Retold in simple words from the book حياة التابعين (Hayat al-Tabi'in), Yasir al-Hamadani's selection from Imam al-Dhahabi's سير أعلام النبلاء (Siyar A'lam al-Nubala). These are reports in the books of history, and the Arabic is as the book gives it. All dates are approximate.",
+ "born": -10,
+ "died": 63,
+ "noAge": true,
+ "rad": "رحمه الله",
+ "name": "al-Rabi' ibn Khuthaym",
+ "ar": "الربيع بن خثيم"
+}

@@ -1,0 +1,133 @@
+{
+ "short": "Qatadah",
+ "cover": {
+  "art": "tb_qt",
+  "quotes": [
+   {
+    "ar": "مَا سَمِعَتْ أُذُنَايَ شَيْئًا قَطُّ إِلَّا وَعَاهُ قَلْبِي",
+    "en": "My ears never heard anything without my heart keeping it.",
+    "by": "Qatadah (a report in al-Dhahabi's Siyar A'lam al-Nubala)"
+   }
+  ],
+  "kid": "Meet Qatadah! He lived in Basra and had an amazing memory. He learnt from the Companion Anas ibn Malik and from great tabi'een like Sa'id ibn al-Musayyib and al-Hasan al-Basri. He said: {q}",
+  "adult": "Qatadah ibn Di'amah al-Sadusi of Basra, born in 60 AH, narrated from Anas ibn Malik, Abdullah ibn Sarjis, Sa'id ibn al-Musayyib, al-Hasan, Ibn Sirin and many others, and became proverbial for the strength and speed of his memory. Imam Ahmad called him the best memoriser of the people of Basra. He said: {q}",
+  "facts": [
+   "Famous for his memory",
+   "Learnt from Anas ibn Malik",
+   "A great explainer of the Qur'an",
+   "Died about 117 AH"
+  ]
+ },
+ "scenes": [
+  {
+   "v": 85,
+   "when": "About 80 AH to 94 AH (worked out: before Sa'id ibn al-Musayyib died)",
+   "title": "A memory like no other",
+   "art": "ms_books",
+   "kid": "Qatadah once heard a whole book of hadith read to him just one time, and he remembered all of it! The great scholar Sa'id ibn al-Musayyib was so amazed by him that he said: I did not think Allah had made anyone like you! Qatadah used to say: Learning when you are young is like carving on a stone. So learn now while you are young!",
+   "adult": "Imam Ahmad said the scroll of Jabir was read to him once and he memorised it. Sa'id ibn al-Musayyib said to him: I did not think Allah had created anyone like you, and: I have seen no one I would rather ask about matters of disagreement than you. Among his sayings: memorising when young is like carving in stone.",
+   "word": [
+    "Hifz",
+    "Learning something by heart."
+   ],
+   "pg": ""
+  },
+  {
+   "v": 95,
+   "when": "About 80 AH to 117 AH (the book gives no single date)",
+   "title": "I don't know",
+   "art": "ib_council",
+   "kid": "Someone asked Qatadah a question, and he said: I don't know. The man said: Then just tell us what you think! Qatadah said: I have not answered from my own opinion for forty years. He was careful never to say something about the religion without knowledge.",
+   "adult": "Abu Hilal al-Rasibi asked him a question and he said: I do not know. He said: then give your opinion. Qatadah said: I have not spoken by my own opinion for forty years. Matar al-Warraq said he never stopped learning until he died.",
+   "word": [
+    "Amanah",
+    "Speaking about Islam is a trust."
+   ],
+   "pg": ""
+  },
+  {
+   "v": 105,
+   "when": "About 80 AH to 117 AH (the book gives no single date)",
+   "title": "\"Your sandal is on your foot!\"",
+   "art": "ib_mat",
+   "kid": "Qatadah's memory was so good that he once said: I have never forgotten anything! Then he said to his servant: Pass me my sandal. The servant said: Your sandal is on your foot! Even great scholars are only human.",
+   "adult": "Khalid ibn Qays reported that Qatadah said: I have never forgotten anything. Then he said: boy, hand me my sandal. The boy said: your sandal is on your foot. Two men of Banu Umayyah who disagreed over a line of poetry would send a courier all the way to Iraq to ask Qatadah. He died at Wasit in about 117 AH.",
+   "word": [
+    "Bashar",
+    "Human: no one is perfect except as Allah wills."
+   ],
+   "pg": ""
+  }
+ ],
+ "lessons": [
+  {
+   "t": "Learn while you are young",
+   "d": "It is like carving in stone."
+  },
+  {
+   "t": "Say \"I don't know\"",
+   "d": "Don't guess about the religion."
+  },
+  {
+   "t": "Keep learning",
+   "d": "He learnt until he died."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What was Qatadah famous for?",
+   "o": [
+    "His strength",
+    "His memory",
+    "His riches",
+    "His horses"
+   ],
+   "a": 1,
+   "why": "He remembered what he heard."
+  },
+  {
+   "q": "What is learning when you are young like?",
+   "o": [
+    "Carving on a stone",
+    "Writing on water",
+    "Drawing in sand",
+    "Talking to the wind"
+   ],
+   "a": 0,
+   "why": "It stays."
+  },
+  {
+   "q": "Where was Qatadah's sandal?",
+   "o": [
+    "Lost",
+    "At the mosque",
+    "On his foot",
+    "In the market"
+   ],
+   "a": 2,
+   "why": "A funny moment."
+  }
+ ],
+ "order": [
+  {
+   "t": "A memory like no other",
+   "y": "Young"
+  },
+  {
+   "t": "\"Your sandal is on your foot!\"",
+   "y": "Later"
+  }
+ ],
+ "orderShow": [
+  1,
+  0
+ ],
+ "src": "Hayat al-Tabi'in",
+ "tnote": "Retold in simple words from the book حياة التابعين (Hayat al-Tabi'in), Yasir al-Hamadani's selection from Imam al-Dhahabi's سير أعلام النبلاء (Siyar A'lam al-Nubala). These are reports in the books of history, and the Arabic is as the book gives it. All dates are approximate.",
+ "born": 60,
+ "died": 117,
+ "noAge": true,
+ "rad": "رحمه الله",
+ "name": "Qatadah ibn Di'amah",
+ "ar": "قتادة بن دعامة السدوسي"
+}

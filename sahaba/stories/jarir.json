@@ -1,0 +1,152 @@
+{
+ "short": "Jarir",
+ "name": "Jarir ibn Abdullah al-Bajali",
+ "ar": "جرير بن عبد الله البجلي",
+ "born": -20,
+ "died": 51,
+ "noAge": true,
+ "rad": "رضي الله عنه",
+ "cover": {
+  "art": "jr_cover",
+  "kid": "Meet Jarir ibn Abdullah, a tall, handsome leader of the tribe of Bajilah from Yemen! He became Muslim near the end of the Prophet's ﷺ life, and the Prophet ﷺ always welcomed him. Jarir said: {q} Come and follow his story, one scene at a time.",
+  "adult": "Jarir ibn Abdullah, chief of Bajilah, came to Madinah and accepted Islam in about 10 AH. The Prophet ﷺ honoured him, prayed for him, and sent him to destroy the idol-house of Dhul-Khalasah. He later fought at al-Qadisiyyah, and settled in Kufa. He said: {q}",
+  "facts": [
+   "Leader of the tribe of Bajilah",
+   "Became Muslim in about 10 AH",
+   "Destroyed the idol-house of Dhul-Khalasah",
+   "Fought at al-Qadisiyyah"
+  ],
+  "quotes": [
+   {
+    "ar": "مَا حَجَبَنِي النَّبِيُّ ﷺ مُنْذُ أَسْلَمْتُ، وَلَا رَآنِي إِلَّا تَبَسَّمَ فِي وَجْهِي",
+    "en": "The Prophet ﷺ never kept me from coming in to see him since I became Muslim, and he never saw me without smiling at me.",
+    "by": "Jarir ibn Abdullah (Sahih al-Bukhari 3035)"
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "v": 10,
+   "when": "About 10 AH",
+   "title": "Always a smile",
+   "art": "ub_house",
+   "kid": "When Jarir came to Madinah and became Muslim, the Prophet ﷺ welcomed him warmly. Jarir said: {q} A smile is a kind gift you can give anyone!",
+   "adult": "Jarir came to Madinah with his people and accepted Islam, and the Prophet ﷺ received him with honour. He said: {q}",
+   "word": [
+    "Tabassum",
+    "Smiling: the Prophet ﷺ said a smile is charity."
+   ],
+   "quotes": [
+    {
+     "ar": "مَا حَجَبَنِي النَّبِيُّ ﷺ مُنْذُ أَسْلَمْتُ، وَلَا رَآنِي إِلَّا تَبَسَّمَ فِي وَجْهِي",
+     "en": "The Prophet ﷺ never kept me from coming in to see him since I became Muslim, and he never saw me without smiling at me.",
+     "by": "Jarir ibn Abdullah (Sahih al-Bukhari 3035)"
+    }
+   ],
+   "pg": ""
+  },
+  {
+   "v": 10,
+   "when": "About 10 AH",
+   "title": "\"Make him steady\"",
+   "art": "sd_road",
+   "kid": "Jarir told the Prophet ﷺ that he kept falling off his horse! The Prophet ﷺ patted his chest and made dua for him: {q} After that, Jarir never fell off a horse again. Then the Prophet ﷺ sent him with 150 horsemen to destroy Dhul-Khalasah, a building where people worshipped an idol. Jarir did it, and the Prophet ﷺ prayed for blessings for his horses and his men.",
+   "adult": "Jarir complained to the Prophet ﷺ that he could not sit firmly on a horse. The Prophet ﷺ struck his chest with his hand and said: {q} The Prophet ﷺ then asked: will you not relieve me of Dhul-Khalasah? It was a house in Khath'am called the Ka'bah of Yemen. Jarir set out with a hundred and fifty horsemen of Ahmas and burned it down, and the Prophet ﷺ blessed the horses and men of Ahmas five times (Sahih al-Bukhari 3020).",
+   "word": [
+    "Dua",
+    "Asking Allah."
+   ],
+   "quotes": [
+    {
+     "ar": "اللَّهُمَّ ثَبِّتْهُ وَاجْعَلْهُ هَادِيًا مَهْدِيًّا",
+     "en": "O Allah, make him steady, and make him a guide and one who is guided.",
+     "by": "The Prophet ﷺ, for Jarir (Sahih al-Bukhari 3036)"
+    }
+   ],
+   "pg": ""
+  },
+  {
+   "v": 15,
+   "when": "About 14 AH to 51 AH (worked out: after the Prophet ﷺ)",
+   "title": "A leader in Iraq",
+   "art": "ut_banners",
+   "kid": "After the Prophet ﷺ, Jarir led his tribe in the battles in Iraq, and fought at the great Battle of al-Qadisiyyah. He lived in Kufa for many years and taught people the hadith he had heard. He passed away in about 51 AH.",
+   "adult": "Under Umar, Jarir led the men of Bajilah in Iraq and took part in al-Qadisiyyah. He settled in Kufa, narrated many hadith, among them the hadith of seeing the Lord on the Day of Resurrection as the full moon is seen, and died in about 51 AH. (Reports in the books of history.)",
+   "word": [
+    "Qa'id",
+    "A leader."
+   ],
+   "pg": ""
+  }
+ ],
+ "lessons": [
+  {
+   "t": "Smile at people",
+   "d": "The Prophet ﷺ always smiled at Jarir."
+  },
+  {
+   "t": "Ask for help",
+   "d": "Jarir asked, and the Prophet ﷺ made dua."
+  },
+  {
+   "t": "Remove what is wrong",
+   "d": "He destroyed an idol-house."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What did the Prophet ﷺ always do when he saw Jarir?",
+   "o": [
+    "He smiled",
+    "He frowned",
+    "He walked away",
+    "He laughed loudly"
+   ],
+   "a": 0,
+   "why": "Jarir said so himself."
+  },
+  {
+   "q": "What did Jarir have trouble with?",
+   "o": [
+    "Reading",
+    "Staying on his horse",
+    "Swimming",
+    "Cooking"
+   ],
+   "a": 1,
+   "why": "The Prophet ﷺ made dua for him."
+  },
+  {
+   "q": "What did Jarir destroy?",
+   "o": [
+    "A fort",
+    "A wall",
+    "The idol-house of Dhul-Khalasah",
+    "A bridge"
+   ],
+   "a": 2,
+   "why": "People worshipped an idol there."
+  }
+ ],
+ "order": [
+  {
+   "t": "Always a smile",
+   "y": "About 10 AH"
+  },
+  {
+   "t": "\"Make him steady\"",
+   "y": "About 10 AH"
+  },
+  {
+   "t": "A leader in Iraq",
+   "y": "About 14 AH to 51 AH"
+  }
+ ],
+ "orderShow": [
+  1,
+  0,
+  2
+ ],
+ "src": "Fada'il al-Sahabah",
+ "tnote": "Retold in simple words from Imam Ahmad ibn Hanbal's book فضائل الصحابة (Fada'il al-Sahabah, The Virtues of the Companions). The quotations used are ones that are also in Sahih al-Bukhari, Sahih Muslim or Musnad Ahmad; reports from the history books are marked. All dates are approximate."
+}

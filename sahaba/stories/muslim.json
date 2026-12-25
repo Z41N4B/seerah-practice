@@ -1,0 +1,158 @@
+{
+ "short": "Muslim",
+ "cover": {
+  "art": "ms_cover",
+  "quotes": [
+   {
+    "ar": "حفَاظُ الدُّنْيَا أَرْبَعَةٌ: أَبُو زُرْعَةَ بِالرَّيِّ، وَالدَّارِمِيُّ بِسَمَرْقَنْدَ، وَمُحَمَّدُ بنُ إِسْمَاعِيْلَ بِبُخَارَى، وَمُسْلِمٌ بِنَيْسَابُوْرَ",
+    "en": "The hafiz scholars of the world are four: Abu Zur'ah in Rayy, al-Darimi in Samarkand, Muhammad ibn Isma'il in Bukhara, and Muslim in Nishapur.",
+    "by": "Muhammad ibn Bashshar (a report in al-Dhahabi's Siyar A'lam al-Nubala)"
+   }
+  ],
+  "kid": "Meet Imam Muslim, from the city of Nishapur! He wrote the Sahih Muslim, the second most trusted book of hadith after al-Bukhari's. A great scholar of his time said: {q} Come and follow his story, one scene at a time.",
+  "adult": "Muslim ibn al-Hajjaj al-Qushayri of Nishapur, Abu al-Husayn, the imam and hafiz, author of the Sahih, was born in about 204 AH. He travelled to Iraq, the Hijaz, Syria and Egypt, learnt from Ahmad ibn Hanbal and others, and was a close student of al-Bukhari. Muhammad ibn Bashshar said: {q}",
+  "facts": [
+   "Born in Nishapur, about 204 AH",
+   "A student of al-Bukhari",
+   "Spent 15 years on his Sahih",
+   "Died 261 AH"
+  ]
+ },
+ "scenes": [
+  {
+   "v": 218,
+   "when": "About 218 AH to 220 AH",
+   "title": "A young traveller",
+   "art": "ah_road",
+   "kid": "Muslim started learning hadith when he was about fourteen. When he was only sixteen, before his beard had even grown, he travelled all the way to Makkah for Hajj, and learnt from the scholars there. Then he kept travelling, to Iraq, Syria and Egypt, to learn more.",
+   "adult": "Al-Dhahabi says he first heard hadith in 218 AH from Yahya ibn Yahya al-Tamimi, and made Hajj in 220 AH while still a beardless youth, hearing in Makkah from al-Qa'nabi and others. He then travelled through Iraq, the Hijaz, Syria and Egypt.",
+   "word": [
+    "Rihlah",
+    "Travelling to seek knowledge."
+   ],
+   "pg": ""
+  },
+  {
+   "v": 240,
+   "when": "About 235 AH to 250 AH (worked out: the fifteen years of his Sahih)",
+   "title": "Choosing the best",
+   "art": "zt_scrolls",
+   "kid": "Imam Muslim heard about three hundred thousand hadith! From all of them, he chose only the strongest for his Sahih. It took him fifteen years. He put all the ways a hadith came to him side by side, so readers could compare them easily.",
+   "adult": "Ahmad ibn Salamah, who worked with him, said: I wrote with Muslim his Sahih over fifteen years, and it is twelve thousand hadith, counting repeats. Muslim said he compiled it from three hundred thousand hadith that he had heard. He gathered the routes of each hadith in one place, which made his book easy to study. (Reports in the books of history.)",
+   "word": [
+    "Isnad",
+    "The chain of people who pass on a hadith."
+   ],
+   "pg": ""
+  },
+  {
+   "v": 250,
+   "when": "About 235 AH to 261 AH (the book gives no single date)",
+   "title": "Checked by Abu Zur'ah",
+   "art": "halaqa",
+   "quotes": [
+    {
+     "ar": "عَرَضْتُ كِتَابِي هَذَا المُسْنَدَ عَلَى أَبِي زُرْعَةَ، فَكُلُّ مَا أَشَارَ عَلَيَّ فِي هَذَا الكِتَابِ أَنَّ لَهُ عِلَّةً وَسَبَباً تَرَكْتُهُ",
+     "en": "I showed this book of mine to Abu Zur'ah, and every hadith he told me had a hidden weakness, I left out.",
+     "by": "Imam Muslim (a report in al-Dhahabi's Siyar A'lam al-Nubala)"
+    }
+   ],
+   "kid": "Imam Muslim earned his living as a merchant, in a big market building in Nishapur. A man who saw him teaching there said he was tall, with a white beard, and the end of his turban hanging down between his shoulders. Even though Muslim was a great scholar, he wanted his book checked by an expert. He said: {q}",
+   "adult": "Al-Hakim said Muslim's trade was in Khan Mahmish, and his living came from his farms at Ustuwa; al-Hakim's father saw him teaching in Khan Mahmish, a man of full height, white of head and beard, letting the end of his turban hang between his shoulders. Makki ibn Abdan heard Muslim say: {q} and everything he said was sound with no defect, I included. (Reports in the books of history.)",
+   "word": [
+    "Illah",
+    "A hidden weakness in a hadith."
+   ],
+   "pg": ""
+  },
+  {
+   "v": 261,
+   "when": "About 261 AH",
+   "title": "The basket of dates",
+   "art": "sl_dates",
+   "kid": "One evening, someone asked Imam Muslim about a hadith, and he could not remember where it was. He went home and searched through his papers. Someone had given his family a basket of dates. He kept searching all night, and while he searched, he ate one date, then another, then another. By the morning, he had found the hadith, but the dates were all gone! It is said he became ill after that. He passed away in Nishapur in 261 AH.",
+   "adult": "Ahmad ibn Salamah said: a gathering was held for Muslim, and a hadith was mentioned that he did not recognise. He went home, lit the lamp, and told his family no one was to come in. They told him a basket of dates had been given to them, and they brought it to him. He searched for the hadith, taking one date at a time, and by morning the dates were finished and he had found the hadith. It is said that this was the cause of his death. He died in Rajab 261 AH in Nishapur. (A report in the books of history.)",
+   "word": [
+    "Ijtihad",
+    "Trying your very hardest."
+   ],
+   "pg": ""
+  }
+ ],
+ "lessons": [
+  {
+   "t": "Start young",
+   "d": "Muslim was learning hadith as a teenager."
+  },
+  {
+   "t": "Choose the best",
+   "d": "He chose only the strongest hadith."
+  },
+  {
+   "t": "Keep going until you find it",
+   "d": "He searched all night."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Which city was Imam Muslim from?",
+   "o": [
+    "Baghdad",
+    "Nishapur",
+    "Makkah",
+    "Cairo"
+   ],
+   "a": 1,
+   "why": "Nishapur is in Khurasan."
+  },
+  {
+   "q": "How long did Muslim work on his Sahih?",
+   "o": [
+    "Fifteen years",
+    "One month",
+    "Two years",
+    "Fifty years"
+   ],
+   "a": 0,
+   "why": "He worked very carefully."
+  },
+  {
+   "q": "What did Muslim eat while searching all night for a hadith?",
+   "o": [
+    "Bread",
+    "Soup",
+    "A basket of dates",
+    "Nothing"
+   ],
+   "a": 2,
+   "why": "One date at a time!"
+  }
+ ],
+ "order": [
+  {
+   "t": "A young traveller",
+   "y": "About 220 AH"
+  },
+  {
+   "t": "Choosing the best",
+   "y": "Grown up"
+  },
+  {
+   "t": "The basket of dates",
+   "y": "261 AH"
+  }
+ ],
+ "orderShow": [
+  1,
+  2,
+  0
+ ],
+ "rad": "رحمه الله",
+ "tnote": "Retold in simple words from Imam al-Dhahabi's سير أعلام النبلاء (Siyar A'lam al-Nubala). These are reports in the books of history, and the Arabic is as the book gives it. All dates are approximate.",
+ "src": "Siyar A'lam al-Nubala",
+ "born": 204,
+ "died": 261,
+ "noAge": true,
+ "name": "Imam Muslim",
+ "ar": "مسلم بن الحجاج"
+}

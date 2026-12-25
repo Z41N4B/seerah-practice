@@ -1,0 +1,170 @@
+{
+ "short": "Asma",
+ "cover": {
+  "art": "au2_cover",
+  "quotes": [
+   {
+    "ar": "لَيْسَ بِأَحَقَّ بِي مِنْكُمْ، وَلَهُ وَلِأَصْحَابِهِ هِجْرَةٌ وَاحِدَةٌ، وَلَكُمْ أَنْتُمْ أَهْلَ السَّفِينَةِ هِجْرَتَانِ",
+    "en": "He has no more right to me than you: he and his companions have one hijrah, and you, the people of the ship, have two.",
+    "by": "The Prophet ﷺ, to Asma (Sahih al-Bukhari 4231)"
+   }
+  ],
+  "kid": "Meet Asma bint Umays! She was one of the very first Muslims. She went all the way to Abyssinia with her husband Ja'far, and came back years later by ship. When someone said they had beaten her to the hijrah, the Prophet ﷺ said: {q} Later she was the wife of Abu Bakr, and then of Ali. Come and follow her story, one scene at a time.",
+  "adult": "Asma bint Umays al-Khath'amiyyah, Umm Abdullah, was one of the first women to emigrate; it is said she became Muslim before the Prophet ﷺ entered Dar al-Arqam. She emigrated to Abyssinia with Ja'far, and after his martyrdom married Abu Bakr, and after him Ali. Her son Abdullah ibn Ja'far, her nephew Abdullah ibn Shaddad, Sa'id ibn al-Musayyib, Urwah and al-Sha'bi narrated from her. The Prophet ﷺ said: {q}",
+  "facts": [
+   "One of the first Muslims",
+   "Emigrated to Abyssinia with Ja'far",
+   "Wife of Ja'far, then Abu Bakr, then Ali",
+   "Lived until after Ali"
+  ]
+ },
+ "scenes": [
+  {
+   "v": -6,
+   "when": "About 8 BH to 7 AH (worked out: the years in Abyssinia)",
+   "title": "Far away in Abyssinia",
+   "art": "am2_ship",
+   "kid": "When the Muslims in Makkah were being hurt, Asma and her husband Ja'far ibn Abi Talib sailed across the sea to Abyssinia, where a fair king let them live in peace. They stayed there for many years, and their three sons, Abdullah, Muhammad and Awn, were born there.",
+   "adult": "Al-Dhahabi says she was among the first women emigrants; her husband Ja'far al-Tayyar emigrated with her to Abyssinia, and there she bore him Abdullah, Muhammad and Awn. (A report in the books of history.)",
+   "word": [
+    "Hijrah",
+    "Leaving home for the sake of Allah."
+   ],
+   "pg": ""
+  },
+  {
+   "v": 7,
+   "when": "About 7 AH (worked out: the return from Abyssinia, at Khaybar)",
+   "title": "Two hijrahs",
+   "art": "ub_tents",
+   "quotes": [
+    {
+     "ar": "كُنْتُمْ مَعَ رَسُوْلِ اللهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ يُطْعِمُ جَائِعَكُمْ، وَيُعَلِّمُ جَاهِلَكُم، وَكُنَّا البُعَدَاءَ الطُّرَدَاءَ",
+     "en": "You were with the Messenger of Allah ﷺ: he fed the hungry among you and taught those who did not know, while we were far away and driven out.",
+     "by": "Asma, to Umar (a report in al-Dhahabi's Siyar A'lam al-Nubala)"
+    }
+   ],
+   "kid": "When Asma came back to Madinah, Umar teased her: We beat you to the hijrah! Asma was upset and said: {q} She went and told the Prophet ﷺ. He said that Umar and his friends had made one hijrah, but Asma and the people of the ship had made two! The people from the ship came to her again and again to hear those words.",
+   "adult": "Al-Sha'bi said: Asma came from Abyssinia and Umar said to her: Abyssinian, we beat you to the hijrah. She said: by my life, you are right. {q} By Allah, I will mention it to the Messenger of Allah. She went to him, and in Sahih al-Bukhari he said: he has no more right to me than you; he and his companions have one hijrah, and you, the people of the ship, have two (Sahih al-Bukhari 4230-4231).",
+   "word": [
+    "Sabr",
+    "Patience through long hardship."
+   ],
+   "pg": ""
+  },
+  {
+   "v": 10,
+   "when": "About 8 AH to 10 AH (worked out: from Mu'tah to the Farewell Hajj)",
+   "title": "A baby on the way to Hajj",
+   "art": "ay_camel",
+   "kid": "Asma's husband Ja'far was killed as a martyr at the Battle of Mu'tah. Later she married Abu Bakr. When they set off with the Prophet ﷺ for his last Hajj, Asma had a baby boy at Dhu al-Hulayfah, at the very start of the journey! She sent to ask the Prophet ﷺ what to do, and he told her to wash, and go on with her Hajj.",
+   "adult": "After Ja'far was martyred at Mu'tah, she married Abu Bakr. Aishah said: Asma bint Umays gave birth to Muhammad ibn Abi Bakr at al-Shajarah, and the Messenger of Allah ﷺ told Abu Bakr to tell her to bathe and begin the ihram (Sahih Muslim 1209). In Jabir's account she sent to ask how she should do it, and he said: bathe, bind yourself with a cloth, and enter ihram.",
+   "word": [
+    "Ihram",
+    "Entering the state of Hajj or Umrah."
+   ],
+   "pg": ""
+  },
+  {
+   "v": 30,
+   "when": "About 13 AH to 40 AH (worked out: after Abu Bakr died)",
+   "title": "The best young man, and the best older man",
+   "art": "aj_house",
+   "quotes": [
+    {
+     "ar": "مَا رَأَيْتُ شَابّاً مِنَ العَرَبِ خَيْراً مِنْ جَعْفَرٍ، وَلاَ رَأَيْتُ كَهْلاً خَيْراً مِنْ أَبِي بَكْرٍ",
+     "en": "I never saw a young man among the Arabs better than Ja'far, nor an older man better than Abu Bakr.",
+     "by": "Asma, between her two sons (a report in al-Dhahabi's Siyar A'lam al-Nubala)"
+    }
+   ],
+   "kid": "Abu Bakr asked that Asma wash his body when he died, and she did. Later she married Ali. One day two of her sons, Muhammad son of Ja'far and Muhammad son of Abu Bakr, were boasting: My father was better than yours! Ali said: Asma, you decide! She said: {q} Ali smiled and said: You haven't left anything for me! She answered: Three good men, and even the least of them is excellent!",
+   "adult": "Abu Bakr left instructions that Asma should wash him, and she did. Al-Sha'bi said: Ali married Asma, and her two sons Muhammad ibn Ja'far and Muhammad ibn Abi Bakr boasted to each other, each saying: I am nobler than you, and my father is better than yours. Ali said to her: judge between them. She said: {q} Ali said: you have left nothing for us. She said: three men, the least of whom is you, are the best of men. She lived on after Ali. (Reports in the books of history.)",
+   "word": [
+    "Adl",
+    "Fairness."
+   ],
+   "pg": ""
+  }
+ ],
+ "lessons": [
+  {
+   "t": "Be patient far from home",
+   "d": "Asma waited years in Abyssinia."
+  },
+  {
+   "t": "Every sacrifice counts",
+   "d": "The Prophet ﷺ said she had two hijrahs."
+  },
+  {
+   "t": "Speak fairly",
+   "d": "She praised both fathers truthfully."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Where did Asma go with Ja'far?",
+   "o": [
+    "Abyssinia",
+    "Syria",
+    "Yemen",
+    "Persia"
+   ],
+   "a": 0,
+   "why": "Across the sea, to a fair king."
+  },
+  {
+   "q": "How many hijrahs did the Prophet ﷺ say the people of the ship had?",
+   "o": [
+    "One",
+    "Two",
+    "Three",
+    "None"
+   ],
+   "a": 1,
+   "why": "To Abyssinia, then to Madinah."
+  },
+  {
+   "q": "Where was Asma's baby born?",
+   "o": [
+    "In Makkah",
+    "In Abyssinia",
+    "At the start of the Farewell Hajj",
+    "In Syria"
+   ],
+   "a": 2,
+   "why": "At Dhu al-Hulayfah."
+  }
+ ],
+ "order": [
+  {
+   "t": "Far away in Abyssinia",
+   "y": "In Abyssinia"
+  },
+  {
+   "t": "Two hijrahs",
+   "y": "7 AH"
+  },
+  {
+   "t": "A baby on the way to Hajj",
+   "y": "10 AH"
+  },
+  {
+   "t": "The best young man, and the best older man",
+   "y": "Later"
+  }
+ ],
+ "orderShow": [
+  2,
+  0,
+  3,
+  1
+ ],
+ "src": "Siyar A'lam al-Nubala",
+ "tnote": "Retold in simple words from Imam al-Dhahabi's سير أعلام النبلاء (Siyar A'lam al-Nubala). The words of the Prophet ﷺ and the Companions are checked against Sahih al-Bukhari and Sahih Muslim, and given with their numbers. Reports from the books of history are marked. All dates are approximate.",
+ "born": -28,
+ "died": 45,
+ "noAge": true,
+ "rad": "رضي الله عنها",
+ "name": "Asma bint Umays",
+ "ar": "أسماء بنت عميس"
+}

@@ -1,0 +1,138 @@
+{
+ "short": "al-Khalil",
+ "cover": {
+  "art": "kh_cover",
+  "quotes": [
+   {
+    "ar": "لاَ يَعرِفُ الرَّجُلُ خَطَأَ مُعَلِّمِهِ حَتَّى يُجَالِسَ غَيْرَهُ",
+    "en": "A man does not know his teacher's mistakes until he sits with someone else.",
+    "by": "al-Khalil (a report in al-Dhahabi's Siyar A'lam al-Nubala)"
+   }
+  ],
+  "kid": "Meet al-Khalil of Basra, a genius of the Arabic language! He wrote the first Arabic dictionary, he worked out the rhythms of Arabic poetry, and he taught the great grammar scholar Sibawayh. The books on Arabic writing say he also gave us the shapes of the vowel marks we use today: fathah, dammah, kasrah, sukun and shaddah! He said: {q} Come and follow his story, one scene at a time.",
+  "adult": "Al-Khalil ibn Ahmad al-Farahidi al-Azdi, Abu Abd al-Rahman of Basra, the imam, master of Arabic and founder of the science of prosody (al-arud), was born in 100 AH. He narrated from Ayyub al-Sakhtiyani and others, and Sibawayh took grammar from him, as did al-Nadr ibn Shumayl and al-Asma'i. Al-Dhahabi calls him a leader in the language of the Arabs, religious, scrupulous, content, humble and of great standing, and extremely intelligent. He wrote Kitab al-Ayn on the language. He said: {q} (The books on Arabic writing, not the Siyar, credit him with the vowel signs in use today.)",
+  "facts": [
+   "Born in 100 AH",
+   "Wrote the first Arabic dictionary",
+   "Found the rhythms of Arabic poetry",
+   "Teacher of Sibawayh"
+  ]
+ },
+ "scenes": [
+  {
+   "v": 130,
+   "when": "About 115 AH to 170 AH (the book gives no single date)",
+   "title": "A new kind of knowledge",
+   "art": "ar_market",
+   "kid": "It is said that al-Khalil made du'a to Allah to give him a kind of knowledge that nobody had found before. And Allah opened up for him the science of the rhythms of Arabic poetry, called al-arud! It is said the idea came to him as he walked past the coppersmiths' market, listening to the tap, tap, tap of their hammers on the metal bowls. He worked out all the beats that Arabic poems follow, and scholars still use them today.",
+   "adult": "Al-Dhahabi says it is said he asked Allah to grant him a knowledge no one had reached before him, and the science of prosody was opened to him. Ibn Khallikan said it is said he knew the science of rhythm and melody, which opened prosody to him; and it is said he passed the coppersmiths' market and took it from the striking of a hammer on a basin. (Reports in al-Dhahabi's Siyar A'lam al-Nubala.)",
+   "word": [
+    "Arud",
+    "The rhythms, or metres, of Arabic poetry."
+   ],
+   "pg": ""
+  },
+  {
+   "v": 150,
+   "when": "About 120 AH to 170 AH (the book gives no single date)",
+   "title": "Rich in knowledge, poor in money",
+   "art": "aj_house",
+   "kid": "Al-Khalil's students made lots of money from the knowledge he taught them. But al-Khalil himself lived in a little hut made of reeds in Basra, and often did not have even two small coins! He did not mind. He liked to recite a line of poetry: When you need treasure, you will find no treasure like good deeds.",
+   "adult": "Al-Nadr ibn Shumayl said: al-Khalil stayed in a reed hut of his in Basra, unable to find two fils, while his students earned wealth by his knowledge; and he often recited: when you are in need of treasures, you will find no treasure like righteous deeds. He is counted among the ascetics, and used to say: I lock my door on myself, and my worries do not pass beyond it. (Reports in al-Dhahabi's Siyar A'lam al-Nubala.)",
+   "word": [
+    "Qana'ah",
+    "Being content with what you have."
+   ],
+   "pg": ""
+  },
+  {
+   "v": 160,
+   "when": "About 130 AH to 170 AH (the book gives no single date)",
+   "title": "Marks on the letters",
+   "art": "zt_pen",
+   "kid": "Al-Khalil wrote Kitab al-Ayn, the first Arabic dictionary, and taught Sibawayh, who wrote the first great book of Arabic grammar. The books on Arabic writing also say that al-Khalil gave us the little vowel marks we write on letters: a small slanted line for fathah, a little waw for dammah, and so on. So every time you read vowelled Arabic, you are using al-Khalil's marks! He was very humble too. When he taught someone, he did not make them feel he was teaching them. But when he learnt something from someone, he showed them that he had learnt from them.",
+   "adult": "Al-Dhahabi says Sibawayh took grammar from him; that he and Yunus were the two imams of Basra in Arabic; and that he died without finishing or revising Kitab al-Ayn, but the scholars draw from his ocean. Ayyub ibn al-Mutawakkil said: when al-Khalil taught a person something, he did not show him that he had taught him; and when he learnt something from someone, he showed him that he had learnt from him. Al-Dhahabi adds: in our time, groups of people have become the opposite. (Reports in al-Dhahabi's Siyar A'lam al-Nubala.) The vowel signs credited to him come from the books on Arabic writing.",
+   "word": [
+    "Harakat",
+    "The vowel marks on Arabic letters."
+   ],
+   "pg": ""
+  }
+ ],
+ "lessons": [
+  {
+   "t": "Ask Allah for useful knowledge",
+   "d": "Al-Khalil asked, and found something new."
+  },
+  {
+   "t": "Be content",
+   "d": "He was happy in his reed hut."
+  },
+  {
+   "t": "Thank those who teach you",
+   "d": "He showed people he had learnt from them."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What did al-Khalil work out about Arabic poetry?",
+   "o": [
+    "Its rhythms",
+    "Its colours",
+    "Its prices",
+    "Its age"
+   ],
+   "a": 0,
+   "why": "The science called al-arud."
+  },
+  {
+   "q": "What did al-Khalil live in?",
+   "o": [
+    "A palace",
+    "A reed hut",
+    "A tent",
+    "A castle"
+   ],
+   "a": 1,
+   "why": "He was content with little."
+  },
+  {
+   "q": "Which famous grammar scholar learnt from al-Khalil?",
+   "o": [
+    "Imam Malik",
+    "Ibn Ishaq",
+    "Sibawayh",
+    "Qutaybah"
+   ],
+   "a": 2,
+   "why": "He wrote the first great grammar book."
+  }
+ ],
+ "order": [
+  {
+   "t": "A new kind of knowledge",
+   "y": "Earlier"
+  },
+  {
+   "t": "Rich in knowledge, poor in money",
+   "y": "In Basra"
+  },
+  {
+   "t": "Marks on the letters",
+   "y": "Later"
+  }
+ ],
+ "orderShow": [
+  2,
+  0,
+  1
+ ],
+ "rad": "رحمه الله",
+ "tnote": "Retold in simple words from Imam al-Dhahabi's سير أعلام النبلاء (Siyar A'lam al-Nubala). These are reports in the books of history, and the Arabic is as the book gives it. All dates are approximate.",
+ "src": "Siyar A'lam al-Nubala",
+ "born": 100,
+ "died": 170,
+ "noAge": true,
+ "name": "al-Khalil ibn Ahmad",
+ "ar": "الخليل بن أحمد الفراهيدي"
+}

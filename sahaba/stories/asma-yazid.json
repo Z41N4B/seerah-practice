@@ -1,0 +1,153 @@
+{
+ "short": "Asma bint Yazid",
+ "name": "Asma bint Yazid ibn as-Sakan",
+ "ar": "أسماء بنت يزيد بن السكن",
+ "born": -15,
+ "died": 65,
+ "noAge": true,
+ "rad": "رضي الله عنها",
+ "cover": {
+  "art": "ay2_cover",
+  "kid": "Meet Asma bint Yazid, a lady of the Ansar who was so good at speaking that she was called the spokeswoman of the women! She helped get Aishah ready for her wedding, asked the Prophet ﷺ questions, and was brave in battle. He once taught her and her friends: {q} Come and follow her story, one scene at a time.",
+  "adult": "Asma bint Yazid ibn as-Sakan of Banu Abd al-Ashhal, known also as Umm Salamah al-Ansariyyah, was famed for her eloquence, and the books of history call her the spokeswoman of the women. She narrated many hadith, was among those who pledged under the tree, and is reported to have fought at Yarmuk. One of her narrations: {q}",
+  "facts": [
+   "A lady of the Ansar, of Banu Abd al-Ashhal",
+   "Known as the spokeswoman of the women",
+   "Helped prepare Aishah for her wedding",
+   "Reported to have fought at Yarmuk"
+  ],
+  "quotes": [
+   {
+    "ar": "لَا تَجْمَعْنَ جُوعًا وَكَذِبًا",
+    "en": "Do not put hunger and a lie together.",
+    "by": "The Prophet ﷺ, to the women (Musnad Ahmad 27560)"
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "v": 1,
+   "when": "About 1 AH to 2 AH (worked out: Aishah's wedding)",
+   "title": "Getting the bride ready",
+   "art": "ae_milk",
+   "quotes": [
+    {
+     "ar": "إِنِّي قَيَّنْتُ عَائِشَةَ لِرَسُولِ اللَّهِ ﷺ",
+     "en": "I was the one who got Aishah ready for the Messenger of Allah ﷺ.",
+     "by": "Asma bint Yazid (Musnad Ahmad 27591)"
+    },
+    {
+     "ar": "لَا تَجْمَعْنَ جُوعًا وَكَذِبًا",
+     "en": "Do not put hunger and a lie together.",
+     "by": "The Prophet ﷺ, to the women (Musnad Ahmad 27560)"
+    }
+   ],
+   "kid": "Asma helped to get Aishah ready on her wedding day. She said: {q} The Prophet ﷺ came and sat beside Aishah, and a bowl of milk was brought. He drank and offered it to Aishah, who was shy, so Asma told her to take it from the Prophet's ﷺ hand. Then he offered it to Asma and the other women. They said: We don't want any, even though they did! The Prophet ﷺ said kindly: {q} In other words: if you are hungry, say so!",
+   "adult": "Asma related: {q} She called the Prophet ﷺ to see the bride; he sat beside her, and a bowl of milk was brought. He drank, then handed it to Aishah, who lowered her head shyly, until Asma urged her to take it from his hand. Then he offered it to the women with her, who said they had no wish for it, though they wanted it. He said: {q} (The milk scene is also in Aishah's story.)",
+   "word": [
+    "Sidq",
+    "Truthfulness, even in small things."
+   ],
+   "think": "The women said 'no thank you' when they really wanted the milk. Why does the Prophet ﷺ want us to be truthful even in small things?",
+   "pg": ""
+  },
+  {
+   "v": 6,
+   "when": "About 2 AH to 11 AH (worked out: in the Prophet's ﷺ lifetime; the book gives no year)",
+   "title": "Speaking for the women",
+   "art": "ms_books",
+   "kid": "Asma was clever and spoke beautifully. The women of Madinah would ask her to go to the Prophet ﷺ with their questions, so people called her the spokeswoman of the women. She cared that the women learned their religion just as well as the men. The book also says she was one of those who made the pledge under the tree at al-Hudaybiyyah.",
+   "adult": "Asma's speech was well considered and eloquent, and the women would send her to the Prophet ﷺ with their questions, so that the books of history call her khatibat an-nisa', the spokeswoman of the women. She narrated a large number of hadith, many through her student Shahr ibn Hawshab, on manners, worship and the family. The English book also counts her among those who pledged under the tree.",
+   "word": [
+    "Su'al",
+    "Asking questions: the key to knowledge."
+   ],
+   "think": "Asma asked questions so that others could learn too. What question about Islam would you like to ask?",
+   "pg": ""
+  },
+  {
+   "v": 15,
+   "when": "About 15 AH (worked out: the Battle of Yarmuk)",
+   "title": "Brave at Yarmuk",
+   "art": "sz_yarmuk",
+   "kid": "Years after the Prophet ﷺ, the Muslims fought a huge battle against the Roman army at Yarmuk, in Syria. The women stayed in the camp behind the army. It is reported that when enemy soldiers came close to the tents, Asma picked up a tent pole and bravely defended the camp. The Muslims won a great victory. Asma lived for many more years after that.",
+   "adult": "At the great battle of Yarmuk in Syria, the Muslim women held the camp behind the lines and drove back any who fled or broke through. Asma bint Yazid is reported to have killed nine Roman soldiers with the pole of her tent. (A report in the books of history.) She lived long afterwards, settling in Syria, and died in about 65 AH or later (the year is not certain).",
+   "word": [
+    "Shaja'ah",
+    "Courage."
+   ],
+   "think": "Asma was brave when danger came close. What helps you to be brave?",
+   "pg": ""
+  }
+ ],
+ "lessons": [
+  {
+   "t": "Be truthful in small things",
+   "d": "Do not put hunger and a lie together."
+  },
+  {
+   "t": "Ask and learn",
+   "d": "Asma asked questions for the women."
+  },
+  {
+   "t": "Be brave",
+   "d": "She defended the camp at Yarmuk."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Whose wedding did Asma help get ready for?",
+   "o": [
+    "Fatimah's",
+    "Aishah's",
+    "Hafsah's",
+    "Zaynab's"
+   ],
+   "a": 1,
+   "why": "She brought the Prophet ﷺ to see the bride."
+  },
+  {
+   "q": "What did the Prophet ﷺ say when the women pretended they did not want milk?",
+   "o": [
+    "Do not put hunger and a lie together",
+    "Drink quickly",
+    "Go home",
+    "Milk is for children"
+   ],
+   "a": 0,
+   "why": "He wanted them to be truthful."
+  },
+  {
+   "q": "What was Asma called?",
+   "o": [
+    "The poet",
+    "The rider",
+    "The spokeswoman of the women",
+    "The trader"
+   ],
+   "a": 2,
+   "why": "She spoke beautifully and asked for others."
+  }
+ ],
+ "order": [
+  {
+   "t": "Getting the bride ready",
+   "y": "About 1 AH"
+  },
+  {
+   "t": "Speaking for the women",
+   "y": "In Madinah"
+  },
+  {
+   "t": "Brave at Yarmuk",
+   "y": "About 15 AH"
+  }
+ ],
+ "orderShow": [
+  1,
+  2,
+  0
+ ],
+ "src": "Great Women of Islam",
+ "tnote": "Retold in simple words from Mahmood Ahmad Ghadanfar's English book Great Women of Islam. Where the Arabic words were found in the books of hadith and seerah, they are shown too."
+}

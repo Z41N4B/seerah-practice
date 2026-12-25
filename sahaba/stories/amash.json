@@ -1,0 +1,133 @@
+{
+ "short": "al-A'mash",
+ "cover": {
+  "art": "tb_am",
+  "quotes": [
+   {
+    "ar": "كَانَ أَقْرَأَهُمْ لِلْقُرْآنِ، وَأَحْفَظَهُمْ لِلْحَدِيثِ، وَأَعْلَمَهُمْ بِالفَرَائِضِ",
+    "en": "He was the best of them at reciting the Qur'an, the best at remembering hadith, and the most knowledgeable about inheritance.",
+    "by": "Sufyan ibn Uyaynah (a report in al-Dhahabi's Siyar A'lam al-Nubala)"
+   }
+  ],
+  "kid": "Meet al-A'mash! His real name was Sulayman. He was born far away in Tabaristan and grew up in Kufa. As a boy he saw the Companion Anas ibn Malik. He became a great teacher of the Qur'an and hadith, and he was very funny too! A scholar said: {q}",
+  "adult": "Sulayman ibn Mihran al-A'mash, born in Tabaristan in 61 AH, saw Anas ibn Malik and narrated from Abdullah ibn Abi Awfa, Ibrahim al-Nakha'i, Sa'id ibn Jubayr, Mujahid and others. He read the Qur'an with Yahya ibn Waththab, and Hamzah al-Zayyat, one of the seven readers, read with him. Yahya al-Qattan called him the scholar of Islam. Sufyan ibn Uyaynah said: {q}",
+  "facts": [
+   "Saw Anas ibn Malik as a boy",
+   "A great teacher of the Qur'an in Kufa",
+   "Never missed the first takbir for seventy years",
+   "Died about 148 AH"
+  ]
+ },
+ "scenes": [
+  {
+   "v": 110,
+   "when": "About 90 AH to 148 AH (the book gives no single date)",
+   "title": "Not one mistake",
+   "art": "zt_scrolls",
+   "kid": "When al-A'mash recited the Qur'an, people sat around him holding mushafs to check, and he did not make a single mistake! He also never missed the first Allahu akbar of the prayer in the mosque for nearly seventy years.",
+   "adult": "Abu Bakr ibn Ayyash said: al-A'mash would recite the Qur'an while they held the mushafs over him, and he did not err in a single letter. Waki' said for nearly seventy years he never missed the opening takbir; al-Qattan said he kept to the prayer in congregation and the first row.",
+   "word": [
+    "Takbirat al-ihram",
+    "The first Allahu akbar that starts the prayer."
+   ],
+   "pg": ""
+  },
+  {
+   "v": 125,
+   "when": "About 90 AH to 148 AH (the book gives no single date)",
+   "title": "Advice for the sheep",
+   "art": "nm_sheep",
+   "kid": "Al-A'mash was very funny. One cold day he wore a sheepskin coat inside out, with the wool on the outside. Someone said: It would be warmer with the wool on the inside! He laughed and said: You should have told that to the sheep! Another time, his son asked how long to buy a washing line. He said: Ten arms long. The son asked: And how wide? He said: As wide as my worry about you!",
+   "adult": "He once wore a fur inside out; told it would be warmer with the wool inward, he said: you should have given that advice to the ram. He told a dim-witted son to buy a washing line; the son asked: how long? Ten cubits. And how wide? As wide as my trouble with you. When guests ate his two loaves, he brought out fodder and said: you have eaten my family's food; this is my sheep's.",
+   "word": [
+    "Mizah",
+    "Joking kindly."
+   ],
+   "pg": ""
+  },
+  {
+   "v": 148,
+   "when": "About 148 AH",
+   "title": "Rich in the heart",
+   "art": "ad_dusk",
+   "kid": "Al-A'mash was poor, but he did not care about rich people at all, and he was not impressed by their money. He passed away in Kufa in about 148 AH, at nearly ninety years old.",
+   "adult": "Isa ibn Yunus said: we never saw anyone like al-A'mash, and never saw the rich more lowly before anyone than before him, despite his poverty and need. He died in Kufa in 148 AH.",
+   "word": [
+    "Izzah",
+    "Dignity."
+   ],
+   "pg": ""
+  }
+ ],
+ "lessons": [
+  {
+   "t": "Learn the Qur'an carefully",
+   "d": "He did not make one mistake."
+  },
+  {
+   "t": "Be on time for prayer",
+   "d": "Seventy years at the first takbir."
+  },
+  {
+   "t": "A good joke is fine",
+   "d": "Kind fun makes people smile."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Which Companion did al-A'mash see as a boy?",
+   "o": [
+    "Anas ibn Malik",
+    "Abu Bakr",
+    "Umar",
+    "Bilal"
+   ],
+   "a": 0,
+   "why": "He saw him and told about him."
+  },
+  {
+   "q": "Why did people hold mushafs while he recited?",
+   "o": [
+    "To read along for fun",
+    "To check his recitation",
+    "To sell them",
+    "To clean them"
+   ],
+   "a": 1,
+   "why": "He made no mistakes."
+  },
+  {
+   "q": "Who did al-A'mash say should have been given advice about the coat?",
+   "o": [
+    "The tailor",
+    "His son",
+    "The sheep",
+    "The king"
+   ],
+   "a": 2,
+   "why": "A joke!"
+  }
+ ],
+ "order": [
+  {
+   "t": "Not one mistake",
+   "y": "In Kufa"
+  },
+  {
+   "t": "Rich in the heart",
+   "y": "About 148 AH"
+  }
+ ],
+ "orderShow": [
+  1,
+  0
+ ],
+ "src": "Hayat al-Tabi'in",
+ "tnote": "Retold in simple words from the book حياة التابعين (Hayat al-Tabi'in), Yasir al-Hamadani's selection from Imam al-Dhahabi's سير أعلام النبلاء (Siyar A'lam al-Nubala). These are reports in the books of history, and the Arabic is as the book gives it. All dates are approximate.",
+ "born": 61,
+ "died": 148,
+ "noAge": true,
+ "rad": "رحمه الله",
+ "name": "al-A'mash",
+ "ar": "سليمان بن مهران الأعمش"
+}

@@ -1,0 +1,136 @@
+{
+ "short": "Abu al-Aliyah",
+ "cover": {
+  "art": "tb_aa",
+  "quotes": [
+   {
+    "ar": "تَعَلَّمُوا القُرْآنَ خَمْسَ آيَاتٍ خَمْسَ آيَاتٍ، فَإِنَّهُ أَحْفَظُ عَلَيْكُمْ",
+    "en": "Learn the Qur'an five verses at a time, for that way you will remember it best.",
+    "by": "Abu al-Aliyah (a report in al-Dhahabi's Siyar A'lam al-Nubala)"
+   }
+  ],
+  "kid": "Meet Abu al-Aliyah! He became Muslim when Abu Bakr was caliph, and learnt the Qur'an from the great Companions Ubayy ibn Ka'b and Umar ibn al-Khattab. He gave this good advice: {q} Try it!",
+  "adult": "Rufay' ibn Mihran, Abu al-Aliyah al-Riyahi of Basra, became Muslim in the caliphate of Abu Bakr and met him. He heard from Umar, Ali, Ubayy, Abu Dharr, Ibn Mas'ud, Aishah and Ibn Abbas, and read the Qur'an with Ubayy, Zayd and Ibn Abbas. Abu Bakr ibn Abi Dawud said no one after the Companions knew the Qur'an better than he did. He said: {q} for Jibril brought it down five verses at a time.",
+  "facts": [
+   "Became Muslim in the time of Abu Bakr",
+   "Read the Qur'an to Ubayy ibn Ka'b",
+   "A great teacher of the Qur'an",
+   "Died about 93 AH"
+  ]
+ },
+ "scenes": [
+  {
+   "v": 20,
+   "when": "About 12 AH to 23 AH (worked out: in the time of Umar)",
+   "title": "Reading to Umar",
+   "art": "zt_scrolls",
+   "kid": "Abu al-Aliyah learnt the whole Qur'an by heart and read it to the Companion Ubayy ibn Ka'b, one of the best reciters. He told Hafsah bint Sirin that he even read the whole Qur'an to Umar ibn al-Khattab three times!",
+   "adult": "He memorised the Qur'an and read it to Ubayy ibn Ka'b. Abu Amr al-Dani said he took the reading from Ubayy, Zayd and Ibn Abbas, and it is said he read to Umar; Hafsah bint Sirin reported him saying: I read the Qur'an to Umar three times.",
+   "word": [
+    "Qira'ah",
+    "Reading the Qur'an aloud correctly."
+   ],
+   "pg": ""
+  },
+  {
+   "v": 50,
+   "when": "About 30 AH to 93 AH (the book gives no single date)",
+   "title": "Watching how he prays",
+   "art": "ad_road",
+   "quotes": [
+    {
+     "ar": "كُنْتُ أَرْحَلُ إِلَى الرَّجُلِ مَسِيرَةَ أَيَّامٍ لِأَسْمَعَ مِنْهُ، فَأَتَفَقَّدُ صَلَاتَهُ، فَإِنْ وَجَدْتُهُ يُحْسِنُهَا أَقَمْتُ عَلَيْهِ، وَإِنْ وَجَدْتُهُ يُضَيِّعُهَا رَحَلْتُ وَلَمْ أَسْمَعْ مِنْهُ",
+     "en": "I would travel for days to a man to learn from him, and first I would look at his prayer. If he prayed well, I stayed with him. If he did not take care of it, I left without learning from him.",
+     "by": "Abu al-Aliyah (a report in al-Dhahabi's Siyar A'lam al-Nubala)"
+    }
+   ],
+   "kid": "Abu al-Aliyah travelled far to learn from teachers. But before learning from someone, he watched how they prayed. He said: {q} He said that a person who does not look after his prayer will not look after other things either.",
+   "adult": "He said: {q} and I said: he will neglect other things even more.",
+   "word": [
+    "Salah",
+    "The prayer: the first thing to look after."
+   ],
+   "pg": ""
+  },
+  {
+   "v": 93,
+   "when": "About 93 AH",
+   "title": "A long life of teaching",
+   "art": "ad_dusk",
+   "kid": "Abu al-Aliyah taught the Qur'an in Basra for many years, and great reciters learnt from him. He passed away in about 93 AH.",
+   "adult": "Abu Zur'ah and Abu Hatim declared him trustworthy, and Abu Amr ibn al-Ala read the Qur'an with him. He died in about 93 AH, as al-Bukhari and others said.",
+   "word": [
+    "Mu'allim",
+    "A teacher."
+   ],
+   "pg": ""
+  }
+ ],
+ "lessons": [
+  {
+   "t": "Learn a little at a time",
+   "d": "Five verses at a time."
+  },
+  {
+   "t": "Look after your prayer",
+   "d": "He chose teachers who prayed well."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "How many verses at a time did he say to learn?",
+   "o": [
+    "One hundred",
+    "Five",
+    "Fifty",
+    "A whole surah"
+   ],
+   "a": 1,
+   "why": "So you remember them well."
+  },
+  {
+   "q": "What did Abu al-Aliyah look at before learning from a teacher?",
+   "o": [
+    "His prayer",
+    "His clothes",
+    "His house",
+    "His horse"
+   ],
+   "a": 0,
+   "why": "Prayer comes first."
+  },
+  {
+   "q": "When did Abu al-Aliyah become Muslim?",
+   "o": [
+    "Before the Prophet ﷺ",
+    "In the time of Uthman",
+    "In the time of Abu Bakr",
+    "In 93 AH"
+   ],
+   "a": 2,
+   "why": "Soon after the Prophet ﷺ passed away."
+  }
+ ],
+ "order": [
+  {
+   "t": "Reading to Umar",
+   "y": "About 20 AH"
+  },
+  {
+   "t": "A long life of teaching",
+   "y": "About 93 AH"
+  }
+ ],
+ "orderShow": [
+  1,
+  0
+ ],
+ "src": "Hayat al-Tabi'in",
+ "tnote": "Retold in simple words from the book حياة التابعين (Hayat al-Tabi'in), Yasir al-Hamadani's selection from Imam al-Dhahabi's سير أعلام النبلاء (Siyar A'lam al-Nubala). These are reports in the books of history, and the Arabic is as the book gives it. All dates are approximate.",
+ "born": -5,
+ "died": 93,
+ "noAge": true,
+ "rad": "رحمه الله",
+ "name": "Abu al-Aliyah",
+ "ar": "أبو العالية رفيع بن مهران"
+}

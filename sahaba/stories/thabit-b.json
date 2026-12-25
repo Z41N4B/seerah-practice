@@ -1,0 +1,140 @@
+{
+ "short": "Thabit",
+ "cover": {
+  "art": "tb_tb",
+  "quotes": [
+   {
+    "ar": "إِنَّ لِلْخَيْرِ مَفَاتِيحَ، وَإِنَّ ثَابِتًا مِنْ مَفَاتِيحِ الخَيْرِ",
+    "en": "Goodness has keys, and Thabit is one of the keys of goodness.",
+    "by": "Anas ibn Malik, the Companion (a report in al-Dhahabi's Siyar A'lam al-Nubala)"
+   }
+  ],
+  "kid": "Meet Thabit al-Bunani! He was born in Basra and spent forty years with the Companion Anas ibn Malik, who had served the Prophet ﷺ. Anas loved him and said: {q}",
+  "adult": "Thabit ibn Aslam al-Bunani of Basra, born in 41 AH, accompanied Anas ibn Malik for forty years and narrated from Ibn Umar, Ibn al-Zubayr and others. Abu Hatim counted him among the most reliable students of Anas. Bakr al-Muzani said: whoever wants to see the greatest worshipper of his time, let him look at Thabit. Anas said: {q}",
+  "facts": [
+   "Student of Anas ibn Malik for forty years",
+   "Famous for his prayer",
+   "Very careful with hadith",
+   "Died about 127 AH"
+  ]
+ },
+ "scenes": [
+  {
+   "v": 70,
+   "when": "About 60 AH to 93 AH (worked out: before Anas died)",
+   "title": "Forty years with Anas",
+   "art": "ib_school",
+   "kid": "Thabit stayed with Anas ibn Malik for forty years, learning the hadith of the Prophet ﷺ. Later, a student tried to test his memory by mixing up the names in the hadith, but Thabit always put them back in the right order!",
+   "adult": "He said: I accompanied Anas ibn Malik for forty years and never saw anyone more devoted in worship. Hammad ibn Salamah said he had heard that storytellers do not memorise hadith, so he used to mix up the chains he read to Thabit, putting Anas in place of Ibn Abi Layla and the reverse, and Thabit would give them back correctly.",
+   "word": [
+    "Sanad",
+    "The chain of people who passed on a hadith."
+   ],
+   "pg": ""
+  },
+  {
+   "v": 95,
+   "when": "About 70 AH to 127 AH (the book gives no single date)",
+   "title": "Twenty years of struggle, twenty of joy",
+   "art": "ab_mosque",
+   "quotes": [
+    {
+     "ar": "كَابَدْتُ الصَّلَاةَ عِشْرِينَ سَنَةً، وَتَنَعَّمْتُ بِهَا عِشْرِينَ سَنَةً",
+     "en": "For twenty years I struggled with the prayer, and for twenty years I enjoyed it.",
+     "by": "Thabit al-Bunani (a report in al-Dhahabi's Siyar A'lam al-Nubala)"
+    }
+   ],
+   "kid": "Thabit said: {q} At first it was hard to pray long and with full attention. But he kept going, and then prayer became the thing he loved most! If prayer feels hard for you, keep trying. One day it will feel sweet.",
+   "adult": "He said: {q} He used to pray: O Allah, if You have given anyone the prayer in his grave, give me the prayer in my grave. He would weep in the night prayer, repeating: Have you disbelieved in He who created you from dust and then from a sperm-drop and then proportioned you as a man? (al-Kahf 18:37, Sahih International).",
+   "word": [
+    "Mujahadah",
+    "Trying hard, even when it is difficult."
+   ],
+   "pg": ""
+  },
+  {
+   "v": 127,
+   "when": "About 127 AH",
+   "title": "Eyes that cry for Allah",
+   "art": "ad_dusk",
+   "kid": "Thabit cried so much from love and fear of Allah that he nearly lost his eyesight. The eye doctor told him to stop crying, but he said: What good are my eyes if they do not cry for Allah? He passed away in about 127 AH, at about eighty-six.",
+   "adult": "Ja'far ibn Sulayman said Thabit wept until his eye was nearly lost, and the eye doctor forbade him to weep. He said: what good are they if they do not weep? and refused treatment. He died in 127 AH, aged eighty-six.",
+   "word": [
+    "Khashyah",
+    "Fear of Allah that comes from knowing Him."
+   ],
+   "pg": ""
+  }
+ ],
+ "lessons": [
+  {
+   "t": "Stay close to good teachers",
+   "d": "Forty years with Anas."
+  },
+  {
+   "t": "Keep trying in prayer",
+   "d": "Hard at first, sweet later."
+  },
+  {
+   "t": "Be a key to goodness",
+   "d": "Help others do good."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Who was Thabit's teacher for forty years?",
+   "o": [
+    "Anas ibn Malik",
+    "Abu Bakr",
+    "Bilal",
+    "Umar"
+   ],
+   "a": 0,
+   "why": "Anas served the Prophet ﷺ."
+  },
+  {
+   "q": "What did Anas call Thabit?",
+   "o": [
+    "A lion",
+    "One of the keys of goodness",
+    "A king",
+    "A star"
+   ],
+   "a": 1,
+   "why": "He led people to good."
+  },
+  {
+   "q": "How did prayer feel for Thabit after twenty years?",
+   "o": [
+    "Boring",
+    "Hard forever",
+    "He enjoyed it",
+    "He stopped"
+   ],
+   "a": 2,
+   "why": "He kept trying."
+  }
+ ],
+ "order": [
+  {
+   "t": "Forty years with Anas",
+   "y": "Young"
+  },
+  {
+   "t": "Eyes that cry for Allah",
+   "y": "About 127 AH"
+  }
+ ],
+ "orderShow": [
+  1,
+  0
+ ],
+ "src": "Hayat al-Tabi'in",
+ "tnote": "Retold in simple words from the book حياة التابعين (Hayat al-Tabi'in), Yasir al-Hamadani's selection from Imam al-Dhahabi's سير أعلام النبلاء (Siyar A'lam al-Nubala). These are reports in the books of history, and the Arabic is as the book gives it. All dates are approximate.",
+ "born": 41,
+ "died": 127,
+ "noAge": true,
+ "rad": "رحمه الله",
+ "name": "Thabit al-Bunani",
+ "ar": "ثابت البناني"
+}

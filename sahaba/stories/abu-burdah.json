@@ -1,0 +1,145 @@
+{
+ "short": "Abu Burdah",
+ "cover": {
+  "art": "tb_ab",
+  "quotes": [
+   {
+    "ar": "وَكَانَ مِنْ أَوْعِيَةِ العِلْمِ، حُجَّةً بِاتِّفَاقٍ",
+    "en": "He was one of the vessels of knowledge, trusted by everyone.",
+    "by": "Imam al-Dhahabi (a report in al-Dhahabi's Siyar A'lam al-Nubala)"
+   }
+  ],
+  "kid": "Meet Abu Burdah, the son of the Companion Abu Musa al-Ash'ari! His father sent him to Madinah to learn, and he became the judge of Kufa. Many hadith of his father reached us through him. Imam al-Dhahabi said: {q}",
+  "adult": "Abu Burdah ibn Abi Musa al-Ash'ari, the faqih and judge of Kufa, narrated from his father, Ali, az-Zubayr, Hudhayfah, Abdullah ibn Salam and Abu Hurayrah; from him narrated his grandson Burayd, his sons, Thabit al-Bunani, Qatadah and many others. The chain \"Abu Burdah, from Abu Musa\" carries many hadith in the Sahihs. Al-Dhahabi says: {q} His birth year is not given, so it is only a guess.",
+  "facts": [
+   "Son of Abu Musa al-Ash'ari",
+   "Learnt from Abdullah ibn Salam",
+   "Judge of Kufa after Shurayh",
+   "Died about 104 AH"
+  ]
+ },
+ "scenes": [
+  {
+   "v": 40,
+   "when": "About 30 AH to 43 AH (worked out: before Abdullah ibn Salam died)",
+   "title": "Sent to learn in Madinah",
+   "art": "ab_mosque",
+   "quotes": [
+    {
+     "ar": "إِذَا كَانَ لَكَ عَلَى رَجُلٍ حَقٌّ، فَأَهْدَى إِلَيْكَ حِمْلَ تِبْنٍ، أَوْ حِمْلَ شَعِيرٍ، أَوْ حِمْلَ قَتٍّ، فَلَا تَأْخُذْهُ فَإِنَّهُ رِبًا",
+     "en": "If a man owes you something, and he gives you a gift of a load of straw, or a load of barley, or a load of animal fodder, do not take it, for it is riba.",
+     "by": "Abdullah ibn Salam, to Abu Burdah (Sahih al-Bukhari 3814)"
+    }
+   ],
+   "kid": "Abu Musa sent his son Abu Burdah to Madinah to learn from the Companion Abdullah ibn Salam. Abdullah welcomed him and said: Come, let me give you some sawiq and dates! Then he taught him: {q} He meant: if someone owes you money, don't take presents from him because of it, or it becomes like taking extra.",
+   "adult": "Abu Burdah said: my father Abu Musa sent me to Abdullah ibn Salam to learn from him. He said: I came to Madinah and met Abdullah ibn Salam, who said: won't you come, so that I can feed you sawiq and dates, and you can come into a house? Then he said: you are in a land where riba is widespread. {q} (Sahih al-Bukhari 3814.)",
+   "word": [
+    "Riba",
+    "Taking extra on a loan, which Islam forbids."
+   ],
+   "pg": ""
+  },
+  {
+   "v": 80,
+   "when": "About 75 AH to 85 AH (worked out: after Shurayh, in the time of al-Hajjaj)",
+   "title": "The judge of Kufa",
+   "art": "hf_court",
+   "kid": "Abu Burdah became the judge of Kufa after the famous judge Shurayh. He listened to people's problems and decided fairly between them. Later the harsh governor al-Hajjaj took the job away from him and gave it to his brother.",
+   "adult": "Al-Dhahabi says he was judge of Kufa for a time after Shurayh; then al-Hajjaj removed him and appointed his brother Abu Bakr ibn Abi Musa. His son Bilal ibn Abi Burdah later became governor of Basra. (Reports in the books of history.)",
+   "word": [
+    "Qadi",
+    "A judge who decides by Islamic law."
+   ],
+   "pg": ""
+  },
+  {
+   "v": 104,
+   "when": "About 103 AH to 104 AH",
+   "title": "From Abu Burdah, from Abu Musa",
+   "art": "ad_dusk",
+   "kid": "Abu Burdah taught the hadith his father had heard from the Prophet ﷺ. Even today, when you read the books of hadith, you often see: \"from Abu Burdah, from Abu Musa\". He passed away in about 104 AH.",
+   "adult": "Many of Abu Musa's narrations in Sahih al-Bukhari and Sahih Muslim come by way of his son Abu Burdah, often through his grandson Burayd ibn Abdullah. Abu Nu'aym said he died in 104 AH; al-Waqidi said 103.",
+   "word": [
+    "Riwayah",
+    "Passing on hadith carefully."
+   ],
+   "pg": ""
+  }
+ ],
+ "lessons": [
+  {
+   "t": "Travel to learn",
+   "d": "Abu Musa sent his son to a great teacher."
+  },
+  {
+   "t": "Be careful with money",
+   "d": "Don't take gifts for a debt."
+  },
+  {
+   "t": "Judge fairly",
+   "d": "Abu Burdah was the judge of Kufa."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Who was Abu Burdah's father?",
+   "o": [
+    "Abu Musa al-Ash'ari",
+    "Abu Bakr",
+    "Abu Hurayrah",
+    "Abu Dharr"
+   ],
+   "a": 0,
+   "why": "A famous Companion."
+  },
+  {
+   "q": "What did Abdullah ibn Salam tell him not to take?",
+   "o": [
+    "Water",
+    "Gifts from someone who owes him",
+    "Advice",
+    "Books"
+   ],
+   "a": 1,
+   "why": "It would be like riba."
+  },
+  {
+   "q": "What job did Abu Burdah have in Kufa?",
+   "o": [
+    "Baker",
+    "Soldier",
+    "Judge",
+    "Farmer"
+   ],
+   "a": 2,
+   "why": "He came after Shurayh."
+  }
+ ],
+ "order": [
+  {
+   "t": "Sent to learn in Madinah",
+   "y": "Before 43 AH"
+  },
+  {
+   "t": "The judge of Kufa",
+   "y": "Later"
+  },
+  {
+   "t": "From Abu Burdah, from Abu Musa",
+   "y": "About 104 AH"
+  }
+ ],
+ "orderShow": [
+  1,
+  2,
+  0
+ ],
+ "src": "Siyar A'lam al-Nubala",
+ "tnote": "Retold in simple words from Imam al-Dhahabi's سير أعلام النبلاء (Siyar A'lam al-Nubala). These are reports in the books of history, and the Arabic is as the book gives it. Where words are also in Sahih al-Bukhari or Sahih Muslim, the number is given. All dates are approximate.",
+ "born": 20,
+ "died": 104,
+ "noAge": true,
+ "rad": "رحمه الله",
+ "name": "Abu Burdah",
+ "ar": "أبو بردة بن أبي موسى"
+}

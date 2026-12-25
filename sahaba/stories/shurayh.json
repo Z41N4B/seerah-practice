@@ -1,0 +1,158 @@
+{
+ "short": "Shurayh",
+ "cover": {
+  "art": "tb_shr",
+  "quotes": [
+   {
+    "ar": "اذْهَبْ فَأَنْتَ أَقْضَى العَرَبِ",
+    "en": "Go, for you are the best judge of the Arabs.",
+    "by": "Ali ibn Abi Talib, to Shurayh (a report in al-Dhahabi's Siyar A'lam al-Nubala)"
+   }
+  ],
+  "kid": "Meet Shurayh! He became Muslim in Yemen while the Prophet ﷺ was alive, but never met him. Umar ibn al-Khattab made him the judge of Kufa, and he judged there for about sixty years! He was so fair that Ali ibn Abi Talib said to him: {q}",
+  "adult": "Shurayh ibn al-Harith al-Kindi became Muslim in the lifetime of the Prophet ﷺ and moved from Yemen in the time of Abu Bakr. Umar appointed him judge of Kufa, where he served about sixty years, and a year in Basra, so he was called the judge of the two cities. Ali said to him: {q}",
+  "facts": [
+   "Became Muslim in Yemen, but never met the Prophet ﷺ",
+   "Judge of Kufa for about sixty years",
+   "Appointed by Umar ibn al-Khattab",
+   "Lived to about 110"
+  ]
+ },
+ "scenes": [
+  {
+   "v": 20,
+   "when": "About 18 AH to 23 AH (worked out: in the caliphate of Umar)",
+   "title": "Umar's letter",
+   "art": "ub_letter",
+   "kid": "When Umar made Shurayh a judge, he wrote him a letter: First look in the Book of Allah. If the answer is not there, look in the Sunnah of the Messenger of Allah ﷺ. If it is not there, look at how the rightly guided leaders judged. If it is still not there, you may think hard yourself, or ask me. Shurayh followed this all his life.",
+   "adult": "Al-Sha'bi said Umar wrote to Shurayh: if a matter comes to you that is in the Book of Allah, judge by it; if it is not in the Book but in the Sunnah of the Messenger of Allah ﷺ, judge by that; if it is in neither, judge as the leaders of guidance judged; and if not, you may choose: strive with your own judgement if you wish, or consult me, and I think consulting me is safer for you.",
+   "word": [
+    "Qadi",
+    "A judge."
+   ],
+   "pg": ""
+  },
+  {
+   "v": 45,
+   "when": "About 23 AH to 77 AH (the book gives no single date)",
+   "title": "Half the people are angry",
+   "art": "hf_court",
+   "kid": "When people asked Shurayh how he was in the morning, he joked: I woke up with half the people angry with me! Because when a judge decides, one side always loses. But he never got angry with the people in front of him, and he never helped one side by telling them what to say. He was fair to everyone.",
+   "adult": "Ibn Sirin said that when Shurayh was asked how he was, he would say: I woke up with half the people angry with me. He said: I never clenched my jaw against a litigant, nor ever prompted a litigant with an argument. Once a man confessed before him and then denied it, and Shurayh said: the son of your aunt's sister has testified against you, meaning the man himself.",
+   "word": [
+    "Adl",
+    "Justice."
+   ],
+   "pg": ""
+  },
+  {
+   "v": 60,
+   "when": "About 23 AH to 77 AH (the book gives no single date)",
+   "title": "Thanking Allah four times",
+   "art": "ab_mosque",
+   "quotes": [
+    {
+     "ar": "إِنِّي لَأُصَابُ بِالمُصِيبَةِ فَأَحْمَدُ اللهَ عَلَيْهَا أَرْبَعَ مَرَّاتٍ",
+     "en": "When something bad happens to me, I praise Allah for it four times.",
+     "by": "Shurayh (a report in al-Dhahabi's Siyar A'lam al-Nubala)"
+    }
+   ],
+   "kid": "Shurayh said: {q} Once because it was not something worse; once because Allah gave him patience; once because Allah helped him say Inna lillahi wa inna ilayhi raji'un and hope for reward; and once because it did not harm his religion.",
+   "adult": "Al-Sha'bi reported him saying: {q} I praise Him that it was not greater; that He gave me patience over it; that He helped me say the istirja' in hope of reward; and that He did not make it in my religion. He also had a room where he went alone on Fridays, and no one knew what he did there.",
+   "word": [
+    "Shukr",
+    "Thanking Allah."
+   ],
+   "pg": ""
+  },
+  {
+   "v": 78,
+   "when": "About 78 AH",
+   "title": "A long life",
+   "art": "ad_dusk",
+   "kid": "Shurayh was kind to his wife and said so in a poem. A year before he died, he asked to stop being a judge. He lived to about a hundred and ten years old, and passed away in Kufa.",
+   "adult": "Lines of poetry are reported from him praising his wife Zaynab and condemning men who strike their wives. It is said he asked to be relieved of judging a year before he died, having lived a hundred and ten years. He died in Kufa in about 78 AH.",
+   "word": [
+    "Rahmah",
+    "Kindness and mercy."
+   ],
+   "pg": ""
+  }
+ ],
+ "lessons": [
+  {
+   "t": "Follow the Qur'an and Sunnah",
+   "d": "Umar told him to look there first."
+  },
+  {
+   "t": "Be fair",
+   "d": "He did not take sides."
+  },
+  {
+   "t": "Thank Allah even in hard times",
+   "d": "He praised Allah four times."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Who made Shurayh a judge?",
+   "o": [
+    "Umar ibn al-Khattab",
+    "Abu Bakr",
+    "Uthman",
+    "Mu'awiyah"
+   ],
+   "a": 0,
+   "why": "Umar made him judge of Kufa."
+  },
+  {
+   "q": "Where should a judge look first?",
+   "o": [
+    "His own ideas",
+    "The Book of Allah",
+    "Old poems",
+    "What people want"
+   ],
+   "a": 1,
+   "why": "Then the Sunnah."
+  },
+  {
+   "q": "How many times did Shurayh praise Allah for a hardship?",
+   "o": [
+    "Once",
+    "Never",
+    "Four times",
+    "Ten times"
+   ],
+   "a": 2,
+   "why": "For four reasons."
+  }
+ ],
+ "order": [
+  {
+   "t": "Umar's letter",
+   "y": "About 20 AH"
+  },
+  {
+   "t": "Half the people are angry",
+   "y": "As a judge"
+  },
+  {
+   "t": "A long life",
+   "y": "About 78 AH"
+  }
+ ],
+ "orderShow": [
+  1,
+  2,
+  0
+ ],
+ "src": "Hayat al-Tabi'in",
+ "tnote": "Retold in simple words from the book حياة التابعين (Hayat al-Tabi'in), Yasir al-Hamadani's selection from Imam al-Dhahabi's سير أعلام النبلاء (Siyar A'lam al-Nubala). These are reports in the books of history, and the Arabic is as the book gives it. All dates are approximate.",
+ "born": -32,
+ "died": 78,
+ "noAge": true,
+ "rad": "رحمه الله",
+ "name": "Shurayh the Judge",
+ "ar": "شريح بن الحارث القاضي"
+}

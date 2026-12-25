@@ -1,0 +1,175 @@
+{
+ "short": "Ibn Sirin",
+ "cover": {
+  "art": "tb_is",
+  "quotes": [
+   {
+    "ar": "إِنَّ هَذَا العِلْمَ دِينٌ، فَانْظُرُوا عَمَّنْ تَأْخُذُونَ دِينَكُمْ",
+    "en": "This knowledge is religion, so look carefully at who you take your religion from.",
+    "by": "Muhammad ibn Sirin (a report in al-Dhahabi's Siyar A'lam al-Nubala)"
+   }
+  ],
+  "kid": "Meet Muhammad ibn Sirin! His father had been a captive who worked for the Companion Anas ibn Malik, and won his freedom. Muhammad grew up in Basra, met about thirty Companions, and became a great scholar and an honest merchant. He was cheerful and laughed a lot, but when he spoke about hadith he became very serious. He said: {q}",
+  "adult": "Muhammad ibn Sirin was born two years before the end of Uthman's caliphate. His father Sirin was a captive owned by Anas ibn Malik who bought his freedom, and his mother Safiyyah had been freed by Abu Bakr. He met some thirty Companions, and became the scholar, judge of disputes and interpreter of dreams of Basra, famous for his scrupulousness. He said: {q}",
+  "facts": [
+   "Met about thirty Companions",
+   "An honest cloth merchant in Basra",
+   "Famous for his scrupulousness (wara')",
+   "Died 110 AH"
+  ]
+ },
+ "scenes": [
+  {
+   "v": 60,
+   "when": "About 50 AH to 110 AH (the book gives no single date)",
+   "title": "Remembering Allah in the market",
+   "art": "zh_market",
+   "kid": "Ibn Sirin was a merchant who sold cloth in the market. A man said that whenever anyone saw Ibn Sirin in the market, they remembered Allah! He was gentle and kind, and when people said something bad about someone, he would mention the best thing he knew about that person instead.",
+   "adult": "Abu Awanah said: I saw Muhammad ibn Sirin in the market, and no one saw him without remembering Allah. Ibn Awn said that when people spoke ill of a man in his presence, he would mention the best he knew of him. Once he called a man black, then said: inna lillah, I have backbitten him.",
+   "word": [
+    "Ghibah",
+    "Backbiting: saying bad things about someone behind their back."
+   ],
+   "pg": ""
+  },
+  {
+   "v": 80,
+   "when": "About 50 AH to 110 AH (the book gives no single date)",
+   "title": "Forty thousand left behind",
+   "art": "ar_coins",
+   "kid": "Ibn Sirin was very careful in his trading. Once he could have made a huge profit of eighty thousand dirhams, but something about the deal did not feel right in his heart, so he left it, even though it was not actually forbidden. If he was given a fake coin, he would never use it to buy anything. When he died, he still had five hundred fake coins at home!",
+   "adult": "Hisham ibn Hassan said Ibn Sirin was on the point of an eighty-thousand profit in a deal when something troubled his heart, and he left it, though it was not riba; he also left forty thousand in something people today see no harm in. Ibn Awn said that when a counterfeit dirham came to him he would not buy with it, and when he died there were five hundred such coins with him. Sufyan said no one in Kufa or Basra had wara' like his.",
+   "word": [
+    "Wara'",
+    "Staying away even from things that might be wrong."
+   ],
+   "pg": ""
+  },
+  {
+   "v": 90,
+   "when": "About 50 AH to 110 AH (the book gives no single date)",
+   "title": "Speaking softly to his mother",
+   "art": "ah_door",
+   "kid": "Ibn Sirin loved his mother very much. He bought her the softest clothes he could find, and for Eid he dyed clothes in bright colours for her, because she liked them. When he spoke to her, his voice was so soft and low that a stranger might think he was ill!",
+   "adult": "His sister Hafsah said their mother was from the Hijaz and liked dyed clothes; when Muhammad bought her a garment he bought the softest he could find, and for Eid he dyed clothes for her. She never saw him raise his voice to her; when he spoke to her he was like someone listening closely. Ibn Awn said a stranger seeing him with his mother would think he was ill, from how low he spoke.",
+   "word": [
+    "Birr al-walidayn",
+    "Being good to your parents."
+   ],
+   "pg": ""
+  },
+  {
+   "v": 100,
+   "when": "About 50 AH to 110 AH (the book gives no single date)",
+   "title": "The prisoner who would not cheat",
+   "art": "hd_lock",
+   "quotes": [
+    {
+     "ar": "لَا وَاللهِ، لَا أَكُونُ لَكَ عَوْنًا عَلَى خِيَانَةِ السُّلْطَانِ",
+     "en": "No, by Allah, I will not help you to betray the ruler.",
+     "by": "Ibn Sirin, to the prison guard (a report in al-Dhahabi's Siyar A'lam al-Nubala)"
+    }
+   ],
+   "kid": "Ibn Sirin was once put in prison because of a debt. The guard liked him so much that he said: Go home to your family at night, and come back in the morning. But Ibn Sirin said: {q} He would not break the rules, even to make his own life easier.",
+   "adult": "When he was imprisoned over a debt, the jailer said: when night comes, go to your family, and come back in the morning. He said: {q} Later his son Abdullah took on his debts, and paid off thirty thousand dirhams for him.",
+   "word": [
+    "Amanah",
+    "Being trustworthy."
+   ],
+   "pg": ""
+  },
+  {
+   "v": 110,
+   "when": "About 110 AH",
+   "title": "A hundred days after al-Hasan",
+   "art": "ad_dusk",
+   "kid": "Ibn Sirin and al-Hasan al-Basri were the two great scholars of Basra. Al-Hasan cried a lot when he taught, and Ibn Sirin laughed until his eyes watered! When one of al-Hasan's daughters died, he asked Ibn Sirin to lead her funeral prayer. Ibn Sirin passed away in 110 AH, just a hundred days after al-Hasan.",
+   "adult": "Mansur said Ibn Sirin would laugh until his eyes watered, while al-Hasan would weep as he taught. When al-Hasan was in hiding from al-Hajjaj and his daughter died, he sent for Ibn Sirin to pray over her. Ibn Sirin died in 110 AH, a hundred days after al-Hasan, aged around seventy-eight.",
+   "word": [
+    "Ukhuwwah",
+    "Brotherhood between Muslims."
+   ],
+   "pg": ""
+  }
+ ],
+ "lessons": [
+  {
+   "t": "Help people remember Allah",
+   "d": "Seeing him made people remember Allah."
+  },
+  {
+   "t": "Be honest in business",
+   "d": "He left a big profit that did not feel right."
+  },
+  {
+   "t": "Be gentle with your mother",
+   "d": "He spoke to her very softly."
+  },
+  {
+   "t": "Keep your word",
+   "d": "He would not leave prison without permission."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What happened when people saw Ibn Sirin in the market?",
+   "o": [
+    "They laughed",
+    "They remembered Allah",
+    "They ran away",
+    "They bought cloth"
+   ],
+   "a": 1,
+   "why": "He was a man of Allah."
+  },
+  {
+   "q": "How did Ibn Sirin speak to his mother?",
+   "o": [
+    "Very softly",
+    "Loudly",
+    "He did not speak",
+    "Angrily"
+   ],
+   "a": 0,
+   "why": "So softly a stranger thought he was ill."
+  },
+  {
+   "q": "Who died a hundred days before Ibn Sirin?",
+   "o": [
+    "Umar ibn Abd al-Aziz",
+    "Urwah",
+    "al-Hasan al-Basri",
+    "Sa'id ibn Jubayr"
+   ],
+   "a": 2,
+   "why": "They were the two scholars of Basra."
+  }
+ ],
+ "order": [
+  {
+   "t": "Remembering Allah in the market",
+   "y": "In Basra"
+  },
+  {
+   "t": "The prisoner who would not cheat",
+   "y": "Later in life"
+  },
+  {
+   "t": "A hundred days after al-Hasan",
+   "y": "About 110 AH"
+  }
+ ],
+ "orderShow": [
+  1,
+  2,
+  0
+ ],
+ "src": "Hayat al-Tabi'in",
+ "tnote": "Retold in simple words from the book حياة التابعين (Hayat al-Tabi'in), Yasir al-Hamadani's selection from Imam al-Dhahabi's سير أعلام النبلاء (Siyar A'lam al-Nubala). These are reports in the books of history, and the Arabic is as the book gives it. All dates are approximate.",
+ "born": 33,
+ "died": 110,
+ "noAge": true,
+ "rad": "رحمه الله",
+ "name": "Muhammad ibn Sirin",
+ "ar": "محمد بن سيرين"
+}

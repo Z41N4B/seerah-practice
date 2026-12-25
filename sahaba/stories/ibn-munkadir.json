@@ -1,0 +1,133 @@
+{
+ "short": "Ibn al-Munkadir",
+ "cover": {
+  "art": "tb_mn",
+  "quotes": [
+   {
+    "ar": "كَابَدْتُ نَفْسِي أَرْبَعِينَ سَنَةً حَتَّى اسْتَقَامَتْ",
+    "en": "I struggled with myself for forty years until I became upright.",
+    "by": "Muhammad ibn al-Munkadir (a report in al-Dhahabi's Siyar A'lam al-Nubala)"
+   }
+  ],
+  "kid": "Meet Muhammad ibn al-Munkadir of Madinah! He learnt from Aishah, Abu Hurayrah, Ibn Umar and Jabir. He and his brothers were all such good worshippers that people could not tell which was best. Being good was not always easy for him. He said: {q}",
+  "adult": "Muhammad ibn al-Munkadir al-Taymi of Madinah, born in the thirties AH, narrated from Aishah, Abu Hurayrah, Ibn Umar, Jabir, Ibn Abbas and Anas; al-Zuhri, Malik, Ja'far al-Sadiq and the two Sufyans narrated from him. Malik called him the master of the reciters. He said: {q}",
+  "facts": [
+   "Learnt from Aishah and Jabir",
+   "Called the master of the reciters",
+   "Loved giving to his brothers",
+   "Died about 130 AH"
+  ]
+ },
+ "scenes": [
+  {
+   "v": 90,
+   "when": "About 60 AH to 130 AH (the book gives no single date)",
+   "title": "The hidden man in the mosque",
+   "art": "ab_mosque",
+   "kid": "One night, when there had been no rain for a long time, Ibn al-Munkadir was making dua in the Prophet's ﷺ mosque. He heard a man with his face covered asking Allah: O Lord, the drought is so hard on Your servants, please send them rain! Soon a cloud came and it rained. Ibn al-Munkadir followed the man home. He was a poor carpenter who made wooden cups. The man asked him: Please don't tell anyone about me while I am alive. And he kept the secret.",
+   "adult": "He said: one night I was facing this minbar in the depth of the night, making dua, when I heard a man by a pillar, his head covered, say: O Lord, the drought has become severe on Your servants, and I adjure You, O Lord, to give them rain. It was only a short while before a cloud came, and Allah sent it. He followed the man to the house of Anas and found him carving cups. When he offered him support, the man said: no; but do not mention me to anyone, nor this, until I die, and do not come to me, for you will make me known. He kept the secret until the man died. (A report in the books of history.)",
+   "word": [
+    "Khafa'",
+    "Doing good in secret."
+   ],
+   "pg": ""
+  },
+  {
+   "v": 110,
+   "when": "About 60 AH to 130 AH (the book gives no single date)",
+   "title": "Giving to brothers",
+   "art": "ar_purses",
+   "kid": "Someone asked Ibn al-Munkadir: What do you love most in this world? He said: Being generous to my brothers! He once sent forty dinars to his friend Safwan ibn Sulaym, so that Safwan could spend all his time worshipping Allah. He said to his sons: Imagine the reward of someone who helped Safwan worship his Lord!",
+   "adult": "Asked what he loved most of this world, he said: doing good to my brothers. Abu Ma'shar said he was a leader who fed people, and the reciters gathered around him. He sent forty dinars to Safwan ibn Sulaym, then said to his sons: what do you think of one who freed Safwan ibn Sulaym for the worship of his Lord? He said: what a good help riches are for taqwa.",
+   "word": [
+    "Sadaqah",
+    "Charity."
+   ],
+   "pg": ""
+  },
+  {
+   "v": 130,
+   "when": "About 130 AH",
+   "title": "Afraid at the end",
+   "art": "ad_dusk",
+   "kid": "When Ibn al-Munkadir was dying, he was afraid. People asked why. He said he was thinking of a verse in the Qur'an about people finding things from Allah they had not expected. He hoped Allah would be pleased with him. He passed away in Madinah in about 130 AH.",
+   "adult": "At his death he was anxious, and when asked why, he said: I fear a verse of the Book of Allah: And there will appear to them from Allah that which they had not taken into account (al-Zumar 39:47, Sahih International); I fear that something will appear to me from Allah that I did not reckon with. He died in 130 or 131 AH.",
+   "word": [
+    "Khawf",
+    "Fear of Allah that keeps you good."
+   ],
+   "pg": ""
+  }
+ ],
+ "lessons": [
+  {
+   "t": "Keep working on yourself",
+   "d": "It took him forty years."
+  },
+  {
+   "t": "Keep secrets",
+   "d": "He kept the hidden man's secret."
+  },
+  {
+   "t": "Help others worship",
+   "d": "He supported Safwan."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "How long did Ibn al-Munkadir say he struggled with himself?",
+   "o": [
+    "Forty years",
+    "One day",
+    "A month",
+    "He never did"
+   ],
+   "a": 0,
+   "why": "Being good takes effort."
+  },
+  {
+   "q": "What did the hidden man in the mosque ask Allah for?",
+   "o": [
+    "Gold",
+    "Rain for the people",
+    "A house",
+    "Fame"
+   ],
+   "a": 1,
+   "why": "And it rained."
+  },
+  {
+   "q": "What did Ibn al-Munkadir love most in this world?",
+   "o": [
+    "Food",
+    "Sleep",
+    "Being generous to his brothers",
+    "Horses"
+   ],
+   "a": 2,
+   "why": "He loved giving."
+  }
+ ],
+ "order": [
+  {
+   "t": "The hidden man in the mosque",
+   "y": "In Madinah"
+  },
+  {
+   "t": "Afraid at the end",
+   "y": "About 130 AH"
+  }
+ ],
+ "orderShow": [
+  1,
+  0
+ ],
+ "src": "Hayat al-Tabi'in",
+ "tnote": "Retold in simple words from the book حياة التابعين (Hayat al-Tabi'in), Yasir al-Hamadani's selection from Imam al-Dhahabi's سير أعلام النبلاء (Siyar A'lam al-Nubala). These are reports in the books of history, and the Arabic is as the book gives it. All dates are approximate.",
+ "born": 33,
+ "died": 130,
+ "noAge": true,
+ "rad": "رحمه الله",
+ "name": "Muhammad ibn al-Munkadir",
+ "ar": "محمد بن المنكدر"
+}

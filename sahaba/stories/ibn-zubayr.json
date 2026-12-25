@@ -1,0 +1,177 @@
+{
+ "short": "Ibn az-Zubayr",
+ "name": "Abdullah ibn az-Zubayr",
+ "ar": "عبد الله بن الزبير",
+ "born": 1,
+ "died": 73,
+ "noAge": true,
+ "rad": "رضي الله عنهما",
+ "cover": {
+  "art": "iz_cover",
+  "kid": "Meet Abdullah ibn az-Zubayr, the son of Asma bint Abi Bakr and az-Zubayr ibn al-Awwam! He was the very first baby born to the Muslims after they moved to Madinah, and the Prophet ﷺ himself gave him his first taste of food. Asma said: {q} He grew up to be brave, full of worship, and a leader. Come and follow his story, one scene at a time.",
+  "adult": "Abdullah ibn az-Zubayr, son of az-Zubayr ibn al-Awwam and Asma bint Abi Bakr, grandson of Abu Bakr and nephew of Aishah, was the first child born to the Muhajirun after the Hijrah. Known for his courage and long prayers, he later ruled as caliph from Makkah for some nine years. Asma said of his birth: {q}",
+  "facts": [
+   "Son of az-Zubayr and Asma bint Abi Bakr",
+   "Grandson of Abu Bakr",
+   "The first child born to the Muhajirun",
+   "Caliph in Makkah from 64 AH to 73 AH"
+  ],
+  "quotes": [
+   {
+    "ar": "ثُمَّ حَنَّكَهُ بِتَمْرَةٍ ثُمَّ دَعَا لَهُ، وَبَرَّكَ عَلَيْهِ، وَكَانَ أَوَّلَ مَوْلُودٍ وُلِدَ فِي الإِسْلَامِ",
+    "en": "Then he rubbed a chewed date on his gums, made dua for him and blessed him. He was the first child born in Islam (after the Hijrah).",
+    "by": "Asma bint Abi Bakr (Sahih al-Bukhari 3909)"
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "v": 1,
+   "when": "About 1 AH (worked out: just after the Hijrah)",
+   "title": "The first baby in Madinah",
+   "art": "ae_dolls",
+   "quotes": [
+    {
+     "ar": "ثُمَّ حَنَّكَهُ بِتَمْرَةٍ ثُمَّ دَعَا لَهُ، وَبَرَّكَ عَلَيْهِ، وَكَانَ أَوَّلَ مَوْلُودٍ وُلِدَ فِي الإِسْلَامِ",
+     "en": "Then he rubbed a chewed date on his gums, made dua for him and blessed him. He was the first child born in Islam (after the Hijrah).",
+     "by": "Asma bint Abi Bakr (Sahih al-Bukhari 3909)"
+    }
+   ],
+   "kid": "When the Muslims moved to Madinah, some people said the Muslims would never have children there. Then Asma, the daughter of Abu Bakr, had a baby boy at Quba! She brought him to the Prophet ﷺ, who put him on his lap, chewed a date, and gave him a tiny taste. Asma said: {q} The Muslims were so happy! The Prophet ﷺ named him Abdullah.",
+   "adult": "Asma made the hijrah while expecting him, and gave birth at Quba. She said: I brought him to the Prophet ﷺ and put him in his lap; he called for a date, chewed it and put some in his mouth, so that the first thing to enter his stomach was the saliva of the Messenger of Allah ﷺ. {q} The Muslims rejoiced, for it had been said that the Jews had bewitched them so that no child would be born to them.",
+   "word": [
+    "Tahnik",
+    "Rubbing a little chewed date on a newborn baby's gums."
+   ],
+   "pg": ""
+  },
+  {
+   "v": 8,
+   "when": "About 7 AH to 8 AH (worked out: when he was seven or eight)",
+   "title": "A little boy's pledge",
+   "art": "zk_tent",
+   "quotes": [
+    {
+     "ar": "ثُمَّ جَاءَ وَهُوَ ابْنُ سَبْعِ سِنِينَ أَوْ ثَمَانٍ لِيُبَايِعَ رَسُولَ اللَّهِ ﷺ، وَأَمَرَهُ بِذَلِكَ الزُّبَيْرُ، فَتَبَسَّمَ رَسُولُ اللَّهِ ﷺ حِينَ رَآهُ مُقْبِلًا إِلَيْهِ، ثُمَّ بَايَعَهُ",
+     "en": "Then, when he was seven or eight, he came to give his pledge to the Messenger of Allah ﷺ, because az-Zubayr told him to. The Messenger of Allah ﷺ smiled when he saw him coming, and accepted his pledge.",
+     "by": "Asma bint Abi Bakr (Sahih Muslim 2146)"
+    }
+   ],
+   "kid": "When Abdullah was a little boy, his father az-Zubayr told him to go and give his pledge to the Prophet ﷺ, just like the grown-ups did. Asma said: {q} Imagine how happy little Abdullah felt!",
+   "adult": "Asma related: {q}",
+   "word": [
+    "Bay'ah",
+    "A pledge: a promise of loyalty."
+   ],
+   "pg": ""
+  },
+  {
+   "v": 27,
+   "when": "About 27 AH (worked out: the campaign in North Africa, in Uthman's time)",
+   "title": "A brave young man",
+   "art": "sz_yarmuk",
+   "kid": "Abdullah grew up brave and strong. As a young man he went with the Muslim army to North Africa. It is reported that in one battle he saw the enemy king and bravely rode straight through the enemy army towards him, and the Muslims won. He was also famous for his long, still prayers, and once, when a flood filled the area around the Ka'bah, he did his tawaf swimming!",
+   "adult": "He took part in the campaign in Ifriqiyah under Abdullah ibn Sa'd in Uthman's time, where the books of history report that he made for the enemy commander, Gregory, and brought about the victory. Al-Suyuti records that he was called the horseman of the caliphs; that Mujahid said when he stood in prayer he was like a post, from humility; that he would pray by the Ka'bah while catapult stones struck the edge of his garment without turning; and that once, when a flood covered the House, he made his tawaf swimming. He was one of those Uthman chose to copy the Qur'an.",
+   "word": [
+    "Khushu'",
+    "Calm and humble focus in prayer."
+   ],
+   "pg": ""
+  },
+  {
+   "v": 64,
+   "when": "About 64 AH to 73 AH (his caliphate)",
+   "title": "Rebuilding the Ka'bah",
+   "art": "as_kaaba",
+   "quotes": [
+    {
+     "ar": "لَوْلَا حَدَاثَةُ قَوْمِكِ بِالكُفْرِ لَنَقَضْتُ البَيْتَ، ثُمَّ لَبَنَيْتُهُ عَلَى أَسَاسِ إِبْرَاهِيمَ عَلَيْهِ السَّلَامُ",
+     "en": "If your people were not so new to Islam, I would pull down the House and rebuild it on the foundations of Ibrahim, peace be upon him.",
+     "by": "The Prophet ﷺ, to Aishah (Sahih al-Bukhari 1585)"
+    }
+   ],
+   "kid": "Later, many people chose Abdullah as their caliph, and he ruled from Makkah. His aunt Aishah had told him something the Prophet ﷺ had said: {q} When the Ka'bah was damaged, Abdullah rebuilt it on the foundations of Prophet Ibrahim, just as the Prophet ﷺ had wished. After some years, an army sent by his rivals besieged Makkah, and Abdullah was killed bravely in 73 AH. (His mother Asma's story tells how strong she was that day.)",
+   "adult": "After the death of Yazid ibn Mu'awiyah in 64 AH, Abdullah ibn az-Zubayr was given the pledge as caliph across much of the Muslim world, ruling from Makkah. The Ka'bah had been damaged in the fighting, and he rebuilt it on Ibrahim's foundations, following what Aishah had told him the Prophet ﷺ said: {q} In 73 AH al-Hajjaj ibn Yusuf besieged Makkah, and Ibn az-Zubayr was killed fighting. (See Asma bint Abi Bakr's story.)",
+   "word": [
+    "Ka'bah",
+    "The House of Allah in Makkah, built by Ibrahim and Isma'il."
+   ],
+   "pg": ""
+  }
+ ],
+ "lessons": [
+  {
+   "t": "A blessed start",
+   "d": "The Prophet ﷺ made dua for him as a baby."
+  },
+  {
+   "t": "Children can serve Allah",
+   "d": "He gave his pledge as a little boy."
+  },
+  {
+   "t": "Pray with focus",
+   "d": "He was famous for his still prayers."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Who was Ibn az-Zubayr's mother?",
+   "o": [
+    "Aishah",
+    "Asma bint Abi Bakr",
+    "Fatimah",
+    "Hafsah"
+   ],
+   "a": 1,
+   "why": "She was the daughter of Abu Bakr."
+  },
+  {
+   "q": "What was special about his birth?",
+   "o": [
+    "He was the first baby born to the Muslims after the Hijrah",
+    "He was born in Syria",
+    "He was born in a cave",
+    "He was a twin"
+   ],
+   "a": 0,
+   "why": "The Muslims were overjoyed."
+  },
+  {
+   "q": "What did Ibn az-Zubayr rebuild?",
+   "o": [
+    "The mosque of Quba",
+    "A palace",
+    "The Ka'bah, on Ibrahim's foundations",
+    "A wall"
+   ],
+   "a": 2,
+   "why": "As the Prophet ﷺ had wished."
+  }
+ ],
+ "order": [
+  {
+   "t": "The first baby in Madinah",
+   "y": "About 1 AH"
+  },
+  {
+   "t": "A little boy's pledge",
+   "y": "About 8 AH"
+  },
+  {
+   "t": "A brave young man",
+   "y": "About 27 AH"
+  },
+  {
+   "t": "Rebuilding the Ka'bah",
+   "y": "64 AH to 73 AH"
+  }
+ ],
+ "orderShow": [
+  2,
+  0,
+  3,
+  1
+ ],
+ "src": "Tarikh al-Khulafa",
+ "tnote": "Retold in simple words from Jalal al-Din al-Suyuti's book تاريخ الخلفاء (Tarikh al-Khulafa, The History of the Caliphs). The Arabic quotations are checked against the books of hadith; reports from the history books are marked. All dates are approximate."
+}

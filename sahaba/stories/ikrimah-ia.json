@@ -1,0 +1,138 @@
+{
+ "short": "Ikrimah",
+ "cover": {
+  "art": "tb_ik",
+  "quotes": [
+   {
+    "ar": "مَا حَدَّثَكُمْ عَنِّي عِكْرِمَةُ فَصَدِّقُوهُ، فَإِنَّهُ لَمْ يَكْذِبْ عَلَيَّ",
+    "en": "Whatever Ikrimah tells you from me, believe it, for he has never told a lie about me.",
+    "by": "Ibn Abbas, as Abu Umamah ibn Sahl confirmed (a report in al-Dhahabi's Siyar A'lam al-Nubala)"
+   }
+  ],
+  "kid": "Meet Ikrimah! He came from North Africa and became a servant of Ibn Abbas, the great Companion. Ibn Abbas taught him the Qur'an and the Sunnah, and Ikrimah became one of the greatest explainers of the Qur'an. Ibn Abbas said: {q}",
+  "adult": "Ikrimah, the Berber client of Ibn Abbas, narrated from Ibn Abbas, Aishah, Abu Hurayrah, Ibn Umar and others. He said: I sought knowledge for forty years, and I used to give fatwa at the door while Ibn Abbas was inside the house. Sa'id ibn Jubayr, asked whether he knew anyone more learned than himself, said: yes, Ikrimah. Ibn Abbas said: {q} Al-Bukhari and Ahmad relied on his hadith.",
+  "facts": [
+   "Servant and student of Ibn Abbas",
+   "A great explainer of the Qur'an",
+   "Freed for the sake of the knowledge he carried",
+   "Died about 105 AH"
+  ]
+ },
+ "scenes": [
+  {
+   "v": 55,
+   "when": "About 40 AH to 68 AH (worked out: before Ibn Abbas died)",
+   "title": "Teaching his teacher",
+   "art": "ib_books",
+   "kid": "Once Ibn Abbas read a verse of Surat al-A'raf about a town that broke Allah's rules, and he was not sure whether some of the people had been saved. Ikrimah kept explaining it to him until Ibn Abbas understood that they had been saved. Ibn Abbas was so pleased that he gave Ikrimah a fine set of clothes!",
+   "adult": "Ikrimah said Ibn Abbas recited the verse: Why do you advise a people whom Allah is about to destroy or to punish with a severe punishment? (al-A'raf 7:164, Sahih International) and said: I do not know whether those people were saved or destroyed. I kept explaining it to him until he saw that they were saved, and he clothed me in a fine garment.",
+   "word": [
+    "Tafsir",
+    "Explaining the Qur'an."
+   ],
+   "pg": ""
+  },
+  {
+   "v": 69,
+   "when": "About 68 AH (worked out: after Ibn Abbas died)",
+   "title": "Don't sell your father's knowledge!",
+   "art": "ar_coins",
+   "kid": "When Ibn Abbas died, Ikrimah was still not free. Ibn Abbas's son Ali sold him for a lot of money. Ikrimah said to him: How could you sell your father's knowledge for four thousand dinars? Ali was ashamed, took him back, and set him free!",
+   "adult": "Ibn Abbas died while Ikrimah was still unfreed, and his son Ali sold him to Khalid ibn Yazid for four thousand dinars. Ikrimah said to him: it is no good for you; you have sold your father's knowledge for four thousand dinars! So Ali asked to cancel the sale, took him back, and freed him. Tawus once gave Ikrimah camels worth sixty dinars, saying: should I not buy the knowledge of Ibn Abbas for my son for sixty dinars?",
+   "word": [
+    "Itq",
+    "Setting a slave free."
+   ],
+   "pg": ""
+  },
+  {
+   "v": 105,
+   "when": "About 105 AH",
+   "title": "Asking about every place",
+   "art": "ad_dusk",
+   "kid": "Ikrimah knew the stories of the Prophet's ﷺ battles so well that when he talked about them, people felt as if he was looking at them! He travelled to many lands to teach. He passed away in Madinah in about 105 AH.",
+   "adult": "Sufyan said that when Ikrimah spoke of the maghazi, a listener would say he was looking down on them and seeing them. Abu Hatim said: the companions of Ibn Abbas depend on Ikrimah in tafsir; al-Sha'bi said none remained more learned in the Book of Allah. He died in Madinah in about 105 AH.",
+   "word": [
+    "Ilm",
+    "Knowledge."
+   ],
+   "pg": ""
+  }
+ ],
+ "lessons": [
+  {
+   "t": "Anyone can become a scholar",
+   "d": "A servant became a great teacher."
+  },
+  {
+   "t": "Knowledge is precious",
+   "d": "More precious than gold."
+  },
+  {
+   "t": "Be truthful",
+   "d": "Ibn Abbas said he never lied about him."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Who was Ikrimah's teacher?",
+   "o": [
+    "Ibn Abbas",
+    "Abu Bakr",
+    "Umar",
+    "Ali"
+   ],
+   "a": 0,
+   "why": "He served and learnt from Ibn Abbas."
+  },
+  {
+   "q": "What did Ikrimah say to the man who sold him?",
+   "o": [
+    "Thank you",
+    "You sold your father's knowledge!",
+    "Sell me again",
+    "Nothing"
+   ],
+   "a": 1,
+   "why": "So he was freed."
+  },
+  {
+   "q": "What did Ibn Abbas give Ikrimah for explaining a verse?",
+   "o": [
+    "A horse",
+    "A house",
+    "A fine set of clothes",
+    "A sword"
+   ],
+   "a": 2,
+   "why": "He was pleased with him."
+  }
+ ],
+ "order": [
+  {
+   "t": "Teaching his teacher",
+   "y": "Before 68 AH"
+  },
+  {
+   "t": "Don't sell your father's knowledge!",
+   "y": "About 68 AH"
+  },
+  {
+   "t": "Asking about every place",
+   "y": "About 105 AH"
+  }
+ ],
+ "orderShow": [
+  1,
+  2,
+  0
+ ],
+ "src": "Hayat al-Tabi'in",
+ "tnote": "Retold in simple words from the book حياة التابعين (Hayat al-Tabi'in), Yasir al-Hamadani's selection from Imam al-Dhahabi's سير أعلام النبلاء (Siyar A'lam al-Nubala). These are reports in the books of history, and the Arabic is as the book gives it. All dates are approximate.",
+ "born": 25,
+ "died": 105,
+ "noAge": true,
+ "rad": "رحمه الله",
+ "name": "Ikrimah, the student of Ibn Abbas",
+ "ar": "عكرمة مولى ابن عباس"
+}

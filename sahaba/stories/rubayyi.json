@@ -1,0 +1,183 @@
+{
+ "short": "Ar-Rubayyi' bint Mu'awwidh",
+ "name": "Ar-Rubayyi' bint Mu'awwidh",
+ "ar": "الربيع بنت معوذ",
+ "born": -8,
+ "died": 45,
+ "noAge": true,
+ "rad": "رضي الله عنها",
+ "cover": {
+  "art": "rb2_cover",
+  "kid": "Meet ar-Rubayyi', a girl of the Ansar who grew up with the Prophet ﷺ in Madinah! Her father was a hero of Badr. She came to his wedding feast, helped in the battles by giving water and caring for the wounded, and taught people what she learned from him. She said: {q} Come and follow her story, one scene at a time.",
+  "adult": "Ar-Rubayyi' bint Mu'awwidh of Banu an-Najjar was the daughter of one of the young heroes of Badr. She grew up in the Prophet's ﷺ Madinah, went out with him on campaigns to tend the wounded, and lived long enough to become a teacher whom leading scholars of the next generation came to ask about his ﷺ wudu and his Sunnah. She said: {q}",
+  "facts": [
+   "A lady of the Ansar",
+   "Her father was a hero of Badr",
+   "Nursed the wounded on campaigns",
+   "Taught the Sunnah to the next generation"
+  ],
+  "quotes": [
+   {
+    "ar": "كُنَّا مَعَ النَّبِيِّ ﷺ نَسْقِي وَنُدَاوِي الجَرْحَى، وَنَرُدُّ القَتْلَى إِلَى المَدِينَةِ",
+    "en": "We used to be with the Prophet ﷺ, giving water, treating the wounded, and bringing the fallen back to Madinah.",
+    "by": "Ar-Rubayyi' bint Mu'awwidh (Sahih al-Bukhari 2882)"
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "v": 2,
+   "when": "About 2 AH (worked out: the Battle of Badr)",
+   "title": "A hero's daughter",
+   "art": "sd_sword",
+   "kid": "Ar-Rubayyi' was a young girl in Madinah. Her father Mu'awwidh and her uncle Mu'adh were two brave young brothers. At the Battle of Badr, the two of them found Abu Jahl, the worst enemy of the Muslims, and struck him down. But Mu'awwidh was martyred that day. Ar-Rubayyi' grew up without her father, but very proud of him.",
+   "adult": "Ar-Rubayyi' was the daughter of Mu'awwidh ibn al-Harith, of the family known after their mother as the sons of Afra'. At Badr, Mu'awwidh and his brother Mu'adh, two young men of the Ansar, attacked Abu Jahl and struck him down (Sahih al-Bukhari 3141). Mu'awwidh fought on until he was martyred, leaving his young daughter to grow up an orphan.",
+   "word": [
+    "Shahid",
+    "A martyr."
+   ],
+   "think": "Ar-Rubayyi' was proud of her brave father. Who in your family are you proud of, and why?",
+   "pg": ""
+  },
+  {
+   "v": 2,
+   "when": "About 2 AH (worked out: her wedding, soon after Badr)",
+   "title": "A song at the wedding",
+   "art": "ae_dolls",
+   "quotes": [
+    {
+     "ar": "لَا تَقُولِي هَكَذَا، وَقُولِي مَا كُنْتِ تَقُولِينَ",
+     "en": "Do not say that. Say what you were saying before.",
+     "by": "The Prophet ﷺ (Sahih al-Bukhari 4001)"
+    }
+   ],
+   "kid": "On the morning after the wedding of ar-Rubayyi', the Prophet ﷺ came to visit her and sat down. Some little girls were playing the daff, a small drum, and singing songs about their fathers who were martyred at Badr. Then one girl sang: Among us is a Prophet who knows what will happen tomorrow. The Prophet ﷺ said: {q} Only Allah knows what will happen tomorrow!",
+   "adult": "Ar-Rubayyi' related that the Prophet ﷺ came to her on the morning after her marriage and sat on her bed as you are sitting from me, while some girls beat the daff and lamented their fathers killed at Badr, until one girl sang: and among us is a Prophet who knows what will be tomorrow. He said: {q} Knowledge of the unseen belongs to Allah alone.",
+   "word": [
+    "Ghayb",
+    "The unseen: things only Allah knows, like the future."
+   ],
+   "think": "The Prophet ﷺ let the girls sing, but corrected what was untrue. Why is it important that our songs say only what is true?",
+   "pg": ""
+  },
+  {
+   "v": 3,
+   "when": "About 3 AH to 10 AH (worked out: the campaigns; the book gives no year)",
+   "title": "Water and care for the wounded",
+   "art": "ar_uhud",
+   "quotes": [
+    {
+     "ar": "كُنَّا مَعَ النَّبِيِّ ﷺ نَسْقِي وَنُدَاوِي الجَرْحَى، وَنَرُدُّ القَتْلَى إِلَى المَدِينَةِ",
+     "en": "We used to be with the Prophet ﷺ, giving water, treating the wounded, and bringing the fallen back to Madinah.",
+     "by": "Ar-Rubayyi' bint Mu'awwidh (Sahih al-Bukhari 2882)"
+    },
+    {
+     "ar": "فَكُنَّا نَصُومُهُ بَعْدُ، وَنُصَوِّمُ صِبْيَانَنَا، وَنَجْعَلُ لَهُمُ اللُّعْبَةَ مِنَ العِهْنِ، فَإِذَا بَكَى أَحَدُهُمْ عَلَى الطَّعَامِ أَعْطَيْنَاهُ ذَاكَ حَتَّى يَكُونَ عِنْدَ الإِفْطَارِ",
+     "en": "After that we used to fast it, and have our little children fast. We made them toys out of wool, and if one of them cried for food, we gave him the toy until it was time to break the fast.",
+     "by": "Ar-Rubayyi' (Sahih al-Bukhari 1960)"
+    }
+   ],
+   "kid": "When the Muslims went out to defend Madinah, ar-Rubayyi' and other women went with them to help. She said: {q} She also told how the Muslims fasted on the day of Ashura, and even taught their little children to fast: {q}",
+   "adult": "With other women of the Ansar, ar-Rubayyi' went out with the Prophet ﷺ on his campaigns. She said: {q} She also described how, after the Prophet ﷺ sent word on the morning of Ashura that whoever was fasting should complete it, the Ansar fasted that day: {q}",
+   "word": [
+    "Ashura",
+    "The tenth day of Muharram, a day of fasting."
+   ],
+   "think": "The mothers gave their children toys to help them fast. What helps you when you fast?",
+   "pg": ""
+  },
+  {
+   "v": 40,
+   "when": "About 11 AH to 45 AH (worked out: after the Prophet ﷺ; the book gives no year)",
+   "title": "A teacher of the Sunnah",
+   "art": "ib_school",
+   "kid": "Ar-Rubayyi' lived for many years after the Prophet ﷺ. Because she had watched him closely, great scholars came to ask her questions, like how the Prophet ﷺ made wudu. Even the Prophet's ﷺ cousin Abdullah ibn Abbas came to learn from her. She passed away in about 45 AH.",
+   "adult": "Ar-Rubayyi' lived long after the Prophet ﷺ and narrated a number of hadith from him. Among those who came to her to learn were Abdullah ibn Abbas and others of the next generation; her description of how the Prophet ﷺ made wudu is recorded in the books of hadith. She died in the time of Mu'awiyah, in about 45 AH (the year is not certain).",
+   "word": [
+    "Sunnah",
+    "The way of the Prophet ﷺ: what he said and did."
+   ],
+   "think": "Ar-Rubayyi' taught what she had seen. What have you learned that you could teach someone else?",
+   "pg": ""
+  }
+ ],
+ "lessons": [
+  {
+   "t": "Be proud of the brave",
+   "d": "Her father was a hero of Badr."
+  },
+  {
+   "t": "Say only what is true",
+   "d": "Only Allah knows tomorrow."
+  },
+  {
+   "t": "Help where you can",
+   "d": "She cared for the wounded."
+  },
+  {
+   "t": "Pass on knowledge",
+   "d": "Scholars learned from her."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Who was the father of ar-Rubayyi'?",
+   "o": [
+    "Abu Bakr",
+    "Mu'awwidh, a hero of Badr",
+    "Umar",
+    "Uthman"
+   ],
+   "a": 1,
+   "why": "He and his brother struck down Abu Jahl."
+  },
+  {
+   "q": "What did the Prophet ﷺ correct in the song?",
+   "o": [
+    "That anyone but Allah knows tomorrow",
+    "The tune",
+    "The drum",
+    "The words about Badr"
+   ],
+   "a": 0,
+   "why": "Only Allah knows the unseen."
+  },
+  {
+   "q": "What did the mothers give hungry children on Ashura?",
+   "o": [
+    "Sweets",
+    "Milk",
+    "Toys made of wool",
+    "Money"
+   ],
+   "a": 2,
+   "why": "It helped them wait until it was time to eat."
+  }
+ ],
+ "order": [
+  {
+   "t": "A hero's daughter",
+   "y": "About 2 AH"
+  },
+  {
+   "t": "A song at the wedding",
+   "y": "Soon after"
+  },
+  {
+   "t": "Water and care for the wounded",
+   "y": "The campaigns"
+  },
+  {
+   "t": "A teacher of the Sunnah",
+   "y": "Later years"
+  }
+ ],
+ "orderShow": [
+  2,
+  0,
+  3,
+  1
+ ],
+ "src": "Great Women of Islam",
+ "tnote": "Retold in simple words from Mahmood Ahmad Ghadanfar's English book Great Women of Islam. Where the Arabic words were found in the books of hadith and seerah, they are shown too."
+}

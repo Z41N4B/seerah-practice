@@ -1,0 +1,265 @@
+{
+ "short": "Fatimah",
+ "name": "Fatimah bint Muhammad ﷺ",
+ "ar": "فاطمة بنت محمد ﷺ",
+ "born": -18,
+ "died": 11,
+ "noAge": true,
+ "rad": "رضي الله عنها",
+ "cover": {
+  "art": "fa_cover",
+  "kid": "Meet Fatimah, the youngest daughter of the Prophet ﷺ and Khadijah! She was called az-Zahra, the shining one. She stood up for her father when people hurt him, looked after him so lovingly that she was called the mother of her father, and walked and spoke so much like him that people were reminded of him. She married Ali, and she was the mother of al-Hasan and al-Husayn. The Prophet ﷺ said: {q} Come and follow her story, one scene at a time.",
+  "adult": "Fatimah was the youngest daughter of Muhammad ﷺ and Khadijah, born a few years before the revelation. She shared her father's hardships in Makkah, cared for him after her mother's death, and in Madinah lived a life of poverty and patience with Ali. Through her alone the Prophet's ﷺ family line continued. She was called az-Zahra, the resplendent, and al-Batul, for her devotion. The Prophet ﷺ said: {q} The book's ages for her are uncertain, so this story does not show her age.",
+  "facts": [
+   "Daughter of the Prophet ﷺ and Khadijah",
+   "Wife of Ali ibn Abi Talib",
+   "Mother of al-Hasan and al-Husayn",
+   "Leader of the women of Paradise"
+  ],
+  "quotes": [
+   {
+    "ar": "فَاطِمَةُ بَضْعَةٌ مِنِّي، فَمَنْ أَغْضَبَهَا أَغْضَبَنِي",
+    "en": "Fatimah is a part of me, so whoever angers her angers me.",
+    "by": "The Prophet ﷺ (Sahih al-Bukhari 3714, Sahih Muslim 2449)"
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "v": -15,
+   "when": "About 18 BH to 13 BH (worked out: before the revelation)",
+   "title": "The youngest daughter",
+   "art": "ad_house",
+   "kid": "Fatimah was the youngest child of Muhammad ﷺ and Khadijah. Her older sisters were Zaynab, Ruqayyah and Umm Kulthum, and her baby brothers had died when they were very young. One by one, her sisters got married and left home, and little Fatimah missed them. But she was not alone: in the house were her loving mother Khadijah, Barakah (Umm Ayman), Zayd ibn Harithah, and her young cousin Ali, who was a little older than her and like a brother to her.",
+   "adult": "Fatimah was the youngest daughter of Muhammad ﷺ and Khadijah, born when her father had begun to spend long periods alone in the mountains around Makkah, reflecting. Her eldest sister Zaynab married her cousin Abu al-As ibn al-Rabi', and Ruqayyah and Umm Kulthum married sons of Abu Lahab. Little Fatimah saw her sisters leave home one by one and missed them. Still, the house was full: her mother Khadijah, Barakah, Zayd ibn Harithah and Ali, the young son of Abu Talib, a little older than her, who became like a brother and friend to her. Her brothers al-Qasim and Abdullah had died in infancy. (Sources differ about her age at different times in her life.)",
+   "word": [
+    "Ahl al-Bayt",
+    "The family of the Prophet ﷺ."
+   ],
+   "think": "Fatimah missed her sisters when they married. How can we show love to our brothers and sisters while we live together?",
+   "pg": ""
+  },
+  {
+   "v": -8,
+   "when": "About 13 BH to 3 BH (worked out: the Makkah years of Islam; the book gives no year)",
+   "title": "Standing up for her father",
+   "art": "um_kaaba",
+   "quotes": [
+    {
+     "ar": "اللَّهُمَّ عَلَيْكَ بِقُرَيْشٍ",
+     "en": "O Allah, deal with Quraysh!",
+     "by": "The Prophet ﷺ, three times (Sahih al-Bukhari 240, Sahih Muslim 1794)"
+    }
+   ],
+   "kid": "When her father became the Messenger of Allah ﷺ, Fatimah loved him even more, and often walked beside him through Makkah. One day the Prophet ﷺ was praying at the Ka'bah. Some of the leaders of Quraysh, led by Abu Jahl, wanted to humiliate him. While he was in sujud, one of them threw something dirty from a slaughtered camel onto his back. Abdullah ibn Mas'ud saw, but he could do nothing. Then young Fatimah came running, took it off her father's back, and stood up to those men. When the Prophet ﷺ finished his prayer, he said: {q}",
+   "adult": "When she learned her father had become the Messenger of Allah ﷺ, she grew still closer to him, often walking at his side through the streets of Makkah. One day he was praying at the Ka'bah while a group of Quraysh, among them Abu Jahl, Uqbah ibn Abi Mu'ayt, Umayyah ibn Khalaf and Utbah and Shaybah, the sons of Rabi'ah, gathered nearby. Abu Jahl asked which of them would bring the afterbirth of a slaughtered camel and put it on Muhammad. Uqbah went and fetched it, and put it on the Prophet's ﷺ back while he was in sujud. Abdullah ibn Mas'ud, who was there, was powerless to do anything. Then Fatimah came, removed it from his back, and stood up to them angrily. When the Prophet ﷺ finished his prayer he said: {q} and named the leaders among them, who were later killed at Badr (Sahih al-Bukhari 240).",
+   "word": [
+    "Shaja'ah",
+    "Courage: being brave even when you are afraid."
+   ],
+   "think": "Young Fatimah was brave enough to help her father in front of powerful men. How can we stand up for what is right?",
+   "pg": ""
+  },
+  {
+   "v": -3,
+   "when": "About 7 BH to 3 BH (worked out: the boycott and the Year of Sadness)",
+   "title": "The mother of her father",
+   "art": "ae_lamp",
+   "quotes": [
+    {
+     "ar": "لا تبكي يا بنية، فإن الله مانع أباك",
+     "en": "Do not cry, my little daughter, for Allah will protect your father.",
+     "by": "The Prophet ﷺ (a report in Sirat Ibn Hisham, from Ibn Ishaq, which says it was one of his daughters)"
+    }
+   ],
+   "kid": "Then Quraysh made the Prophet's ﷺ family live in a narrow valley for three years, with very little food. Fatimah was one of the youngest there, and she was hungry and suffered with everyone else. Soon after the boycott ended, her mother Khadijah passed away. Fatimah cried and cried. Then she decided to take extra care of her father. She looked after him so tenderly that she was called Umm Abiha, the mother of her father. Once, someone threw dust on the Prophet's ﷺ head, and when he came home, Fatimah wept as she wiped it away. He said to her: {q}",
+   "adult": "In about the seventh year of the mission, the Prophet ﷺ and his clan were forced into a small valley outside Makkah, with limited food, and Fatimah, among the youngest, shared months of hardship; the boycott lasted three years. Soon after it ended, Khadijah died, and later Abu Talib, in what was called the Year of Sadness. Fatimah was grief-stricken; but she realised she now had a greater responsibility, and devoted herself so tenderly to her father that she came to be called Umm Abiha, the mother of her father. Once an insolent man threw dust on his head, and when he came home Fatimah wept as she wiped it away. He said: {q}",
+   "word": [
+    "Birr",
+    "Kindness and goodness, especially to parents."
+   ],
+   "think": "Fatimah looked after her father so well that she was called his mother. How can you look after your parents?",
+   "pg": ""
+  },
+  {
+   "v": 2,
+   "when": "About 1 AH to 2 AH (worked out: after the Hijrah)",
+   "title": "Marriage to Ali",
+   "art": "sl_cloak",
+   "kid": "Fatimah moved to Madinah a few weeks after her father, with Zayd ibn Harithah, her sister Umm Kulthum and others. In about the second year after the Hijrah, Ali ibn Abi Talib came to ask the Prophet ﷺ if he could marry her. He felt so shy that he could not say a word! The Prophet ﷺ asked: Perhaps you have come to ask to marry Fatimah? Ali said yes, and the Prophet ﷺ agreed. Ali had very little, so the Prophet ﷺ told him to give his armour as her mahr. Their home was very simple, with a few things like a mat, a cushion filled with palm fibre, a water-skin and a hand mill for grinding grain.",
+   "adult": "Fatimah migrated to Madinah a few weeks after the Prophet ﷺ, with Zayd ibn Harithah, who was sent to bring the rest of the family: Fatimah, Umm Kulthum, Sawdah, Barakah and Usamah, with Abdullah ibn Abi Bakr bringing his family. In about the second year after the Hijrah, Ali went to the Prophet ﷺ to ask for her hand, but in his presence became tongue-tied, until the Prophet ﷺ asked whether he had come to propose to Fatimah. The Prophet ﷺ agreed, and asked Ali what he could give as mahr; Ali said he had nothing, and the Prophet ﷺ reminded him of his armour (Sunan Abi Dawud 2125). Their household goods were very simple: a bed or mat, a leather cushion filled with palm fibre, a water-skin and a quern for grinding grain.",
+   "word": [
+    "Mahr",
+    "The gift a husband gives his bride when they marry."
+   ],
+   "think": "Fatimah and Ali began their married life with very little. Why do you think their home was still full of blessing?",
+   "pg": ""
+  },
+  {
+   "v": 3,
+   "when": "About 2 AH to 8 AH (worked out: their early years in Madinah)",
+   "title": "Better than a servant",
+   "art": "fa_mill",
+   "quotes": [
+    {
+     "ar": "أَلاَ أُعَلِّمُكُمَا خَيْرًا مِمَّا سَأَلْتُمَانِي... فَهُوَ خَيْرٌ لَكُمَا مِنْ خَادِمٍ",
+     "en": "Shall I not teach you something better than what you asked me for? When you go to bed, say Allahu akbar thirty-four times, subhanAllah thirty-three times and alhamdulillah thirty-three times. That is better for you than a servant.",
+     "by": "The Prophet ﷺ, to Fatimah and Ali (Sahih al-Bukhari 3705, Sahih Muslim 2727)"
+    }
+   ],
+   "kid": "Life was hard for Fatimah and Ali. Ali carried water, and Fatimah ground grain with a heavy stone hand mill until her hands hurt. When they heard the Prophet ﷺ had some servants, Fatimah went to ask for one, but she was too shy to ask. Later, the Prophet ﷺ came to their house at night, after they had gone to bed. He sat down between them and said: {q} Ali said later that he never stopped saying these words.",
+   "adult": "Life with Ali was simple and hard. Ali drew and carried water and Fatimah ground grain until her hands were sore. Hearing that the Prophet ﷺ had received some captives, Fatimah went to ask him for a servant, but did not find him, or in another report could not bring herself to ask. The Prophet ﷺ came to them at night when they had gone to bed, sat between them, and said: {q} Ali used to say in later years that he never once stopped saying them. (Hamid's book adds that the Prophet ﷺ gave the servants to the poor people of the Suffah; that part comes from a narration outside the two Sahihs.)",
+   "word": [
+    "Dhikr",
+    "Remembering Allah, like saying subhanAllah, alhamdulillah and Allahu akbar."
+   ],
+   "think": "The Prophet ﷺ gave his daughter dhikr instead of a servant. Why might remembering Allah give us strength for hard work?",
+   "pg": ""
+  },
+  {
+   "v": 3,
+   "when": "About 3 AH (worked out: the Battle of Uhud)",
+   "title": "Caring for her father at Uhud",
+   "art": "ar_uhud",
+   "kid": "After the Battle of Uhud, the Prophet ﷺ was wounded. Fatimah washed the blood from his face, while Ali poured water. When the bleeding would not stop, she burned a piece of mat and pressed its ash on the wound, and the bleeding stopped. Fatimah also had children: al-Hasan and al-Husayn, and daughters called Zaynab and Umm Kulthum. The Prophet ﷺ loved his grandchildren dearly, and they would climb on his back when he was in sujud.",
+   "adult": "As soon as the Battle of Uhud was over, Fatimah went to the battlefield with other women. When the Prophet ﷺ was wounded, she washed the blood from his face while Ali poured water from his shield; when the bleeding did not stop, she burned a piece of a mat and put its ash on the wound, and it stopped (Sahih al-Bukhari 2911). Her sons al-Hasan and al-Husayn were born in about 3 and 4 AH, and later her daughters Zaynab and Umm Kulthum. The Prophet ﷺ was exceedingly fond of his grandsons, who would climb onto his back when he prostrated. It was only through Fatimah that the Prophet's ﷺ descendants continued.",
+   "word": [
+    "Rahmah",
+    "Mercy and tender care."
+   ],
+   "think": "Fatimah cared for her wounded father with her own hands. How can we help when someone in our family is hurt or ill?",
+   "pg": ""
+  },
+  {
+   "v": 11,
+   "when": "About 11 AH (worked out: the Prophet's ﷺ last illness)",
+   "title": "Tears, then a smile",
+   "art": "fa_cover",
+   "quotes": [
+    {
+     "ar": "أَمَا تَرْضَيْنَ أَنْ تَكُونِي سَيِّدَةَ نِسَاءِ أَهْلِ الْجَنَّةِ، أَوْ نِسَاءِ الْمُؤْمِنِينَ",
+     "en": "Are you not pleased to be the leader of the women of Paradise, or of the believing women?",
+     "by": "The Prophet ﷺ, to Fatimah (Sahih al-Bukhari 3624, Sahih Muslim 2450)"
+    }
+   ],
+   "kid": "In his last illness, the Prophet ﷺ called Fatimah. Her walk was just like his. He welcomed her and sat her beside him, and whispered something to her, and she cried. Then he whispered again, and she smiled. Aishah asked her what he had said, but Fatimah kept it secret. After he passed away, Fatimah told: He told me he would soon meet his Lord, so I cried. Then he told me I would be the first of his family to join him, and he said: {q} So I smiled. About six months later, Fatimah passed away, the first of his family to follow him.",
+   "adult": "Aishah said: Fatimah came walking, and her walk was just like the walk of the Prophet ﷺ. He welcomed her, sat her at his side, and told her something secretly, and she wept; then he told her something else, and she laughed. After he died, Fatimah told: the first time, he told me that Jibril used to review the Qur'an with him once a year, and this year had reviewed it twice, and that he did not think it was for anything but that his time had come; so I wept. Then he told me that I would be the first of his family to follow him, and said: {q} so I laughed (Sahih al-Bukhari 3623–3624). She was grief-stricken after his death, and died about six months after him (as in Sahih al-Bukhari; the English book says five).",
+   "word": [
+    "Jannah",
+    "Paradise."
+   ],
+   "think": "Fatimah was sad, then happy, because she would soon be with her father again. How does believing in Paradise help us when we lose someone we love?",
+   "pg": ""
+  }
+ ],
+ "lessons": [
+  {
+   "t": "Be brave for the truth",
+   "d": "Fatimah stood up for her father in front of Quraysh."
+  },
+  {
+   "t": "Care for your parents",
+   "d": "She was called the mother of her father."
+  },
+  {
+   "t": "Live simply",
+   "d": "Her home with Ali was very plain, but blessed."
+  },
+  {
+   "t": "Remember Allah",
+   "d": "The Prophet ﷺ taught her dhikr instead of a servant."
+  },
+  {
+   "t": "Hope for Paradise",
+   "d": "She smiled because she would join her father soon."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Who was Fatimah's mother?",
+   "o": [
+    "Aishah",
+    "Khadijah",
+    "Sawdah",
+    "Umm Ayman"
+   ],
+   "a": 1,
+   "why": "She was the youngest daughter of the Prophet ﷺ and Khadijah."
+  },
+  {
+   "q": "What was Fatimah called because she looked after her father so well?",
+   "o": [
+    "The leader",
+    "The teacher",
+    "The mother of her father",
+    "The guardian"
+   ],
+   "a": 2,
+   "why": "Umm Abiha means the mother of her father."
+  },
+  {
+   "q": "What did the Prophet ﷺ teach Fatimah and Ali instead of giving them a servant?",
+   "o": [
+    "Dhikr before sleeping",
+    "A new way to grind grain",
+    "A dua for rain",
+    "How to sew"
+   ],
+   "a": 0,
+   "why": "He said it was better for them than a servant."
+  },
+  {
+   "q": "Who were Fatimah's sons?",
+   "o": [
+    "Zayd and Usamah",
+    "Abdullah and al-Qasim",
+    "Ja'far and Aqil",
+    "Al-Hasan and al-Husayn"
+   ],
+   "a": 3,
+   "why": "They would climb on the Prophet's ﷺ back in sujud."
+  },
+  {
+   "q": "Why did Fatimah smile in the Prophet's ﷺ last illness?",
+   "o": [
+    "She would be the first of his family to join him",
+    "He was better",
+    "It was Eid",
+    "She had a gift"
+   ],
+   "a": 0,
+   "why": "He also told her she would be a leader of the women of Paradise."
+  }
+ ],
+ "order": [
+  {
+   "t": "The youngest daughter",
+   "y": "Before the revelation"
+  },
+  {
+   "t": "Standing up for her father",
+   "y": "In Makkah"
+  },
+  {
+   "t": "Marriage to Ali",
+   "y": "About 2 AH"
+  },
+  {
+   "t": "Caring for her father at Uhud",
+   "y": "3 AH"
+  },
+  {
+   "t": "Tears, then a smile",
+   "y": "11 AH"
+  }
+ ],
+ "orderShow": [
+  3,
+  0,
+  4,
+  2,
+  1
+ ],
+ "src": "Hamid's book",
+ "tnote": "Retold in simple words from Abdul Wahid Hamid's English book Companions of the Prophet. Where the Arabic words were found in the books of hadith and seerah, they are shown too."
+}

@@ -1,0 +1,163 @@
+{
+ "short": "Khalid",
+ "name": "Khalid ibn al-Walid",
+ "ar": "خالد بن الوليد",
+ "born": -30,
+ "died": 21,
+ "noAge": true,
+ "rad": "رضي الله عنه",
+ "cover": {
+  "art": "sd_sword",
+  "kid": "Meet Khalid ibn al-Walid, one of the greatest army leaders in history! At first he fought against the Muslims, but then he became Muslim, and the Prophet ﷺ called him: {q} Come and follow his story, one scene at a time.",
+  "adult": "Khalid ibn al-Walid of Banu Makhzum led the Quraysh cavalry at Uhud, then accepted Islam before the opening of Makkah. From Mu'tah onward he commanded Muslim armies with unmatched skill, in the wars after the Prophet ﷺ and in Iraq and Syria. The Prophet ﷺ said of him at Mu'tah: {q}",
+  "facts": [
+   "A leader of Quraysh's horsemen at Uhud",
+   "Became Muslim in 8 AH",
+   "Called the Sword of Allah",
+   "Never lost a battle, the books say"
+  ],
+  "quotes": [
+   {
+    "ar": "حَتَّى أَخَذَ الرَّايَةَ سَيْفٌ مِنْ سُيُوفِ اللَّهِ، حَتَّى فَتَحَ اللَّهُ عَلَيْهِمْ",
+    "en": "Until the banner was taken by one of the swords of Allah, and Allah gave them victory.",
+    "by": "The Prophet ﷺ, on the day of Mu'tah (Sahih al-Bukhari 4262)"
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "v": 3,
+   "when": "About 3 AH (worked out: Uhud)",
+   "title": "On the other side",
+   "art": "ar_uhud",
+   "kid": "Khalid was a brilliant horseman from a rich family of Makkah. At the Battle of Uhud, he was fighting against the Muslims. When the archers left their hill, Khalid saw the gap and led his horsemen round behind the Muslims. It was a hard day for the Muslims. Nobody knew then that Khalid would one day become one of Islam's greatest heroes.",
+   "adult": "At Uhud, Khalid commanded the right wing of the Quraysh cavalry. When the archers left their post on the hill, he seized the moment and charged the Muslims from the rear, turning the course of the battle. (Reports in the books of seerah.)",
+   "word": [
+    "Hidayah",
+    "Guidance: Allah can guide anyone."
+   ],
+   "pg": ""
+  },
+  {
+   "v": 8,
+   "when": "About 8 AH (worked out: before the opening of Makkah)",
+   "title": "Becoming Muslim",
+   "art": "ad_road",
+   "kid": "Khalid began to think hard about Islam. He saw that the Prophet ﷺ was always helped by Allah. So, before Makkah was opened, he travelled to Madinah with Amr ibn al-As and became Muslim. The Prophet ﷺ was very happy, and said he had always hoped Khalid's good sense would lead him to Islam.",
+   "adult": "In the year before the opening of Makkah, Khalid set out for Madinah and on the way met Amr ibn al-As and Uthman ibn Talhah, all three going to accept Islam. The Prophet ﷺ welcomed him, saying he had seen in him a good mind that he hoped would lead him to good. (Reports in the books of seerah.)",
+   "word": [
+    "Tawbah",
+    "Turning back to Allah."
+   ],
+   "pg": ""
+  },
+  {
+   "v": 8,
+   "when": "About 8 AH (worked out: Mu'tah)",
+   "title": "The Sword of Allah",
+   "art": "ms2_banner",
+   "kid": "Soon after, the Muslims fought a huge Roman army at Mu'tah. Their three leaders, Zayd, Ja'far and Abdullah ibn Rawahah, were all martyred, one after another. Then Khalid took the banner and led the Muslims safely through. In Madinah, the Prophet ﷺ told the people what had happened, with tears in his eyes: {q} The Prophet ﷺ also defended Khalid once, saying he had given his armour and weapons for the sake of Allah.",
+   "adult": "At Mu'tah, when Zayd, Ja'far and Ibn Rawahah had fallen in turn, the Muslims chose Khalid, who regrouped the army and brought it back. The Prophet ﷺ announced their deaths in Madinah before the news arrived, his eyes streaming: {q} Once, when it was said that Khalid had withheld zakah, he said: you wrong Khalid; he has dedicated his armour and equipment in the way of Allah (Sahih Muslim 983).",
+   "word": [
+    "Sayf",
+    "A sword."
+   ],
+   "quotes": [
+    {
+     "ar": "حَتَّى أَخَذَ الرَّايَةَ سَيْفٌ مِنْ سُيُوفِ اللَّهِ، حَتَّى فَتَحَ اللَّهُ عَلَيْهِمْ",
+     "en": "Until the banner was taken by one of the swords of Allah, and Allah gave them victory.",
+     "by": "The Prophet ﷺ, on the day of Mu'tah (Sahih al-Bukhari 4262)"
+    }
+   ],
+   "pg": ""
+  },
+  {
+   "v": 21,
+   "when": "About 11 AH to 21 AH",
+   "title": "A soldier until the end",
+   "art": "sz_yarmuk",
+   "kid": "After the Prophet ﷺ, Khalid led Muslim armies in Iraq and Syria, and at the great Battle of Yarmuk. Later, the caliph Umar gave the command to Abu Ubaydah, and Khalid served humbly under him, saying he fought for Allah, not for Umar. Khalid passed away in his bed in Homs, in Syria, in about 21 AH.",
+   "adult": "Under Abu Bakr, Khalid fought in the wars of the apostasy and then led armies into Iraq and Syria, playing a great part at Yarmuk. Umar later removed him from overall command in favour of Abu Ubaydah, and he served on without complaint. He died in Homs in about 21 AH, reportedly lamenting that, after so many battles, he was dying in his bed. (Reports in the books of history.)",
+   "word": [
+    "Ikhlas",
+    "Doing things only for Allah."
+   ],
+   "pg": ""
+  }
+ ],
+ "lessons": [
+  {
+   "t": "Allah can guide anyone",
+   "d": "Khalid went from enemy to hero."
+  },
+  {
+   "t": "Use your gifts for Allah",
+   "d": "He used his skill in Allah's way."
+  },
+  {
+   "t": "Be humble",
+   "d": "He served under Abu Ubaydah without complaint."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Which side was Khalid on at Uhud?",
+   "o": [
+    "The Muslims'",
+    "Quraysh's",
+    "Neither",
+    "He was not born"
+   ],
+   "a": 1,
+   "why": "He became Muslim later."
+  },
+  {
+   "q": "What did the Prophet ﷺ call Khalid?",
+   "o": [
+    "One of the swords of Allah",
+    "The poet",
+    "The trader",
+    "The lion"
+   ],
+   "a": 0,
+   "why": "After Mu'tah."
+  },
+  {
+   "q": "Where did Khalid pass away?",
+   "o": [
+    "On the battlefield",
+    "In Makkah",
+    "In his bed in Homs",
+    "In Egypt"
+   ],
+   "a": 2,
+   "why": "In about 21 AH."
+  }
+ ],
+ "order": [
+  {
+   "t": "On the other side",
+   "y": "About 3 AH"
+  },
+  {
+   "t": "Becoming Muslim",
+   "y": "About 8 AH"
+  },
+  {
+   "t": "The Sword of Allah",
+   "y": "About 8 AH"
+  },
+  {
+   "t": "A soldier until the end",
+   "y": "About 11 AH to 21 AH"
+  }
+ ],
+ "orderShow": [
+  3,
+  2,
+  1,
+  0
+ ],
+ "src": "Fada'il al-Sahabah",
+ "tnote": "Retold in simple words from Imam Ahmad ibn Hanbal's book فضائل الصحابة (Fada'il al-Sahabah, The Virtues of the Companions). The quotations used are ones that are also in Sahih al-Bukhari, Sahih Muslim or Musnad Ahmad; reports from the history books are marked. All dates are approximate."
+}

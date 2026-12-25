@@ -1,0 +1,140 @@
+{
+ "short": "Ayyub",
+ "cover": {
+  "art": "tb_ay",
+  "quotes": [
+   {
+    "ar": "أَيُّوبُ سَيِّدُ شَبَابِ أَهْلِ البَصْرَةِ",
+    "en": "Ayyub is the master of the young people of Basra.",
+    "by": "al-Hasan al-Basri (a report in al-Dhahabi's Siyar A'lam al-Nubala)"
+   }
+  ],
+  "kid": "Meet Ayyub! He was a young man in Basra who learnt from al-Hasan al-Basri and Ibn Sirin. He was always smiling at people, and he loved the Prophet ﷺ so much. His teacher al-Hasan said: {q}",
+  "adult": "Ayyub al-Sakhtiyani of Basra learnt from Abu Uthman al-Nahdi, Sa'id ibn Jubayr, Abu al-Aliyah, Mujahid, al-Hasan and Ibn Sirin; al-Zuhri, Malik, Shu'bah and the two Sufyans narrated from him. Malik said: I have narrated to you from no one but that Ayyub is more reliable than him. Al-Hasan said: {q}",
+  "facts": [
+   "Student of al-Hasan and Ibn Sirin",
+   "Always smiling at people",
+   "Hid his night prayers",
+   "Died about 131 AH"
+  ]
+ },
+ "scenes": [
+  {
+   "v": 100,
+   "when": "About 90 AH to 131 AH (the book gives no single date)",
+   "title": "Crying for the hadith",
+   "art": "ab_mosque",
+   "kid": "Imam Malik said that when they visited Ayyub and mentioned a hadith of the Prophet ﷺ, Ayyub would cry so much that they felt sorry for him. He loved the Prophet ﷺ deeply.",
+   "adult": "Malik said: we used to visit Ayyub, and when we mentioned to him a hadith of the Messenger of Allah ﷺ he would weep until we pitied him. Hammad ibn Zayd said he was the best of those he sat with and the strictest in following the Sunnah.",
+   "word": [
+    "Mahabbah",
+    "Love."
+   ],
+   "pg": ""
+  },
+  {
+   "v": 110,
+   "when": "About 90 AH to 131 AH (the book gives no single date)",
+   "title": "The secret night prayer",
+   "art": "ah_night",
+   "kid": "Ayyub prayed all night, but he kept it secret. When morning came, he raised his voice as if he had only just woken up! He also took side streets so that people would not point at him and say: Look, that's Ayyub! He did not want to show off.",
+   "adult": "Sallam ibn Abi Muti' said he would stand the whole night and hide it, and at dawn raise his voice as though he had just got up. Hammad said: I walked with him and he would take byways, so that I wondered how he found them, fleeing from people saying: this is Ayyub al-Sakhtiyani.",
+   "word": [
+    "Ikhlas",
+    "Doing good only for Allah."
+   ],
+   "pg": ""
+  },
+  {
+   "v": 131,
+   "when": "About 131 AH",
+   "title": "Smiling at people",
+   "art": "ad_dusk",
+   "quotes": [
+    {
+     "ar": "لِيَتَّقِ اللهَ رَجُلٌ، فَإِنْ زَهِدَ فَلَا يَجْعَلَنَّ زُهْدَهُ عَذَابًا عَلَى النَّاسِ",
+     "en": "Let a man fear Allah, and if he gives up worldly things, let him not make his giving up a punishment for other people.",
+     "by": "Ayyub (a report in al-Dhahabi's Siyar A'lam al-Nubala)"
+    }
+   ],
+   "kid": "Hammad said he never saw anyone who smiled at people more than Ayyub. Ayyub said: {q} He meant: if you choose to live simply, don't be grumpy or hard on others because of it. He passed away in Basra in about 131 AH.",
+   "adult": "Hammad ibn Zayd said: I never saw a man who smiled more in people's faces than Ayyub. He said: {q} and: I found that those who know most about judging flee from it most. He died in 131 AH.",
+   "word": [
+    "Bishr",
+    "A cheerful, smiling face."
+   ],
+   "pg": ""
+  }
+ ],
+ "lessons": [
+  {
+   "t": "Love the Prophet ﷺ",
+   "d": "Ayyub cried at his hadith."
+  },
+  {
+   "t": "Hide your good deeds",
+   "d": "He kept his night prayer secret."
+  },
+  {
+   "t": "Smile at people",
+   "d": "Living simply should not make you grumpy."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Who called Ayyub the master of the young people of Basra?",
+   "o": [
+    "al-Hasan al-Basri",
+    "Umar",
+    "Abu Bakr",
+    "al-Zuhri"
+   ],
+   "a": 0,
+   "why": "His teacher."
+  },
+  {
+   "q": "What did Ayyub do at dawn after praying all night?",
+   "o": [
+    "Slept",
+    "Raised his voice as if he had just woken",
+    "Told everyone",
+    "Went to market"
+   ],
+   "a": 1,
+   "why": "To hide his worship."
+  },
+  {
+   "q": "What was Ayyub famous for doing to people's faces?",
+   "o": [
+    "Frowning",
+    "Shouting",
+    "Smiling",
+    "Ignoring"
+   ],
+   "a": 2,
+   "why": "He smiled a lot."
+  }
+ ],
+ "order": [
+  {
+   "t": "Crying for the hadith",
+   "y": "In Basra"
+  },
+  {
+   "t": "Smiling at people",
+   "y": "About 131 AH"
+  }
+ ],
+ "orderShow": [
+  1,
+  0
+ ],
+ "src": "Hayat al-Tabi'in",
+ "tnote": "Retold in simple words from the book حياة التابعين (Hayat al-Tabi'in), Yasir al-Hamadani's selection from Imam al-Dhahabi's سير أعلام النبلاء (Siyar A'lam al-Nubala). These are reports in the books of history, and the Arabic is as the book gives it. All dates are approximate.",
+ "born": 68,
+ "died": 131,
+ "noAge": true,
+ "rad": "رحمه الله",
+ "name": "Ayyub al-Sakhtiyani",
+ "ar": "أيوب السختياني"
+}

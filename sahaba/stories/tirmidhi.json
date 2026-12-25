@@ -1,0 +1,145 @@
+{
+ "short": "al-Tirmidhi",
+ "cover": {
+  "art": "tm_cover",
+  "quotes": [
+   {
+    "ar": "مَاتَ البُخَارِيُّ فَلَمْ يُخَلِّفْ بِخُرَاسَانَ مِثْلَ أَبِي عِيْسَى، فِي العِلْمِ وَالحِفْظِ، وَالوَرَعِ وَالزُّهْدِ",
+    "en": "When al-Bukhari died, he left no one in Khurasan like Abu Isa in knowledge, memory, carefulness and simple living.",
+    "by": "Umar ibn Allak (a report in al-Dhahabi's Siyar A'lam al-Nubala)"
+   }
+  ],
+  "kid": "Meet Imam al-Tirmidhi, from the city of Tirmidh by the great river! He was a student of Imam al-Bukhari, and he wrote the Jami' of al-Tirmidhi, one of the six famous books of hadith. A scholar said: {q} Come and follow his story, one scene at a time.",
+  "adult": "Muhammad ibn Isa ibn Sawrah al-Tirmidhi, Abu Isa, the hafiz and author of al-Jami', was born in about 210 AH. He travelled and heard hadith in Khurasan, Iraq and the two Harams, and learnt much from al-Bukhari. Ibn Hibban said he was one who gathered, wrote, memorised and studied. Al-Hakim heard Umar ibn Allak say: {q}",
+  "facts": [
+   "Born about 210 AH",
+   "A student of al-Bukhari",
+   "Famous for his memory",
+   "Died in Tirmidh, 279 AH"
+  ]
+ },
+ "scenes": [
+  {
+   "v": 240,
+   "when": "About 230 AH to 250 AH (the book gives no single date)",
+   "title": "The blank pages",
+   "art": "ah_road",
+   "quotes": [
+    {
+     "ar": "أَمَا تَسْتحِي مِنِّي؟",
+     "en": "Aren't you ashamed in front of me?",
+     "by": "A teacher, to al-Tirmidhi (a report in al-Dhahabi's Siyar A'lam al-Nubala)"
+    }
+   ],
+   "kid": "On the road to Makkah, al-Tirmidhi met a teacher whose hadith he had copied. He asked the teacher to read them so he could check them. But when he opened his bag, he had brought blank pages by mistake! As the teacher read, he saw the empty pages and said: {q} Al-Tirmidhi said: Don't worry, I have memorised it all! The teacher didn't believe him, so he said: Read it back! Al-Tirmidhi did. Then the teacher told him forty new hadith, and al-Tirmidhi repeated them all without a single mistake!",
+   "adult": "Abu Sa'd al-Idrisi reported that Abu Isa said: on the road to Makkah I had written two parts of a shaykh's hadith. I met him and asked him to read them to me, thinking I had the two parts with me, but what I had were two blank parts. He read to me from memory, then saw blank paper in my hand and said: {q} I told him what had happened and said: I have memorised it all. He said: read. I read it to him, and he did not believe me, and said: did you learn it by heart before you came? I said: tell me something else. He told me forty hadith, then said: go on. I repeated them to him without a mistake in a single letter. Al-Idrisi said: Abu Isa was a byword for memory. (A report in the books of history.)",
+   "word": [
+    "Hifz",
+    "Memorising."
+   ],
+   "pg": ""
+  },
+  {
+   "v": 260,
+   "when": "About 250 AH to 270 AH (the book gives no single date)",
+   "title": "His book, the Jami'",
+   "art": "zt_scrolls",
+   "kid": "Al-Tirmidhi's book, the Jami', is special. After each hadith, he tells you how strong it is, and what the scholars understood from it. That makes it very useful for people learning what to do. He learnt a great deal from Imam al-Bukhari, and al-Bukhari also learnt from him!",
+   "adult": "Al-Dhahabi says his Jami' bears witness to his leadership, memory and understanding of fiqh. After each hadith he grades it and mentions the views of the scholars and how they acted on it. Al-Dhahabi also notes that he was lenient in accepting some hadith, and that his grading of hadith as sound is not always relied upon.",
+   "word": [
+    "Jami'",
+    "A book that gathers hadith on every topic."
+   ],
+   "pg": ""
+  },
+  {
+   "v": 279,
+   "when": "About 279 AH",
+   "title": "Crying for Allah",
+   "art": "ad_dusk",
+   "kid": "Al-Tirmidhi loved Allah and feared Him so much that he cried and cried, until in his old age he became blind. He lived for some years without his sight. He passed away in his home city of Tirmidh in 279 AH.",
+   "adult": "Umar ibn Allak said: he wept until he went blind, and remained blind for years. Al-Dhahabi says the correct view is that he lost his sight in old age, after his travels and writing, not that he was born blind. Ghunjar and others said he died on the thirteenth of Rajab, 279 AH, in Tirmidh. (Reports in the books of history.)",
+   "word": [
+    "Khashyah",
+    "Fearing Allah out of love and respect."
+   ],
+   "pg": ""
+  }
+ ],
+ "lessons": [
+  {
+   "t": "Train your memory",
+   "d": "Al-Tirmidhi remembered forty hadith after hearing them once."
+  },
+  {
+   "t": "Explain what you teach",
+   "d": "His book tells you how strong each hadith is."
+  },
+  {
+   "t": "Have a soft heart",
+   "d": "He cried out of love and fear of Allah."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Who was al-Tirmidhi's great teacher?",
+   "o": [
+    "Imam al-Bukhari",
+    "Imam Malik",
+    "Sufyan al-Thawri",
+    "Shu'bah"
+   ],
+   "a": 0,
+   "why": "He learnt a great deal from him."
+  },
+  {
+   "q": "What had al-Tirmidhi brought by mistake?",
+   "o": [
+    "His shoes",
+    "Blank pages",
+    "A cat",
+    "Dates"
+   ],
+   "a": 1,
+   "why": "But he had memorised everything!"
+  },
+  {
+   "q": "How many new hadith did he repeat without a mistake?",
+   "o": [
+    "Two",
+    "Ten",
+    "Forty",
+    "A thousand"
+   ],
+   "a": 2,
+   "why": "Not a single letter wrong!"
+  }
+ ],
+ "order": [
+  {
+   "t": "The blank pages",
+   "y": "On the road to Makkah"
+  },
+  {
+   "t": "His book, the Jami'",
+   "y": "Later"
+  },
+  {
+   "t": "Crying for Allah",
+   "y": "279 AH"
+  }
+ ],
+ "orderShow": [
+  2,
+  0,
+  1
+ ],
+ "rad": "رحمه الله",
+ "tnote": "Retold in simple words from Imam al-Dhahabi's سير أعلام النبلاء (Siyar A'lam al-Nubala). These are reports in the books of history, and the Arabic is as the book gives it. All dates are approximate.",
+ "src": "Siyar A'lam al-Nubala",
+ "born": 210,
+ "died": 279,
+ "noAge": true,
+ "name": "Imam al-Tirmidhi",
+ "ar": "محمد بن عيسى الترمذي"
+}

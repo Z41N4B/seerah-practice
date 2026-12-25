@@ -1,0 +1,148 @@
+{
+ "short": "Umm Ruman",
+ "name": "Umm Ruman",
+ "ar": "أم رومان",
+ "born": -40,
+ "died": 6,
+ "noAge": true,
+ "rad": "رضي الله عنها",
+ "cover": {
+  "art": "ur2_cover",
+  "kid": "Meet Umm Ruman, the wife of Abu Bakr and the mother of Aishah! She became Muslim in the very early days, and she was calm, patient and wise. When her daughter Aishah was very upset, she comforted her: {q} Come and follow her story, one scene at a time.",
+  "adult": "Umm Ruman, whose name is given as Zaynab bint Amir, was the wife of Abu Bakr as-Siddiq, mother of Aishah and Abd al-Rahman, and so the Prophet's ﷺ mother-in-law. She accepted Islam early in Makkah and made the hijrah. Patient and thoughtful, she did not jump to conclusions, as she showed when she comforted her daughter in the hardest days of her life: {q}",
+  "facts": [
+   "Wife of Abu Bakr as-Siddiq",
+   "Mother of Aishah and Abd al-Rahman",
+   "An early Muslim",
+   "Made the hijrah to Madinah"
+  ],
+  "quotes": [
+   {
+    "ar": "يَا بُنَيَّةُ، هَوِّنِي عَلَيْكِ",
+    "en": "My little daughter, go easy on yourself.",
+    "by": "Umm Ruman, to Aishah (Sahih al-Bukhari 4141)"
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "v": -20,
+   "when": "About 30 BH to 12 BH (worked out: before Islam; the book gives no year)",
+   "title": "A new family in Makkah",
+   "art": "ah_door",
+   "kid": "Umm Ruman grew up far from Makkah, in the mountains of as-Sarat. She married a man from her tribe, and they had a son called at-Tufayl. They moved to Makkah, where her husband became friends and partners with Abu Bakr. But her husband passed away, and Umm Ruman and her son were left with no one to look after them. Abu Bakr, kind as always, married her. Allah gave them two children: Abd al-Rahman and Aishah.",
+   "adult": "Umm Ruman grew up in the region of as-Sarat and married Abdullah ibn al-Harith al-Azdi, by whom she had a son, at-Tufayl. They moved to Makkah, where Abdullah became Abu Bakr's companion and ally; when he died, leaving her and her son without support, Abu Bakr married her. She bore him Abd al-Rahman and Aishah.",
+   "word": [
+    "Kafalah",
+    "Taking care of someone who has no one to look after them."
+   ],
+   "think": "Abu Bakr looked after a family that had lost its father. How can we help families going through hard times?",
+   "pg": ""
+  },
+  {
+   "v": -12,
+   "when": "About 12 BH to 1 BH (worked out: in Makkah; the book gives no year)",
+   "title": "An early believer",
+   "art": "as_kaaba",
+   "kid": "When Abu Bakr became Muslim and told his wife about Islam, Umm Ruman did not need long to think: she saw how true and good it was, and she became Muslim too, in the very early days. When she saw the Muslims being hurt in Makkah, it made her cry, but she took courage from her husband's strong faith. Later she made the hijrah to Madinah.",
+   "adult": "When Abu Bakr explained Islam to her, Umm Ruman did not hesitate to leave the religion of her forefathers. Ibn Sa'd records that she accepted Islam very early in Makkah, pledged allegiance to the Prophet ﷺ himself, and made the hijrah. The persecution of the Muslims grieved her, but she drew strength from her husband's sacrifices for Islam.",
+   "word": [
+    "Iman",
+    "Faith."
+   ],
+   "think": "Umm Ruman saw the truth and followed it straight away. Why is it good not to wait when we know something is right?",
+   "pg": ""
+  },
+  {
+   "v": 6,
+   "when": "About 5 AH to 6 AH (worked out: after the campaign of Banu al-Mustaliq)",
+   "title": "A mother's comfort",
+   "art": "ae_lamp",
+   "quotes": [
+    {
+     "ar": "يَا بُنَيَّةُ، هَوِّنِي عَلَيْكِ",
+     "en": "My little daughter, go easy on yourself.",
+     "by": "Umm Ruman, to Aishah (Sahih al-Bukhari 4141)"
+    }
+   ],
+   "kid": "Once some people spread a false story about Aishah. Aishah was ill and did not know about it at first. When she found out, she went to her parents' house, very upset, and asked her mother what people were saying. Umm Ruman did not panic or get angry. She held her and said: {q} Aishah cried all night. But soon Allah sent verses of the Qur'an (Surat an-Nur 24:11–20) to show that Aishah was completely innocent, and the whole family was overjoyed.",
+   "adult": "When the slander against Aishah spread, she was ill and knew nothing of it; when she learned of it she asked leave to go to her parents, and asked her mother what people were saying. Umm Ruman, calm and wise, answered: {q} By Allah, she said, there has seldom been a lovely woman, loved by her husband, with co-wives, without them finding much to say against her. Aishah wept through the night. Then Allah revealed her innocence in Surat an-Nur (24:11–20). (Sources differ on when Umm Ruman died: some say in the Prophet's ﷺ lifetime, about 6 AH; others say later.)",
+   "word": [
+    "Hilm",
+    "Calmness: staying gentle and wise when things are hard."
+   ],
+   "think": "Umm Ruman stayed calm and comforted her daughter. How can you help someone who is upset?",
+   "pg": ""
+  }
+ ],
+ "lessons": [
+  {
+   "t": "Help families in need",
+   "d": "Abu Bakr cared for Umm Ruman and her son."
+  },
+  {
+   "t": "Follow the truth",
+   "d": "She accepted Islam early."
+  },
+  {
+   "t": "Be calm and comforting",
+   "d": "She comforted Aishah in her hardest days."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Who was Umm Ruman's husband?",
+   "o": [
+    "Umar",
+    "Abu Bakr as-Siddiq",
+    "Uthman",
+    "Ali"
+   ],
+   "a": 1,
+   "why": "She was the mother of Aishah."
+  },
+  {
+   "q": "What did Umm Ruman say to comfort Aishah?",
+   "o": [
+    "My little daughter, go easy on yourself",
+    "Go away",
+    "Stop crying",
+    "It is your fault"
+   ],
+   "a": 0,
+   "why": "She stayed calm and kind."
+  },
+  {
+   "q": "How did Allah show that Aishah was innocent?",
+   "o": [
+    "A dream",
+    "A letter",
+    "Verses of the Qur'an in Surat an-Nur",
+    "A rain storm"
+   ],
+   "a": 2,
+   "why": "Surat an-Nur, verses 11 to 20."
+  }
+ ],
+ "order": [
+  {
+   "t": "A new family in Makkah",
+   "y": "Before Islam"
+  },
+  {
+   "t": "An early believer",
+   "y": "In Makkah"
+  },
+  {
+   "t": "A mother's comfort",
+   "y": "About 6 AH"
+  }
+ ],
+ "orderShow": [
+  2,
+  0,
+  1
+ ],
+ "src": "Great Women of Islam",
+ "tnote": "Retold in simple words from Mahmood Ahmad Ghadanfar's English book Great Women of Islam. Where the Arabic words were found in the books of hadith and seerah, they are shown too."
+}

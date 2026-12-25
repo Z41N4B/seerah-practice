@@ -1,0 +1,136 @@
+{
+ "short": "Makhul",
+ "cover": {
+  "art": "tb_mk",
+  "quotes": [
+   {
+    "ar": "طُفْتُ الأَرْضَ كُلَّهَا فِي طَلَبِ العِلْمِ",
+    "en": "I went all around the earth looking for knowledge.",
+    "by": "Makhul (a report in al-Dhahabi's Siyar A'lam al-Nubala)"
+   }
+  ],
+  "kid": "Meet Makhul! He started life as a slave, and was set free in Egypt. Then he travelled everywhere to learn: Egypt, Iraq, Madinah and Syria. He said: {q} He became the great scholar of Syria.",
+  "adult": "Makhul, the scholar of the people of Syria, narrated from the Companions Wathilah ibn al-Asqa', Abu Umamah al-Bahili and Anas ibn Malik, and from Sa'id ibn al-Musayyib and others. He said: {q} Abu Hatim said: there is no one in Syria with more fiqh than Makhul.",
+  "facts": [
+   "A freed slave who became a great scholar",
+   "Travelled the lands for knowledge",
+   "The scholar of Syria",
+   "Died about 113 AH"
+  ]
+ },
+ "scenes": [
+  {
+   "v": 70,
+   "when": "About 60 AH to 90 AH (worked out: his years of travel)",
+   "title": "Every land, one question",
+   "art": "ad_road",
+   "kid": "After he was set free in Egypt, Makhul learnt everything he could find there. Then he went to Iraq, then Madinah, then Syria, learning all the knowledge in each place. In every land he kept asking one question about how the Prophet ﷺ shared out extra prizes after a battle. No one could tell him, until at last he found an old man who knew the answer!",
+   "adult": "He said: I was freed in Egypt, and I left no knowledge there that I did not take, as far as I could see; then I went to Iraq and did the same, then Madinah, then Syria, which I sifted through, all the while asking about the nafal (the extra share the Prophet ﷺ gave from the fifth), and I found no one to tell me, until I came upon an old man of Banu Tamim, Ziyad ibn Jariyah, who told me.",
+   "word": [
+    "Rihlah",
+    "Travelling to learn."
+   ],
+   "pg": ""
+  },
+  {
+   "v": 101,
+   "when": "About 101 AH (worked out: after Umar ibn Abd al-Aziz died)",
+   "title": "A visit to Umar's grave",
+   "art": "ub_dusk",
+   "quotes": [
+    {
+     "ar": "مَا كَانَ فِي زَمَانِهِ أَحَدٌ أَخْوَفَ للهِ عَزَّ وَجَلَّ وَلَا أَزْهَدَ فِي الدُّنْيَا مِنْهُ",
+     "en": "In his time, no one feared Allah more, or cared less for this world, than he did.",
+     "by": "Makhul, about Umar ibn Abd al-Aziz (a report in al-Dhahabi's Siyar A'lam al-Nubala)"
+    }
+   ],
+   "kid": "Makhul loved Umar ibn Abd al-Aziz. Once, when he was travelling with friends, he went off on his own. They wondered where he had gone. He came back and said he had visited Umar ibn Abd al-Aziz's grave, five miles away, to make dua for him. He said: {q}",
+   "adult": "Hisham ibn al-Ghaz said that on the way back from Dabiq, Makhul left the camp and was gone a long time; when he returned he said: I went to the grave of Umar ibn Abd al-Aziz, five miles from here, and prayed for him. Then he said: if I swore, I would make no exception: {q}",
+   "word": [
+    "Du'a",
+    "Praying for others."
+   ],
+   "pg": ""
+  },
+  {
+   "v": 113,
+   "when": "About 113 AH",
+   "title": "The scholar of Syria",
+   "art": "ad_dusk",
+   "kid": "Makhul taught the people of Syria for many years. He passed away in about 113 AH.",
+   "adult": "He died in about 113 AH; others said 112, 114, 116 or 118.",
+   "word": [
+    "Faqih",
+    "A scholar of Islamic law."
+   ],
+   "pg": ""
+  }
+ ],
+ "lessons": [
+  {
+   "t": "Anyone can become a scholar",
+   "d": "A freed slave became the scholar of Syria."
+  },
+  {
+   "t": "Keep asking until you find out",
+   "d": "He asked in every land."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Where was Makhul set free?",
+   "o": [
+    "Egypt",
+    "Yemen",
+    "India",
+    "Spain"
+   ],
+   "a": 0,
+   "why": "Then he travelled to learn."
+  },
+  {
+   "q": "Whose grave did Makhul visit to make dua?",
+   "o": [
+    "Abu Bakr's",
+    "Umar ibn Abd al-Aziz's",
+    "His father's",
+    "Bilal's"
+   ],
+   "a": 1,
+   "why": "He loved him."
+  },
+  {
+   "q": "Which land was Makhul the scholar of?",
+   "o": [
+    "Iraq",
+    "Yemen",
+    "Syria",
+    "Egypt"
+   ],
+   "a": 2,
+   "why": "Al-Sham."
+  }
+ ],
+ "order": [
+  {
+   "t": "Every land, one question",
+   "y": "Young"
+  },
+  {
+   "t": "A visit to Umar's grave",
+   "y": "About 101 AH"
+  }
+ ],
+ "orderShow": [
+  1,
+  0
+ ],
+ "src": "Hayat al-Tabi'in",
+ "tnote": "Retold in simple words from the book حياة التابعين (Hayat al-Tabi'in), Yasir al-Hamadani's selection from Imam al-Dhahabi's سير أعلام النبلاء (Siyar A'lam al-Nubala). These are reports in the books of history, and the Arabic is as the book gives it. All dates are approximate.",
+ "born": 40,
+ "died": 113,
+ "noAge": true,
+ "rad": "رحمه الله",
+ "name": "Makhul of Damascus",
+ "ar": "مكحول الدمشقي"
+}

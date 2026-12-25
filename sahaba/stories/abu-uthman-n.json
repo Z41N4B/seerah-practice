@@ -1,0 +1,145 @@
+{
+ "short": "Abu Uthman",
+ "cover": {
+  "art": "tb_au",
+  "quotes": [
+   {
+    "ar": "أَتَتْ عَلَيَّ ثَلَاثُونَ وَمِائَةُ سَنَةٍ، وَمَا شَيْءٌ إِلَّا وَقَدْ أَنْكَرْتُهُ، خَلَا أَمَلِي فَإِنَّهُ كَمَا هُوَ",
+    "en": "I have lived a hundred and thirty years, and everything in me has changed, except my hope, which is just as it was.",
+    "by": "Abu Uthman al-Nahdi (a report in al-Dhahabi's Siyar A'lam al-Nubala)"
+   }
+  ],
+  "kid": "Meet Abu Uthman al-Nahdi! He grew up before Islam worshipping stones. He became Muslim in the time of the Prophet ﷺ but never got to meet him. He fought in the great battles, spent twelve years with Salman al-Farisi, and lived to be about a hundred and thirty! He said: {q}",
+  "adult": "Abd al-Rahman ibn Mull, Abu Uthman al-Nahdi, of Quda'ah, lived in the Jahiliyyah and became Muslim in the time of the Prophet ﷺ without seeing him. He narrated from Umar, Ali, Ibn Mas'ud, Ubayy, Bilal, Abu Hurayrah, Sa'd, Salman and others, and Ali ibn al-Madini and Abu Zur'ah declared him trustworthy. He said: {q}",
+  "facts": [
+   "Lived before Islam and after",
+   "Became Muslim in the Prophet's ﷺ time, but never saw him",
+   "Fought at Yarmouk and Qadisiyyah",
+   "Lived about 130 years"
+  ]
+ },
+ "scenes": [
+  {
+   "v": -20,
+   "when": "About 30 BH to 8 AH (before Islam)",
+   "title": "A god made of stone",
+   "art": "sl_fire",
+   "kid": "Before Islam, Abu Uthman's tribe worshipped a stone. One day they heard someone shout: Your god is lost! Go and find another one! So they rode off on their camels. Then they heard someone shout: We have found your god, or one like it! They came and found... just another stone! And they sacrificed camels to it. Later Abu Uthman laughed at how silly it was, and thanked Allah for Islam.",
+   "adult": "He said: in the Jahiliyyah we used to worship a stone. We heard a caller cry: people of the camps, your lord has perished, so look for a lord! We set out on every kind of mount, and then heard a caller cry: we have found your lord, or something like him; and there was a stone, and we slaughtered camels over it. He also saw the idol Yaghuth, made of lead and carried on a camel; wherever the camel knelt in a valley, they said: your lord has chosen this valley for you.",
+   "word": [
+    "Shirk",
+    "Worshipping something other than Allah."
+   ],
+   "pg": ""
+  },
+  {
+   "v": 20,
+   "when": "About 13 AH to 22 AH (the conquests)",
+   "title": "Good news for Umar",
+   "art": "zh_banner",
+   "quotes": [
+    {
+     "ar": "أَتَيْتُ عُمَرَ بِالبِشَارَةِ يَوْمَ نَهَاوَنْدَ",
+     "en": "I brought Umar the good news on the day of Nahawand.",
+     "by": "Abu Uthman al-Nahdi (a report in al-Dhahabi's Siyar A'lam al-Nubala)"
+    }
+   ],
+   "kid": "Abu Uthman fought in many of the great battles in the time of Umar: Yarmouk, Qadisiyyah, Jalula, Tustar and Nahawand. He said: {q} He also stayed with the Companion Salman al-Farisi for twelve years, learning from him.",
+   "adult": "He took part in many campaigns under Umar and after: Yarmouk, Qadisiyyah, Jalula, Tustar, Nahawand, Azerbaijan and others. He said: {q} and: I accompanied Salman al-Farisi for twelve years.",
+   "word": [
+    "Bisharah",
+    "Good news."
+   ],
+   "pg": ""
+  },
+  {
+   "v": 70,
+   "when": "About 61 AH to 100 AH (in Basra)",
+   "title": "Standing at night",
+   "art": "ah_night",
+   "kid": "Abu Uthman worshipped Allah all through his long life. He prayed at night, fasted in the day, and went on Hajj and Umrah sixty times! He was so sad when al-Husayn, the grandson of the Prophet ﷺ, was killed that he left Kufa and moved to Basra. He passed away in about 100 AH.",
+   "adult": "Sulayman al-Taymi said: I think Abu Uthman never sinned; his night was in prayer and his day in fasting, and he would pray until he fainted. He made sixty Hajjs and Umrahs. When al-Husayn was killed he moved from Kufa to Basra, saying: I will not live in a town where the son of the daughter of the Messenger of Allah ﷺ was killed. He died in about 100 AH.",
+   "word": [
+    "Qiyam al-layl",
+    "Praying at night."
+   ],
+   "pg": ""
+  }
+ ],
+ "lessons": [
+  {
+   "t": "Thank Allah for Islam",
+   "d": "He once worshipped stones."
+  },
+  {
+   "t": "Learn from good people",
+   "d": "Twelve years with Salman."
+  },
+  {
+   "t": "Never lose hope",
+   "d": "Even at 130, his hope was young."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What did Abu Uthman's tribe worship before Islam?",
+   "o": [
+    "The sun",
+    "A stone",
+    "Fire",
+    "The moon"
+   ],
+   "a": 1,
+   "why": "Then Allah guided him."
+  },
+  {
+   "q": "Which Companion did he stay with for twelve years?",
+   "o": [
+    "Salman al-Farisi",
+    "Bilal",
+    "Abu Dharr",
+    "Khalid"
+   ],
+   "a": 0,
+   "why": "He learnt from him."
+  },
+  {
+   "q": "How old did Abu Uthman live to be?",
+   "o": [
+    "Fifty",
+    "Eighty",
+    "About 130",
+    "Twenty"
+   ],
+   "a": 2,
+   "why": "A very long life."
+  }
+ ],
+ "order": [
+  {
+   "t": "A god made of stone",
+   "y": "Before Islam"
+  },
+  {
+   "t": "Good news for Umar",
+   "y": "About 21 AH"
+  },
+  {
+   "t": "Standing at night",
+   "y": "Later"
+  }
+ ],
+ "orderShow": [
+  2,
+  0,
+  1
+ ],
+ "src": "Hayat al-Tabi'in",
+ "tnote": "Retold in simple words from the book حياة التابعين (Hayat al-Tabi'in), Yasir al-Hamadani's selection from Imam al-Dhahabi's سير أعلام النبلاء (Siyar A'lam al-Nubala). These are reports in the books of history, and the Arabic is as the book gives it. All dates are approximate.",
+ "born": -33,
+ "died": 100,
+ "noAge": true,
+ "rad": "رحمه الله",
+ "name": "Abu Uthman al-Nahdi",
+ "ar": "أبو عثمان النهدي"
+}

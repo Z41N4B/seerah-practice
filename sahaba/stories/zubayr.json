@@ -1,0 +1,150 @@
+{
+ "short": "Az-Zubayr",
+ "name": "Az-Zubayr ibn al-Awwam",
+ "ar": "الزبير بن العوام",
+ "born": -28,
+ "died": 36,
+ "noAge": true,
+ "rad": "رضي الله عنه",
+ "cover": {
+  "art": "sd_banner",
+  "kid": "Meet az-Zubayr ibn al-Awwam, the Prophet's ﷺ cousin and one of the ten promised Paradise! He became Muslim as a teenager, and he was always the first to step forward when the Prophet ﷺ asked for a volunteer. The Prophet ﷺ said: {q} Come and follow his story, one scene at a time.",
+  "adult": "Az-Zubayr ibn al-Awwam, son of the Prophet's ﷺ aunt Safiyyah bint Abd al-Muttalib and husband of Asma bint Abi Bakr, accepted Islam as a youth, made both hijrahs, and fought in every campaign. He was one of the ten promised Paradise, and the Prophet ﷺ said of him: {q}",
+  "facts": [
+   "Cousin of the Prophet ﷺ",
+   "Husband of Asma bint Abi Bakr",
+   "One of the ten promised Paradise",
+   "Called the Prophet's ﷺ hawari"
+  ],
+  "quotes": [
+   {
+    "ar": "إِنَّ لِكُلِّ نَبِيٍّ حَوَارِيًّا، وَإِنَّ حَوَارِيَّ الزُّبَيْرُ بْنُ العَوَّامِ",
+    "en": "Every Prophet has a hawari, a special helper, and my hawari is az-Zubayr ibn al-Awwam.",
+    "by": "The Prophet ﷺ (Sahih al-Bukhari 2846)"
+   }
+  ]
+ },
+ "scenes": [
+  {
+   "v": -12,
+   "when": "About 12 BH (worked out: the first years)",
+   "title": "A young believer",
+   "art": "as_kaaba",
+   "kid": "Az-Zubayr was the son of the Prophet's ﷺ aunt Safiyyah. He became Muslim when he was only about fifteen or sixteen, through Abu Bakr. It is reported that his uncle tried to frighten him into leaving Islam, but az-Zubayr said he would never go back to disbelief. Later he made the hijrah to Abyssinia, and then to Madinah.",
+   "adult": "Az-Zubayr, son of Safiyyah bint Abd al-Muttalib, accepted Islam at about fifteen or sixteen, at the invitation of Abu Bakr. The books of history report that his uncle would wrap him in a mat and smoke him to make him recant, and that he refused. He made the hijrah to Abyssinia and then to Madinah, and married Asma bint Abi Bakr.",
+   "word": [
+    "Thabat",
+    "Standing firm."
+   ],
+   "pg": ""
+  },
+  {
+   "v": 5,
+   "when": "About 5 AH (worked out: the Trench and Banu Qurayzah)",
+   "title": "\"My hawari\"",
+   "art": "nu_trench",
+   "kid": "At the Battle of the Trench, the Prophet ﷺ asked who would go and bring him news about the enemy. Az-Zubayr said: I will! The Prophet ﷺ asked again, and again az-Zubayr stepped forward. He asked a third time, and it was az-Zubayr again! Then the Prophet ﷺ said: {q} Another time, when az-Zubayr came back with news, the Prophet ﷺ said to him: {q} That means: may my father and mother be given for you!",
+   "adult": "On the day of the Trench, Jabir related, the Prophet ﷺ called for someone to bring news of the enemy, and az-Zubayr volunteered; he called again and again, and each time it was az-Zubayr. Then he said: {q} His son Abdullah related that when az-Zubayr returned with news from Banu Qurayzah, the Prophet ﷺ named both his parents for him, saying: {q}",
+   "word": [
+    "Hawari",
+    "A special, loyal helper."
+   ],
+   "quotes": [
+    {
+     "ar": "إِنَّ لِكُلِّ نَبِيٍّ حَوَارِيًّا، وَإِنَّ حَوَارِيَّ الزُّبَيْرُ بْنُ العَوَّامِ",
+     "en": "Every Prophet has a hawari, a special helper, and my hawari is az-Zubayr ibn al-Awwam.",
+     "by": "The Prophet ﷺ (Sahih al-Bukhari 2846)"
+    },
+    {
+     "ar": "فِدَاكَ أَبِي وَأُمِّي",
+     "en": "May my father and mother be your ransom!",
+     "by": "The Prophet ﷺ, to az-Zubayr (Sahih al-Bukhari 3720)"
+    }
+   ],
+   "pg": ""
+  },
+  {
+   "v": 36,
+   "when": "About 36 AH",
+   "title": "Leaving the fighting",
+   "art": "ad_road",
+   "kid": "After Uthman was killed, there was a sad time of fighting among the Muslims. Az-Zubayr was there at the start of the Battle of the Camel, but he remembered something the Prophet ﷺ had told him, and he left the battle and turned for home. On the way, a man attacked and killed him while he was praying. Ali was very sad, and said that az-Zubayr was a man who had defended the Prophet ﷺ.",
+   "adult": "In the trial after Uthman's death, az-Zubayr came to Basra and was present at the start of the Battle of the Camel in 36 AH, but, reminded by Ali of words of the Prophet ﷺ, withdrew from the fighting. He was killed on his way home by Amr ibn Jurmuz at Wadi as-Siba', reportedly while praying; when his sword was brought to Ali, Ali said it was a sword that had often driven grief from the face of the Messenger of Allah ﷺ. (Reports in the books of history.)",
+   "word": [
+    "Fitnah",
+    "A time of trial and confusion."
+   ],
+   "pg": ""
+  }
+ ],
+ "lessons": [
+  {
+   "t": "Be first to help",
+   "d": "Az-Zubayr always stepped forward."
+  },
+  {
+   "t": "Stand firm in faith",
+   "d": "He would not give up Islam."
+  },
+  {
+   "t": "Step back from wrong",
+   "d": "He left the fighting."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What did the Prophet ﷺ call az-Zubayr?",
+   "o": [
+    "His poet",
+    "His hawari, his special helper",
+    "His teacher",
+    "His guard"
+   ],
+   "a": 1,
+   "why": "He always volunteered."
+  },
+  {
+   "q": "Who was az-Zubayr's mother?",
+   "o": [
+    "Safiyyah, the Prophet's ﷺ aunt",
+    "Khadijah",
+    "Aishah",
+    "Asma"
+   ],
+   "a": 0,
+   "why": "So he was the Prophet's ﷺ cousin."
+  },
+  {
+   "q": "What did az-Zubayr do at the Battle of the Camel?",
+   "o": [
+    "He led it",
+    "He ran to Syria",
+    "He left the fighting",
+    "He made a treaty"
+   ],
+   "a": 2,
+   "why": "He remembered the Prophet's ﷺ words."
+  }
+ ],
+ "order": [
+  {
+   "t": "A young believer",
+   "y": "About 12 BH"
+  },
+  {
+   "t": "\"My hawari\"",
+   "y": "About 5 AH"
+  },
+  {
+   "t": "Leaving the fighting",
+   "y": "About 36 AH"
+  }
+ ],
+ "orderShow": [
+  1,
+  0,
+  2
+ ],
+ "src": "Fada'il al-Sahabah",
+ "tnote": "Retold in simple words from Imam Ahmad ibn Hanbal's book فضائل الصحابة (Fada'il al-Sahabah, The Virtues of the Companions). The quotations used are ones that are also in Sahih al-Bukhari, Sahih Muslim or Musnad Ahmad; reports from the history books are marked. All dates are approximate."
+}

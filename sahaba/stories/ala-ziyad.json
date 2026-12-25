@@ -1,0 +1,133 @@
+{
+ "short": "al-Ala",
+ "cover": {
+  "art": "tb_az",
+  "quotes": [
+   {
+    "ar": "إِنَّمَا أَتَذَلَّلُ للهِ لَعَلَّهُ يَرْحَمُنِي",
+    "en": "I am only making myself humble before Allah, hoping that He will have mercy on me.",
+    "by": "al-Ala ibn Ziyad (a report in al-Dhahabi's Siyar A'lam al-Nubala)"
+   }
+  ],
+  "kid": "Meet al-Ala ibn Ziyad of Basra! He learnt from the Companions Abu Hurayrah and Imran ibn Husayn. He loved Allah so much and was so afraid of displeasing Him that he cried a lot. He freed his servants and gave up his riches. When people asked why, he said: {q}",
+  "adult": "Al-Ala ibn Ziyad al-Adawi of Basra narrated from Imran ibn Husayn and Abu Hurayrah. Qatadah said he wept until his sight grew dim, and could hardly recite or speak without weeping. Awfa ibn Dilham said he had wealth and slaves, freed some and sold others, and devoted himself to worship; when spoken to about it, he said: {q}",
+  "facts": [
+   "Learnt from Abu Hurayrah",
+   "Cried from fear of Allah",
+   "Friend of al-Hasan al-Basri",
+   "Died about 94 AH"
+  ]
+ },
+ "scenes": [
+  {
+   "v": 70,
+   "when": "About 60 AH to 94 AH (the book gives no single date)",
+   "title": "Allah did not ask for all this",
+   "art": "ib_mat",
+   "kid": "Al-Ala fasted so much and prayed for so long that he would fall down from tiredness, and he ate only one small loaf a day. The Companion Anas ibn Malik and al-Hasan al-Basri came to visit him and said: Allah has not told you to do all of this! They taught him that Islam is balanced: we worship Allah, but we also look after our bodies.",
+   "adult": "Hisham ibn Hassan said he used to fast until he turned pale and pray until he collapsed, and his daily food was a single loaf. Anas and al-Hasan visited him and said: Allah has not commanded you to do all this.",
+   "word": [
+    "Wasatiyyah",
+    "Balance: not too little and not too much."
+   ],
+   "pg": ""
+  },
+  {
+   "v": 85,
+   "when": "About 60 AH to 94 AH (the book gives no single date)",
+   "title": "Good news he kept secret",
+   "art": "ah_door",
+   "kid": "A man from Syria had a dream three times telling him to go to Basra and give al-Ala good news of Paradise. He came, gave him the message, and left. Al-Ala cried for days and kept saying: Me? Me? Al-Hasan came and said: Will you kill yourself because you were given good news? Al-Ala asked them not to tell anyone about the dream while he was alive.",
+   "adult": "His brother Hisham reported that a man of Syria preparing for Hajj was told three times in a dream to go to Basra and give al-Ala ibn Ziyad, a man of middling height with a broken front tooth who smiles a lot, the glad tidings of Paradise. He came, recognised him by his smile, delivered it, and rode away. Al-Ala shut his door and wept for days without eating, saying: me? me? until al-Hasan came and said: and of the people of Paradise, if Allah wills; will you kill yourself? He told them of the dream and said: do not speak of it while I live. (A report of a dream in the books of history.)",
+   "word": [
+    "Bushra",
+    "Good news."
+   ],
+   "pg": ""
+  },
+  {
+   "v": 94,
+   "when": "About 94 AH",
+   "title": "At the end of al-Hajjaj's rule",
+   "art": "ad_dusk",
+   "kid": "Al-Ala passed away in Basra in about 94 AH, near the end of al-Hajjaj's rule. He was remembered as a man who loved Allah, cried for Him, and was always smiling at people.",
+   "adult": "He died in about 94 AH, towards the end of al-Hajjaj's governorship. He was described as one who smiled much, though he wept much in private.",
+   "word": [
+    "Tabassum",
+    "Smiling."
+   ],
+   "pg": ""
+  }
+ ],
+ "lessons": [
+  {
+   "t": "Be humble before Allah",
+   "d": "He hoped for Allah's mercy."
+  },
+  {
+   "t": "Keep balance",
+   "d": "Islam does not ask us to harm ourselves."
+  },
+  {
+   "t": "Smile at people",
+   "d": "He was known for his smile."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What did Anas and al-Hasan tell al-Ala?",
+   "o": [
+    "Pray more",
+    "Allah did not ask you to do all this",
+    "Eat more sweets",
+    "Leave Basra"
+   ],
+   "a": 1,
+   "why": "Islam is balanced."
+  },
+  {
+   "q": "How did the man from Syria recognise al-Ala?",
+   "o": [
+    "By his smile and broken tooth",
+    "By his horse",
+    "By his name on his door",
+    "By his clothes"
+   ],
+   "a": 0,
+   "why": "Just as the dream said."
+  },
+  {
+   "q": "What did al-Ala ask about the dream?",
+   "o": [
+    "Tell everyone",
+    "Write it down",
+    "Don't tell anyone while I'm alive",
+    "Forget it"
+   ],
+   "a": 2,
+   "why": "He was humble."
+  }
+ ],
+ "order": [
+  {
+   "t": "Allah did not ask for all this",
+   "y": "In Basra"
+  },
+  {
+   "t": "At the end of al-Hajjaj's rule",
+   "y": "About 94 AH"
+  }
+ ],
+ "orderShow": [
+  1,
+  0
+ ],
+ "src": "Hayat al-Tabi'in",
+ "tnote": "Retold in simple words from the book حياة التابعين (Hayat al-Tabi'in), Yasir al-Hamadani's selection from Imam al-Dhahabi's سير أعلام النبلاء (Siyar A'lam al-Nubala). These are reports in the books of history, and the Arabic is as the book gives it. All dates are approximate.",
+ "born": 30,
+ "died": 94,
+ "noAge": true,
+ "rad": "رحمه الله",
+ "name": "al-Ala ibn Ziyad",
+ "ar": "العلاء بن زياد"
+}
