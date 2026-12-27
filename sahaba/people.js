@@ -76,7 +76,7 @@ window.SAHABA=(function(){
     {id:'ibn-salam',short:"Abdullah ibn Salam",en:'Abdullah ibn Salam',lab:'Abdullah ibn Salam',ar:'عبد الله بن سلام',born:-40,died:43,dApprox:true,g:'teal',page:428},
     {id:'suraqa',short:"Suraqah",en:'Suraqah ibn Malik',lab:'Suraqah ibn Malik al-Mudliji',ar:'سراقة بن مالك',born:-30,died:24,dApprox:true,g:'orange',page:438},
     {id:'ibn-hudhafa',short:"Abdullah ibn Hudhafah",en:'Abdullah ibn Hudhafah',lab:'Abdullah ibn Hudhafah as-Sahmi',ar:'عبد الله بن حذافة السهمي',born:-30,died:33,dApprox:true,g:'brown',page:24},
-    {id:'umayr',short:"Umayr",en:'Umayr ibn Wahb',lab:'Umayr ibn Wahb al-Jumahi',ar:'عمير بن وهب',born:-40,died:22,dApprox:true,g:'brown',page:33},
+    {id:'umayr',short:"Umayr",en:'Umayr ibn Wahb',lab:'Umayr ibn Wahb al-Jumahi',ar:'عمير بن وهب',born:-40,died:22,dApprox:true,diedNote:'no book gives a year. Ibn Hajar says he lived until the caliphate of Umar; al-Waqidi says he lived on after him',g:'brown',page:null,src:"From Ibn Hisham's Sirah"},
     {id:'bara',short:"al-Bara",en:'al-Bara ibn Malik',lab:'al-Bara ibn Malik al-Ansari',ar:'البراء بن مالك',born:-25,died:20,dApprox:true,g:'brown',page:40},
     {id:'jamuh',short:"Amr",en:'Amr ibn al-Jamuh',lab:'Amr ibn al-Jamuh',ar:'عمرو بن الجموح',born:-62,died:3,g:'orange',page:73},
     {id:'adi',short:"Adi",en:'Adi ibn Hatim',lab:"Adi ibn Hatim at-Ta'i",ar:'عدي بن حاتم الطائي',born:-52,died:68,dApprox:true,g:'orange',page:132},

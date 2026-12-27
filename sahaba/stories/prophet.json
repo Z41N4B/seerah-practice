@@ -2219,130 +2219,110 @@
   },
   {
    "from": "umayr",
-   "fi": 2,
+   "fi": 3,
    "fname": "Umayr ibn Wahb",
    "v": 2,
-   "when": "About 2 AH",
+   "when": "2 AH",
    "art": "ms_lamp",
    "parts": [
     {
      "v": 2,
-     "when": "About 2 AH",
-     "pg": "36–37",
-     "title": "Tell me the truth",
+     "when": "2 AH",
+     "title": "What brought you, Umayr?",
      "art": "ms_lamp",
+     "ssrc": "Ibn Hisham's Sirah 1/662",
      "quotes": [
       {
-       "ar": "أطلقه يا عمر",
-       "en": "Let him go, Umar.",
+       "ar": "أَرْسِلْهُ يَا عُمَرُ، اُدْنُ يَا عُمَيْرُ",
+       "en": "Let him go, Umar. Come near, Umayr.",
        "by": "The Prophet ﷺ"
       },
       {
-       "ar": "ادن يا عمير",
-       "en": "Come closer, Umayr.",
+       "ar": "قَدْ أَكْرَمَنَا اللَّهُ بِتَحِيَّةٍ خَيْرٍ مِنْ تَحِيَّتِكَ يَا عُمَيْرُ، بِالسَّلَامِ: تَحِيَّةُ أَهْلِ الْجَنَّةِ",
+       "en": "Allah has honoured us with a greeting better than your greeting, Umayr: with the salam, the greeting of the people of Paradise.",
        "by": "The Prophet ﷺ"
       },
       {
-       "ar": "لقد أكرمنا الله بتحية خير من تحيتك يا عمير... لقد أكرمنا الله بالسلام، وهو تحية أهل الجنة",
-       "en": "Allah has honoured us with a greeting better than yours, Umayr... Allah has honoured us with the salam, which is the greeting of the people of Paradise.",
+       "ar": "اُصْدُقْنِي، مَا الَّذِي جِئْتَ لَهُ؟",
+       "en": "Tell me the truth. What did you come for?",
        "by": "The Prophet ﷺ"
-      },
-      {
-       "ar": "وما الذي جاء بك يا عمير؟!",
-       "en": "And what has brought you here, Umayr?!",
-       "by": "The Prophet ﷺ"
-      },
-      {
-       "ar": "فما بال السيف الذي في عنقك؟!",
-       "en": "Then what about the sword at your neck?!",
-       "by": "The Prophet ﷺ"
-      },
-      {
-       "ar": "اصدقني، ما الذي جئت له يا عمير؟",
-       "en": "Tell me the truth: what have you come for, Umayr?",
-       "by": "The Prophet ﷺ"
-      },
-      {
-       "ar": "قبحها الله من سيوف... وهل أغنت عنا شيئاً يوم بدر؟!",
-       "en": "May Allah shame such swords... Did they do us any good on the day of Badr?!",
-       "by": "Umayr"
       }
      ],
-     "kid": "When the Prophet ﷺ saw them, he said: {q} Umar let him go. The Prophet ﷺ told Umar to step back, and he did. Then the Prophet ﷺ turned to Umayr and said: {q} Umayr came close and said: Good morning, the greeting the Arabs used before Islam. The Prophet ﷺ said: {q} Umayr said: By Allah, you are not far from our greeting; you only started using yours recently. The Prophet ﷺ asked: {q} He said: I came hoping you would free this prisoner of yours, so treat him well. The Prophet ﷺ asked: {q} Umayr said: {q} The Prophet ﷺ said: {q} Umayr said: I came only for that.",
-     "adult": "When the Prophet ﷺ saw him in that state, he said to Umar: {q} So he let him go. Then he said to him: step back from him; and he stepped back. Then he turned to Umayr ibn Wahb and said: {q} He came close and said: good morning (the greeting of the Arabs in the Jahiliyyah). The Messenger of Allah ﷺ said: {q} Umayr said: by Allah, you are not far from our greeting, and you are new to it. The Messenger ﷺ said to him: {q} He said: I have come hoping you will free this captive who is in your hands, so treat me well concerning him. He said: {q} He said: {q} He said: {q} He said: I came only for that.",
+     "kid": "The Prophet ﷺ saw Umar holding Umayr by the strap of his sword. He said: {q} Umayr came near and said good morning, which was how people used to greet each other before Islam. The Prophet ﷺ told him: {q} Then he asked Umayr why he had come. For my son, said Umayr. He is your prisoner, so please be good to him. Then why are you wearing a sword? asked the Prophet ﷺ. Umayr said that their swords had been no use to them anyway. The Prophet ﷺ gave him another chance: {q} But Umayr said again that he had come only for his son.",
+     "adult": "Seeing Umar's grip on the strap, the Prophet ﷺ said: {q} Umayr came close and wished them a good morning, the greeting of the days before Islam. The Prophet ﷺ answered: {q} Umayr remarked that this was still new to him. Asked what had brought him, he said he had come about the prisoner they were holding, and asked them to treat him well. And the sword at his neck? He cursed all such swords and asked what good they had done Quraysh. The Prophet ﷺ pressed him: {q} Umayr held to his story: he had come for nothing else.",
      "word": [
       "Salam",
-      "The Muslim greeting: as-salamu alaykum, peace be upon you. It is the greeting of the people of Paradise."
+      "The Muslim greeting, as-salamu alaykum: peace be upon you."
      ],
-     "think": "The Prophet ﷺ taught Umayr a better greeting, even though Umayr had come to hurt him. What does that show?",
+     "think": "The Prophet ﷺ asked Umayr to tell the truth. Why is it hard to be honest when we have done something wrong?",
      "from": "umayr",
-     "fi": 2,
+     "fi": 3,
      "fname": "Umayr ibn Wahb",
      "n": 97
     },
     {
      "v": 2,
-     "when": "About 2 AH",
-     "pg": "37",
-     "title": "Only the two of them knew",
+     "when": "2 AH",
+     "title": "Only Allah could have told him",
      "art": "zh_kaaba",
+     "ssrc": "Ibn Hisham's Sirah 1/662",
      "quotes": [
       {
-       "ar": "بل قعدت أنت وصفوان بن أمية عند الحجر، فتذاكرتما أصحاب القليب من صرعى قريش، ثم قلت: لولا دين علي وعيال عندي لخرجت حتى أقتل محمداً... فتحمل لك صفوان بن أمية دينك وعيالك على أن تقتلني... والله حائل بينك وبين ذلك",
-       "en": "No. You and Safwan ibn Umayyah sat by the Hijr and talked about the men of Quraysh killed and thrown into the well. Then you said: if it were not for my debts and my family, I would go out and kill Muhammad... So Safwan ibn Umayyah took on your debts and your family for you, if you would kill me... And Allah stands between you and that.",
+       "ar": "بَلْ قَعَدْتَ أَنْتَ وَصَفْوَانُ بْنُ أُمَيَّةَ فِي الْحِجْرِ",
+       "en": "No. You sat with Safwan ibn Umayyah in the Hijr.",
        "by": "The Prophet ﷺ"
       },
       {
-       "ar": "لقد كنا يا رسول الله نكذبك بما كنت تأتينا به من خبر السماء، وما ينزل عليك من الوحي، لكن خبري مع صفوان بن أمية لم يعلم به أحد إلا أنا وهو... ووالله لقد أيقنت أنه ما أتاك به إلا الله... فالحمد لله الذي ساقني إليك سوقاً، ليهديني إلى الإسلام",
-       "en": "O Messenger of Allah, we used to call you a liar about the news of the sky you brought us, and the revelation that came down to you. But nobody knew about my talk with Safwan ibn Umayyah except him and me... By Allah, I am certain that no one brought you this news but Allah... So praise be to Allah, who drove me to you, to guide me to Islam.",
+       "ar": "وَهَذَا أَمْرٌ لَمْ يَحْضُرْهُ إلَّا أَنَا وَصَفْوَانُ، فَوَاَللَّهِ إنِّي لَأَعْلَمُ مَا أَتَاكَ بِهِ إلَّا اللَّهُ",
+       "en": "No one was there for this matter except me and Safwan. By Allah, I know that no one brought it to you but Allah.",
        "by": "Umayr"
       },
       {
-       "ar": "فقهوا أخاكم في دينه، وعلموه القرآن، وأطلقوا أسيره",
-       "en": "Teach your brother his religion, teach him the Qur'an, and set his prisoner free.",
+       "ar": "فَقِّهُوا أَخَاكُمْ فِي دِينِهِ، وَأَقْرِئُوهُ الْقُرْآنَ، وَأَطْلِقُوا لَهُ أَسِيرَهُ",
+       "en": "Teach your brother his religion, teach him to recite the Qur'an, and set his prisoner free for him.",
        "by": "The Prophet ﷺ"
       }
      ],
-     "kid": "The Prophet ﷺ said: {q} Umayr was stunned for a moment. Then he said: I bear witness that you are the Messenger of Allah. He went on: {q} Then he said the shahada and became Muslim. The Prophet ﷺ said to his companions: {q} The Muslims were overjoyed that Umayr ibn Wahb had become Muslim. Umar ibn al-Khattab said that when Umayr arrived he could not stand him, but now Umayr was dearer to him than some of his own sons.",
-     "adult": "He said: {q} Umayr was dazed for a moment, then before long he said: I bear witness that you are the Messenger of Allah. Then he went on: {q} Then he bore witness that there is no god but Allah and that Muhammad is the Messenger of Allah, and became Muslim. The Messenger ﷺ said to his companions: {q} The Muslims rejoiced at Umayr ibn Wahb's Islam with the greatest joy, until Umar ibn al-Khattab said: a pig was dearer to me than Umayr ibn Wahb when he came to the Messenger of Allah ﷺ, and today he is dearer to me than some of my sons.",
+     "kid": "Then the Prophet ﷺ said: {q} He told Umayr everything: what they had said about Badr, the money, the family, and the plan to kill him. And he said that Allah would not let it happen. Umayr could hardly believe it. How could anyone know? He said: I bear witness that you are the Messenger of Allah! Then he said: {q} He thanked Allah for guiding him, and became a Muslim. The man who had come as an enemy was now a brother. The Prophet ﷺ told his companions: {q} And they did.",
+     "adult": "The Prophet ﷺ said: {q} He repeated what had passed between them: the dead of Quraysh, the debt and the children, Safwan's promise to carry both if Umayr would kill him; and he said that Allah stood between Umayr and that. Umayr declared that he was the Messenger of Allah. We used to deny the news of heaven that you brought us, he said, and the revelation that came down to you. {q} He praised Allah for guiding him to Islam and driving him to that place, and bore witness to the truth. The Prophet ﷺ said to his companions: {q} They did so. Ibn Sa'd adds that his son Wahb was freed without any ransom.",
      "word": [
       "Wahy",
-      "Revelation: what Allah sends down to His prophets."
+      "Revelation: what Allah sends to His prophets."
      ],
-     "think": "Umayr knew only Allah could have told the Prophet ﷺ about his secret. What does that teach us about Allah?",
+     "think": "The Prophet ﷺ called Umayr your brother straight away. How do you think Umayr felt?",
      "from": "umayr",
-     "fi": 3,
+     "fi": 4,
      "fname": "Umayr ibn Wahb",
      "n": 98
     },
     {
      "v": 2,
-     "when": "About 2 AH to 8 AH (the book gives no date)",
-     "pg": "38–39",
-     "title": "Calling Quraysh to Allah",
+     "when": "After Badr, 2 AH (the books give no exact date)",
+     "title": "Back to Makkah, with a new message",
      "art": "hd_road",
+     "ssrc": "Ibn Hisham's Sirah 1/662–663",
      "quotes": [
       {
-       "ar": "يا صفوان، إنك لسيد من سادات مكة، وعاقل من عقلاء قريش، أفترى أن هذا الذي أنتم عليه من عبادة الأحجار والذبح لها يصح في العقل أن يكون ديناً؟! أما أنا فأشهد أن لا إله إلا الله، وأن محمداً رسول الله",
-       "en": "Safwan, you are one of the leaders of Makkah, and one of the sensible men of Quraysh. Do you really think that what you are on, worshipping stones and sacrificing to them, makes any sense as a religion?! As for me, I bear witness that there is no god but Allah, and that Muhammad is the Messenger of Allah.",
-       "by": "Umayr, to Safwan"
+       "ar": "يَا رَسُولَ اللَّهِ، إنِّي كُنْتُ جَاهِدًا عَلَى إطْفَاءِ نُورِ اللَّهِ",
+       "en": "Messenger of Allah, I used to work hard to put out the light of Allah.",
+       "by": "Umayr"
       }
      ],
-     "kid": "As for Umayr ibn Wahb, he learned his religion and memorised what he could of the words of his Lord. Then he came to the Prophet ﷺ and said: O Messenger of Allah, for a long time I worked hard to put out the light of Allah, and hurt anyone who was on the religion of Islam badly. I would like you to let me go to Makkah to invite Quraysh to Allah and His Messenger. If they accept, how good that will be. And if they turn away, I will be as hard on them about their religion as I used to be on the companions of the Messenger of Allah ﷺ. The Prophet ﷺ gave him permission. Umayr went to Makkah, came to Safwan ibn Umayyah's house and said: {q} Then Umayr went around Makkah inviting people to Allah, until many people became Muslim through him. May Allah give Umayr ibn Wahb a great reward, and fill his grave with light.",
-     "adult": "As for Umayr ibn Wahb, he worked to understand his religion and to memorise what he could of the words of his Lord, until he came to the Prophet ﷺ and said: O Messenger of Allah, a long time passed over me in which I strove constantly to put out the light of Allah, and was harsh in harming whoever was on the religion of Islam. I would love you to permit me to go to Makkah to call Quraysh to Allah and His Messenger; if they accept it from me, how well they will have done, and if they turn away from me, I will harm them in their religion as I used to harm the companions of the Messenger of Allah ﷺ. The Messenger ﷺ permitted him, and he came to Makkah, went to the house of Safwan ibn Umayyah and said: {q} Then Umayr set about calling to Allah in Makkah, until a great many people became Muslim at his hands. May Allah greatly reward Umayr ibn Wahb, and fill his grave with light.",
+     "kid": "Umayr felt sorry for all the harm he had done. He said to the Prophet ﷺ: {q} He asked if he could go home to Makkah and invite the people there to Islam. Perhaps Allah would guide them too. The Prophet ﷺ let him go. It was a brave thing to do, because Makkah was full of people who were angry with him. But Umayr stayed there and called people to Islam, and many became Muslim through him. Later he moved to Madinah and was with the Prophet ﷺ at Uhud, and in the battles after it.",
+     "adult": "Umayr told the Prophet ﷺ: {q} He had been harsh to those who followed Allah's religion, and now he asked leave to go to Makkah and call its people to Allah, to His Messenger ﷺ and to Islam, in the hope that Allah would guide them. The Prophet ﷺ gave him leave. In Makkah he called openly to Islam and was as hard on those who opposed him as he had once been on the Muslims, and many people accepted Islam at his hands. Ibn Sa'd says that he was a good Muslim, that he then made the Hijra to Madinah, and that he was at Uhud and the campaigns after it with the Prophet ﷺ.",
      "word": [
-      "Da'wa",
+      "Da'wah",
       "Inviting people to Islam."
      ],
-     "think": "Umayr used the same energy he once used against Islam to invite people to it. How can we use our strengths for good?",
+     "think": "Umayr tried to put right what he had done wrong. Is there something you could put right today?",
      "from": "umayr",
-     "fi": 5,
+     "fi": 6,
      "fname": "Umayr ibn Wahb",
      "n": 99
     }
    ],
-   "title": "Tell me the truth · Only the two of them knew · Calling Quraysh to Allah",
-   "pg": "36–39"
+   "title": "What brought you, Umayr? · Only Allah could have told him · Back to Makkah, with a new message",
+   "pg": ""
   },
   {
    "from": "rabia",

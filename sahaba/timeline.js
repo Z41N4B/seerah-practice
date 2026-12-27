@@ -600,7 +600,7 @@
     save('sahabaLast',{id:ST.id,slug:PBY[ST.id].slug,name:d.name,page:ST.page,of:ST.pages.length,at:Date.now()});
     sBody.scrollTop=top?0:keep;
     var dots='';
-    if(ST.pages.length>18){
+    if(ST.pages.length>(narrow.matches?9:18)){
       // Too many pages for dots: a counter, with a short bar showing how far through the story you are.
       dots='<span class="scount" aria-live="polite">'+(ST.page+1)+' of '+ST.pages.length+'<i style="width:'+(((ST.page+1)/ST.pages.length)*100).toFixed(1)+'%"></i></span>';
     }else{

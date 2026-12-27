@@ -26,7 +26,7 @@ export default function prophetStory(STORY){
     ['ibn-salam',1],['ibn-salam',2],['ibn-salam',3],['ibn-salam',4],
     ['suraqa',0],['suraqa',2],['suraqa',3],['suraqa',5],
     ['ibn-hudhafa',0],['ibn-hudhafa',1],['ibn-hudhafa',2],
-    ['umayr',2],['umayr',3],['umayr',5],
+    ['umayr',3],['umayr',4],['umayr',6],
     ['jamuh',4],['jamuh',5],
     ['adi',2],['adi',4],['adi',5],
     ['abu-talha',2],

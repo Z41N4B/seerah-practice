@@ -211,10 +211,10 @@ function renderHome() {
     <div class="cards two">
       <a class="card" href="https://www.youtube.com/playlist?list=PLF8wQ8_AW0Lzvh4GtJaIchfgKpnAdK7bx" target="_blank" rel="noopener" style="--c:var(--purple)"><span class="ic">${icon('scroll')}</span>
         <span><span class="t">An Arabic Seerah poem</span><span class="ar" lang="ar" dir="rtl">مَنْظُومَةُ الْمُنِيرَةِ فِي مُهِمِّ عِلْمِ السِّيرَةِ</span><span class="n">A short poem by Shaykh Dr Salih al-Usaymi. Watch the playlist on YouTube</span></span>${icon('out')}</a>
-      <a class="card" href="https://www.kalamullah.com/Books/When%20The%20Moon%20Split.pdf" target="_blank" rel="noopener" style="--c:var(--navy)"><span class="ic">${icon('book')}</span>
-        <span><span class="t">When the Moon Split</span><span class="n">Read the full story of the Seerah. Tap to download the book (PDF)</span></span>${icon('out')}</a>
-      <a class="card" href="https://www.kalamullah.com/Books/ShamaailTirmidhi-ImamTirmidhi-IntroAndPage1-223.pdf" target="_blank" rel="noopener" style="--c:var(--green)"><span class="ic">${icon('book')}</span>
-        <span><span class="t">Shama’il at-Tirmidhi</span><span class="n">The Prophet’s ﷺ character and appearance. Tap to download the book (PDF)</span></span>${icon('out')}</a>
+      <a class="card" href="https://darussalam.uk/products/when-the-moon-split" target="_blank" rel="noopener" style="--c:var(--navy)"><span class="ic">${icon('book')}</span>
+        <span><span class="t">When the Moon Split</span><span class="n">The full story of the Seerah. See the book at its publisher, Darussalam</span></span>${icon('out')}</a>
+      <a class="card" href="https://sunnah.com/shamail" target="_blank" rel="noopener" style="--c:var(--green)"><span class="ic">${icon('book')}</span>
+        <span><span class="t">Shama’il at-Tirmidhi</span><span class="n">The Prophet’s ﷺ character and appearance. Read it in Arabic and English on sunnah.com</span></span>${icon('out')}</a>
       <a class="card" href="/sahaba/" style="--c:var(--orange)"><span class="ic">${icon('book')}</span>
         <span><span class="t">Where the stories come from</span><span class="n">Many are retold from this book:</span><span class="ar" lang="ar" dir="rtl">صُوَرٌ مِنْ حَيَاةِ الصَّحَابَةِ<br>تَأْلِيفُ الدُّكْتُور عَبْد الرَّحْمٰن رَأْفَت البَاشَا</span></span>${icon('right')}</a>
     </div>`, false);
