@@ -21,9 +21,12 @@
     return (p.fem?'Daughter of ':'Son of ')+f.n+' <span class="ar" lang="ar" dir="rtl">'+f.ar+'</span>'+(f.note?' · '+f.note:'');
   }
 
+  /* How old someone was in a year. The Prophet ﷺ was fifty-three at the Hijra and passed away at sixty-three, ten years later, in 11 AH
+     (Sahih al-Bukhari 3902), so his years in Madinah are counted from the Hijra itself. */
+  function ageIn(p,v){return Math.round(v-p.born)-((p.prophet||p.name==='The Prophet Muhammad ﷺ')&&v>0?1:0)}
   var chart=$('chartbox'), rows=$('rows'), prow=$('prow'), slider=$('slider'), sheet=$('sheet'), sheetBody=$('sheetBody'), find=$('find');
   var state={m:0,sel:null,focus:null,alive:false};
-  var wide=window.matchMedia('(min-width:1000px)');
+  var wide=window.matchMedia('(min-width:1000px)'), narrow=window.matchMedia('(max-width:759.98px)');
   var PBY={};PEOPLE.forEach(function(p,i){p.i=i;PBY[p.id]=p});
 
   /* What is shown: one colour or all, the order, and the zoom. Saved on this device. */
@@ -72,6 +75,13 @@
       h+=room?'<small class="end" style="right:calc('+(100-a).toFixed(2)+'% + 12px)">'+bt+'</small>':'<small class="end start" style="left:calc('+a.toFixed(2)+'% - 8px)">'+bt+'</small>'}
     return h+'<b class="now"></b>';
   }
+  /* On a phone each life has its own full-width bar, from birth to death, that fills up to the picked year. */
+  function lived(p,v){return Math.max(0,Math.min(100,(v-p.born)/(p.died-p.born)*100))}
+  function ownHtml(p){
+    var im=ISLAM[p.id], dot=im&&!im.c&&im.y>p.born&&im.y<=p.died;
+    var b='~'+(p.bornAlt?String(label(p.born)).replace(/ (BH|AH)$/,'')+' or '+label(p.bornAlt):label(p.born));
+    return '<span class="own" aria-hidden="true"><span class="track'+(p.ten||p.wife?' thick':'')+'"><i class="fill"></i>'+(dot?'<i class="mdot'+(im.u?' unsure':'')+'" style="left:'+lived(p,im.y).toFixed(2)+'%"></i>':'')+'</span><span class="ends"><small>Born '+b+'</small><small>'+(p.prophet?'Passed away ':'Died ')+label(p.died)+'</small></span></span><span class="age" aria-hidden="true"><b></b><small></small></span>';
+  }
   /* When they became Muslim, in a few words, for the rows in that order. */
   function whenMuslim(p){
     var im=ISLAM[p.id]; if(!im||p.g==='purple'||p.g==='indigo'){return ''}
@@ -80,7 +90,7 @@
   }
   function rowHtml(p,read,rel,when){
     var tag=p.prophet?'The Seerah, told through the Companions':p.ten?'Promised Paradise':p.wife?'Mother of the Believers':'';
-    return '<li class="row" data-id="'+p.id+'" style="--c:var(--'+p.g+')"><button type="button" class="person"><span class="nm"><b>'+p.en+'</b>'+(read?'<em>'+icon('check')+'<span class="sr">story read</span></em>':'')+(rel?'<span class="rel">'+rel+'</span>':'')+'</span><span class="sub"><span class="ar" lang="ar" dir="rtl">'+p.ar+'</span>'+(tag?'<small>'+tag+'</small>':'')+(when?'<small class="when">'+when+'</small>':'')+'</span><span class="sr">. Born about '+label(p.born)+', died '+(p.dApprox?'about ':'')+label(p.died)+'</span></button><span class="lane" aria-hidden="true">'+lifeHtml(p)+'</span></li>';
+    return '<li class="row" data-id="'+p.id+'" style="--c:var(--'+p.g+')"><button type="button" class="person"><span class="nm"><b>'+p.en+'</b>'+(read?'<em>'+icon('check')+'<span class="sr">story read</span></em>':'')+(rel?'<span class="rel">'+rel+'</span>':'')+'</span><span class="sub"><span class="ar" lang="ar" dir="rtl">'+p.ar+'</span>'+(tag?'<small>'+tag+'</small>':'')+(when?'<small class="when">'+when+'</small>':'')+'</span><span class="sr">. Born about '+label(p.born)+', died '+(p.dApprox?'about ':'')+label(p.died)+'</span></button><span class="lane" aria-hidden="true">'+lifeHtml(p)+'</span>'+ownHtml(p)+'</li>';
   }
   /* In the order they became Muslim, the rows sit under these headings. */
   function sectionOf(p){
@@ -128,7 +138,7 @@
     $('ruler').innerHTML=ticks; $('ruler').classList.toggle('far',range===RANGES.all); $('gridlines').innerHTML=lines;
     slider.min=range.lo; slider.max=range.hi;
     PEOPLE.forEach(function(p){p.row=null});
-    [].forEach.call(chart.querySelectorAll('.row'),function(n){var p=PBY[n.getAttribute('data-id')];p.row=n;p.now=n.querySelector('.now')});
+    [].forEach.call(chart.querySelectorAll('.row'),function(n){var p=PBY[n.getAttribute('data-id')];p.row=n;p.now=n.querySelector('.now');p.fill=n.querySelector('.fill');p.age=n.querySelector('.age')});
     heads=[].slice.call(rows.querySelectorAll('.sec'));
     viewUI(q,fid,later);
     markSelected(state.sel); showMoments();
@@ -152,7 +162,10 @@
    '<b class="lgyr">~23 BH</b>About when they were born. The ~ means it is an estimate',
    '<b class="lgyr">2–4</b>Tap a person to see the scenes of their story, by number, under their line. Tap a number to open that scene',
    '<b class="lgyr">32 AH</b>The year they died. BH means before the Hijra, and AH means after it'
-  ].forEach(function(t){var li=document.createElement('li');li.innerHTML=t;keylist.appendChild(li)});
+  ].forEach(function(t,i){var li=document.createElement('li');li.innerHTML=t;if(i===2||i===6){li.className='onwide'}keylist.appendChild(li);
+    /* On a phone each life is a bar of its own that fills up. */
+    if(i===1){var f=document.createElement('li');f.className='onphone';f.innerHTML='<i style="height:8px;background:linear-gradient(90deg,var(--ink-soft) 60%,var(--rule) 60%)"></i>Each bar is one whole life, from birth to death. The dark part is how much of it had passed by the year you picked. A long life and a short life have bars of the same length';keylist.appendChild(f)}
+  });
 
   var showAll=$('showall'), aliveBtn=$('alivebtn'), viewNote=$('viewnote');
   function pressed(sel,attr,val){[].forEach.call(document.querySelectorAll(sel),function(b){b.setAttribute('aria-pressed',String(b.getAttribute(attr)===val))})}
@@ -227,6 +240,26 @@
   window.addEventListener('resize',chipEnds);
   function eventsAt(v){return EVENTS.filter(function(e){return e.v===v}).map(function(e){return e.n})}
 
+  /* The phone's year picker: one event at a time, with arrows, and a menu of them all. */
+  var evSel=$('evSel');
+  evSel.innerHTML='<option value="" disabled hidden>Pick an event</option>'+years.map(function(v){return '<option value="'+v+'">'+eventsAt(v).join(' · ')+(v===0?'':' ('+label(v)+')')+'</option>'}).join('');
+  evSel.addEventListener('change',function(){goYear(Number(evSel.value))});
+  function lastYear(){return range.last!=null?range.last:range.hi}
+  function nextEvent(d){
+    var l=years.filter(function(y){return d<0?y<state.m&&y>=range.lo:y>state.m&&y<=lastYear()});
+    return l.length?(d<0?l[l.length-1]:l[0]):null;
+  }
+  $('evPrev').addEventListener('click',function(){var y=nextEvent(-1);if(y!==null){goYear(y)}});
+  $('evNext').addEventListener('click',function(){var y=nextEvent(1);if(y!==null){goYear(y)}});
+  function stepUI(v,yr){
+    var e=EVENTS.filter(function(x){return x.v===v});
+    $('evName').textContent=!e.length?yr:e.map(function(x){return e.length>2?x.s:x.n}).join(' · ');
+    $('evYear').textContent=!e.length?'Tap to pick an event':v===0?'The Hijri years start here':yr;
+    $('evName').classList.toggle('long',$('evName').textContent.length>30);
+    evSel.value=e.length?String(v):'';
+    $('evPrev').disabled=nextEvent(-1)===null; $('evNext').disabled=nextEvent(1)===null;
+  }
+
   /* Move the year line: everyone alive then shows their age on it, and the others go quiet. */
   function setMarker(v){
     v=Math.max(range.lo,Math.min(range.hi,Math.round(v)));
@@ -236,7 +269,10 @@
     all.forEach(function(p){
       var on=v>=p.born&&v<=p.died; if(on&&p!==PBY.prophet){alive++}
       p.row.classList.toggle('off',!on);
-      p.now.textContent=on?Math.round(v-p.born):'';
+      p.now.textContent=on?ageIn(p,v):'';
+      p.fill.style.width=lived(p,v).toFixed(2)+'%';
+      p.age.firstChild.textContent=on?ageIn(p,v):'';
+      p.age.lastChild.textContent=on?(ageIn(p,v)===1?'year old':'years old'):v<p.born?'not born yet':'passed away';
     });
     /* Each heading counts the people on show under it, and goes when there are none. */
     heads.forEach(function(n){
@@ -246,7 +282,7 @@
     var yr=v===0?'Hijra':(v<0?(-v)+' years before the Hijra':'Year '+v+' AH');
     slider.setAttribute('aria-valuetext',yr);
     $('yr').textContent=yr; $('knob').textContent=label(v);
-    $('evt').textContent=eventsAt(v).join(' · ');
+    $('evt').textContent=eventsAt(v).join(' · '); stepUI(v,yr);
     $('count').textContent=alive+' of '+shown.length+' alive';
     pressed('.chip','data-v',String(v));
     /* Keep the picked event in sight in its row, or the last event before the picked year. */
@@ -268,7 +304,7 @@
   function span(p){
     var b='about '+label(p.born), d=(p.dApprox?'about ':'')+label(p.died);
     if(p.bornAlt){return 'Born about '+label(p.born)+' or '+label(p.bornAlt)+', died '+d+' (about '+Math.round(p.died-p.born)+' or '+Math.round(p.died-p.bornAlt)+' years)'}
-    return 'Born '+b+', died '+d+' (about '+Math.round(p.died-p.born)+' years)';
+    return 'Born '+b+', died '+d+' (about '+ageIn(p,p.died)+' years)';
   }
   function markSelected(id){
     [].forEach.call(chart.querySelectorAll('.row'),function(n){n.classList.toggle('sel',id!==null&&n.getAttribute('data-id')===id)});
@@ -291,8 +327,9 @@
   function showMoments(){
     [].forEach.call(rows.querySelectorAll('.moments'),function(n){n.parentNode.classList.remove('told');n.remove()});
     var p=PBY[state.sel]; if(!p||p.prophet||!p.row||!STORY[p.id]){return}
-    var lane=p.row.querySelector('.lane'), w=lane.clientWidth, groups=[], last=null;
-    STORY[p.id].scenes.map(function(s,i){return {s:s,i:i,x:pct(s.v)/100*w}})
+    /* On a phone they sit along the person's own bar. */
+    var lane=p.row.querySelector(narrow.matches?'.own':'.lane'), w=lane.clientWidth, groups=[], last=null;
+    STORY[p.id].scenes.map(function(s,i){return {s:s,i:i,x:(narrow.matches?lived(p,s.v):pct(s.v))/100*w}})
       .filter(function(m){return m.s.v>=p.born&&m.s.v<=p.died&&m.s.v>=range.lo&&m.s.v<=range.hi})
       .sort(function(a,b){return a.s.v-b.s.v||a.i-b.i})
       .forEach(function(m){if(last&&m.x-last[0].x<44){last.push(m)}else{groups.push(last=[m])}});
@@ -332,7 +369,7 @@
       var note,on=false;
       if(e.v<p.born){note='not yet born'}
       else if(e.v>p.died){note='had passed away'}
-      else{note='aged about '+Math.round(e.v-p.born)+(p.bornAlt&&e.v>p.bornAlt?' or '+Math.round(e.v-p.bornAlt):'');on=true}
+      else{note='aged about '+ageIn(p,e.v)+(p.bornAlt&&e.v>p.bornAlt?' or '+Math.round(e.v-p.bornAlt):'');on=true}
       h+='<li class="'+(on?'':'off')+'"><button class="evbtn" type="button" data-v="'+e.v+'"><span class="pip'+(on?' on':'')+'"></span><span class="name">'+e.n+' <small>('+label(e.v)+')</small></span><em>'+note+'</em></button></li>';
     });
     h+='</ul>';
@@ -347,16 +384,22 @@
     loadStory(p.id).then(function(){
       var box=document.getElementById('sceneList');
       if(state.sel===p.id&&box){box.innerHTML=storyListHtml(p.id)}
-      if(state.sel===p.id){showMoments();if(p.row&&!p.prophet){p.row.scrollIntoView({block:'nearest'})}}
+      if(state.sel===p.id){showMoments();if(p.row&&!p.prophet&&!narrow.matches){p.row.scrollIntoView({block:'nearest'})}}
     },function(){var box=document.getElementById('sceneList');if(state.sel===p.id&&box){box.innerHTML='<p class="todo">The scenes could not be loaded. Please check your connection.</p>'}});
     sheet.classList.add('open');
     document.body.classList.add('sheet-open');
-    if(p.row&&!p.prophet){p.row.scrollIntoView({block:'nearest'})}
+    if(narrow.matches){cardPage(true)}
+    else if(p.row&&!p.prophet){p.row.scrollIntoView({block:'nearest'})}
     document.getElementById('closeBtn').addEventListener('click',closeSheet);
     document.getElementById('closeBtn').focus({preventScroll:true});
     var eb=sheetBody.querySelectorAll('.evbtn');
     for(var j=0;j<eb.length;j++){
-      eb[j].addEventListener('click',function(){goYear(Number(this.getAttribute('data-v')),true)});
+      eb[j].addEventListener('click',function(){
+        var y=Number(this.getAttribute('data-v'));
+        /* The card hides the timeline on a phone, so close it and show the person in that year. */
+        if(narrow.matches){sheetFrom=null;closeSheet();goYear(y);(p.prophet?chart:p.row).scrollIntoView({block:p.prophet?'start':'center'});p.row.querySelector('.person').focus({preventScroll:true})}
+        else{goYear(y,true)}
+      });
     }
     var pl=sheetBody.querySelectorAll('.plink');
     for(var k=0;k<pl.length;k++){
@@ -364,11 +407,24 @@
     }
   }
   var sheetFrom=null;
+  /* On a phone the card fills the screen, so the page behind is out of reach and the phone's Back button closes the card. */
+  function cardPage(on){
+    [].forEach.call(document.querySelectorAll('main,header.top'),function(n){n.inert=on});
+    var mine=!!(history.state&&history.state.card);
+    if(on&&!mine){history.scrollRestoration='manual';history.pushState({card:true},'')}
+    else if(!on&&mine){history.back()}
+  }
+  window.addEventListener('popstate',function(){
+    var st=history.state||{};
+    if(!st.card&&!st.story){history.scrollRestoration='auto';if(narrow.matches&&!location.hash&&sheet.classList.contains('open')){closeSheet()}}
+  });
+  if(history.state&&history.state.card){history.replaceState(null,'')}
   sheetBody.addEventListener('click',function(e){var b=e.target.closest('[data-page]');if(b&&state.sel){openStory(state.sel,Number(b.getAttribute('data-page')))}});
   function closeSheet(){
     state.sel=null; showMoments();
     sheet.classList.remove('open');
     document.body.classList.remove('sheet-open');
+    cardPage(false);
     markSelected(null);
     if(sheetFrom&&sheetFrom.isConnected){sheetFrom.focus({preventScroll:true})}
     sheetFrom=null;
@@ -462,7 +518,7 @@
   function miniBar(d,i){
     var span=d.died-d.born, cur=d.scenes[i], dots='';
     d.scenes.forEach(function(s,k){dots+='<i class="md'+(k===i?' on':'')+'" style="left:'+Math.max(0,Math.min(100,((s.v-d.born)/span)*100)).toFixed(1)+'%"></i>'});
-    return '<div class="mini" aria-label="Where this scene falls in this life"><div class="mtrack">'+dots+'</div><div class="mlab"><span>Born about '+label(d.born)+'</span><span><b>'+(d.noAge||cur.v<d.born?'':'Aged about '+Math.round(cur.v-d.born))+'</b></span><span>Died '+label(d.died)+'</span></div></div>';
+    return '<div class="mini" aria-label="Where this scene falls in this life"><div class="mtrack">'+dots+'</div><div class="mlab"><span>Born about '+label(d.born)+'</span><span><b>'+(d.noAge||cur.v<d.born?'':'Aged about '+ageIn(d,cur.v))+'</b></span><span>Died '+label(d.died)+'</span></div></div>';
   }
   function qBox(q){return '<div class="quote">'+(q.ar?'<div class="ar" lang="ar" dir="rtl">'+q.ar+'</div>':'')+'<div class="qen">“'+q.en+'”</div><small>'+q.by+'</small></div>'}
   /* A {q} in the text is where the next quote goes: the text up to it, the whole quote, then the text carries on underneath.
@@ -490,7 +546,7 @@
     }else if(pg.t==='scene'){
       var s=d.scenes[pg.i];
       h+='<div class="art">'+ART[s.art]()+'</div>';
-      h+='<div class="pills"><span class="pill">'+s.when+'</span>'+(d.noAge||s.v<d.born?'':'<span class="pill">Aged about '+Math.round(s.v-d.born)+'</span>')+(s.pg?'<span class="pill">Book p. '+s.pg+'</span>':((s.ssrc||d.src)?'<span class="pill">'+(s.ssrc||d.src)+'</span>':''))+(s.from?'<span class="pill">From '+s.fname+'\'s story</span>':'')+'</div>';
+      h+='<div class="pills"><span class="pill">'+s.when+'</span>'+(d.noAge||s.v<d.born?'':'<span class="pill">Aged about '+ageIn(d,s.v)+'</span>')+(s.pg?'<span class="pill">Book p. '+s.pg+'</span>':((s.ssrc||d.src)?'<span class="pill">'+(s.ssrc||d.src)+'</span>':''))+(s.from?'<span class="pill">From '+s.fname+'\'s story</span>':'')+'</div>';
       if(s.parts){
         s.parts.forEach(function(x,k){
           h+=(k?'<h3 class="ph">':'<h2 class="sh">')+x.title+(k?'</h3>':'</h2>')+(k?'<div class="pills"><span class="pill">'+x.when+'</span></div>':'');

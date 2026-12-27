@@ -186,7 +186,6 @@ h3{font-family:var(--font-display);font-weight:600;font-size:1rem;margin:18px 0 
 .chiprow .chips{flex:1 1 0;min-width:0}
 .chipgo{flex:none;display:grid;place-items:center;width:40px;height:40px;padding:0;border:1px solid var(--rule);border-radius:50%;background:var(--paper-2);color:var(--ink);cursor:pointer}
 .chipgo:disabled{opacity:.35;cursor:default}
-@media (max-width:759.98px){.chipgo{display:none}}
 .viewline{margin-bottom:10px}
 .picks{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}
 .pick{flex:1 1 230px;display:flex;align-items:center;gap:8px;min-width:0;min-height:46px;padding:0 8px 0 16px;border:1px solid var(--rule);border-radius:999px;background:var(--paper-2)}
@@ -270,6 +269,31 @@ h3{font-family:var(--font-display);font-weight:600;font-size:1rem;margin:18px 0 
 .sec span{color:var(--ink-soft);font-weight:700;font-size:.9rem}
 .none{position:relative;z-index:3;padding:24px 0;background:var(--paper);color:var(--ink-soft)}
 html.pblue #prow .row{--c:var(--navy)!important}
+/* ---------- the phone's year picker and life bars, off on wider screens ---------- */
+.phint,.stepper,.own,.age,#keyPanel .keylist .onphone{display:none}
+.phint{margin:0 0 6px;font-weight:700}
+.stepper{align-items:center;gap:8px}
+.stepper .chipgo{width:48px;height:48px}
+.evpick{position:relative;flex:1;min-width:0;min-height:64px;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:4px 10px;border:1px solid var(--rule);border-radius:16px;background:var(--paper-2);text-align:center;line-height:1.2}
+.evpick b{max-width:100%;font-family:var(--font-display);font-size:1.08rem;text-wrap:balance}
+.evpick b.long{font-size:.9rem;line-height:1.15}
+.evpick small{display:flex;align-items:center;gap:4px;font-size:.84rem;font-weight:700;color:var(--ink-soft)}
+.evpick small .i{width:14px;height:14px}
+.evpick select{position:absolute;inset:0;width:100%;height:100%;opacity:0;font-size:1rem;cursor:pointer}
+.evpick:focus-within{outline:2px solid var(--gold);outline-offset:1px}
+.own{position:relative;margin:8px 0 0 12px}
+.track{position:relative;display:block;height:8px;border-radius:8px;background:color-mix(in srgb,var(--c) 24%,var(--paper))}
+.track.thick{height:12px}
+.fill{position:absolute;inset:0 auto 0 0;border-radius:inherit;background:var(--c)}
+.track .mdot{position:absolute;top:50%;width:15px;height:15px;transform:translate(-50%,-50%);border:2px solid var(--paper);border-radius:50%;background:var(--c)}
+.track .mdot.unsure{background:color-mix(in srgb,var(--c) 45%,var(--paper))}
+.ends{display:flex;justify-content:space-between;gap:8px;margin-top:4px;font-size:.8rem;color:var(--ink-soft);font-variant-numeric:tabular-nums}
+.ends small{font-size:inherit}
+.age{flex-direction:column;align-items:center;justify-content:center;align-self:center;min-height:56px;text-align:center;line-height:1.1}
+.age b{font-family:var(--font-display);font-size:1.6rem;font-variant-numeric:tabular-nums}
+.age small{font-size:.74rem;font-weight:700;color:var(--ink-soft)}
+.row.off .track{opacity:.45}
+.own.told{margin-bottom:38px}
 @media (max-width:759.98px){
   .headbtns{flex-wrap:nowrap;gap:6px;width:100%}
   .srcbtn{flex:1 1 auto;justify-content:center;gap:5px;padding-inline:8px;font-size:.82rem;white-space:nowrap}
@@ -281,11 +305,21 @@ html.pblue #prow .row{--c:var(--navy)!important}
   .person::before{top:4px;bottom:2px}
   .nm,.sub{width:fit-content;max-width:100%;background:var(--paper)}
   .row.sel .nm,.row.sel .sub{background:none}
-  .lane{height:48px}
   #prow .sub{display:none}
-  .heartbtn{left:auto;right:-10px;top:-4px;transform:none}
-  .ruler.far span:nth-child(odd){display:none}
-  body.sheet-open .row{scroll-margin-bottom:56vh}
+  .heartbtn{left:auto;right:62px;top:0;transform:none}
+  /* A phone is too narrow for one ruler shared by 385 years, so each life has its own bar and the years are picked by event. */
+  .lane,.grid,.chiprow,.axis.years,#yr,#evt{display:none}
+  .phint{display:block}
+  #keyPanel .keylist .onphone{display:grid}
+  #keyPanel .keylist .onwide{display:none}
+  .stepper{display:flex}
+  .row{grid-template-columns:minmax(0,1fr) 62px;column-gap:10px;padding:12px 0 10px}
+  .person{grid-column:1;grid-row:1}
+  .own{grid-column:1;grid-row:2;display:block}
+  .age{grid-column:2;grid-row:1/3;display:flex}
+  #prow .row{padding:6px 0 8px}
+  .readout{margin:8px 0 2px;justify-content:space-between}
+  .chartbox .row,.chartbox .person{scroll-margin-top:240px}
 }
 @media (max-height:520px){.bar{position:static}}
 .row{scroll-margin:230px 0 90px}
@@ -293,6 +327,14 @@ html.pblue #prow .row{--c:var(--navy)!important}
 .sheet{position:fixed;left:0;right:0;bottom:0;z-index:50;max-height:min(80dvh,720px);overflow-y:auto;overscroll-behavior:contain;background:var(--sheet);border-top:1px solid var(--rule);border-radius:24px 24px 0 0;box-shadow:0 -8px 28px rgba(0,0,0,.2);padding-block:18px calc(20px + env(safe-area-inset-bottom,0px));transform:translateY(105%);visibility:hidden;transition:transform .25s ease,visibility 0s .25s}
 .sheet.open{transform:none;visibility:visible;transition:transform .25s ease}
 @media (max-width:999.98px){.sheet{max-height:52vh}body.sheet-open{padding-bottom:54vh}}
+/* On a phone the card fills the screen, and its close button stays in the corner. */
+@media (max-width:759.98px){
+  .sheet{top:0;max-height:none;border:0;border-radius:0;box-shadow:none;padding-top:calc(18px + env(safe-area-inset-top,0px))}
+  .sheet .close{position:fixed;z-index:2;top:calc(10px + env(safe-area-inset-top,0px));width:48px;height:48px;font-size:1.6rem;box-shadow:0 2px 8px rgba(0,0,0,.18)}
+  .sheet .who{padding-right:56px}
+  html:has(body.sheet-open){overflow:hidden}
+  body.sheet-open{padding-bottom:0}
+}
 .gorow{display:flex;gap:8px;margin-top:14px}
 .gorow .btn:first-child{flex:1}
 .readtog{min-height:46px}

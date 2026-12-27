@@ -45,7 +45,9 @@
   </div>
   <div class="viewline" hidden><p class="viewnote" id="viewnote" role="status"></p><button type="button" class="vbtn" id="showall" hidden>Back to the full timeline</button></div>
   <section class="chartbox" id="chartbox" aria-label="Timeline of the Companions">
+    <p class="phint">Pick an event to see how old everyone was.</p>
     <div class="bar" id="bar">
+      <div class="stepper"><button type="button" class="chipgo" id="evPrev" aria-label="Event before"><svg class="i" aria-hidden="true"><use href="/icons.svg#left"/></svg></button><label class="evpick"><b id="evName">The Hijra to Madinah</b><small><span id="evYear"></span><svg class="i" aria-hidden="true"><use href="/icons.svg#down"/></svg></small><select id="evSel" aria-label="Pick an event"></select></label><button type="button" class="chipgo" id="evNext" aria-label="Event after"><svg class="i" aria-hidden="true"><use href="/icons.svg#right"/></svg></button></div>
       <div class="readout"><strong id="yr">Hijra</strong><span class="evt" id="evt"></span><span class="count" id="count"></span><button type="button" class="alivebtn" id="alivebtn">Show only them</button></div>
       <div class="axis"><span class="axisname">Slide to pick a year</span><div class="axislane"><input id="slider" type="range" min="-75" max="310" step="1" value="0" aria-label="Year, counted from the Hijra"><output class="knob" id="knob" for="slider" aria-hidden="true">Hijra</output></div></div>
       <div class="chiprow"><button type="button" class="chipgo" id="chipPrev" aria-label="Earlier events"><svg class="i" aria-hidden="true"><use href="/icons.svg#left"/></svg></button><div class="chips" id="chips"></div><button type="button" class="chipgo" id="chipNext" aria-label="Later events"><svg class="i" aria-hidden="true"><use href="/icons.svg#right"/></svg></button></div>
