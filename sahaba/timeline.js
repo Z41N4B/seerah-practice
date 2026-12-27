@@ -89,7 +89,7 @@
     return 'Muslim '+(im.c?'as a child, ':'')+(im.y===0?'in the year of the Hijra':'about '+label(im.y))+(im.u?' (not sure)':'');
   }
   function rowHtml(p,read,rel,when){
-    var tag=p.prophet?'The Seerah, told through the Companions':p.ten?'Promised Paradise':p.wife?'Mother of the Believers':'';
+    var tag=p.prophet?'The Seerah, told through the Companions':p.ten?'Promised Paradise':p.wife?'Mother of the Believers':p.tag||'';
     return '<li class="row" data-id="'+p.id+'" style="--c:var(--'+p.g+')"><button type="button" class="person"><span class="nm"><b>'+p.en+'</b>'+(read?'<em>'+icon('check')+'<span class="sr">story read</span></em>':'')+(rel?'<span class="rel">'+rel+'</span>':'')+'</span><span class="sub"><span class="ar" lang="ar" dir="rtl">'+p.ar+'</span>'+(tag?'<small>'+tag+'</small>':'')+(when?'<small class="when">'+when+'</small>':'')+'</span><span class="sr">. Born about '+label(p.born)+', died '+(p.dApprox?'about ':'')+label(p.died)+'</span></button><span class="lane" aria-hidden="true">'+lifeHtml(p)+'</span>'+ownHtml(p)+'</li>';
   }
   /* In the order they became Muslim, the rows sit under these headings. */
@@ -351,6 +351,7 @@
     state.sel=p.id;
     markSelected(p.id);
     var tag='';
+    if(p.tag){tag='<p class="meta"><strong>'+p.tag+'</strong></p>'}
     if(p.ten){tag='<p class="meta"><strong>One of the ten promised Paradise</strong></p>'}
     if(p.wife){tag='<p class="meta"><strong>Mother of the Believers, wife of the Prophet ﷺ</strong></p>'}
     var h='<button class="close" type="button" aria-label="Close" id="closeBtn">&times;</button>';

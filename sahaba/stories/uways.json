@@ -1,0 +1,342 @@
+{
+ "short": "Uways",
+ "name": "Uways al-Qarani",
+ "ar": "أويس القرني",
+ "born": -15,
+ "died": 37,
+ "noAge": true,
+ "rad": "رحمه الله",
+ "src": "From Sahih Muslim and Musnad Ahmad",
+ "tnote": "Written from the classical books, in simple words: Sahih Muslim (2542), Musnad Ahmad (266), al-Mustadrak of al-Hakim (5716, 5719, 5720, 5722 and 5728), al-Tabaqat of Ibn Sa'd (volume 6, pages 204–207), Siyar A'lam al-Nubala (volume 4, pages 19–33) and al-Isabah (volume 1, pages 359–362). No book gives his age. Most say that he died in 37 AH at Siffin, and others say that he died earlier, of an illness on the way back from Azerbaijan. Imam Malik doubted that there was such a man, but al-Dhahabi answers that he is well known, and the hadith about him is in Sahih Muslim. Many stories are told about Uways that scholars did not accept. These are left out: his meeting with Harim ibn Hayyan, the long description of how he looked, and the story that he broke his own teeth. It is often said that caring for his mother kept him from meeting the Prophet ﷺ. This is a later saying, and it has no proven chain.",
+ "cover": {
+  "art": "yemen",
+  "quotes": [
+   {
+    "ar": "إِنَّ خَيْرَ التَّابِعِينَ رَجُلٌ يُقَالُ لَهُ: أُوَيْسٌ، وَلَهُ وَالِدَةٌ",
+    "en": "The best of the Followers is a man called Uways, and he has a mother.",
+    "by": "The Prophet ﷺ (Musnad Ahmad 266; also in Sahih Muslim 2542)"
+   }
+  ],
+  "kid": "Uways was poor. Hardly anyone knew his name. He lived in Yemen, and he never met the Prophet ﷺ. But the Prophet ﷺ knew about him! {q} he said. What was so special about Uways? Come and find out.",
+  "adult": "Uways ibn Amir came from Qaran, a clan of the tribe of Murad in Yemen. He was alive in the time of the Prophet ﷺ but never met him, so he is one of the Followers, the tabi'een. He had no money and no fame, and he did not want any. Yet the Prophet ﷺ told his companions: {q}",
+  "facts": [
+   "From Yemen, then lived in Kufah",
+   "Never met the Prophet ﷺ",
+   "Good to his mother",
+   "Umar asked for his prayers"
+  ]
+ },
+ "scenes": [
+  {
+   "v": 5,
+   "when": "In the time of the Prophet ﷺ",
+   "title": "A son in Yemen",
+   "art": "tb_amm",
+   "ssrc": "Sahih Muslim 2542; al-Mustadrak 5719",
+   "quotes": [
+    {
+     "ar": "لَهُ وَالِدَةٌ هُوَ بِهَا بَرٌّ",
+     "en": "He has a mother, and he is good to her.",
+     "by": "The Prophet ﷺ"
+    }
+   ],
+   "kid": "In Yemen, far from Madinah, a man named Uways lived with his mother. She was the only family he had there. He looked after her with love. No one wrote poems about it. No one gave him a prize. But Allah saw it. And Allah's Messenger ﷺ told people about him: {q}",
+   "adult": "The sound reports tell us little about his life in Yemen, but they tell us what mattered in it. He left no one behind there except a mother. {q} the Prophet ﷺ said of him. Out of everything that could be said about a man, this was chosen: his mother, and his goodness to her.",
+   "word": [
+    "Yemen",
+    "A land in the south of Arabia."
+   ],
+   "think": "What good thing can you do for your mother or father today?"
+  },
+  {
+   "v": 9,
+   "when": "In Madinah (the books give no year)",
+   "title": "The Prophet ﷺ speaks of him",
+   "art": "ab_mosque",
+   "ssrc": "Sahih Muslim 2542; al-Mustadrak 5719",
+   "quotes": [
+    {
+     "ar": "لَوْ أَقْسَمَ عَلَى اللَّهِ لَأَبَرَّهُ، فَإِنِ اسْتَطَعْتَ أَنْ يَسْتَغْفِرَ لَكَ فَافْعَلْ",
+     "en": "If he swore an oath by Allah, Allah would make it come true. If you can have him ask forgiveness for you, then do so.",
+     "by": "The Prophet ﷺ"
+    }
+   ],
+   "kid": "In Madinah the Prophet ﷺ told Umar and the others about a man they had never seen. He would come from Yemen one day with the people who came to help the Muslims. His name was Uways. Allah loved him so much that He answered his prayers! {q} said the Prophet ﷺ. Umar remembered every word.",
+   "adult": "The Prophet ﷺ gave them his name, his father's name, his tribe and his clan. He told them of an illness that had left him, except for one small mark, and of his mother. {q} Umar, one of the greatest of the companions, was being told to ask a prayer from an unknown man of Yemen. He did not forget it.",
+   "word": [
+    "Ask forgiveness",
+    "To ask Allah to forgive mistakes. In Arabic, istighfar."
+   ],
+   "think": "Who could you ask to make a dua for you?"
+  },
+  {
+   "v": 15,
+   "when": "When Umar was the leader (13 to 23 AH)",
+   "title": "Is Uways among you?",
+   "art": "ar_caravan",
+   "ssrc": "Sahih Muslim 2542; al-Mustadrak 5719",
+   "quotes": [
+    {
+     "ar": "أَفِيكُمْ أُوَيْسُ بْنُ عَامِرٍ؟",
+     "en": "Is Uways ibn Amir among you?",
+     "by": "Umar"
+    }
+   ],
+   "kid": "The Prophet ﷺ had passed away. Now Umar was the leader of all the Muslims. Whenever people came from Yemen, he went to them and asked: {q} No, they said. Another group came. And he asked them too. No. But Umar did not give up. He went from one group to the next, looking for the man the Prophet ﷺ had told him about.",
+   "adult": "Groups of helpers kept coming from Yemen to join the Muslim armies. Each time, the leader of the believers went to them himself with one question: {q} He walked from one party of travellers to the next, asking for anyone from Qaran. He was looking for a poor man, only because the Prophet ﷺ had spoken of him.",
+   "word": [
+    "Leader of the believers",
+    "A name for the ruler of the Muslims. In Arabic, amir al-mu'minin."
+   ],
+   "think": "What would you keep looking for and never give up?"
+  },
+  {
+   "v": 16,
+   "when": "When Umar was the leader",
+   "title": "The little spot",
+   "art": "ar_coins2",
+   "ssrc": "Musnad Ahmad 266",
+   "quotes": [
+    {
+     "ar": "فَدَعَوْتُ اللهَ عَزَّ وَجَلَّ، فَأَذْهَبَهُ عَنِّي إِلَّا مَوْضِعَ الدِّرْهَمِ مِنْ سُرَّتِي لِأَذْكُرَ بِهِ رَبِّي",
+     "en": "I prayed to Allah, and He took it away from me, except for a spot the size of a dirham by my navel, so that I would remember my Lord by it.",
+     "by": "Uways"
+    }
+   ],
+   "kid": "One day the answer was yes! What is your name? asked Umar. Uways. Do you have a mother? Yes. Did you have white marks on your skin? Yes, said Uways. {q} A small spot, as big as a silver coin. When he saw it, he remembered how Allah had made him well. It was him! Umar had found him.",
+   "adult": "Umar checked each sign: the name, the mother, the whiteness on his skin. Uways had once had an illness that takes away the colour of the skin. {q} he said. Most people would want every trace of an illness to be gone. For Uways the one mark that stayed was a reminder of the mercy of Allah.",
+   "word": [
+    "Dirham",
+    "A silver coin."
+   ],
+   "think": "What helps you to remember the good things that Allah has given you?"
+  },
+  {
+   "v": 16,
+   "when": "The same day",
+   "title": "You have more right",
+   "art": "ib_stirrup",
+   "ssrc": "Musnad Ahmad 266; Siyar 4/22–23",
+   "quotes": [
+    {
+     "ar": "أَنْتَ أَحَقُّ أَنْ تَسْتَغْفِرَ لِي، أَنْتَ صَاحِبُ رَسُولِ اللهِ",
+     "en": "You have more right to ask forgiveness for me. You are the companion of the Messenger of Allah.",
+     "by": "Uways"
+    }
+   ],
+   "kid": "Ask Allah to forgive me, said Umar. Uways was so surprised! Umar was the leader of the whole land. {q} said Uways. Then Umar told him what the Prophet ﷺ had said. So Uways prayed for him. You are my brother, said Umar. Do not leave me! But Uways did not want people to make a fuss of him. He slipped quietly into the crowd.",
+   "adult": "When Umar asked for his prayer, Uways answered: {q} It was humility on both sides. Umar told him the words of the Prophet ﷺ, and Uways prayed for him. It is told that Umar said: You are my brother, do not part from me. But he slipped away among the people, and no one knew where he had gone.",
+   "word": [
+    "Humble",
+    "Not thinking that you are better than others."
+   ],
+   "think": "How do you feel when people praise you?"
+  },
+  {
+   "v": 17,
+   "when": "When Umar was the leader",
+   "title": "One of the ordinary people",
+   "art": "su_river",
+   "ssrc": "al-Mustadrak 5719; Sahih Muslim 2542",
+   "quotes": [
+    {
+     "ar": "لَأَنْ أَكُونَ فِي غَبْرَاءِ النَّاسِ أَحَبُّ إِلَيَّ",
+     "en": "I would rather be among the ordinary people.",
+     "by": "Uways"
+    }
+   ],
+   "kid": "Where are you going? Umar had asked him. To Kufah, said Uways. Umar wanted to help. Shall I write to the governor there, so that he looks after you? It would have been easy to say yes! But Uways said no. {q} So he lived in Kufah in a poor little house with very few things. And he was happy that way.",
+   "adult": "Umar had offered him a letter to the governors of Kufah, so that they would take good care of him. {q} he said. The next year a man of high rank from Kufah came on hajj, and Umar asked him about Uways. He had left him in a shabby house, he said, with few belongings. Umar told him too what the Prophet ﷺ had said.",
+   "word": [
+    "Kufah",
+    "A city in Iraq that the Muslims built."
+   ],
+   "think": "Can you do something good today and tell nobody?"
+  },
+  {
+   "v": 18,
+   "when": "In Kufah",
+   "title": "No cloak to wear",
+   "art": "sd_jubba",
+   "ssrc": "al-Mustadrak 5720; al-Tabaqat 6/204",
+   "quotes": [
+    {
+     "ar": "لَمْ يَكُنْ لِي رِدَاءٌ فَهُوَ الَّذِي مَنَعَنِي مِنْ إِتْيَانِكُمْ",
+     "en": "I had no cloak. That is what kept me from coming to you.",
+     "by": "Uways"
+    }
+   ],
+   "kid": "In Kufah some friends used to sit in a circle and remember Allah. When Uways spoke, his words went straight to their hearts. One day he did not come. Usayr went to his house. Where were you? he asked. {q} said Uways. So Usayr gave him his own cloak! Some people made fun of Uways and said that he must have tricked someone to get it. Usayr told them off. Leave him alone, he said. You are hurting him!",
+   "adult": "Usayr ibn Jabir used to sit with him in a circle where they remembered Allah. He said that the words of Uways touched their hearts as no one else's did. When Uways stopped coming, Usayr went to look for him. {q} Usayr gave him his own. Uways did not want to take it, because he knew what people would say, and they did say it. Usayr went to them and spoke sharply: What do you want from this man? You have hurt him.",
+   "word": [
+    "Cloak",
+    "A large piece of cloth worn over the other clothes."
+   ],
+   "think": "What can you do when someone is being laughed at?"
+  },
+  {
+   "v": 19,
+   "when": "In Kufah",
+   "title": "The man who used to laugh",
+   "art": "zh_door",
+   "ssrc": "Siyar 4/22–23; al-Tabaqat 6/205",
+   "quotes": [
+    {
+     "ar": "مَا يُجْزَى كُلُّ عَبْدٍ إِلاَّ بِعَمَلِهِ",
+     "en": "Each servant of Allah is repaid only for what he does.",
+     "by": "Uways"
+    }
+   ],
+   "kid": "One of the people who laughed at Uways went to see Umar. Umar told him what the Prophet ﷺ had said about Uways. The man could not believe it! He went straight to Uways, even before he went home. Please ask Allah to forgive me, he said. Uways asked for two promises: Do not laugh at me again, and do not tell anyone what Umar told you. Then he prayed for him. He was not angry at all. Later he told Usayr: {q}",
+   "adult": "A man of Kufah who used to mock him heard from Umar what the Prophet ﷺ had said. He came to Uways before he had even seen his own family. Uways first made him promise to stop mocking him, and to tell no one what he had heard. Then he asked forgiveness for him. But the news spread through Kufah. {q} Uways told Usayr. And again he slipped away, to where people did not know him.",
+   "word": [
+    "Mock",
+    "To laugh at someone in an unkind way."
+   ],
+   "think": "Is there someone you could forgive today?"
+  },
+  {
+   "v": 25,
+   "when": "In Kufah",
+   "title": "For everyone who is hungry",
+   "art": "ar_food",
+   "ssrc": "al-Mustadrak 5722; Siyar 4/30",
+   "quotes": [
+    {
+     "ar": "اللَّهُمَّ إِنِّي أَعْتَذِرُ إِلَيْكَ مِنْ كُلِّ كَبِدٍ جَائِعَةٍ",
+     "en": "O Allah, I say sorry to You for everyone who is hungry.",
+     "by": "Uways, as told by Sufyan ath-Thawri"
+    }
+   ],
+   "kid": "It is told that when evening came, Uways looked at the food and drink that were left in his house. Then he gave them away to poor people. He did not keep anything for tomorrow! And still he thought about all the people he could not help. {q} he used to pray. He had so little. But he cared so much.",
+   "adult": "Later scholars passed on these stories about him, though their chains are not strong. In the evening he gave away whatever food and drink was left in his house. {q} he would say, for he had nothing except what was on his back and in his stomach. It is also told that he would spend one whole night in bowing, and another whole night in prostration.",
+   "word": [
+    "Charity",
+    "Giving to others for the sake of Allah."
+   ],
+   "think": "What could you share, even if you only have a little?"
+  },
+  {
+   "v": 37,
+   "when": "37 AH, many scholars say",
+   "title": "Known to Allah",
+   "art": "ub_dusk",
+   "ssrc": "al-Mustadrak 5716 and 5728; al-Isabah 1/359–362",
+   "kid": "Uways and his friends used to pray together in their little mosque and read the Qur'an. Then he went out with an army, and he did not come back. Nobody is sure where his grave is. He never wanted to be famous. But today, all over the world, people know the name of Uways, the man who was good to his mother.",
+   "adult": "Many scholars say that he died in 37 AH, in the sad time when Muslims fought one another at Siffin. Others say that he died earlier, of an illness, on the way home from a campaign. No sound report tells us where he was buried. He had asked to be among the people nobody notices. But the Prophet ﷺ had spoken of him, and he has been remembered ever since.",
+   "word": [
+    "Tabi'een",
+    "The Followers: Muslims who met the Companions but not the Prophet ﷺ."
+   ],
+   "think": "Would you do a good deed if nobody ever found out?"
+  }
+ ],
+ "lessons": [
+  {
+   "t": "Be good to your mother",
+   "d": "It was what the Prophet ﷺ said about him."
+  },
+  {
+   "t": "Be thankful for getting well",
+   "d": "One small spot reminded him of Allah."
+  },
+  {
+   "t": "You do not need to be famous",
+   "d": "He wanted to be one of the ordinary people."
+  },
+  {
+   "t": "Forgive those who laugh at you",
+   "d": "He prayed for the man who had mocked him."
+  },
+  {
+   "t": "Stand up for others",
+   "d": "Usayr told the people to stop hurting him."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Where did Uways come from?",
+   "o": [
+    "Egypt",
+    "Yemen",
+    "Persia",
+    "Makkah"
+   ],
+   "a": 1,
+   "why": "He was from Qaran, a clan of Murad in Yemen."
+  },
+  {
+   "q": "Who kept looking for him?",
+   "o": [
+    "Umar",
+    "Khalid",
+    "Bilal",
+    "Anas"
+   ],
+   "a": 0,
+   "why": "The Prophet ﷺ had told him about Uways."
+  },
+  {
+   "q": "What did the little spot do for him?",
+   "o": [
+    "It hurt him",
+    "It made him sad",
+    "It made him rich",
+    "It reminded him of Allah"
+   ],
+   "a": 3,
+   "why": "Allah had made him well, and one spot stayed."
+  },
+  {
+   "q": "What did he say to a letter for the governor?",
+   "o": [
+    "Yes please",
+    "Write two",
+    "No, he wanted to be like ordinary people",
+    "He tore it up"
+   ],
+   "a": 2,
+   "why": "He did not want special care."
+  },
+  {
+   "q": "What did he do for the man who had laughed at him?",
+   "o": [
+    "He hit him",
+    "He prayed for him",
+    "He told everyone",
+    "He ran away from him"
+   ],
+   "a": 1,
+   "why": "He asked Allah to forgive him."
+  }
+ ],
+ "order": [
+  {
+   "t": "The Prophet ﷺ speaks of him",
+   "y": "In Madinah"
+  },
+  {
+   "t": "Is Uways among you?",
+   "y": "When Umar was the leader"
+  },
+  {
+   "t": "You have more right",
+   "y": "The day they met"
+  },
+  {
+   "t": "The man who used to laugh",
+   "y": "In Kufah"
+  },
+  {
+   "t": "Known to Allah",
+   "y": "37 AH"
+  }
+ ],
+ "orderShow": [
+  2,
+  4,
+  0,
+  3,
+  1
+ ]
+}

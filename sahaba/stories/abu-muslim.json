@@ -1,0 +1,319 @@
+{
+ "short": "Abu Muslim",
+ "name": "Abu Muslim al-Khawlani",
+ "ar": "أبو مسلم الخولاني",
+ "born": -12,
+ "died": 62,
+ "noAge": true,
+ "rad": "رحمه الله",
+ "src": "From Musnad Ahmad, Sahih Muslim and Siyar A'lam al-Nubala",
+ "tnote": "Written from the classical books, in simple words: Musnad Ahmad (22064 and 22080), Sahih Muslim (1043), al-Isti'ab (volume 4, page 1758), Usd al-Ghabah (volume 6, page 283), al-Isabah (volume 2, page 357), Siyar A'lam al-Nubala (volume 4, pages 7–14), Tarikh al-Islam (volume 2, page 749) and Hilyat al-Awliya (volume 2, pages 122–131). His own name was Abdullah ibn Thuwab. No book gives his age. Some say that he died in 62 AH, and others say before 60 AH. The story of the fire is famous, but its chain has a break, and the same story is also told of another man of his tribe, Dhu'ayb. So it is told here as a report. Other wonders told about him are left out, because their chains are weak. He lived in the time when Muslims fought one another at Siffin, and that is left out too.",
+ "cover": {
+  "art": "tb_mk",
+  "quotes": [
+   {
+    "ar": "وَاللهِ إِنِّي لَأُحِبُّكَ",
+    "en": "By Allah, I love you.",
+    "by": "Abu Muslim, to Mu'adh ibn Jabal (Musnad Ahmad 22080)"
+   }
+  ],
+  "kid": "Abu Muslim set out from Yemen to meet the Prophet ﷺ. But he came too late. Then he met the friends of the Prophet ﷺ, and he loved them with all his heart. One day he told one of them: {q} Do you know what happened next? Let's find out.",
+  "adult": "Abu Muslim al-Khawlani, whose name was Abdullah ibn Thuwab, became Muslim in Yemen while the Prophet ﷺ was alive. He set out to meet him, but the Prophet ﷺ died while he was on the road. He learnt from the great Companions instead, and lived near Damascus. He was known for his worship, his wise words and his courage. To one of his teachers he said: {q}",
+  "facts": [
+   "From Khawlan, in Yemen",
+   "Set out to meet the Prophet ﷺ",
+   "Lived at Darayya, near Damascus",
+   "Learnt from Mu'adh and Ubadah"
+  ]
+ },
+ "scenes": [
+  {
+   "v": 10,
+   "when": "In the last years of the Prophet ﷺ",
+   "title": "A believer in Yemen",
+   "art": "zh_sun",
+   "ssrc": "al-Isti'ab 4/1757–1758; Siyar 4/7–8",
+   "kid": "Abu Muslim lived in Yemen, a long way from Madinah. He heard about the Prophet ﷺ, and he believed in him, even though he had never seen him. He wanted to go and meet him! But the road was long, and something bad was about to happen in Yemen.",
+   "adult": "He was of Khawlan, a tribe of Yemen, and he became Muslim in the lifetime of the Prophet ﷺ without seeing him. His heart was set on Madinah. But in those last months a man named al-Aswad al-Ansi rose up in Yemen. He claimed that he was a prophet too, and he took power over the land.",
+   "word": [
+    "Khawlan",
+    "A tribe of Yemen."
+   ],
+   "think": "Can you love someone you have never met?"
+  },
+  {
+   "v": 11,
+   "when": "11 AH, Yemen",
+   "title": "I do not hear you",
+   "art": "fy_palace",
+   "ssrc": "al-Isti'ab 4/1758",
+   "kid": "A man called al-Aswad was telling a big lie. He said that he was a prophet! It is told that he sent for Abu Muslim. Do you say that I am the messenger of Allah? he asked. I do not hear you, said Abu Muslim. Do you say that Muhammad is the Messenger of Allah? Yes! said Abu Muslim. The liar asked again and again. And every time Abu Muslim gave the same answer.",
+   "adult": "It is told that al-Aswad sent for him and asked: Do you bear witness that I am the messenger of Allah? I do not hear, he said. Do you bear witness that Muhammad is the Messenger of Allah? Yes, he said. The question was asked over and over, and the answer never changed. A very like story is told of Habib ibn Zayd before another false prophet, Musaylimah.",
+   "word": [
+    "False prophet",
+    "Someone who tells the lie that Allah has sent him."
+   ],
+   "think": "Have you ever had to say the same true thing again and again?"
+  },
+  {
+   "v": 11,
+   "when": "11 AH, Yemen",
+   "title": "The fire that did not hurt him",
+   "art": "tf_fire",
+   "ssrc": "al-Isti'ab 4/1758; Siyar 4/8–9",
+   "kid": "The liar was very angry. It is told that he had a great fire made, and Abu Muslim was thrown into it. But Allah kept him safe. The fire did not hurt him at all! Long ago Allah had kept the prophet Ibrahim safe from a fire too. Now the liar was afraid. Send this man away, his friends said, or everyone will follow him! (Fire is very dangerous. We never go near it. Only Allah can do this.)",
+   "adult": "The report says that al-Aswad had a great fire lit and threw him into it, and it did him no harm. His men warned him: Send him away, or he will turn your own followers against you. So he was told to leave. Al-Dhahabi notes that the man who tells this story did not say who saw it. Scholars have passed it on as the best known story about Abu Muslim, and it is told here in the same way.",
+   "word": [
+    "Ibrahim",
+    "A great prophet of Allah, peace be upon him. In Arabic he is called al-Khalil, the close friend of Allah."
+   ],
+   "think": "Who keeps us safe?"
+  },
+  {
+   "v": 11,
+   "when": "11 AH, Madinah",
+   "title": "Are you that man?",
+   "art": "th_pillar",
+   "ssrc": "Siyar 4/8–9; al-Isti'ab 4/1758",
+   "quotes": [
+    {
+     "ar": "الحَمْدُ للهِ الَّذِي لَمْ يُمِتْنِي حَتَّى أَرَانِي فِي أُمَّةِ مُحَمَّدٍ مَنْ صُنِعَ بِهِ كَمَا صُنِعَ بِإِبْرَاهِيْمَ الخَلِيْلِ",
+     "en": "Praise be to Allah, who let me live to see, among the people of Muhammad, a man to whom was done what was done to Ibrahim, the friend of Allah.",
+     "by": "Umar"
+    }
+   ],
+   "kid": "Abu Muslim rode all the way to Madinah. But the Prophet ﷺ had already passed away. How sad he must have been! He went into the mosque and prayed by a pillar. Umar saw him. Where are you from? From Yemen. What happened to the man the liar threw into the fire? asked Umar. Abu Muslim only said the man's name. By Allah, are you that man? Yes, he said. Umar hugged him and cried. He sat him down next to Abu Bakr and said: {q}",
+   "adult": "He made his camel kneel at the door of the mosque and went in to pray. Abu Bakr was now the caliph. Umar asked the stranger about the man whom the liar had burned. That is Abdullah ibn Thuwab, he said, as if he were speaking of someone else. Umar asked him by Allah: Are you he? Yes, he said. Umar put his arms round him and wept. Then he seated him between himself and Abu Bakr and said: {q}",
+   "word": [
+    "Caliph",
+    "The leader of the Muslims after the Prophet ﷺ."
+   ],
+   "think": "Why do you think he did not say at once that it was him?"
+  },
+  {
+   "v": 17,
+   "when": "In al-Sham, before 18 AH",
+   "title": "I love you for Allah",
+   "art": "halaqa",
+   "ssrc": "Musnad Ahmad 22064 and 22080",
+   "quotes": [
+    {
+     "ar": "إِنِّي لَأُحِبُّكَ فِي اللهِ",
+     "en": "I love you for the sake of Allah.",
+     "by": "Abu Muslim"
+    },
+    {
+     "ar": "الْمُتَحَابُّونَ فِي اللهِ عَلَى مَنَابِرَ مِنْ نُورٍ فِي ظِلِّ الْعَرْشِ يَوْمَ لَا ظِلَّ إِلَّا ظِلُّهُ",
+     "en": "Those who love one another for the sake of Allah will be on pulpits of light in the shade of the Throne, on a day when there is no shade except His.",
+     "by": "The Prophet ﷺ, told by Mu'adh"
+    }
+   ],
+   "kid": "In a mosque in al-Sham, Abu Muslim saw a circle of the Prophet's ﷺ companions. One of them was young and quiet, with dark eyes and a bright smile. When the others were not sure about something, they asked him! It was Mu'adh. Abu Muslim felt love for him in his heart. Later he found him praying by a pillar. He waited. Then he said: {q} Mu'adh pulled him close and told him what the Prophet ﷺ had said: {q}",
+   "adult": "Abu Muslim tells this himself. He saw older companions of the Prophet ﷺ sitting together, and a silent young man among them whom they asked whenever they differed. It was Mu'adh ibn Jabal. He came back until he found him alone in prayer. {q} he told him. Mu'adh drew him near and gave him the good news that he had heard: {q} Abu Muslim went out and told Ubadah ibn as-Samit, who had heard words like it from the Prophet ﷺ as well.",
+   "word": [
+    "For the sake of Allah",
+    "Because Allah loves it, and not to get something for yourself."
+   ],
+   "think": "Who do you love for the sake of Allah? Have you told them?"
+  },
+  {
+   "v": 18,
+   "when": "In al-Sham",
+   "title": "The whip on the ground",
+   "art": "zk_cover",
+   "ssrc": "Sahih Muslim 1043",
+   "quotes": [
+    {
+     "ar": "وَلَا تَسْأَلُوا النَّاسَ شَيْئًا",
+     "en": "And do not ask people for anything.",
+     "by": "The Prophet ﷺ"
+    }
+   ],
+   "kid": "Abu Muslim had another teacher, Awf ibn Malik. He called him the beloved, the trusted one! Awf told him about a promise that a few of them had made to the Prophet ﷺ. They would worship Allah, pray the five prayers, and one more thing: {q} They kept that promise so well! If one of them was riding and dropped his whip, he did not say: Pass it to me. He got down and picked it up himself.",
+   "adult": "This is his hadith in Sahih Muslim. He begins it with love for his teacher: The beloved, the trusted, told me. He is beloved to me, and to me he is trusted. Awf ibn Malik told him how seven, eight or nine of them had held out their hands and pledged to worship Allah alone, to pray and to obey. Then the Prophet ﷺ added something quietly: {q} Awf saw some of them drop a whip and ask no one to hand it to them.",
+   "word": [
+    "Trusted",
+    "Someone you can believe and rely on."
+   ],
+   "think": "What can you do by yourself today without asking for help?"
+  },
+  {
+   "v": 30,
+   "when": "In al-Sham (the books give no year)",
+   "title": "First to the mosque",
+   "art": "sz_damascus",
+   "ssrc": "Siyar 4/10",
+   "quotes": [
+    {
+     "ar": "أَدْلَجْتُ مِنْ دَارِيَّا، فَكُنْتُ أَوَّلَ مَنْ دَخَلَ مَسْجِدَكُمْ",
+     "en": "I set out from Darayya in the dark, and I was the first to enter your mosque.",
+     "by": "Abu Muslim"
+    }
+   ],
+   "kid": "Abu Muslim lived in Darayya, a village outside the big city of Damascus. One day he heard people talking about who had come first that day. I was first! said Abu Muslim. You? How? they asked. {q} he said. While everyone was still asleep, he had walked all that way in the dark to pray.",
+   "adult": "He heard someone say that so-and-so had come first that day. I am the one who came first, he said. They asked how. {q} He loved to be early for what is good. It is told that two men once came to visit him and found him at prayer in the mosque. They sat down to wait, and one of them counted three hundred rak'ahs.",
+   "word": [
+    "Rak'ah",
+    "One part of the prayer, with standing, bowing and prostrating."
+   ],
+   "think": "What would you like to be first at?"
+  },
+  {
+   "v": 35,
+   "when": "In al-Sham (the books give no year)",
+   "title": "A house with no roof",
+   "art": "ab2_cover",
+   "ssrc": "Hilyat al-Awliya 2/123",
+   "kid": "One day Abu Muslim saw some men sitting together in the mosque. Oh good, he thought, they are talking about Allah! He sat down with them. But they only talked about buying and selling. So he told them a little story. A man was out in the pouring rain. He saw a big, beautiful door and ran inside. But the house had no roof! That is how I feel with you, he said.",
+   "adult": "He sat down with a group in the mosque, hoping that they were remembering Allah. But one spoke of his profit, and another of the goods he was sending out. Glory be to Allah, he said, do you know what you and I are like? A man was caught in heavy rain. He saw a great pair of doors and went in for shelter, and the house had no roof. I sat with you hoping for the remembrance of Allah, he said, and you are people of this world.",
+   "word": [
+    "Shelter",
+    "A place that keeps you safe and dry."
+   ],
+   "think": "What do you and your friends talk about most?"
+  },
+  {
+   "v": 45,
+   "when": "When Mu'awiyah was the leader (41 to 60 AH)",
+   "title": "Peace be on you, worker!",
+   "art": "uq_sheep",
+   "ssrc": "Siyar 4/13; Hilyat al-Awliya 2/125",
+   "quotes": [
+    {
+     "ar": "السَّلاَمُ عَلَيْكَ أَيُّهَا الأَجِيْرُ",
+     "en": "Peace be on you, hired worker!",
+     "by": "Abu Muslim"
+    }
+   ],
+   "kid": "It is told that Abu Muslim went to see Mu'awiyah, the leader of the Muslims. {q} he said. Everyone was shocked. You must say leader, not worker! But Mu'awiyah said: Let him speak. He knows what he is saying. So Abu Muslim explained. A leader is like a shepherd who works for the owner of the sheep. If he cares for the small ones and the thin ones, he gets his pay and more. If he does not, he gets nothing. Mu'awiyah listened to him.",
+   "adult": "{q} he said, before the whole court. Say commander! people told him. Mu'awiyah said: Leave him, he knows best what he is saying. A ruler, Abu Muslim explained, is like a man hired to look after a flock. If he tends it well until the small grow up and the thin grow strong, the owner pays him and gives him more. If he neglects it, he loses his wage and is punished. It says something good of both men, the one who spoke and the one who listened. The report comes by two chains, and neither is strong alone.",
+   "word": [
+    "Shepherd",
+    "Someone who looks after sheep."
+   ],
+   "think": "Who do you help to look after?"
+  },
+  {
+   "v": 62,
+   "when": "About 62 AH, in Roman land",
+   "title": "A flag for his friends",
+   "art": "zh_banner",
+   "ssrc": "Tarikh al-Islam 2/749; Siyar 4/14",
+   "kid": "Abu Muslim was old now. He was far from home with the Muslim army. On the way in, he used to go at the very front. On the way back, he was at the very end, to look after the others. Then he became ill. He asked the leader for one thing: Make me the flag-bearer for those who died on this journey. He hoped to come with them on the Last Day. Even then he was thinking of his friends.",
+   "adult": "In Roman land he used to go in front when the army entered, and at the back when it went home. The commanders were glad to have him there. He fell ill on a winter campaign, and the commander came to see him. Tie me a banner, he said, over the Muslims who have died on this campaign, for I hope to bring them on the Day of Resurrection under their banner. He died there. A grave at Darayya is said to be his, and al-Dhahabi says only that this is possible.",
+   "word": [
+    "Banner",
+    "A flag on a pole that people gather under."
+   ],
+   "think": "How can you look after the one who is last?"
+  }
+ ],
+ "lessons": [
+  {
+   "t": "Hold on to the truth",
+   "d": "He gave the same answer every time."
+  },
+  {
+   "t": "Tell people that you love them",
+   "d": "He told Mu'adh, and Mu'adh gave him good news."
+  },
+  {
+   "t": "Do things for yourself",
+   "d": "His teacher's friends did not even ask for a whip."
+  },
+  {
+   "t": "Be early for good things",
+   "d": "He walked in the dark to be first in the mosque."
+  },
+  {
+   "t": "A leader is a shepherd",
+   "d": "He must look after the small and the weak."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What did he answer when the liar asked about himself?",
+   "o": [
+    "Yes",
+    "I do not hear you",
+    "Maybe",
+    "Tomorrow"
+   ],
+   "a": 1,
+   "why": "But he said yes for Muhammad ﷺ."
+  },
+  {
+   "q": "Who hugged him in Madinah?",
+   "o": [
+    "Umar",
+    "Khalid",
+    "Uways",
+    "Anas"
+   ],
+   "a": 0,
+   "why": "Umar cried and praised Allah."
+  },
+  {
+   "q": "Who did he tell: I love you for the sake of Allah?",
+   "o": [
+    "Bilal",
+    "Amr",
+    "Salman",
+    "Mu'adh"
+   ],
+   "a": 3,
+   "why": "He saw him in a mosque in al-Sham."
+  },
+  {
+   "q": "What was wrong with the house in his story?",
+   "o": [
+    "It had no door",
+    "It was too small",
+    "It had no roof",
+    "It was too hot"
+   ],
+   "a": 2,
+   "why": "So the man still got wet in the rain."
+  },
+  {
+   "q": "What did he say a leader is like?",
+   "o": [
+    "A lion",
+    "A shepherd",
+    "A star",
+    "A river of gold"
+   ],
+   "a": 1,
+   "why": "He must take good care of the flock."
+  }
+ ],
+ "order": [
+  {
+   "t": "I do not hear you",
+   "y": "11 AH"
+  },
+  {
+   "t": "Are you that man?",
+   "y": "11 AH"
+  },
+  {
+   "t": "I love you for Allah",
+   "y": "Before 18 AH"
+  },
+  {
+   "t": "Peace be on you, worker!",
+   "y": "41 to 60 AH"
+  },
+  {
+   "t": "A flag for his friends",
+   "y": "About 62 AH"
+  }
+ ],
+ "orderShow": [
+  2,
+  4,
+  0,
+  3,
+  1
+ ]
+}

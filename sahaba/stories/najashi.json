@@ -1,0 +1,401 @@
+{
+ "short": "An-Najashi",
+ "name": "An-Najashi, Ashamah",
+ "ar": "النجاشي أصحمة",
+ "born": -45,
+ "died": 9,
+ "noAge": true,
+ "rad": "رحمه الله",
+ "src": "From Sahih al-Bukhari, Musnad Ahmad and the Sirah of Ibn Hisham",
+ "tnote": "Written from the classical books, in simple words: Sahih al-Bukhari (1333, 3877, 3878, 3880, 3881, 4230 and 4231), Musnad Ahmad (1740 and 4400), Sunan Abi Dawud (2107 and 3205), the Sirah of Ibn Hisham (volume 1, pages 321 and 334–341, and volume 2, page 359), Siyar A'lam al-Nubala (volume 1, pages 428–443) and Fath al-Bari (volume 3, page 188). An-Najashi is a title for the king of Abyssinia, and his own name was Ashamah. He never met the Prophet ﷺ, so he is not counted as a Companion in the usual way. Al-Dhahabi says that he was a Follower from one side and a Companion from another. No book gives his age. Most say that he died in 9 AH, and others say before the conquest of Makkah in 8 AH. The story of his childhood is from Ibn Ishaq. Scholars differ about when he became Muslim. The letters between him and the Prophet ﷺ are left out, because the reports about them do not agree, and Sahih Muslim (1774) says that the king who was sent the letter of invitation was another one.",
+ "cover": {
+  "art": "jf_cover",
+  "quotes": [
+   {
+    "ar": "مَاتَ الْيَوْمَ رَجُلٌ صَالِحٌ، فَقُومُوا فَصَلُّوا عَلَى أَخِيكُمْ أَصْحَمَةَ",
+    "en": "A righteous man has died today. So stand and pray for your brother Ashamah.",
+    "by": "The Prophet ﷺ (Sahih al-Bukhari 3877)"
+   }
+  ],
+  "kid": "Far across the sea lived a king. His name was Ashamah, and people called him an-Najashi. He never met the Prophet ﷺ. But when he died, this is what the Prophet ﷺ said: {q} How did a king so far away become a brother? Come and see.",
+  "adult": "Ashamah was the king of Abyssinia, in Africa. An-Najashi, or the Negus, was the title of its kings. When the Muslims were being hurt in Makkah, he gave them a safe home, and he believed in what they brought. He never met the Prophet ﷺ. Yet on the day he died, far away in his own land, the Prophet ﷺ told his companions: {q}",
+  "facts": [
+   "King of Abyssinia, in Africa",
+   "His own name was Ashamah",
+   "Gave the Muslims a safe home",
+   "The Prophet ﷺ prayed for him when he died"
+  ]
+ },
+ "scenes": [
+  {
+   "v": -30,
+   "when": "Long before Islam (the books give no year)",
+   "title": "The boy who was sold",
+   "art": "ik_cover",
+   "ssrc": "Ibn Hisham's Sirah 1/339–340",
+   "kid": "It is told that Ashamah's father was a king. When his father died, his uncle became king, and the boy grew up in his uncle's house. He was clever and wise. Some people were afraid that he would be king one day. So they took him to the market and sold him! A trader put him on a ship. But then the uncle died, and nobody could rule the land well. The people remembered the wise boy. They hurried after the ship, brought him back and put the crown on his head.",
+   "adult": "A'ishah told this story, and Ibn Ishaq wrote it down. Some men killed Ashamah's father and made his uncle king, because the uncle had twelve sons. The boy grew up with his uncle, wise and strong, and those men grew afraid of him. They sold him to a trader for six hundred dirhams. That evening the uncle was struck by lightning and died. None of his sons was fit to rule. So the people went after the trader, took the young man back and crowned him.",
+   "word": [
+    "Abyssinia",
+    "A land in the east of Africa, across the sea from Arabia. In Arabic, al-Habashah."
+   ],
+   "think": "How do you think he felt on the ship?"
+  },
+  {
+   "v": -29,
+   "when": "Soon after he was crowned",
+   "title": "The trader wants his money",
+   "art": "ar_coins",
+   "ssrc": "Ibn Hisham's Sirah 1/340",
+   "kid": "The trader came back too. He had paid for the boy, and now he had no boy and no money! The people would not give him anything. So he went to the new king himself. He did not know what would happen. Would the king be angry? No! The king listened. Then he told his own people to give the trader his money back. It was only fair.",
+   "adult": "The people refused to pay the trader back, so he sat down in front of the king and told him the whole story. The king judged against his own people: either they gave the man his money, or the young man he had bought would put his hand in his and go with him. They paid. A'ishah said that this was the first thing people knew of his firmness and his justice.",
+   "word": [
+    "Justice",
+    "Giving everyone what is right and fair."
+   ],
+   "think": "Is it hard to be fair when your own friends are wrong?"
+  },
+  {
+   "v": -8,
+   "when": "8 BH",
+   "title": "A land of truth",
+   "art": "ar_sea",
+   "ssrc": "Ibn Hisham's Sirah 1/321 and 1/334",
+   "quotes": [
+    {
+     "ar": "فَإِنَّ بِهَا مَلِكًا لَا يُظْلَمُ عِنْدَهُ أَحَدٌ، وَهِيَ أَرْضُ صِدْقٍ",
+     "en": "There is a king there with whom no one is wronged, and it is a land of truth.",
+     "by": "The Prophet ﷺ, as told by Ibn Ishaq"
+    },
+    {
+     "ar": "جَاوَرْنَا بِهَا خَيْرَ جَارٍ النَّجَاشِيَّ",
+     "en": "There we lived beside the best of neighbours, an-Najashi.",
+     "by": "Umm Salamah"
+    }
+   ],
+   "kid": "In Makkah the Muslims were being hurt because they believed in Allah. It is told that the Prophet ﷺ told them about Abyssinia: {q} So some of them got into boats and sailed across the sea. And it was true! They could pray, and nobody hurt them. Umm Salamah was there. She said: {q}",
+   "adult": "Ibn Ishaq tells that the Prophet ﷺ saw what his companions were suffering and pointed them to Abyssinia: {q} They crossed the sea in small groups, men, women and children. Umm Salamah, who later married the Prophet ﷺ, was one of them. {q} she said. They were safe in their religion, and they worshipped Allah without being hurt.",
+   "word": [
+    "Neighbour",
+    "Someone who lives near you."
+   ],
+   "think": "What makes someone a good neighbour?"
+  },
+  {
+   "v": -7,
+   "when": "About 7 BH",
+   "title": "Presents from Makkah",
+   "art": "jf_gifts",
+   "ssrc": "Ibn Hisham's Sirah 1/334–335; Musnad Ahmad 1740",
+   "quotes": [
+    {
+     "ar": "لَا أُسْلِمُهُمْ إلَيْهِمَا",
+     "en": "I will not hand them over to these two.",
+     "by": "An-Najashi"
+    }
+   ],
+   "kid": "The leaders of Makkah were not happy. They wanted the Muslims back! So they sent two men with beautiful leather presents for the king and for all his helpers. Send these people home with us, they said. The helpers said: Yes, send them! But the king became angry. {q} he said. They came to my land and they chose me. First I will call them and hear what they say.",
+   "adult": "Quraysh sent Amr ibn al-As and Abdullah ibn Abi Rabi'ah, who were not yet Muslims. Both of them became Companions later. They gave every general a gift first, and asked them to tell the king to hand the Muslims over without listening to them. The king was angry at this. {q} he said. These people had come to live beside him and had chosen him over everyone else. He would call them and ask them, and if they had done no wrong he would protect them.",
+   "word": [
+    "Quraysh",
+    "The leading tribe of Makkah."
+   ],
+   "think": "Why is it important to listen to both sides?"
+  },
+  {
+   "v": -7,
+   "when": "About 7 BH",
+   "title": "The king listens",
+   "art": "jf_court",
+   "ssrc": "Ibn Hisham's Sirah 1/335–336; Musnad Ahmad 1740",
+   "quotes": [
+    {
+     "ar": "وَرَجَوْنَا أَنْ لَا نُظْلَمَ عِنْدَكَ أَيُّهَا الْمَلِكُ",
+     "en": "We hoped that with you, O King, we would not be wronged.",
+     "by": "Ja'far ibn Abi Talib"
+    }
+   ],
+   "kid": "The Muslims came to the palace. What is this religion of yours? asked the king. Ja'far stood up to speak. We used to pray to statues, he said, and the strong hurt the weak. Then Allah sent us a man we all knew to be honest. He taught us to pray to Allah alone, to tell the truth and to be good to our family and our neighbours. But our people hurt us for it, so we came to you. {q}",
+   "adult": "The Muslims had agreed to say only what they knew and what their Prophet ﷺ had taught them, whatever came of it. Ja'far ibn Abi Talib spoke for them all. He told the king how they had lived before, and what the Prophet ﷺ had called them to: worship of Allah alone, truthfulness, trust, family ties, kindness to neighbours, prayer, charity and fasting. Their people had punished them for it. So they had come to his land and chosen him. {q}",
+   "word": [
+    "Honest",
+    "Someone who tells the truth."
+   ],
+   "think": "If someone asked you about Islam, what would you tell them first?"
+  },
+  {
+   "v": -7,
+   "when": "The same day",
+   "title": "One light",
+   "art": "jf_lamp",
+   "ssrc": "Ibn Hisham's Sirah 1/336–337; Musnad Ahmad 1740",
+   "quotes": [
+    {
+     "ar": "إنَّ هَذَا وَاَلَّذِي جَاءَ بِهِ عِيسَى لَيَخْرُجُ مِنْ مِشْكَاةٍ وَاحِدَةٍ",
+     "en": "This and what Isa brought come from one lamp.",
+     "by": "An-Najashi"
+    }
+   ],
+   "kid": "Do you have any of it with you? asked the king. Yes, said Ja'far. And he recited the beginning of Surat Maryam. The great hall went quiet. The king began to cry, and he cried until his beard was wet. The men of his church cried too. Then the king said: {q} And he told the two men from Makkah: Go! I will never give them to you.",
+   "adult": "The king asked to hear something of what the Prophet ﷺ had brought from Allah. Ja'far recited the opening of Surat Maryam. Umm Salamah said that the king wept until his beard was wet, and his bishops wept until their books were wet. {q} he said. He sent the two envoys away and swore that he would not hand the Muslims over. In the Musnad of Ahmad the name in his words is Musa and not Isa.",
+   "word": [
+    "Surat Maryam",
+    "The nineteenth surah of the Qur'an, named after Maryam, the mother of Isa."
+   ],
+   "think": "Have you ever felt like crying when you heard the Qur'an?"
+  },
+  {
+   "v": -7,
+   "when": "The next day",
+   "title": "What do you say about Isa?",
+   "art": "aj_cover",
+   "ssrc": "Ibn Hisham's Sirah 1/337",
+   "quotes": [
+    {
+     "ar": "هُوَ عَبْدُ اللَّهِ وَرَسُولُهُ وَرُوحُهُ وَكَلِمَتُهُ أَلْقَاهَا إلَى مَرْيَمَ الْعَذْرَاءِ الْبَتُولِ",
+     "en": "He is the servant of Allah and His messenger, a spirit from Him and His word, which He gave to Maryam, the pure virgin.",
+     "by": "Ja'far ibn Abi Talib"
+    }
+   ],
+   "kid": "The next day the two men tried again. Ask them what they say about Isa! they told the king. The Muslims were very worried. The king was a Christian. What if he did not like the answer? But they told the truth. Ja'far said: {q} The king picked up a little stick from the ground. What you said is right, he told them. There is not even this much difference!",
+   "adult": "Amr came back the next morning with a harder question. Umm Salamah said that nothing like it had ever come upon them. Still they agreed to say only what Allah had said. {q} said Ja'far. The king picked up a stick from the ground and swore that Isa son of Maryam was not more than what Ja'far had said, not even by the length of that stick. His generals snorted. He told them that it was true even if they snorted.",
+   "word": [
+    "Isa",
+    "The Arabic name of Jesus, peace be upon him. Muslims love him as a great prophet of Allah."
+   ],
+   "think": "When was it hard for you to tell the truth?"
+  },
+  {
+   "v": -7,
+   "when": "The same day",
+   "title": "Take back your presents",
+   "art": "jh_door",
+   "ssrc": "Ibn Hisham's Sirah 1/337–338",
+   "quotes": [
+    {
+     "ar": "رُدُّوا عَلَيْهِمَا هَدَايَاهُمَا",
+     "en": "Give these two back their gifts.",
+     "by": "An-Najashi"
+    },
+    {
+     "ar": "مَا أُحِبُّ أَنَّ لِي دَبَرًا مِنْ ذَهَبٍ، وَأَنِّي آذَيْتُ رَجُلًا مِنْكُمْ",
+     "en": "I would not want a mountain of gold if it meant that I had hurt one of you.",
+     "by": "An-Najashi"
+    }
+   ],
+   "kid": "The king looked at the lovely presents. Did he keep them? No! {q} he said. Allah gave him back his kingdom when he was a boy, and nobody had to pay for it. So he would not take a present to do something wrong. Then he told the Muslims that they were safe in his land. {q}",
+   "adult": "You are safe in my land, he told them, and anyone who insults you will pay for it. {q} he said about the gifts. Allah took no bribe from him when He gave him back his kingdom, he said, so why should he take one now? He was thinking of the day when he was sold and brought back. To the Muslims he said: {q} They stayed with him, in the best of homes with the best of neighbours.",
+   "word": [
+    "Bribe",
+    "A gift given to make someone do what is wrong."
+   ],
+   "think": "Would you give up a present to do the right thing?"
+  },
+  {
+   "v": -7,
+   "when": "In those days",
+   "title": "If I could come to him",
+   "art": "ms_sandals",
+   "ssrc": "Musnad Ahmad 4400; Sunan Abi Dawud 3205",
+   "quotes": [
+    {
+     "ar": "وَاللهِ لَوْلَا مَا أَنَا فِيهِ مِنَ الْمُلْكِ لَأَتَيْتُهُ حَتَّى أَكُونَ أَنَا أَحْمِلُ نَعْلَيْهِ",
+     "en": "By Allah, if I did not have this kingdom to look after, I would go to him and carry his sandals myself.",
+     "by": "An-Najashi, as told by Ibn Mas'ud"
+    }
+   ],
+   "kid": "It is told that the king said that Muhammad ﷺ was truly the Messenger of Allah. He was the one Isa had told people about! The king wished that he could meet him. {q} he said. Just think of it! A king with a crown wanted to carry the Prophet's ﷺ sandals.",
+   "adult": "It is reported that he bore witness that Muhammad was the Messenger of Allah, whose coming Isa had foretold. {q} Scholars differ about how strong these reports are. Ibn Hajar called the chain of this one good, and others called it weak. They also differ about when he became Muslim. That he died a Muslim is certain, because the Prophet ﷺ called him a brother and prayed for him.",
+   "word": [
+    "Kingdom",
+    "The land that a king rules."
+   ],
+   "think": "If you could do one small thing to help the Prophet ﷺ, what would it be?"
+  },
+  {
+   "v": -6,
+   "when": "While they lived in Abyssinia (the books give no year)",
+   "title": "Good news from across the Nile",
+   "art": "uq_nile",
+   "ssrc": "Ibn Hisham's Sirah 1/338",
+   "quotes": [
+    {
+     "ar": "أَلَا أَبْشِرُوا، فَقَدْ ظَفِرَ النَّجَاشِيُّ",
+     "en": "Good news! An-Najashi has won!",
+     "by": "Az-Zubayr"
+    }
+   ],
+   "kid": "One day a man tried to take the kingdom away from the king. The Muslims were so sad and so worried! They made dua for him. Who will go and see what happens? they asked. I will! said az-Zubayr. He was one of the youngest. They blew air into a water skin, and he floated on it across the great river Nile. They waited and waited. Then they saw him running and waving his cloth. {q} he shouted. They had never been so happy.",
+   "adult": "A man rose up to take his throne. Umm Salamah said that they had never felt a sadness like it, because they feared that a new ruler would not know their rights as he did. The two sides met across the Nile. Az-Zubayr ibn al-Awwam swam over on a blown-up water skin to watch, while the others prayed to Allah to give an-Najashi victory. Then he came running. {q} He had cared for his guests, and his guests cared for him.",
+   "word": [
+    "Nile",
+    "A very long river in Africa."
+   ],
+   "think": "Who has been kind to you? Make a dua for them."
+  },
+  {
+   "v": 6,
+   "when": "About 6 AH",
+   "title": "A wedding far from home",
+   "art": "ar_feast",
+   "ssrc": "Sunan Abi Dawud 2107; Siyar 1/441–442",
+   "kid": "Years went by. The Prophet ﷺ was in Madinah now, but some Muslims were still in Abyssinia. One of them was Umm Habibah. Her husband had died, and she was far from home. Then the king had wonderful news for her. She was going to marry the Prophet ﷺ! The king gave her a big wedding gift from his own money. Then he sent her safely to Madinah.",
+   "adult": "Umm Habibah, the daughter of Abu Sufyan, had lost her husband in Abyssinia. She said herself that an-Najashi married her to the Prophet ﷺ, and gave her four thousand from his own wealth as her marriage gift. Everything she needed came from him. Then he sent her to the Prophet ﷺ with Shurahbil ibn Hasanah. She became one of the Mothers of the Believers.",
+   "word": [
+    "Mothers of the Believers",
+    "The wives of the Prophet ﷺ."
+   ],
+   "think": "How can you help someone who is far from home?"
+  },
+  {
+   "v": 7,
+   "when": "7 AH",
+   "title": "Two ships go home",
+   "art": "am2_ship",
+   "ssrc": "Sahih al-Bukhari 4230–4231; Ibn Hisham's Sirah 2/359",
+   "quotes": [
+    {
+     "ar": "وَلَكُمْ أَنْتُمْ أَهْلَ السَّفِينَةِ هِجْرَتَانِ",
+     "en": "And you, people of the ship, have two hijrahs.",
+     "by": "The Prophet ﷺ"
+    }
+   ],
+   "kid": "At last it was time to go. The king put the Muslims on two ships, and they sailed away to the Prophet ﷺ. Ja'far was with them. Some of the children had been born in Abyssinia and had never seen Madinah! The Prophet ﷺ was so good to them. Other people had made one big journey for Allah. But he told them: {q}",
+   "adult": "The Prophet ﷺ sent Amr ibn Umayyah for those who were still there, and they came in two ships. Abu Musa and his people from Yemen, whose boat had been blown to an-Najashi's land, came with Ja'far. They reached the Prophet ﷺ when Khaybar had just been won. Some people said that they had been late for the Hijra, but the Prophet ﷺ told them: {q} For all those years their home had been a gift from one just king.",
+   "word": [
+    "Hijrah",
+    "Leaving your home for the sake of Allah."
+   ],
+   "think": "Who would you thank if you were on that ship?"
+  },
+  {
+   "v": 9,
+   "when": "About 9 AH",
+   "title": "Your brother has died",
+   "art": "ar_prayer",
+   "ssrc": "Sahih al-Bukhari 1333, 3877–3881; Fath al-Bari 3/188",
+   "quotes": [
+    {
+     "ar": "اسْتَغْفِرُوا لِأَخِيكُمْ",
+     "en": "Ask forgiveness for your brother.",
+     "by": "The Prophet ﷺ"
+    }
+   ],
+   "kid": "One day in Madinah the Prophet ﷺ had sad news. The good king had died that very day! It was so far away. No one could have brought the news so fast, but Allah told him. {q} he said. Then he took everyone outside. They stood in rows behind him, and they prayed for the king. They had never seen each other. But they were brothers.",
+   "adult": "The Prophet ﷺ told them of his death on the same day, though Abyssinia was far across the sea. Ibn Hajar counts this among the signs that he was a prophet. {q} he said. He led them out to the prayer ground, set them in rows and said four takbirs. Jabir remembered that he stood in the second row or the third. A'ishah said that people used to say that light was still seen on an-Najashi's grave.",
+   "word": [
+    "Takbir",
+    "Saying Allahu akbar, Allah is the greatest."
+   ],
+   "think": "Can someone you have never met be your brother or sister?"
+  }
+ ],
+ "lessons": [
+  {
+   "t": "Be fair to everyone",
+   "d": "He gave the trader his money, even against his own people."
+  },
+  {
+   "t": "Listen before you decide",
+   "d": "He would not send the Muslims away before he had heard them."
+  },
+  {
+   "t": "Do not sell what is right",
+   "d": "He sent the presents back."
+  },
+  {
+   "t": "Be a good neighbour",
+   "d": "The Muslims lived beside him in safety for years."
+  },
+  {
+   "t": "Believers are one family",
+   "d": "He was far away, and the Prophet ﷺ called him a brother."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What was the king's own name?",
+   "o": [
+    "Ja'far",
+    "Ashamah",
+    "Amr",
+    "Shurahbil"
+   ],
+   "a": 1,
+   "why": "An-Najashi was the title of the kings of Abyssinia."
+  },
+  {
+   "q": "What did he do before he decided about the Muslims?",
+   "o": [
+    "He listened to them",
+    "He took the presents",
+    "He sent them home",
+    "He went to sleep"
+   ],
+   "a": 0,
+   "why": "He wanted to hear both sides."
+  },
+  {
+   "q": "What did Ja'far recite to him?",
+   "o": [
+    "A poem",
+    "A letter",
+    "A list of names",
+    "The beginning of Surat Maryam"
+   ],
+   "a": 3,
+   "why": "The king cried until his beard was wet."
+  },
+  {
+   "q": "Who crossed the Nile to see what happened?",
+   "o": [
+    "Bilal",
+    "Umar",
+    "Az-Zubayr",
+    "Jabir"
+   ],
+   "a": 2,
+   "why": "He was one of the youngest there."
+  },
+  {
+   "q": "What did the Prophet ﷺ do when the king died?",
+   "o": [
+    "He sent a present",
+    "He prayed for him with the Muslims",
+    "He sailed to Abyssinia",
+    "He wrote a letter"
+   ],
+   "a": 1,
+   "why": "He called him their brother."
+  }
+ ],
+ "order": [
+  {
+   "t": "The boy who was sold",
+   "y": "Long before Islam"
+  },
+  {
+   "t": "A land of truth",
+   "y": "8 BH"
+  },
+  {
+   "t": "Take back your presents",
+   "y": "About 7 BH"
+  },
+  {
+   "t": "Two ships go home",
+   "y": "7 AH"
+  },
+  {
+   "t": "Your brother has died",
+   "y": "About 9 AH"
+  }
+ ],
+ "orderShow": [
+  2,
+  4,
+  0,
+  3,
+  1
+ ]
+}

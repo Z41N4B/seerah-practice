@@ -1,0 +1,342 @@
+{
+ "short": "Mu'adhah",
+ "name": "Mu'adhah al-Adawiyyah",
+ "ar": "معاذة العدوية",
+ "born": 20,
+ "died": 83,
+ "noAge": true,
+ "rad": "رحمها الله",
+ "src": "From Sahih Muslim, Musnad Ahmad and Siyar A'lam al-Nubala",
+ "tnote": "Written from the classical books, in simple words: Sahih Muslim (335, 719 and 1160), Musnad Ahmad (16257 and 25127), al-Tabaqat of Ibn Sa'd (volume 7, pages 97–99, and volume 8, page 352), Siyar A'lam al-Nubala (volume 3, pages 497–500, and volume 4, pages 508–509), I'tilal al-Qulub of al-Khara'iti (417), Sifat al-Safwah (volume 2, pages 129 and 240–241) and Fath al-Bari (volume 1, pages 421–422). No book gives the year of her birth. Al-Dhahabi gives 83 AH for her death. He says that her husband and son died in 62 AH, and Ibn Sa'd says that it was later. The stories about her first night at home and her last day have weak chains, so they are told here as reports. The report that she prayed six hundred rak'ahs a day is left out. She is not the same person as Rabi'ah al-Adawiyyah, who lived about a hundred years later.",
+ "cover": {
+  "art": "kh_cover",
+  "quotes": [
+   {
+    "ar": "وَلَكِنِّي أَسْأَلُ",
+    "en": "But I am asking.",
+    "by": "Mu'adhah, to A'ishah (Sahih Muslim 335)"
+   }
+  ],
+  "kid": "Mu'adhah loved to ask questions. When she wanted to know something, she asked the best teacher she knew: A'ishah, the wife of the Prophet ﷺ! {q} she said once. Her questions, and the answers, are in the books of hadith today. Shall we hear some of them?",
+  "adult": "Mu'adhah bint Abdullah of Basra was a student of A'ishah and one of the great worshippers of her city. Ibn Hajar counts her among the tabi'een who were scholars of fiqh. She was married to Silah ibn Ashyam, a man loved for his goodness, and she lost him and their son in one day. We know her best through her questions. {q} she said to A'ishah, and those words suit her whole life.",
+  "facts": [
+   "Lived in Basra",
+   "A student of A'ishah",
+   "Wife of Silah ibn Ashyam",
+   "Her hadith is in al-Bukhari and Muslim"
+  ]
+ },
+ "scenes": [
+  {
+   "v": 45,
+   "when": "When she learnt from A'ishah (before 58 AH)",
+   "title": "How many did he pray?",
+   "art": "ah_sun",
+   "ssrc": "Sahih Muslim 719",
+   "quotes": [
+    {
+     "ar": "أَرْبَعَ رَكَعَاتٍ",
+     "en": "Four rak'ahs.",
+     "by": "A'ishah"
+    }
+   ],
+   "kid": "The sun was up, and it was morning. There is a prayer for that time called Duha. Mu'adhah wanted to pray it just like the Prophet ﷺ. So she asked A'ishah: How many did he pray? {q} said A'ishah. And sometimes he prayed more, as many as he wished. Now Mu'adhah knew! And because she asked, we know it too.",
+   "adult": "Mu'adhah came to A'ishah with exact questions about how the Prophet ﷺ had worshipped. How many rak'ahs did he pray for the Duha prayer? {q} said A'ishah, and he would add what he wished. It is one short question and one short answer, kept in Sahih Muslim. Muslims who pray Duha today still learn from it.",
+   "word": [
+    "Duha",
+    "The time in the morning after the sun has risen. There is an extra prayer for it."
+   ],
+   "think": "What would you ask A'ishah about the Prophet ﷺ?"
+  },
+  {
+   "v": 46,
+   "when": "When she learnt from A'ishah",
+   "title": "Which days?",
+   "art": "ar_food",
+   "ssrc": "Sahih Muslim 1160; Musnad Ahmad 25127",
+   "quotes": [
+    {
+     "ar": "لَمْ يَكُنْ يُبَالِي مِنْ أَيِّهِ كَانَ",
+     "en": "He did not mind which days they were.",
+     "by": "A'ishah"
+    }
+   ],
+   "kid": "Did the Prophet ﷺ fast three days every month? asked Mu'adhah. Yes, said A'ishah. Some people would stop there. But Mu'adhah had one more question. Which days? {q} said A'ishah. The beginning, the middle or the end, it was all fine! Good students ask a second question.",
+   "adult": "She asked if the Prophet ﷺ used to fast three days of every month, and A'ishah said yes. Then she asked: From which days of the month? {q} said A'ishah. The second question made the matter easy for everyone who came after her. They learnt that they were free to choose.",
+   "word": [
+    "Fast",
+    "To stop eating and drinking from dawn until sunset, for Allah."
+   ],
+   "think": "When did a second question help you to understand something?"
+  },
+  {
+   "v": 47,
+   "when": "When she learnt from A'ishah",
+   "title": "I am only asking",
+   "art": "ib_school",
+   "ssrc": "Sahih Muslim 335; Fath al-Bari 1/421–422",
+   "quotes": [
+    {
+     "ar": "لَسْتُ بِحَرُورِيَّةٍ. وَلَكِنِّي أَسْأَلُ",
+     "en": "I am not one of the Haruris. But I am asking.",
+     "by": "Mu'adhah"
+    }
+   ],
+   "kid": "One day Mu'adhah asked a question about praying and fasting. A'ishah was surprised! Some people, called the Haruris, made the religion much too hard, and they asked things like that. Are you one of them? said A'ishah. {q} said Mu'adhah politely. She really wanted to know. So A'ishah gave her the answer. It is good to ask when you want to learn.",
+   "adult": "She asked why a woman makes up the fasts that she missed during her period but not the prayers. A'ishah replied with a question of her own: Are you a Haruri? She meant the Kharijites, who went to extremes in religion. {q} said Mu'adhah. A'ishah then told her: This used to happen to us, and we were told to make up the fast, and we were not told to make up the prayer. An honest question got a clear answer, and it is still taught today.",
+   "word": [
+    "Haruris",
+    "A group of people who made the religion too hard. They are also called the Kharijites."
+   ],
+   "think": "Have you ever been shy to ask a question? What did you do?"
+  },
+  {
+   "v": 48,
+   "when": "In Basra",
+   "title": "No more than three days",
+   "art": "zh_choice",
+   "ssrc": "Musnad Ahmad 16257",
+   "quotes": [
+    {
+     "ar": "لَا يَحِلُّ لِمُسْلِمٍ أَنْ يَهْجُرَ مُسْلِمًا فَوْقَ ثَلَاثِ لَيَالٍ",
+     "en": "It is not allowed for a Muslim to keep away from another Muslim for more than three nights.",
+     "by": "The Prophet ﷺ, told by Hisham ibn Amir"
+    }
+   ],
+   "kid": "Mu'adhah had other teachers too. Hisham ibn Amir had known the Prophet ﷺ. He told her what the Prophet ﷺ said about people who quarrel and stop talking to each other: {q} And who is the better one? The one who comes back first! And if you say salam and the other one does not answer, do not be sad. The angels answer you.",
+   "adult": "From Hisham ibn Amir, a Companion of the Ansar who lived in Basra, she heard: {q} The Prophet ﷺ went on to say that the first of the two to come back has his mistake wiped away by it. If he gives his salam and it is not returned, the angels return it to him. She taught this to Yazid, her student, and he taught it to others.",
+   "word": [
+    "Salam",
+    "The greeting of peace: As-salamu alaykum."
+   ],
+   "think": "Is there someone you should say salam to today?"
+  },
+  {
+   "v": 50,
+   "when": "When she was married (the books give no year)",
+   "title": "Praying together",
+   "art": "ib_mat",
+   "ssrc": "Sifat al-Safwah 2/129; al-Tabaqat 7/98",
+   "kid": "Mu'adhah married a very good man named Silah. It is told that on their first night in their new home Silah stood up to pray. So Mu'adhah stood up and prayed too. They prayed and prayed, until the light of dawn came! That was how their life together began.",
+   "adult": "It is told by a man of their clan that on the night of the wedding Silah was led to a room full of sweet scent. He stood up to pray, and she stood up and prayed, and they went on until dawn broke. The chain is not strong, but what she said of him later is well proven: Abu as-Sahba' used to pray at night until he could only crawl to his bed. Abu as-Sahba' was the name by which people called him.",
+   "word": [
+    "Dawn",
+    "The first light, before the sun comes up."
+   ],
+   "think": "What good thing does your family like to do together?"
+  },
+  {
+   "v": 54,
+   "when": "In Basra",
+   "title": "Friends who hugged",
+   "art": "us_cover",
+   "ssrc": "Siyar 3/498",
+   "quotes": [
+    {
+     "ar": "إِذَا الْتَقَوْا عَانَقَ بَعْضُهُم بَعْضاً",
+     "en": "When they met, they hugged one another.",
+     "by": "Mu'adhah, about Silah's friends"
+    }
+   ],
+   "kid": "Silah had good friends, and they came to visit. Mu'adhah remembered something lovely about them. {q} she said. They were so happy to see each other! They loved one another for the sake of Allah.",
+   "adult": "A small thing that Mu'adhah remembered shows what kind of home it was. {q} she said of her husband's companions. These were men who were known for long nights of prayer, and they were warm with one another too. Being serious about the next life had not made them cold.",
+   "word": [
+    "Companions",
+    "Good friends who spend time together."
+   ],
+   "think": "How do you greet your friends?"
+  },
+  {
+   "v": 55,
+   "when": "On a journey",
+   "title": "Dates in a white cloth",
+   "art": "sl_dates",
+   "ssrc": "Siyar 3/498–499; al-Tabaqat 7/97–98",
+   "kid": "Once Silah was on a journey, and he was very hungry. He met a man with some food. But the man said: This must last me for days. If you take some, I will be hungry! So Silah left it. He rode on. Then he heard a sound behind him. He turned round, and there was a white cloth, and inside it were fresh dates! It was not even the time of year for dates. Allah had fed him. He kept the cloth, and Mu'adhah wrapped a Qur'an in it.",
+   "adult": "Silah was riding in the flood season and found nothing to eat. A man on the road had food, but it was his supply for several days, and Silah would not leave him hungry. Then he heard something fall behind him. It was a basket of fresh dates, wrapped in white cloth, at a time when no fresh dates were to be found. The cloth was later seen with Mu'adhah, wrapped around a copy of the Qur'an. Al-Dhahabi calls this a proven karamah, a gift of honour from Allah.",
+   "word": [
+    "Karamah",
+    "A special gift or wonder that Allah gives to someone who loves Him."
+   ],
+   "think": "Would you leave food for someone else, even if you were hungry?"
+  },
+  {
+   "v": 62,
+   "when": "62 AH, says al-Dhahabi",
+   "title": "The hardest day",
+   "art": "zh_home",
+   "ssrc": "al-Tabaqat 7/99; Siyar 3/498–500 and 4/509",
+   "quotes": [
+    {
+     "ar": "مَرْحَباً بِكُنَّ إِنْ كُنْتُنَّ جِئْتُنَّ لِلْهَنَاءِ، وَإِنْ كُنْتُنَّ جِئْتُنَّ لِغَيْرِ ذَلِكَ، فَارْجِعْنَ",
+     "en": "Welcome to you, if you have come to wish me well. But if you have come for anything else, then go back.",
+     "by": "Mu'adhah"
+    }
+   ],
+   "kid": "Then very sad news came. Silah and their son had both died in a battle far away. The women came to Mu'adhah's house. They thought they would find her in despair. But she said: {q} Of course she missed them very much! It is all right to cry when we are sad. The Prophet ﷺ cried too when his little son died. But Mu'adhah was sure that Allah would take care of them.",
+   "adult": "Silah and their son were killed in the same battle, in Sijistan. The women of the clan gathered at her house to mourn with her. {q} she told them. She believed that they had died as martyrs, and that this was an honour from Allah. It was not that she felt nothing. What she said later shows how much she longed for them. The tears of grief are a mercy, and the Prophet ﷺ himself wept for his son.",
+   "word": [
+    "Martyr",
+    "Someone who dies for the sake of Allah. In Arabic, shahid."
+   ],
+   "think": "What can you do for a friend who has lost someone they love?"
+  },
+  {
+   "v": 66,
+   "when": "In the years after",
+   "title": "Why she wanted to live",
+   "art": "ah_night",
+   "ssrc": "I'tilal al-Qulub 417; Sifat al-Safwah 2/240",
+   "quotes": [
+    {
+     "ar": "وَلَكِنْ وَاللَّهِ أُحِبُّ الْبَقَاءَ فِي الدُّنْيَا بَعْدَ أَبِي الصَّهْبَاءِ لِأَتَقَرَّبَ إِلَى اللَّهِ بِالْوَسَائِلِ",
+     "en": "By Allah, I love to stay in this world after Abu as-Sahba' only to come closer to Allah in every way I can.",
+     "by": "Mu'adhah, as told by Umm al-Aswad"
+    }
+   ],
+   "kid": "Mu'adhah lived for many more years. It is told that she spoke to a girl she had cared for since she was a baby. My daughter, she said, I do not want to stay here for nice things. {q} She hoped that Allah would bring her family together again. So she prayed in the night. When she felt sleepy, she got up and walked around the house, and then she prayed again.",
+   "adult": "Umm al-Aswad, whom she had nursed as a baby, tells that she said: It is not for the pleasure of life that I love to stay, nor for a gentle breeze. {q} Perhaps, she said, He will bring me together with Abu as-Sahba' and his son. A woman who served her tells that she filled the night with prayer. When sleep came over her, she would get up and walk about the house until it had passed.",
+   "word": [
+    "Closer to Allah",
+    "Doing what Allah loves, so that He loves you."
+   ],
+   "think": "What makes you feel close to Allah?"
+  },
+  {
+   "v": 75,
+   "when": "In Basra",
+   "title": "The women around her",
+   "art": "halaqa",
+   "ssrc": "al-Tabaqat 8/352; Siyar 4/508–509",
+   "kid": "A man named Ja'far once saw Mu'adhah. She was sitting on the floor with her cloak wrapped round her knees, and women were sitting all around her. They had come to learn! Once she had been the one with the questions. Now they asked her. And she told them what A'ishah had told her.",
+   "adult": "I saw Mu'adhah, said Ja'far ibn Kaysan, sitting with her wrap around her knees and the women around her. It is a quick picture of a teacher and her circle. Great scholars such as Qatadah, Ayyub and Abu Qilabah passed on hadith from her as well. Yahya ibn Ma'in, who was strict about such things, called her trustworthy and a proof.",
+   "word": [
+    "Circle",
+    "People sitting together to learn. In Arabic, a halaqah."
+   ],
+   "think": "What could you teach someone younger than you?"
+  },
+  {
+   "v": 83,
+   "when": "83 AH",
+   "title": "Tears and a smile",
+   "art": "ib_dusk",
+   "ssrc": "Sifat al-Safwah 2/241; Siyar 4/509",
+   "kid": "When Mu'adhah was dying, it is told, she cried, and then she smiled. Why did you cry? people asked. Because I must leave my fasting and my prayers and remembering Allah, she said. She loved them so much! And why did you smile? She said that she saw Silah coming to her, dressed in green. Allah knows best. We hope that they are together now.",
+   "adult": "This last story comes from a woman who said only that it had reached her, so we tell it as a report. As death came near, Mu'adhah wept and then smiled. She had wept, she said, because she was parting from fasting, prayer and the remembrance of Allah. She had smiled because she saw Abu as-Sahba' in the courtyard, dressed in green, with companions like none she had seen in this world. She died before the time of the next prayer.",
+   "word": [
+    "Remembrance",
+    "Thinking of Allah and saying His name. In Arabic, dhikr."
+   ],
+   "think": "What would you miss most: your toys, your friends or your prayers?"
+  }
+ ],
+ "lessons": [
+  {
+   "t": "Ask questions",
+   "d": "Her questions to A'ishah still teach us."
+  },
+  {
+   "t": "Be the first to say salam",
+   "d": "She taught that no quarrel should last more than three days."
+  },
+  {
+   "t": "Pray together",
+   "d": "Her home began with prayer."
+  },
+  {
+   "t": "Trust Allah on hard days",
+   "d": "She lost her family, and she held on to hope."
+  },
+  {
+   "t": "Use your time well",
+   "d": "She wanted to live so that she could come closer to Allah."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Who did Mu'adhah ask about the Prophet ﷺ?",
+   "o": [
+    "Hafsah bint Sirin",
+    "A'ishah",
+    "Khawlah",
+    "Umm Haram"
+   ],
+   "a": 1,
+   "why": "She asked her about his prayer and his fasting."
+  },
+  {
+   "q": "How many days did he fast every month?",
+   "o": [
+    "Three",
+    "Ten",
+    "One",
+    "Twenty"
+   ],
+   "a": 0,
+   "why": "He did not mind which days they were."
+  },
+  {
+   "q": "How long may Muslims stay away from each other after a quarrel?",
+   "o": [
+    "A month",
+    "A year",
+    "For ever",
+    "No more than three nights"
+   ],
+   "a": 3,
+   "why": "The better one is the one who comes back first."
+  },
+  {
+   "q": "What did Silah find in the white cloth?",
+   "o": [
+    "Gold",
+    "A letter",
+    "Fresh dates",
+    "A ring"
+   ],
+   "a": 2,
+   "why": "It was not even the time of year for dates."
+  },
+  {
+   "q": "Why did she want to go on living?",
+   "o": [
+    "To be rich",
+    "To come closer to Allah",
+    "To travel",
+    "To build a house"
+   ],
+   "a": 1,
+   "why": "She hoped to be with her family again."
+  }
+ ],
+ "order": [
+  {
+   "t": "How many did he pray?",
+   "y": "When she was a student"
+  },
+  {
+   "t": "Praying together",
+   "y": "When she was married"
+  },
+  {
+   "t": "The hardest day",
+   "y": "62 AH"
+  },
+  {
+   "t": "Why she wanted to live",
+   "y": "In the years after"
+  },
+  {
+   "t": "Tears and a smile",
+   "y": "83 AH"
+  }
+ ],
+ "orderShow": [
+  2,
+  4,
+  0,
+  3,
+  1
+ ]
+}
