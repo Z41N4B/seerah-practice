@@ -1,0 +1,301 @@
+{
+ "short": "Khawlah",
+ "name": "Khawlah bint Tha'labah",
+ "ar": "خولة بنت ثعلبة",
+ "born": -40,
+ "died": 20,
+ "noAge": true,
+ "rad": "رضي الله عنها",
+ "src": "From Musnad Ahmad and Sunan Abi Dawud",
+ "tnote": "Written from the classical books, in simple words: Musnad Ahmad (24195 and 27319), Sunan Abi Dawud (2214), al-Mustadrak of al-Hakim (3791), al-Tabaqat of Ibn Sa'd (volume 3, page 413, and volume 8, page 280), al-Isti'ab (volume 4, pages 1830–1831), Fath al-Bari (volume 9, page 433, and volume 13, page 374) and the Tafsir of Ibn Kathir (volume 8, page 35). The books do not say when she was born or when she died, or in which year these verses came, so this story does not show her age. Some reports call her Khuwaylah, the short, friendly form of her name. The words of Aishah are sound. Scholars differ about the chain of the long account; Ibn Hajar calls it good. The story about Umar has a break in its chain, so that page says \"it is told\". How the ruling works today is a question for a scholar.",
+ "cover": {
+  "art": "aj_house",
+  "quotes": [
+   {
+    "ar": "الْحَمْدُ لِلَّهِ الَّذِي وَسِعَ سَمْعُهُ الْأَصْوَاتَ",
+    "en": "Praise be to Allah, whose hearing takes in every sound.",
+    "by": "Aishah (Musnad Ahmad 24195)"
+   }
+  ],
+  "kid": "Have you ever whispered something so quietly that nobody could hear? Allah hears it! Khawlah was a woman of Madinah with a big worry. She spoke so softly that even someone in the same house could not hear her. But Allah heard. Aishah said: {q}",
+  "adult": "Khawlah bint Tha'labah was one of the women of the Ansar. She had been wronged in her own home, and she took her case to the Prophet ﷺ and to Allah. The answer came down as Qur'an, and the surah is named after her: al-Mujadila, the woman who argued. Aishah was in the house that day. She said: {q}",
+  "facts": [
+   "Of al-Khazraj, of the Ansar",
+   "Her words were heard by Allah",
+   "Surat al-Mujadila begins with her",
+   "Helped her husband put things right"
+  ]
+ },
+ "scenes": [
+  {
+   "v": 1,
+   "when": "The first years in Madinah",
+   "title": "A family of the Ansar",
+   "art": "jb_cover",
+   "ssrc": "al-Tabaqat 3/413 and 8/280",
+   "kid": "Khawlah lived in Madinah. She became a Muslim and gave her promise to the Prophet ﷺ. Her husband was her cousin, Aws ibn as-Samit. He was at the battle of Badr. They had a son called ar-Rabi'. They were together for many, many years, and they grew old.",
+   "adult": "Khawlah was from Banu Awf of al-Khazraj. She accepted Islam and gave her pledge to the Prophet ﷺ. She was married to her cousin Aws ibn as-Samit, the brother of Ubadah ibn as-Samit. Aws was at Badr, Uhud, the Trench and all the battles with the Prophet ﷺ. Ibn Sa'd names their son, ar-Rabi'.",
+   "word": [
+    "Pledge",
+    "A serious promise."
+   ],
+   "think": "What makes a family strong?"
+  },
+  {
+   "v": 6,
+   "when": "In Madinah (the books give no year)",
+   "title": "Words said in anger",
+   "art": "hd_night",
+   "ssrc": "Musnad Ahmad 27319; Fath al-Bari 9/433",
+   "kid": "Aws was now an old man, and he got cross easily. One day he and Khawlah did not agree about something. He became angry, and he said some very hurtful words. In the old days before Islam, those words meant: You can never be my wife again. Just a few angry words! Khawlah was so upset. Was her family broken?",
+   "adult": "Aws had grown old and short-tempered. One day Khawlah answered him back about something, and in his anger he said to her: You are to me like my mother's back. Before Islam, when a man said this to his wife she was forbidden to him for good. The custom was called zihar. Ibn Abbas said that Aws was the first to say it in Islam. Khawlah told him that nothing could go on as before until Allah and His Messenger ﷺ had judged between them.",
+   "word": [
+    "Anger",
+    "A strong, hot feeling. It can make us say things that we do not mean."
+   ],
+   "think": "What can you do when you feel angry, before you speak?"
+  },
+  {
+   "v": 6,
+   "when": "The same day",
+   "title": "She went to ask",
+   "art": "ah_road",
+   "ssrc": "Musnad Ahmad 27319; al-Hakim 3791",
+   "quotes": [
+    {
+     "ar": "اللَّهُمَّ إِنِّي أَشْكُو إِلَيْكَ",
+     "en": "O Allah, I complain to You.",
+     "by": "Khawlah"
+    }
+   ],
+   "kid": "Khawlah did not stay at home with her worry. She borrowed some clothes from a neighbour, and she went to see the Prophet ﷺ. She sat in front of him and told him everything. She had spent her young years with Aws and had raised his children. Now she was old, and he had said this to her! Then she spoke to Allah: {q}",
+   "adult": "She borrowed clothes from a neighbour and went to the Prophet ﷺ, sat before him and told him what had happened. In the report of Aishah, she said that her husband had had her youth, that she had given him many children, and that now, when she was old, he had said this to her. {q} she said. She did two things at once. She went to the person who could help her, and she turned to Allah.",
+   "word": [
+    "Complain",
+    "To say that something is wrong and needs to be put right."
+   ],
+   "think": "Who can you go to when something is wrong?"
+  },
+  {
+   "v": 6,
+   "when": "In the house of the Prophet ﷺ",
+   "title": "Even Aishah could not hear",
+   "art": "tb_rk",
+   "ssrc": "Musnad Ahmad 24195, 27319",
+   "quotes": [
+    {
+     "ar": "يَا خُوَيْلَةُ، ابْنُ عَمِّكِ شَيْخٌ كَبِيرٌ فَاتَّقِي اللهَ فِيهِ",
+     "en": "Khuwaylah, your cousin is an old man, so be mindful of Allah about him.",
+     "by": "The Prophet ﷺ"
+    }
+   ],
+   "kid": "Aishah was in the same house. She could see that a woman was talking to the Prophet ﷺ, but Khawlah spoke so quietly that Aishah could not hear what she said. The Prophet ﷺ was kind. He called her Khuwaylah, a friendly little form of her name. {q} he said. But Khawlah did not go home. She stayed, and she waited for an answer.",
+   "adult": "Aishah said that she was in a side of the house while the woman spoke to the Prophet ﷺ, and she could not hear what she was saying. No rule had come down yet about such words. He told her: {q} She did not give up. By Allah, she said later, I did not leave until Qur'an came down about me.",
+   "word": [
+    "Patient",
+    "Able to wait, and to keep going when it is hard."
+   ],
+   "think": "Khawlah was polite, and she did not give up. How can we do both?"
+  },
+  {
+   "v": 6,
+   "when": "That same hour",
+   "title": "Allah heard her",
+   "art": "jh_book",
+   "ssrc": "Musnad Ahmad 27319; the Qur'an 58:1",
+   "quotes": [
+    {
+     "ar": "يَا خُوَيْلَةُ، قَدْ أَنْزَلَ اللهُ فِيكِ وَفِي صَاحِبِكِ",
+     "en": "Khuwaylah, Allah has sent down revelation about you and your husband.",
+     "by": "The Prophet ﷺ"
+    },
+    {
+     "ar": "قَدْ سَمِعَ اللهُ قَوْلَ الَّتِي تُجَادِلُكَ فِي زَوْجِهَا وَتَشْتَكِي إِلَى اللهِ، وَاللهُ يَسْمَعُ تَحَاوُرَكُمَا، إِنَّ اللهَ سَمِيعٌ بَصِيرٌ",
+     "en": "Certainly has Allah heard the speech of the one who argues with you, [O Muhammad], concerning her husband and directs her complaint to Allah. And Allah hears your dialogue; indeed, Allah is Hearing and Seeing.",
+     "by": "The Qur'an, Surat al-Mujadila 58:1 (English: Sahih International)"
+    }
+   ],
+   "kid": "She was still there when the angel Jibril came with words from Allah! The Prophet ﷺ said to her: {q} Then he recited: {q} Allah had heard every word. Muslims all over the world still read these words in the Qur'an today.",
+   "adult": "Before she had left, revelation came to the Prophet ﷺ. When it was over he said: {q} And he recited the opening of Surat al-Mujadila: {q} The verses that follow say that such words are wrong and untrue, that a wife is not a mother, and that Allah pardons and forgives. The old custom was ended after one woman took her case to the Prophet ﷺ.",
+   "word": [
+    "Revelation",
+    "The words that Allah sent to the Prophet ﷺ."
+   ],
+   "think": "Allah hears you even when you whisper. What would you like to tell Him?"
+  },
+  {
+   "v": 6,
+   "when": "The same meeting",
+   "title": "How to put it right",
+   "art": "us_split",
+   "ssrc": "Musnad Ahmad 27319; Sunan Abi Dawud 2214",
+   "quotes": [
+    {
+     "ar": "فَلْيُطْعِمْ سِتِّينَ مِسْكِينًا",
+     "en": "Then let him feed sixty poor people.",
+     "by": "The Prophet ﷺ"
+    }
+   ],
+   "kid": "Aws had done wrong, so he had to do something good to put it right. The first way was to set a slave free. He has nobody to set free, said Khawlah. The next way was to fast for two whole months. He is very old, she said. He cannot fast. So the Prophet ﷺ said: {q} But Khawlah said: Messenger of Allah, he does not have enough food for that!",
+   "adult": "The ruling gave three ways to make up for the words, one after the other. Free a slave: he has nothing to do it with, she said. Fast two months in a row: he is an old man and cannot fast. {q} the Prophet ﷺ said. He does not have that either, she answered. Notice what she was doing. She had come to complain about her husband, and now she was speaking up for him.",
+   "word": [
+    "Making up for a wrong",
+    "In Arabic, kaffarah: a good deed that puts right something you did wrong."
+   ],
+   "think": "When you hurt someone, what can you do besides saying sorry?"
+  },
+  {
+   "v": 6,
+   "when": "The same meeting",
+   "title": "Two baskets of dates",
+   "art": "sl_dates",
+   "ssrc": "Musnad Ahmad 27319; Sunan Abi Dawud 2214",
+   "quotes": [
+    {
+     "ar": "فَإِنَّا سَنُعِينُهُ بِعَرَقٍ مِنْ تَمْرٍ",
+     "en": "Then we will help him with a basket of dates.",
+     "by": "The Prophet ﷺ"
+    },
+    {
+     "ar": "وَأَنَا يَا رَسُولَ اللهِ سَأُعِينُهُ بِعَرَقٍ آخَرَ",
+     "en": "And I will help him with another basket, Messenger of Allah.",
+     "by": "Khawlah"
+    },
+    {
+     "ar": "قَدْ أَصَبْتِ وَأَحْسَنْتِ",
+     "en": "You have done right, and you have done well.",
+     "by": "The Prophet ﷺ"
+    }
+   ],
+   "kid": "The Prophet ﷺ wanted to help. {q} he said. And Khawlah said: {q} She was helping the man who had hurt her! The Prophet ﷺ said: {q} He told her to give the dates to the poor for Aws, and to be good to him. And she did.",
+   "adult": "{q} the Prophet ﷺ offered. {q} said Khawlah. {q} he told her. Go and give it for him, and be good to your cousin. And I did so, she said. Nobody had pretended that the words did not matter. The wrong was named, it was put right, sixty poor people were fed, and a family was mended.",
+   "word": [
+    "Charity",
+    "Giving to people in need for the sake of Allah."
+   ],
+   "think": "Khawlah helped someone who had been unkind to her. Is that easy?"
+  },
+  {
+   "v": 15,
+   "when": "When Umar was the leader (13 to 23 AH)",
+   "title": "The leader who stopped",
+   "art": "us_camel",
+   "ssrc": "al-Isti'ab 4/1830–1831; Tafsir Ibn Kathir 8/35",
+   "kid": "Years later Umar was the leader of all the Muslims. It is told that he was walking with a crowd when an old woman stopped him. He stood and listened to her for a long time. A man said: You kept all these people waiting for this old woman! Umar said: Do you know who she is? Allah heard her from above the seven heavens! If she stood here until night, I would not leave her, except to pray.",
+   "adult": "It is told that Umar, when he was the leader of the Muslims, was out with a group of people when an old woman stopped him, and he stood and talked with her. A man complained that he was making everyone wait. Umar told him that this was Khawlah bint Tha'labah, whose complaint Allah had heard from above seven heavens, and that if she kept him there until night he would leave only to pray and then come back. Ibn Abd al-Barr says that it is told in several ways. Ibn Kathir says that the chain he quotes has a break in it.",
+   "word": [
+    "Leader of the believers",
+    "The title of the caliph. In Arabic it is Amir al-Mu'minin."
+   ],
+   "think": "How do you show someone that you are really listening?"
+  }
+ ],
+ "lessons": [
+  {
+   "t": "Allah hears you",
+   "d": "He heard her when someone in the same house could not."
+  },
+  {
+   "t": "Speak up",
+   "d": "She did not accept a wrong. She went and asked."
+  },
+  {
+   "t": "Watch your words in anger",
+   "d": "A few words can hurt a whole family."
+  },
+  {
+   "t": "Put wrongs right",
+   "d": "Aws had to do something good to make up for it."
+  },
+  {
+   "t": "Be kind even when you are hurt",
+   "d": "She gave a basket of dates to help her husband."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Who could not hear what Khawlah was saying?",
+   "o": [
+    "Aishah",
+    "Her son",
+    "Bilal",
+    "Umar"
+   ],
+   "a": 0,
+   "why": "She was in the same house, and still she could not hear."
+  },
+  {
+   "q": "Who heard every word?",
+   "o": [
+    "The neighbours",
+    "The guards",
+    "Allah",
+    "A traveller"
+   ],
+   "a": 2,
+   "why": "Allah hears every sound."
+  },
+  {
+   "q": "How many poor people had to be fed?",
+   "o": [
+    "Six",
+    "Sixteen",
+    "Six hundred",
+    "Sixty"
+   ],
+   "a": 3,
+   "why": "It was the last of the three ways."
+  },
+  {
+   "q": "What did Khawlah give to help?",
+   "o": [
+    "A camel",
+    "A basket of dates",
+    "A gold ring",
+    "A sheep"
+   ],
+   "a": 1,
+   "why": "The Prophet ﷺ gave one basket and she gave another."
+  },
+  {
+   "q": "Which surah begins with her story?",
+   "o": [
+    "Surat al-Fatihah",
+    "Surat Maryam",
+    "Surat al-Mujadila",
+    "Surat al-Fil"
+   ],
+   "a": 2,
+   "why": "Its name means the woman who argued."
+  }
+ ],
+ "order": [
+  {
+   "t": "Words said in anger",
+   "y": "First"
+  },
+  {
+   "t": "She went to ask",
+   "y": "Then"
+  },
+  {
+   "t": "Allah heard her",
+   "y": "While she was there"
+  },
+  {
+   "t": "Two baskets of dates",
+   "y": "At the end of the meeting"
+  },
+  {
+   "t": "The leader who stopped",
+   "y": "Years later"
+  }
+ ],
+ "orderShow": [
+  2,
+  4,
+  0,
+  3,
+  1
+ ]
+}

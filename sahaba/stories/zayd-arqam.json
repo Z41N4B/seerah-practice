@@ -1,0 +1,356 @@
+{
+ "short": "Zayd ibn Arqam",
+ "name": "Zayd ibn Arqam",
+ "ar": "زيد بن أرقم",
+ "born": -9,
+ "died": 68,
+ "noAge": true,
+ "rad": "رضي الله عنه",
+ "src": "From Sahih al-Bukhari and Musnad Ahmad",
+ "tnote": "Written from the classical books, in simple words: Sahih al-Bukhari (1200, 2180, 3949, 4900, 4902, 4903 and 4906), Sahih Muslim (2408 and 2722), Musnad Ahmad (19304 and 19348), al-Mustadrak of al-Hakim (2349), the Sirah of Ibn Hisham (volume 2, pages 292 and 376–377), al-Tabaqat of Ibn Sa'd (volume 6, page 96), Siyar A'lam al-Nubala (volume 3, pages 166–168), al-Isabah (volume 2, page 488) and Fath al-Bari (volume 8, page 645). The books do not give his age, so this story does not show it. We only know that he was too young for the battle of Uhud. They differ about whether the journey with Abdullah ibn Ubayy was in 5 or 6 AH, and about whether he died in 66 or 68 AH. The report of the ride to Mu'tah has a break in its chain, so that page says \"it is told\". The long hadith that he told his visitors in old age is not told here in full.",
+ "cover": {
+  "art": "ms_night",
+  "quotes": [
+   {
+    "ar": "هَذَا الَّذِي أَوْفَى اللهُ لَهُ بِأُذُنِهِ",
+    "en": "This is the one whose ear Allah proved true.",
+    "by": "The Prophet ﷺ (Sahih al-Bukhari 4906)"
+   }
+  ],
+  "kid": "Have you ever told the truth, and nobody believed you? It hurts! That happened to a boy in Madinah called Zayd. He heard something bad with his own ears, and he told the truth about it. Then Allah Himself showed that he was right! The Prophet ﷺ said about him: {q}",
+  "adult": "Zayd ibn Arqam was a young man of the Ansar who grew up as an orphan in the house of the poet Abdullah ibn Rawahah. One day he reported what he had heard, and powerful men swore that he was wrong. The answer came in the Qur'an. {q} the Prophet ﷺ said. He grew up to be a teacher in Kufah, known for how careful he was.",
+  "facts": [
+   "Of al-Khazraj, of the Ansar",
+   "An orphan raised by Ibn Rawahah",
+   "Allah showed that he told the truth",
+   "On seventeen journeys with the Prophet ﷺ"
+  ]
+ },
+ "scenes": [
+  {
+   "v": 1,
+   "when": "The first years in Madinah",
+   "title": "A boy in the poet's house",
+   "art": "aj_house",
+   "ssrc": "Siyar 3/166; Fath al-Bari 8/645",
+   "kid": "When Zayd was a boy, his father died. A boy with no father is called an orphan. But Zayd was not alone! Abdullah ibn Rawahah took him into his home and looked after him. Abdullah was a poet and a brave man, and he loved Allah very much. So Zayd grew up in a house full of beautiful words and good deeds.",
+   "adult": "Zayd said that he was an orphan in the care of Abdullah ibn Rawahah, of his own clan. Ibn Hajar says that Ibn Rawahah was the husband of his mother. He was one of the twelve leaders of the Ansar and one of the poets of the Prophet ﷺ. The books do not tell us how Zayd became a Muslim. He grew up with it.",
+   "word": [
+    "Orphan",
+    "A child whose father has died."
+   ],
+   "think": "How can we be kind to a child who has lost a parent?"
+  },
+  {
+   "v": 2,
+   "when": "In Madinah (the books give no year)",
+   "title": "Quiet in prayer",
+   "art": "ib_mat",
+   "ssrc": "Sahih al-Bukhari 1200",
+   "quotes": [
+    {
+     "ar": "فَأُمِرْنَا بِالسُّكُوتِ",
+     "en": "So we were told to be silent.",
+     "by": "Zayd"
+    }
+   ],
+   "kid": "Here is something funny. In the early days people used to talk to each other while they were praying! If someone needed something, he just asked the person beside him. Then Allah sent down a verse about guarding the prayers. {q} said Zayd. Now, when we pray, we talk only to Allah.",
+   "adult": "Zayd remembered that in the time of the Prophet ﷺ they used to speak to each other in prayer about what they needed, until the verse came down: Guard the prayers (2:238). {q} It is a small window into how the religion was taught, step by step, and how quickly the Companions changed when they were asked to.",
+   "word": [
+    "Silent",
+    "Quiet, without talking."
+   ],
+   "think": "What helps you to stay quiet and think of Allah in prayer?"
+  },
+  {
+   "v": 3,
+   "when": "3 AH (Uhud)",
+   "title": "Too young to go",
+   "art": "ar_uhud",
+   "ssrc": "al-Hakim 2349; Siyar 3/166",
+   "kid": "The enemy was coming to Uhud. Zayd wanted to go with the men! So did other boys, like Abu Sa'id, al-Bara and Ibn Umar. But the Prophet ﷺ looked at them and said that they were too young. He sent them back. It is told that he gave them an important job: to guard the families in the city. You can help, even when you are small.",
+   "adult": "Before Uhud the Prophet ﷺ turned back several boys because of their age, among them Zayd ibn Arqam, al-Bara ibn Azib, Abu Sa'id al-Khudri and Abdullah ibn Umar. Al-Hakim and al-Dhahabi call the report sound. Urwah adds that he set them to guard the women and children. Many of these boys would one day be the great teachers of the Muslims.",
+   "word": [
+    "Guard",
+    "To watch over someone and keep them safe."
+   ],
+   "think": "What important job can you do at your age?"
+  },
+  {
+   "v": 5,
+   "when": "5 or 6 AH, on a journey",
+   "title": "What Zayd heard",
+   "art": "ub_tents",
+   "ssrc": "Sahih al-Bukhari 4900, 4903",
+   "kid": "Zayd went on a journey with the Prophet ﷺ. It was hard, and people were tired. Then Zayd heard a man talking. It was Abdullah ibn Ubayy. He pretended to be a Muslim, but in his heart he was not. He told his friends not to give anything to the people around the Prophet ﷺ, so that they would go away! And he said that when they got home, the strong would throw out the weak. Zayd was shocked. He could not keep quiet. He told his uncle.",
+   "adult": "It was a journey with much hardship. Zayd heard Abdullah ibn Ubayy, the leader of the hypocrites, tell his companions not to spend on those who were with the Messenger of Allah until they left him, and say that when they returned to Madinah the mighty would drive out the weak. He meant the Prophet ﷺ and the emigrants. Zayd told his uncle, and the news reached the Prophet ﷺ, who called for Zayd. Zayd told him what he had heard.",
+   "word": [
+    "Hypocrite",
+    "Someone who says that he believes, but does not believe in his heart."
+   ],
+   "think": "Zayd told a grown-up he trusted. When should you do that?"
+  },
+  {
+   "v": 5,
+   "when": "The same journey",
+   "title": "Nobody believed him",
+   "art": "um3_cover",
+   "ssrc": "Sahih al-Bukhari 4900, 4902",
+   "quotes": [
+    {
+     "ar": "فَأَصَابَنِي هَمٌّ لَمْ يُصِبْنِي مِثْلُهُ قَطُّ، فَجَلَسْتُ فِي الْبَيْتِ",
+     "en": "I felt a sadness that I had never felt before, and I sat at home.",
+     "by": "Zayd"
+    }
+   ],
+   "kid": "The Prophet ﷺ asked Abdullah ibn Ubayy and his friends about it. They swore by Allah: We never said it! They were grown men, and Zayd was only a boy. So people believed them. Some people even told Zayd off. Poor Zayd! {q} he said. But he had told the truth, and Allah knew it.",
+   "adult": "Abdullah ibn Ubayy and his companions swore that they had said no such thing. The Prophet ﷺ judged by what people showed, and their oath was accepted over the word of one boy. The Ansar blamed Zayd, and his uncle asked him why he had brought this on himself. {q} he said. He did not take back his words, and he did not have any way to prove them.",
+   "word": [
+    "Swear",
+    "To say by Allah that something is true. It is very serious to do it for a lie."
+   ],
+   "think": "What could you say to a friend who feels like Zayd?"
+  },
+  {
+   "v": 5,
+   "when": "Soon after",
+   "title": "Allah showed the truth",
+   "art": "learn",
+   "ssrc": "Sahih al-Bukhari 4900, 4906; Ibn Hisham's Sirah 2/292",
+   "quotes": [
+    {
+     "ar": "إِنَّ اللهَ قَدْ صَدَّقَكَ يَا زَيْدُ",
+     "en": "Allah has shown that you told the truth, Zayd.",
+     "by": "The Prophet ﷺ"
+    }
+   ],
+   "kid": "Then words came down from Allah. It was a whole surah about the hypocrites! It told exactly what those men had said. The Prophet ﷺ sent for Zayd and recited it to him. {q} he said. It is told that he gently took hold of Zayd's ear, the ear that had heard so well! Can you imagine how happy Zayd was?",
+   "adult": "Allah sent down Surat al-Munafiqun, which repeats the words of Ibn Ubayy. The Prophet ﷺ sent for Zayd, recited it to him and said: {q} Ibn Ishaq tells that he took hold of Zayd's ear and said that this was the one whose ear Allah had proved true. Even then, when those men were invited to come and be forgiven, they turned their heads away.",
+   "word": [
+    "Surah",
+    "A chapter of the Qur'an. There are 114."
+   ],
+   "think": "The truth came out in the end. How does this story help you when you are not believed?"
+  },
+  {
+   "v": 8,
+   "when": "8 AH, on the road to Mu'tah",
+   "title": "On the back of the saddle",
+   "art": "us_camel",
+   "ssrc": "Ibn Hisham's Sirah 2/376–377",
+   "kid": "Abdullah ibn Rawahah was going to a battle far away, at Mu'tah. It is told that Zayd rode behind him on the same camel. At night, under the stars, Abdullah made up a poem. In it he hoped to be a martyr and not come home. Zayd understood, and he cried. Abdullah told him that it would be a gift from Allah, and that Zayd would ride home safely. And that is what happened.",
+   "adult": "It is told that Ibn Rawahah took Zayd with him to Mu'tah, riding behind him on the camel. One night Zayd heard him recite verses in which he told his camel that he did not wish to return. The boy wept. What harm is there, Ibn Rawahah told him, if Allah gives me martyrdom and you go home in the saddle? He was the third commander to fall at Mu'tah. Zayd had lost a second father.",
+   "word": [
+    "Martyr",
+    "Someone who dies for the sake of Allah."
+   ],
+   "think": "Who looks after you? What would you like to say to them?"
+  },
+  {
+   "v": 9,
+   "when": "In Madinah (the books give no year)",
+   "title": "A visit from the Prophet ﷺ",
+   "art": "nn_cover",
+   "ssrc": "Musnad Ahmad 19348",
+   "quotes": [
+    {
+     "ar": "أَصَابَنِي رَمَدٌ فَعَادَنِي النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ",
+     "en": "My eyes were sore, and the Prophet ﷺ came to visit me.",
+     "by": "Zayd"
+    }
+   ],
+   "kid": "One day Zayd's eyes were very sore, and he had to stay at home. Who came to see him? {q} he said. When he was better, the Prophet ﷺ asked him: What would you have done if your eyes had not got well? Zayd said: I would have been patient, and hoped for a reward from Allah. The Prophet ﷺ told him what a great reward that would be.",
+   "adult": "{q} Zayd said. When he had recovered and gone out, the Prophet ﷺ asked him what he would have done if he had lost his sight. I would have been patient and hoped for my reward, he answered. The Prophet ﷺ told him that then he would have met Allah with no sin left. The editors of the Musnad call the chain good. The Prophet ﷺ had an army and a city to care for, and he visited a young man with sore eyes.",
+   "word": [
+    "Reward",
+    "The good that Allah gives for doing what is right."
+   ],
+   "think": "Who could you visit or call when they are ill?"
+  },
+  {
+   "v": 40,
+   "when": "In Kufah, Iraq",
+   "title": "Seventeen journeys",
+   "art": "sd_road",
+   "ssrc": "Sahih al-Bukhari 3949; al-Tabaqat 6/96",
+   "kid": "Zayd grew up and moved to the city of Kufah in Iraq. He built a house there. People loved to sit beside him and ask questions. How many times did the Prophet ﷺ go out with his army? Nineteen, said Zayd. And how many times were you with him? Seventeen! He had seen so much, and he shared it.",
+   "adult": "Zayd settled in Kufah and built a house in the quarter of Kindah. Someone sitting beside him asked how many expeditions the Prophet ﷺ had gone on. Nineteen, he said. And how many were you on with him? Seventeen. Jabir counted a few more for the Prophet ﷺ. Ibn Hajar suggests that Zayd may have missed the first ones because he was young.",
+   "word": [
+    "Kufah",
+    "A city in Iraq where many Companions lived and taught."
+   ],
+   "think": "What would you ask someone who had travelled with the Prophet ﷺ?"
+  },
+  {
+   "v": 45,
+   "when": "In Kufah",
+   "title": "He is better than me",
+   "art": "ar_market",
+   "ssrc": "Sahih al-Bukhari 2180–2181",
+   "quotes": [
+    {
+     "ar": "هَذَا خَيْرٌ مِنِّي",
+     "en": "This man is better than me.",
+     "by": "Zayd, and al-Bara"
+    }
+   ],
+   "kid": "One day a man had a question about buying and selling. He asked al-Bara, and he asked Zayd. Do you remember al-Bara? He was another of the boys who were too young for Uhud. Al-Bara pointed to Zayd and said: {q} And Zayd pointed to al-Bara and said the very same thing! Then they both gave him the same answer.",
+   "adult": "Abu al-Minhal asked al-Bara ibn Azib and Zayd ibn Arqam about exchanging money. Each of them said about the other: {q} Then both of them gave the same ruling, that the Prophet ﷺ had forbidden selling gold for silver on credit. They had been turned back together as boys at Uhud. Now they were old teachers, and neither wanted to be placed above the other.",
+   "word": [
+    "Humble",
+    "Not thinking that you are better than other people."
+   ],
+   "think": "What does your friend do better than you? Have you told them?"
+  },
+  {
+   "v": 63,
+   "when": "63 AH, a letter from Kufah",
+   "title": "A letter to a sad friend",
+   "art": "tb_mt",
+   "ssrc": "Sahih al-Bukhari 4906",
+   "quotes": [
+    {
+     "ar": "اللَّهُمَّ اغْفِرْ لِلْأَنْصَارِ، وَلِأَبْنَاءِ الْأَنْصَارِ",
+     "en": "O Allah, forgive the Ansar, and the children of the Ansar.",
+     "by": "The Prophet ﷺ"
+    }
+   ],
+   "kid": "Far away in Basra, Anas ibn Malik was very sad. Many of the people of Madinah had died. Zayd heard about it. He could not visit him, so he wrote a letter! He did not write a lot of things. He wrote down a dua that he had heard the Prophet ﷺ make for the people of Madinah: {q} What a kind letter to get.",
+   "adult": "Anas ibn Malik was grieving for the people of Madinah who had been killed in a time of trouble. When Zayd heard how deep his sadness was, he wrote to him and reminded him of a dua that he had heard from the Prophet ﷺ: {q} When someone asked Anas who Zayd was, Anas told them that he was the one of whom the Prophet ﷺ had said that Allah had proved his ear true.",
+   "word": [
+    "Dua",
+    "Asking Allah for something."
+   ],
+   "think": "Who would be happy to get a kind letter from you?"
+  },
+  {
+   "v": 66,
+   "when": "His last years, Kufah",
+   "title": "Careful to the end",
+   "art": "ib_dusk",
+   "ssrc": "Musnad Ahmad 19304; Sahih Muslim 2408",
+   "quotes": [
+    {
+     "ar": "إِنَّا قَدْ كَبُرْنَا وَنَسِينَا، وَالْحَدِيثُ عَنْ رَسُولِ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ شَدِيدٌ",
+     "en": "We have grown old, and we have forgotten. To tell what the Messenger of Allah ﷺ said is a serious thing.",
+     "by": "Zayd"
+    }
+   ],
+   "kid": "Zayd was now a very old man. Visitors came and said: Zayd, you have had so much good! You saw the Prophet ﷺ. You heard him and prayed behind him. Tell us about him! But Zayd was careful. {q} he said. If he was not sure, he did not say it. As a boy he had told exactly what he heard. As an old man he still did.",
+   "adult": "Visitors told him that he had met with much good: he had seen the Prophet ﷺ, heard his words, gone out with him and prayed behind him. When they asked for hadith he would say: {q} Accept what I tell you, he told them, and do not press me for what I do not. He died in Kufah in 66 or 68 AH. The boy whose ear was proved true had guarded that trust all his life.",
+   "word": [
+    "Hadith",
+    "A report of what the Prophet ﷺ said or did."
+   ],
+   "think": "Why is it good to say \"I am not sure\" when you are not sure?"
+  }
+ ],
+ "lessons": [
+  {
+   "t": "Tell the truth",
+   "d": "He said what he heard, even when nobody believed him."
+  },
+  {
+   "t": "Allah knows",
+   "d": "Allah showed that he was right."
+  },
+  {
+   "t": "Small people can help",
+   "d": "He was too young for the battle, but he had a job to do."
+  },
+  {
+   "t": "Comfort your friends",
+   "d": "He wrote a kind letter to Anas."
+  },
+  {
+   "t": "Say when you are not sure",
+   "d": "He was careful with the words of the Prophet ﷺ."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Who looked after Zayd when his father died?",
+   "o": [
+    "Abdullah ibn Rawahah",
+    "Khalid",
+    "Abu Sufyan",
+    "Salman"
+   ],
+   "a": 0,
+   "why": "He grew up in the poet's house."
+  },
+  {
+   "q": "Why was Zayd so sad after the journey?",
+   "o": [
+    "He was ill",
+    "He lost his camel",
+    "He was not believed",
+    "He was hungry"
+   ],
+   "a": 2,
+   "why": "The other men swore that they had not said it."
+  },
+  {
+   "q": "How did everyone find out that he told the truth?",
+   "o": [
+    "A man wrote a letter",
+    "A bird came",
+    "His uncle proved it",
+    "Allah sent down a surah"
+   ],
+   "a": 3,
+   "why": "It was Surat al-Munafiqun."
+  },
+  {
+   "q": "How many journeys did he go on with the Prophet ﷺ?",
+   "o": [
+    "Two",
+    "Seventeen",
+    "Seventy",
+    "Five"
+   ],
+   "a": 1,
+   "why": "He said so himself."
+  },
+  {
+   "q": "What did he send to Anas when Anas was sad?",
+   "o": [
+    "A horse",
+    "Some dates",
+    "A letter with a dua",
+    "A cloak"
+   ],
+   "a": 2,
+   "why": "It was a dua of the Prophet ﷺ for the Ansar."
+  }
+ ],
+ "order": [
+  {
+   "t": "Too young to go",
+   "y": "3 AH"
+  },
+  {
+   "t": "What Zayd heard",
+   "y": "On a journey"
+  },
+  {
+   "t": "Allah showed the truth",
+   "y": "Soon after"
+  },
+  {
+   "t": "Seventeen journeys",
+   "y": "In Kufah"
+  },
+  {
+   "t": "A letter to a sad friend",
+   "y": "63 AH"
+  }
+ ],
+ "orderShow": [
+  2,
+  4,
+  0,
+  3,
+  1
+ ]
+}

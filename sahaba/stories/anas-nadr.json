@@ -1,0 +1,341 @@
+{
+ "short": "Anas ibn an-Nadr",
+ "name": "Anas ibn an-Nadr",
+ "ar": "أنس بن النضر",
+ "born": -40,
+ "died": 3,
+ "noAge": true,
+ "rad": "رضي الله عنه",
+ "src": "From Sahih al-Bukhari and Sahih Muslim",
+ "tnote": "Written from the classical books, in simple words: Sahih al-Bukhari (2805, 3982, 4048, 4500 and 4783), Sahih Muslim (1903), Fath al-Bari (volume 6, pages 22–23, volume 8, page 518, and volume 12, page 224), the Sirah of Ibn Hisham (volume 2, page 83), al-Tabaqat of Ibn Sa'd (volume 8, page 311) and al-Isabah (volume 1, page 281). The books do not say when he was born or when he became a Muslim, so this story does not show his age. The year of the broken tooth is not known either; it was before Uhud. In Sahih Muslim (1675) that story is told in a different way, and some scholars say that these were two events. The words to the men who had sat down come from Ibn Ishaq with a break in the chain, so that page says \"it is told\".",
+ "cover": {
+  "art": "hz_cover",
+  "quotes": [
+   {
+    "ar": "عَمِّيَ الَّذِي سُمِّيتُ بِهِ",
+    "en": "My uncle, the one I was named after.",
+    "by": "Anas ibn Malik (Sahih Muslim 1903)"
+   }
+  ],
+  "kid": "Do you know Anas ibn Malik, the boy who helped the Prophet ﷺ? He had an uncle with the very same name! Little Anas was proud of him. He called him: {q} This is the story of Uncle Anas, who made a promise to Allah and kept it.",
+  "adult": "Anas ibn an-Nadr was one of the Ansar, from Banu Adi ibn an-Najjar. His nephew Anas ibn Malik, who served the Prophet ﷺ for years, told us most of what we know about him. He called him: {q} It is a short story about one promise, and about what it means to be true to your word.",
+  "facts": [
+   "Of Banu an-Najjar, of the Ansar",
+   "Uncle of Anas ibn Malik",
+   "Missed Badr and made a promise",
+   "Martyred at Uhud"
+  ]
+ },
+ "scenes": [
+  {
+   "v": 1,
+   "when": "1 AH, Madinah",
+   "title": "Two people called Anas",
+   "art": "an_cover",
+   "ssrc": "Sahih Muslim 1903; al-Tabaqat 8/311",
+   "kid": "In Madinah there was a family with two people called Anas. One was a boy, Anas ibn Malik. The other was his uncle, Anas ibn an-Nadr. The boy was named after him. Uncle Anas had a sister too. Her name was ar-Rubayyi'. She was a Muslim, and she had given her promise to the Prophet ﷺ.",
+   "adult": "Anas ibn an-Nadr came from Banu an-Najjar, a large clan of al-Khazraj in Madinah. His brother Malik had a son who was given his name: Anas ibn Malik. Their sister ar-Rubayyi' accepted Islam and gave her pledge to the Prophet ﷺ, and she had a son, Harithah. The books do not tell us how or when Anas ibn an-Nadr himself became a Muslim.",
+   "word": [
+    "Ansar",
+    "The people of Madinah who welcomed and helped the Prophet ﷺ."
+   ],
+   "think": "Are you named after someone? What do you know about them?"
+  },
+  {
+   "v": 2,
+   "when": "2 AH (Badr)",
+   "title": "The day he missed",
+   "art": "ub_badr",
+   "ssrc": "Sahih Muslim 1903",
+   "quotes": [
+    {
+     "ar": "أَوَّلُ مَشْهَدٍ شَهِدَهُ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ غُيِّبْتُ عَنْهُ",
+     "en": "It was the first battle that the Messenger of Allah ﷺ was at, and I was not there!",
+     "by": "Anas ibn an-Nadr"
+    }
+   ],
+   "kid": "The Muslims fought their first big battle at a place called Badr. Allah helped them, and they won. But Uncle Anas had not been there. How sad he was! He said: {q} He could not go back and change it. So what could he do?",
+   "adult": "Badr was the first great battle, and Anas ibn an-Nadr was not there. His nephew says that it was very hard for him. He said: {q} He did not make excuses, and he did not pretend that it did not matter. He turned his sadness into something useful.",
+   "word": [
+    "Badr",
+    "A place with wells, between Makkah and Madinah, where the first great battle took place."
+   ],
+   "think": "Have you ever missed something important? What did you do next?"
+  },
+  {
+   "v": 2,
+   "when": "2 AH (after Badr)",
+   "title": "A careful promise",
+   "art": "zh_sun",
+   "ssrc": "Sahih Muslim 1903; Fath al-Bari 6/22",
+   "quotes": [
+    {
+     "ar": "لَيَرَانِي اللَّهُ مَا أَصْنَعُ",
+     "en": "Allah will see what I will do.",
+     "by": "Anas ibn an-Nadr"
+    },
+    {
+     "ar": "فَهَابَ أَنْ يَقُولَ غَيْرَهَا",
+     "en": "He was afraid to say more than that.",
+     "by": "Anas ibn Malik"
+    }
+   ],
+   "kid": "Uncle Anas made a promise. If Allah lets me be at another battle with the Prophet ﷺ, he said, {q} That was all! He did not boast. He did not say: I will be the bravest of all! His nephew told us: {q} He knew that a promise to Allah is a very big thing.",
+   "adult": "He said that if Allah let him be at another battle with the Prophet ﷺ, then {q} His nephew noticed how careful he was: {q} Ibn Hajar explains that he was afraid to bind himself to something that he might not manage, so he kept his words general. He meant that he would do his very best and not run away.",
+   "word": [
+    "Boast",
+    "To talk proudly about how good you are."
+   ],
+   "think": "Is it better to promise a lot, or to promise a little and do it?"
+  },
+  {
+   "v": 2,
+   "when": "2 AH (after Badr)",
+   "title": "Many gardens",
+   "art": "at_cover",
+   "ssrc": "Sahih al-Bukhari 3982",
+   "quotes": [
+    {
+     "ar": "إِنَّهَا جِنَانٌ كَثِيرَةٌ، وَإِنَّهُ فِي جَنَّةِ الْفِرْدَوْسِ",
+     "en": "There are many gardens, and he is in the garden of al-Firdaws.",
+     "by": "The Prophet ﷺ"
+    }
+   ],
+   "kid": "His sister's son, Harithah, had been at Badr. He was young, and he was killed there. His mother loved him so much. She came to the Prophet ﷺ and asked: Is my son in Paradise? If he is, I will be patient. The Prophet ﷺ told her that there is not just one garden in Paradise. {q} That is the best place of all.",
+   "adult": "Harithah, the son of his sister ar-Rubayyi', was martyred at Badr while he was still young. His mother came to the Prophet ﷺ and said: You know how dear Harithah is to me. If he is in Paradise, I will be patient and hope for my reward. He answered: Is it only one garden? {q} So this family already knew what it was to lose someone for the sake of Allah, and what Allah had promised them.",
+   "word": [
+    "Al-Firdaws",
+    "The highest and best part of Paradise."
+   ],
+   "think": "What helped the mother of Harithah to be patient?"
+  },
+  {
+   "v": 3,
+   "when": "Before Uhud (the books give no year)",
+   "title": "The broken tooth",
+   "art": "tb_shr",
+   "ssrc": "Sahih al-Bukhari 4500; Fath al-Bari 12/224",
+   "quotes": [
+    {
+     "ar": "يَا أَنَسُ، كِتَابُ اللهِ الْقِصَاصُ",
+     "en": "Anas, the rule in the Book of Allah is that it is made equal.",
+     "by": "The Prophet ﷺ"
+    },
+    {
+     "ar": "إِنَّ مِنْ عِبَادِ اللهِ مَنْ لَوْ أَقْسَمَ عَلَى اللهِ لَأَبَرَّهُ",
+     "en": "Among the servants of Allah there are some who, if they swear by Allah, He makes it come true.",
+     "by": "The Prophet ﷺ"
+    }
+   ],
+   "kid": "One day his sister hurt a young woman and broke her tooth. Her family said sorry and offered to pay, but the other family said no. They wanted what was fair: a tooth for a tooth. Uncle Anas said to the Prophet ﷺ: By the One who sent you with the truth, her tooth will not be broken! The Prophet ﷺ said: {q} The rule is the same for everyone. Then something lovely happened. The other family changed their minds and forgave her! The Prophet ﷺ said: {q}",
+   "adult": "Ar-Rubayyi' broke the front tooth of a young woman of the Ansar. Her family asked for pardon and offered payment, but the others refused both and asked for equal justice. The Prophet ﷺ ordered it. Anas swore that her tooth would not be broken. {q} the Prophet ﷺ told him. Then the people were content, and they forgave. The Prophet ﷺ said: {q} Anas was not refusing the rule of Allah. Ibn Hajar says that Allah put forgiveness into the hearts of the others to honour Anas and keep his oath true.",
+   "word": [
+    "Forgive",
+    "To let go of a wrong that someone did to you."
+   ],
+   "think": "The other family could have said no. Why is it so good to forgive?"
+  },
+  {
+   "v": 3,
+   "when": "3 AH (Uhud)",
+   "title": "When others fell back",
+   "art": "tl_shield",
+   "ssrc": "Sahih al-Bukhari 2805; Ibn Hisham's Sirah 2/83",
+   "quotes": [
+    {
+     "ar": "اللَّهُمَّ إِنِّي أَعْتَذِرُ إِلَيْكَ مِمَّا صَنَعَ هَؤُلَاءِ يَعْنِي أَصْحَابَهُ وَأَبْرَأُ إِلَيْكَ مِمَّا صَنَعَ هَؤُلَاءِ يَعْنِي الْمُشْرِكِينَ",
+     "en": "O Allah, I ask You to excuse what these have done (he meant his companions), and I have no part in what these have done (he meant the idol worshippers).",
+     "by": "Anas ibn an-Nadr"
+    }
+   ],
+   "kid": "A year later came the battle of Uhud. This time Uncle Anas was there! At first it went well. Then things went wrong, and many of the Muslims fell back. Someone even shouted that the Prophet ﷺ had been killed. It was not true! Uncle Anas did not run. He spoke to Allah: {q} It is told that he found some men sitting sadly on the ground, and he told them to get up.",
+   "adult": "At Uhud the battle turned, and the Muslims were scattered. Anas turned to Allah and said: {q} He asked for his friends to be excused, and he did not blame them. A false cry had gone round that the Prophet ﷺ had been killed. It is told that Anas came to some men who had sat down in their grief. What will you do with life after him? he asked. Get up, and die for what he died for. That report comes from Ibn Ishaq, with a break in its chain.",
+   "word": [
+    "Uhud",
+    "A mountain beside Madinah, where the second great battle took place."
+   ],
+   "think": "Uncle Anas asked Allah to excuse his friends. What does that tell you about him?"
+  },
+  {
+   "v": 3,
+   "when": "3 AH (Uhud)",
+   "title": "The scent of Paradise",
+   "art": "hs_cover",
+   "ssrc": "Sahih al-Bukhari 2805; Fath al-Bari 6/23",
+   "quotes": [
+    {
+     "ar": "يَا سَعْدُ بْنَ مُعَاذٍ الْجَنَّةَ وَرَبِّ النَّضْرِ إِنِّي أَجِدُ رِيحَهَا مِنْ دُونِ أُحُدٍ",
+     "en": "Sa'd ibn Mu'adh! Paradise, by the Lord of an-Nadr! I can smell its scent, from near Uhud.",
+     "by": "Anas ibn an-Nadr"
+    },
+    {
+     "ar": "فَمَا اسْتَطَعْتُ يَا رَسُولَ اللهِ مَا صَنَعَ",
+     "en": "Messenger of Allah, I could not do what he did.",
+     "by": "Sa'd ibn Mu'adh"
+    }
+   ],
+   "kid": "Uncle Anas walked forward. On the way he met his friend Sa'd ibn Mu'adh, and he called out: {q} Then he went on, and he fought until he was killed. He had kept his promise. Sa'd was one of the bravest men in Madinah. But later he said to the Prophet ﷺ: {q}",
+   "adult": "As he went forward he met Sa'd ibn Mu'adh, the leader of al-Aws. {q} he said, and he went on and fought until he was killed. Scholars have understood his words in two ways: that he really did smell it, or that he pictured Paradise so clearly that it was as if he could. Sa'd was himself a man of great courage, yet he told the Prophet ﷺ: {q}",
+   "word": [
+    "Martyr",
+    "Someone who dies for the sake of Allah."
+   ],
+   "think": "What do you think Paradise smells like?"
+  },
+  {
+   "v": 3,
+   "when": "3 AH (after the battle)",
+   "title": "His sister knew him",
+   "art": "jh_grave",
+   "ssrc": "Sahih Muslim 1903; Sahih al-Bukhari 2805",
+   "quotes": [
+    {
+     "ar": "فَمَا عَرَفْتُ أَخِي إِلَّا بِبَنَانِهِ",
+     "en": "I only knew my brother by his fingertips.",
+     "by": "Ar-Rubayyi' bint an-Nadr"
+    }
+   ],
+   "kid": "After the battle they looked for Uncle Anas. He had more than eighty wounds! He had not turned back at all. Nobody was sure that it was him. Then his sister ar-Rubayyi' came. She looked at his hands, and she knew. {q} she said. A sister knows her brother.",
+   "adult": "They found more than eighty wounds on him, from swords, spears and arrows. Only his sister could tell who he was. {q} she said. She had already lost her son Harithah at Badr, and now she had lost her brother at Uhud. The martyrs of Uhud were buried there, close to the mountain.",
+   "word": [
+    "Wound",
+    "A place where the body has been hurt."
+   ],
+   "think": "What small things do you know about the people you love?"
+  },
+  {
+   "v": 3,
+   "when": "In the years after Uhud",
+   "title": "True to their promise",
+   "art": "learn",
+   "ssrc": "Sahih al-Bukhari 2805, 4783; Fath al-Bari 8/518",
+   "quotes": [
+    {
+     "ar": "مِنَ الْمُؤْمِنِينَ رِجَالٌ صَدَقُوا مَا عَاهَدُوا اللهَ عَلَيْهِ",
+     "en": "Among the believers are men true to what they promised Allah.",
+     "by": "The Qur'an, Surat al-Ahzab 33:23 (English: Sahih International)"
+    },
+    {
+     "ar": "كُنَّا نُرَى أَوْ نَظُنُّ: أَنَّ هَذِهِ الْآيَةَ نَزَلَتْ فِيهِ وَفِي أَشْبَاهِهِ",
+     "en": "We used to think that this verse came down about him and people like him.",
+     "by": "Anas ibn Malik"
+    }
+   ],
+   "kid": "There is a verse in the Qur'an about people who keep their promises to Allah. {q} Whenever young Anas heard it, he thought of his uncle. He said: {q} Uncle Anas had only said a few words: Allah will see what I will do. And Allah saw.",
+   "adult": "Allah says: {q} Anas ibn Malik said: {q} Other Companions are named with this verse too, such as Talhah, Hamzah and Mus'ab ibn Umayr. When the Qur'an was being copied into books years later, Zayd ibn Thabit looked for a written copy of this same verse, and he found it with Khuzaymah ibn Thabit.",
+   "word": [
+    "Verse",
+    "A sentence or part of the Qur'an. In Arabic it is called an ayah."
+   ],
+   "think": "Is there a promise that you want to keep?"
+  }
+ ],
+ "lessons": [
+  {
+   "t": "Keep your promises",
+   "d": "He said a few words, and he lived up to them."
+  },
+  {
+   "t": "Do not boast",
+   "d": "He was afraid to promise more than he could do."
+  },
+  {
+   "t": "Sadness can become good",
+   "d": "He missed Badr, so he got ready for the next time."
+  },
+  {
+   "t": "Do not be quick to blame",
+   "d": "He asked Allah to excuse his friends."
+  },
+  {
+   "t": "Forgiving is beautiful",
+   "d": "The family forgave, and the Prophet ﷺ was pleased."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Who was named after Anas ibn an-Nadr?",
+   "o": [
+    "Hamzah",
+    "Bilal",
+    "Anas ibn Malik",
+    "Salman"
+   ],
+   "a": 2,
+   "why": "He was his nephew."
+  },
+  {
+   "q": "Why was he so sad?",
+   "o": [
+    "He had lost his camel",
+    "He had missed the battle of Badr",
+    "He was far from home",
+    "He was ill"
+   ],
+   "a": 1,
+   "why": "It was the first great battle."
+  },
+  {
+   "q": "What did he say that he could smell at Uhud?",
+   "o": [
+    "Paradise",
+    "Rain",
+    "Bread",
+    "Smoke"
+   ],
+   "a": 0,
+   "why": "He said it to Sa'd ibn Mu'adh."
+  },
+  {
+   "q": "How did his sister know him?",
+   "o": [
+    "By his horse",
+    "By his ring",
+    "By his sword",
+    "By his fingertips"
+   ],
+   "a": 3,
+   "why": "Ar-Rubayyi' knew his hands."
+  },
+  {
+   "q": "What did the other family do about the broken tooth?",
+   "o": [
+    "They moved away",
+    "They forgave",
+    "They forgot",
+    "They asked for a camel"
+   ],
+   "a": 1,
+   "why": "Allah put forgiveness into their hearts."
+  }
+ ],
+ "order": [
+  {
+   "t": "The day he missed",
+   "y": "At the time of Badr"
+  },
+  {
+   "t": "A careful promise",
+   "y": "After Badr"
+  },
+  {
+   "t": "The scent of Paradise",
+   "y": "At Uhud"
+  },
+  {
+   "t": "His sister knew him",
+   "y": "After the battle"
+  },
+  {
+   "t": "True to their promise",
+   "y": "In the years after"
+  }
+ ],
+ "orderShow": [
+  2,
+  4,
+  0,
+  3,
+  1
+ ]
+}

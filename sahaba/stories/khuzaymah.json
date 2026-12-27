@@ -1,0 +1,334 @@
+{
+ "short": "Khuzaymah",
+ "name": "Khuzaymah ibn Thabit",
+ "ar": "خزيمة بن ثابت",
+ "born": -20,
+ "died": 37,
+ "noAge": true,
+ "rad": "رضي الله عنه",
+ "src": "From Musnad Ahmad and Sahih al-Bukhari",
+ "tnote": "Written from the classical books, in simple words: Musnad Ahmad (21883), Sunan Abi Dawud (157 and 3607), Sahih al-Bukhari (2807 and 4988), al-Mustadrak of al-Hakim (7056), al-Tabaqat of Ibn Sa'd (volume 4, pages 279–281, and volume 8, page 265), al-Isti'ab (volume 2, page 448), Siyar A'lam al-Nubala (volume 2, pages 485–487), al-Isabah (volume 2, page 239) and Fath al-Bari (volume 8, pages 518–519). The books do not say when he was born, so this story does not show his age. They differ about whether he was at Badr; al-Dhahabi says that Uhud was his first battle. Most give his clan's banner at the Conquest of Makkah to him, but al-Waqidi's book on the battles names another man. A report about a dream of his is left out, because scholars differ about it.",
+ "cover": {
+  "art": "zk_cover",
+  "quotes": [
+   {
+    "ar": "الَّذِي جَعَلَ رَسُولُ اللهِ ﷺ شَهَادَتَهُ شَهَادَةَ رَجُلَيْنِ",
+    "en": "The one whose word the Messenger of Allah ﷺ made equal to the word of two men.",
+    "by": "Zayd ibn Thabit (Sahih al-Bukhari 2807)"
+   }
+  ],
+  "kid": "When something happens, a person who tells what is true about it is called a witness. Usually you need two witnesses. But there was one man whose word counted as two! Zayd ibn Thabit called him: {q} His name was Khuzaymah. Shall we find out how it happened? It starts with a horse.",
+  "adult": "Khuzaymah ibn Thabit was one of the Ansar, from Banu Khatmah of al-Aws. He is known as Dhu ash-Shahadatayn, the man of the two testimonies. Zayd ibn Thabit described him as: {q} He earned that name in a moment, in a market argument about a horse, because he understood what it means to believe someone.",
+  "facts": [
+   "Of al-Aws, of the Ansar",
+   "His word counted as two",
+   "Kept a written verse of the Qur'an",
+   "Known for his trust in the Prophet ﷺ"
+  ]
+ },
+ "scenes": [
+  {
+   "v": 0,
+   "when": "When Islam came to Madinah",
+   "title": "No more idols",
+   "art": "dd_axe",
+   "ssrc": "al-Tabaqat 4/279 and 8/265",
+   "kid": "Khuzaymah's clan used to have idols. These were statues that people prayed to. But a statue cannot hear or see or help! When Khuzaymah became a Muslim, he and another man of his clan broke the idols. His mother Kabshah became a Muslim too. Now they prayed to Allah alone.",
+   "adult": "Khuzaymah's clan, Banu Khatmah, had idols of their own. Ibn Sa'd says in one line that Khuzaymah and another man of the clan used to break them. Ibn Hajar counts him among the early Muslims of Madinah, but no book gives the year. His mother, Kabshah bint Aws, also accepted Islam and gave her pledge to the Prophet ﷺ.",
+   "word": [
+    "Idol",
+    "A statue that people pray to instead of Allah."
+   ],
+   "think": "Why do Muslims pray only to Allah?"
+  },
+  {
+   "v": 5,
+   "when": "In Madinah (the books give no year)",
+   "title": "A horse for sale",
+   "art": "jr_cover",
+   "ssrc": "Musnad Ahmad 21883",
+   "kid": "One day the Prophet ﷺ bought a horse from a man of the desert. They agreed on the price. Come with me, said the Prophet ﷺ, and I will pay you. The Prophet ﷺ walked quickly, but the man walked slowly behind. On the way, people stopped the man. What a fine horse! How much do you want for it? They did not know that it was already sold. And someone offered him more money!",
+   "adult": "The Prophet ﷺ agreed to buy a horse from a Bedouin and asked him to come along to be paid. He walked fast and the man fell behind. People began to stop the man and bargain for the horse, not knowing that it had been sold, until one of them offered more than the price that he had agreed with the Prophet ﷺ.",
+   "word": [
+    "Bedouin",
+    "Arab people who live in the desert and move from place to place."
+   ],
+   "think": "If you agree to sell something, and then someone offers you more, what should you do?"
+  },
+  {
+   "v": 5,
+   "when": "The same day",
+   "title": "Who is your witness?",
+   "art": "ar_market",
+   "ssrc": "Musnad Ahmad 21883",
+   "quotes": [
+    {
+     "ar": "أَوَلَيْسَ قَدْ ابْتَعْتُهُ مِنْكَ؟",
+     "en": "Have I not already bought it from you?",
+     "by": "The Prophet ﷺ"
+    },
+    {
+     "ar": "هَلُمَّ شَهِيدًا يَشْهَدُ أَنِّي بَايَعْتُكَ",
+     "en": "Then bring a witness who will say that I sold it to you!",
+     "by": "The man of the desert"
+    }
+   ],
+   "kid": "The man called out: Buy this horse, or I will sell it! The Prophet ﷺ stopped. {q} he said. No! said the man. I have not sold it to you. People gathered round. The man kept saying: {q} The people told him that the Prophet ﷺ only ever says what is true. But nobody had been there when the horse was sold. So nobody spoke up as a witness.",
+   "adult": "The man called: If you are buying this horse, buy it, or I will sell it. The Prophet ﷺ said: {q} By Allah, the man said, I have not sold it to you. A crowd gathered while the two of them spoke. {q} the man kept saying. Each Muslim who came told him that the Prophet ﷺ would only say what was true. The Prophet ﷺ was the leader of the city, and yet he stood and answered the man, and he did not simply take the horse.",
+   "word": [
+    "Witness",
+    "A person who tells what is true about something that happened."
+   ],
+   "think": "The Prophet ﷺ was the leader, but he did not just take the horse. What does that teach us?"
+  },
+  {
+   "v": 5,
+   "when": "The same day",
+   "title": "Because I believe you",
+   "art": "hd_dawn",
+   "ssrc": "Musnad Ahmad 21883; Fath al-Bari 8/519",
+   "quotes": [
+    {
+     "ar": "أَنَا أَشْهَدُ أَنَّكَ قَدْ بَايَعْتَهُ",
+     "en": "I am a witness that you did sell it to him.",
+     "by": "Khuzaymah"
+    },
+    {
+     "ar": "بِمَ تَشْهَدُ؟",
+     "en": "How can you be a witness?",
+     "by": "The Prophet ﷺ"
+    },
+    {
+     "ar": "بِتَصْدِيقِكَ يَا رَسُولَ اللهِ",
+     "en": "Because I believe you, Messenger of Allah.",
+     "by": "Khuzaymah"
+    }
+   ],
+   "kid": "Then Khuzaymah came. He listened, and he said to the man: {q} The Prophet ﷺ turned to him. Khuzaymah had not been there! {q} he asked. Khuzaymah said: {q} He knew that the Prophet ﷺ never told a lie. If the Prophet ﷺ said it, it was true.",
+   "adult": "Khuzaymah arrived and heard them both. {q} he told the man. The Prophet ﷺ turned to him and asked: {q} He answered: {q} It is told that he added that he believed the Prophet ﷺ about the news of heaven, so how could he not believe him about this? Everyone there believed the Prophet ﷺ. Ibn Hajar says that Khuzaymah was quick to see what followed from that belief, while others had missed it.",
+   "word": [
+    "Believe",
+    "To be sure in your heart that something is true."
+   ],
+   "think": "Who do you trust to always tell the truth? Why?"
+  },
+  {
+   "v": 5,
+   "when": "The same day",
+   "title": "A word worth two",
+   "art": "tb_shr",
+   "ssrc": "Musnad Ahmad 21883; Fath al-Bari 8/519",
+   "quotes": [
+    {
+     "ar": "فَجَعَلَ النَّبِيُّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ شَهَادَةَ خُزَيْمَةَ شَهَادَةَ رَجُلَيْنِ",
+     "en": "So the Prophet ﷺ made the word of Khuzaymah equal to the word of two men.",
+     "by": "The uncle of Umarah ibn Khuzaymah"
+    }
+   ],
+   "kid": "The Prophet ﷺ gave Khuzaymah a very special gift. It was not gold, and it was not a horse. {q} From that day, when Khuzaymah was a witness, he counted as two people! This was only for him. For the rest of us, we must only say that we saw something if we really did see it.",
+   "adult": "{q} It was an honour for him alone. The scholar al-Khattabi warned people not to misunderstand it. The Prophet ﷺ already knew the truth of the matter himself, and the word of Khuzaymah supported it. The story does not allow anyone to swear to something that he did not see, only because he trusts the person who says it.",
+   "word": [
+    "Testimony",
+    "What a witness says."
+   ],
+   "think": "Why must we only say what we really saw?"
+  },
+  {
+   "v": 8,
+   "when": "8 AH (the Conquest of Makkah)",
+   "title": "The banner of his clan",
+   "art": "sd_banner",
+   "ssrc": "al-Isti'ab 2/448; Siyar 2/485",
+   "kid": "Khuzaymah was with the Prophet ﷺ in many battles. Then came the great day when the Muslims went back to Makkah. Each clan had its own banner to follow. It is told that Khuzaymah carried the banner of his clan. The man who had broken the idols of his clan was now coming to Makkah, where the idols around the Ka'bah would be taken away!",
+   "adult": "He took part in Uhud and the battles after it, and some say in Badr too. Ibn Abd al-Barr, al-Dhahabi and Ibn Hajar say that he carried the banner of Banu Khatmah when Makkah was opened to Islam. The man who had broken the idols of his own clan came to the city where the idols around the Ka'bah were now to be removed.",
+   "word": [
+    "Banner",
+    "A big flag that people follow."
+   ],
+   "think": "What would you draw on a banner for your family?"
+  },
+  {
+   "v": 10,
+   "when": "In Madinah (the books give no year)",
+   "title": "One of us!",
+   "art": "nn_cover",
+   "ssrc": "al-Hakim 7056; Siyar 2/487",
+   "quotes": [
+    {
+     "ar": "مِنَّا مَنْ أُجِيزَتْ شَهَادَتُهُ بِشَهَادَةِ رَجُلَيْنِ خُزَيْمَةُ بْنُ ثَابِتٍ",
+     "en": "One of us is the man whose word was accepted as the word of two: Khuzaymah ibn Thabit.",
+     "by": "The people of al-Aws"
+    }
+   ],
+   "kid": "There were two big tribes in Madinah, al-Aws and al-Khazraj. One day each tribe talked about its best people. The people of al-Aws said: One of us was washed by the angels! One of us was kept safe by a swarm of bees! And they said: {q} They were proud of him because he trusted the Prophet ﷺ.",
+   "adult": "Anas ibn Malik told how the two tribes of the Ansar each named what made them proud. Al-Aws named Hanzalah, who was washed by the angels, Sa'd ibn Mu'adh, for whom the Throne shook, and Asim ibn Thabit, whose body was guarded by a swarm. And they said: {q} None of the four was named for his money or his family. Each was named for his faith.",
+   "word": [
+    "Tribe",
+    "A very large family group."
+   ],
+   "think": "What are good things to be proud of?"
+  },
+  {
+   "v": 12,
+   "when": "In the years after the Prophet ﷺ",
+   "title": "Passing it on",
+   "art": "ib_jug",
+   "ssrc": "Sunan Abi Dawud 157; Siyar 2/485",
+   "kid": "Khuzaymah remembered what the Prophet ﷺ had taught, and he told it to other people. Do you know what he taught them? How to make wudu when you are wearing leather socks! You do not always have to take them off. You can wipe over them: for one day and night at home, and for three days when you travel. Islam makes things easy.",
+   "adult": "Al-Dhahabi calls him a scholar of the law, and hadith came down from him through his son Umarah and others. One that he passed on gives the time for wiping over leather socks in wudu: three days for a traveller, and a day and a night for someone at home. Al-Tirmidhi and others graded it sound.",
+   "word": [
+    "Wudu",
+    "Washing the face, arms and feet, and wiping the head, before prayer."
+   ],
+   "think": "What good thing have you learnt that you could teach to someone?"
+  },
+  {
+   "v": 25,
+   "when": "About 25 AH, when Uthman was the leader",
+   "title": "The verse that was written down",
+   "art": "ab_pages",
+   "ssrc": "Sahih al-Bukhari 4988; Fath al-Bari 8/518",
+   "quotes": [
+    {
+     "ar": "فَالْتَمَسْنَاهَا فَوَجَدْنَاهَا مَعَ خُزَيْمَةَ بْنِ ثَابِتٍ الْأَنْصَارِيِّ",
+     "en": "We looked for it, and we found it with Khuzaymah ibn Thabit of the Ansar.",
+     "by": "Zayd ibn Thabit"
+    },
+    {
+     "ar": "مِنَ الْمُؤْمِنِينَ رِجَالٌ صَدَقُوا مَا عَاهَدُوا اللهَ عَلَيْهِ",
+     "en": "Among the believers are men true to what they promised Allah.",
+     "by": "The Qur'an, Surat al-Ahzab 33:23 (English: Sahih International)"
+    }
+   ],
+   "kid": "Zayd ibn Thabit was making careful copies of the Qur'an. He knew one verse by heart, and so did other people. But Zayd wanted to see it written down as well. He looked and looked. Zayd said: {q} It was this verse: {q} And who had kept it? The man whose word counted as two!",
+   "adult": "When the Qur'an was being copied into books, Zayd ibn Thabit could not find one verse of Surat al-Ahzab that he had often heard the Prophet ﷺ recite. {q} he said. The verse was: {q} Ibn Hajar explains that the verse was not lost. Zayd knew it by heart, and so did others. What he was looking for was a written copy, because he would not rely on memory alone. So they put it in its place in the surah.",
+   "word": [
+    "By heart",
+    "When you know words so well that you can say them without looking."
+   ],
+   "think": "Zayd was very careful with the Qur'an. Why does that matter?"
+  },
+  {
+   "v": 37,
+   "when": "37 AH",
+   "title": "A name that stayed",
+   "art": "jh_garden",
+   "ssrc": "al-Tabaqat 4/281; al-Isti'ab 2/448",
+   "kid": "Khuzaymah lived on after the Prophet ﷺ for many years, until the time when Ali was the leader. He was killed in a battle at a place called Siffin. It was a sad time. But people did not forget him. Whenever they told of him, they remembered his special name: the man of the two testimonies.",
+   "adult": "He lived until the time of Ali, and was killed at Siffin in the year 37. Ibn Sa'd, Ibn Abd al-Barr, al-Dhahabi and Ibn Hajar all say so. It was a time of great sadness, when Muslims fought each other, and we ask Allah to be pleased with all the Companions. He left children after him, and his son Umarah passed on what he had learnt. The books still call him Dhu ash-Shahadatayn.",
+   "word": [
+    "Dhu ash-Shahadatayn",
+    "The man of the two testimonies."
+   ],
+   "think": "What would you like people to remember about you?"
+  }
+ ],
+ "lessons": [
+  {
+   "t": "Trust the Prophet ﷺ",
+   "d": "If he said it, Khuzaymah knew that it was true."
+  },
+  {
+   "t": "Be fair",
+   "d": "The Prophet ﷺ listened to the man and did not just take the horse."
+  },
+  {
+   "t": "Keep to what you agreed",
+   "d": "A sale is a promise, even if someone offers more."
+  },
+  {
+   "t": "Only say what you saw",
+   "d": "His honour was for him alone."
+  },
+  {
+   "t": "Look after knowledge",
+   "d": "He kept a written verse of the Qur'an, and he taught others."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What did the Prophet ﷺ buy?",
+   "o": [
+    "A sheep",
+    "A house",
+    "A horse",
+    "A sword"
+   ],
+   "a": 2,
+   "why": "He bought it from a man of the desert."
+  },
+  {
+   "q": "Was Khuzaymah there when it was sold?",
+   "o": [
+    "No",
+    "Yes",
+    "He was the seller",
+    "He was asleep nearby"
+   ],
+   "a": 0,
+   "why": "He spoke because he believed the Prophet ﷺ."
+  },
+  {
+   "q": "How many people did his word count for?",
+   "o": [
+    "Three",
+    "Ten",
+    "Seven",
+    "Two"
+   ],
+   "a": 3,
+   "why": "It was an honour for him alone."
+  },
+  {
+   "q": "What was Zayd ibn Thabit looking for?",
+   "o": [
+    "A lost camel",
+    "A written copy of a verse",
+    "A new pen",
+    "A map"
+   ],
+   "a": 1,
+   "why": "He knew it by heart, but he wanted to see it written too."
+  },
+  {
+   "q": "What did he break when he became a Muslim?",
+   "o": [
+    "The idols of his clan",
+    "A jar",
+    "A gate",
+    "A bow"
+   ],
+   "a": 0,
+   "why": "He prayed to Allah alone."
+  }
+ ],
+ "order": [
+  {
+   "t": "No more idols",
+   "y": "When Islam came to Madinah"
+  },
+  {
+   "t": "A horse for sale",
+   "y": "First"
+  },
+  {
+   "t": "Because I believe you",
+   "y": "Later that day"
+  },
+  {
+   "t": "The verse that was written down",
+   "y": "When Uthman was the leader"
+  },
+  {
+   "t": "A name that stayed",
+   "y": "37 AH"
+  }
+ ],
+ "orderShow": [
+  2,
+  4,
+  0,
+  3,
+  1
+ ]
+}

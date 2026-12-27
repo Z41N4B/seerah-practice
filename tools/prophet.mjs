@@ -82,6 +82,7 @@ export default function prophetStory(STORY){
     ['umm-mundhir',2],
     ['umm-waraqah',0],
     ['ibn-rawahah',1],['ibn-rawahah',4],['ibn-rawahah',8],['salamah-akwa',1],['salamah-akwa',2],['salamah-akwa',3],['salamah-akwa',8],['abu-said',3],['abu-said',4],['ibn-mazun',6],['ibn-mazun',8],['hanzalah',5],['ibn-fuhayrah',3],['ibn-fuhayrah',5],
+    ['anas-nadr',3],['anas-nadr',5],['anas-nadr',6],['khawlah',3],['khawlah',4],['khawlah',5],['khawlah',6],['khuzaymah',1],['khuzaymah',2],['khuzaymah',3],['khuzaymah',4],['ubadah',0],['ubadah',5],['zayd-arqam',3],['zayd-arqam',4],['zayd-arqam',5],['zayd-arqam',7],['mughirah',1],['mughirah',3],['mughirah',4],['mughirah',8],
     ['arqam',1],['arqam',2],['arqam',5],['miqdad',3],['miqdad',5],['miqdad',7],['miqdad',8],['zaynab',7],['ruqayyah',5],['umm-kulthum',6],
     
     ['umar',0],['umar',1],['umar',2],

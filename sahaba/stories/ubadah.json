@@ -1,0 +1,339 @@
+{
+ "short": "Ubadah",
+ "name": "Ubadah ibn as-Samit",
+ "ar": "عبادة بن الصامت",
+ "born": -38,
+ "died": 34,
+ "rad": "رضي الله عنه",
+ "src": "From Sahih al-Bukhari and Sahih Muslim",
+ "tnote": "Written from the classical books, in simple words: Sahih al-Bukhari (2023, 2799, 3893, 6282 and 7199), Sahih Muslim (29 and 1587), Musnad Ahmad (22705 and 22766), Sunan Abi Dawud (3416), the Sirah of Ibn Hisham (volume 1, pages 433 and 454), al-Tabaqat of Ibn Sa'd (volume 3, pages 412–413), al-Isti'ab (volume 2, page 808), Usd al-Ghabah (volume 3, page 159), Siyar A'lam al-Nubala (volume 2, pages 6–11) and Fath al-Bari (volume 11, pages 75–76). His age is worked out from al-Tabaqat, which says that he was seventy-two when he died in 34 AH. Others say that he died later. The list of promises at al-Aqabah is shortened. A report about his old allies in Madinah is left out, because its chain has a break. Scholars differ about payment for teaching the Qur'an, so the page about the bow is a story and not a ruling.",
+ "cover": {
+  "art": "sz_cover",
+  "quotes": [
+   {
+    "ar": "وَأَنْ نَقُومَ، أَوْ: نَقُولَ بِالْحَقِّ حَيْثُمَا كُنَّا، لَا نَخَافُ فِي اللهِ لَوْمَةَ لَائِمٍ",
+    "en": "…and that we stand up for the truth, or speak it, wherever we are, and for the sake of Allah do not fear anyone who blames us.",
+    "by": "Ubadah (Sahih al-Bukhari 7199–7200)"
+   }
+  ],
+  "kid": "Ubadah was tall and strong. But the best thing about him was not how he looked. He made a promise to the Prophet ﷺ, and he kept it all his life. This was the promise: {q} Come and see how he did it.",
+  "adult": "Ubadah ibn as-Samit was one of the first of Madinah to pledge himself to the Prophet ﷺ, and one of the twelve leaders chosen for their people. He was at Badr and at every battle after it, and he became a teacher and a judge in al-Sham. One line of his pledge runs through his whole life: {q}",
+  "facts": [
+   "Of al-Khazraj, of the Ansar",
+   "One of the twelve leaders",
+   "Taught the Qur'an in Madinah and al-Sham",
+   "First judge of Palestine"
+  ]
+ },
+ "scenes": [
+  {
+   "v": -1,
+   "when": "1 BH, al-Aqabah near Makkah",
+   "title": "Twelve men in the valley",
+   "art": "aqaba",
+   "ssrc": "Sahih al-Bukhari 3893; Ibn Hisham's Sirah 1/433",
+   "quotes": [
+    {
+     "ar": "إِنِّي مِنَ النُّقَبَاءِ الَّذِينَ بَايَعُوا رَسُولَ اللهِ ﷺ",
+     "en": "I am one of the leaders who gave their pledge to the Messenger of Allah ﷺ.",
+     "by": "Ubadah"
+    }
+   ],
+   "kid": "The Prophet ﷺ still lived in Makkah, and many people there were unkind to him. Then twelve men came from Madinah to meet him in a valley called al-Aqabah. Ubadah was one of them! They promised to worship only Allah. They promised not to steal, not to hurt people and not to tell lies about others. The Prophet ﷺ told them what they would have if they kept their promise: Paradise. Ubadah was always glad that he was there. He said: {q}",
+   "adult": "The year before the Hijra, twelve men of Madinah met the Prophet ﷺ at al-Aqabah. Ubadah tells it himself: they pledged to worship Allah alone, not to steal, not to kill, not to make up lies against anyone and not to disobey him in what is right. For this they were promised Paradise. In later years he would say: {q} The leaders, or naqibs, were the men chosen to look after their own people in Islam.",
+   "word": [
+    "Pledge",
+    "A serious promise."
+   ],
+   "think": "Which of these promises could you make today?"
+  },
+  {
+   "v": 0,
+   "when": "Just before the Hijra, al-Aqabah",
+   "title": "The truth, wherever we are",
+   "art": "zh_dawn",
+   "ssrc": "Sahih al-Bukhari 7199–7200; Ibn Hisham's Sirah 1/454",
+   "quotes": [
+    {
+     "ar": "بَايَعْنَا رَسُولَ اللهِ ﷺ عَلَى السَّمْعِ وَالطَّاعَةِ فِي الْمَنْشَطِ وَالْمَكْرَهِ",
+     "en": "We promised the Messenger of Allah ﷺ to listen and obey, when we felt like it and when we did not.",
+     "by": "Ubadah"
+    }
+   ],
+   "kid": "The next year many more people came from Madinah, and Ubadah came back with them. This time the promise was even bigger. {q} It is easy to do good when we feel like it! They promised to do it on hard days too. And they promised to say what is true, wherever they were, even if other people did not like it.",
+   "adult": "Ibn Ishaq says that these words belong to the last pledge at al-Aqabah, when more than seventy of the Ansar came. {q} They also promised to speak the truth wherever they were, without fearing blame. The Prophet ﷺ would soon move to their city, and they were promising to stand by him in ease and in hardship.",
+   "word": [
+    "Obey",
+    "To do what you are asked to do."
+   ],
+   "think": "When is it hard to say what is true?"
+  },
+  {
+   "v": 2,
+   "when": "2 AH and after",
+   "title": "Always there",
+   "art": "ub_badr",
+   "ssrc": "al-Tabaqat 3/412–413",
+   "kid": "The Prophet ﷺ came to live in Madinah. He made the Muslims into pairs of brothers, and Ubadah's new brother was Abu Marthad, who had come from Makkah. When the battle of Badr came, Ubadah was there. He was there at Uhud, and at the Trench, and every time after that. He had said: when we feel like it and when we do not. And he meant it!",
+   "adult": "In Madinah the Prophet ﷺ made him the brother of Abu Marthad al-Ghanawi, one of the emigrants. Ibn Sa'd says that Ubadah was at Badr, Uhud, the Trench and all the battles with the Prophet ﷺ. His son described him as tall, well built and handsome. His brother Aws ibn as-Samit was at Badr too. Aws was the husband of Khawlah, whose words Allah heard and answered in Surat al-Mujadila.",
+   "word": [
+    "Emigrants",
+    "The Muslims who left Makkah and moved to Madinah. In Arabic, the Muhajirun."
+   ],
+   "think": "What is something good that you do every time, even when you are tired?"
+  },
+  {
+   "v": 5,
+   "when": "In Madinah (the books give no year)",
+   "title": "A guest who came to learn",
+   "art": "jb_cover",
+   "ssrc": "Musnad Ahmad 22766",
+   "quotes": [
+    {
+     "ar": "فَكَانَ مَعِي فِي الْبَيْتِ أُعَشِّيهِ عَشَاءَ أَهْلِ الْبَيْتِ، فَكُنْتُ أُقْرِئُهُ الْقُرْآنَ",
+     "en": "He stayed with me in the house. I gave him the same supper as my family, and I taught him to recite the Qur'an.",
+     "by": "Ubadah"
+    }
+   ],
+   "kid": "New Muslims kept coming to Madinah, and they all wanted to learn the Qur'an. The Prophet ﷺ was very busy, so he asked his companions to help. He sent one man to live with Ubadah. {q} said Ubadah. A home, a warm supper and the Qur'an! What a lovely way to learn.",
+   "adult": "When someone new came to Madinah and the Prophet ﷺ was busy, he would hand him over to one of the Ansar to be taught. One such man was given to Ubadah. {q} he said. He also taught the people of as-Suffah, the poor Muslims who lived beside the mosque, to read and write and to recite the Qur'an.",
+   "word": [
+    "As-Suffah",
+    "A shaded place at the Prophet's ﷺ mosque where poor Muslims lived and learnt."
+   ],
+   "think": "How can you make a guest feel at home?"
+  },
+  {
+   "v": 5,
+   "when": "In Madinah (the books give no year)",
+   "title": "The beautiful bow",
+   "art": "sd_cover",
+   "ssrc": "Musnad Ahmad 22766; Sunan Abi Dawud 3416",
+   "quotes": [
+    {
+     "ar": "فَأَهْدَى إِلَيَّ قَوْسًا لَمْ أَرَ أَجْوَدَ مِنْهَا عُودًا وَلَا أَحْسَنَ مِنْهَا عِطْفًا",
+     "en": "He gave me a bow. I had never seen one with better wood or a finer curve.",
+     "by": "Ubadah"
+    }
+   ],
+   "kid": "When the man had learnt what he needed, he wanted to say thank you. {q} said Ubadah. It was so beautiful! But was it all right to take it? He had taught the Qur'an for Allah, not for a present. So he did not just keep it. He went and asked the Prophet ﷺ. And the Prophet ﷺ told him not to wear it. He wanted Ubadah's reward to come from Allah.",
+   "adult": "The man felt that he owed his teacher something. {q} Ubadah did not decide for himself. He asked the Prophet ﷺ, who warned him strongly against putting it on. He had begun the teaching purely for the sake of Allah. Scholars do not all agree about being paid to teach the Qur'an, and many allow it, so this is a story about a sincere heart and about asking before you act.",
+   "word": [
+    "Sincere",
+    "Doing something for Allah, and not for a gift or for praise."
+   ],
+   "think": "What do you do when you are not sure if something is right?"
+  },
+  {
+   "v": 6,
+   "when": "One Ramadan in Madinah",
+   "title": "A night to look for",
+   "art": "us_night",
+   "ssrc": "Sahih al-Bukhari 2023",
+   "quotes": [
+    {
+     "ar": "وَعَسَى أَنْ يَكُونَ خَيْرًا لَكُمْ، فَالْتَمِسُوهَا فِي التَّاسِعَةِ وَالسَّابِعَةِ وَالْخَامِسَةِ",
+     "en": "Perhaps that is better for you. So look for it on the ninth, the seventh and the fifth.",
+     "by": "The Prophet ﷺ"
+    }
+   ],
+   "kid": "There is one night in Ramadan that is better than a thousand months! It is called Laylat al-Qadr. Once the Prophet ﷺ came out to tell everyone which night it was. But two men were quarrelling, and then he was no longer to tell them. {q} he said. So Muslims look for it in the last nights of Ramadan. Ubadah remembered this and told it to everyone.",
+   "adult": "Ubadah told how the Prophet ﷺ came out to let them know which night was Laylat al-Qadr. Two Muslims were arguing, and the knowledge of it was taken away. {q} he said. A quarrel had cost them something precious. Yet there was good in it too, because people now worship on many nights and not on one alone.",
+   "word": [
+    "Laylat al-Qadr",
+    "The Night of Decree, the best night of the year, in Ramadan."
+   ],
+   "think": "How do you feel after a quarrel? How do you make up?"
+  },
+  {
+   "v": 15,
+   "when": "When Umar was the leader (13 to 23 AH)",
+   "title": "Teachers for al-Sham",
+   "art": "sl_road",
+   "ssrc": "Usd al-Ghabah 3/159; Siyar 2/6; al-Isti'ab 2/808",
+   "kid": "Islam had reached the green land of al-Sham. There were so many new Muslims, and they needed teachers! It is told that the governor wrote to Umar: Help me. Umar sent him three of the best: Mu'adh, Abu ad-Darda and Ubadah. Ubadah left Madinah and went to the city of Homs. Then he went on to Palestine. He taught people the Qur'an, and he was a fair judge for them.",
+   "adult": "It is told that Yazid ibn Abi Sufyan wrote to Umar that the people of al-Sham were many and needed someone to teach them the Qur'an and the religion. Umar sent Mu'adh ibn Jabal, Abu ad-Darda and Ubadah. Ubadah lived in Homs and later moved to Palestine. Al-Awza'i, the great scholar of al-Sham, said that he was the first judge of Palestine.",
+   "word": [
+    "Al-Sham",
+    "The land of Syria, Palestine, Jordan and Lebanon."
+   ],
+   "think": "Who taught you something important? Have you thanked them?"
+  },
+  {
+   "v": 18,
+   "when": "In al-Sham",
+   "title": "He spoke up",
+   "art": "ar_coins2",
+   "ssrc": "Sahih Muslim 1587; Siyar 2/7",
+   "quotes": [
+    {
+     "ar": "فَرَدَّ النَّاسُ مَا أَخَذُوا",
+     "en": "So the people gave back what they had taken.",
+     "by": "Sahih Muslim 1587"
+    }
+   ],
+   "kid": "One day in al-Sham people were buying and selling silver in a way that was not fair. They did not know that it was wrong. Ubadah knew! He had heard the Prophet ﷺ speak about it. Was he shy? No. He stood up in front of everyone and told them what the Prophet ﷺ had said. {q} He had promised to say what is true, wherever he was. And he did.",
+   "adult": "Silver vessels were being sold against people's pay, and they hurried to buy. Ubadah stood up and said that he had heard the Prophet ﷺ forbid the sale of gold for gold and silver for silver unless it was equal, and paid at once. {q} Mu'awiyah, the governor, said that he himself had not heard this from the Prophet ﷺ. Ubadah answered that he would go on telling what he had heard. It is told that when he once left for Madinah, Umar told him to go back to his place, because a land needs people like him.",
+   "word": [
+    "Fair",
+    "Right for everyone, with no cheating."
+   ],
+   "think": "If you saw something unfair, how could you speak up in a good way?"
+  },
+  {
+   "v": 28,
+   "when": "28 AH, on the sea",
+   "title": "Across the green sea",
+   "art": "uh2_cover",
+   "ssrc": "Sahih al-Bukhari 2799–2800, 6282–6283; Fath al-Bari 11/75–76",
+   "quotes": [
+    {
+     "ar": "أَنْتِ مِنَ الْأَوَّلِينَ",
+     "en": "You are one of the first.",
+     "by": "The Prophet ﷺ"
+    }
+   ],
+   "kid": "Ubadah's wife was Umm Haram. Long ago the Prophet ﷺ had slept at her house and had woken up smiling. He had seen people of his nation sailing on the green sea, like kings on thrones! Ask Allah to make me one of them, she said. {q} he told her. Many years later the Muslims sailed out to sea for the first time. And there they were on the ship, Umm Haram and Ubadah!",
+   "adult": "The Prophet ﷺ had told Umm Haram bint Milhan of a dream of his people riding the sea. She asked him to pray that she would be one of them. {q} he said. In the time of Uthman the Muslims sailed for the first time, with Mu'awiyah, and she went with her husband Ubadah. On the way home she fell from the animal that she was riding, and she died. Many say that her grave is in Cyprus. It had come true just as she was told.",
+   "word": [
+    "Cyprus",
+    "A large island in the sea near al-Sham."
+   ],
+   "think": "What journey would you like to go on with your family?"
+  },
+  {
+   "v": 34,
+   "when": "34 AH, Palestine",
+   "title": "The last gift",
+   "art": "ae_lamp",
+   "ssrc": "Sahih Muslim 29; Musnad Ahmad 22705; al-Isti'ab 2/808",
+   "quotes": [
+    {
+     "ar": "مَهْلًا. لِمَ تَبْكِي؟",
+     "en": "Gently! Why are you crying?",
+     "by": "Ubadah"
+    },
+    {
+     "ar": "مَنْ شَهِدَ أَنْ لَا إِلَهَ إِلَّا اللَّهُ، وَأَنَّ مُحَمَّدًا رَسُولُ اللَّهِ. حَرَّمَ اللَّهُ عَلَيْهِ النَّارَ",
+     "en": "Whoever bears witness that there is no god but Allah, and that Muhammad is the Messenger of Allah, Allah keeps the Fire away from him.",
+     "by": "The Prophet ﷺ"
+    }
+   ],
+   "kid": "Ubadah was old and very ill. A friend came to see him and began to cry. {q} said Ubadah. He told him that he had taught them everything good that he had heard from the Prophet ﷺ, except for one thing. Now he gave them that as well: {q} Then Ubadah died. He had kept nothing back. He was a teacher to the very end.",
+   "adult": "Al-Sunabihi came to him when he was dying, and wept. {q} Ubadah said. He told him that he had passed on every hadith that held some good for them except one, and that he would tell it today: {q} To his son al-Walid he said: Know that what missed you was never going to reach you, and what reached you was never going to miss you. He died at al-Ramlah in Palestine, aged seventy-two, and most say that he was buried in Jerusalem.",
+   "word": [
+    "Bear witness",
+    "To say from your heart that something is true."
+   ],
+   "think": "What is the best thing that you know? Who would you like to tell?"
+  }
+ ],
+ "lessons": [
+  {
+   "t": "Keep your promise on hard days",
+   "d": "He promised to obey when he felt like it and when he did not."
+  },
+  {
+   "t": "Speak the truth",
+   "d": "He stood up and said what he had heard."
+  },
+  {
+   "t": "Share your home",
+   "d": "He gave a new Muslim supper and taught him the Qur'an."
+  },
+  {
+   "t": "Ask when you are not sure",
+   "d": "He asked the Prophet ﷺ about the bow."
+  },
+  {
+   "t": "Pass on what you know",
+   "d": "He taught until his last day."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "How many men were at the first pledge with Ubadah?",
+   "o": [
+    "Two",
+    "A hundred",
+    "Forty",
+    "Twelve"
+   ],
+   "a": 3,
+   "why": "They met the Prophet ﷺ at al-Aqabah."
+  },
+  {
+   "q": "What present did the man give him?",
+   "o": [
+    "A horse",
+    "A bow",
+    "A ring",
+    "A cloak"
+   ],
+   "a": 1,
+   "why": "It was the best bow that he had ever seen."
+  },
+  {
+   "q": "What did he do when he was not sure about the present?",
+   "o": [
+    "He asked the Prophet ﷺ",
+    "He hid it",
+    "He sold it",
+    "He gave it to his son"
+   ],
+   "a": 0,
+   "why": "He did not decide by himself."
+  },
+  {
+   "q": "Where did Umar send him to teach?",
+   "o": [
+    "Yemen",
+    "Egypt",
+    "Al-Sham",
+    "Makkah"
+   ],
+   "a": 2,
+   "why": "He went with Mu'adh and Abu ad-Darda."
+  },
+  {
+   "q": "Who sailed on the sea with him?",
+   "o": [
+    "Bilal",
+    "Umm Haram, his wife",
+    "Anas",
+    "Khalid"
+   ],
+   "a": 1,
+   "why": "The Prophet ﷺ had told her that she would be one of the first."
+  }
+ ],
+ "order": [
+  {
+   "t": "Twelve men in the valley",
+   "y": "1 BH"
+  },
+  {
+   "t": "The beautiful bow",
+   "y": "In Madinah"
+  },
+  {
+   "t": "Teachers for al-Sham",
+   "y": "When Umar was the leader"
+  },
+  {
+   "t": "Across the green sea",
+   "y": "28 AH"
+  },
+  {
+   "t": "The last gift",
+   "y": "34 AH"
+  }
+ ],
+ "orderShow": [
+  2,
+  4,
+  0,
+  3,
+  1
+ ]
+}
