@@ -401,9 +401,10 @@ body.wavyon{display:flex;flex-direction:column;height:100dvh;overflow:hidden;pad
 .wyear.hij{fill:var(--ink);font-weight:800}
 .wlife{cursor:pointer;outline:none}
 .wlife path{fill:none;stroke:var(--c);stroke-linejoin:round}
-.wlife path:not([stroke-linecap]){stroke-linecap:round}
+.wlife stop{stop-color:var(--c)}
+.wlife path{stroke-linecap:round}
 .wlife .wgold{stroke:var(--gold);stroke-width:2.8}
-.wlife .whit{stroke:transparent;stroke-width:22}
+.wlife .whit{stroke:transparent;stroke-width:40;stroke-linecap:butt}
 .wlife:hover .whit,.wlife:focus-visible .whit{stroke:color-mix(in srgb,var(--c) 20%,transparent)}
 .wlife text{fill:var(--ink);font:600 13px var(--font-body)}
 .wdot{fill:var(--c);stroke:var(--paper);stroke-width:2}
