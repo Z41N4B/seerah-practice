@@ -1,14 +1,16 @@
-/* The Sahaba Timeline: the drawing, the list of people, the card for each person, and the story reader.
+/* The Sahaba Timeline: one row for each person (their name, and their life beside it), the card for each person, and the story reader.
    The people are in people.js, the pictures in art.js, and each story in stories/<id>.json (loaded when it is opened). */
 (function(){
-  var D=window.SAHABA, GROUPS=D.GROUPS, EVENTS=D.EVENTS, PEOPLE=D.PEOPLE, ISLAM=D.ISLAM, FATHERS=D.FATHERS, NEAR=D.NEAR, TEACH=D.TEACH;
+  var D=window.SAHABA, GROUPS=D.GROUPS, EVENTS=D.EVENTS, PEOPLE=D.PEOPLE, ISLAM=D.ISLAM, FATHERS=D.FATHERS, TEACH=D.TEACH;
   var icon=window.Seerah.icon, toast=window.Seerah.toast;
   function save(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
-  var TOP=30, PX=6, VMIN=-75, VMAX=310, STEP=40, EDGE=10, PW=36;
-  var H=TOP+(VMAX-VMIN)*PX+130; /* room below the last year for the names */
-  var NS='http://www.w3.org/2000/svg';
+  function $(id){return document.getElementById(id)}
+  /* last: people born after this year are left out, when that is before the end of the ruler. */
+  /* The years each zoom shows, and how far apart the years on the ruler are. */
+  var RANGES={all:{lo:-75,hi:310,step:50},sahaba:{lo:-75,hi:100,step:25},prophet:{lo:-55,hi:15,last:11,step:10}};
+  function label(v){return v<0?(-v)+' BH':(v===0?'Hijra':v+' AH')}
   function islamLine(p){
-    if(p.prophet){return 'First revelation: about '+label(-12)+' · at about the age of 40'}
+    if(p.prophet){return 'First revelation: about '+label(-13)+' · at the age of 40'}
     var s=ISLAM[p.id];
     return 'Became Muslim: about '+label(s.y)+' · '+s.n;
   }
@@ -19,301 +21,255 @@
     return (p.fem?'Daughter of ':'Son of ')+f.n+' <span class="ar" lang="ar" dir="rtl">'+f.ar+'</span>'+(f.note?' · '+f.note:'');
   }
 
-  var EXTRA=0, chartReady=false; /* the drawing is made the first time it is on screen */
-  var W=EDGE*2+STEP*(PEOPLE.length-1)+EXTRA;
-  PEOPLE.forEach(function(p,i){p.i=i;p.x=p.prophet?PW-EDGE:EDGE+STEP*(i-1+0.5)});
-  var Y=function(v){return TOP+(v-VMIN)*PX};
-  var label=function(v){return v<0?(-v)+' BH':(v===0?'Hijra':v+' AH')};
-  var svg=document.getElementById('svg');
-  var psvg=document.getElementById('psvg');
-  var rsvg=document.getElementById('rsvg');
-  var scroller=document.getElementById('scroller');
-  var slider=document.getElementById('slider');
-  var sheet=document.getElementById('sheet');
-  var sheetBody=document.getElementById('sheetBody');
-  var state={m:0,sel:null};
+  var chart=$('chartbox'), rows=$('rows'), prow=$('prow'), slider=$('slider'), sheet=$('sheet'), sheetBody=$('sheetBody'), find=$('find');
+  var state={m:0,sel:null,focus:null,alive:false};
   var wide=window.matchMedia('(min-width:1000px)');
+  var PBY={};PEOPLE.forEach(function(p,i){p.i=i;PBY[p.id]=p});
 
-  function el(name,attrs,parent){
-    var n=document.createElementNS(NS,name);
-    for(var k in attrs){n.setAttribute(k,attrs[k])}
-    if(parent){parent.appendChild(n)}
-    return n;
-  }
-  function wobAt(i,k){return Math.sin(k*1.1+i*2.1)*1.1}
-  function nSeg(a,b){return Math.max(2,Math.ceil((b-a)/34))}
-  function pathFor(p,a,b){
-    var n=nSeg(a,b), d='';
-    for(var k=0;k<=n;k++){
-      var y=a+(b-a)*k/n;
-      d+=(k?'L':'M')+(p.x+wobAt(p.i,k)).toFixed(1)+' '+y.toFixed(1);
-    }
-    return d;
-  }
-  /* a gold thread wound loosely around the Prophet's green line: the back turns are drawn behind the line, the front turns in front */
-  function helix(p,a,b,front){
-    var half=60, d='', s=0;
-    for(var y=a+half/2;y<b-half/2;y+=half,s++){
-      if((s%2===0)!==front){continue}
-      for(var k=0;k<=16;k++){
-        var th=Math.PI*((s%2===0)?k/16:1+k/16), yy=Math.min(b,y+half*k/16);
-        d+=(k?'L':'M')+(p.x+wobAt(p.i,Math.round((yy-a)/34))+9*Math.cos(th)).toFixed(1)+' '+yy.toFixed(1);
-      }
-    }
-    return d;
-  }
-  /* soft fade where a start or end is only an estimate */
-  function fade(g,p,w,x,base,dir){
-    for(var k=0;k<6;k++){
-      el('path',{class:'ln c-'+p.g,'data-id':p.id,'stroke-width':w,'stroke-linecap':'butt',opacity:(0.7-k*0.12).toFixed(2),d:'M'+x.toFixed(1)+' '+(base+dir*k*4)+'L'+x.toFixed(1)+' '+(base+dir*(k+1)*4)},g);
-    }
-  }
-
-  /* one drawing layer per svg: the Prophet's fixed column, and the scrolling Companions */
-  function makeLayer(s,w,uid){
-    s.setAttribute('width',w); s.setAttribute('height',H); s.setAttribute('viewBox','0 0 '+w+' '+H);
-    var defs=el('defs',{},s);
-    var rPast=el('rect',{x:0,y:0,width:w,height:0},el('clipPath',{id:'cpPast'+uid},defs));
-    var rFut=el('rect',{x:0,y:0,width:w,height:H},el('clipPath',{id:'cpFut'+uid},defs));
-    var gRuler=el('g',{},s);
-    for(var t=-70;t<=VMAX;t+=10){el('line',{class:'tick',x1:0,x2:w,y1:Y(t),y2:Y(t)},gRuler)}
-    EVENTS.forEach(function(e){el('line',{class:'evline',x1:0,x2:w,y1:Y(e.v),y2:Y(e.v)},gRuler)});
-    var gFut=el('g',{'clip-path':'url(#cpFut'+uid+')',opacity:'0.4'},s);
-    var gPast=el('g',{'clip-path':'url(#cpPast'+uid+')'},s);
-    var gNames=el('g',{},s);
-    var gMarker=el('g',{},s);
-    el('line',{class:'mline',x1:0,x2:w,y1:0,y2:0},gMarker);
-    var gDots=el('g',{},s);
-    var gHit=el('g',{},s);
-    return {svg:s,rPast:rPast,rFut:rFut,gFut:gFut,gPast:gPast,gNames:gNames,gMarker:gMarker,gDots:gDots,gHit:gHit};
-  }
-  var LP=makeLayer(psvg,PW,'P');
-  var LM=makeLayer(svg,W,'M');
-  var LAYERS=[LP,LM];
-
-  /* year ruler, fixed at the far left */
-  rsvg.setAttribute('width',58); rsvg.setAttribute('height',H); rsvg.setAttribute('viewBox','0 0 58 '+H);
-  for(var t=-70;t<=VMAX;t+=10){
-    var tx=el('text',{class:'rlabel',x:50,y:Y(t)+3},rsvg);
-    tx.textContent=label(t);
-  }
-  var rMarker=el('g',{},rsvg);
-  el('rect',{class:'mpill',x:2,y:-11,width:50,height:22,rx:11},rMarker);
-  var mText=el('text',{class:'mtext',x:27,y:3.5},rMarker);
-
-  /* Which lines are shown: all, or only one colour, and the stories already read can be hidden.
-     The shown lines are packed side by side, then drawn. Saved on this device. */
-  var VIEW={g:null,hideRead:false,sort:'order'};
-  try{var sv=JSON.parse(localStorage.getItem('sahabaView')||'null');if(sv){VIEW.g=GROUPS[sv.g]?sv.g:null;VIEW.hideRead=sv.hideRead===true;VIEW.sort=sv.sort==='az'?'az':'order'}}catch(e){}
+  /* What is shown: one colour or all, the order, and the zoom. Saved on this device. */
+  var VIEW={g:null,hideRead:false,sort:'order',zoom:'all'};
+  try{var sv=JSON.parse(localStorage.getItem('sahabaView')||'null');if(sv){
+    /* The colour is not kept: every visit starts with everyone, so nobody seems to be missing. */
+    /* hideRead is from a button that is gone. It is kept as it was saved, but hides nobody. */
+    VIEW.hideRead=sv.hideRead===true;
+    VIEW.sort=sv.sort==='az'||sv.sort==='lived'?sv.sort:'order';VIEW.zoom=RANGES[sv.zoom]?sv.zoom:'all';
+  }}catch(e){}
   function readSet(){try{return JSON.parse(localStorage.getItem('sahabaRead')||'{}')||{}}catch(e){return {}}}
-  var PBY={};PEOPLE.forEach(function(q){PBY[q.id]=q});
+  function teachersOf(id){return (TEACH[id]||[]).filter(function(t){return PBY[t]})}
+  function studentsOf(id){return PEOPLE.filter(function(q){return (TEACH[q.id]||[]).indexOf(id)>=0}).map(function(q){return q.id})}
   function teachHtml(p){
-    var from=(TEACH[p.id]||[]).filter(function(id){return PBY[id]}),
-        to=PEOPLE.filter(function(q){return (TEACH[q.id]||[]).indexOf(p.id)>=0}).map(function(q){return q.id});
+    var from=teachersOf(p.id), to=studentsOf(p.id);
     if(!from.length&&!to.length){return ''}
     function list(ids){return '<div class="plinks">'+ids.map(function(id){var q=PBY[id];return '<button class="plink" type="button" data-pid="'+id+'"><span class="pdot bg-'+q.g+'"></span>'+q.en+'</button>'}).join('')+'</div>'}
     var h='<h3>Teachers and students</h3><p class="meta" style="margin:0 0 6px">Tap a name to follow the chain of learning back to the Companions.</p>';
     if(from.length){h+='<p class="plab">Learnt from</p>'+list(from)}
     if(to.length){h+='<p class="plab">Taught</p>'+list(to)}
-    return h;
+    return h+'<button class="tl" type="button" data-focus="'+p.id+'">See their lives together on the timeline</button>';
   }
-  function layoutPeople(){
-    /* Each Companion gets a column. The tabi'een go in the gaps between two Companions' lines,
-       next to the Companion they were closest to, so their lives can be seen running alongside. */
-    var R=readSet(), k=0, n=0, gaps=[], tab=[], byId={};
-    function endOf(p){return Y(p.died)+(p.dApprox?28:10)+(p.lab||'').length*5.6+30}
-    PEOPLE.forEach(function(p){
-      p.hide=!p.prophet&&((VIEW.g&&p.g!==VIEW.g)||(VIEW.hideRead&&R[p.id]===1));
-      if(p.prophet||p.hide){return}
-      n++; byId[p.id]=p;
-      if(p.g==='purple'||p.g==='indigo'){tab.push(p);return}
-      p.x=EDGE+STEP*(k+0.5); k++;
-    });
-    /* With no Companions on show, the tabi'een simply get a column each, packed as tightly as they fit. */
-    var half=k>0, base=half?EDGE+STEP:EDGE+STEP*0.5;
-    tab.forEach(function(p){
-      var top=Y(p.born)-30, bot=endOf(p), want=NEAR[p.id]&&byId[NEAR[p.id]]&&byId[NEAR[p.id]].x!=null?byId[NEAR[p.id]].x:null;
-      function free(i){return (gaps[i]||[]).every(function(r){return bot<r[0]||top>r[1]})}
-      var best=-1, bd=1e9, lim=Math.max(gaps.length,half?k-1:0)+1;
-      for(var i=0;i<lim;i++){
-        if(!free(i)){continue}
-        var gx=base+STEP*i, d=want==null?i:Math.abs(gx-want);
-        if(d<bd){bd=d;best=i}
-      }
-      (gaps[best]=gaps[best]||[]).push([top,bot]);
-      p.x=base+STEP*best;
-    });
-    var maxX=EDGE;
-    PEOPLE.forEach(function(p){if(!p.prophet&&!p.hide&&p.x>maxX){maxX=p.x}});
-    var w=maxX+STEP*0.5+EDGE+EXTRA;
-    W=Math.max(w,scroller.clientWidth);
-    LM.svg.setAttribute('width',W); LM.svg.setAttribute('viewBox','0 0 '+W+' '+H);
-    return n;
-  }
-  function drawPeople(){
-    LAYERS.forEach(function(L){[L.gFut,L.gPast,L.gNames,L.gHit].forEach(function(g){while(g.firstChild){g.removeChild(g.firstChild)}})});
-  PEOPLE.forEach(function(p){
-    var L=p.prophet?LP:LM;
-    p.L=L;
-    if(p.hide){return}
-    var d=pathFor(p,Y(p.born),Y(p.died));
-    var w=p.prophet?12:((p.ten||p.wife)?9:4.5);
-    [L.gFut,L.gPast].forEach(function(g){
-      if(p.prophet){
-        el('path',{class:'ln gold','data-id':p.id,'stroke-width':24,opacity:'0.2',d:d},g);
-        el('path',{class:'ln gold','data-id':p.id,'stroke-width':2.8,opacity:'0.75',d:helix(p,Y(p.born),Y(p.died),false)},g);
-      }
-      if(p.bornAlt){
-        /* Sources differ on the birth year: the line fades in slowly from the earlier year to the later one, then is solid. */
-        var yE=Y(p.born), yA=Y(p.bornAlt), nf=Math.max(6,Math.round((yA-yE)/4)), xf=p.x+wobAt(p.i,0);
-        for(var kf=0;kf<nf;kf++){
-          el('path',{class:'ln c-'+p.g,'data-id':p.id,'stroke-width':w,style:'stroke-linecap:butt',opacity:(0.08+0.92*kf/nf).toFixed(2),d:'M'+xf.toFixed(1)+' '+(yE+(yA-yE)*kf/nf).toFixed(1)+'L'+xf.toFixed(1)+' '+(yE+(yA-yE)*(kf+1)/nf).toFixed(1)},g);
-        }
-        el('path',{class:'ln c-'+p.g,'data-id':p.id,'stroke-width':w,d:pathFor(p,yA,Y(p.died))},g);
-      }else{
-        el('path',{class:'ln c-'+p.g,'data-id':p.id,'stroke-width':w,d:d},g);
-      }
-      if(p.prophet){el('path',{class:'ln gold','data-id':p.id,'stroke-width':2.8,d:helix(p,Y(p.born),Y(p.died),true)},g)}
-      if(!p.bornAlt){fade(g,p,w,p.x+wobAt(p.i,0),Y(p.born),-1)}
-      if(p.dApprox){
-        fade(g,p,w,p.x+wobAt(p.i,nSeg(Y(p.born),Y(p.died))),Y(p.died),1);
-      }
-    });
-    /* A dot where they became Muslim: faded when the year is not sure, and none for those who were children then. */
+
+  /* Names are matched without marks, "al-" and doubled letters, so small spelling differences still find the person. */
+  function norm(t){return t.toLowerCase().replace(/[\u2018\u2019'`\u02bf\u02be]/g,'').replace(/\b(al|ad|ar|as|an|at|az|ash|adh|ath)-/g,'').replace(/[^a-z\u0600-\u06ff ]+/g,' ').replace(/[\u064b-\u0652]/g,'').replace(/(\w)h\b/g,'$1').replace(/(\w)\1/g,'$1').replace(/\s+/g,' ').trim()}
+  PEOPLE.forEach(function(p){p.key=norm(p.en+' '+p.lab+' '+p.ar)});
+
+  /* ===== The chart ===== */
+  var range=RANGES.all, shown=[], heads=[], laneW=600;
+  function pct(v){return (v-range.lo)/(range.hi-range.lo)*100}
+  function inRange(p,r){return p.died>=r.lo&&p.born<=(r.last||r.hi)}
+  /* A person's life: the bar fades where a year is only an estimate, and slowly where sources differ on the birth year. */
+  function lifeHtml(p){
+    var a=pct(p.born), b=pct(p.died), f=8, end=p.dApprox?f:0;
+    var solid=p.bornAlt?((p.bornAlt-p.born)/(p.died-p.born)*100).toFixed(1)+'%':f+'px';
+    var mask='linear-gradient(90deg,transparent,#000 '+solid+',#000 calc(100% - '+end+'px),transparent)';
+    var h='<span class="bars"><span class="life'+(p.ten||p.wife?' thick':'')+'" style="left:calc('+a.toFixed(2)+'% - '+f+'px);width:calc('+(b-a).toFixed(2)+'% + '+(f+end)+'px);-webkit-mask-image:'+mask+';mask-image:'+mask+'"></span>';
+    if(p.prophet){h+='<span class="thread" style="left:'+a.toFixed(2)+'%;width:'+(b-a).toFixed(2)+'%"></span>'}
+    /* A dot where they became Muslim: lighter when the year is not sure, and none for those who were children then. */
     var im=ISLAM[p.id];
-    if(im&&!im.c&&im.y>p.born&&im.y<=p.died){
-      var ya=Y(p.born), yb=Y(p.died), yi=Y(im.y), nn=nSeg(ya,yb), tt=(yi-ya)/(yb-ya)*nn, k0=Math.floor(tt);
-      var xi=p.x+wobAt(p.i,k0)+(wobAt(p.i,k0+1)-wobAt(p.i,k0))*(tt-k0), r=(p.ten||p.wife)?6.5:5;
-      [L.gFut,L.gPast].forEach(function(gg){
-        var dc=el('circle',{class:'mdot'+(im.u?' unsure':''),'data-id':p.id,cx:xi.toFixed(1),cy:yi.toFixed(1),r:r,style:'--c:var(--'+p.g+')'},gg);
-        el('title',{},dc).textContent='Became Muslim: about '+label(im.y)+(im.u?' (not sure of the year)':'');
-      });
+    if(im&&!im.c&&im.y>p.born&&im.y<=p.died){h+='<i class="mdot'+(im.u?' unsure':'')+'" style="left:'+pct(im.y).toFixed(2)+'%" title="Became Muslim: about '+label(im.y)+(im.u?' (not sure of the year)':'')+'"></i>'}
+    h+='</span>';
+    if(p.died<=range.hi){h+=b>86?'<small class="end under">'+label(p.died)+'</small>':'<small class="end" style="left:calc('+b.toFixed(2)+'% + 14px)">'+label(p.died)+'</small>'}
+    /* The birth year goes before the line, or under its start when there is no room. Every birth year is an estimate, so it has a ~. */
+    if(p.born>=range.lo){var bt='~'+(p.bornAlt?String(label(p.born)).replace(/ (BH|AH)$/,'')+' or '+label(p.bornAlt):label(p.born)), room=a/100*laneW>bt.length*6.5+22;
+      h+=room?'<small class="end" style="right:calc('+(100-a).toFixed(2)+'% + 12px)">'+bt+'</small>':'<small class="end start" style="left:calc('+a.toFixed(2)+'% - 8px)">'+bt+'</small>'}
+    return h+'<b class="now"></b>';
+  }
+  /* When they became Muslim, in a few words, for the rows in that order. */
+  function whenMuslim(p){
+    var im=ISLAM[p.id]; if(!im||p.g==='purple'||p.g==='indigo'){return ''}
+    if(im.c&&/^born|from birth/.test(im.n)){return 'Born into a Muslim home'}
+    return 'Muslim '+(im.c?'as a child, ':'')+(im.y===0?'in the year of the Hijra':'about '+label(im.y))+(im.u?' (not sure)':'');
+  }
+  function rowHtml(p,read,rel,when){
+    var tag=p.prophet?'The Seerah, told through the Companions':p.ten?'Promised Paradise':p.wife?'Mother of the Believers':'';
+    return '<li class="row" data-id="'+p.id+'" style="--c:var(--'+p.g+')"><button type="button" class="person"><span class="nm"><b>'+p.en+'</b>'+(read?'<em>'+icon('check')+'<span class="sr">story read</span></em>':'')+(rel?'<span class="rel">'+rel+'</span>':'')+'</span><span class="sub"><span class="ar" lang="ar" dir="rtl">'+p.ar+'</span>'+(tag?'<small>'+tag+'</small>':'')+(when?'<small class="when">'+when+'</small>':'')+'</span><span class="sr">. Born about '+label(p.born)+', died '+(p.dApprox?'about ':'')+label(p.died)+'</span></button><span class="lane" aria-hidden="true">'+lifeHtml(p)+'</span></li>';
+  }
+  /* In the order they became Muslim, the rows sit under these headings. */
+  function sectionOf(p){
+    if(p.g==='indigo'){return 'The great imams'}
+    if(p.g==='purple'){return "The tabi'een, the next generation"}
+    var y=ISLAM[p.id].y;
+    return y<=-12?'The very first Muslims, about 13 BH':y<=-3?'The next years in Makkah, 11 to 3 BH':y<0?'In Madinah before the Hijra, 2 to 1 BH':y<=6?'After the Hijra, up to 6 AH':'Later years, 7 to 10 AH';
+  }
+  function draw(){
+    var R=readSet(), q=norm(find.value||''), words=q?q.split(' '):[], fid=state.focus, from=fid?teachersOf(fid):[], to=fid?studentsOf(fid):[];
+    var pick=PEOPLE.filter(function(p){
+      if(p.prophet){return false}
+      if(q){return words.every(function(w){return p.key.indexOf(w)>=0})}
+      if(fid){return p.id===fid||from.indexOf(p.id)>=0||to.indexOf(p.id)>=0}
+      return !VIEW.g||p.g===VIEW.g;
+    });
+    /* A closer zoom leaves out those who lived later. It opens out when that would hide someone who was asked for. */
+    var z=RANGES[VIEW.zoom], inside=pick.filter(function(p){return inRange(p,z)});
+    var needAll=(q||fid)?inside.length<pick.length:!inside.length&&pick.length>0;
+    range=needAll?RANGES.all:z; shown=needAll?pick:inside;
+    var later=pick.length-shown.length, sort=fid&&!q?'lived':VIEW.sort;
+    shown=shown.slice();
+    if(sort==='az'){shown.sort(function(a,b){return norm(a.en).localeCompare(norm(b.en))})}
+    else if(sort==='lived'){shown.sort(function(a,b){return a.born-b.born||a.died-b.died})}
+    var h='', last=null, count={};
+    var heading=sort==='order'&&!q;
+    if(heading){shown.forEach(function(p){var s=sectionOf(p);count[s]=(count[s]||0)+1})}
+    shown.forEach(function(p){
+      var s=heading&&sectionOf(p);
+      if(heading&&s!==last){h+='<li class="sec"><h2>'+s+'</h2><span>'+count[s]+'</span></li>';last=s}
+      h+=rowHtml(p,R[p.id]===1,fid&&!q?(from.indexOf(p.id)>=0?'Teacher':to.indexOf(p.id)>=0?'Student':''):'',sort==='order'&&!q?whenMuslim(p):'');
+    });
+    laneW=$('ruler').clientWidth||laneW;
+    /* On a wide screen the card takes 424px when it opens, so leave the birth years room for that. */
+    if(wide.matches&&!document.body.classList.contains('sheet-open')){laneW-=424}
+    rows.innerHTML=h||'<li class="none">'+(q?'No one with that name yet':'No one left to show')+'</li>';
+    prow.innerHTML=rowHtml(PBY.prophet,false,'');
+    chart.style.setProperty('--h',pct(0)+'%');
+    var ticks='', lines='';
+    for(var t=Math.ceil(range.lo/range.step)*range.step;t<=range.hi;t+=range.step){
+      var x=pct(t); if(x<3||x>98){continue}
+      ticks+='<span style="left:'+x.toFixed(2)+'%">'+label(t)+'</span>';
+      lines+='<i'+(t===0?' class="hij"':'')+' style="left:'+x.toFixed(2)+'%"></i>';
     }
-    var g=el('g',{class:'life',tabindex:'0',role:'button','aria-label':p.lab+', born about '+label(p.born)+', died '+label(p.died)+'. Open story.','data-id':p.id},L.gHit);
-    el('path',{class:'hit',d:d},g);
-    var nt=el('text',{class:'nlabel',transform:'translate('+(p.x-3.2)+' '+(Y(p.died)+(p.dApprox?28:10))+') rotate(90)'},L.gNames);
-    nt.textContent=p.lab;
-    /* A name that would run off the bottom of the chart uses its shorter form. */
-    try{if(Y(p.died)+(p.dApprox?28:10)+nt.getComputedTextLength()>H-2&&p.en){nt.textContent=p.en}}catch(e){}
-  });
+    $('ruler').innerHTML=ticks; $('ruler').classList.toggle('far',range===RANGES.all); $('gridlines').innerHTML=lines;
+    slider.min=range.lo; slider.max=range.hi;
+    PEOPLE.forEach(function(p){p.row=null});
+    [].forEach.call(chart.querySelectorAll('.row'),function(n){var p=PBY[n.getAttribute('data-id')];p.row=n;p.now=n.querySelector('.now')});
+    heads=[].slice.call(rows.querySelectorAll('.sec'));
+    viewUI(q,fid,later);
+    markSelected(state.sel); showMoments();
+    setMarker(state.m);
   }
-  var nShown=layoutPeople();
 
-  /* legend */
-  var legend=document.getElementById('legend'), keylist=document.getElementById('keylist');
-  Object.keys(GROUPS).forEach(function(k){
+  /* The menu of groups, and the key */
+  var keylist=$('keylist'), sortSel=$('sortSel'), zoomSel=$('zoomSel'), groupSel=$('groupSel');
+  groupSel.innerHTML='<option value="">Everyone</option>'+Object.keys(GROUPS).filter(function(k){return k!=='green'}).map(function(k){return '<option value="'+k+'">'+GROUPS[k].label+'</option>'}).join('');
+  /* The key starts with the colours: the Prophet's ﷺ line, then each group and what it means. */
+  ['green'].concat(Object.keys(GROUPS).filter(function(k){return k!=='green'})).forEach(function(k){
     var li=document.createElement('li');
-    if(k==='green'){li.innerHTML='<i class="bg-'+k+'" style="height:'+GROUPS[k].w+'px"></i>'+GROUPS[k].label;keylist.appendChild(li);return}
-    else{li.innerHTML='<button type="button" class="lgbtn" data-g="'+k+'" aria-pressed="false" title="Show only these"><i class="bg-'+k+'" style="height:'+GROUPS[k].w+'px"></i>'+GROUPS[k].label+'</button>'}
-    legend.appendChild(li);
+    li.innerHTML='<i class="bg-'+k+'" style="height:'+GROUPS[k].w+'px"></i><span><b>'+GROUPS[k].label+'</b>'+(GROUPS[k].about?': '+GROUPS[k].about:'')+'</span>';
+    keylist.appendChild(li);
   });
-  var lm=document.createElement('li');
-  lm.innerHTML='<b class="lgdot"></b>Became Muslim (no dot if they were a child then)';
-  keylist.appendChild(lm);
-  var lu=document.createElement('li');
-  lu.innerHTML='<b class="lgdot unsure"></b>Lighter dot: the year they became Muslim is not sure';
-  keylist.appendChild(lu);
-  var lk=document.createElement('li');
-  lk.innerHTML='<i class="dots"></i>A fading end: we are not sure exactly when they were born or died, so ages are approximate';
-  keylist.appendChild(lk);
-  var lt=document.createElement('li');
-  lt.innerHTML='<i style="height:9px;background:var(--ink-soft)"></i>Thicker line: the ten promised Paradise, and the wives of the Prophet ﷺ';
-  keylist.appendChild(lt);
+  ['<b class="lgdot"></b>Became Muslim (no dot if they were a child then)',
+   '<b class="lgdot unsure"></b>Lighter dot: the year they became Muslim is not sure',
+   '<i class="dots"></i>A fading end: we are not sure exactly when they were born or died, so ages are approximate',
+   '<i style="height:12px;background:var(--ink-soft)"></i>Thicker line: the ten promised Paradise, and the wives of the Prophet ﷺ',
+   '<b class="lgage">23</b>How old they were, roughly, in the year you picked',
+   '<b class="lgyr">~23 BH</b>About when they were born. The ~ means it is an estimate',
+   '<b class="lgyr">2–4</b>Tap a person to see the scenes of their story, by number, under their line. Tap a number to open that scene',
+   '<b class="lgyr">32 AH</b>The year they died. BH means before the Hijra, and AH means after it'
+  ].forEach(function(t){var li=document.createElement('li');li.innerHTML=t;keylist.appendChild(li)});
 
-  /* Show only one colour, and hide the stories already read. */
-  var showAll=document.getElementById('showall'), hideReadBtn=document.getElementById('hideread'), viewNote=document.getElementById('viewnote');
-  function nRead(){var R=readSet(),n=0;PEOPLE.forEach(function(p){if(R[p.id]===1){n++}});return n}
-  function viewUI(){
-    var bs=legend.querySelectorAll('.lgbtn');
-    for(var i=0;i<bs.length;i++){bs[i].setAttribute('aria-pressed',String(bs[i].getAttribute('data-g')===VIEW.g))}
-    legend.classList.toggle('filtered',!!VIEW.g);
-    var nr=nRead();
-    hideReadBtn.setAttribute('aria-pressed',String(VIEW.hideRead));
-    hideReadBtn.textContent=VIEW.hideRead?'Show read stories ('+nr+')':'Hide read stories'+(nr?' ('+nr+')':'');
-    showAll.hidden=!VIEW.g&&!VIEW.hideRead;
+  var showAll=$('showall'), aliveBtn=$('alivebtn'), viewNote=$('viewnote');
+  function pressed(sel,attr,val){[].forEach.call(document.querySelectorAll(sel),function(b){b.setAttribute('aria-pressed',String(b.getAttribute(attr)===val))})}
+  function viewUI(q,fid,later){
+    sortSel.value=VIEW.sort; zoomSel.value=range===RANGES[VIEW.zoom]?VIEW.zoom:'all';
+    /* The groups follow the years picked: each shows how many people it has then, and an empty one is left out. */
+    var here=PEOPLE.filter(function(p){return !p.prophet&&inRange(p,range)});
+    [].forEach.call(groupSel.options,function(o){
+      var n=o.value?here.filter(function(p){return p.g===o.value}).length:here.length;
+      o.textContent=(o.value?GROUPS[o.value].label:'Everyone')+' ('+n+')'; o.hidden=o.disabled=!n;
+    });
+    groupSel.value=VIEW.g||'';
+    $('groupDot').hidden=!VIEW.g; $('groupDot').className='pdot'+(VIEW.g?' bg-'+VIEW.g:'');
+    /* The way out of one person's teachers and students. A group, a search and the years each have their own way back. */
+    showAll.hidden=!fid||!!q;
     var parts=[];
-    if(VIEW.g){parts.push('Showing only: '+GROUPS[VIEW.g].label)}
-    if(VIEW.hideRead){parts.push(nr?'stories you have read are hidden':'you have not finished any stories yet')}
-    viewNote.textContent=parts.length?parts.join(' · ')+(nShown?'':' · no one left to show'):'';viewNote.hidden=!parts.length;
+    if(q){parts.push(shown.length+(shown.length===1?' person':' people')+' with that name')}
+    else if(fid){parts.push(PBY[fid].en+', with teachers and students')}
+    else{
+      if(VIEW.g){parts.push(GROUPS[VIEW.g].about)}
+    }
+    viewNote.parentNode.classList.toggle('hiding',!!(fid||q));
+    viewNote.parentNode.hidden=!parts.length;
+    viewNote.textContent=parts.join(' ');
   }
-  function applyView(){
-    try{localStorage.setItem('sahabaView',JSON.stringify(VIEW))}catch(e){}
-    nShown=layoutPeople(); viewUI(); renderPeople();
-    if(chartReady){drawPeople(); scroller.scrollTo({left:0})}
-    if(state.sel){markSelected(state.sel)}
-    setMarker(state.m,false);
-  }
-  legend.addEventListener('click',function(e){
-    var b=e.target.closest('.lgbtn'); if(!b){return}
-    var g=b.getAttribute('data-g'); VIEW.g=VIEW.g===g?null:g; applyView();
+  function applyView(){save('sahabaView',VIEW);draw()}
+  function clearAsk(){find.value='';state.focus=null}
+  /* The year before a group moved it, to go back to when everyone is shown again. */
+  var movedFrom=null;
+  function backToYear(){if(movedFrom!==null){setMarker(movedFrom);movedFrom=null}}
+  groupSel.addEventListener('change',function(){
+    clearAsk(); VIEW.g=groupSel.value||null; applyView();
+    /* Most of the later groups were not born at the Hijra, so go to the year when most of them were alive. */
+    if(VIEW.g){
+      var al=function(y){return shown.filter(function(p){return y>=p.born&&y<=p.died}).length}, best=state.m;
+      if(al(best)<shown.length/3){for(var y=range.lo;y<=range.hi;y++){if(al(y)>al(best)){best=y}} if(movedFrom===null){movedFrom=state.m} setMarker(best)}
+    }else{backToYear()}
   });
-  showAll.addEventListener('click',function(){VIEW.g=null;VIEW.hideRead=false;applyView()});
-  hideReadBtn.addEventListener('click',function(){VIEW.hideRead=!VIEW.hideRead;applyView()});
+  showAll.addEventListener('click',function(){clearAsk();VIEW.g=null;VIEW.zoom='all';applyView();backToYear();find.focus({preventScroll:true})});
+  function setAlive(on){
+    state.alive=on; aliveBtn.textContent=on?'Show everyone again':'Show only them'; aliveBtn.classList.toggle('on',on); chart.classList.toggle('aliveonly',on); setMarker(state.m);
+  }
+  aliveBtn.addEventListener('click',function(){setAlive(!state.alive)});
+  /* The last year is when the last person on the timeline died. */
+  zoomSel.querySelector('[value=all]').textContent='All years, up to '+label(Math.max.apply(null,PEOPLE.map(function(p){return p.died})));
+  sortSel.addEventListener('change',function(){state.focus=null;VIEW.sort=sortSel.value;applyView()});
+  zoomSel.addEventListener('change',function(){
+    clearAsk(); VIEW.zoom=zoomSel.value;
+    var r=RANGES[VIEW.zoom];
+    /* A group with nobody in these years goes back to everyone. */
+    if(VIEW.g&&!PEOPLE.some(function(p){return p.g===VIEW.g&&inRange(p,r)})){VIEW.g=null} state.m=Math.max(r.lo,Math.min(r.hi,state.m)); applyView(); if(!VIEW.g){backToYear()}
+  });
+  find.addEventListener('input',function(){state.focus=null;draw()});
+  find.addEventListener('keydown',function(e){
+    if(e.key==='Enter'){e.preventDefault();var f=rows.querySelector('.person');if(f){f.focus()}}
+    else if(e.key==='Escape'&&find.value){e.preventDefault();e.stopPropagation();find.value='';draw()}
+  });
   /* A story counts as read when its last page is reached (sent from the story reader below). */
-  window.addEventListener('sahaba-read',function(){if(VIEW.hideRead){applyView()}else{viewUI();renderPeople()}});
-  viewUI();
+  window.addEventListener('sahaba-read',draw);
 
   /* event chips */
-  var chips=document.getElementById('chips');
-  var byYear={}, years=[];
+  var chips=$('chips'), byYear={}, years=[];
   EVENTS.forEach(function(e){if(!byYear[e.v]){byYear[e.v]=[];years.push(e.v)}byYear[e.v].push(e.s)});
-  years.forEach(function(v){
-    var b=document.createElement('button');
-    b.className='chip'; b.type='button'; b.setAttribute('data-v',v); b.setAttribute('aria-pressed','false');
-    b.innerHTML='<span>'+byYear[v].join(' · ')+'</span>'+(v===0?'':'<small>'+label(v)+'</small>');
-    b.addEventListener('click',function(){setMarker(v,true)});
-    chips.appendChild(b);
-  });
-
+  chips.innerHTML=years.map(function(v){return '<button class="chip" type="button" data-v="'+v+'" aria-pressed="false"><span>'+byYear[v].join(' · ')+'</span>'+(v===0?'':'<small>'+label(v)+'</small>')+'</button>'}).join('');
+  chips.addEventListener('click',function(e){var b=e.target.closest('.chip');if(b){goYear(Number(b.getAttribute('data-v')))}});
+  /* Arrows for the events that do not fit. An arrow is off when there is nothing more on its side. */
+  function chipEnds(){$('chipPrev').disabled=chips.scrollLeft<4;$('chipNext').disabled=chips.scrollLeft>chips.scrollWidth-chips.clientWidth-4}
+  function chipMove(d){chips.scrollBy({left:d*chips.clientWidth*.8,behavior:window.matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})}
+  $('chipPrev').addEventListener('click',function(){chipMove(-1)});
+  $('chipNext').addEventListener('click',function(){chipMove(1)});
+  chips.addEventListener('scroll',chipEnds,{passive:true});
+  window.addEventListener('resize',chipEnds);
   function eventsAt(v){return EVENTS.filter(function(e){return e.v===v}).map(function(e){return e.n})}
 
-  function setMarker(v,scroll){
-    v=Math.max(VMIN,Math.min(VMAX,Math.round(v)));
+  /* Move the year line: everyone alive then shows their age on it, and the others go quiet. */
+  function setMarker(v){
+    v=Math.max(range.lo,Math.min(range.hi,Math.round(v)));
     state.m=v; slider.value=v;
-    var my=Y(v);
-    LAYERS.forEach(function(L){
-      L.rPast.setAttribute('height',my);
-      L.rFut.setAttribute('y',my); L.rFut.setAttribute('height',H-my);
-      L.gMarker.setAttribute('transform','translate(0 '+my+')');
-      while(L.gDots.firstChild){L.gDots.removeChild(L.gDots.firstChild)}
+    chart.style.setProperty('--m',pct(v)+'%');
+    var alive=0, all=[PBY.prophet].concat(shown);
+    all.forEach(function(p){
+      var on=v>=p.born&&v<=p.died; if(on){alive++}
+      p.row.classList.toggle('off',!on);
+      p.now.textContent=on?Math.round(v-p.born):'';
     });
-    rMarker.setAttribute('transform','translate(0 '+my+')');
-    mText.textContent=label(v);
-    var alive=0;
-    PEOPLE.forEach(function(p){
-      if(!p.hide&&v>=p.born&&v<=p.died){
-        alive++; if(!chartReady){return}
-        el('circle',{class:'dotc c-'+p.g,'data-id':p.id,cx:p.x,cy:my,r:9.5},p.L.gDots);
-        var tt=el('text',{class:'dott',x:p.x,y:my+3},p.L.gDots);
-        tt.textContent='~'+Math.round(v-p.born);
-      }
+    /* Each heading counts the people on show under it, and goes when there are none. */
+    heads.forEach(function(n){
+      var c=0; for(var x=n.nextElementSibling;x&&!x.classList.contains('sec');x=x.nextElementSibling){if(!state.alive||!x.classList.contains('off')){c++}}
+      n.hidden=!c; n.querySelector('span').textContent=c;
     });
-    document.getElementById('yr').textContent=v===0?'Hijra':(v<0?(-v)+' years before the Hijra':'Year '+v+' AH');
-    document.getElementById('evt').textContent=eventsAt(v).join(' · ');
-    document.getElementById('count').textContent=alive+' of '+(nShown+1)+' alive';
-    var cs=chips.querySelectorAll('.chip');
-    for(var i=0;i<cs.length;i++){cs[i].setAttribute('aria-pressed',String(Number(cs[i].getAttribute('data-v'))===v))}
-    if(scroll){
-      showPane('time');
-      var r=svg.getBoundingClientRect();
-      var abs=window.scrollY+r.top+my;
-      var frac=sheet.classList.contains('open')&&!wide.matches?0.2:0.55;
-      window.scrollTo(0,Math.max(0,abs-window.innerHeight*frac));
-    }
+    var yr=v===0?'Hijra':(v<0?(-v)+' years before the Hijra':'Year '+v+' AH');
+    slider.setAttribute('aria-valuetext',yr);
+    $('yr').textContent=yr; $('knob').textContent=label(v);
+    $('evt').textContent=eventsAt(v).join(' · ');
+    $('count').textContent=alive+' of '+all.length+' alive';
+    pressed('.chip','data-v',String(v));
+    /* Keep the picked event in sight in its row. */
+    var c=chips.querySelector('[aria-pressed="true"]'); if(c){chips.scrollLeft=c.offsetLeft-chips.offsetLeft-(chips.clientWidth-c.offsetWidth)/2}
   }
+  /* Go to a year, zooming out first if it is not on show. */
+  function goYear(v,scroll){
+    movedFrom=null;
+    if(v<range.lo||v>range.hi){VIEW.zoom='all';save('sahabaView',VIEW);draw()}
+    setMarker(v);
+    if(scroll){toChart()}
+  }
+  function toChart(){var t=$('bar').parentNode.getBoundingClientRect().top;if(t>0||$('bar').getBoundingClientRect().bottom<0){window.scrollTo(0,window.scrollY+t)}}
+  slider.addEventListener('input',function(){movedFrom=null;setMarker(Number(slider.value))});
 
-  function personById(id){return PEOPLE.filter(function(p){return p.id===id})[0]}
+  function personById(id){return PBY[id]}
   function span(p){
     var b='about '+label(p.born), d=(p.dApprox?'about ':'')+label(p.died);
     if(p.bornAlt){return 'Born about '+label(p.born)+' or '+label(p.bornAlt)+', died '+d+' (about '+Math.round(p.died-p.born)+' or '+Math.round(p.died-p.bornAlt)+' years)'}
     return 'Born '+b+', died '+d+' (about '+Math.round(p.died-p.born)+' years)';
   }
   function markSelected(id){
-    var all=document.querySelectorAll('.ln');
-    for(var i=0;i<all.length;i++){all[i].classList.toggle('sel',id!==null&&all[i].getAttribute('data-id')===id)}
-    var nm=document.querySelectorAll('.nm');
-    for(var j=0;j<nm.length;j++){nm[j].classList.toggle('sel',id!==null&&nm[j].getAttribute('data-id')===id)}
-    LAYERS.forEach(function(L){L.svg.classList.toggle('has-sel',id!==null)});
+    [].forEach.call(chart.querySelectorAll('.row'),function(n){n.classList.toggle('sel',id!==null&&n.getAttribute('data-id')===id)});
   }
   /* Mark or unmark a story as read, by hand. Finishing a story also marks it. Saved on this device. */
   function readBtn(id){
@@ -328,10 +284,33 @@
     b.outerHTML=readBtn(id);
     window.dispatchEvent(new Event('sahaba-read'));
   });
+  /* The dated scenes of the chosen person's story, under their line. Scenes too close together to tap share one button.
+     The card lists every scene too, so these are extra, and screen readers use the card. */
+  function showMoments(){
+    [].forEach.call(rows.querySelectorAll('.moments'),function(n){n.parentNode.classList.remove('told');n.remove()});
+    var p=PBY[state.sel]; if(!p||p.prophet||!p.row||!STORY[p.id]){return}
+    var lane=p.row.querySelector('.lane'), w=lane.clientWidth, groups=[], last=null;
+    STORY[p.id].scenes.map(function(s,i){return {s:s,i:i,x:pct(s.v)/100*w}})
+      .filter(function(m){return m.s.v>=p.born&&m.s.v<=p.died&&m.s.v>=range.lo&&m.s.v<=range.hi})
+      .sort(function(a,b){return a.s.v-b.s.v||a.i-b.i})
+      .forEach(function(m){if(last&&m.x-last[0].x<44){last.push(m)}else{groups.push(last=[m])}});
+    if(!groups.length){return}
+    var box=document.createElement('span'); box.className='moments';
+    groups.forEach(function(g){
+      var b=document.createElement('button'), n=g.map(function(m){return m.i+1}), lo=Math.min.apply(null,n), hi=Math.max.apply(null,n);
+      b.type='button'; b.tabIndex=-1; b.setAttribute('data-moment',g[0].i+1);
+      b.style.left=((g[0].x+g[g.length-1].x)/2/w*100).toFixed(2)+'%';
+      b.textContent=lo===hi?lo:hi-lo+1===n.length?lo+'–'+hi:n.length+' scenes';
+      b.title=g.map(function(m){return (m.i+1)+'. '+m.s.title+' ('+label(m.s.v)+')'}).join('\n');
+      box.appendChild(b);
+    });
+    lane.appendChild(box); lane.classList.add('told');
+  }
+  var lastW=window.innerWidth;
+  window.addEventListener('resize',function(){if(window.innerWidth!==lastW){lastW=window.innerWidth;draw()}});
   function openSheet(p){
     state.sel=p.id;
     markSelected(p.id);
-    if(!p.prophet&&p.x!=null){scroller.scrollTo({left:Math.max(0,p.x-scroller.clientWidth/2),behavior:'smooth'})}
     var tag='';
     if(p.ten){tag='<p class="meta"><strong>One of the ten promised Paradise</strong></p>'}
     if(p.wife){tag='<p class="meta"><strong>Mother of the Believers, wife of the Prophet ﷺ</strong></p>'}
@@ -366,14 +345,16 @@
     loadStory(p.id).then(function(){
       var box=document.getElementById('sceneList');
       if(state.sel===p.id&&box){box.innerHTML=storyListHtml(p.id)}
+      if(state.sel===p.id){showMoments();if(p.row&&!p.prophet){p.row.scrollIntoView({block:'nearest'})}}
     },function(){var box=document.getElementById('sceneList');if(state.sel===p.id&&box){box.innerHTML='<p class="todo">The scenes could not be loaded. Please check your connection.</p>'}});
     sheet.classList.add('open');
     document.body.classList.add('sheet-open');
+    if(p.row&&!p.prophet){p.row.scrollIntoView({block:'nearest'})}
     document.getElementById('closeBtn').addEventListener('click',closeSheet);
     document.getElementById('closeBtn').focus({preventScroll:true});
     var eb=sheetBody.querySelectorAll('.evbtn');
     for(var j=0;j<eb.length;j++){
-      eb[j].addEventListener('click',function(){setMarker(Number(this.getAttribute('data-v')),true)});
+      eb[j].addEventListener('click',function(){goYear(Number(this.getAttribute('data-v')),true)});
     }
     var pl=sheetBody.querySelectorAll('.plink');
     for(var k=0;k<pl.length;k++){
@@ -383,7 +364,7 @@
   var sheetFrom=null;
   sheetBody.addEventListener('click',function(e){var b=e.target.closest('[data-page]');if(b&&state.sel){openStory(state.sel,Number(b.getAttribute('data-page')))}});
   function closeSheet(){
-    state.sel=null;
+    state.sel=null; showMoments();
     sheet.classList.remove('open');
     document.body.classList.remove('sheet-open');
     markSelected(null);
@@ -391,119 +372,14 @@
     sheetFrom=null;
   }
 
-  LAYERS.forEach(function(L){
-    var s=L.svg;
-    s.addEventListener('click',function(e){
-      var life=e.target.closest&&e.target.closest('.life');
-      if(life){openSheet(personById(life.getAttribute('data-id')));return}
-      var pt=s.createSVGPoint(); pt.x=e.clientX; pt.y=e.clientY;
-      var p=pt.matrixTransform(s.getScreenCTM().inverse());
-      setMarker(VMIN+(p.y-TOP)/PX,false);
-    });
-    s.addEventListener('keydown',function(e){
-      var life=e.target.closest&&e.target.closest('.life');
-      if(life&&(e.key==='Enter'||e.key===' ')){e.preventDefault();openSheet(personById(life.getAttribute('data-id')))}
-    });
+  /* Show one person with the people they learnt from and taught, oldest first. */
+  sheetBody.addEventListener('click',function(e){
+    var b=e.target.closest('[data-focus]'); if(!b){return}
+    find.value=''; state.focus=b.getAttribute('data-focus');
+    var p=PBY[state.focus]; sheetFrom=null; closeSheet(); draw(); goYear(Math.min(p.died,p.born+20)); window.scrollTo(0,window.scrollY+viewNote.getBoundingClientRect().top-8); showAll.focus({preventScroll:true});
   });
-  slider.addEventListener('input',function(){setMarker(Number(slider.value),true)});
+  chart.addEventListener('click',function(e){var mo=e.target.closest('[data-moment]');if(mo){openStory(state.sel,Number(mo.getAttribute('data-moment')));return}var r=e.target.closest('.row');if(r){openSheet(PBY[r.getAttribute('data-id')])}});
   document.addEventListener('keydown',function(e){if(e.key==='Escape'&&sheet.classList.contains('open')&&!document.querySelector('dialog[open]')){closeSheet()}});
-
-  /* ===== The list of people, and which half of the page is on show =====
-     On a phone there is one at a time (Names or Timeline). On a wide screen both sit side by side. */
-  var NORM, plist=document.getElementById('plist'), pcount=document.getElementById('pcount'), find=document.getElementById('find');
-  function paneShown(n){return wide.matches||document.body.getAttribute('data-pane')===n}
-  function renderPeople(){
-    var R=readSet(), q=NORM(find.value||''), words=q?q.split(' '):[];
-    var ps=PEOPLE.filter(function(p){return !p.hide&&words.every(function(w){return p.key.indexOf(w)>=0})});
-    if(VIEW.sort==='az'){ps.sort(function(a,b){return a.prophet?-1:b.prophet?1:NORM(a.en).localeCompare(NORM(b.en))})}
-    plist.innerHTML=ps.map(function(p){
-      var read=R[p.id]===1;
-      return '<li><button type="button" class="person'+(p.id===state.sel?' on':'')+'" data-id="'+p.id+'"><i class="bg-'+p.g+'"></i><span><b>'+p.en+'</b><small>'+(p.prophet?'The Seerah, told through the Companions':(p.ten?'Promised Paradise · ':p.wife?'Mother of the Believers · ':'')+'died '+(p.dApprox?'about ':'')+label(p.died))+(read?' · <em>'+icon('check')+'read</em>':'')+'</small></span><span class="ar" lang="ar" dir="rtl">'+p.ar+'</span></button></li>';
-    }).join('');
-    pcount.textContent=ps.length?ps.length+(ps.length===1?' person':' people'):'No one with that name yet';
-    var bs=document.querySelectorAll('[data-sort]');
-    for(var i=0;i<bs.length;i++){bs[i].setAttribute('aria-pressed',String(bs[i].getAttribute('data-sort')===VIEW.sort))}
-  }
-  plist.addEventListener('click',function(e){var b=e.target.closest('[data-id]');if(b){openSheet(personById(b.getAttribute('data-id')))}});
-  document.getElementById('sorts').addEventListener('click',function(e){var b=e.target.closest('[data-sort]');if(b){VIEW.sort=b.getAttribute('data-sort');save('sahabaView',VIEW);renderPeople()}});
-  function fitChart(){
-    EXTRA=Math.max(0,scroller.clientWidth-STEP-EDGE);
-    nShown=layoutPeople(); chartReady=true; drawPeople(); setMarker(state.m,false);
-    if(state.sel){markSelected(state.sel)}
-  }
-  function showPane(n){
-    if(paneShown(n)&&(n!=='time'||chartReady)){return}
-    document.body.setAttribute('data-pane',n);
-    try{localStorage.setItem('sahabaPane',n)}catch(e){}
-    var bs=document.querySelectorAll('[data-pane-pick]');
-    for(var i=0;i<bs.length;i++){bs[i].setAttribute('aria-pressed',String(bs[i].getAttribute('data-pane-pick')===n))}
-    if(paneShown('time')&&!chartReady){fitChart()}
-    if(paneShown('people')){renderPeople()}
-  }
-  document.getElementById('panes').addEventListener('click',function(e){var b=e.target.closest('[data-pane-pick]');if(b){showPane(b.getAttribute('data-pane-pick'))}});
-  var fitTimer, fitW=0;
-  window.addEventListener('resize',function(){clearTimeout(fitTimer);fitTimer=setTimeout(function(){
-    if(!paneShown('time')||scroller.clientWidth===fitW){return}
-    fitW=scroller.clientWidth; fitChart();
-  },150)});
-
-  /* ===== Find a Companion by name ===== */
-  (function(){
-    var inp=document.getElementById('find'),list=document.getElementById('findList'),allBtn=document.getElementById('findAll'),hits=[],cur=-1,lim=30;
-    NORM=norm;function norm(t){return t.toLowerCase().replace(/[\u2018\u2019'`\u02bf\u02be]/g,'').replace(/\b(al|ad|ar|as|an|at|az|ash|adh|ath)-/g,'').replace(/[^a-z\u0600-\u06ff ]+/g,' ').replace(/[\u064b-\u0652]/g,'').replace(/(\w)h\b/g,'$1').replace(/(\w)\1/g,'$1').replace(/\s+/g,' ').trim()}
-    PEOPLE.forEach(function(p){p.key=norm(p.en+' '+p.lab+' '+p.ar)});
-    function row(p,i){return '<li><button type="button" data-id="'+p.id+'"'+(i===cur?' class="on"':'')+'><span class="sw bg-'+p.g+'"></span>'+p.lab+'<span class="ar" lang="ar" dir="rtl">'+p.ar+'</span></button></li>'}
-    /* Everyone's names, in their colour groups, A to Z within each group. */
-    function showAll(){
-      /* The Prophet ﷺ first. Usamah also has a green line; in the list he goes with the commanders. */
-      var order=['green'].concat(Object.keys(GROUPS).filter(function(g){return g!=='green'})), h='';
-      function lg(p){return p.prophet?'green':(p.g==='green'?'brown':p.g)}
-      hits=[];
-      order.forEach(function(g){
-        var ps=PEOPLE.filter(function(p){return lg(p)===g}).sort(function(a,b){return norm(a.lab).localeCompare(norm(b.lab))});
-        if(!ps.length){return}
-        h+='<li class="grp" aria-hidden="true">'+GROUPS[g].label+(g==='green'?'':' ('+ps.length+')')+'</li>';
-        ps.forEach(function(p){h+=row(p,hits.length);hits.push(p)});
-      });
-      cur=-1;lim=hits.length;
-      list.innerHTML=h;list.classList.add('all');list.hidden=false;list.scrollTop=0;
-      inp.setAttribute('aria-expanded','true');allBtn.setAttribute('aria-expanded','true');
-    }
-    function show(){
-      if(paneShown('people')){hide();renderPeople();return}
-      var q=norm(inp.value);
-      if(!q){showAll();return}
-      list.classList.remove('all');allBtn.setAttribute('aria-expanded','false');lim=30;
-      var words=q.split(' ');
-      hits=PEOPLE.filter(function(p){return words.every(function(w){return p.key.indexOf(w)>=0})});
-      hits.sort(function(a,b){return (a.key.indexOf(words[0])===0?0:1)-(b.key.indexOf(words[0])===0?0:1)||a.lab.localeCompare(b.lab)});
-      cur=hits.length?0:-1;
-      var h=hits.length?'':'<li class="none">No one with that name yet</li>';
-      hits.slice(0,30).forEach(function(p,i){h+=row(p,i)});
-      list.innerHTML=h;list.hidden=false;inp.setAttribute('aria-expanded','true');
-    }
-    function hide(){list.hidden=true;inp.setAttribute('aria-expanded','false');allBtn.setAttribute('aria-expanded','false')}
-    var bar=document.querySelector('.bar'),wrap=inp.parentNode,chart=document.querySelector('.chart');
-    function scrollUnderBar(node){window.scrollTo({top:Math.max(0,node.getBoundingClientRect().top+window.pageYOffset-bar.offsetHeight-8),behavior:'smooth'})}
-    function pick(p){inp.value='';hide();if(p.hide){VIEW.g=null;VIEW.hideRead=false;applyView()}if(paneShown('time')&&!wide.matches){scrollUnderBar(chart)}openSheet(p)}
-    inp.addEventListener('input',show);
-    inp.addEventListener('focus',function(){if(!paneShown('people')){scrollUnderBar(wrap);show()}});
-    allBtn.addEventListener('mousedown',function(e){e.preventDefault()});
-    allBtn.addEventListener('click',function(){if(!list.hidden&&list.classList.contains('all')){hide()}else{inp.value='';scrollUnderBar(wrap);showAll()}});
-    inp.addEventListener('keydown',function(e){
-      if(paneShown('people')){
-        if(e.key==='Enter'){e.preventDefault();var f=plist.querySelector('[data-id]');if(f){f.focus()}}
-        else if(e.key==='Escape'){inp.value='';renderPeople()}
-        return;
-      }
-      if(e.key==='Enter'&&cur>=0){e.preventDefault();pick(hits[cur])}
-      else if(e.key==='Escape'){inp.value='';hide()}
-      else if((e.key==='ArrowDown'||e.key==='ArrowUp')&&hits.length){e.preventDefault();var m=Math.min(hits.length,lim);cur=cur<0?(e.key==='ArrowDown'?0:m-1):(cur+(e.key==='ArrowDown'?1:-1)+m)%m;[].forEach.call(list.querySelectorAll('button'),function(b,i){b.classList.toggle('on',i===cur);if(i===cur){b.scrollIntoView({block:'nearest'})}})}
-    });
-    list.addEventListener('mousedown',function(e){e.preventDefault()});
-    list.addEventListener('click',function(e){var b=e.target.closest('button');if(b){pick(personById(b.getAttribute('data-id')))}});
-    document.addEventListener('click',function(e){if(!e.target.closest('.find')){hide()}});
-  })();
 
   var STORY={};
   var storyEl=document.getElementById('story'), sBody=document.getElementById('sbody'), sDots=document.getElementById('sdots');
@@ -692,7 +568,7 @@
     var act=a.getAttribute('data-act'), d=STORY[ST.id];
     if(act==='listen'){speakNow(ST.speak)}
     else if(act==='from'){stopSpeak();openStory(a.getAttribute('data-id'),Number(a.getAttribute('data-i'))+1)}
-    else if(act==='timeline'){var yr=Number(a.getAttribute('data-v'));storyEl.addEventListener('close',function(){setTimeout(function(){setMarker(yr,true)},60)},{once:true});closeStory()}
+    else if(act==='timeline'){var yr=Number(a.getAttribute('data-v'));storyEl.addEventListener('close',function(){setTimeout(function(){if(!wide.matches){closeSheet()}goYear(yr,true)},60)},{once:true});closeStory()}
     else if(act==='opt'){ST.quiz[Number(a.getAttribute('data-q'))]=Number(a.getAttribute('data-o'));renderStory(false)}
     else if(act==='resetquiz'){ST.quiz={};renderStory(true)}
     else if(act==='ord'){
@@ -717,13 +593,7 @@
     return h+'</ul>';
   }
 
-  setMarker(0,false);
-  var firstPane='people'; try{if(localStorage.getItem('sahabaPane')==='time'){firstPane='time'}}catch(e){}
-  showPane(firstPane);
-  renderPeople();
-  if(wide.matches&&!chartReady){fitChart()}
-  wide.addEventListener('change',function(){fitChart();renderPeople()});
-  fitW=scroller.clientWidth;
+  draw();
   /* Offline, a story's own page that was never opened shows this page instead: go to that story. */
   var own=location.pathname.match(/^\/sahaba\/([a-z-]+)\/$/);
   if(own){history.replaceState(null,'','/sahaba/#'+own[1])}

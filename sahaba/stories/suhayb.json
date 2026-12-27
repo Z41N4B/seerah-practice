@@ -2,7 +2,7 @@
  "short": "Suhayb",
  "name": "Suhayb ar-Rumi",
  "ar": "صهيب الرومي",
- "born": -45,
+ "born": -32,
  "died": 38,
  "noAge": true,
  "rad": "رضي الله عنه",
@@ -27,8 +27,8 @@
  },
  "scenes": [
   {
-   "v": -40,
-   "when": "About 45 BH to 40 BH (worked out: before he was five; the book gives no year)",
+   "v": -29,
+   "when": "About 32 BH to 27 BH (worked out: before he was five; the book gives no year)",
    "pg": "195–196",
    "title": "Taken by the Romans",
    "art": "su_river",
@@ -42,7 +42,7 @@
   },
   {
    "v": -20,
-   "when": "About 40 BH to 15 BH (the book gives no year)",
+   "when": "About 25 BH to 15 BH (the book gives no year)",
    "pg": "196–197",
    "title": "Running to Makkah",
    "art": "su_road",

@@ -42,7 +42,7 @@
      "from": "barakah",
      "fi": 0,
      "fname": "Barakah, Umm Ayman",
-     "n": 159
+     "n": 160
     },
     {
      "v": -53,
@@ -60,7 +60,7 @@
      "from": "barakah",
      "fi": 1,
      "fname": "Barakah, Umm Ayman",
-     "n": 160
+     "n": 161
     },
     {
      "v": -47,
@@ -78,7 +78,7 @@
      "from": "barakah",
      "fi": 2,
      "fname": "Barakah, Umm Ayman",
-     "n": 161
+     "n": 162
     }
    ],
    "title": "In the house of Abdullah · A baby in her arms · The journey to al-Abwa",
@@ -127,7 +127,7 @@
     "A gift: something given freely, out of love."
    ],
    "think": "Khadijah gave the best thing she had. What could you give to someone you love?",
-   "n": 0
+   "n": 1
   },
   {
    "from": "khadijah",
@@ -146,7 +146,7 @@
     "The trustworthy: what the people of Makkah called the Prophet ﷺ."
    ],
    "think": "Khadijah wanted to marry someone because he was good and honest, not because he was rich. What makes a person truly worth admiring?",
-   "n": 189
+   "n": 190
   },
   {
    "from": "hakim",
@@ -165,7 +165,7 @@
     "Looking after the poor pilgrims who come to the Ka'bah, with food and help."
    ],
    "think": "Hakim was the Prophet's ﷺ friend for years but did not become Muslim. Why do you think it took him so long?",
-   "n": 105
+   "n": 106
   },
   {
    "from": "zayd-h",
@@ -208,7 +208,7 @@
      "from": "zayd-h",
      "fi": 4,
      "fname": "Zayd ibn Harithah",
-     "n": 1
+     "n": 2
     },
     {
      "v": -19,
@@ -238,7 +238,7 @@
      "from": "zayd-h",
      "fi": 5,
      "fname": "Zayd ibn Harithah",
-     "n": 2
+     "n": 3
     },
     {
      "v": -19,
@@ -268,7 +268,7 @@
      "from": "zayd-h",
      "fi": 6,
      "fname": "Zayd ibn Harithah",
-     "n": 3
+     "n": 4
     }
    ],
    "title": "The father comes · Zayd chooses · My son",
@@ -291,14 +291,45 @@
     "The family of the Prophet ﷺ."
    ],
    "think": "Fatimah missed her sisters when they married. How can we show love to our brothers and sisters while we live together?",
-   "n": 163
+   "n": 164
+  },
+  {
+   "from": "khadijah",
+   "fi": 2,
+   "fname": "Khadijah bint Khuwaylid",
+   "v": -13,
+   "when": "About 13 BH (worked out: the first revelation)",
+   "art": "ms_night",
+   "parts": null,
+   "title": "\"Allah will never disgrace you\"",
+   "pg": "",
+   "quotes": [
+    {
+     "ar": "زَمِّلُونِي زَمِّلُونِي",
+     "en": "Cover me! Cover me!",
+     "by": "The Prophet ﷺ (Sahih al-Bukhari 3)"
+    },
+    {
+     "ar": "كَلَّا وَاللَّهِ مَا يُخْزِيكَ اللَّهُ أَبَدًا، إِنَّكَ لَتَصِلُ الرَّحِمَ، وَتَحْمِلُ الكَلَّ، وَتَكْسِبُ المَعْدُومَ، وَتَقْرِي الضَّيْفَ، وَتُعِينُ عَلَى نَوَائِبِ الحَقِّ",
+     "en": "Never! By Allah, Allah will never disgrace you. You keep good relations with your family, you help those who cannot manage, you give to those who have nothing, you are generous to guests, and you help people through real hardships.",
+     "by": "Khadijah (Sahih al-Bukhari 3)"
+    }
+   ],
+   "kid": "The Prophet ﷺ used to go to the cave of Hira on a mountain near Makkah to worship Allah. One day the angel Jibril came to him there and said: Read! These were the first verses of the Qur'an. The Prophet ﷺ came home with his heart trembling and said: {q} Khadijah wrapped him up and comforted him. When he told her what had happened, she said: {q} Then she took him to her cousin Waraqah, who knew the old holy books, and Waraqah said it was the same angel who had come to Musa.",
+   "adult": "The Prophet ﷺ would go to the cave of Hira to devote himself to worship. There the angel Jibril came to him and commanded him to read, and the first verses of Surat al-Alaq (96:1–5) were revealed. He returned to Khadijah with his heart trembling, saying: {q} She covered him until his fear left him, and when he told her that he feared for himself, she said: {q} She took him to her cousin Waraqah ibn Nawfal, an old, blind man who had become a Christian and knew the earlier scriptures. Waraqah told him that this was the same angel Allah had sent to Musa, and wished he would be alive when his people drove him out.",
+   "word": [
+    "Wahy",
+    "Revelation: the words Allah sent to His Prophets."
+   ],
+   "think": "Khadijah reminded the Prophet ﷺ of all the good he did. How can we comfort someone who is frightened or worried?",
+   "n": 0
   },
   {
    "from": "zayd-h",
    "fi": 7,
    "fname": "Zayd ibn Harithah",
-   "v": -12,
-   "when": "About 12 BH",
+   "v": -13,
+   "when": "About 13 BH",
    "art": "zh_dawn",
    "parts": null,
    "title": "The first man to believe",
@@ -310,19 +341,19 @@
     "Someone Allah chose to bring His message to people. Muhammad ﷺ is the last Messenger."
    ],
    "think": "Zayd was the first man to believe. What helps you to trust and believe?",
-   "n": 4
+   "n": 5
   },
   {
    "from": "saad",
    "fi": 1,
    "fname": "Sa'd ibn Abi Waqqas",
-   "v": -12,
-   "when": "About 12 BH",
+   "v": -13,
+   "when": "About 13 BH",
    "art": "sd_moon",
    "parts": [
     {
-     "v": -12,
-     "when": "About 12 BH",
+     "v": -13,
+     "when": "About 13 BH",
      "pg": "287–288",
      "title": "The moon in the dark",
      "art": "sd_moon",
@@ -336,11 +367,11 @@
      "from": "saad",
      "fi": 1,
      "fname": "Sa'd ibn Abi Waqqas",
-     "n": 5
+     "n": 6
     },
     {
-     "v": -12,
-     "when": "About 12 BH",
+     "v": -13,
+     "when": "About 13 BH",
      "pg": "286–287",
      "title": "A third of Islam",
      "art": "zh_kaaba",
@@ -366,44 +397,18 @@
      "from": "saad",
      "fi": 2,
      "fname": "Sa'd ibn Abi Waqqas",
-     "n": 6
+     "n": 7
     }
    ],
    "title": "The moon in the dark · A third of Islam",
    "pg": "286–288"
   },
   {
-   "from": "masud",
-   "fi": 2,
-   "fname": "Abdullah ibn Mas'ud",
-   "v": -12,
-   "when": "About 12 BH (worked out: not long after)",
-   "art": "ms_sandals",
-   "parts": null,
-   "title": "Serving the Prophet ﷺ",
-   "pg": "99–100",
-   "quotes": [
-    {
-     "ar": "إنه أقرب الناس إلى رسول الله ﷺ هدياً وسمتاً",
-     "en": "He is the closest of people to the Messenger of Allah ﷺ in his way and his manner.",
-     "by": "What people said about him"
-    }
-   ],
-   "kid": "The boy loved the Prophet ﷺ and his companion, and they liked his honesty and saw goodness in him. Not long after, Abdullah became Muslim, and he asked to be the Prophet's ﷺ helper. From then on he stayed close to the Prophet ﷺ, like his shadow. He went with him wherever he travelled. He woke him up, held up a screen for him when he washed, put on his sandals for him when he went out and took them off when he came in, carried his stick and his siwak, and went into the room ahead of him. The Prophet ﷺ let him come in at any time, so he was called the keeper of the Prophet's ﷺ secrets. He grew up in the Prophet's ﷺ house and copied his ways so closely that people said: {q}",
-   "adult": "Just as the boy came to love the noble Messenger and his companion and attached himself to them, the Messenger and his companion admired the boy and thought highly of his honesty and firmness, and saw goodness in him. Before long, Abdullah ibn Mas'ud became Muslim and offered himself to the Messenger of Allah ﷺ to serve him, and the Messenger took him into his service. From that day the fortunate boy moved from tending sheep to serving the master of creation. Abdullah ibn Mas'ud stayed with the Messenger of Allah ﷺ as a shadow stays with its owner: he went with him when he stayed and when he travelled, and was with him inside his house and outside it. He would wake him when he slept, screen him when he bathed, put on his sandals when he wanted to go out and take them off his feet when he meant to come in, carry his stick and his siwak for him, and go into the room ahead of him when he retired to it. The Messenger even permitted him to come in to him whenever he wished, and to know his private affairs without difficulty or blame, so that he was called the keeper of the secret of the Messenger of Allah. Abdullah ibn Mas'ud was raised in the house of the Messenger of Allah, took his guidance, adopted his qualities and followed him in every trait, until it was said of him: {q}",
-   "word": [
-    "Siwak",
-    "A small stick from a tree, used to clean the teeth. The Prophet ﷺ loved to use it."
-   ],
-   "think": "Abdullah learned by watching the Prophet ﷺ every day. Who do you learn good manners from?",
-   "n": 7
-  },
-  {
    "from": "talha",
    "fi": 1,
    "fname": "Talhah ibn Ubaydullah",
-   "v": -12,
-   "when": "About 12 BH",
+   "v": -13,
+   "when": "About 13 BH",
    "art": "ub_house",
    "parts": null,
    "title": "Through Abu Bakr",
@@ -422,19 +427,19 @@
     "Bearing witness: saying there is no god but Allah, and Muhammad is His Messenger."
    ],
    "think": "Abu Bakr helped Talhah become Muslim. How can a good friend help us?",
-   "n": 8
+   "n": 9
   },
   {
    "from": "abu-dharr",
    "fi": 3,
    "fname": "Abu Dharr al-Ghifari",
-   "v": -12,
-   "when": "About 12 BH (worked out)",
+   "v": -13,
+   "when": "About 13 BH (worked out)",
    "art": "ub_house",
    "parts": [
     {
-     "v": -12,
-     "when": "About 12 BH (worked out)",
+     "v": -13,
+     "when": "About 13 BH (worked out)",
      "pg": "143–144",
      "title": "The first salam",
      "art": "ub_house",
@@ -460,11 +465,11 @@
      "from": "abu-dharr",
      "fi": 3,
      "fname": "Abu Dharr al-Ghifari",
-     "n": 46
+     "n": 47
     },
     {
-     "v": -12,
-     "when": "About 12 BH (worked out)",
+     "v": -13,
+     "when": "About 13 BH (worked out)",
      "pg": "144",
      "title": "Shouting it out at the Ka'bah",
      "art": "zh_kaaba",
@@ -495,7 +500,7 @@
      "from": "abu-dharr",
      "fi": 4,
      "fname": "Abu Dharr al-Ghifari",
-     "n": 47
+     "n": 48
     }
    ],
    "title": "The first salam · Shouting it out at the Ka'bah",
@@ -505,7 +510,7 @@
    "from": "khabbab",
    "fi": 1,
    "fname": "Khabbab ibn al-Aratt",
-   "v": -12,
+   "v": -13,
    "when": "About 13 BH to 12 BH (worked out: among the very first Muslims)",
    "art": "hd_dawn",
    "parts": null,
@@ -525,13 +530,13 @@
     "Light. Islam brought people out of darkness into light."
    ],
    "think": "Khabbab hoped the darkness would end, and then he found the light. What did he mean by darkness and light?",
-   "n": 84
+   "n": 85
   },
   {
    "from": "safiyya",
    "fi": 1,
    "fname": "Safiyyah bint Abd al-Muttalib",
-   "v": -12,
+   "v": -13,
    "when": "About 13 BH to 1 BH (worked out: early in Makkah)",
    "art": "makkah",
    "parts": null,
@@ -551,45 +556,14 @@
     "Family. The Prophet ﷺ began by inviting his own family to Islam."
    ],
    "think": "The Prophet ﷺ told his own family that only their own faith and deeds would help them with Allah. What does that teach us?",
-   "n": 111
-  },
-  {
-   "from": "khadijah",
-   "fi": 2,
-   "fname": "Khadijah bint Khuwaylid",
-   "v": -12,
-   "when": "About 12 BH (worked out: the first revelation)",
-   "art": "ms_night",
-   "parts": null,
-   "title": "\"Allah will never disgrace you\"",
-   "pg": "",
-   "quotes": [
-    {
-     "ar": "زَمِّلُونِي زَمِّلُونِي",
-     "en": "Cover me! Cover me!",
-     "by": "The Prophet ﷺ (Sahih al-Bukhari 3)"
-    },
-    {
-     "ar": "كَلَّا وَاللَّهِ مَا يُخْزِيكَ اللَّهُ أَبَدًا، إِنَّكَ لَتَصِلُ الرَّحِمَ، وَتَحْمِلُ الكَلَّ، وَتَكْسِبُ المَعْدُومَ، وَتَقْرِي الضَّيْفَ، وَتُعِينُ عَلَى نَوَائِبِ الحَقِّ",
-     "en": "Never! By Allah, Allah will never disgrace you. You keep good relations with your family, you help those who cannot manage, you give to those who have nothing, you are generous to guests, and you help people through real hardships.",
-     "by": "Khadijah (Sahih al-Bukhari 3)"
-    }
-   ],
-   "kid": "The Prophet ﷺ used to go to the cave of Hira on a mountain near Makkah to worship Allah. One day the angel Jibril came to him there and said: Read! These were the first verses of the Qur'an. The Prophet ﷺ came home with his heart trembling and said: {q} Khadijah wrapped him up and comforted him. When he told her what had happened, she said: {q} Then she took him to her cousin Waraqah, who knew the old holy books, and Waraqah said it was the same angel who had come to Musa.",
-   "adult": "The Prophet ﷺ would go to the cave of Hira to devote himself to worship. There the angel Jibril came to him and commanded him to read, and the first verses of Surat al-Alaq (96:1–5) were revealed. He returned to Khadijah with his heart trembling, saying: {q} She covered him until his fear left him, and when he told her that he feared for himself, she said: {q} She took him to her cousin Waraqah ibn Nawfal, an old, blind man who had become a Christian and knew the earlier scriptures. Waraqah told him that this was the same angel Allah had sent to Musa, and wished he would be alive when his people drove him out.",
-   "word": [
-    "Wahy",
-    "Revelation: the words Allah sent to His Prophets."
-   ],
-   "think": "Khadijah reminded the Prophet ﷺ of all the good he did. How can we comfort someone who is frightened or worried?",
-   "n": 190
+   "n": 112
   },
   {
    "from": "abu-bakr",
    "fi": 0,
    "fname": "Abu Bakr al-Siddiq",
-   "v": -12,
-   "when": "About 12 BH (Makkah)",
+   "v": -13,
+   "when": "About 13 BH (Makkah)",
    "art": "ab_cover",
    "parts": null,
    "title": "\"He is telling the truth\"",
@@ -610,11 +584,37 @@
    "n": 240
   },
   {
+   "from": "masud",
+   "fi": 2,
+   "fname": "Abdullah ibn Mas'ud",
+   "v": -12,
+   "when": "About 12 BH (worked out: not long after)",
+   "art": "ms_sandals",
+   "parts": null,
+   "title": "Serving the Prophet ﷺ",
+   "pg": "99–100",
+   "quotes": [
+    {
+     "ar": "إنه أقرب الناس إلى رسول الله ﷺ هدياً وسمتاً",
+     "en": "He is the closest of people to the Messenger of Allah ﷺ in his way and his manner.",
+     "by": "What people said about him"
+    }
+   ],
+   "kid": "The boy loved the Prophet ﷺ and his companion, and they liked his honesty and saw goodness in him. Not long after, Abdullah became Muslim, and he asked to be the Prophet's ﷺ helper. From then on he stayed close to the Prophet ﷺ, like his shadow. He went with him wherever he travelled. He woke him up, held up a screen for him when he washed, put on his sandals for him when he went out and took them off when he came in, carried his stick and his siwak, and went into the room ahead of him. The Prophet ﷺ let him come in at any time, so he was called the keeper of the Prophet's ﷺ secrets. He grew up in the Prophet's ﷺ house and copied his ways so closely that people said: {q}",
+   "adult": "Just as the boy came to love the noble Messenger and his companion and attached himself to them, the Messenger and his companion admired the boy and thought highly of his honesty and firmness, and saw goodness in him. Before long, Abdullah ibn Mas'ud became Muslim and offered himself to the Messenger of Allah ﷺ to serve him, and the Messenger took him into his service. From that day the fortunate boy moved from tending sheep to serving the master of creation. Abdullah ibn Mas'ud stayed with the Messenger of Allah ﷺ as a shadow stays with its owner: he went with him when he stayed and when he travelled, and was with him inside his house and outside it. He would wake him when he slept, screen him when he bathed, put on his sandals when he wanted to go out and take them off his feet when he meant to come in, carry his stick and his siwak for him, and go into the room ahead of him when he retired to it. The Messenger even permitted him to come in to him whenever he wished, and to know his private affairs without difficulty or blame, so that he was called the keeper of the secret of the Messenger of Allah. Abdullah ibn Mas'ud was raised in the house of the Messenger of Allah, took his guidance, adopted his qualities and followed him in every trait, until it was said of him: {q}",
+   "word": [
+    "Siwak",
+    "A small stick from a tree, used to clean the teeth. The Prophet ﷺ loved to use it."
+   ],
+   "think": "Abdullah learned by watching the Prophet ﷺ every day. Who do you learn good manners from?",
+   "n": 8
+  },
+  {
    "from": "abu-dharr",
    "fi": 5,
    "fname": "Abu Dharr al-Ghifari",
    "v": -11,
-   "when": "About 12 BH to 1 AH (worked out: from then until the Prophet ﷺ came to Madinah)",
+   "when": "About 13 BH to 1 AH (worked out: from then until the Prophet ﷺ came to Madinah)",
    "art": "ad_tents",
    "parts": null,
    "title": "Back to Ghifar",
@@ -643,7 +643,7 @@
     "Calling people to Islam with kindness."
    ],
    "think": "Abu Dharr started with his own family. Who could you share good things with first?",
-   "n": 48
+   "n": 49
   },
   {
    "from": "tufayl",
@@ -676,7 +676,7 @@
      "from": "tufayl",
      "fi": 1,
      "fname": "al-Tufayl ibn Amr ad-Dawsi",
-     "n": 63
+     "n": 64
     },
     {
      "v": -10,
@@ -706,7 +706,7 @@
      "from": "tufayl",
      "fi": 2,
      "fname": "al-Tufayl ibn Amr ad-Dawsi",
-     "n": 64
+     "n": 65
     }
    ],
    "title": "The best words he had ever heard · A light on his whip",
@@ -736,7 +736,7 @@
     "The house of al-Arqam in Makkah, where the first Muslims met the Prophet ﷺ in secret."
    ],
    "think": "Suhayb and Ammar went to hear the Prophet ﷺ for themselves, even though it was dangerous. What did they find?",
-   "n": 78
+   "n": 79
   },
   {
    "from": "barakah",
@@ -755,14 +755,14 @@
     "The first ones: the earliest people to believe."
    ],
    "think": "Umm Ayman believed in the Prophet ﷺ straight away, because she knew him so well. What does that tell us about his character?",
-   "n": 162
+   "n": 163
   },
   {
    "from": "abu-bakr",
    "fi": 1,
    "fname": "Abu Bakr al-Siddiq",
    "v": -10,
-   "when": "About 12 BH to 1 BH (Makkah)",
+   "when": "About 13 BH to 1 BH (Makkah)",
    "art": "zh_kaaba",
    "parts": null,
    "title": "Standing up for the Prophet ﷺ",
@@ -787,7 +787,7 @@
    "fi": 1,
    "fname": "Abdullah ibn Umm Maktum",
    "v": -8,
-   "when": "About 12 BH to 1 BH (the book gives no date; it was in Makkah)",
+   "when": "About 13 BH to 1 BH (the book gives no date; it was in Makkah)",
    "art": "um_kaaba",
    "parts": null,
    "title": "Teach me",
@@ -811,7 +811,7 @@
     "The 80th sura of the Qur'an, sent down about Abdullah ibn Umm Maktum."
    ],
    "think": "Allah showed that a poor, blind man who wanted to learn mattered more than proud leaders. What does that teach us?",
-   "n": 50
+   "n": 51
   },
   {
    "from": "fatimah",
@@ -837,14 +837,14 @@
     "Courage: being brave even when you are afraid."
    ],
    "think": "Young Fatimah was brave enough to help her father in front of powerful men. How can we stand up for what is right?",
-   "n": 164
+   "n": 165
   },
   {
    "from": "khadijah",
    "fi": 3,
    "fname": "Khadijah bint Khuwaylid",
    "v": -8,
-   "when": "About 12 BH to 3 BH (worked out: in Makkah; the book gives no year)",
+   "when": "About 13 BH to 3 BH (worked out: in Makkah; the book gives no year)",
    "art": "ah_milk",
    "parts": null,
    "title": "Salam from her Lord",
@@ -896,7 +896,7 @@
    "fi": 2,
    "fname": "Abdullah ibn Umm Maktum",
    "v": -7,
-   "when": "About 12 BH to 1 BH (worked out: after the verses came down)",
+   "when": "About 13 BH to 1 BH (worked out: after the verses came down)",
    "art": "ub_house",
    "parts": null,
    "title": "Honoured by the Prophet ﷺ",
@@ -908,7 +908,7 @@
     "Honouring someone: treating them with great respect."
    ],
    "think": "How can we make sure we treat everyone with respect, rich or poor, able to see or not?",
-   "n": 51
+   "n": 52
   },
   {
    "from": "umar",
@@ -999,7 +999,7 @@
     "Gentleness: being kind and soft when you deal with people."
    ],
    "think": "The Prophet ﷺ prayed for Daws to be guided, not destroyed. What does this teach us about how to treat people who are stubborn?",
-   "n": 65
+   "n": 66
   },
   {
    "from": "fatimah",
@@ -1025,7 +1025,7 @@
     "Kindness and goodness, especially to parents."
    ],
    "think": "Fatimah looked after her father so well that she was called his mother. How can you look after your parents?",
-   "n": 165
+   "n": 166
   },
   {
    "from": "khadijah",
@@ -1108,7 +1108,7 @@
      "from": "musab",
      "fi": 2,
      "fname": "Mus'ab ibn Umayr",
-     "n": 175
+     "n": 176
     },
     {
      "v": -1,
@@ -1133,7 +1133,7 @@
      "from": "musab",
      "fi": 3,
      "fname": "Mus'ab ibn Umayr",
-     "n": 176
+     "n": 177
     }
    ],
    "title": "The first teacher of Madinah · \"Will you not sit and listen?\"",
@@ -1219,7 +1219,7 @@
     "A belt or band tied around the waist."
    ],
    "think": "Asma used what she had to help the Prophet ﷺ. What could you use to help someone today?",
-   "n": 9
+   "n": 10
   },
   {
    "from": "suraqa",
@@ -1257,7 +1257,7 @@
      "from": "suraqa",
      "fi": 0,
      "fname": "Suraqah ibn Malik",
-     "n": 89
+     "n": 90
     },
     {
      "v": 0,
@@ -1282,7 +1282,7 @@
      "from": "suraqa",
      "fi": 2,
      "fname": "Suraqah ibn Malik",
-     "n": 90
+     "n": 91
     },
     {
      "v": 0,
@@ -1307,7 +1307,7 @@
      "from": "suraqa",
      "fi": 3,
      "fname": "Suraqah ibn Malik",
-     "n": 91
+     "n": 92
     }
    ],
    "title": "The cave of Thawr · The horse sinks · A promise written on bone",
@@ -1380,7 +1380,7 @@
     "Halal is what Allah allows. Haram is what Allah does not allow."
    ],
    "think": "Who could you stay close to, so you can learn from them?",
-   "n": 10
+   "n": 11
   },
   {
    "from": "abdurrahman",
@@ -1413,7 +1413,7 @@
      "from": "abdurrahman",
      "fi": 2,
      "fname": "Abd al-Rahman ibn Awf",
-     "n": 11
+     "n": 12
     },
     {
      "v": 1,
@@ -1453,7 +1453,7 @@
      "from": "abdurrahman",
      "fi": 3,
      "fname": "Abd al-Rahman ibn Awf",
-     "n": 12
+     "n": 13
     }
    ],
    "title": "Show me the market · A wedding feast",
@@ -1488,7 +1488,7 @@
     "Paradise: the beautiful home Allah prepares for the believers."
    ],
    "think": "Why was Abdullah happy to lose his house in Makkah?",
-   "n": 13
+   "n": 14
   },
   {
    "from": "asma",
@@ -1507,7 +1507,7 @@
     "Rubbing a little softened date, or saliva, on a new baby's gums. The Prophet ﷺ did this for babies."
    ],
    "think": "Why do you think the Muslims were so happy when Abdullah was born?",
-   "n": 14
+   "n": 15
   },
   {
    "from": "salman",
@@ -1545,7 +1545,7 @@
      "from": "salman",
      "fi": 7,
      "fname": "Salman al-Farisi",
-     "n": 44
+     "n": 45
     },
     {
      "v": 1,
@@ -1570,7 +1570,7 @@
      "from": "salman",
      "fi": 8,
      "fname": "Salman al-Farisi",
-     "n": 45
+     "n": 46
     }
    ],
    "title": "Charity, and a gift · The seal between his shoulders",
@@ -1612,7 +1612,7 @@
      "from": "abu-ayyub",
      "fi": 0,
      "fname": "Abu Ayyub al-Ansari",
-     "n": 72
+     "n": 73
     },
     {
      "v": 1,
@@ -1647,7 +1647,7 @@
      "from": "abu-ayyub",
      "fi": 1,
      "fname": "Abu Ayyub al-Ansari",
-     "n": 73
+     "n": 74
     }
    ],
    "title": "Where the camel knelt · Upstairs and downstairs",
@@ -1687,7 +1687,7 @@
     "A trade or a sale. Suhayb sold his money and got Allah's pleasure in return."
    ],
    "think": "The Prophet ﷺ called it a winning trade. What did Suhayb lose, and what did he win?",
-   "n": 79
+   "n": 80
   },
   {
    "from": "ibn-salam",
@@ -1720,7 +1720,7 @@
      "from": "ibn-salam",
      "fi": 1,
      "fname": "Abdullah ibn Salam",
-     "n": 85
+     "n": 86
     },
     {
      "v": 1,
@@ -1760,7 +1760,7 @@
      "from": "ibn-salam",
      "fi": 2,
      "fname": "Abdullah ibn Salam",
-     "n": 86
+     "n": 87
     },
     {
      "v": 1,
@@ -1795,7 +1795,7 @@
      "from": "ibn-salam",
      "fi": 3,
      "fname": "Abdullah ibn Salam",
-     "n": 87
+     "n": 88
     }
    ],
    "title": "Allahu akbar from the top of a palm tree · Not the face of a liar · Hide me and ask them",
@@ -1830,7 +1830,7 @@
     "A speaker: someone who gives speeches."
    ],
    "think": "The Ansar promised to protect the Prophet ﷺ, and he promised them Paradise. Why was that the best reward?",
-   "n": 114
+   "n": 115
   },
   {
    "from": "uqbah",
@@ -1856,7 +1856,7 @@
     "A pledge: a promise of loyalty to the Prophet ﷺ."
    ],
    "think": "Uqbah chose being near the Prophet ﷺ over his sheep, though they were all he had. What would you give up to learn from the best teacher?",
-   "n": 128
+   "n": 129
   },
   {
    "from": "aisha",
@@ -1876,7 +1876,7 @@
     "Blessing. A simple wedding can be full of barakah."
    ],
    "think": "The Prophet's ﷺ wedding with Aishah was very simple. Why do you think simple things can be the most blessed?",
-   "n": 151
+   "n": 152
   },
   {
    "from": "rumaysa",
@@ -1902,7 +1902,7 @@
     "Service: helping others."
    ],
    "think": "Umm Sulaym wanted the best for her son: to be close to the Prophet ﷺ. What do your parents hope for you?",
-   "n": 179
+   "n": 180
   },
   {
    "from": "asma-yazid",
@@ -2002,7 +2002,7 @@
     "A martyr: someone who dies striving for the sake of Allah."
    ],
    "think": "Umayr cried because he wanted to go with the Muslims. What does that tell you about him?",
-   "n": 15
+   "n": 16
   },
   {
    "from": "jahsh",
@@ -2035,7 +2035,7 @@
      "from": "jahsh",
      "fi": 4,
      "fname": "Abdullah ibn Jahsh",
-     "n": 16
+     "n": 17
     },
     {
      "v": 2,
@@ -2065,7 +2065,7 @@
      "from": "jahsh",
      "fi": 5,
      "fname": "Abdullah ibn Jahsh",
-     "n": 17
+     "n": 18
     },
     {
      "v": 2,
@@ -2090,7 +2090,7 @@
      "from": "jahsh",
      "fi": 7,
      "fname": "Abdullah ibn Jahsh",
-     "n": 18
+     "n": 19
     },
     {
      "v": 2,
@@ -2115,7 +2115,7 @@
      "from": "jahsh",
      "fi": 8,
      "fname": "Abdullah ibn Jahsh",
-     "n": 19
+     "n": 20
     }
    ],
    "title": "The first Amir · The sealed letter · Not what I ordered · Good news from Allah",
@@ -2145,7 +2145,7 @@
      "from": "umm-maktum",
      "fi": 4,
      "fname": "Abdullah ibn Umm Maktum",
-     "n": 52
+     "n": 53
     },
     {
      "v": 2,
@@ -2185,7 +2185,7 @@
      "from": "umm-maktum",
      "fi": 5,
      "fname": "Abdullah ibn Umm Maktum",
-     "n": 53
+     "n": 54
     }
    ],
    "title": "The Prophet's ﷺ mu'adhdhin · Except those who are not able",
@@ -2215,7 +2215,7 @@
     "A promise or agreement."
    ],
    "think": "The Prophet ﷺ kept a promise even to his enemies. Why is keeping promises so important?",
-   "n": 57
+   "n": 58
   },
   {
    "from": "umayr",
@@ -2278,7 +2278,7 @@
      "from": "umayr",
      "fi": 2,
      "fname": "Umayr ibn Wahb",
-     "n": 96
+     "n": 97
     },
     {
      "v": 2,
@@ -2313,7 +2313,7 @@
      "from": "umayr",
      "fi": 3,
      "fname": "Umayr ibn Wahb",
-     "n": 97
+     "n": 98
     },
     {
      "v": 2,
@@ -2338,7 +2338,7 @@
      "from": "umayr",
      "fi": 5,
      "fname": "Umayr ibn Wahb",
-     "n": 98
+     "n": 99
     }
    ],
    "title": "Tell me the truth · Only the two of them knew · Calling Quraysh to Allah",
@@ -2373,7 +2373,7 @@
     "A helper or servant."
    ],
    "think": "Rabi'ah waited at the door in case the Prophet ﷺ needed anything. How can we be helpful without being asked?",
-   "n": 107
+   "n": 108
   },
   {
    "from": "abu-al-as",
@@ -2399,7 +2399,7 @@
     "A ransom: something paid to set a prisoner free."
    ],
    "think": "The Prophet ﷺ felt sad when he saw his wife Khadijah's necklace. What does that teach us about how he loved his family?",
-   "n": 135
+   "n": 136
   },
   {
    "from": "aisha",
@@ -2425,7 +2425,7 @@
     "Mercy and gentleness. The Prophet ﷺ was gentle and kind at home."
    ],
    "think": "The Prophet ﷺ let Aishah play and laughed with her. What does that teach us about how to treat our families?",
-   "n": 152
+   "n": 153
   },
   {
    "from": "fatimah",
@@ -2444,7 +2444,7 @@
     "The gift a husband gives his bride when they marry."
    ],
    "think": "Fatimah and Ali began their married life with very little. Why do you think their home was still full of blessing?",
-   "n": 166
+   "n": 167
   },
   {
    "from": "musab",
@@ -2463,7 +2463,7 @@
     "Brotherhood in faith."
    ],
    "think": "Even the prisoners at Badr were given bread and dates. What does that teach us about how Islam treats people?",
-   "n": 177
+   "n": 178
   },
   {
    "from": "sawdah",
@@ -2652,7 +2652,7 @@
     "A front tooth. The thanaya are the teeth at the front of the mouth."
    ],
    "think": "Abu Ubaydah cared more about the Prophet ﷺ not being hurt than about his own teeth. Who do you take care of?",
-   "n": 20
+   "n": 21
   },
   {
    "from": "saad",
@@ -2683,7 +2683,7 @@
     "\"May they be your ransom\": words of great love and praise."
    ],
    "think": "How do you think Sa'd felt when the Prophet ﷺ said those words to him?",
-   "n": 21
+   "n": 22
   },
   {
    "from": "talha",
@@ -2731,7 +2731,7 @@
      "from": "talha",
      "fi": 3,
      "fname": "Talhah ibn Ubaydullah",
-     "n": 22
+     "n": 23
     },
     {
      "v": 3,
@@ -2756,7 +2756,7 @@
      "from": "talha",
      "fi": 4,
      "fname": "Talhah ibn Ubaydullah",
-     "n": 23
+     "n": 24
     }
    ],
    "title": "Who will hold them back? · The living martyr",
@@ -2779,7 +2779,7 @@
     "The master of the martyrs: a title of Hamzah ibn Abd al-Muttalib."
    ],
    "think": "Abdullah asked Allah for something and Allah gave it to him. What would you ask Allah for?",
-   "n": 24
+   "n": 25
   },
   {
    "from": "zayd-t",
@@ -2810,7 +2810,7 @@
     "A translator: someone who changes words from one language into another."
    ],
    "think": "Zayd learned a new language quickly because the Prophet ﷺ asked him. What language would you like to learn?",
-   "n": 25
+   "n": 26
   },
   {
    "from": "hudhayfa",
@@ -2843,7 +2843,7 @@
      "from": "hudhayfa",
      "fi": 2,
      "fname": "Hudhayfah ibn al-Yaman",
-     "n": 58
+     "n": 59
     },
     {
      "v": 3,
@@ -2868,7 +2868,7 @@
      "from": "hudhayfa",
      "fi": 3,
      "fname": "Hudhayfah ibn al-Yaman",
-     "n": 59
+     "n": 60
     }
    ],
    "title": "My father! · A gift to the Muslims",
@@ -2910,7 +2910,7 @@
      "from": "jamuh",
      "fi": 4,
      "fname": "Amr ibn al-Jamuh",
-     "n": 99
+     "n": 100
     },
     {
      "v": 3,
@@ -2950,7 +2950,7 @@
      "from": "jamuh",
      "fi": 5,
      "fname": "Amr ibn al-Jamuh",
-     "n": 100
+     "n": 101
     }
    ],
    "title": "Into Paradise with my limp · Buried with his friend",
@@ -2985,7 +2985,7 @@
     "Giving yourself to protect someone else."
    ],
    "think": "Abu Talhah used his own body to shield the Prophet ﷺ. How do we show love for the Prophet ﷺ today?",
-   "n": 104
+   "n": 105
   },
   {
    "from": "safiyya",
@@ -3018,7 +3018,7 @@
      "from": "safiyya",
      "fi": 2,
      "fname": "Safiyyah bint Abd al-Muttalib",
-     "n": 112
+     "n": 113
     },
     {
      "v": 3,
@@ -3053,7 +3053,7 @@
      "from": "safiyya",
      "fi": 3,
      "fname": "Safiyyah bint Abd al-Muttalib",
-     "n": 113
+     "n": 114
     }
    ],
    "title": "Have you run from the Messenger of Allah? · Content with what Allah decides",
@@ -3093,7 +3093,7 @@
     "The two suras of seeking protection: al-Falaq and an-Nas."
    ],
    "think": "The Prophet ﷺ told Uqbah to recite al-Falaq and an-Nas every time he slept and woke. Can you make that a habit too?",
-   "n": 129
+   "n": 130
   },
   {
    "from": "fatimah",
@@ -3126,7 +3126,7 @@
      "from": "fatimah",
      "fi": 4,
      "fname": "Fatimah bint Muhammad ﷺ",
-     "n": 167
+     "n": 168
     },
     {
      "v": 3,
@@ -3144,7 +3144,7 @@
      "from": "fatimah",
      "fi": 5,
      "fname": "Fatimah bint Muhammad ﷺ",
-     "n": 168
+     "n": 169
     }
    ],
    "title": "Better than a servant · Caring for her father at Uhud",
@@ -3179,7 +3179,7 @@
     "Trusting Allah and His Messenger ﷺ completely."
    ],
    "think": "The young woman trusted the Prophet's ﷺ choice more than what people thought. Why was her choice so brave?",
-   "n": 170
+   "n": 171
   },
   {
    "from": "maslamah",
@@ -3205,7 +3205,7 @@
      "from": "maslamah",
      "fi": 2,
      "fname": "Muhammad ibn Maslamah",
-     "n": 172
+     "n": 173
     },
     {
      "v": 3,
@@ -3230,7 +3230,7 @@
      "from": "maslamah",
      "fi": 3,
      "fname": "Muhammad ibn Maslamah",
-     "n": 173
+     "n": 174
     }
    ],
    "title": "Guarding the camp at Uhud · A dangerous enemy",
@@ -3253,7 +3253,7 @@
     "The banner of an army, carried at the front."
    ],
    "think": "Mus'ab once had the best clothes in Makkah, but left this world with one small cloak. What did he gain that was worth more than riches?",
-   "n": 178
+   "n": 179
   },
   {
    "from": "hafsah",
@@ -3428,7 +3428,7 @@
     "A beloved one: someone who is loved very much. It is said with an i: hibb."
    ],
    "think": "How do you show someone that you are happy to see them?",
-   "n": 26
+   "n": 27
   },
   {
    "from": "umm-salama",
@@ -3466,7 +3466,7 @@
      "from": "umm-salama",
      "fi": 7,
      "fname": "Umm Salamah",
-     "n": 27
+     "n": 28
     },
     {
      "v": 4,
@@ -3496,7 +3496,7 @@
      "from": "umm-salama",
      "fi": 9,
      "fname": "Umm Salamah",
-     "n": 28
+     "n": 29
     }
    ],
    "title": "What the Prophet ﷺ taught · Mother of the Believers",
@@ -3519,7 +3519,7 @@
     "A hypocrite: someone who pretends to be a Muslim but is not."
    ],
    "think": "Why is keeping a secret a sign of trustworthiness?",
-   "n": 60
+   "n": 61
   },
   {
    "from": "usama",
@@ -3545,7 +3545,7 @@
     "Love. The Prophet ﷺ loved both boys the same, whatever their colour."
    ],
    "think": "The Prophet ﷺ loved Usamah and al-Hasan the same, though they looked so different. What does that teach us?",
-   "n": 80
+   "n": 81
   },
   {
    "from": "rabia",
@@ -3606,7 +3606,7 @@
     "Prostration: putting your forehead on the ground in prayer."
    ],
    "think": "Rabi'ah could have asked for money, but he asked to be with the Prophet ﷺ in Paradise. What would you ask for?",
-   "n": 108
+   "n": 109
   },
   {
    "from": "abbad",
@@ -3637,7 +3637,7 @@
     "Guarding: keeping watch so others can be safe."
    ],
    "think": "Abbad did not want to stop reciting, but he did his duty as a guard. How can we balance what we love with what we must do?",
-   "n": 134
+   "n": 135
   },
   {
    "from": "asim",
@@ -3670,7 +3670,7 @@
      "from": "asim",
      "fi": 2,
      "fname": "Asim ibn Thabit",
-     "n": 138
+     "n": 139
     },
     {
      "v": 4,
@@ -3695,7 +3695,7 @@
      "from": "asim",
      "fi": 3,
      "fname": "Asim ibn Thabit",
-     "n": 139
+     "n": 140
     }
    ],
    "title": "Trapped on the hill · Guarded by bees",
@@ -3725,7 +3725,7 @@
     "Joking. In Islam a joke must be true and must not hurt anyone."
    ],
    "think": "The Prophet ﷺ joked, but only ever said what was true. How can you make people laugh without lying or hurting anyone?",
-   "n": 157
+   "n": 158
   },
   {
    "from": "maslamah",
@@ -3744,7 +3744,7 @@
     "A messenger: someone sent to carry a message."
    ],
    "think": "Muhammad ibn Maslamah delivered a hard message clearly and bravely. Why is it important to deliver messages honestly?",
-   "n": 174
+   "n": 175
   },
   {
    "from": "rumaysa",
@@ -3775,7 +3775,7 @@
     "Mercy and care, like the Prophet's ﷺ care for families who lost loved ones."
    ],
    "think": "The Prophet ﷺ visited Umm Sulaym because her brother had died. How can we care for people who have lost someone?",
-   "n": 180
+   "n": 181
   },
   {
    "from": "ubayy",
@@ -3801,7 +3801,7 @@
     "The Verse of the Throne (2:255), the greatest verse of the Qur'an."
    ],
    "think": "Do you know Ayat al-Kursi by heart? When can you read it every day?",
-   "n": 187
+   "n": 188
   },
   {
    "from": "zaynab-k",
@@ -3886,7 +3886,7 @@
     "Fresh: here it means reciting the Qur'an exactly as it was first sent down."
    ],
    "think": "Abu Bakr and Umar raced each other to do good. What good thing could you race to do?",
-   "n": 29
+   "n": 30
   },
   {
    "from": "abbas",
@@ -3905,7 +3905,7 @@
     "Someone who rides behind another person on the same animal."
    ],
    "think": "How do you think Ibn Abbas learned so much by staying close to the Prophet ﷺ?",
-   "n": 30
+   "n": 31
   },
   {
    "from": "zayd-t",
@@ -3931,7 +3931,7 @@
     "A writer of the revelation: one of the companions who wrote down the Qur'an as it came."
    ],
    "think": "The Prophet ﷺ trusted Zayd with the Qur'an. How can we show we are trustworthy?",
-   "n": 31
+   "n": 32
   },
   {
    "from": "abu-dharr",
@@ -3950,7 +3950,7 @@
     "Being a companion: spending time with someone and learning from them."
    ],
    "think": "The Prophet ﷺ always smiled when he met Abu Dharr. How can a smile make someone feel?",
-   "n": 49
+   "n": 50
   },
   {
    "from": "hudhayfa",
@@ -3993,7 +3993,7 @@
      "from": "hudhayfa",
      "fi": 5,
      "fname": "Hudhayfah ibn al-Yaman",
-     "n": 61
+     "n": 62
     },
     {
      "v": 5,
@@ -4023,7 +4023,7 @@
      "from": "hudhayfa",
      "fi": 6,
      "fname": "Hudhayfah ibn al-Yaman",
-     "n": 62
+     "n": 63
     }
    ],
    "title": "The coldest night · Inside the enemy camp",
@@ -4073,7 +4073,7 @@
     "A blessing from Allah. We will be asked about how we used our blessings."
    ],
    "think": "The Prophet ﷺ taught us to say Bismillah and Alhamdulillah. When will you remember to say them today?",
-   "n": 74
+   "n": 75
   },
   {
    "from": "usama",
@@ -4092,7 +4092,7 @@
     "Courage: being brave, even when you are afraid."
    ],
    "think": "Usamah cried because he was too young to help. What good things can you do now, at your age?",
-   "n": 81
+   "n": 82
   },
   {
    "from": "rabia",
@@ -4148,7 +4148,7 @@
     "A wedding feast."
    ],
    "think": "Many people helped Rabi'ah to get married. How can we help our friends when they need it?",
-   "n": 109
+   "n": 110
   },
   {
    "from": "thabit-q",
@@ -4194,7 +4194,7 @@
     "Fear of Allah, which keeps us careful and good."
    ],
    "think": "Thabit worried that he loved praise too much. Why is it good to check our hearts like this?",
-   "n": 115
+   "n": 116
   },
   {
    "from": "usayd",
@@ -4220,7 +4220,7 @@
     "Angels: beings Allah made from light, who always obey Him."
    ],
    "think": "The angels came down to listen to the Qur'an. How can we make our recitation more beautiful?",
-   "n": 120
+   "n": 121
   },
   {
    "from": "numan",
@@ -4246,7 +4246,7 @@
     "A gift: something you give to show love and respect."
    ],
    "think": "Al-Nu'man brought a gift even in a year of drought, when he had very little. What does that show about him?",
-   "n": 123
+   "n": 124
   },
   {
    "from": "abbad",
@@ -4277,7 +4277,7 @@
     "Standing in prayer at night, when most people are asleep."
    ],
    "think": "The Prophet ﷺ made dua for Abbad when he heard him reciting. What does that show about how Allah loves the Qur'an?",
-   "n": 133
+   "n": 134
   },
   {
    "from": "nuaym",
@@ -4325,7 +4325,7 @@
      "from": "nuaym",
      "fi": 4,
      "fname": "Nu'aym ibn Mas'ud",
-     "n": 141
+     "n": 142
     },
     {
      "v": 5,
@@ -4350,7 +4350,7 @@
      "from": "nuaym",
      "fi": 7,
      "fname": "Nu'aym ibn Mas'ud",
-     "n": 142
+     "n": 143
     }
    ],
    "title": "A secret Muslim · The wind",
@@ -4603,7 +4603,7 @@
     "The gift a husband gives his wife when they marry."
    ],
    "think": "The Najashi, a king, helped arrange this wedding. What does that tell us about him?",
-   "n": 32
+   "n": 33
   },
   {
    "from": "thumama",
@@ -4656,7 +4656,7 @@
      "from": "thumama",
      "fi": 1,
      "fname": "Thumamah ibn Uthal",
-     "n": 68
+     "n": 69
     },
     {
      "v": 6,
@@ -4686,7 +4686,7 @@
      "from": "thumama",
      "fi": 2,
      "fname": "Thumamah ibn Uthal",
-     "n": 69
+     "n": 70
     },
     {
      "v": 6,
@@ -4721,7 +4721,7 @@
      "from": "thumama",
      "fi": 3,
      "fname": "Thumamah ibn Uthal",
-     "n": 70
+     "n": 71
     }
    ],
    "title": "Tied to a pillar · Set him free · No blame on you",
@@ -4751,7 +4751,7 @@
     "The firmest handhold: holding on to Islam and faith in Allah, which never breaks."
    ],
    "think": "The Prophet ﷺ said Abdullah would keep holding on to Islam until he died. How can we hold on tight to our faith?",
-   "n": 88
+   "n": 89
   },
   {
    "from": "ibn-hudhafa",
@@ -4789,7 +4789,7 @@
      "from": "ibn-hudhafa",
      "fi": 0,
      "fname": "Abdullah ibn Hudhafah as-Sahmi",
-     "n": 93
+     "n": 94
     },
     {
      "v": 6,
@@ -4824,7 +4824,7 @@
      "from": "ibn-hudhafa",
      "fi": 1,
      "fname": "Abdullah ibn Hudhafah as-Sahmi",
-     "n": 94
+     "n": 95
     }
    ],
    "title": "Letters to the kings · In the palace of Kisra",
@@ -4859,7 +4859,7 @@
     "Love. The companions loved the Prophet ﷺ more than anything."
    ],
    "think": "The Prophet ﷺ was ready to let Usayd take his turn, to be fair. What does that show about him?",
-   "n": 121
+   "n": 122
   },
   {
    "from": "abu-al-as",
@@ -4895,7 +4895,7 @@
     "Betrayal: breaking someone's trust."
    ],
    "think": "Abu al-As would not become Muslim in a way that cheated people of their money. Why did he care so much about doing it honestly?",
-   "n": 136
+   "n": 137
   },
   {
    "from": "ibn-umar",
@@ -4921,7 +4921,7 @@
     "The way of the Prophet ﷺ: what he said and did, which we try to follow."
    ],
    "think": "Abdullah copied even small things the Prophet ﷺ did. Which sunnah could you start doing today?",
-   "n": 145
+   "n": 146
   },
   {
    "from": "aisha",
@@ -4947,7 +4947,7 @@
     "Loyalty: remembering those who were good to us, even after they are gone."
    ],
    "think": "The Prophet ﷺ kept sending gifts to Khadijah's friends after she died. How can we stay loyal to people who were good to us?",
-   "n": 153
+   "n": 154
   },
   {
    "from": "nuayman",
@@ -4973,7 +4973,7 @@
     "Turning back to Allah and asking His forgiveness after doing wrong."
    ],
    "think": "The Prophet ﷺ stopped people from cursing a Muslim who had done wrong. How should we treat someone who has made a mistake and is sorry?",
-   "n": 158
+   "n": 159
   },
   {
    "from": "suhayl",
@@ -4999,7 +4999,7 @@
      "from": "suhayl",
      "fi": 0,
      "fname": "Suhayl ibn Amr",
-     "n": 184
+     "n": 185
     },
     {
      "v": 6,
@@ -5024,7 +5024,7 @@
      "from": "suhayl",
      "fi": 1,
      "fname": "Suhayl ibn Amr",
-     "n": 185
+     "n": 186
     }
    ],
    "title": "Coming in peace · The Treaty of Hudaybiyyah",
@@ -5054,7 +5054,7 @@
     "Crying. Ubayy cried from joy and awe that Allah had named him."
    ],
    "think": "Ubayy cried because Allah had mentioned him. How do you think it feels to be remembered by Allah?",
-   "n": 188
+   "n": 189
   },
   {
    "from": "zaynab-j",
@@ -5302,7 +5302,7 @@
     "A weight used for gold."
    ],
    "think": "Abraha was a secret Muslim, and Umm Habibah carried her greeting to the Prophet ﷺ. How do you think Abraha felt when she got his reply?",
-   "n": 33
+   "n": 34
   },
   {
    "from": "abbas",
@@ -5338,7 +5338,7 @@
     "Wisdom: knowing what is right and true, and how to act on it."
    ],
    "think": "Abdullah stood behind the Prophet ﷺ out of respect. How do you show respect to people you love?",
-   "n": 34
+   "n": 35
   },
   {
    "from": "jafar",
@@ -5364,7 +5364,7 @@
     "A place with many forts, north of Madinah."
    ],
    "think": "Why do you think the Prophet ﷺ was so happy to see Ja'far?",
-   "n": 35
+   "n": 36
   },
   {
    "from": "tufayl",
@@ -5390,7 +5390,7 @@
     "The right side of an army."
    ],
    "think": "It took years, but eighty families came with al-Tufayl. Why do you think patience and gentleness worked?",
-   "n": 66
+   "n": 67
   },
   {
    "from": "thumama",
@@ -5416,7 +5416,7 @@
     "Keeping good ties with your relatives."
    ],
    "think": "Quraysh had fought the Prophet ﷺ for years, but he still helped them when they were hungry. What does that teach us?",
-   "n": 71
+   "n": 72
   },
   {
    "from": "ibn-hudhafa",
@@ -5457,7 +5457,7 @@
     "The unseen: what people cannot know unless Allah tells them."
    ],
    "think": "The Prophet ﷺ told them news from far away that only Allah could have told him. What did that show Badhan?",
-   "n": 95
+   "n": 96
   },
   {
    "from": "abu-al-as",
@@ -5483,7 +5483,7 @@
     "Truthfulness: saying what is true."
    ],
    "think": "The Prophet ﷺ praised Abu al-As for being truthful and keeping his word. Would people say that about you?",
-   "n": 137
+   "n": 138
   },
   {
    "from": "abu-musa",
@@ -5509,7 +5509,7 @@
     "Putting others first. The Ash'aris shared their food equally."
    ],
    "think": "The Ash'aris shared everything equally when food was short. How could your family or class share like the Ash'aris?",
-   "n": 148
+   "n": 149
   },
   {
    "from": "julaybib",
@@ -5540,7 +5540,7 @@
     "A martyr: someone who gives his life in the way of Allah."
    ],
    "think": "Nobody else noticed Julaybib was missing, but the Prophet ﷺ did. How can we notice people who might be forgotten?",
-   "n": 171
+   "n": 172
   },
   {
    "from": "rumaysa",
@@ -5559,7 +5559,7 @@
     "Courage."
    ],
    "think": "Umm Sulaym helped the wounded and was ready to defend herself. How can girls and boys both be brave in good ways?",
-   "n": 181
+   "n": 182
   },
   {
    "from": "safiyyah-h",
@@ -5684,7 +5684,7 @@
     "The day in 8 AH when the Muslims returned to Makkah and the city opened to Islam."
    ],
    "think": "Staying to teach while friends go home is not easy. What would help you stay patient?",
-   "n": 36
+   "n": 37
   },
   {
    "from": "abu-ubayda",
@@ -5703,7 +5703,7 @@
     "A line of camels carrying goods for trade across the desert. The book's word is 'ir, which it explains as a caravan."
    ],
    "think": "How would you share food fairly if there was very little?",
-   "n": 37
+   "n": 38
   },
   {
    "from": "zayd-h",
@@ -5729,7 +5729,7 @@
     "A place east of the river Jordan, where the battle of Mu'ta was fought."
    ],
    "think": "Why do you think the Prophet ﷺ chose who would lead after Zayd?",
-   "n": 38
+   "n": 39
   },
   {
    "from": "jafar",
@@ -5772,7 +5772,7 @@
      "from": "jafar",
      "fi": 10,
      "fname": "Ja'far ibn Abi Talib",
-     "n": 39
+     "n": 40
     },
     {
      "v": 8,
@@ -5802,7 +5802,7 @@
      "from": "jafar",
      "fi": 11,
      "fname": "Ja'far ibn Abi Talib",
-     "n": 40
+     "n": 41
     }
    ],
    "title": "Ja'far's children · Two wings in Paradise",
@@ -5844,7 +5844,7 @@
      "from": "abu-hurayra",
      "fi": 2,
      "fname": "Abu Hurayrah",
-     "n": 54
+     "n": 55
     },
     {
      "v": 8,
@@ -5869,7 +5869,7 @@
      "from": "abu-hurayra",
      "fi": 3,
      "fname": "Abu Hurayrah",
-     "n": 55
+     "n": 56
     }
    ],
    "title": "A dua for his mother · Like the sun in his face",
@@ -5899,7 +5899,7 @@
     "Worshipping anything other than Allah, or along with Him."
    ],
    "think": "The people thought the idol would hurt al-Tufayl, but nothing happened. What did that show them?",
-   "n": 67
+   "n": 68
   },
   {
    "from": "ikrima",
@@ -5947,7 +5947,7 @@
      "from": "ikrima",
      "fi": 3,
      "fname": "Ikrimah ibn Abi Jahl",
-     "n": 75
+     "n": 76
     },
     {
      "v": 8,
@@ -5982,7 +5982,7 @@
      "from": "ikrima",
      "fi": 5,
      "fname": "Ikrimah ibn Abi Jahl",
-     "n": 76
+     "n": 77
     },
     {
      "v": 8,
@@ -6022,7 +6022,7 @@
      "from": "ikrima",
      "fi": 6,
      "fname": "Ikrimah ibn Abi Jahl",
-     "n": 77
+     "n": 78
     }
    ],
    "title": "He is safe · You are safe · Double for Allah",
@@ -6045,7 +6045,7 @@
     "Standing firm and not running away."
    ],
    "think": "Most people ran, but Usamah stayed. Why is it hard to stand firm when others are running?",
-   "n": 82
+   "n": 83
   },
   {
    "from": "suraqa",
@@ -6081,7 +6081,7 @@
     "Keeping a promise, even many years later."
    ],
    "think": "The Prophet ﷺ kept a promise from ten years before. Why is keeping promises so important?",
-   "n": 92
+   "n": 93
   },
   {
    "from": "hakim",
@@ -6112,7 +6112,7 @@
     "Being content with what you have, and not being greedy."
    ],
    "think": "The Prophet ﷺ said the giving hand is better than the taking hand. How can we be people who give?",
-   "n": 106
+   "n": 107
   },
   {
    "from": "abu-sufyan-h",
@@ -6145,7 +6145,7 @@
      "from": "abu-sufyan-h",
      "fi": 2,
      "fname": "Abu Sufyan ibn al-Harith",
-     "n": 125
+     "n": 126
     },
     {
      "v": 8,
@@ -6170,7 +6170,7 @@
      "from": "abu-sufyan-h",
      "fi": 3,
      "fname": "Abu Sufyan ibn al-Harith",
-     "n": 126
+     "n": 127
     },
     {
      "v": 8,
@@ -6210,7 +6210,7 @@
      "from": "abu-sufyan-h",
      "fi": 4,
      "fname": "Abu Sufyan ibn al-Harith",
-     "n": 127
+     "n": 128
     }
    ],
    "title": "Turned away · Waiting at the door · My brother, by my life",
@@ -6240,7 +6240,7 @@
     "Standing in prayer at night, when most people are asleep."
    ],
    "think": "Abdullah changed his habit as soon as he heard the Prophet's ﷺ words. Is there a good habit you could start after hearing good advice?",
-   "n": 146
+   "n": 147
   },
   {
    "from": "abu-musa",
@@ -6266,7 +6266,7 @@
     "Asking Allah for forgiveness."
    ],
    "think": "Abu Musa asked the Prophet ﷺ to make dua for him too. Who could you ask to make dua for you, and who could you make dua for?",
-   "n": 149
+   "n": 150
   },
   {
    "from": "aisha",
@@ -6297,7 +6297,7 @@
     "Love. The Prophet ﷺ showed his love for his family openly."
    ],
    "think": "The Prophet ﷺ was not shy to say whom he loved. Why is it good to tell our family we love them?",
-   "n": 154
+   "n": 155
   },
   {
    "from": "salim",
@@ -6323,7 +6323,7 @@
     "Sincere advice: telling someone the truth because you want good for them."
    ],
    "think": "Salim told a great leader when he was wrong. How can we give advice kindly and honestly?",
-   "n": 183
+   "n": 184
   },
   {
    "from": "suhayl",
@@ -6349,7 +6349,7 @@
     "Forgiveness, even when you could punish."
    ],
    "think": "The Prophet ﷺ forgave the people who had hurt him for years. How can forgiving someone change their heart?",
-   "n": 186
+   "n": 187
   },
   {
    "from": "sawdah",
@@ -6680,7 +6680,7 @@
     "Trustworthy: someone you can trust with anything, who keeps promises and never cheats."
    ],
    "think": "Umar hoped so much to be chosen, and someone else was picked. How do you feel when that happens to you?",
-   "n": 41
+   "n": 42
   },
   {
    "from": "abdurrahman",
@@ -6707,7 +6707,7 @@
      "from": "abdurrahman",
      "fi": 6,
      "fname": "Abd al-Rahman ibn Awf",
-     "n": 42
+     "n": 43
     },
     {
      "v": 9,
@@ -6725,7 +6725,7 @@
      "from": "abdurrahman",
      "fi": 7,
      "fname": "Abd al-Rahman ibn Awf",
-     "n": 43
+     "n": 44
     }
    ],
    "title": "The army of hardship · Leading the prayer at Tabuk",
@@ -6780,7 +6780,7 @@
     "The people of the Suffa: poor Muslims who lived in a shaded part of the Prophet's ﷺ mosque."
    ],
    "think": "Abu Hurayrah was hungry, but he still did as he was asked and served the others first. What happened in the end?",
-   "n": 56
+   "n": 57
   },
   {
    "from": "adi",
@@ -6833,7 +6833,7 @@
      "from": "adi",
      "fi": 2,
      "fname": "Adi ibn Hatim at-Ta'i",
-     "n": 101
+     "n": 102
     },
     {
      "v": 9,
@@ -6883,7 +6883,7 @@
      "from": "adi",
      "fi": 4,
      "fname": "Adi ibn Hatim at-Ta'i",
-     "n": 102
+     "n": 103
     },
     {
      "v": 9,
@@ -6928,7 +6928,7 @@
      "from": "adi",
      "fi": 5,
      "fname": "Adi ibn Hatim at-Ta'i",
-     "n": 103
+     "n": 104
     }
    ],
    "title": "Hatim's daughter · This is not how a king behaves · Three promises",
@@ -6968,7 +6968,7 @@
     "Forgiving: letting go of anger when someone has wronged you."
    ],
    "think": "The Prophet ﷺ taught Rabi'ah to answer a harsh word with a dua. Why is that better than getting even?",
-   "n": 110
+   "n": 111
   },
   {
    "from": "thabit-q",
@@ -7009,7 +7009,7 @@
     "Good manners and respect, especially with the Prophet ﷺ."
    ],
    "think": "Thabit was so worried about upsetting Allah that he stayed home. How did the Prophet ﷺ make him feel better?",
-   "n": 116
+   "n": 117
   },
   {
    "from": "zayd-khayr",
@@ -7047,7 +7047,7 @@
      "from": "zayd-khayr",
      "fi": 2,
      "fname": "Zayd al-Khayr",
-     "n": 117
+     "n": 118
     },
     {
      "v": 9,
@@ -7092,7 +7092,7 @@
      "from": "zayd-khayr",
      "fi": 3,
      "fname": "Zayd al-Khayr",
-     "n": 118
+     "n": 119
     },
     {
      "v": 9,
@@ -7122,7 +7122,7 @@
      "from": "zayd-khayr",
      "fi": 4,
      "fname": "Zayd al-Khayr",
-     "n": 119
+     "n": 120
     }
    ],
    "title": "Better for you than al-Uzza · Zayd of the good · I will not fight a Muslim",
@@ -7152,7 +7152,7 @@
     "The Pool of the Prophet ﷺ in the Hereafter, where he will meet his Ummah and give them a drink."
    ],
    "think": "The Prophet ﷺ told the Ansar to be patient until they met him at the Pool. What helps us to be patient when things seem unfair?",
-   "n": 122
+   "n": 123
   },
   {
    "from": "umayr-s",
@@ -7188,7 +7188,7 @@
     "Turning back to Allah, sorry for a wrong, and leaving it."
    ],
    "think": "Because Umayr told the truth, al-Julas repented and was saved. How can telling the truth sometimes be the kindest thing?",
-   "n": 124
+   "n": 125
   },
   {
    "from": "wahshi",
@@ -7224,7 +7224,7 @@
     "Sadness. The Prophet ﷺ still felt the pain of losing his uncle."
    ],
    "think": "The Prophet ﷺ accepted Wahshi's Islam, even though he could not bear to see his face. What does that teach us about forgiveness?",
-   "n": 132
+   "n": 133
   },
   {
    "from": "ibn-umar",
@@ -7255,7 +7255,7 @@
     "This world, which is like a short stop on a long journey."
    ],
    "think": "A traveller does not carry more than he needs. What does it mean to live in this world like a traveller?",
-   "n": 147
+   "n": 148
   },
   {
    "from": "abu-musa",
@@ -7286,7 +7286,7 @@
     "Reciting the Qur'an beautifully and carefully."
    ],
    "think": "Abu Musa's recitation made people long for Allah. How can you make your Qur'an reading more beautiful?",
-   "n": 150
+   "n": 151
   },
   {
    "from": "aisha",
@@ -7312,7 +7312,7 @@
     "The everlasting life after this one."
    ],
    "think": "Aishah chose Allah and the Hereafter over riches. What would you choose, and why?",
-   "n": 155
+   "n": 156
   },
   {
    "from": "rumaysa",
@@ -7331,7 +7331,7 @@
     "Patience when something very sad happens."
    ],
    "think": "Umm Sulaym was patient when her son died, and Allah gave her a blessed family. How does patience bring good things?",
-   "n": 182
+   "n": 183
   },
   {
    "from": "maymunah",
@@ -7560,7 +7560,7 @@
      "from": "habib",
      "fi": 1,
      "fname": "Habib ibn Zayd al-Ansari",
-     "n": 130
+     "n": 131
     },
     {
      "v": 10,
@@ -7578,7 +7578,7 @@
      "from": "habib",
      "fi": 2,
      "fname": "Habib ibn Zayd al-Ansari",
-     "n": 131
+     "n": 132
     }
    ],
    "title": "A letter from a liar · The messenger in chains",
@@ -7608,7 +7608,7 @@
     "A liar. Musaylimah and al-Aswad were called liars because they lied about being prophets."
    ],
    "think": "Al-Aswad fooled people with tricks and clever words. How can we tell truth from lies?",
-   "n": 143
+   "n": 144
   },
   {
    "from": "sawdah",
@@ -7776,7 +7776,7 @@
     "A commander or leader."
    ],
    "think": "Even when he was very ill and could not speak, the Prophet ﷺ made dua for Usamah. What does that show about his love?",
-   "n": 83
+   "n": 84
   },
   {
    "from": "fayruz",
@@ -7802,7 +7802,7 @@
     "A letter. The Prophet ﷺ sent letters to call people and guide them."
    ],
    "think": "Fayruz answered the Prophet's ﷺ letter straight away. How quickly do we answer when we hear what Allah and His Messenger ﷺ ask of us?",
-   "n": 144
+   "n": 145
   },
   {
    "from": "aisha",
@@ -7828,7 +7828,7 @@
     "A tooth-stick from the arak tree. The Prophet ﷺ loved to use it."
    ],
    "think": "Even in his illness, the Prophet ﷺ used the siwak. What does that teach us about cleanliness?",
-   "n": 156
+   "n": 157
   },
   {
    "from": "fatimah",
@@ -7854,7 +7854,7 @@
     "Paradise."
    ],
    "think": "Fatimah was sad, then happy, because she would soon be with her father again. How does believing in Paradise help us when we lose someone we love?",
-   "n": 169
+   "n": 170
   },
   {
    "from": "maymunah",
@@ -8033,7 +8033,7 @@
     "This world and its life, which will come to an end."
    ],
    "think": "Utbah reminded the people that they once ate tree leaves, and now they were rich. Why is it important to remember where we started?",
-   "n": 140
+   "n": 141
   }
  ]
 }

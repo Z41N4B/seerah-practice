@@ -20,8 +20,8 @@
  },
  "scenes": [
   {
-   "v": -12,
-   "when": "About 12 BH",
+   "v": -13,
+   "when": "About 13 BH",
    "pg": "254",
    "title": "Two days after Abu Bakr",
    "art": "ub_house",
@@ -35,7 +35,7 @@
   },
   {
    "v": -8,
-   "when": "About 12 BH to 8 BH (worked out: the early years in Makkah)",
+   "when": "About 13 BH to 8 BH (worked out: the early years in Makkah)",
    "pg": "254",
    "title": "Steady, then to Abyssinia",
    "art": "ar_sea",
@@ -398,7 +398,7 @@
  "order": [
   {
    "t": "Two days after Abu Bakr",
-   "y": "About 12 BH"
+   "y": "About 13 BH"
   },
   {
    "t": "Show me the market",

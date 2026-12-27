@@ -2,7 +2,7 @@
  "short": "Adi",
  "name": "Adi ibn Hatim at-Ta'i",
  "ar": "عدي بن حاتم الطائي",
- "born": -40,
+ "born": -52,
  "died": 68,
  "noAge": true,
  "rad": "رضي الله عنه",
@@ -28,7 +28,7 @@
  "scenes": [
   {
    "v": -5,
-   "when": "About 12 BH to 9 AH (the book says: nearly twenty years)",
+   "when": "About 13 BH to 9 AH (the book says: nearly twenty years)",
    "pg": "132–133",
    "title": "The son of Hatim",
    "art": "ai_cover",

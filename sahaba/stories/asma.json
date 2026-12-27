@@ -26,8 +26,8 @@
  },
  "scenes": [
   {
-   "v": -12,
-   "when": "About 12 BH",
+   "v": -13,
+   "when": "About 13 BH",
    "pg": "463–464",
    "title": "Number eighteen",
    "art": "ub_house",
@@ -41,7 +41,7 @@
   },
   {
    "v": -5,
-   "when": "About 12 BH to 1 BH (the book gives no date)",
+   "when": "About 13 BH to 1 BH (the book gives no date)",
    "pg": "464",
    "title": "Married to al-Zubayr",
    "art": "as_horse",
@@ -262,7 +262,7 @@
  "order": [
   {
    "t": "Number eighteen",
-   "y": "About 12 BH"
+   "y": "About 13 BH"
   },
   {
    "t": "The one with two belts",

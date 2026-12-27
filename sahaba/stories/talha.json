@@ -26,8 +26,8 @@
  },
  "scenes": [
   {
-   "v": -12,
-   "when": "About 12 BH (worked out: just as the Prophet ﷺ began calling to Islam)",
+   "v": -13,
+   "when": "About 13 BH (worked out: just as the Prophet ﷺ began calling to Islam)",
    "pg": "471–472",
    "title": "The monk of Busra",
    "art": "tl_busra",
@@ -47,8 +47,8 @@
    "think": "Talhah left his trading to follow the truth. What does that tell you about him?"
   },
   {
-   "v": -12,
-   "when": "About 12 BH",
+   "v": -13,
+   "when": "About 13 BH",
    "pg": "472–473",
    "title": "Through Abu Bakr",
    "art": "ub_house",
@@ -69,7 +69,7 @@
   },
   {
    "v": -11,
-   "when": "About 12 BH to 11 BH (worked out: soon after he became Muslim)",
+   "when": "About 13 BH to 11 BH (worked out: soon after he became Muslim)",
    "pg": "473–474",
    "title": "Tied with Abu Bakr",
    "art": "tl_rope",
@@ -270,11 +270,11 @@
  "order": [
   {
    "t": "The monk of Busra",
-   "y": "About 12 BH"
+   "y": "About 13 BH"
   },
   {
    "t": "Tied with Abu Bakr",
-   "y": "About 12 BH to 11 BH"
+   "y": "About 13 BH to 11 BH"
   },
   {
    "t": "Who will hold them back?",

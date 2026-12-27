@@ -27,8 +27,8 @@
  },
  "scenes": [
   {
-   "v": -12,
-   "when": "About 12 BH (worked out: among the first Muslims)",
+   "v": -13,
+   "when": "About 13 BH (worked out: among the first Muslims)",
    "pg": "148–149",
    "title": "Born blind, but seeing the light",
    "art": "um_dawn",
@@ -42,7 +42,7 @@
   },
   {
    "v": -8,
-   "when": "About 12 BH to 1 BH (the book gives no date; it was in Makkah)",
+   "when": "About 13 BH to 1 BH (the book gives no date; it was in Makkah)",
    "pg": "149–150",
    "title": "Teach me",
    "art": "um_kaaba",
@@ -68,7 +68,7 @@
   },
   {
    "v": -7,
-   "when": "About 12 BH to 1 BH (worked out: after the verses came down)",
+   "when": "About 13 BH to 1 BH (worked out: after the verses came down)",
    "pg": "150",
    "title": "Honoured by the Prophet ﷺ",
    "art": "ub_house",
@@ -248,7 +248,7 @@
  "order": [
   {
    "t": "Born blind, but seeing the light",
-   "y": "About 12 BH"
+   "y": "About 13 BH"
   },
   {
    "t": "Teach me",

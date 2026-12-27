@@ -2,7 +2,7 @@
  "short": "Khabbab",
  "name": "Khabbab ibn al-Aratt",
  "ar": "خباب بن الأرت",
- "born": -30,
+ "born": -36,
  "died": 37,
  "noAge": true,
  "rad": "رضي الله عنه",
@@ -48,7 +48,7 @@
    "think": "Khabbab was honest in his work even though he was a slave. Why is honesty so important?"
   },
   {
-   "v": -12,
+   "v": -13,
    "when": "About 13 BH to 12 BH (worked out: among the very first Muslims)",
    "pg": "412–413",
    "title": "This night must end",
@@ -69,7 +69,7 @@
    "think": "Khabbab hoped the darkness would end, and then he found the light. What did he mean by darkness and light?"
   },
   {
-   "v": -12,
+   "v": -13,
    "when": "About 13 BH to 12 BH",
    "pg": "413–414",
    "title": "Saying it out loud",
@@ -91,7 +91,7 @@
   },
   {
    "v": -11,
-   "when": "About 12 BH to 8 BH (the book gives no year)",
+   "when": "About 13 BH to 8 BH (the book gives no year)",
    "pg": "414–415",
    "title": "What do you say about Muhammad?",
    "art": "kh_sun",
@@ -112,7 +112,7 @@
   },
   {
    "v": -10,
-   "when": "About 12 BH to 1 BH (the book gives no year)",
+   "when": "About 13 BH to 1 BH (the book gives no year)",
    "pg": "415–416",
    "title": "The hot iron",
    "art": "kh_forge",

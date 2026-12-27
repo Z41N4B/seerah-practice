@@ -2,7 +2,7 @@
  "short": "Sa'd",
  "name": "Sa'd ibn Abi Waqqas",
  "ar": "سعد بن أبي وقاص",
- "born": -29,
+ "born": -30,
  "died": 55,
  "rad": "رضي الله عنه",
  "pages": "285–292",
@@ -40,8 +40,8 @@
    "think": "Sa'd practised his skill for a long time. What skill would you like to practise?"
   },
   {
-   "v": -12,
-   "when": "About 12 BH",
+   "v": -13,
+   "when": "About 13 BH",
    "pg": "287–288",
    "title": "The moon in the dark",
    "art": "sd_moon",
@@ -54,8 +54,8 @@
    "think": "In the dream, Islam was like a moon in the dark. Why is that a good picture?"
   },
   {
-   "v": -12,
-   "when": "About 12 BH",
+   "v": -13,
+   "when": "About 13 BH",
    "pg": "286–287",
    "title": "A third of Islam",
    "art": "zh_kaaba",
@@ -80,8 +80,8 @@
    "think": "Why do you think the Prophet ﷺ was so happy when Sa'd became Muslim?"
   },
   {
-   "v": -12,
-   "when": "About 12 BH (worked out: as soon as his mother heard)",
+   "v": -13,
+   "when": "About 13 BH (worked out: as soon as his mother heard)",
    "pg": "288–289",
    "title": "His mother's promise",
    "art": "sd_bowl",
@@ -305,7 +305,7 @@
  "order": [
   {
    "t": "The moon in the dark",
-   "y": "About 12 BH"
+   "y": "About 13 BH"
   },
   {
    "t": "Umayr at Badr",

@@ -2,8 +2,9 @@
  "short": "Zayd",
  "name": "Zayd ibn Harithah",
  "ar": "زيد بن حارثة",
- "born": -37,
+ "born": -47,
  "died": 8,
+ "noAge": true,
  "rad": "رضي الله عنه",
  "pages": "214–221",
  "cover": {
@@ -13,7 +14,7 @@
   "facts": [
    "Son of Harithah",
    "Of the Arabs of Kalb (al-Ka'bi)",
-   "Lived about 45 years",
+   "Lived about 55 years",
    "Book pages 214–221"
   ],
   "quotes": [
@@ -27,7 +28,7 @@
  "scenes": [
   {
    "v": -29,
-   "when": "About 29 BH (worked out: he was about 8, just before Khadijah married)",
+   "when": "Before 28 BH (the book says he was about 8; the reports about his age do not all fit together)",
    "pg": "214",
    "title": "Taken and sold",
    "art": "zh_market",
@@ -179,8 +180,8 @@
    "think": "Why do you think Islam teaches that everyone should keep their own father's name?"
   },
   {
-   "v": -12,
-   "when": "About 12 BH",
+   "v": -13,
+   "when": "About 13 BH",
    "pg": "217–218",
    "title": "The first man to believe",
    "art": "zh_dawn",
@@ -360,7 +361,7 @@
   },
   {
    "t": "The first man to believe",
-   "y": "About 12 BH"
+   "y": "About 13 BH"
   },
   {
    "t": "The beloved",

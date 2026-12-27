@@ -6,7 +6,7 @@ A free app for learning the life of the Prophet, peace be upon him, at https://s
 
 - **The Seerah Song** by Zain Bikha: hear each line, repeat it, change the speed, star the lines you know, and test yourself with the words hidden.
 - **Today's practice**: a few new lines each day, with recent and older lines to revise, and a streak.
-- **Sahaba Timeline**: 179 lives on one timeline, and in a list you can search. Each has a story for little ones and one for grown-ups, with a quiz.
+- **Sahaba Timeline**: 179 lives on one timeline, each drawn beside the person's name. Search, sort, zoom in on the years, see who was alive in any year, or see someone with their teachers and students. The Companions go in the order they became Muslim (the year in `ISLAM`, then `ORDER`, both in `sahaba/people.js`). Tap a person to see their story's scenes along their line. Each has a story for little ones and one for grown-ups, with a quiz.
 - Works offline, can be installed like an app, and has light and dark looks.
 
 ## Run it on your computer
@@ -20,7 +20,7 @@ A free app for learning the life of the Prophet, peace be upon him, at https://s
 | `index.html`, `app.css`, `app.js` | Home, the song, daily practice and the player |
 | `lyrics.js`, `clips/` | The words and the recordings. They must match |
 | `shell.css`, `shell.js`, `theme.js`, `icons.svg` | Shared by every page: colours, menu, settings, backup, icons |
-| `sahaba/index.html`, `timeline.css`, `timeline.js` | The timeline, the list of people and the story reader |
+| `sahaba/index.html`, `timeline.css`, `timeline.js` | The timeline and the story reader |
 | `sahaba/people.js` | Who each person is, their dates, fathers, teachers and students |
 | `sahaba/art.js` | The pictures. They show places and things, never people |
 | `sahaba/stories/<id>.json` | One story each, loaded when it is opened |
@@ -44,6 +44,6 @@ Changing a person's `en` name changes the address of their page.
 | `seerahLast`, `sahabaLast` | Where to carry on |
 | `seerahPlayer`, `seerahTheme` | Player choices, and light or dark |
 | `sahabaRead`, `sahabaLevel` | Stories read, and reading level |
-| `sahabaView`, `sahabaPane`, `sahabaProphetBlue` | How the timeline is shown |
+| `sahabaView`, `sahabaPane`, `sahabaProphetBlue` | How the timeline is shown (`sahabaPane` is from the older two-part page and is no longer read) |
 
 Never rename or remove one without code that moves the old data across.

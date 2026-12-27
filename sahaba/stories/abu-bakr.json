@@ -21,8 +21,8 @@
  },
  "scenes": [
   {
-   "v": -12,
-   "when": "About 12 BH (Makkah)",
+   "v": -13,
+   "when": "About 13 BH (Makkah)",
    "title": "\"He is telling the truth\"",
    "art": "ab_cover",
    "pg": "",
@@ -42,7 +42,7 @@
   },
   {
    "v": -10,
-   "when": "About 12 BH to 1 BH (Makkah)",
+   "when": "About 13 BH to 1 BH (Makkah)",
    "title": "Standing up for the Prophet ﷺ",
    "art": "zh_kaaba",
    "pg": "",

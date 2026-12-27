@@ -15,7 +15,7 @@
    "Son of a Companion",
    "Kept away from the fighting between Muslims",
    "Kind about other people's feelings",
-   "Died about 86 AH"
+   "Died about 95 AH"
   ]
  },
  "scenes": [
@@ -34,7 +34,7 @@
   },
   {
    "v": 70,
-   "when": "About 60 AH to 86 AH (the book gives no single date)",
+   "when": "About 60 AH to 95 AH (the book gives no single date)",
    "title": "Only one soul",
    "art": "ib_tents",
    "quotes": [
@@ -54,7 +54,7 @@
   },
   {
    "v": 80,
-   "when": "About 60 AH to 86 AH (the book gives no single date)",
+   "when": "About 60 AH to 95 AH (the book gives no single date)",
    "title": "Write it on a paper",
    "art": "zt_pen",
    "quotes": [
@@ -73,12 +73,12 @@
    "pg": ""
   },
   {
-   "v": 86,
-   "when": "About 86 AH",
+   "v": 95,
+   "when": "About 95 AH",
    "title": "Be careful, and trust Allah",
    "art": "ad_dusk",
-   "kid": "Mutarrif said: No one should jump off a mountain and say: Allah decided it for me! Instead you should be careful and do your best, and then if something happens, know that it was what Allah wrote for you. He passed away in Basra in about 86 AH.",
-   "adult": "He said: no one should climb up and throw himself from a peak and say: my Lord decreed it for me; rather he should be careful, strive and take precautions, and if something befalls him, know that nothing would befall him except what Allah had written for him. He died in about 86 AH.",
+   "kid": "Mutarrif said: No one should jump off a mountain and say: Allah decided it for me! Instead you should be careful and do your best, and then if something happens, know that it was what Allah wrote for you. He passed away in Basra in about 95 AH.",
+   "adult": "He said: no one should climb up and throw himself from a peak and say: my Lord decreed it for me; rather he should be careful, strive and take precautions, and if something befalls him, know that nothing would befall him except what Allah had written for him. He died in about 95 AH.",
    "word": [
     "Tawakkul",
     "Doing your best and trusting Allah."
@@ -150,7 +150,7 @@
   },
   {
    "t": "Be careful, and trust Allah",
-   "y": "About 86 AH"
+   "y": "About 95 AH"
   }
  ],
  "orderShow": [
@@ -161,7 +161,7 @@
  "src": "Hayat al-Tabi'in",
  "tnote": "Retold in simple words from the book حياة التابعين (Hayat al-Tabi'in), Yasir al-Hamadani's selection from Imam al-Dhahabi's سير أعلام النبلاء (Siyar A'lam al-Nubala). These are reports in the books of history, and the Arabic is as the book gives it. All dates are approximate.",
  "born": 2,
- "died": 86,
+ "died": 95,
  "noAge": true,
  "rad": "رحمه الله",
  "name": "Mutarrif ibn Abdullah",

@@ -2,7 +2,7 @@
  "short": "Umm Ruman",
  "name": "Umm Ruman",
  "ar": "أم رومان",
- "born": -40,
+ "born": -47,
  "died": 6,
  "noAge": true,
  "rad": "رضي الله عنها",
@@ -27,7 +27,7 @@
  "scenes": [
   {
    "v": -20,
-   "when": "About 30 BH to 12 BH (worked out: before Islam; the book gives no year)",
+   "when": "About 30 BH to 13 BH (worked out: before Islam; the book gives no year)",
    "title": "A new family in Makkah",
    "art": "ah_door",
    "kid": "Umm Ruman grew up far from Makkah, in the mountains of as-Sarat. She married a man from her tribe, and they had a son called at-Tufayl. They moved to Makkah, where her husband became friends and partners with Abu Bakr. But her husband passed away, and Umm Ruman and her son were left with no one to look after them. Abu Bakr, kind as always, married her. Allah gave them two children: Abd al-Rahman and Aishah.",
@@ -40,8 +40,8 @@
    "pg": ""
   },
   {
-   "v": -12,
-   "when": "About 12 BH to 1 BH (worked out: in Makkah; the book gives no year)",
+   "v": -13,
+   "when": "About 13 BH to 1 BH (worked out: in Makkah; the book gives no year)",
    "title": "An early believer",
    "art": "as_kaaba",
    "kid": "When Abu Bakr became Muslim and told his wife about Islam, Umm Ruman did not need long to think: she saw how true and good it was, and she became Muslim too, in the very early days. When she saw the Muslims being hurt in Makkah, it made her cry, but she took courage from her husband's strong faith. Later she made the hijrah to Madinah.",

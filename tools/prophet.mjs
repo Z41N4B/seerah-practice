@@ -2,7 +2,8 @@
      Each scene is the same one told in that Companion's story, and links back to it. */
 export default function prophetStory(STORY){
     var picks=[
-    ['zayd-h',1],['zayd-h',4],['zayd-h',5],['zayd-h',6],
+    /* The first revelation comes before the first Muslims of the same year. */
+    ['khadijah',2],['zayd-h',1],['zayd-h',4],['zayd-h',5],['zayd-h',6],
     ['zayd-h',7],['saad',1],['saad',2],['masud',2],['talha',1],
     ['asma',2],['muadh',2],['abdurrahman',2],['abdurrahman',3],['jahsh',3],['asma',4],
     ['saad',4],['jahsh',4],['jahsh',5],['jahsh',7],['jahsh',8],
@@ -60,7 +61,7 @@ export default function prophetStory(STORY){
     ['salim',2],
     ['suhayl',0],['suhayl',1],['suhayl',2],
     ['ubayy',1],['ubayy',2],
-    ['khadijah',1],['khadijah',2],['khadijah',3],['khadijah',5],
+    ['khadijah',1],['khadijah',3],['khadijah',5],
     ['sawdah',1],['sawdah',2],['sawdah',3],['sawdah',4],
     ['hafsah',2],
     ['zaynab-k',2],

@@ -20,8 +20,8 @@
  },
  "scenes": [
   {
-   "v": -12,
-   "when": "About 12 BH (worked out: before the house of al-Arqam)",
+   "v": -13,
+   "when": "About 13 BH (worked out: before the house of al-Arqam)",
    "pg": "80",
    "title": "One of the first",
    "art": "ub_house",
@@ -308,7 +308,7 @@
  "order": [
   {
    "t": "One of the first",
-   "y": "About 12 BH"
+   "y": "About 13 BH"
   },
   {
    "t": "To Abyssinia",

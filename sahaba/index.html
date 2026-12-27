@@ -20,7 +20,7 @@
 <link rel="stylesheet" href="/shell.css">
 <link rel="stylesheet" href="/sahaba/timeline.css">
 </head>
-<body data-pane="people">
+<body>
 <a class="skip" href="#list" onclick="document.getElementById('find').focus();return false">Skip to the search</a>
 <header class="top">
   <a class="brand" href="/#"><img src="/favicon.svg" alt="" width="36" height="36">Learn the Seerah</a>
@@ -34,50 +34,46 @@
 </header>
 <main>
 <div class="wrap">
-  <div class="headrow"><h1>Sahaba Timeline</h1></div>
+  <div class="headrow"><h1>Sahaba Timeline</h1><div class="headbtns"><button class="vbtn srcbtn" id="ayahBtn" type="button" aria-haspopup="dialog"><svg class="i" aria-hidden="true"><use href="/icons.svg#book"/></svg>Qur’an verse</button><button class="vbtn srcbtn" id="keyBtn" type="button" aria-haspopup="dialog"><i class="keyicon" aria-hidden="true"></i>Timeline key</button><button class="vbtn srcbtn" id="srcBtn" type="button" aria-haspopup="dialog"><svg class="i" aria-hidden="true"><use href="/icons.svg#list"/></svg>Sources</button></div></div>
+  <div class="tools">
+    <div class="find" role="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 L21 21"/></svg><input id="find" type="search" placeholder="Find a person" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Find a person by name" aria-controls="rows"></div>
+  </div>
+  <div class="picks">
+    <label class="pick"><span>List by</span><select id="sortSel"><option value="order">When they became Muslim</option><option value="lived">When they were born</option><option value="az">Name, A to Z</option></select></label>
+    <label class="pick"><span>Years</span><select id="zoomSel"><option value="prophet">The Prophet’s ﷺ lifetime</option><option value="sahaba">Up to 100 AH</option><option value="all" selected>All years</option></select></label>
+    <label class="pick"><span>Show</span><i class="pdot" id="groupDot" aria-hidden="true" hidden></i><select id="groupSel"></select></label>
+  </div>
+  <div class="viewline" hidden><p class="viewnote" id="viewnote" role="status"></p><button type="button" class="vbtn" id="showall" hidden>Back to the full timeline</button></div>
+  <section class="chartbox" id="chartbox" aria-label="Timeline of the Companions">
+    <div class="bar" id="bar">
+      <div class="readout"><strong id="yr">Hijra</strong><span class="evt" id="evt"></span><span class="count" id="count"></span><button type="button" class="alivebtn" id="alivebtn">Show only them</button></div>
+      <div class="axis"><span class="axisname">Slide to pick a year</span><div class="axislane"><input id="slider" type="range" min="-75" max="310" step="1" value="0" aria-label="Year, counted from the Hijra"><output class="knob" id="knob" for="slider" aria-hidden="true">Hijra</output></div></div>
+      <div class="chiprow"><button type="button" class="chipgo" id="chipPrev" aria-label="Earlier events"><svg class="i" aria-hidden="true"><use href="/icons.svg#left"/></svg></button><div class="chips" id="chips"></div><button type="button" class="chipgo" id="chipNext" aria-label="Later events"><svg class="i" aria-hidden="true"><use href="/icons.svg#right"/></svg></button></div>
+      <div class="axis years" aria-hidden="true"><span></span><div class="axislane"><div class="ruler" id="ruler"></div></div></div>
+      <div class="rowsbox"><div class="grid" aria-hidden="true"><i class="veil"></i><i class="mline"></i></div><ul class="rows" id="prow"></ul><button class="heartbtn" type="button" id="heartbtn" aria-pressed="false" aria-label="Make the Prophet's line dark blue" title="Make the Prophet's line dark blue"><svg viewBox="0 0 24 22" aria-hidden="true"><path d="M12 20.5 C5 15 1.5 11.5 1.5 7 A5 5 0 0 1 12 4.5 A5 5 0 0 1 22.5 7 C22.5 11.5 19 15 12 20.5Z"/></svg></button></div>
+    </div>
+    <div class="rowsbox"><div class="grid" aria-hidden="true"><div id="gridlines"></div><i class="veil"></i><i class="mline"></i></div><ul class="rows" id="rows"></ul></div>
+  </section>
+</div>
+</main>
+<noscript><p class="wrap">The timeline needs JavaScript. You can still read every story from the <a href="/sahaba/stories/">list of stories</a>.</p></noscript>
+
+<dialog class="panel srcs" id="ayahPanel" aria-labelledby="ayahTitle" closedby="any">
+  <div class="panelhead"><h1 id="ayahTitle">Qur’an verse</h1><form method="dialog"><button class="iconbtn" aria-label="Close" autofocus><svg class="i" aria-hidden="true"><use href="/icons.svg#close"/></svg></button></form></div>
     <figure class="ayah">
     <p class="ar" lang="ar" dir="rtl">وَٱلسَّٰبِقُونَ ٱلۡأَوَّلُونَ مِنَ ٱلۡمُهَٰجِرِينَ وَٱلۡأَنصَارِ وَٱلَّذِينَ ٱتَّبَعُوهُم بِإِحۡسَٰنࣲ رَّضِيَ ٱللَّهُ عَنۡهُمۡ وَرَضُواْ عَنۡهُ وَأَعَدَّ لَهُمۡ جَنَّٰتࣲ تَجۡرِي تَحۡتَهَا ٱلۡأَنۡهَٰرُ خَٰلِدِينَ فِيهَآ أَبَدࣰاۚ ذَٰلِكَ ٱلۡفَوۡزُ ٱلۡعَظِيمُ</p>
     <p class="en">And the first forerunners among the Muhājireen and the Anṣār and those who followed them with good conduct - Allāh is pleased with them and they are pleased with Him, and He has prepared for them gardens beneath which rivers flow, wherein they will abide forever. That is the great attainment.</p>
     <figcaption>Surat at-Tawbah 9:100 (English: Sahih International)</figcaption>
   </figure>
-  <div class="tools">
-    <div class="find" role="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 L21 21"/></svg><input id="find" type="search" role="combobox" aria-autocomplete="list" placeholder="Find or choose a person" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Find a person by name" aria-controls="findList" aria-expanded="false"><button type="button" class="findall" id="findAll" aria-label="Show everyone's names" aria-controls="findList" aria-expanded="false" title="Show everyone's names"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9 L12 15 L18 9"/></svg></button><ul class="findlist" id="findList" hidden></ul></div>
-    <button type="button" class="vbtn" id="hideread" aria-pressed="false">Hide read stories</button>
-    <button class="vbtn" id="srcBtn" type="button" aria-haspopup="dialog">Sources &amp; dua</button>
-  </div>
-  <div class="showrow"><span class="showlab">Show only:</span><ul class="legend" id="legend"></ul><button type="button" class="vbtn" id="showall" hidden>Show everyone</button></div>
-  <p class="viewnote" id="viewnote" hidden></p>
-  <div class="seg panes" id="panes" role="group" aria-label="What to show"><button type="button" data-pane-pick="people" aria-pressed="true">Names</button><button type="button" data-pane-pick="time" aria-pressed="false">Timeline</button></div>
-  <div class="split">
-    <section class="peoplepane" id="list" aria-label="People">
-      <div class="listhead"><span id="pcount" role="status"></span><div class="seg" id="sorts" role="group" aria-label="Order"><button type="button" data-sort="order" aria-pressed="true">First Muslims</button><button type="button" data-sort="az" aria-pressed="false">A to Z</button></div></div>
-      <ul class="plist" id="plist"></ul>
-    </section>
-    <section class="timepane" aria-label="Timeline">
-      <p class="lede">Each line is one Companion's life, in the order they became Muslim. Slide through the years to see who was alive, and roughly how old they were. <strong>All dates are approximate.</strong></p>
-      <div class="bar" id="bar">
-        <div class="readout"><strong id="yr">Hijra</strong><span class="evt" id="evt"></span><span class="count" id="count"></span></div>
-    <input id="slider" type="range" min="-75" max="310" step="1" value="0" aria-label="Year, counted from the Hijra">
-    <div class="chips" id="chips"></div>
-      </div>
-      <details class="keymore"><summary>What the lines and dots mean</summary>
-    <ul class="legend keylist" id="keylist"></ul>
-    <p class="hint">Swipe sideways to see everyone. The Prophet ﷺ stays in view. Tap a line to open their story.</p>
-  </details>
-      <div class="chart">
-    <svg id="rsvg" aria-hidden="true"></svg>
-    <svg id="psvg" role="group" aria-label="The Prophet's life, always in view."></svg>
-    <div class="scroller" id="scroller"><svg id="svg" role="group" aria-label="Timeline of the Companions. Time runs from top to bottom. Swipe sideways to see more."></svg></div>
-  </div>
-      <button class="heartbtn" type="button" id="heartbtn" aria-pressed="false" aria-label="Make the Prophet's line dark blue" title="Make the Prophet's line dark blue"><svg viewBox="0 0 24 22" aria-hidden="true"><path d="M12 20.5 C5 15 1.5 11.5 1.5 7 A5 5 0 0 1 12 4.5 A5 5 0 0 1 22.5 7 C22.5 11.5 19 15 12 20.5Z"/></svg></button>
-    </section>
-  </div>
-</div>
-</main>
-<noscript><p class="wrap">The timeline needs JavaScript. You can still read every story from the <a href="/sahaba/stories/">list of stories</a>.</p></noscript>
-
+</dialog>
+<dialog class="panel" id="keyPanel" aria-labelledby="keyTitle" closedby="any">
+  <div class="panelhead"><h1 id="keyTitle">Timeline key</h1><form method="dialog"><button class="iconbtn" aria-label="Close" autofocus><svg class="i" aria-hidden="true"><use href="/icons.svg#close"/></svg></button></form></div>
+  <p class="meta">What the lines, dots and numbers on the timeline mean. <strong>All dates are approximate.</strong> Tap a person for their story.</p>
+  <ul class="legend keylist" id="keylist"></ul>
+  <p class="meta">Many Companions were great in more than one way, but each person has one colour. When people are listed by when they became Muslim, the exact order within a year is not certain.</p>
+</dialog>
 <dialog class="panel srcs" id="srcPanel" aria-labelledby="srcTitle" closedby="any">
-  <div class="panelhead"><h1 id="srcTitle">Sources &amp; dua</h1><form method="dialog"><button class="iconbtn" aria-label="Close" autofocus><svg class="i" aria-hidden="true"><use href="/icons.svg#close"/></svg></button></form></div>
+  <div class="panelhead"><h1 id="srcTitle">Sources</h1><form method="dialog"><button class="iconbtn" aria-label="Close" autofocus><svg class="i" aria-hidden="true"><use href="/icons.svg#close"/></svg></button></form></div>
     <h2>Books used, and their authors</h2>
     <h3>About the Companions</h3>
     <ul class="srclist">
@@ -131,10 +127,15 @@
 <script src="/sahaba/timeline.js"></script>
 <script>
 (function(){
-  /* Sources & dua */
+  /* Sources, with a dua for the authors */
   var p=document.getElementById('srcPanel');
   document.getElementById('srcBtn').addEventListener('click',function(){p.showModal()});
-  window.Seerah.lightDismiss(p);
+  var k=document.getElementById('keyPanel');
+  document.getElementById('keyBtn').addEventListener('click',function(){k.showModal()});
+  var a=document.getElementById('ayahPanel');
+  document.getElementById('ayahBtn').addEventListener('click',function(){a.showModal()});
+  window.Seerah.lightDismiss(a);
+  window.Seerah.lightDismiss(p);window.Seerah.lightDismiss(k);
   /* The small heart turns the Prophet's line dark blue */
   var b=document.getElementById('heartbtn'),r=document.documentElement;
   function set(on){r.classList.toggle('pblue',on);b.setAttribute('aria-pressed',on?'true':'false')}
