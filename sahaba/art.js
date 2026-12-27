@@ -1522,6 +1522,12 @@ window.SAHABA_ART=(function(){
       for(var i=0;i<=8;i++){var t=i/8,x=90+140*t,y=70+4*90*t*(1-t);s+='<circle cx="'+x.toFixed(1)+'" cy="'+y.toFixed(1)+'" r="'+(i===4?9:6)+'" fill="'+(i%2?'#2a2a30':'#e8e0d0')+'"/>'}
       return A(s,"A necklace of black and white beads");
     },
+    kd_grapes:function(){
+      var s='<rect width="320" height="190" fill="#4a4456"/><rect y="150" width="320" height="40" fill="#6b5a4a"/><rect x="236" y="26" width="46" height="46" fill="#cfe8ee"/><path d="M251 26 V72 M267 26 V72" stroke="#2b2620" stroke-width="4"/>';
+      s+='<ellipse cx="150" cy="158" rx="70" ry="10" fill="#c9a36a"/><path d="M150 52 Q154 36 168 30" stroke="#6b4a22" stroke-width="5" fill="none"/><path d="M150 54 Q112 30 98 60 Q122 74 150 54Z" fill="'+AC.green+'"/>';
+      [[120,72],[140,70],[160,70],[180,72],[130,88],[150,87],[170,88],[138,104],[160,104],[146,120],[162,119],[153,136]].forEach(function(d){s+='<circle cx="'+d[0]+'" cy="'+d[1]+'" r="11" fill="#7a3f8f"/><circle cx="'+(d[0]-3)+'" cy="'+(d[1]-4)+'" r="3" fill="#b98acb"/>'});
+      return A(s,"A bunch of purple grapes in a dark room with one small barred window");
+    },
     am_bees:function(){
       var s='<rect width="320" height="190" fill="#e6d6ae"/><path d="M0 150 L90 80 L170 140 L240 70 L320 130 L320 190 L0 190Z" fill="#a8865e"/><rect y="160" width="320" height="30" fill="'+AC.sand2+'"/>';
       var pts=[[120,60],[140,50],[160,64],[180,48],[200,60],[150,80],[176,76],[130,84],[196,82],[166,96],[110,72],[214,70]];

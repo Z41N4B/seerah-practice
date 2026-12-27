@@ -1,0 +1,265 @@
+{
+ "short": "Umm Kulthum",
+ "name": "Umm Kulthum bint Muhammad ﷺ",
+ "ar": "أم كلثوم بنت محمد ﷺ",
+ "born": -19,
+ "died": 9,
+ "noAge": true,
+ "rad": "رضي الله عنها",
+ "src": "From al-Tabaqat of Ibn Sa'd and Sahih al-Bukhari",
+ "tnote": "Written from the classical books, in simple words: Sahih al-Bukhari (1285, 1342, 4005, 5842), al-Tabaqat of Ibn Sa'd (volume 8, pages 30–31, 49–50 and 66), al-Isti'ab of Ibn Abd al-Barr (volume 4, pages 1840–1841 and 1952–1953), Siyar A'lam al-Nubala of al-Dhahabi (volume 2, pages 252–253), and al-Isabah (volume 8, pages 460–461) and Fath al-Bari (volume 3, page 158) of Ibn Hajar. No book gives the year she was born, so this story does not show her age. Well-known reports that have weak chains, or none, are left out.",
+ "cover": {
+  "art": "fr_cover",
+  "quotes": [
+   {
+    "ar": "فَرَأَيْتُ عَيْنَيْهِ تَدْمَعَانِ",
+    "en": "And I saw his eyes filled with tears.",
+    "by": "Anas ibn Malik, about the Prophet ﷺ at his daughter's grave (Sahih al-Bukhari 1285)"
+   }
+  ],
+  "kid": "Meet Umm Kulthum, a daughter of the Prophet ﷺ! She stayed with her father in Makkah through the hard years, and then travelled to Madinah with her little sister. The Prophet ﷺ loved her dearly. When she died, Anas looked at him and said: {q} Come and learn about her life.",
+  "adult": "Umm Kulthum was the daughter of the Prophet ﷺ and Khadijah. She is known only by this name; one historian says that her given name was Umayyah. The books tell us less about her than about her sisters. She married Uthman after her sister Ruqayyah died. Anas was at the burial of a daughter of the Prophet ﷺ, and the scholars say that it was hers. He said: {q}",
+  "facts": [
+   "Daughter of the Prophet ﷺ and Khadijah",
+   "Went to Madinah with Fatimah and Sawdah",
+   "Married Uthman after her sister Ruqayyah",
+   "The Prophet ﷺ wept at her grave"
+  ]
+ },
+ "scenes": [
+  {
+   "v": -19,
+   "when": "Before the revelation (no book gives the year)",
+   "title": "The third sister",
+   "art": "fr_cover",
+   "ssrc": "al-Isti'ab 4/1952",
+   "kid": "Umm Kulthum was one of four sisters. Zaynab and Ruqayyah were older, and most scholars say that Fatimah was younger. Everyone called her Umm Kulthum. She was a little girl when her father ﷺ became a prophet, and she believed in him, together with her mother Khadijah.",
+   "adult": "No book gives the year of her birth. Ibn Abd al-Barr says that she was born before Fatimah, and Ibn Hajar mentions that scholars differed about which of the two was the youngest. She became a Muslim when her mother did, at the beginning of the mission, and later gave her pledge to the Prophet ﷺ with her sisters. The date on her line here is only an estimate, placed between Ruqayyah and Fatimah.",
+   "word": [
+    "Umm",
+    "Mother of. Some people had a name with Umm even before they had children."
+   ],
+   "think": "What do people in your family like to call you?"
+  },
+  {
+   "v": -12,
+   "when": "The early years of Islam in Makkah",
+   "title": "Better than Abu Lahab's house",
+   "art": "zh_home",
+   "ssrc": "al-Tabaqat 8/30",
+   "kid": "Umm Kulthum had been promised to a son of Abu Lahab, just like her sister Ruqayyah. When Allah sent down the surah about Abu Lahab, he was so angry that he told his son to leave her. So she never went to live in that house. She stayed with her mother and her father ﷺ, in the best home in Makkah.",
+   "adult": "Umm Kulthum was married by contract to a son of Abu Lahab. Ibn Sa'd and al-Dhahabi call him Utaybah, and Ibn Abd al-Barr calls him Utbah. When Surat al-Masad was revealed, Abu Lahab swore to disown his son unless he divorced her. It is told that their mother pressed for it too. The marriage ended before they had lived together, and Umm Kulthum stayed in Makkah with the Prophet ﷺ.",
+   "word": [
+    "Disown",
+    "To say that someone is no longer part of your family."
+   ],
+   "think": "Abu Lahab was rich and powerful. Why was the Prophet's ﷺ home still a better place to be?"
+  },
+  {
+   "v": -3,
+   "when": "Up to the Hijra",
+   "title": "With her father in Makkah",
+   "art": "zh_dawn",
+   "ssrc": "al-Tabaqat 8/30",
+   "kid": "Zaynab was married. Ruqayyah was far away in Abyssinia. But Umm Kulthum stayed with her father ﷺ in Makkah. Those were hard years. Quraysh were cruel to the Muslims, and then her mother Khadijah passed away. Umm Kulthum was there in the house through all of it, with her little sister Fatimah.",
+   "adult": "Ibn Sa'd says that she stayed in Makkah with the Messenger of Allah ﷺ until the Hijra. The books do not tell stories about her from these years. We know only that she was living in his house in the time of the persecution, and that her mother Khadijah died about three years before the Hijra.",
+   "word": [
+    "Patience",
+    "Staying steady and trusting Allah when things are hard."
+   ],
+   "think": "Sometimes being there for someone is the best help. Who could you sit with today?"
+  },
+  {
+   "v": 1,
+   "when": "1 AH",
+   "title": "The family sets out",
+   "art": "ai_camels",
+   "ssrc": "al-Tabaqat 8/49–50",
+   "quotes": [
+    {
+     "ar": "لَمَّا هَاجَرَ رَسُولُ اللَّهِ ﷺ إِلَى الْمَدِينَةِ خَلَّفَنَا وَخَلَّفَ بَنَاتِهِ",
+     "en": "When the Messenger of Allah ﷺ made the Hijra to Madinah, he left us and his daughters behind.",
+     "by": "Aishah"
+    }
+   ],
+   "kid": "The Prophet ﷺ and Abu Bakr left Makkah in secret. Their families had to wait. Aishah remembered: {q} When he was safe in Madinah, the Prophet ﷺ sent Zayd ibn Harithah and Abu Rafi' to fetch them, with two camels and some money to buy more. Umm Kulthum, Fatimah and Sawdah set out with Zayd. Umm Ayman and little Usamah came too. Abu Bakr's family travelled with them. What a big group! At last they all reached Madinah.",
+   "adult": "Aishah said: {q} Once in Madinah, he sent Zayd ibn Harithah and Abu Rafi' with two camels and five hundred dirhams, which he had taken from Abu Bakr, to buy what they needed. Zayd bought three more camels on the way. He and Abu Rafi' brought out Fatimah, Umm Kulthum and Sawdah bint Zam'ah, and Zayd took Umm Ayman and Usamah. They met Talhah ibn Ubaydullah, who was leaving with the family of Abu Bakr, and all travelled together. This account comes through al-Waqidi, in Ibn Sa'd.",
+   "word": [
+    "Dirham",
+    "A silver coin."
+   ],
+   "think": "What would you pack for a long journey by camel?"
+  },
+  {
+   "v": 3,
+   "when": "3 AH",
+   "title": "Something better for everyone",
+   "art": "aj_house",
+   "ssrc": "al-Tabaqat 8/66; Sahih al-Bukhari 4005",
+   "quotes": [
+    {
+     "ar": "خَيْرًا مِنْ ذَلِكَ: زَوِّجْنِي حَفْصَةَ، وَأُزَوِّجُهُ أُمَّ كُلْثُومٍ أُخْتَهَا",
+     "en": "Something better than that: marry Hafsah to me, and I will marry him to Umm Kulthum, her sister.",
+     "by": "The Prophet ﷺ, to Umar (reported from Sa'id ibn al-Musayyib)"
+    }
+   ],
+   "kid": "Ruqayyah had died, and Uthman was very sad. Umar's daughter Hafsah had lost her husband too. Umar asked Uthman to marry her, but Uthman said that he did not want to marry just then. Umar told the Prophet ﷺ about it. The Prophet ﷺ said: {q} So Hafsah became a Mother of the Believers, and Umm Kulthum married Uthman. It was better for everyone!",
+   "adult": "Sahih al-Bukhari tells how Umar offered his widowed daughter Hafsah to Uthman, who thought about it for some nights and then said that he did not wish to marry at that time. Ibn Sa'd adds, from Sa'id ibn al-Musayyib, that Umar had found Uthman full of grief after Ruqayyah, and that when he mentioned it to the Prophet ﷺ, he answered: {q} The word sister here means the sister of Ruqayyah. Sa'id did not see this himself, but Ibn Abd al-Barr called the report sound. Ibn Sa'd puts the marriage in Rabi' al-Awwal of 3 AH, and says that Umm Kulthum moved to Uthman's home in Jumada al-Akhirah.",
+   "word": [
+    "Widow",
+    "A woman whose husband has died."
+   ],
+   "think": "Umar did not get what he asked for. He got something better. How can we trust Allah when the answer is no?"
+  },
+  {
+   "v": 6,
+   "when": "3 AH to 9 AH (in Madinah)",
+   "title": "The wife of Uthman",
+   "art": "dd_shop",
+   "ssrc": "Sahih al-Bukhari 5842; al-Tabaqat 8/31",
+   "quotes": [
+    {
+     "ar": "أَنَّهُ رَأَى عَلَى أُمِّ كُلْثُومٍ عَلَيْهَا السَّلَامُ بِنْتِ رَسُولِ اللَّهِ ﷺ بُرْدَ حَرِيرٍ سِيَرَاءَ",
+     "en": "That he saw Umm Kulthum, peace be upon her, the daughter of the Messenger of Allah ﷺ, wearing a cloak of striped silk.",
+     "by": "From Anas ibn Malik"
+    }
+   ],
+   "kid": "Umm Kulthum lived with Uthman for about six years. They had no children. Uthman had now married two daughters of the Prophet ﷺ, one after the other. That is why people call him Dhun-Nurayn, the man of two lights! We know one small thing about what she wore. Anas was a boy in Madinah, and it is told from him: {q} Silk is allowed for women in Islam.",
+   "adult": "Umm Kulthum stayed married to Uthman until she died, and they had no children. Because he married two daughters of the Prophet ﷺ, Uthman is called Dhun-Nurayn, the man of two lights. A small detail of her life is kept in Sahih al-Bukhari, in the chapter on silk for women. It is told from Anas ibn Malik: {q} The scholars use this report when they explain that women may wear silk.",
+   "word": [
+    "Dhun-Nurayn",
+    "The man of two lights: a name for Uthman."
+   ],
+   "think": "Anas remembered a small thing all his life. What small thing do you remember about someone you love?"
+  },
+  {
+   "v": 9,
+   "when": "Sha'ban, 9 AH",
+   "title": "Tears at her grave",
+   "art": "sl_cloak",
+   "ssrc": "Sahih al-Bukhari 1285, 1342",
+   "quotes": [
+    {
+     "ar": "فَرَأَيْتُ عَيْنَيْهِ تَدْمَعَانِ",
+     "en": "And I saw his eyes filled with tears.",
+     "by": "Anas ibn Malik"
+    }
+   ],
+   "kid": "In the ninth year after the Hijra, Umm Kulthum died. Her sisters Ruqayyah and Zaynab had died before her. The Prophet ﷺ led her funeral prayer, and then he sat beside her grave. Anas was there, and he said: {q} Abu Talhah went down into the grave to lay her gently in her place. The Prophet ﷺ was the best and strongest of people, and he cried because he loved his daughter. Crying when we are sad is not wrong. It is a mercy.",
+   "adult": "Umm Kulthum died in Sha'ban of 9 AH. Ibn Sa'd says that Asma bint Umays and Safiyyah bint Abd al-Muttalib washed her, and in another report women of the Ansar, among them Umm Atiyyah. The Prophet ﷺ led the prayer for her. Anas said that they were present at the burial of a daughter of the Prophet ﷺ, and that he was sitting by the grave. {q} Abu Talhah went down into it. Al-Bukhari does not name the daughter; Ibn Sa'd, Ibn Abd al-Barr and Ibn Hajar say that it was Umm Kulthum. Of all his children, only Fatimah was still alive after his death.",
+   "word": [
+    "Sha'ban",
+    "The month before Ramadan."
+   ],
+   "think": "The Prophet ﷺ showed that he was sad. Who can you talk to when you feel sad?"
+  }
+ ],
+ "lessons": [
+  {
+   "t": "Stay close to your family",
+   "d": "She was with her father ﷺ through the hard years in Makkah."
+  },
+  {
+   "t": "Allah may have something better",
+   "d": "Umar was told no, and then he was given something better."
+  },
+  {
+   "t": "Quiet lives matter too",
+   "d": "The books say little about her, but Allah knows all of it."
+  },
+  {
+   "t": "Travel together, help each other",
+   "d": "The two families made the journey to Madinah side by side."
+  },
+  {
+   "t": "It is all right to cry",
+   "d": "The Prophet ﷺ had tears in his eyes for his daughter."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Who was Umm Kulthum's mother?",
+   "o": [
+    "Sawdah",
+    "Aishah",
+    "Khadijah",
+    "Hafsah"
+   ],
+   "a": 2,
+   "why": "Khadijah was the mother of all four sisters."
+  },
+  {
+   "q": "Who came to fetch the Prophet's ﷺ family from Makkah?",
+   "o": [
+    "Zayd ibn Harithah and Abu Rafi'",
+    "Umar and Ali",
+    "Abu Talhah and Anas",
+    "Uthman and Bilal"
+   ],
+   "a": 0,
+   "why": "They came with two camels and some money to buy more."
+  },
+  {
+   "q": "Who did Umm Kulthum marry in 3 AH?",
+   "o": [
+    "Ali",
+    "Uthman",
+    "Talhah",
+    "Az-Zubayr"
+   ],
+   "a": 1,
+   "why": "It was after her sister Ruqayyah had died."
+  },
+  {
+   "q": "What does Dhun-Nurayn mean?",
+   "o": [
+    "The man of two camels",
+    "The man of two swords",
+    "The man of two houses",
+    "The man of two lights"
+   ],
+   "a": 3,
+   "why": "Uthman married two daughters of the Prophet ﷺ."
+  },
+  {
+   "q": "What did Anas see at her grave?",
+   "o": [
+    "Tears in the eyes of the Prophet ﷺ",
+    "A bright star",
+    "A white bird",
+    "A green tree"
+   ],
+   "a": 0,
+   "why": "He wept because he loved his daughter."
+  }
+ ],
+ "order": [
+  {
+   "t": "Better than Abu Lahab's house",
+   "y": "The early years in Makkah"
+  },
+  {
+   "t": "With her father in Makkah",
+   "y": "Up to the Hijra"
+  },
+  {
+   "t": "The family sets out",
+   "y": "1 AH"
+  },
+  {
+   "t": "Something better for everyone",
+   "y": "3 AH"
+  },
+  {
+   "t": "Tears at her grave",
+   "y": "9 AH"
+  }
+ ],
+ "orderShow": [
+  2,
+  4,
+  0,
+  3,
+  1
+ ]
+}

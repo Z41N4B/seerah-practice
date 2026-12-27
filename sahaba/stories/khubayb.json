@@ -1,0 +1,305 @@
+{
+ "short": "Khubayb",
+ "name": "Khubayb ibn Adi",
+ "ar": "خبيب بن عدي",
+ "born": -25,
+ "died": 4,
+ "noAge": true,
+ "rad": "رضي الله عنه",
+ "src": "From Sahih al-Bukhari",
+ "tnote": "Written from the classical books, in simple words. Almost all of this story is from Sahih al-Bukhari (3045 and 3989), told by Abu Hurayrah and by a woman of the family that held Khubayb. A few details are from the Sirah of Ibn Hisham (volume 2, pages 169–174), al-Tabaqat of Ibn Sa'd (volume 2, pages 42–43) and Fath al-Bari of Ibn Hajar (volume 7, pages 380–385). The books do not say when he was born or when he became a Muslim, so this story does not show his age. Well-known details that have weak chains are left out.",
+ "cover": {
+  "art": "um_dawn",
+  "quotes": [
+   {
+    "ar": "وَاللَّهِ مَا رَأَيْتُ أَسِيرًا قَطُّ خَيْرًا مِنْ خُبَيْبٍ",
+    "en": "By Allah, I have never seen a prisoner better than Khubayb.",
+    "by": "A woman of the family that held him (Sahih al-Bukhari 3045)"
+   }
+  ],
+  "kid": "This is the story of Khubayb, a brave man from Madinah. It is a sad story, but a beautiful one too. His enemies kept him in chains, but he stayed kind, and he never forgot Allah. A woman who lived in that house said: {q} Come and see why.",
+  "adult": "Khubayb ibn Adi was one of the Ansar, from the tribe of al-Aws. Not long after Uhud he was captured by treachery, sold in Makkah and put to death. What we know of his last weeks comes mostly from a woman of the household that held him, who later told what she had seen: {q}",
+  "facts": [
+   "Of al-Aws, of the Ansar",
+   "Captured by a broken promise",
+   "Kind to a child of his enemies",
+   "The first to pray two rak'ahs before being put to death"
+  ]
+ },
+ "scenes": [
+  {
+   "v": 3,
+   "when": "Before 4 AH",
+   "title": "One of the Ansar",
+   "art": "hz_cover",
+   "ssrc": "Siyar 1/246",
+   "kid": "Khubayb lived in Madinah. He was one of the Ansar, the people who welcomed the Prophet ﷺ and helped him. When the Muslims had to defend themselves, Khubayb went with them. He was at Uhud, and al-Bukhari says that he was at Badr too.",
+   "adult": "Khubayb was from Banu Amr ibn Awf, of al-Aws. Al-Dhahabi quotes Ibn Sa'd that he was at Uhud. Al-Bukhari lists him among the men of Badr, and says that he killed al-Harith ibn Amir there, which matters for what came later. Al-Dimyati objected that the historians of the battles name another man, Khubayb ibn Isaf. Ibn Hajar answered that the sound hadith should not be set aside, and gave ways in which both could be true.",
+   "word": [
+    "Ansar",
+    "The helpers: the Muslims of Madinah."
+   ],
+   "think": "The Ansar shared their city with the Muslims of Makkah. How can we make people feel welcome?"
+  },
+  {
+   "v": 4,
+   "when": "About 4 AH (some say 3 AH)",
+   "title": "Date stones on the road",
+   "art": "ub_dates",
+   "ssrc": "Sahih al-Bukhari 3045",
+   "quotes": [
+    {
+     "ar": "هَذَا تَمْرُ يَثْرِبَ",
+     "en": "These are the dates of Yathrib.",
+     "by": "The men who were following them"
+    }
+   ],
+   "kid": "The Prophet ﷺ sent ten men to find out what the enemy was doing. Asim ibn Thabit was their leader, and Khubayb was with them. On the way they stopped to eat some dates. But a tribe was looking for them, with nearly two hundred archers! The archers found the date stones on the ground. They said: {q} Yathrib was the old name of Madinah. So they knew who had been there, and they followed the tracks.",
+   "adult": "Abu Hurayrah said that the Prophet ﷺ sent ten men to gather news, under Asim ibn Thabit. Between Usfan and Makkah, Banu Lihyan, a branch of Hudhayl, heard about them and sent nearly two hundred archers after them. They found a place where the group had eaten dates brought from Madinah, and said: {q} They followed the trail. Ibn Ishaq tells the beginning differently: men of Adal and al-Qarah had asked for teachers of the Qur'an, the Prophet ﷺ sent six, and those men betrayed them at the waters of al-Raji'. Ibn Hajar prefers the account in al-Bukhari on who the leader was.",
+   "word": [
+    "Yathrib",
+    "The name of Madinah before the Prophet ﷺ came."
+   ],
+   "think": "A tiny thing gave them away. What small things do people notice about us?"
+  },
+  {
+   "v": 4,
+   "when": "About 4 AH (the day of al-Raji')",
+   "title": "A promise that was broken",
+   "art": "bs_pass",
+   "ssrc": "Sahih al-Bukhari 3045",
+   "quotes": [
+    {
+     "ar": "هَذَا أَوَّلُ الْغَدْرِ",
+     "en": "This is the first betrayal.",
+     "by": "The third man who had come down"
+    }
+   ],
+   "kid": "The ten men climbed up to high ground, and the archers stood all around them. Come down, they called. We promise that we will not kill any of you! Asim did not trust them. He asked Allah to tell the Prophet ﷺ about them, and he and six others were killed. Khubayb, Zayd ibn ad-Dathinah and one more man believed the promise and came down. At once they were tied up! The third man said: {q} He would not go with them, and he was killed too. Now only Khubayb and Zayd were left.",
+   "adult": "Surrounded on high ground, they were offered a solemn promise that none of them would be killed if they came down. Asim refused to trust it, and prayed: O Allah, tell Your Prophet about us. He and six others were killed by arrows. Three came down on the strength of the promise: Khubayb, Zayd ibn ad-Dathinah and another man, whom Ibn Ishaq names as Abdullah ibn Tariq. Their captors untied the strings of their bows and bound them with them. The third man said: {q} He refused to go on, and they killed him. Khubayb and Zayd were taken to Makkah and sold. The family of al-Harith ibn Amir bought Khubayb, to take revenge for their father.",
+   "word": [
+    "Betrayal",
+    "Breaking a promise to someone who trusted you."
+   ],
+   "think": "Why is it so serious to break a promise?"
+  },
+  {
+   "v": 4,
+   "when": "About 4 AH (a prisoner in Makkah)",
+   "title": "Grapes in his hand",
+   "art": "kd_grapes",
+   "ssrc": "Sahih al-Bukhari 3045",
+   "quotes": [
+    {
+     "ar": "إِنَّهُ لَرِزْقٌ مِنَ اللَّهِ رَزَقَهُ خُبَيْبًا",
+     "en": "It was food from Allah, which He gave to Khubayb.",
+     "by": "The woman in the house"
+    }
+   ],
+   "kid": "Khubayb was locked in a house in Makkah, in iron chains. They were waiting until the special months, when fighting is not allowed, were over. A woman lived in that house. One day she looked in and could not believe her eyes. Khubayb was eating from a bunch of grapes! There was no fruit in Makkah at that time, and he was in chains. Where did it come from? She always said: {q} Allah had not forgotten Khubayb.",
+   "adult": "Quraysh waited for the sacred months to pass, when killing was forbidden. A daughter of al-Harith told what she saw in those days: Khubayb with a bunch of grapes in his hand, though he was chained in iron and there was no fruit in Makkah. She used to say: {q} Ibn Sa'd passes on that he asked his guard for only three things: to be given sweet water, to be kept from meat slaughtered for idols, and to be told when they meant to kill him.",
+   "word": [
+    "Karamah",
+    "A wonderful thing that Allah gives to someone who is close to Him."
+   ],
+   "think": "Khubayb was alone, but Allah took care of him. When do you feel that Allah is taking care of you?"
+  },
+  {
+   "v": 4,
+   "when": "About 4 AH (a prisoner in Makkah)",
+   "title": "The little boy",
+   "art": "as_night",
+   "ssrc": "Sahih al-Bukhari 3045",
+   "quotes": [
+    {
+     "ar": "تَخْشَيْنَ أَنْ أَقْتُلَهُ؟ مَا كُنْتُ لِأَفْعَلَ ذَلِكِ",
+     "en": "Are you afraid that I will kill him? I would never do that.",
+     "by": "Khubayb"
+    }
+   ],
+   "kid": "When Khubayb knew that he would soon die, he wanted to be clean and tidy. He asked the woman for a razor, and she lent him one. She was busy, and did not see her little boy walk over to Khubayb. When she looked, the boy was sitting on Khubayb's lap, and the razor was in his hand! She was terrified. Khubayb saw it in her face. He said: {q} They were going to kill him, but he would never hurt a child.",
+   "adult": "Once he knew that they had decided to kill him, Khubayb borrowed a razor from the woman to groom himself. While she was not looking, her small son went to him. She found the child sitting on his thigh, with the razor in Khubayb's hand, and her fear showed in her face. He said: {q} He could have taken a hostage, or revenge on the family that was about to kill him. It was after telling this that she said she had never seen a better prisoner. Ibn Ishaq has a similar story, in which a boy is sent in with the razor.",
+   "word": [
+    "Mercy",
+    "Being kind to someone when you could hurt them."
+   ],
+   "think": "Khubayb was good even to his enemies' child. What does that teach us?"
+  },
+  {
+   "v": 4,
+   "when": "About 4 AH (at at-Tan'im, outside Makkah)",
+   "title": "Two rak'ahs",
+   "art": "zh_sun",
+   "ssrc": "Sahih al-Bukhari 3045",
+   "quotes": [
+    {
+     "ar": "ذَرُونِي أَرْكَعْ رَكْعَتَيْنِ",
+     "en": "Let me pray two rak'ahs.",
+     "by": "Khubayb"
+    },
+    {
+     "ar": "لَوْلَا أَنْ تَظُنُّوا أَنَّ مَا بِي جَزَعٌ لَطَوَّلْتُهَا",
+     "en": "If you would not think that I was afraid, I would have made it longer.",
+     "by": "Khubayb"
+    }
+   ],
+   "kid": "They took Khubayb outside Makkah, to a place called at-Tan'im. Did he shout? Did he beg? No. He asked for only one thing: {q} They let him. He stood before Allah and prayed. When he finished, he turned to them and said: {q} He loved his prayer so much that he wanted it to go on. After that, other Muslims did the same as Khubayb.",
+   "adult": "They took him out of the sacred area, because they would not kill inside it, to at-Tan'im. He said: {q} They left him to pray. Ibn Ishaq says that he prayed the two rak'ahs completely and well. Then he told them: {q} Al-Bukhari's report says that it was Khubayb who began this practice of two rak'ahs for every Muslim who is captured and put to death. He then prayed to Allah against those who were doing this.",
+   "word": [
+    "Rak'ah",
+    "One full part of the prayer, with standing, bowing and sujud."
+   ],
+   "think": "In his hardest moment, Khubayb wanted to pray. What do you do when you are afraid?"
+  },
+  {
+   "v": 4,
+   "when": "About 4 AH",
+   "title": "For the sake of Allah",
+   "art": "um_dawn",
+   "ssrc": "Sahih al-Bukhari 3045",
+   "quotes": [
+    {
+     "ar": "مَا أُبَالِي حِينَ أُقْتَلُ مُسْلِمًا … عَلَى أَيِّ شِقٍّ كَانَ لِلَّهِ مَصْرَعِي<br>وَذَلِكَ فِي ذَاتِ الْإِلَهِ وَإِنْ يَشَأْ … يُبَارِكْ عَلَى أَوْصَالِ شِلْوٍ مُمَزَّعِ",
+     "en": "When I die as a Muslim, I do not mind on which side I fall for Allah. It is for the sake of God, and if He wills, He will bless every part of a broken body.",
+     "by": "Khubayb"
+    }
+   ],
+   "kid": "Then Khubayb said two lines of poetry: {q} He meant: I am a Muslim, and I belong to Allah, so I am not afraid. Then they killed him. He was a shahid, a martyr. Allah says that those who die for Him are alive with Him, and He takes care of them.",
+   "adult": "He spoke these lines: {q} Then he was killed. Ibn Hisham's Sirah has a longer poem in his name, but Ibn Hisham says that some experts in poetry did not accept it as his; these two lines are in Sahih al-Bukhari. The Qur'an says of those killed in the way of Allah that they are alive with their Lord and provided for (3:169).",
+   "word": [
+    "Shahid",
+    "A martyr: someone who dies for the sake of Allah."
+   ],
+   "think": "What do you think made Khubayb so calm?"
+  },
+  {
+   "v": 4,
+   "when": "About 4 AH (in Madinah)",
+   "title": "The Prophet ﷺ already knew",
+   "art": "pr_cover",
+   "ssrc": "Sahih al-Bukhari 3045; Ibn Hisham's Sirah 2/173",
+   "quotes": [
+    {
+     "ar": "اللَّهُمَّ إِنَّا قَدْ بَلَّغْنَا رِسَالَةَ رَسُولِكَ، فَبَلِّغْهُ الْغَدَاةَ مَا يُصْنَعُ بِنَا",
+     "en": "O Allah, we have passed on the message of Your Messenger, so let him know this morning what is being done to us.",
+     "by": "Khubayb (in the Sirah of Ibn Hisham)"
+    }
+   ],
+   "kid": "Khubayb was far from Madinah. Who would tell the Prophet ﷺ what had happened? Before he died, Khubayb had asked Allah: {q} And Allah answered. No rider came, and no letter. But the Prophet ﷺ told his companions the news of Khubayb and his friends. They were far away, but they were never forgotten.",
+   "adult": "Asim had asked Allah to tell His Prophet ﷺ about them, and Ibn Ishaq gives a prayer of Khubayb with the same meaning: {q} Al-Bukhari's report says that Allah answered Asim's prayer, and that the Prophet ﷺ told his companions what had happened to them. Ibn Ishaq passes on that Mu'awiyah, who was there as a boy with his father Abu Sufyan, remembered how frightened the people of Makkah had been of Khubayb's prayer.",
+   "word": [
+    "Dua",
+    "Talking to Allah and asking Him."
+   ],
+   "think": "Khubayb sent his message through Allah. What would you like to ask Allah for today?"
+  }
+ ],
+ "lessons": [
+  {
+   "t": "Turn to prayer",
+   "d": "In his hardest moment, Khubayb asked for two rak'ahs."
+  },
+  {
+   "t": "Stay kind, even to enemies",
+   "d": "He would never have hurt the little boy."
+  },
+  {
+   "t": "Keep your promises",
+   "d": "His enemies broke theirs. A Muslim does not."
+  },
+  {
+   "t": "Allah provides",
+   "d": "He sent Khubayb grapes when there was no fruit in Makkah."
+  },
+  {
+   "t": "Allah hears you anywhere",
+   "d": "His message reached Madinah without any messenger."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "How did the archers know that the men came from Madinah?",
+   "o": [
+    "They found a letter",
+    "They found the stones of Madinah's dates",
+    "A child told them",
+    "They saw a flag"
+   ],
+   "a": 1,
+   "why": "They said: These are the dates of Yathrib."
+  },
+  {
+   "q": "What was wonderful about the grapes?",
+   "o": [
+    "They were blue",
+    "They were very small",
+    "There was no fruit in Makkah then",
+    "He had bought them"
+   ],
+   "a": 2,
+   "why": "The woman said that it was food from Allah."
+  },
+  {
+   "q": "What did Khubayb do when the little boy came to him?",
+   "o": [
+    "He kept him safe",
+    "He shouted at him",
+    "He hid him",
+    "He ran away"
+   ],
+   "a": 0,
+   "why": "He said that he would never hurt him."
+  },
+  {
+   "q": "What did Khubayb ask for at the end?",
+   "o": [
+    "A horse",
+    "A letter",
+    "Some food",
+    "To pray two rak'ahs"
+   ],
+   "a": 3,
+   "why": "Other Muslims did the same after him."
+  },
+  {
+   "q": "How did the Prophet ﷺ hear about it?",
+   "o": [
+    "A rider told him",
+    "He read it in a letter",
+    "Allah answered their dua and let him know",
+    "A trader told him"
+   ],
+   "a": 2,
+   "why": "He told his companions what had happened."
+  }
+ ],
+ "order": [
+  {
+   "t": "Date stones on the road",
+   "y": "On the way"
+  },
+  {
+   "t": "A promise that was broken",
+   "y": "The day of al-Raji'"
+  },
+  {
+   "t": "The little boy",
+   "y": "A prisoner in Makkah"
+  },
+  {
+   "t": "Two rak'ahs",
+   "y": "At at-Tan'im"
+  },
+  {
+   "t": "The Prophet ﷺ already knew",
+   "y": "In Madinah"
+  }
+ ],
+ "orderShow": [
+  2,
+  4,
+  0,
+  3,
+  1
+ ]
+}

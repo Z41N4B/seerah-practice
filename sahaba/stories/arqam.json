@@ -1,0 +1,290 @@
+{
+ "short": "al-Arqam",
+ "name": "Al-Arqam ibn Abi al-Arqam",
+ "ar": "الأرقم بن أبي الأرقم",
+ "born": -30,
+ "died": 55,
+ "rad": "رضي الله عنه",
+ "src": "From al-Tabaqat of Ibn Sa'd and Siyar A'lam al-Nubala",
+ "tnote": "Written from the classical books, in simple words: al-Tabaqat of Ibn Sa'd (volume 3, pages 183–187), al-Mustadrak of al-Hakim (6129–6131), al-Isti'ab of Ibn Abd al-Barr (volume 1, pages 131–132), Siyar A'lam al-Nubala of al-Dhahabi (volume 2, pages 479–480) and al-Isabah of Ibn Hajar (volume 1, pages 197–198). Much of what we know about his house comes from his own children and grandchildren. The books do not give the year of every scene.",
+ "cover": {
+  "art": "ub_house",
+  "quotes": [
+   {
+    "ar": "أَسْلَمَ أَبِي سَابِعَ سَبْعَةٍ",
+    "en": "My father became a Muslim as the seventh of seven.",
+    "by": "Uthman, the son of al-Arqam (al-Hakim 6129)"
+   }
+  ],
+  "kid": "Meet al-Arqam! When there were only a few Muslims in the whole world, they needed a safe place to meet. Al-Arqam opened the door of his own house. His son used to say proudly: {q} Come and see what happened inside that house.",
+  "adult": "Al-Arqam, called Abu Abdullah, was from Banu Makhzum, one of the strongest families of Quraysh. His father, Abu al-Arqam, was named Abd Manaf ibn Asad. He was among the very first Muslims. His son Uthman said: {q} Other reports say that he came after ten people. His house beside as-Safa became the first meeting place of Islam.",
+  "facts": [
+   "Of Banu Makhzum, of Quraysh",
+   "Among the very first Muslims",
+   "His house was the first place to learn Islam",
+   "At Badr, Uhud and all the battles"
+  ]
+ },
+ "scenes": [
+  {
+   "v": -13,
+   "when": "About 13 BH (the first days of Islam)",
+   "title": "One of the first",
+   "art": "kj_cover",
+   "ssrc": "al-Isti'ab 1/131",
+   "kid": "The Prophet ﷺ had just begun to tell people about Allah. Only a handful believed him. Al-Arqam was one of them. He was young, and he came from Banu Makhzum, a rich and powerful family. Many people in that family were against the Prophet ﷺ. Abu Jahl was one of them! But al-Arqam listened, and he believed.",
+   "adult": "Al-Arqam accepted Islam at the very beginning. Some said that he was the seventh Muslim, and others that he came after ten people. It was not an easy choice. Banu Makhzum was also the family of Abu Jahl, the fiercest enemy of the Prophet ﷺ in Makkah. Al-Dhahabi says that al-Arqam was one of the wise men of Quraysh.",
+   "word": [
+    "Banu Makhzum",
+    "A powerful family of Quraysh in Makkah."
+   ],
+   "think": "Al-Arqam believed when most of his family did not. What helps you do the right thing when others do not?"
+  },
+  {
+   "v": -12,
+   "when": "The early years in Makkah (the books give no exact date)",
+   "title": "The house beside as-Safa",
+   "art": "ub_house",
+   "ssrc": "al-Tabaqat 3/183",
+   "kid": "The Muslims needed a place to meet, away from the people who hurt them. Al-Arqam had a house beside as-Safa, very near the Ka'bah. He gave it to them to use. The Prophet ﷺ sat there with his companions and invited people to Islam. Many people became Muslim inside that house. People began to call it the House of Islam.",
+   "adult": "His house stood beside as-Safa, a short walk from the Ka'bah. Ibn Abd al-Barr says that the Prophet ﷺ was there out of sight of Quraysh, calling people to Islam, and that a large number became Muslim in it. Al-Arqam's own clan was among the strongest enemies of Islam. The house became so well known that the books date people's Islam by it: they say that someone became a Muslim before the Prophet ﷺ entered the house of al-Arqam, or after it. It was called the House of Islam.",
+   "word": [
+    "As-Safa",
+    "A small hill beside the Ka'bah. Pilgrims walk between as-Safa and al-Marwah."
+   ],
+   "think": "Al-Arqam shared his home to help others learn. What do you have that you could share?"
+  },
+  {
+   "v": -11,
+   "when": "The early years in Makkah",
+   "title": "Two men at the door",
+   "art": "ah_door",
+   "ssrc": "al-Tabaqat 3/187",
+   "quotes": [
+    {
+     "ar": "أَرَدْتُ أَنْ أَدْخُلَ عَلَى مُحَمَّدٍ فَأَسْمَعَ كَلَامَهُ",
+     "en": "I want to go in to Muhammad and hear what he says.",
+     "by": "Ammar ibn Yasir"
+    }
+   ],
+   "kid": "One day Ammar ibn Yasir came to the door of the house. Someone was already standing there. It was Suhayb! What do you want? asked Ammar. What do you want? asked Suhayb. Ammar told him the truth: {q} Suhayb said: That is what I want too! So they went in together. The Prophet ﷺ told them about Islam, and they both became Muslim. They stayed until evening. Then they slipped out quietly, so that nobody would see them.",
+   "adult": "Ammar said that he met Suhayb at the door of the house of al-Arqam, while the Prophet ﷺ was inside. Each asked the other what he wanted, and Ammar answered first: {q} Suhayb wanted the same. They went in, the Prophet ﷺ explained Islam to them, and they accepted it. They stayed there for the rest of the day and left in the evening, keeping out of sight. Mus'ab ibn Umayr also became a Muslim in this house, and hid it at first from his mother and his people. Four brothers, Aqil, Amir, Iyas and Khalid, the sons of al-Bukayr, accepted Islam there together.",
+   "word": [
+    "Companion",
+    "Someone who met the Prophet ﷺ, believed in him, and died as a Muslim."
+   ],
+   "think": "Ammar and Suhayb were both a little afraid, but they went in together. When has a friend made you braver?"
+  },
+  {
+   "v": -7,
+   "when": "About 7 BH (when Umar became a Muslim)",
+   "title": "Forty Muslims, and out into the open",
+   "art": "zh_kaaba",
+   "ssrc": "al-Isti'ab 1/132",
+   "quotes": [
+    {
+     "ar": "اللَّهُمَّ أَعِزَّ الْإِسْلَامَ بِأَحَبِّ الرَّجُلَيْنِ إِلَيْكَ: عُمَرَ بْنِ الْخَطَّابِ، أَوْ عَمْرِو بْنِ هِشَامٍ",
+     "en": "O Allah, give strength to Islam through whichever of the two men is dearer to You: Umar ibn al-Khattab, or Amr ibn Hisham.",
+     "by": "The Prophet ﷺ, in the report of al-Arqam's family (al-Hakim 6129)"
+    }
+   ],
+   "kid": "Slowly, the number of Muslims grew. One night in the house, the Prophet ﷺ made a dua for help: {q} Amr ibn Hisham was the real name of Abu Jahl. The next morning, Umar came and became a Muslim! Now there were about forty of them. They did not need to hide any more. They came out of the house saying Allahu akbar, and walked around the Ka'bah where everyone could see them.",
+   "adult": "Al-Arqam's family told how the Prophet ﷺ prayed in the house on a Sunday night: {q} Amr ibn Hisham is Abu Jahl. In their report Umar came early the next day and accepted Islam in the house, and the Muslims went out from it saying Allahu akbar and walked around the Ka'bah openly. Ibn Abd al-Barr says that they had reached forty, and that Umar was the last of the forty. Ibn Hajar found that the report of the forty has a stronger chain than the longer family report. Other books tell the story of Umar's Islam in different ways.",
+   "word": [
+    "Tawaf",
+    "Walking around the Ka'bah as worship."
+   ],
+   "think": "What do you think it felt like to pray in the open for the first time?"
+  },
+  {
+   "v": 2,
+   "when": "2 AH (after Badr)",
+   "title": "The sword he knew",
+   "art": "sd_sword",
+   "ssrc": "Ibn Hisham's Sirah 1/642",
+   "quotes": [
+    {
+     "ar": "هَبْهُ لِي يَا رَسُولَ اللَّهِ",
+     "en": "Give it to me, Messenger of Allah.",
+     "by": "Al-Arqam (al-Hakim 6131)"
+    }
+   ],
+   "kid": "Al-Arqam moved to Madinah and fought at Badr. After the battle, the Prophet ﷺ asked everyone to put what they had found in one pile. A man named Abu Usayd had found a fine sword. It even had a name, al-Marzuban! He wanted to keep it, but he put it in the pile. Al-Arqam saw it and knew it at once. It had belonged to people from his own clan. He asked: {q} The Prophet ﷺ gave it to him. He did not say no when people asked him for things.",
+   "adult": "Al-Arqam was at Badr. Abu Usayd as-Sa'idi had picked up a sword called al-Marzuban, which had belonged to a branch of Banu Makhzum. When the Prophet ﷺ told the people to give back what they had taken, Abu Usayd threw it in with the rest. Al-Arqam recognised it and said: {q} The Prophet ﷺ gave it to him. Abu Usayd remarked that the Prophet ﷺ never refused anything he was asked for. In Madinah the Prophet ﷺ made al-Arqam a brother of Abu Talhah, gave him land for a house, and al-Arqam was with him at Uhud, at the Trench and in all the battles.",
+   "word": [
+    "Spoils",
+    "Things left behind by an army after a battle."
+   ],
+   "think": "Abu Usayd liked the sword, but he put it back because he was asked to. When is it hard to give something back?"
+  },
+  {
+   "v": 5,
+   "when": "In Madinah (the books give no year)",
+   "title": "The journey he did not make",
+   "art": "pr_cover",
+   "ssrc": "Siyar 2/479–480",
+   "quotes": [
+    {
+     "ar": "مَا يُخْرِجُكَ؟ حَاجَةٌ أَوْ تِجَارَةٌ؟",
+     "en": "What takes you there? Something you need, or trade?",
+     "by": "The Prophet ﷺ"
+    },
+    {
+     "ar": "الصَّلَاةُ فِي مَسْجِدِي خَيْرٌ مِنْ أَلْفِ صَلَاةٍ فِيمَا سِوَاهُ، إِلَّا الْمَسْجِدَ الْحَرَامَ",
+     "en": "A prayer in my mosque is better than a thousand prayers anywhere else, except in al-Masjid al-Haram.",
+     "by": "The Prophet ﷺ"
+    }
+   ],
+   "kid": "One day al-Arqam packed his bags. He was going on a long journey, all the way to Jerusalem! He came to say goodbye to the Prophet ﷺ, who asked him: {q} No, Prophet of Allah, said al-Arqam. I only want to pray there. The Prophet ﷺ told him: {q} So al-Arqam sat down, and he did not go. The mosque he needed was right there in Madinah.",
+   "adult": "Al-Arqam prepared for a journey to Jerusalem, and when everything was ready he came to say goodbye. The Prophet ﷺ asked: {q} Neither, he said: he wanted to pray in the mosque of Jerusalem. The Prophet ﷺ answered: {q} Al-Arqam sat down and gave up the journey. Al-Hakim and al-Dhahabi called this report sound, though a later editor questioned two of the men who passed it on. The saying about prayer in the Prophet's ﷺ mosque is also in Sahih al-Bukhari (1190), in nearly the same words.",
+   "word": [
+    "Al-Masjid al-Haram",
+    "The mosque around the Ka'bah in Makkah."
+   ],
+   "think": "Al-Arqam changed his plan as soon as he learned something better. Is that easy or hard?"
+  },
+  {
+   "v": 40,
+   "when": "Later in his life (the books give no year)",
+   "title": "A house that belongs to no one",
+   "art": "zh_door",
+   "ssrc": "al-Tabaqat 3/184",
+   "quotes": [
+    {
+     "ar": "لَا تُبَاعُ وَلَا تُورَثُ",
+     "en": "It is not to be sold, and it is not to be inherited.",
+     "by": "From the paper al-Arqam wrote about his house"
+    }
+   ],
+   "kid": "What happened to the famous house? Al-Arqam did not sell it for money. He made it a charity for his children and their children, and he wrote it down so that nobody would forget: {q} He even had two people sign as witnesses. His family lived there and looked after it for many years.",
+   "adult": "Al-Arqam made the house a charity for his descendants. His family kept the paper, and one of them read it out: it began with the name of Allah, declared the house protected because of its place near the Haram, and said: {q} Two witnesses were named. His children and grandchildren lived in it and let it until the time of the caliph Abu Ja'far al-Mansur, about ninety years after al-Arqam died. The caliph wanted it, and al-Arqam's grandson, a man past eighty, was put in prison and pressed until he gave up his share. The others then sold theirs.",
+   "word": [
+    "Waqf",
+    "Something given away for good, so that it keeps helping people."
+   ],
+   "think": "Al-Arqam wanted his house to go on doing good after him. What good thing would you like to leave behind?"
+  },
+  {
+   "v": 55,
+   "when": "55 AH",
+   "title": "Waiting for Sa'd",
+   "art": "ar_dusk",
+   "ssrc": "al-Tabaqat 3/185",
+   "kid": "Al-Arqam lived to be more than eighty. When he was dying, he had one wish. He wanted his old friend Sa'd ibn Abi Waqqas to lead his funeral prayer. But Sa'd was at his home outside Madinah. The governor did not want to wait, and said that he would lead the prayer himself. Al-Arqam's son said no. They waited, Sa'd came, and he prayed for the man who had once opened his door to all of them.",
+   "adult": "Al-Arqam asked that Sa'd ibn Abi Waqqas, another of the first Muslims, should lead his funeral prayer. Sa'd was at al-Aqiq, outside the city. Marwan, the governor of Madinah, objected: should a companion of the Messenger of Allah ﷺ be kept waiting for a man who was not there? He wished to lead the prayer himself. Al-Arqam's son Ubaydullah refused, and Banu Makhzum stood with him. Then Sa'd arrived and prayed over him. This was in 55 AH, in Madinah, and al-Arqam was in his eighties. Another report gives 53 AH.",
+   "word": [
+    "Janazah",
+    "The prayer Muslims pray for someone who has died."
+   ],
+   "think": "Whose dua would you like to have for you?"
+  }
+ ],
+ "lessons": [
+  {
+   "t": "Open your door for good",
+   "d": "One house, shared for Allah, helped Islam to grow."
+  },
+  {
+   "t": "Being early takes courage",
+   "d": "Al-Arqam believed when there were only a few Muslims."
+  },
+  {
+   "t": "Learn with friends",
+   "d": "Ammar and Suhayb went through the door together."
+  },
+  {
+   "t": "Listen, and change your plan",
+   "d": "He was ready to travel, and he stayed when he learned something better."
+  },
+  {
+   "t": "Give something that lasts",
+   "d": "He made his house a charity that no one could sell."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Where was the house of al-Arqam?",
+   "o": [
+    "Beside as-Safa in Makkah",
+    "In Jerusalem",
+    "At Quba",
+    "Beside the well of Badr"
+   ],
+   "a": 0,
+   "why": "It was very near the Ka'bah."
+  },
+  {
+   "q": "Who did Ammar meet at the door?",
+   "o": [
+    "Umar",
+    "Suhayb",
+    "Abu Talhah",
+    "Sa'd"
+   ],
+   "a": 1,
+   "why": "They went in together and both became Muslim."
+  },
+  {
+   "q": "How many Muslims were there when they came out into the open?",
+   "o": [
+    "Four",
+    "Ten",
+    "About forty",
+    "A thousand"
+   ],
+   "a": 2,
+   "why": "The books say that Umar was the last of the forty."
+  },
+  {
+   "q": "Why did al-Arqam want to go to Jerusalem?",
+   "o": [
+    "To buy a camel",
+    "To visit family",
+    "To fight a battle",
+    "To pray there"
+   ],
+   "a": 3,
+   "why": "But he stayed when the Prophet ﷺ told him about prayer in his mosque."
+  },
+  {
+   "q": "What did al-Arqam do with his house?",
+   "o": [
+    "He made it a charity",
+    "He sold it",
+    "He pulled it down",
+    "He gave it to a king"
+   ],
+   "a": 0,
+   "why": "He wrote that it must not be sold or inherited."
+  }
+ ],
+ "order": [
+  {
+   "t": "The house beside as-Safa",
+   "y": "The early years in Makkah"
+  },
+  {
+   "t": "Forty Muslims, and out into the open",
+   "y": "About 7 BH"
+  },
+  {
+   "t": "The sword he knew",
+   "y": "2 AH"
+  },
+  {
+   "t": "A house that belongs to no one",
+   "y": "Later in his life"
+  },
+  {
+   "t": "Waiting for Sa'd",
+   "y": "55 AH"
+  }
+ ],
+ "orderShow": [
+  2,
+  4,
+  0,
+  3,
+  1
+ ]
+}

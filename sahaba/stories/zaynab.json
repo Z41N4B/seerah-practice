@@ -1,0 +1,319 @@
+{
+ "short": "Zaynab",
+ "name": "Zaynab bint Muhammad ﷺ",
+ "ar": "زينب بنت محمد ﷺ",
+ "born": -23,
+ "died": 8,
+ "noAge": true,
+ "rad": "رضي الله عنها",
+ "src": "From Ibn Hisham's Sirah, Sahih al-Bukhari and Sahih Muslim",
+ "tnote": "Written from the classical books, in simple words: Sahih al-Bukhari (516, 3729), Sahih Muslim (543, 939), Musnad Ahmad (1876, 26362), Sunan Abi Dawud (2240, 2692), the Sirah of Ibn Hisham (volume 1, pages 651–659), al-Tabaqat of Ibn Sa'd (volume 8, pages 25–28), al-Isti'ab of Ibn Abd al-Barr (volume 4, pages 1853–1854) and Siyar A'lam al-Nubala of al-Dhahabi (volume 2, pages 246–250). The story of her journey, and of how she protected Abu al-As, comes from Ibn Ishaq, with gaps in its chains. In the story of Abu al-As in this app, his brother is called Amr; Ibn Ishaq calls him Kinanah. The year of her marriage is not certain, so this story does not show her age.",
+ "cover": {
+  "art": "al_necklace",
+  "quotes": [
+   {
+    "ar": "رَقَّ لَهَا رِقَّةً شَدِيدَةً",
+    "en": "His heart was filled with great tenderness for her.",
+    "by": "Aishah, about the Prophet ﷺ when he saw Zaynab's necklace (Musnad Ahmad 26362)"
+   }
+  ],
+  "kid": "Meet Zaynab, the eldest daughter of the Prophet ﷺ! She was brave, loyal and loving. Once she sent a necklace to help someone she loved, and when her father ﷺ saw it, he remembered something, and his heart became soft. Aishah said: {q} Come and find out why.",
+  "adult": "Zaynab was the first daughter of the Prophet ﷺ and Khadijah. She believed in her father from the start, lived through a long separation from her husband, and suffered on her journey to Madinah. Aishah described how the Prophet ﷺ felt when he saw the necklace that Zaynab had sent as a ransom: {q}",
+  "facts": [
+   "The eldest daughter of the Prophet ﷺ",
+   "Daughter of Khadijah",
+   "Wife of Abu al-As ibn al-Rabi'",
+   "Mother of Umamah and Ali"
+  ]
+ },
+ "scenes": [
+  {
+   "v": -23,
+   "when": "About 23 BH (ten years before the revelation)",
+   "title": "The first daughter",
+   "art": "hn_cover",
+   "ssrc": "al-Isti'ab 4/1853",
+   "kid": "Long before the angel came to him, Muhammad ﷺ and Khadijah had a baby girl. They named her Zaynab. Her father was about thirty years old. Later she had three little sisters: Ruqayyah, Umm Kulthum and Fatimah. Zaynab was the big sister!",
+   "adult": "One report says that Zaynab was born when the Prophet ﷺ was thirty, about ten years before the revelation. Ibn Abd al-Barr says that she was the eldest of his daughters, and that scholars really differed only about whether she or her brother al-Qasim was born first. Ibn Hisham thought that Ruqayyah was the eldest.",
+   "word": [
+    "Eldest",
+    "The one who was born first."
+   ],
+   "think": "What are some good things a big sister or brother can do?"
+  },
+  {
+   "v": -14,
+   "when": "Before the revelation (the books do not agree on the year)",
+   "title": "Khadijah's wish",
+   "art": "ar_feast",
+   "ssrc": "Ibn Hisham's Sirah 1/651",
+   "kid": "Khadijah had a sister called Halah, and Halah had a son, Abu al-As. He was a trader, and everyone trusted him. Khadijah loved him like her own son. She asked her husband if Zaynab could marry him, and he agreed. Khadijah gave Zaynab a beautiful necklace of her own for her wedding. Remember that necklace!",
+   "adult": "Abu al-As ibn al-Rabi' was the son of Khadijah's sister Halah, and one of the few men in Makkah known for wealth, honesty and trade together. Ibn Ishaq says that Khadijah thought of him as her own child, asked the Prophet ﷺ to marry Zaynab to him before the revelation, and that he did not go against her wishes. Al-Dhahabi thought that so early a date was unlikely, though he agreed that it was in Khadijah's lifetime. When Zaynab went to her new home, Khadijah gave her a necklace.",
+   "word": [
+    "Trustworthy",
+    "Someone who keeps what you give them safe, and tells the truth."
+   ],
+   "think": "Everyone trusted Abu al-As with their money. How do people come to trust someone?"
+  },
+  {
+   "v": -13,
+   "when": "About 13 BH (after the revelation)",
+   "title": "She believed, and he stayed loyal",
+   "art": "makkah",
+   "ssrc": "Ibn Hisham's Sirah 1/652",
+   "quotes": [
+    {
+     "ar": "لَا وَاللَّهِ، إِنِّي لَا أُفَارِقُ صَاحِبَتِي",
+     "en": "No, by Allah. I will not leave my wife.",
+     "by": "Abu al-As, to the men of Quraysh"
+    }
+   ],
+   "kid": "When Allah made her father a prophet, Zaynab believed him, and so did her mother and her sisters. But Abu al-As did not become a Muslim. Quraysh wanted to make the Prophet ﷺ sad. So they went to Abu al-As and said: Leave Zaynab, and we will marry you to any woman you like! He told them: {q} The Prophet ﷺ always spoke well of him for that.",
+   "adult": "Khadijah and her daughters believed as soon as the Prophet ﷺ was given his mission. Abu al-As held to the religion of his people. When the Prophet ﷺ began to call Quraysh openly, they said that he had been freed from the care of his daughters, and that they should be sent back to him to keep him busy. They offered Abu al-As any woman of Quraysh in place of Zaynab. He answered: {q} He added that he would not like to have any other woman of Quraysh instead of her. The Prophet ﷺ used to praise him as a son-in-law.",
+   "word": [
+    "Loyal",
+    "Staying true to someone, even when it is hard."
+   ],
+   "think": "Quraysh wanted to use Zaynab to hurt her father. How do you think she felt when her husband said no?"
+  },
+  {
+   "v": 2,
+   "when": "2 AH (after Badr)",
+   "title": "The necklace",
+   "art": "al_necklace",
+   "ssrc": "Musnad Ahmad 26362",
+   "quotes": [
+    {
+     "ar": "إِنْ رَأَيْتُمْ أَنْ تُطْلِقُوا لَهَا أَسِيرَهَا، وَتَرُدُّوا عَلَيْهَا الَّذِي لَهَا، فَافْعَلُوا",
+     "en": "If you think it right to free her prisoner for her, and give back to her what is hers, then do so.",
+     "by": "The Prophet ﷺ"
+    }
+   ],
+   "kid": "The Prophet ﷺ moved to Madinah, but Zaynab was still in Makkah. Then came the Battle of Badr. Abu al-As was on the side of Quraysh, and the Muslims took him prisoner! The families in Makkah sent money to free their men. Zaynab sent money too, and with it she sent her mother's necklace. Khadijah had passed away by then. When the Prophet ﷺ saw it, his heart was filled with tenderness. He did not order his companions. He asked them: {q} Yes, Messenger of Allah! they said. They freed Abu al-As and gave the necklace back.",
+   "adult": "Abu al-As had come to Badr with Quraysh and was captured. When the people of Makkah sent ransoms, Zaynab sent some money, and with it the necklace Khadijah had given her when she married. Aishah says that when the Prophet ﷺ saw it he was moved with great tenderness. He left the choice to those who had a right to the ransom: {q} They agreed at once. The Prophet ﷺ took a promise from Abu al-As that he would let Zaynab come to him. The editors of the Musnad call this chain good.",
+   "word": [
+    "Ransom",
+    "Money paid to set a prisoner free."
+   ],
+   "think": "Why do you think the necklace touched the heart of the Prophet ﷺ so much?"
+  },
+  {
+   "v": 2,
+   "when": "2 AH (about a month after Badr)",
+   "title": "A hard road to Madinah",
+   "art": "ar_howdah",
+   "ssrc": "Ibn Hisham's Sirah 1/653–655",
+   "quotes": [
+    {
+     "ar": "وَاللَّهِ لَا يَدْنُو مِنِّي رَجُلٌ إِلَّا وَضَعْتُ فِيهِ سَهْمًا",
+     "en": "By Allah, any man who comes near me will find my arrow in him.",
+     "by": "Kinanah, the brother of Abu al-As"
+    }
+   ],
+   "kid": "Abu al-As kept his promise. He told Zaynab to go to her father. His brother Kinanah put her on a camel and led her out of Makkah in the daytime. But some men of Quraysh were angry and chased them. One of them, Habbar, frightened Zaynab with his spear, and she was hurt. Kinanah knelt down with his bow and called out: {q} The men stepped back. Then they agreed that she should leave quietly. A few nights later, in the dark, Kinanah took her to Zayd ibn Harithah, who was waiting. At last she was with her father again.",
+   "adult": "The Prophet ﷺ sent Zayd ibn Harithah and a man of the Ansar to wait for her outside Makkah. Ibn Ishaq tells that Hind bint Utbah offered her help for the journey; Zaynab thought that she meant it, but was too afraid to admit that she was leaving. Kinanah ibn al-Rabi' led her out in daylight, and men of Quraysh caught up with them at Dhu Tuwa. Habbar ibn al-Aswad frightened her with his spear. It is reported that she was expecting a child, and that she lost it. Kinanah emptied his arrows in front of him and said: {q} Abu Sufyan persuaded him to go back and to take her out secretly once the talk had died down, so that Quraysh would not look weak. Some nights later he brought her to Zayd. Habbar later became a Muslim.",
+   "word": [
+    "Howdah",
+    "A small covered seat on a camel's back."
+   ],
+   "think": "Kinanah was not a Muslim, but he protected Zaynab. What good can you see in what he did?"
+  },
+  {
+   "v": 6,
+   "when": "6 AH (some say a little before Makkah was opened)",
+   "title": "I have given him protection",
+   "art": "ms_lamp",
+   "ssrc": "Ibn Hisham's Sirah 1/657–658",
+   "quotes": [
+    {
+     "ar": "أَيُّهَا النَّاسُ، إِنِّي قَدْ أَجَرْتُ أَبَا الْعَاصِ بْنَ الرَّبِيعِ",
+     "en": "Everyone! I have given my protection to Abu al-As ibn al-Rabi'.",
+     "by": "Zaynab"
+    },
+    {
+     "ar": "إِنَّهُ يُجِيرُ عَلَى الْمُسْلِمِينَ أَدْنَاهُمْ",
+     "en": "Even the least of the Muslims can give protection in the name of them all.",
+     "by": "The Prophet ﷺ"
+    }
+   ],
+   "kid": "Four years went by. Zaynab lived in Madinah, and Abu al-As lived in Makkah. One day he was coming home with a caravan full of other people's goods, and the Muslims captured it. He got away. In the night he came to Zaynab's door and asked her to keep him safe. In the morning, the Prophet ﷺ began the Fajr prayer. Then a voice called out from where the women were: {q} After the prayer, the Prophet ﷺ told the people that he had not known about it until he heard it, just like them. Then he said: {q} He told Zaynab to be good to her guest, but to remember that they could not live as husband and wife while he was not a Muslim.",
+   "adult": "Islam had separated Zaynab and Abu al-As. In Ibn Sa'd's account it was in 6 AH that a Muslim force captured a caravan of Quraysh coming from Sham, with the goods people had trusted to him. He came to Zaynab by night, asked for her protection, and she gave it. When the Prophet ﷺ had begun the dawn prayer, she called out from the women's place: {q} When he had finished, the Prophet ﷺ asked the people if they had heard what he had heard, and swore that he had known nothing of it until then. {q} He told his daughter to honour her guest, and that she was not lawful to him as a wife. In Ibn Sa'd's version he said that they gave protection to whoever she had protected.",
+   "word": [
+    "Protection",
+    "A promise to keep someone safe."
+   ],
+   "think": "One woman spoke up, and everyone kept her promise. When is it right to speak up?"
+  },
+  {
+   "v": 7,
+   "when": "7 AH",
+   "title": "Together again",
+   "art": "ar_coins",
+   "ssrc": "Sahih al-Bukhari 3729; Ibn Hisham's Sirah 1/658",
+   "quotes": [
+    {
+     "ar": "حَدَّثَنِي فَصَدَقَنِي، وَوَعَدَنِي فَوَفَى لِي",
+     "en": "He spoke to me and told me the truth, and he made me a promise and kept it.",
+     "by": "The Prophet ﷺ, about Abu al-As"
+    }
+   ],
+   "kid": "The Muslims gave everything back to Abu al-As, even an old water skin and a little piece of wood! He took it all to Makkah and gave every person what belonged to them. Does anyone still have something with me? he asked. No, they said. Then he told them: I bear witness that there is no god but Allah, and that Muhammad is His servant and His Messenger! He had waited, so that nobody could say he became a Muslim to keep their money. He went to Madinah, and Zaynab and Abu al-As were together again. The Prophet ﷺ said about him: {q}",
+   "adult": "The Prophet ﷺ asked those who had taken the goods if they would return them, and left it to them. They gave back everything, down to a water skin and the wooden pin of a load. In Makkah Abu al-As paid every owner, asked whether anyone was still owed anything, and then declared his Islam. He said that only one thing had stopped him from doing it in Madinah: the fear that they would think he wanted to take their property. Ibn Abbas said that the Prophet ﷺ returned Zaynab to him by their first marriage; al-Bukhari thought this stronger than the report of a new marriage. The Prophet ﷺ said about him: {q}",
+   "word": [
+    "Amanah",
+    "Something people trust you to look after."
+   ],
+   "think": "Abu al-As gave back every single thing. Is there something you have borrowed that you should return?"
+  },
+  {
+   "v": 7,
+   "when": "About 7 AH (the books give no exact date)",
+   "title": "Umamah on his shoulder",
+   "art": "uf_cover",
+   "ssrc": "Sahih al-Bukhari 516; Sahih Muslim 543",
+   "quotes": [
+    {
+     "ar": "فَإِذَا سَجَدَ وَضَعَهَا، وَإِذَا قَامَ حَمَلَهَا",
+     "en": "When he went down in sujud he put her down, and when he stood up he picked her up.",
+     "by": "Abu Qatadah al-Ansari, about the Prophet ﷺ and Umamah"
+    }
+   ],
+   "kid": "Zaynab had a little girl called Umamah. Her grandfather, the Prophet ﷺ, loved her very much. One day he came to lead the prayer in the mosque, and he was carrying Umamah on his shoulder! Abu Qatadah saw it and said: {q} He did not send her away or get cross. He prayed and looked after her at the same time.",
+   "adult": "Zaynab had two children: Ali, who died before he was grown, and Umamah. Abu Qatadah said that he saw the Prophet ﷺ leading the people in prayer with Umamah, the daughter of Zaynab, on his shoulder. {q} Scholars take from this that carrying a child in the prayer is allowed. Everyone who prayed behind him that day saw how he treated a little girl.",
+   "word": [
+    "Sujud",
+    "Putting your forehead on the ground for Allah in the prayer."
+   ],
+   "think": "How can we be kind to little children in the mosque?"
+  },
+  {
+   "v": 8,
+   "when": "The beginning of 8 AH",
+   "title": "The cloth from his waist",
+   "art": "tq_shroud",
+   "ssrc": "Sahih Muslim 939",
+   "quotes": [
+    {
+     "ar": "أَشْعِرْنَهَا إِيَّاهُ",
+     "en": "Wrap her in this, next to her body.",
+     "by": "The Prophet ﷺ"
+    }
+   ],
+   "kid": "Zaynab became ill, and she died when she was about thirty. It is said that she had never been well since she was hurt on the road to Madinah. Umm Atiyyah and other women washed her gently, as the Prophet ﷺ taught them. When they had finished, he gave them the cloth he wore around his own waist, and said: {q} It was his last gift to his eldest daughter.",
+   "adult": "Zaynab died at the beginning of 8 AH, at about thirty. Ibn Abd al-Barr passes on that the injury from her journey had never left her. Umm Atiyyah said that when Zaynab died, the Prophet ﷺ told the women to wash her an odd number of times, three or five, and to put camphor in the last washing. When they told him that they had finished, he gave them his waist-wrap and said: {q} They combed her hair into three plaits. The way Muslims wash those who have died is learned from this hadith. Some reports name Umm Kulthum instead; Ibn Hajar preferred Zaynab, who is named in Sahih Muslim.",
+   "word": [
+    "Camphor",
+    "A white, sweet-smelling substance."
+   ],
+   "think": "The Prophet ﷺ gave something of his own to stay close to her. What helps us remember people we love?"
+  }
+ ],
+ "lessons": [
+  {
+   "t": "Love your family",
+   "d": "Zaynab gave up her mother's necklace to help her husband."
+  },
+  {
+   "t": "Be brave and patient",
+   "d": "She was hurt on her journey, but she did not turn back."
+  },
+  {
+   "t": "Speak up to keep someone safe",
+   "d": "Her voice in the mosque protected Abu al-As."
+  },
+  {
+   "t": "Give back what is not yours",
+   "d": "Abu al-As returned everything before he said that he was a Muslim."
+  },
+  {
+   "t": "Be gentle with children",
+   "d": "The Prophet ﷺ carried little Umamah while he prayed."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Who gave Zaynab her necklace?",
+   "o": [
+    "Aishah",
+    "Fatimah",
+    "Her mother Khadijah",
+    "Hind"
+   ],
+   "a": 2,
+   "why": "It was a gift when Zaynab married."
+  },
+  {
+   "q": "What did Abu al-As say when Quraysh told him to leave Zaynab?",
+   "o": [
+    "No, I will not leave my wife",
+    "Yes, at once",
+    "Ask me next year",
+    "I will ask my brother"
+   ],
+   "a": 0,
+   "why": "The Prophet ﷺ praised him for it."
+  },
+  {
+   "q": "Who waited outside Makkah to take Zaynab to Madinah?",
+   "o": [
+    "Umar",
+    "Zayd ibn Harithah",
+    "Abu Talhah",
+    "Bilal"
+   ],
+   "a": 1,
+   "why": "The Prophet ﷺ had sent him with a man of the Ansar."
+  },
+  {
+   "q": "What did Zaynab call out at the dawn prayer?",
+   "o": [
+    "That it was time to eat",
+    "That a caravan had come",
+    "That she was going to Makkah",
+    "That she had given Abu al-As her protection"
+   ],
+   "a": 3,
+   "why": "And all the Muslims kept her promise."
+  },
+  {
+   "q": "Who did the Prophet ﷺ carry while he prayed?",
+   "o": [
+    "Umamah, Zaynab's daughter",
+    "Anas",
+    "Usamah",
+    "Abdullah"
+   ],
+   "a": 0,
+   "why": "He put her down for sujud and picked her up again."
+  }
+ ],
+ "order": [
+  {
+   "t": "Khadijah's wish",
+   "y": "Before the revelation"
+  },
+  {
+   "t": "The necklace",
+   "y": "2 AH, after Badr"
+  },
+  {
+   "t": "I have given him protection",
+   "y": "6 AH"
+  },
+  {
+   "t": "Together again",
+   "y": "7 AH"
+  },
+  {
+   "t": "The cloth from his waist",
+   "y": "8 AH"
+  }
+ ],
+ "orderShow": [
+  2,
+  4,
+  0,
+  3,
+  1
+ ]
+}

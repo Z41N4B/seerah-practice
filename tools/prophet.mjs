@@ -81,6 +81,7 @@ export default function prophetStory(STORY){
     ['kabshah',2],
     ['umm-mundhir',2],
     ['umm-waraqah',0],
+    ['arqam',1],['arqam',2],['arqam',5],['miqdad',3],['miqdad',5],['miqdad',7],['miqdad',8],['zaynab',7],['ruqayyah',5],['umm-kulthum',6],
     
     ['umar',0],['umar',1],['umar',2],
     ['uthman',1],['uthman',2],['uthman',3],
@@ -124,7 +125,7 @@ export default function prophetStory(STORY){
     });
     sc=grouped;
     STORY.prophet={short:'the Prophet ﷺ',name:'The Prophet Muhammad ﷺ',ar:'مُحَمَّدُ بْنُ عَبْدِ اللَّهِ',rad:'صلى الله عليه وسلم',born:-53,died:11,
-      tnote:'Each scene is taken from one Companion\'s story in this timeline, retold from the book صور من حياة الصحابة or from the English books Companions of the Prophet by Abdul Wahid Hamid and Great Women of Islam by Mahmood Ahmad Ghadanfar. Tap the button under a scene to read that Companion\'s whole story.',
+      tnote:'Each scene is taken from one Companion\'s story in this timeline, retold from the book صور من حياة الصحابة or from the English books Companions of the Prophet by Abdul Wahid Hamid and Great Women of Islam by Mahmood Ahmad Ghadanfar, or written from the classical books of hadith and history. Tap the button under a scene to read that Companion\'s whole story.',
       cover:{art:'pr_cover',
         kid:'This is the story of the Prophet ﷺ, told through the Companions who were with him. In each scene you meet one of them: a boy who looked after sheep, a young archer, a mother waiting for news, a soldier holding a banner. Put together, their stories follow the life of the Prophet ﷺ from Makkah to Madinah. Come and follow it, one scene at a time.',
         adult:'These are the scenes from the Companions\' stories in which they are with the Prophet ﷺ, set in time order. Together they tell the Seerah through the people who lived it beside him: in Makkah before and after the revelation, on the Hijra, and in Madinah up to his last years. Each scene is retold from that Companion\'s story, and its date is worked out from what the story tells, so the dates are approximate.',

@@ -5,14 +5,14 @@
  "rad": "صلى الله عليه وسلم",
  "born": -53,
  "died": 11,
- "tnote": "Each scene is taken from one Companion's story in this timeline, retold from the book صور من حياة الصحابة or from the English books Companions of the Prophet by Abdul Wahid Hamid and Great Women of Islam by Mahmood Ahmad Ghadanfar. Tap the button under a scene to read that Companion's whole story.",
+ "tnote": "Each scene is taken from one Companion's story in this timeline, retold from the book صور من حياة الصحابة or from the English books Companions of the Prophet by Abdul Wahid Hamid and Great Women of Islam by Mahmood Ahmad Ghadanfar, or written from the classical books of hadith and history. Tap the button under a scene to read that Companion's whole story.",
  "cover": {
   "art": "pr_cover",
   "kid": "This is the story of the Prophet ﷺ, told through the Companions who were with him. In each scene you meet one of them: a boy who looked after sheep, a young archer, a mother waiting for news, a soldier holding a banner. Put together, their stories follow the life of the Prophet ﷺ from Makkah to Madinah. Come and follow it, one scene at a time.",
   "adult": "These are the scenes from the Companions' stories in which they are with the Prophet ﷺ, set in time order. Together they tell the Seerah through the people who lived it beside him: in Makkah before and after the revelation, on the Hijra, and in Madinah up to his last years. Each scene is retold from that Companion's story, and its date is worked out from what the story tells, so the dates are approximate.",
   "facts": [
-   "271 scenes",
-   "From 98 Companions' stories",
+   "281 scenes",
+   "From 103 Companions' stories",
    "In time order"
   ],
   "quotes": []
@@ -581,7 +581,7 @@
     "Tasdiq",
     "Believing someone and saying they are telling the truth."
    ],
-   "n": 240
+   "n": 250
   },
   {
    "from": "masud",
@@ -608,6 +608,26 @@
    ],
    "think": "Abdullah learned by watching the Prophet ﷺ every day. Who do you learn good manners from?",
    "n": 8
+  },
+  {
+   "from": "arqam",
+   "fi": 1,
+   "fname": "Al-Arqam ibn Abi al-Arqam",
+   "v": -12,
+   "when": "The early years in Makkah (the books give no exact date)",
+   "art": "ub_house",
+   "parts": null,
+   "title": "The house beside as-Safa",
+   "pg": "",
+   "ssrc": "al-Tabaqat 3/183",
+   "kid": "The Muslims needed a place to meet, away from the people who hurt them. Al-Arqam had a house beside as-Safa, very near the Ka'bah. He gave it to them to use. The Prophet ﷺ sat there with his companions and invited people to Islam. Many people became Muslim inside that house. People began to call it the House of Islam.",
+   "adult": "His house stood beside as-Safa, a short walk from the Ka'bah. Ibn Abd al-Barr says that the Prophet ﷺ was there out of sight of Quraysh, calling people to Islam, and that a large number became Muslim in it. Al-Arqam's own clan was among the strongest enemies of Islam. The house became so well known that the books date people's Islam by it: they say that someone became a Muslim before the Prophet ﷺ entered the house of al-Arqam, or after it. It was called the House of Islam.",
+   "word": [
+    "As-Safa",
+    "A small hill beside the Ka'bah. Pilgrims walk between as-Safa and al-Marwah."
+   ],
+   "think": "Al-Arqam shared his home to help others learn. What do you have that you could share?",
+   "n": 228
   },
   {
    "from": "abu-dharr",
@@ -644,6 +664,33 @@
    ],
    "think": "Abu Dharr started with his own family. Who could you share good things with first?",
    "n": 49
+  },
+  {
+   "from": "arqam",
+   "fi": 2,
+   "fname": "Al-Arqam ibn Abi al-Arqam",
+   "v": -11,
+   "when": "The early years in Makkah",
+   "art": "ah_door",
+   "parts": null,
+   "title": "Two men at the door",
+   "pg": "",
+   "ssrc": "al-Tabaqat 3/187",
+   "quotes": [
+    {
+     "ar": "أَرَدْتُ أَنْ أَدْخُلَ عَلَى مُحَمَّدٍ فَأَسْمَعَ كَلَامَهُ",
+     "en": "I want to go in to Muhammad and hear what he says.",
+     "by": "Ammar ibn Yasir"
+    }
+   ],
+   "kid": "One day Ammar ibn Yasir came to the door of the house. Someone was already standing there. It was Suhayb! What do you want? asked Ammar. What do you want? asked Suhayb. Ammar told him the truth: {q} Suhayb said: That is what I want too! So they went in together. The Prophet ﷺ told them about Islam, and they both became Muslim. They stayed until evening. Then they slipped out quietly, so that nobody would see them.",
+   "adult": "Ammar said that he met Suhayb at the door of the house of al-Arqam, while the Prophet ﷺ was inside. Each asked the other what he wanted, and Ammar answered first: {q} Suhayb wanted the same. They went in, the Prophet ﷺ explained Islam to them, and they accepted it. They stayed there for the rest of the day and left in the evening, keeping out of sight. Mus'ab ibn Umayr also became a Muslim in this house, and hid it at first from his mother and his people. Four brothers, Aqil, Amir, Iyas and Khalid, the sons of al-Bukayr, accepted Islam there together.",
+   "word": [
+    "Companion",
+    "Someone who met the Prophet ﷺ, believed in him, and died as a Muslim."
+   ],
+   "think": "Ammar and Suhayb were both a little afraid, but they went in together. When has a friend made you braver?",
+   "n": 229
   },
   {
    "from": "tufayl",
@@ -780,7 +827,7 @@
     "Nusrah",
     "Helping and defending someone who is in the right."
    ],
-   "n": 241
+   "n": 251
   },
   {
    "from": "umm-maktum",
@@ -938,7 +985,7 @@
     "Izzah",
     "Strength and honour that come from Allah."
    ],
-   "n": 228
+   "n": 238
   },
   {
    "from": "abu-bakr",
@@ -963,7 +1010,7 @@
     "Sayyid",
     "A respected leader. Umar used it for both Abu Bakr and Bilal."
    ],
-   "n": 242
+   "n": 252
   },
   {
    "from": "tufayl",
@@ -1200,7 +1247,7 @@
     "Himayah",
     "Protecting someone."
    ],
-   "n": 268
+   "n": 278
   },
   {
    "from": "asma",
@@ -1329,7 +1376,7 @@
     "Amanah",
     "Something trusted to you, to keep safe and give back."
    ],
-   "n": 234
+   "n": 244
   },
   {
    "from": "abu-bakr",
@@ -1354,7 +1401,7 @@
     "Hijra",
     "Leaving your home for the sake of Allah. Here it means the Prophet's ﷺ move from Makkah to Madinah."
    ],
-   "n": 243
+   "n": 253
   },
   {
    "from": "muadh",
@@ -1958,7 +2005,7 @@
     "Tahnik",
     "Rubbing a little chewed date on a newborn baby's gums."
    ],
-   "n": 251
+   "n": 261
   },
   {
    "from": "ammar",
@@ -1983,7 +2030,7 @@
      "by": "Abu Sa'id al-Khudri (Sahih al-Bukhari 447)"
     }
    ],
-   "n": 263
+   "n": 273
   },
   {
    "from": "saad",
@@ -2529,6 +2576,60 @@
    "n": 227
   },
   {
+   "from": "miqdad",
+   "fi": 3,
+   "fname": "Al-Miqdad ibn Amr",
+   "v": 2,
+   "when": "2 AH (just before Badr)",
+   "art": "ub_badr",
+   "parts": null,
+   "title": "We will not say that",
+   "pg": "",
+   "ssrc": "Sahih al-Bukhari 3952",
+   "quotes": [
+    {
+     "ar": "وَلَكِنَّا نُقَاتِلُ عَنْ يَمِينِكَ وَعَنْ شِمَالِكَ وَبَيْنَ يَدَيْكَ وَخَلْفَكَ",
+     "en": "But we will fight on your right and on your left, in front of you and behind you.",
+     "by": "Al-Miqdad, to the Prophet ﷺ"
+    }
+   ],
+   "kid": "The Muslims had come out to meet a caravan. Now a whole army was coming towards them! The Prophet ﷺ asked his companions what they thought. Al-Miqdad stood up. Long ago, he said, the people of Musa, peace be upon him, told him to go and fight with his Lord while they sat and waited. We will not say that to you! {q} The face of the Prophet ﷺ lit up with joy.",
+   "adult": "When news came that Quraysh were marching to protect their caravan, the Prophet ﷺ asked the people for their advice. Abu Bakr and Umar spoke well. Then al-Miqdad said that they would not answer him as the people of Musa, peace be upon him, had answered their prophet, when they told him to go with his Lord and fight while they stayed sitting (see the Qur'an, 5:24). {q} Ibn Mas'ud was there: he saw the face of the Prophet ﷺ shine, and saw how happy the words had made him. In Ibn Ishaq's account al-Miqdad added that they would go with him as far as Bark al-Ghimad, a place very far away, and the Prophet ﷺ spoke well of him and prayed for him.",
+   "word": [
+    "Shura",
+    "Asking people for their advice before you decide."
+   ],
+   "think": "A few good words can make someone very happy. Who could you say kind, strong words to today?",
+   "n": 231
+  },
+  {
+   "from": "ruqayyah",
+   "fi": 5,
+   "fname": "Ruqayyah bint Muhammad ﷺ",
+   "v": 2,
+   "when": "2 AH (just before Badr)",
+   "art": "ae_lamp",
+   "parts": null,
+   "title": "Uthman stays with her",
+   "pg": "",
+   "ssrc": "Sahih al-Bukhari 3130",
+   "quotes": [
+    {
+     "ar": "إِنَّ لَكَ أَجْرَ رَجُلٍ مِمَّنْ شَهِدَ بَدْرًا وَسَهْمَهُ",
+     "en": "You will have the reward of a man who was at Badr, and his share.",
+     "by": "The Prophet ﷺ, to Uthman"
+    }
+   ],
+   "kid": "Ruqayyah became very ill, just when the Muslims were getting ready to go to Badr. Uthman wanted to go with them. But the Prophet ﷺ told him to stay at home and look after her. He said to him: {q} Looking after someone who is ill was just as important as going to the battle!",
+   "adult": "As the Prophet ﷺ was preparing to go out to Badr, Ruqayyah fell ill. Ibn Shihab says that it was measles. The Prophet ﷺ left Uthman behind to care for her, and left young Usamah ibn Zayd with him. Years later people held it against Uthman that he had missed Badr, and Ibn Umar explained that he had been caring for the daughter of the Messenger of Allah ﷺ, who had told him: {q} Ibn Abd al-Barr says that the historians all agree on this.",
+   "word": [
+    "Reward",
+    "The good that Allah gives for what we do."
+   ],
+   "think": "How can you help someone at home who is not feeling well?",
+   "n": 236
+  },
+  {
    "from": "umar",
    "fi": 1,
    "fname": "Umar ibn al-Khattab",
@@ -2556,7 +2657,7 @@
     "Ilm",
     "Knowledge, especially of the religion."
    ],
-   "n": 229
+   "n": 239
   },
   {
    "from": "uthman",
@@ -2581,7 +2682,7 @@
     "Nur",
     "Light."
    ],
-   "n": 231
+   "n": 241
   },
   {
    "from": "ali",
@@ -2606,7 +2707,7 @@
     "Kunyah",
     "A nickname that begins with Abu or Umm."
    ],
-   "n": 235
+   "n": 245
   },
   {
    "from": "abu-ubayda",
@@ -3355,6 +3456,38 @@
    "n": 222
   },
   {
+   "from": "miqdad",
+   "fi": 5,
+   "fname": "Al-Miqdad ibn Amr",
+   "v": 3,
+   "when": "In Madinah (the books give no year)",
+   "art": "ah_milk",
+   "parts": null,
+   "title": "The milk that was gone",
+   "pg": "",
+   "ssrc": "Sahih Muslim 2055",
+   "quotes": [
+    {
+     "ar": "اللَّهُمَّ أَطْعِمْ مَنْ أَطْعَمَنِي، وَأَسْقِ مَنْ أَسْقَانِي",
+     "en": "O Allah, feed the one who feeds me, and give drink to the one who gives me drink.",
+     "by": "The Prophet ﷺ"
+    },
+    {
+     "ar": "مَا هَذِهِ إِلَّا رَحْمَةٌ مِنَ اللَّهِ",
+     "en": "This is nothing but a mercy from Allah.",
+     "by": "The Prophet ﷺ"
+    }
+   ],
+   "kid": "Al-Miqdad and two friends were so hungry that they could hardly see or hear. The Prophet ﷺ took them home. He had three goats, and they all shared the milk. Every night they kept some for the Prophet ﷺ. One night, al-Miqdad had a bad thought: he will eat somewhere else, he does not need it. And he drank it all! Straight away he was sorry. He could not sleep. The Prophet ﷺ came home, and the cup was empty. Al-Miqdad was afraid that he would be angry. But the Prophet ﷺ looked up and said: {q} Al-Miqdad jumped up and went to the goats. It was the middle of the night, but they were all full of milk! He filled a big bowl, and the Prophet ﷺ drank. Al-Miqdad laughed so much that he fell over, and told him everything. The Prophet ﷺ said: {q} And he said they should have woken the others to share it.",
+   "adult": "Al-Miqdad tells this story about himself. He and two companions were weak with hunger, and no one was able to take them in. The Prophet ﷺ brought them to his home, where there were three goats, and told them to share the milk. They kept his part for him each night, and he would come in and greet them softly, so that those awake could hear and those asleep did not wake. One night Shaytan whispered to al-Miqdad that the Ansar would feed the Prophet ﷺ, and he drank his share. Then he was filled with regret and fear. The Prophet ﷺ came in, prayed, found nothing in the cup, and raised his head. Al-Miqdad was sure that he would pray against him. Instead he said: {q} Al-Miqdad took a knife and went to slaughter the fattest goat for him, but found all of them full of milk. He milked them until the bowl foamed. When the Prophet ﷺ had drunk his fill, al-Miqdad laughed until he fell to the ground, and confessed. The Prophet ﷺ said: {q} He asked why al-Miqdad had not told him, so that they could have woken their two companions to have some too.",
+   "word": [
+    "Regret",
+    "Feeling sorry for something you did."
+   ],
+   "think": "The Prophet ﷺ made a kind dua when he could have been angry. What could you say next time someone takes something of yours?",
+   "n": 232
+  },
+  {
    "from": "aisha",
    "fi": 3,
    "fname": "Aishah bint Abi Bakr",
@@ -3382,7 +3515,7 @@
     "Mulatafah",
     "Being playful and kind with your family."
    ],
-   "n": 253
+   "n": 263
   },
   {
    "from": "zayd-h",
@@ -3830,7 +3963,7 @@
     "Rayhanah",
     "A sweet-smelling flower or herb."
    ],
-   "n": 238
+   "n": 248
   },
   {
    "from": "masud",
@@ -4420,6 +4553,38 @@
    "n": 225
   },
   {
+   "from": "arqam",
+   "fi": 5,
+   "fname": "Al-Arqam ibn Abi al-Arqam",
+   "v": 5,
+   "when": "In Madinah (the books give no year)",
+   "art": "pr_cover",
+   "parts": null,
+   "title": "The journey he did not make",
+   "pg": "",
+   "ssrc": "Siyar 2/479–480",
+   "quotes": [
+    {
+     "ar": "مَا يُخْرِجُكَ؟ حَاجَةٌ أَوْ تِجَارَةٌ؟",
+     "en": "What takes you there? Something you need, or trade?",
+     "by": "The Prophet ﷺ"
+    },
+    {
+     "ar": "الصَّلَاةُ فِي مَسْجِدِي خَيْرٌ مِنْ أَلْفِ صَلَاةٍ فِيمَا سِوَاهُ، إِلَّا الْمَسْجِدَ الْحَرَامَ",
+     "en": "A prayer in my mosque is better than a thousand prayers anywhere else, except in al-Masjid al-Haram.",
+     "by": "The Prophet ﷺ"
+    }
+   ],
+   "kid": "One day al-Arqam packed his bags. He was going on a long journey, all the way to Jerusalem! He came to say goodbye to the Prophet ﷺ, who asked him: {q} No, Prophet of Allah, said al-Arqam. I only want to pray there. The Prophet ﷺ told him: {q} So al-Arqam sat down, and he did not go. The mosque he needed was right there in Madinah.",
+   "adult": "Al-Arqam prepared for a journey to Jerusalem, and when everything was ready he came to say goodbye. The Prophet ﷺ asked: {q} Neither, he said: he wanted to pray in the mosque of Jerusalem. The Prophet ﷺ answered: {q} Al-Arqam sat down and gave up the journey. Al-Hakim and al-Dhahabi called this report sound, though a later editor questioned two of the men who passed it on. The saying about prayer in the Prophet's ﷺ mosque is also in Sahih al-Bukhari (1190), in nearly the same words.",
+   "word": [
+    "Al-Masjid al-Haram",
+    "The mosque around the Ka'bah in Makkah."
+   ],
+   "think": "Al-Arqam changed his plan as soon as he learned something better. Is that easy or hard?",
+   "n": 230
+  },
+  {
    "from": "aisha",
    "fi": 4,
    "fname": "Aishah bint Abi Bakr",
@@ -4442,7 +4607,7 @@
     "Tayammum",
     "Wiping the face and hands with clean earth when there is no water for wudu."
    ],
-   "n": 254
+   "n": 264
   },
   {
    "from": "zubayr",
@@ -4472,7 +4637,7 @@
      "by": "The Prophet ﷺ, to az-Zubayr (Sahih al-Bukhari 3720)"
     }
    ],
-   "n": 259
+   "n": 269
   },
   {
    "from": "saad-muadh",
@@ -4504,7 +4669,7 @@
      "from": "saad-muadh",
      "fi": 1,
      "fname": "Sa'd ibn Mu'adh",
-     "n": 261
+     "n": 271
     },
     {
      "v": 5,
@@ -4528,7 +4693,7 @@
      "from": "saad-muadh",
      "fi": 2,
      "fname": "Sa'd ibn Mu'adh",
-     "n": 262
+     "n": 272
     }
    ],
    "title": "\"Stand for your chief\" · The Throne shook",
@@ -4557,7 +4722,7 @@
      "by": "The Prophet ﷺ (Musnad Ahmad 17561)"
     }
    ],
-   "n": 264
+   "n": 274
   },
   {
    "from": "umm-habiba",
@@ -5179,6 +5344,33 @@
    "n": 226
   },
   {
+   "from": "miqdad",
+   "fi": 7,
+   "fname": "Al-Miqdad ibn Amr",
+   "v": 6,
+   "when": "In Madinah (the books give no year)",
+   "art": "ar_feast",
+   "parts": null,
+   "title": "A marriage no one expected",
+   "pg": "",
+   "ssrc": "al-Tabaqat 3/120",
+   "quotes": [
+    {
+     "ar": "لَكِنِّي أُزَوِّجُكَ ضُبَاعَةَ ابْنَةَ الزُّبَيْرِ بْنِ عَبْدِ الْمُطَّلِبِ",
+     "en": "But I will marry you to Duba'ah, the daughter of az-Zubayr ibn Abd al-Muttalib.",
+     "by": "The Prophet ﷺ"
+    }
+   ],
+   "kid": "Al-Miqdad wanted to get married. He asked a man of Quraysh for his daughter, but the man said no. Al-Miqdad was not from a great family of Makkah. He was sad, and told the Prophet ﷺ. The Prophet ﷺ said: {q} Do you know who Duba'ah was? She was the Prophet's ﷺ own cousin! They married, and they had a son, Abdullah, and a daughter, Karimah.",
+   "adult": "Ibn Sa'd reports that al-Miqdad asked to marry into a family of Quraysh and was refused, and that the Prophet ﷺ told him: {q} Duba'ah was the daughter of the Prophet's ﷺ uncle. The report of the refusal has a gap in its chain, but the marriage itself is certain: Sahih al-Bukhari (5089) mentions that she was the wife of al-Miqdad. Al-Bukhari placed that hadith in a chapter about people being equal in religion. An outsider with no tribe in Makkah had married into the family of the Prophet ﷺ.",
+   "word": [
+    "Equal",
+    "Having the same worth."
+   ],
+   "think": "What makes a person great: their family, or their faith and good character?",
+   "n": 233
+  },
+  {
    "from": "uthman",
    "fi": 2,
    "fname": "Uthman ibn Affan",
@@ -5201,7 +5393,7 @@
     "Bay'ah",
     "A pledge: a solemn promise."
    ],
-   "n": 232
+   "n": 242
   },
   {
    "from": "aisha",
@@ -5226,7 +5418,7 @@
     "Bara'ah",
     "Being declared innocent."
    ],
-   "n": 255
+   "n": 265
   },
   {
    "from": "umm-salama",
@@ -5251,7 +5443,7 @@
     "Mashwarah",
     "Asking for advice, and giving good advice."
    ],
-   "n": 256
+   "n": 266
   },
   {
    "from": "umm-habiba",
@@ -5623,6 +5815,33 @@
    "n": 208
   },
   {
+   "from": "zaynab",
+   "fi": 7,
+   "fname": "Zaynab bint Muhammad ﷺ",
+   "v": 7,
+   "when": "About 7 AH (the books give no exact date)",
+   "art": "uf_cover",
+   "parts": null,
+   "title": "Umamah on his shoulder",
+   "pg": "",
+   "ssrc": "Sahih al-Bukhari 516; Sahih Muslim 543",
+   "quotes": [
+    {
+     "ar": "فَإِذَا سَجَدَ وَضَعَهَا، وَإِذَا قَامَ حَمَلَهَا",
+     "en": "When he went down in sujud he put her down, and when he stood up he picked her up.",
+     "by": "Abu Qatadah al-Ansari, about the Prophet ﷺ and Umamah"
+    }
+   ],
+   "kid": "Zaynab had a little girl called Umamah. Her grandfather, the Prophet ﷺ, loved her very much. One day he came to lead the prayer in the mosque, and he was carrying Umamah on his shoulder! Abu Qatadah saw it and said: {q} He did not send her away or get cross. He prayed and looked after her at the same time.",
+   "adult": "Zaynab had two children: Ali, who died before he was grown, and Umamah. Abu Qatadah said that he saw the Prophet ﷺ leading the people in prayer with Umamah, the daughter of Zaynab, on his shoulder. {q} Scholars take from this that carrying a child in the prayer is allowed. Everyone who prayed behind him that day saw how he treated a little girl.",
+   "word": [
+    "Sujud",
+    "Putting your forehead on the ground for Allah in the prayer."
+   ],
+   "think": "How can we be kind to little children in the mosque?",
+   "n": 235
+  },
+  {
    "from": "ali",
    "fi": 3,
    "fname": "Ali ibn Abi Talib",
@@ -5645,7 +5864,7 @@
     "Rayah",
     "A banner, carried in front of an army."
    ],
-   "n": 236
+   "n": 246
   },
   {
    "from": "muadh",
@@ -6472,6 +6691,33 @@
    "n": 221
   },
   {
+   "from": "miqdad",
+   "fi": 8,
+   "fname": "Al-Miqdad ibn Amr",
+   "v": 8,
+   "when": "In Madinah (the books give no year)",
+   "art": "ub_tents",
+   "parts": null,
+   "title": "How did you find being a leader?",
+   "pg": "",
+   "ssrc": "Siyar 1/387–388",
+   "quotes": [
+    {
+     "ar": "كَيْفَ وَجَدْتَ الْإِمَارَةَ؟",
+     "en": "How did you find being a leader?",
+     "by": "The Prophet ﷺ"
+    }
+   ],
+   "kid": "Once the Prophet ﷺ put al-Miqdad in charge of a group. When he came back, the Prophet ﷺ asked him: {q} Al-Miqdad was honest. He had started to feel that everybody else was his servant! He did not like that feeling at all. He said that he would never be in charge of people again, for as long as he lived.",
+   "adult": "The Prophet ﷺ sent al-Miqdad out in charge of others, and when he came back asked him: {q} Al-Miqdad answered that he had begun to think that all the people were his servants, and swore that he would never take charge of anything again as long as he lived. Al-Hakim (5488) gives a similar report, which he and al-Dhahabi called sound. He did not blame anyone else. He had looked into his own heart and seen what power was doing to it.",
+   "word": [
+    "Humble",
+    "Not thinking that you are better than others."
+   ],
+   "think": "How should a leader treat the people he leads?",
+   "n": 234
+  },
+  {
    "from": "hasan",
    "fi": 1,
    "fname": "Al-Hasan ibn Ali",
@@ -6494,7 +6740,7 @@
     "Sulh",
     "Making peace between people."
    ],
-   "n": 239
+   "n": 249
   },
   {
    "from": "ibn-zubayr",
@@ -6519,7 +6765,7 @@
     "Bay'ah",
     "A pledge: a promise of loyalty."
    ],
-   "n": 252
+   "n": 262
   },
   {
    "from": "umm-habiba",
@@ -6544,7 +6790,7 @@
     "Wala'",
     "Loyalty to Allah and His Messenger ﷺ."
    ],
-   "n": 257
+   "n": 267
   },
   {
    "from": "khalid",
@@ -6569,7 +6815,7 @@
      "by": "The Prophet ﷺ, on the day of Mu'tah (Sahih al-Bukhari 4262)"
     }
    ],
-   "n": 260
+   "n": 270
   },
   {
    "from": "husayn",
@@ -6594,7 +6840,7 @@
      "by": "The Prophet ﷺ (Sahih al-Bukhari 3753)"
     }
    ],
-   "n": 265
+   "n": 275
   },
   {
    "from": "abbas-am",
@@ -6624,7 +6870,7 @@
      "by": "Al-Abbas (Sahih Muslim 1775)"
     }
    ],
-   "n": 269
+   "n": 279
   },
   {
    "from": "abu-ubayda",
@@ -7340,6 +7586,33 @@
    "n": 209
   },
   {
+   "from": "umm-kulthum",
+   "fi": 6,
+   "fname": "Umm Kulthum bint Muhammad ﷺ",
+   "v": 9,
+   "when": "Sha'ban, 9 AH",
+   "art": "sl_cloak",
+   "parts": null,
+   "title": "Tears at her grave",
+   "pg": "",
+   "ssrc": "Sahih al-Bukhari 1285, 1342",
+   "quotes": [
+    {
+     "ar": "فَرَأَيْتُ عَيْنَيْهِ تَدْمَعَانِ",
+     "en": "And I saw his eyes filled with tears.",
+     "by": "Anas ibn Malik"
+    }
+   ],
+   "kid": "In the ninth year after the Hijra, Umm Kulthum died. Her sisters Ruqayyah and Zaynab had died before her. The Prophet ﷺ led her funeral prayer, and then he sat beside her grave. Anas was there, and he said: {q} Abu Talhah went down into the grave to lay her gently in her place. The Prophet ﷺ was the best and strongest of people, and he cried because he loved his daughter. Crying when we are sad is not wrong. It is a mercy.",
+   "adult": "Umm Kulthum died in Sha'ban of 9 AH. Ibn Sa'd says that Asma bint Umays and Safiyyah bint Abd al-Muttalib washed her, and in another report women of the Ansar, among them Umm Atiyyah. The Prophet ﷺ led the prayer for her. Anas said that they were present at the burial of a daughter of the Prophet ﷺ, and that he was sitting by the grave. {q} Abu Talhah went down into it. Al-Bukhari does not name the daughter; Ibn Sa'd, Ibn Abd al-Barr and Ibn Hajar say that it was Umm Kulthum. Of all his children, only Fatimah was still alive after his death.",
+   "word": [
+    "Sha'ban",
+    "The month before Ramadan."
+   ],
+   "think": "The Prophet ﷺ showed that he was sad. Who can you talk to when you feel sad?",
+   "n": 237
+  },
+  {
    "from": "uthman",
    "fi": 3,
    "fname": "Uthman ibn Affan",
@@ -7362,7 +7635,7 @@
     "Infaq",
     "Spending your money for the sake of Allah."
    ],
-   "n": 233
+   "n": 243
   },
   {
    "from": "ali",
@@ -7387,7 +7660,7 @@
     "Khalifah",
     "Someone left in charge in your place."
    ],
-   "n": 237
+   "n": 247
   },
   {
    "from": "abu-bakr",
@@ -7412,7 +7685,7 @@
     "Sadaqa",
     "Charity, given for Allah's sake."
    ],
-   "n": 244
+   "n": 254
   },
   {
    "from": "muawiyah",
@@ -7437,7 +7710,7 @@
     "Katib",
     "A writer or scribe."
    ],
-   "n": 250
+   "n": 260
   },
   {
    "from": "umm-habiba",
@@ -7467,7 +7740,7 @@
     "Sunnah prayers",
     "Extra prayers the Prophet ﷺ prayed before and after the five daily prayers."
    ],
-   "n": 258
+   "n": 268
   },
   {
    "from": "abbas-am",
@@ -7492,7 +7765,7 @@
      "by": "The Prophet ﷺ (Sahih Muslim 983)"
     }
    ],
-   "n": 270
+   "n": 280
   },
   {
    "from": "habib",
@@ -7672,7 +7945,7 @@
      "from": "jarir",
      "fi": 0,
      "fname": "Jarir ibn Abdullah al-Bajali",
-     "n": 266
+     "n": 276
     },
     {
      "v": 10,
@@ -7696,7 +7969,7 @@
      "from": "jarir",
      "fi": 1,
      "fname": "Jarir ibn Abdullah al-Bajali",
-     "n": 267
+     "n": 277
     }
    ],
    "title": "Always a smile · \"Make him steady\"",
@@ -7730,7 +8003,7 @@
     "Imam",
     "The one who leads the prayer."
    ],
-   "n": 245
+   "n": 255
   },
   {
    "from": "usama",
@@ -7892,7 +8165,7 @@
      "from": "abu-bakr",
      "fi": 6,
      "fname": "Abu Bakr al-Siddiq",
-     "n": 246
+     "n": 256
     },
     {
      "v": 11.5,
@@ -7916,7 +8189,7 @@
      "from": "abu-bakr",
      "fi": 7,
      "fname": "Abu Bakr al-Siddiq",
-     "n": 247
+     "n": 257
     },
     {
      "v": 12,
@@ -7940,7 +8213,7 @@
      "from": "abu-bakr",
      "fi": 8,
      "fname": "Abu Bakr al-Siddiq",
-     "n": 248
+     "n": 258
     }
    ],
    "title": "When the Prophet ﷺ passed away · Standing firm · Saving the Qur'an",
@@ -7969,7 +8242,7 @@
     "Adl",
     "Justice: being fair to everyone."
    ],
-   "n": 230
+   "n": 240
   },
   {
    "from": "abu-bakr",
@@ -7987,7 +8260,7 @@
     "Siddiq",
     "One who believes and tells the truth. It was Abu Bakr's title."
    ],
-   "n": 249
+   "n": 259
   },
   {
    "from": "utbah",
