@@ -2,7 +2,7 @@
  "short": "Umayr ibn Sa'd",
  "name": "Umayr ibn Sa'd al-Ansari",
  "ar": "عمير بن سعد الأنصاري",
- "born": -3,
+ "born": -8,
  "died": 22,
  "noAge": true,
  "rad": "رضي الله عنه",
@@ -27,7 +27,7 @@
  },
  "scenes": [
   {
-   "v": 0,
+   "v": 2,
    "when": "About 1 BH to 8 AH (worked out: before Tabuk; the book gives no year)",
    "pg": "238–239",
    "title": "A kind stepfather",

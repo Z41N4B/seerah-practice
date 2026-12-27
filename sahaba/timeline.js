@@ -375,7 +375,7 @@
     h+='</ul>';
     h+='<h3>Scenes from the book</h3>';
     h+='<div id="sceneList"><p class="todo">Loading the scenes…</p></div>';
-    h+='<h3>About these dates</h3><p class="todo">Birth: '+(p.bornNote?'sources differ: '+p.bornNote+'. The line fades in between the two possible years':'an estimate')+'. Death: '+(p.dApprox?'approximate':'fairly well recorded')+'. The year each person became Muslim is often an estimate too, and the order of the very first Muslims differs between sources.</p>';
+    h+='<h3>About these dates</h3><p class="todo">Birth: '+(p.bornNote?'sources differ: '+p.bornNote+'. The line fades in between the two possible years':'an estimate')+'. Death: '+(p.diedNote?'sources differ: '+p.diedNote:p.dApprox?'approximate':'fairly well recorded')+'. The year each person became Muslim is often an estimate too, and the order of the very first Muslims differs between sources.</p>';
     if(p.page){h+='<p class="meta" style="margin-top:12px">Suwar min Hayat al-Sahaba · page '+p.page+'</p>'}
     else if(p.src){h+='<p class="meta" style="margin-top:12px">'+p.src+'</p>'}
     if(!sheet.classList.contains('open')){sheetFrom=document.activeElement}
