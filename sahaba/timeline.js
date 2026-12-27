@@ -7,7 +7,7 @@
   function $(id){return document.getElementById(id)}
   /* last: people born after this year are left out, when that is before the end of the ruler. */
   /* The years each zoom shows, and how far apart the years on the ruler are. */
-  var RANGES={all:{lo:-75,hi:310,step:50},sahaba:{lo:-75,hi:100,step:25},prophet:{lo:-55,hi:15,last:11,step:10}};
+  var RANGES={all:{lo:-75,hi:310,step:50},sahaba:{lo:-75,hi:100,step:25},prophet:{lo:-55,hi:15,last:11,step:10},hijra:{lo:-75,hi:3,last:0,step:25}};
   function label(v){return v<0?(-v)+' BH':(v===0?'Hijra':v+' AH')}
   function islamLine(p){
     if(p.prophet){return 'First revelation: about '+label(-13)+' · at the age of 40'}
@@ -54,7 +54,7 @@
   /* ===== The chart ===== */
   var range=RANGES.all, shown=[], heads=[], laneW=600;
   function pct(v){return (v-range.lo)/(range.hi-range.lo)*100}
-  function inRange(p,r){return p.died>=r.lo&&p.born<=(r.last||r.hi)}
+  function inRange(p,r){return p.died>=r.lo&&p.born<=(r.last!=null?r.last:r.hi)}
   /* A person's life: the bar fades where a year is only an estimate, and slowly where sources differ on the birth year. */
   function lifeHtml(p){
     var a=pct(p.born), b=pct(p.died), f=8, end=p.dApprox?f:0;
@@ -121,7 +121,7 @@
     chart.style.setProperty('--h',pct(0)+'%');
     var ticks='', lines='';
     for(var t=Math.ceil(range.lo/range.step)*range.step;t<=range.hi;t+=range.step){
-      var x=pct(t); if(x<3||x>98){continue}
+      var x=pct(t); if(x<3||x>99){continue}
       ticks+='<span style="left:'+x.toFixed(2)+'%">'+label(t)+'</span>';
       lines+='<i'+(t===0?' class="hij"':'')+' style="left:'+x.toFixed(2)+'%"></i>';
     }
@@ -203,7 +203,7 @@
     clearAsk(); VIEW.zoom=zoomSel.value;
     var r=RANGES[VIEW.zoom];
     /* A group with nobody in these years goes back to everyone. */
-    if(VIEW.g&&!PEOPLE.some(function(p){return p.g===VIEW.g&&inRange(p,r)})){VIEW.g=null} state.m=Math.max(r.lo,Math.min(r.hi,state.m)); applyView(); if(!VIEW.g){backToYear()}
+    if(VIEW.g&&!PEOPLE.some(function(p){return p.g===VIEW.g&&inRange(p,r)})){VIEW.g=null} state.m=Math.max(r.lo,Math.min(r.last!=null?r.last:r.hi,state.m)); applyView(); if(!VIEW.g){backToYear()}
   });
   find.addEventListener('input',function(){state.focus=null;draw()});
   find.addEventListener('keydown',function(e){
@@ -234,7 +234,7 @@
     chart.style.setProperty('--m',pct(v)+'%');
     var alive=0, all=[PBY.prophet].concat(shown);
     all.forEach(function(p){
-      var on=v>=p.born&&v<=p.died; if(on){alive++}
+      var on=v>=p.born&&v<=p.died; if(on&&p!==PBY.prophet){alive++}
       p.row.classList.toggle('off',!on);
       p.now.textContent=on?Math.round(v-p.born):'';
     });
@@ -247,10 +247,12 @@
     slider.setAttribute('aria-valuetext',yr);
     $('yr').textContent=yr; $('knob').textContent=label(v);
     $('evt').textContent=eventsAt(v).join(' · ');
-    $('count').textContent=alive+' of '+all.length+' alive';
+    $('count').textContent=alive+' of '+shown.length+' alive';
     pressed('.chip','data-v',String(v));
-    /* Keep the picked event in sight in its row. */
-    var c=chips.querySelector('[aria-pressed="true"]'); if(c){chips.scrollLeft=c.offsetLeft-chips.offsetLeft-(chips.clientWidth-c.offsetWidth)/2}
+    /* Keep the picked event in sight in its row, or the last event before the picked year. */
+    var c=chips.querySelector('[aria-pressed="true"]');
+    if(!c){for(var i=0;i<years.length&&years[i]<=v;i++){c=chips.children[i]} c=c||chips.children[0]}
+    if(c){chips.scrollLeft=c.offsetLeft-chips.offsetLeft-(chips.clientWidth-c.offsetWidth)/2}
   }
   /* Go to a year, zooming out first if it is not on show. */
   function goYear(v,scroll){

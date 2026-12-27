@@ -206,7 +206,7 @@ h3{font-family:var(--font-display);font-weight:600;font-size:1rem;margin:18px 0 
 .lgage,.lgyr{min-width:22px;font-size:.78rem;color:var(--ink)}
 .lgage{height:22px;border:2px solid var(--ink-soft);border-radius:50%;display:grid;place-items:center}
 .chartbox{--namew:290px;--m:19%}
-.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;padding-top:8px;background:var(--paper);border-bottom:1px solid var(--rule);box-shadow:0 8px 12px -12px rgba(0,0,0,.5)}
+.bar{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;padding-top:8px;background:var(--paper);border-bottom:1px solid var(--rule);box-shadow:0 8px 12px -12px rgba(0,0,0,.5),-16px 0 var(--paper),16px 0 var(--paper)}
 .axis{display:grid;grid-template-columns:var(--namew) minmax(0,1fr);align-items:start;padding-top:6px}
 .axis:not(.years){padding:2px 0 6px}
 .axis.years{padding-top:8px}
