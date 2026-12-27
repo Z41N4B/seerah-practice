@@ -380,3 +380,33 @@ html[data-level="adult"] .kid,html:not([data-level="adult"]) .adult{display:none
 .pn{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:32px}
 .pn .btn{text-align:center}
 .crumb{display:inline-flex;align-items:center;gap:4px;min-height:44px;color:var(--ink-soft);font-weight:700;text-decoration:none}
+/* ---------- the wavy timeline: only the drawing, filling the screen (wavy.js) ---------- */
+.wavybtn{min-height:46px;flex:0 0 auto;align-items:center}
+.wavybtn svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round}
+body.wavyon{display:flex;flex-direction:column;height:100dvh;overflow:hidden;padding-bottom:var(--tabbar)}
+.wavyon main{flex:1;min-height:0;display:flex;flex-direction:column}
+.wavyon main>.wrap,#wavy[hidden]{display:none}
+#wavy{flex:1;min-height:0;display:flex;flex-direction:column}
+.wavyhead{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:4px max(16px,env(safe-area-inset-right,0px)) 0 max(16px,env(safe-area-inset-left,0px))}
+.wavyhead h1{margin:0;font-size:clamp(1.5rem,6vw,2.4rem)}
+.wavyhead .srcbtn{flex:0 0 auto}
+#wavy .hint{margin:2px 16px 8px}
+.wscroll{flex:1;min-height:0;display:flex;align-items:flex-start;overflow:auto;overscroll-behavior:contain;border-top:1px solid var(--rule);cursor:grab}
+.wscroll.grabbing{cursor:grabbing;user-select:none;-webkit-user-select:none}
+.wscroll svg{display:block;flex:none}
+.wfix{position:sticky;left:0;z-index:2;flex:none;display:flex;background:var(--paper);border-right:1px solid var(--rule)}
+.wtick{fill:none;stroke:var(--rule);stroke-dasharray:2 5}
+.whij{fill:none;stroke:var(--ink-soft);stroke-width:1.5}
+.wyear{fill:var(--ink-soft);font:600 12px var(--font-body);text-anchor:end}
+.wyear.hij{fill:var(--ink);font-weight:800}
+.wlife{cursor:pointer;outline:none}
+.wlife path{fill:none;stroke:var(--c);stroke-linejoin:round}
+.wlife path:not([stroke-linecap]){stroke-linecap:round}
+.wlife .wgold{stroke:var(--gold);stroke-width:2.8}
+.wlife .whit{stroke:transparent;stroke-width:22}
+.wlife:hover .whit,.wlife:focus-visible .whit{stroke:color-mix(in srgb,var(--c) 20%,transparent)}
+.wlife text{fill:var(--ink);font:600 13px var(--font-body)}
+.wdot{fill:var(--c);stroke:var(--paper);stroke-width:2}
+.wdot.unsure{fill:color-mix(in srgb,var(--c) 45%,var(--paper))}
+html.pblue .wlife[data-id="prophet"]{--c:var(--navy)!important}
+@media (max-width:759.98px){.tools .find{flex-basis:150px}}

@@ -37,6 +37,7 @@
   <div class="headrow"><h1>Sahaba Timeline</h1><div class="headbtns"><button class="vbtn srcbtn" id="ayahBtn" type="button" aria-haspopup="dialog"><svg class="i" aria-hidden="true"><use href="/icons.svg#book"/></svg>Qur’an verse</button><button class="vbtn srcbtn" id="keyBtn" type="button" aria-haspopup="dialog"><i class="keyicon" aria-hidden="true"></i>Timeline key</button><button class="vbtn srcbtn" id="srcBtn" type="button" aria-haspopup="dialog"><svg class="i" aria-hidden="true"><use href="/icons.svg#list"/></svg>Sources</button></div></div>
   <div class="tools">
     <div class="find" role="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 L21 21"/></svg><input id="find" type="search" placeholder="Find a person" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Find a person by name" aria-controls="rows"></div>
+    <button class="vbtn srcbtn wavybtn" id="wavyBtn" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3c-3 4 3 5 0 9s3 5 0 9M12 3c-3 4 3 5 0 9s3 5 0 9M18 3c-3 4 3 5 0 9s3 5 0 9"/></svg>Wavy timeline</button>
   </div>
   <div class="picks">
     <label class="pick"><span>List by</span><select id="sortSel"><option value="order">When they became Muslim</option><option value="lived">When they were born</option><option value="az">Name, A to Z</option></select></label>
@@ -57,6 +58,11 @@
     <div class="rowsbox"><div class="grid" aria-hidden="true"><div id="gridlines"></div><i class="veil"></i><i class="mline"></i></div><ul class="rows" id="rows"></ul></div>
   </section>
 </div>
+<section id="wavy" aria-labelledby="wavyTitle" hidden>
+  <div class="wavyhead"><h1 id="wavyTitle">Wavy timeline</h1><button class="vbtn srcbtn" id="wavyBack" type="button"><svg class="i" aria-hidden="true"><use href="/icons.svg#left"/></svg>Back to the list</button></div>
+  <p class="hint">Swipe sideways to see everyone. Tap a line to open that person.</p>
+  <div id="wscroll" class="wscroll"></div>
+</section>
 </main>
 <noscript><p class="wrap">The timeline needs JavaScript. You can still read every story from the <a href="/sahaba/stories/">list of stories</a>.</p></noscript>
 
@@ -128,6 +134,7 @@
 <script src="/shell.js"></script>
 <script src="/sahaba/people.js"></script>
 <script src="/sahaba/timeline.js"></script>
+<script src="/sahaba/wavy.js"></script>
 <script>
 (function(){
   /* Sources, with a dua for the authors */

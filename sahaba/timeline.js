@@ -395,7 +395,9 @@
     var eb=sheetBody.querySelectorAll('.evbtn');
     for(var j=0;j<eb.length;j++){
       eb[j].addEventListener('click',function(){
-        var y=Number(this.getAttribute('data-v'));
+        var y=Number(this.getAttribute('data-v')); window.SahabaTimeline.toList();
+        /* From the wavy timeline, the list may be hiding this person: show everyone again. */
+        if(!p.row){clearAsk();VIEW.g=null;VIEW.zoom='all';applyView()}
         /* The card hides the timeline on a phone, so close it and show the person in that year. */
         if(narrow.matches){sheetFrom=null;closeSheet();goYear(y);(p.prophet?chart:p.row).scrollIntoView({block:p.prophet?'start':'center'});p.row.querySelector('.person').focus({preventScroll:true})}
         else{goYear(y,true)}
@@ -433,7 +435,7 @@
   /* Show one person with the people they learnt from and taught, oldest first. */
   sheetBody.addEventListener('click',function(e){
     var b=e.target.closest('[data-focus]'); if(!b){return}
-    find.value=''; state.focus=b.getAttribute('data-focus');
+    window.SahabaTimeline.toList(); find.value=''; state.focus=b.getAttribute('data-focus');
     var p=PBY[state.focus]; sheetFrom=null; closeSheet(); draw(); goYear(Math.min(p.died,p.born+20)); window.scrollTo(0,window.scrollY+viewNote.getBoundingClientRect().top-8); showAll.focus({preventScroll:true});
   });
   chart.addEventListener('click',function(e){var mo=e.target.closest('[data-moment]');if(mo){openStory(state.sel,Number(mo.getAttribute('data-moment')));return}var r=e.target.closest('.row');if(r){openSheet(PBY[r.getAttribute('data-id')])}});
@@ -650,6 +652,9 @@
     });
     return h+'</ul>';
   }
+
+  /* For the wavy timeline (wavy.js), which opens the same cards. */
+  window.SahabaTimeline={label:label,open:function(id){openSheet(PBY[id])},close:function(){if(sheet.classList.contains('open')){closeSheet()}},toList:function(){}};
 
   draw();
   /* Offline, a story's own page that was never opened shows this page instead: go to that story. */
