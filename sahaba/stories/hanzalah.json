@@ -1,0 +1,263 @@
+{
+ "short": "Hanzalah",
+ "name": "Hanzalah ibn Abi Amir",
+ "ar": "حنظلة بن أبي عامر",
+ "born": -25,
+ "died": 3,
+ "noAge": true,
+ "rad": "رضي الله عنه",
+ "src": "From Sahih Ibn Hibban and Ibn Hisham's Sirah",
+ "tnote": "Written from the classical books, in simple words: Sahih Ibn Hibban (7025), al-Mustadrak of al-Hakim (6977), the Sirah of Ibn Hisham (volume 1, pages 584–585, and volume 2, pages 67 and 75), al-Tabaqat of Ibn Sa'd (volume 5, page 49, and volume 8, page 284), Siyar A'lam al-Nubala (volume 3, pages 321–322) and al-Isabah (volume 2, page 119). The books tell us only a little about his life. They do not say when he was born or when he became a Muslim, so this story does not show his age. Details that only al-Waqidi tells are left out. He is not the same person as Hanzalah the scribe.",
+ "cover": {
+  "art": "hn_cover",
+  "quotes": [
+   {
+    "ar": "وَمِنَّا مَنْ غَسَّلَتْهُ الْمَلَائِكَةُ حَنْظَلَةُ بْنُ الرَّاهِبِ",
+    "en": "And one of us was washed by the angels: Hanzalah, the son of the monk.",
+    "by": "The people of al-Aws (al-Hakim 6977)"
+   }
+  ],
+  "kid": "Meet Hanzalah, a young man of Madinah with a very special name. People called him the one washed by the angels! His tribe was so proud of him. They used to say: {q} How did he get that name? Come and see.",
+  "adult": "Hanzalah was one of the Ansar, from the tribe of al-Aws. He was martyred at Uhud, and he has been known ever since as Ghasil al-Mala'ikah, the one washed by the angels. Anas ibn Malik told how al-Aws named the best of their people: {q} We know only a few things about his life, but they are remarkable.",
+  "facts": [
+   "Of al-Aws, of the Ansar",
+   "His father was an enemy of Islam",
+   "Martyred at Uhud",
+   "Washed by the angels"
+  ]
+ },
+ "scenes": [
+  {
+   "v": 1,
+   "when": "When Islam came to Madinah",
+   "title": "The son who said yes",
+   "art": "zh_choice",
+   "ssrc": "Ibn Hisham's Sirah 1/584–585",
+   "kid": "Hanzalah's father was Abu Amir. He wore rough clothes and prayed a lot, and people called him the monk. They respected him. He used to talk about a true religion that would come. But when the Prophet ﷺ came to Madinah, Abu Amir was jealous. He said no! He left his city and went to live with the enemies of Islam in Makkah. Hanzalah did not go with him. He believed in Allah and His Messenger ﷺ, and he stayed.",
+   "adult": "Abu Amir was a respected man of al-Aws. Before Islam he had lived as a monk, wore rough cloth, and used to speak of the Day of Resurrection and the religion of Ibrahim. But when the Prophet ﷺ came, he opposed him and envied him. As his people came to Islam, he left for Makkah with a small group of men. His son Hanzalah became a Muslim, and Ibn Hajar says that he was good in his Islam. The books do not say when.",
+   "word": [
+    "Monk",
+    "Someone who leaves ordinary life to spend all his time in worship."
+   ],
+   "think": "Hanzalah chose for himself what was right. Was that easy, do you think?"
+  },
+  {
+   "v": 2,
+   "when": "In Madinah (the books give no year)",
+   "title": "Do not harm your father",
+   "art": "ub2_cover",
+   "ssrc": "al-Isabah 2/119",
+   "kid": "Abu Amir was now helping the people who fought the Muslims. How sad for Hanzalah! It is told that he asked the Prophet ﷺ if he should fight against his own father. The Prophet ﷺ told him no. Even though his father was doing wrong, Hanzalah must not be the one to hurt him.",
+   "adult": "Urwah ibn az-Zubayr told that two sons asked the Prophet ﷺ for permission to kill their fathers, who had turned against Islam: Hanzalah, and Abdullah the son of Abdullah ibn Ubayy, the leader of the hypocrites. The Prophet ﷺ forbade both of them. Ibn Hajar calls the chain good as far as Urwah, who did not see it himself. In Islam a child still owes kindness to a parent who does not believe.",
+   "word": [
+    "Hypocrite",
+    "Someone who says that he believes, but does not believe in his heart."
+   ],
+   "think": "How can we be kind to people in our family even when we do not agree with them?"
+  },
+  {
+   "v": 3,
+   "when": "3 AH",
+   "title": "A new home",
+   "art": "jb_cover",
+   "ssrc": "al-Tabaqat 8/284",
+   "kid": "Hanzalah married a young woman named Jamilah. The two of them had something in common. Her father was Abdullah ibn Ubayy, and he worked against the Prophet ﷺ too! But Jamilah believed, and so did her brother. Two people whose fathers had said no to Islam now made a new home that said yes.",
+   "adult": "His wife was Jamilah bint Abdullah ibn Ubayy. Her father led the hypocrites in Madinah, but she accepted Islam and gave her pledge to the Prophet ﷺ, and her full brother Abdullah was at Badr. So both husband and wife had fathers who were against the Prophet ﷺ, and both of them chose Islam. Their time together was very short.",
+   "word": [
+    "Pledge",
+    "A serious promise."
+   ],
+   "think": "What makes a home a happy one?"
+  },
+  {
+   "v": 3,
+   "when": "3 AH (the morning of Uhud)",
+   "title": "The call",
+   "art": "um_minaret",
+   "ssrc": "Sahih Ibn Hibban 7025",
+   "quotes": [
+    {
+     "ar": "لَمَّا سَمِعَ الْهَائِعَةَ",
+     "en": "…when he heard the call of alarm.",
+     "by": "His wife"
+    }
+   ],
+   "kid": "The army of Makkah had come to Uhud, just outside the city. Then the call went out: Come and help! Hanzalah was at home. He did not say: In a minute. He did not even stop to wash. He went out at once, {q} His wife remembered that moment all her life.",
+   "adult": "The army of Quraysh had camped near Uhud, and the call to go out reached Hanzalah at home. He went at once. His wife later said that he had left {q} He still needed to take the full bath, ghusl, and he had not waited to do it. That small detail became the reason for his name.",
+   "word": [
+    "Ghusl",
+    "A full bath that makes a Muslim ready for prayer."
+   ],
+   "think": "When someone needs your help, how quickly do you go?"
+  },
+  {
+   "v": 3,
+   "when": "3 AH (Uhud)",
+   "title": "On two sides",
+   "art": "ar_uhud",
+   "ssrc": "Ibn Hisham's Sirah 2/67, 75",
+   "kid": "At Uhud, Hanzalah saw his own father standing with the enemy. Abu Amir called out to the people of Madinah. He had told Quraysh that they would all come over to him! But nobody came. Hanzalah fought bravely. He came face to face with Abu Sufyan, the leader of the enemy army. He had almost beaten him when another man came to help Abu Sufyan, and Hanzalah was killed. He was a martyr.",
+   "adult": "Abu Amir had promised Quraysh that not two men of his tribe would go against him. At Uhud he called to them: People of al-Aws, I am Abu Amir! They sent him away with hard words. In the battle Hanzalah met Abu Sufyan, who led the army of Makkah, and got the better of him. Shaddad ibn al-Aswad saw it and struck Hanzalah, and he was killed. Another report says that Abu Sufyan killed him. The scholars all agree that he was martyred at Uhud. Abu Sufyan became a Muslim five years later.",
+   "word": [
+    "Martyr",
+    "Someone who dies for the sake of Allah."
+   ],
+   "think": "Hanzalah's father was on the other side. What helped Hanzalah to stay firm?"
+  },
+  {
+   "v": 3,
+   "when": "3 AH (after the battle)",
+   "title": "Washed by the angels",
+   "art": "ib_jug",
+   "ssrc": "Sahih Ibn Hibban 7025",
+   "quotes": [
+    {
+     "ar": "إِنَّ صَاحِبَكُمْ حَنْظَلَةَ تُغَسِّلُهُ الْمَلَائِكَةُ",
+     "en": "The angels are washing your companion Hanzalah.",
+     "by": "The Prophet ﷺ"
+    },
+    {
+     "ar": "فَذَاكَ قَدْ غَسَّلَتْهُ الْمَلَائِكَةُ",
+     "en": "That is why the angels washed him.",
+     "by": "The Prophet ﷺ"
+    }
+   ],
+   "kid": "The martyrs of Uhud were buried just as they were. Nobody washed them. But the Prophet ﷺ told his companions something amazing: {q} Ask his wife about him, he said. She told them that he had gone out so quickly that he had not had time to wash. The Prophet ﷺ said: {q} He had hurried for Allah, and Allah honoured him.",
+   "adult": "The martyrs of Uhud were buried without being washed. But the Prophet ﷺ said: {q} He told them to ask his wife. She explained that when the call came he had left without the bath that he needed. The Prophet ﷺ said: {q} The editors of Sahih Ibn Hibban and al-Hakim call this hadith sound. From that day he was known as Ghasil al-Mala'ikah.",
+   "word": [
+    "Angels",
+    "Allah made them from light. They always do what He tells them."
+   ],
+   "think": "Nobody saw Hanzalah leave except his wife, but Allah knew. How does that make you feel?"
+  },
+  {
+   "v": 3,
+   "when": "In the years after Uhud",
+   "title": "A name to be proud of",
+   "art": "nn_cover",
+   "ssrc": "al-Tabaqat 5/49; al-Hakim 6977",
+   "quotes": [
+    {
+     "ar": "افْتَخَرَ الْحَيَّانِ مِنَ الْأَنْصَارِ الْأَوْسُ وَالْخَزْرَجُ",
+     "en": "The two tribes of the Ansar, al-Aws and al-Khazraj, told each other what made them proud.",
+     "by": "Anas ibn Malik"
+    }
+   ],
+   "kid": "Some months later, Jamilah had a baby boy. She named him Abdullah. He never met his father, but he saw the Prophet ﷺ! Everyone called the family the children of the one washed by the angels. Years later, the two tribes of Madinah were being proud together. {q} And the people of al-Aws said: One of us was Hanzalah!",
+   "adult": "His son Abdullah was born after his death, nine months after Uhud. He was seven when the Prophet ﷺ died, and al-Dhahabi says that he had seen him going around the Ka'bah on his camel. The family were known as the children of the one washed by the angels. Anas said: {q} Al-Aws named four: Sa'd ibn Mu'adh, for whose death the Throne shook. Asim ibn Thabit, whose body was guarded by a swarm. Khuzaymah ibn Thabit, whose word counted as two witnesses. And Hanzalah. Al-Khazraj answered with the four who had gathered the whole Qur'an.",
+   "word": [
+    "Al-Aws and al-Khazraj",
+    "The two big tribes of the Ansar in Madinah."
+   ],
+   "think": "What would you like your family to be known for?"
+  }
+ ],
+ "lessons": [
+  {
+   "t": "Choose what is right",
+   "d": "His father said no to Islam, and he said yes."
+  },
+  {
+   "t": "Be kind to parents",
+   "d": "The Prophet ﷺ did not let him harm his father."
+  },
+  {
+   "t": "Do not put off good things",
+   "d": "He went at once when the call came."
+  },
+  {
+   "t": "Allah sees what others miss",
+   "d": "Only his wife knew, but Allah knew too."
+  },
+  {
+   "t": "A good name lives on",
+   "d": "His children were proud of his name for years and years."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What did people call Hanzalah?",
+   "o": [
+    "The fast rider",
+    "The one washed by the angels",
+    "The poet",
+    "The tall one"
+   ],
+   "a": 1,
+   "why": "In Arabic it is Ghasil al-Mala'ikah."
+  },
+  {
+   "q": "What did the Prophet ﷺ tell him about his father?",
+   "o": [
+    "To go and live with him",
+    "To forget him",
+    "To write to him",
+    "Not to harm him"
+   ],
+   "a": 3,
+   "why": "Even though his father was doing wrong."
+  },
+  {
+   "q": "What did he do when he heard the call?",
+   "o": [
+    "He went out at once",
+    "He went back to sleep",
+    "He looked for his horse",
+    "He waited for his friends"
+   ],
+   "a": 0,
+   "why": "He did not even stop to wash."
+  },
+  {
+   "q": "Who told the people why he had not washed?",
+   "o": [
+    "Abu Sufyan",
+    "His brother",
+    "His wife",
+    "A trader"
+   ],
+   "a": 2,
+   "why": "The Prophet ﷺ told them to ask her."
+  },
+  {
+   "q": "Which tribe was proud of him?",
+   "o": [
+    "Quraysh",
+    "Al-Aws",
+    "Ghifar",
+    "Al-Khazraj"
+   ],
+   "a": 1,
+   "why": "They named him as one of the best four of their people."
+  }
+ ],
+ "order": [
+  {
+   "t": "The son who said yes",
+   "y": "When Islam came to Madinah"
+  },
+  {
+   "t": "The call",
+   "y": "The morning of Uhud"
+  },
+  {
+   "t": "On two sides",
+   "y": "In the battle"
+  },
+  {
+   "t": "Washed by the angels",
+   "y": "After the battle"
+  },
+  {
+   "t": "A name to be proud of",
+   "y": "In the years after"
+  }
+ ],
+ "orderShow": [
+  2,
+  4,
+  0,
+  3,
+  1
+ ]
+}

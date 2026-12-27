@@ -1,0 +1,375 @@
+{
+ "short": "Abdullah",
+ "name": "Abdullah ibn Rawahah",
+ "ar": "عبد الله بن رواحة",
+ "born": -35,
+ "died": 8,
+ "noAge": true,
+ "rad": "رضي الله عنه",
+ "src": "From Sahih al-Bukhari and Ibn Hisham's Sirah",
+ "tnote": "Written from the classical books, in simple words: Sahih al-Bukhari (1155, 1945, 4106, 4261, 4262, 4267, 4268 and 4566), Sunan Abi Dawud (3410), the Sirah of Ibn Hisham (volume 1, page 443, and volume 2, pages 373–379), al-Tabaqat of Ibn Sa'd (volume 3, pages 398–401), al-Isti'ab (volume 3, page 898), Siyar A'lam al-Nubala (volume 1, pages 232–237) and al-Isabah (volume 4, pages 73–75). The books do not say when he was born, so this story does not show his age. Where a report has a gap in its chain, the story says \"it is told\". Well-known stories about him that have weak chains are left out.",
+ "cover": {
+  "art": "zh_dawn",
+  "quotes": [
+   {
+    "ar": "وَفِينَا رَسُولُ اللهِ يَتْلُو كِتَابَهُ … إِذَا انْشَقَّ مَعْرُوفٌ مِنَ الْفَجْرِ سَاطِعُ",
+    "en": "Among us is the Messenger of Allah, reciting His Book, when the bright light of dawn breaks.",
+    "by": "Abdullah ibn Rawahah, in a poem (Sahih al-Bukhari 1155)"
+   }
+  ],
+  "kid": "Meet Abdullah ibn Rawahah! He could make up a poem on the spot. He used his words to praise Allah and to stand up for the Prophet ﷺ. Here is a line from one of his poems: {q} His words were beautiful. Was he just as brave? Come and see.",
+  "adult": "Abdullah ibn Rawahah, called Abu Muhammad, was one of the Ansar, from the tribe of al-Khazraj. He could already write before Islam, when few Arabs could. He was one of the three poets who answered the attacks on the Prophet ﷺ, with Hassan ibn Thabit and Ka'b ibn Malik. Al-Bukhari keeps these lines of his: {q}",
+  "facts": [
+   "Of al-Khazraj, of the Ansar",
+   "One of the twelve leaders at al-Aqabah",
+   "A poet of the Prophet ﷺ",
+   "Third commander at Mu'tah"
+  ]
+ },
+ "scenes": [
+  {
+   "v": -1,
+   "when": "About 1 BH",
+   "title": "One of twelve leaders",
+   "art": "aqaba",
+   "ssrc": "Ibn Hisham's Sirah 1/443",
+   "kid": "One night, in a valley near Makkah, more than seventy people from Madinah met the Prophet ﷺ in secret. They promised to help him and keep him safe. The Prophet ﷺ asked them to choose twelve leaders to look after their people. One of the twelve was Abdullah ibn Rawahah.",
+   "adult": "Abdullah was at the second pledge of al-Aqabah, when more than seventy of the Ansar promised to protect the Prophet ﷺ. The Prophet ﷺ asked them to bring forward twelve leaders to be responsible for their people. They chose nine from al-Khazraj and three from al-Aws, and Abdullah was one of the nine. Ibn Hajar says that he was among the first of the Ansar to become Muslim. The books do not name the year.",
+   "word": [
+    "Naqib",
+    "A leader who looks after his people and answers for them."
+   ],
+   "think": "What makes someone a good leader?"
+  },
+  {
+   "v": 1,
+   "when": "In Madinah, before Badr",
+   "title": "“Come to us with it!”",
+   "art": "nn_cover",
+   "ssrc": "Sahih al-Bukhari 4566",
+   "quotes": [
+    {
+     "ar": "بَلَى يَا رَسُولَ اللهِ، فَاغْشَنَا بِهِ فِي مَجَالِسِنَا، فَإِنَّا نُحِبُّ ذَلِكَ",
+     "en": "Yes, Messenger of Allah! Come to us with it in our gatherings, for we love that.",
+     "by": "Abdullah ibn Rawahah"
+    }
+   ],
+   "kid": "One day the Prophet ﷺ stopped beside a group of people. He got down, invited them to Allah and recited the Qur'an to them. A proud man named Abdullah ibn Ubayy did not like it. He said: Do not trouble us with this. Go home, and tell it to people who come to you! Everyone heard him. Then Abdullah ibn Rawahah spoke up: {q}",
+   "adult": "The Prophet ﷺ was riding to visit a sick friend, Sa'd ibn Ubadah, when he passed a mixed gathering of Muslims, idol worshippers and Jews. He greeted them, got down, called them to Allah and recited the Qur'an. Abdullah ibn Ubayy, who had not yet said that he was a Muslim, told him not to bother them in their gathering, and to keep his words for those who came to his house. Abdullah ibn Rawahah answered at once: {q} An argument broke out, and the Prophet ﷺ kept calming them until they were quiet.",
+   "word": [
+    "Gathering",
+    "A group of people sitting together to talk."
+   ],
+   "think": "Abdullah spoke up kindly when someone was rude. When could you do that?"
+  },
+  {
+   "v": 2,
+   "when": "2 AH (after Badr)",
+   "title": "The rider with good news",
+   "art": "us_camel",
+   "ssrc": "al-Tabaqat 3/398",
+   "kid": "Abdullah was at the battle of Badr. The Muslims were few, but Allah gave them victory. The families in Madinah were waiting and worrying. Who would bring them the news? The Prophet ﷺ sent Abdullah ahead to the upper part of the city, to tell the people there what Allah had given them.",
+   "adult": "After Badr the Prophet ﷺ sent Abdullah ahead to give the good news to the people of al-Aliyah, the upper part of Madinah. Ibn Sa'd says that Abdullah was also at Uhud, the Trench, al-Hudaybiyah and Khaybar. When the Prophet ﷺ went out for the second meeting at Badr, he left Abdullah in charge of Madinah. It was said of him that he was the first to go out for a battle and the last to come home.",
+   "word": [
+    "Al-Aliyah",
+    "The higher land on the south side of Madinah, where some of the Ansar lived."
+   ],
+   "think": "What good news would you love to be the one to bring?"
+  },
+  {
+   "v": 4,
+   "when": "In Madinah (the books give no year)",
+   "title": "The poet with clean words",
+   "art": "ub2_cover",
+   "ssrc": "Sahih al-Bukhari 1155",
+   "quotes": [
+    {
+     "ar": "إِنَّ أَخًا لَكُمْ لَا يَقُولُ الرَّفَثَ",
+     "en": "A brother of yours does not say anything indecent.",
+     "by": "Abu Hurayrah, in his talks about the Prophet ﷺ"
+    },
+    {
+     "ar": "أَرَانَا الْهُدَى بَعْدَ الْعَمَى فَقُلُوبُنَا … بِهِ مُوقِنَاتٌ أَنَّ مَا قَالَ وَاقِعُ",
+     "en": "He showed us guidance after we were blind, and our hearts are certain that what he says will happen.",
+     "by": "Abdullah ibn Rawahah, in his poem"
+    }
+   ],
+   "kid": "In those days, poems were like the news. Everyone listened to them and learned them by heart. Some poets used ugly words. Not Abdullah! Abu Hurayrah used to say about him: {q} Then he would recite Abdullah's poem about the Prophet ﷺ: {q}",
+   "adult": "Poetry was the strongest public voice the Arabs had, and Quraysh used it against the Prophet ﷺ. Abdullah answered them. When Abu Hurayrah gave his talks about the Prophet ﷺ, he would say: {q} He meant Abdullah ibn Rawahah, and he recited from his poem: {q} The poem goes on to say that the Prophet ﷺ spent his nights away from his bed, in prayer, while others slept heavily.",
+   "word": [
+    "Poet",
+    "Someone who puts words together beautifully, often with rhyme."
+   ],
+   "think": "Words can hurt or help. What kind words could you say today?"
+  },
+  {
+   "v": 5,
+   "when": "5 AH (the Trench)",
+   "title": "His words in the dust",
+   "art": "nm_soil",
+   "ssrc": "Sahih al-Bukhari 4106",
+   "quotes": [
+    {
+     "ar": "اللَّهُمَّ لَوْلَا أَنْتَ مَا اهْتَدَيْنَا … وَلَا تَصَدَّقْنَا وَلَا صَلَّيْنَا",
+     "en": "O Allah, if it were not for You, we would not have been guided, nor given charity, nor prayed.",
+     "by": "Abdullah's words, chanted by the Prophet ﷺ"
+    }
+   ],
+   "kid": "A big army was coming to Madinah, so the Muslims dug a long trench. It was hard, dusty work. The Prophet ﷺ carried the earth himself, until the dust covered his skin. And as he worked, he chanted. Whose words did he choose? Abdullah ibn Rawahah's! {q} When he came to the end, he made his voice long and loud.",
+   "adult": "Al-Bara ibn Azib saw the Prophet ﷺ carrying earth out of the trench until the dust hid the skin of his stomach. As he worked he chanted the words of Ibn Rawahah: {q} The next lines ask Allah to send calm upon them and to make their feet firm if they meet the enemy. Al-Bara remembered that he drew out his voice on the last words. Some of these lines were also sung by Amir ibn al-Akwa' on the road to Khaybar.",
+   "word": [
+    "Trench",
+    "A long, deep ditch dug to keep an army out."
+   ],
+   "think": "What do you like to sing or say when you work hard?"
+  },
+  {
+   "v": 6,
+   "when": "On a journey in Ramadan (the books give no year)",
+   "title": "The hottest day",
+   "art": "ah_sun",
+   "ssrc": "Sahih al-Bukhari 1945",
+   "quotes": [
+    {
+     "ar": "وَمَا فِينَا صَائِمٌ إِلَّا مَا كَانَ مِنَ النَّبِيِّ ﷺ وَابْنِ رَوَاحَةَ",
+     "en": "None of us was fasting except the Prophet ﷺ and Ibn Rawahah.",
+     "by": "Abu ad-Darda"
+    }
+   ],
+   "kid": "Once the Muslims were travelling in Ramadan. It was so hot that people put their hands on their heads to keep off the sun! Travellers do not have to fast. They can make up the days later. But two people were still fasting. Abu ad-Darda said: {q}",
+   "adult": "Abu ad-Darda told of a journey with the Prophet ﷺ on a day so hot that a man would put his hand on his head. {q} Sahih Muslim (1122) adds that this was in Ramadan. A traveller is allowed to break the fast and make it up later, and the others did nothing wrong. Abdullah chose the harder thing, because he was able to do it.",
+   "word": [
+    "Fasting",
+    "Not eating or drinking from dawn to sunset, for Allah."
+   ],
+   "think": "What is something hard that you have done for Allah?"
+  },
+  {
+   "v": 6,
+   "when": "His days in Madinah",
+   "title": "“Sit down!”",
+   "art": "rb_door",
+   "ssrc": "Siyar 1/232–233",
+   "quotes": [
+    {
+     "ar": "زَادَكَ اللهُ حِرْصاً عَلَى طَوَاعِيَةِ اللهِ وَرَسُوْلِهِ",
+     "en": "May Allah make you even more eager to obey Allah and His Messenger.",
+     "by": "The Prophet ﷺ"
+    }
+   ],
+   "kid": "It is told that Abdullah was once walking to the mosque while the Prophet ﷺ was speaking. From inside he heard: Sit down! Abdullah was still outside. He sat down right there, where he was, until the talk was finished! When the Prophet ﷺ heard about it, he said: {q} At home he had a special habit too. He prayed two rak'ahs every time he went out, and two rak'ahs every time he came in.",
+   "adult": "Abd al-Rahman ibn Abi Layla told both of these reports. In the first, Abdullah heard the Prophet ﷺ tell the people to sit, and sat down at once outside the mosque until the talk was over. The Prophet ﷺ said: {q} The chain is sound up to Ibn Abi Layla, but he does not say which Companion told him. In the second, a man asked Abdullah's widow what he used to do at home. She said that he never went out without praying two rak'ahs, and never came in without praying two rak'ahs. Ibn Hajar calls the chain of that report sound.",
+   "word": [
+    "Rak'ah",
+    "One full part of the prayer: standing, bowing and prostrating."
+   ],
+   "think": "What small good habit could you keep every day?"
+  },
+  {
+   "v": 7,
+   "when": "After Khaybar, about 7 AH",
+   "title": "Fair with everyone",
+   "art": "sl_palmtop",
+   "ssrc": "Sunan Abi Dawud 3410",
+   "kid": "The people of Khaybar looked after the palm trees there. Half of the dates were for them, and half were for the Muslims. The Prophet ﷺ sent Abdullah to work out how many dates there would be. That is too much! they said. So Abdullah made them a fair offer: Then I will pick the dates myself, and give you half of what I said. They could see that he was not cheating them. This is the truth, they said. This is what keeps the heavens and the earth standing.",
+   "adult": "After Khaybar, its Jewish farmers asked to stay on the land and work it for half of the fruit. When the dates were nearly ripe, Abdullah came to estimate the harvest. They complained that his number was too high. He offered to do the picking himself and hand over to them half of the amount he had named, which would have been his loss if he were wrong. They answered that this was the truth by which heaven and earth stand, and accepted his number. In another report they tried to give him a bribe, and he refused it: he said that neither his love for the Prophet ﷺ nor his dislike of what they did would ever make him unjust to them.",
+   "word": [
+    "Justice",
+    "Giving everyone what is right, even people you do not like."
+   ],
+   "think": "Is it harder to be fair to someone you do not like?"
+  },
+  {
+   "v": 7,
+   "when": "7 AH (the Umrah)",
+   "title": "Walking into Makkah",
+   "art": "zh_kaaba",
+   "ssrc": "Siyar 1/235",
+   "quotes": [
+    {
+     "ar": "خَلِّ يَا عُمَرُ، فَهُوَ أَسْرَعُ فِيْهِم مِنْ نَضْحِ النَّبْلِ",
+     "en": "Let him be, Umar. It reaches them faster than a shower of arrows.",
+     "by": "The Prophet ﷺ"
+    }
+   ],
+   "kid": "At last the Muslims could go back to Makkah for Umrah! The Prophet ﷺ walked in, and Abdullah walked in front of him, calling out a poem that told Quraysh to clear the way. Umar was surprised. A poem? Here, beside the Ka'bah, in front of the Messenger of Allah? But the Prophet ﷺ said: {q} He did not need a weapon. He had words!",
+   "adult": "In 7 AH the Muslims made the Umrah that they had been kept from the year before. Anas said that Ibn Rawahah went in front of the Prophet ﷺ, chanting to the people of Quraysh to clear his path. Umar asked him how he could recite poetry in the Haram of Allah, in front of the Messenger of Allah ﷺ. The Prophet ﷺ answered: {q} At-Tirmidhi thought that Ibn Rawahah had already died by then, but al-Dhahabi and Ibn Hajar showed that this was a mistake: Mu'tah came after this Umrah.",
+   "word": [
+    "Umrah",
+    "A visit to the Ka'bah for worship, shorter than Hajj."
+   ],
+   "think": "What are you good at that could help your religion?"
+  },
+  {
+   "v": 7,
+   "when": "When he was ill (the books give no year)",
+   "title": "“O my mountain!”",
+   "art": "aj_house",
+   "ssrc": "Sahih al-Bukhari 4267, 4268",
+   "quotes": [
+    {
+     "ar": "مَا قُلْتِ شَيْئًا إِلَّا قِيلَ لِي: آنْتَ كَذَلِكَ",
+     "en": "Whenever you said something, I was asked: Are you really like that?",
+     "by": "Abdullah ibn Rawahah, to his sister"
+    }
+   ],
+   "kid": "One day Abdullah was so ill that he fainted. His sister Amrah loved him very much. She cried out: O my mountain! and she called him many other great things. When he woke up, he told her: {q} He did not want anyone to praise him too much. Amrah remembered that. When he died later, she did not cry out over him like that.",
+   "adult": "His nephew an-Nu'man ibn Bashir told this. Abdullah fainted, and his sister Amrah, an-Nu'man's mother, began to weep aloud and list his qualities, as people did for the dead: O my mountain! When he came round, he said: {q} It taught her not to wail or to praise a person beyond the truth. When he died, she did not weep over him in that way.",
+   "word": [
+    "To wail",
+    "To cry out loudly over someone who has died, as people did before Islam."
+   ],
+   "think": "How can we be sad and still be patient?"
+  },
+  {
+   "v": 8,
+   "when": "8 AH (the road to Mu'tah)",
+   "title": "Tears, and then courage",
+   "art": "zh_maan",
+   "ssrc": "Ibn Hisham's Sirah 2/373–375",
+   "quotes": [
+    {
+     "ar": "مَا نُقَاتِلُهُمْ إلَّا بِهَذَا الدِّينِ الَّذِي أَكْرَمَنَا اللَّهُ بِهِ",
+     "en": "We only fight them with this religion, with which Allah has honoured us.",
+     "by": "Abdullah ibn Rawahah"
+    }
+   ],
+   "kid": "The Prophet ﷺ sent an army far to the north, and Abdullah was one of its leaders. It is told that when people came to say goodbye, he cried. Why are you crying? they asked. He said it was not because he would miss the world. He was thinking about a verse of the Qur'an about the Fire, and he wanted to be safe from it. On the way, they heard that the enemy's army was huge! Some people wanted to stop. Abdullah told them: We do not fight because we are many or strong. {q} Ibn Rawahah is right! they said, and they went on.",
+   "adult": "This part comes from Urwah ibn az-Zubayr, who did not see it himself, so we say \"it is told\". As the army of three thousand left, Abdullah wept. He said that it was not from love of this world: he had heard the Prophet ﷺ recite the verse which says that everyone will come to the Fire (Surah Maryam 19:71), and he did not know how he would come away from it. At Ma'an they heard that a very large army was waiting. They stayed for two nights and thought of writing to the Prophet ﷺ for help. Abdullah said that they did not fight by numbers or strength: {q} It would be one of two good things, he said, victory or martyrdom. They said that he had spoken the truth, and they marched on.",
+   "word": [
+    "Martyr",
+    "Someone who dies for the sake of Allah."
+   ],
+   "think": "Abdullah felt afraid of the Fire, but not of the army. What does that tell you about him?"
+  },
+  {
+   "v": 8,
+   "when": "8 AH (Mu'tah)",
+   "title": "The third to hold the banner",
+   "art": "zh_mutah",
+   "ssrc": "Sahih al-Bukhari 4261, 4262",
+   "quotes": [
+    {
+     "ar": "أَخَذَ الرَّايَةَ زَيْدٌ فَأُصِيبَ، ثُمَّ أَخَذَ جَعْفَرٌ فَأُصِيبَ، ثُمَّ أَخَذَ ابْنُ رَوَاحَةَ فَأُصِيبَ",
+     "en": "Zayd took the banner and was struck down. Then Ja'far took it and was struck down. Then Ibn Rawahah took it and was struck down.",
+     "by": "The Prophet ﷺ"
+    }
+   ],
+   "kid": "The Prophet ﷺ had chosen three leaders: first Zayd, then Ja'far, then Abdullah. At Mu'tah, each one held up the banner until he was killed, and then the next one took it. Abdullah was the third. Far away in Madinah, before any rider had come, the Prophet ﷺ told the people: {q} Tears were running from his eyes. All three had kept their promise to Allah.",
+   "adult": "The Prophet ﷺ had said that if Zayd ibn Harithah was killed, Ja'far would lead, and if Ja'far was killed, Abdullah ibn Rawahah. It is told that when his turn came, Abdullah felt his own self hold back. He spoke to it in verse, asking why it did not want Paradise, and then went forward and fought until he was killed. In Madinah, before the news arrived, the Prophet ﷺ told the people, with his eyes flowing with tears: {q} Then, he said, one of the swords of Allah took the banner, until Allah gave them the victory. That was Khalid ibn al-Walid. This was in Jumada al-Ula, 8 AH.",
+   "word": [
+    "Banner",
+    "The flag of an army. It showed everyone where to gather."
+   ],
+   "think": "Being brave does not mean never being afraid. What does it mean?"
+  }
+ ],
+ "lessons": [
+  {
+   "t": "Use your words for good",
+   "d": "His poems helped people and never used dirty words."
+  },
+  {
+   "t": "Speak up kindly",
+   "d": "When someone was rude to the Prophet ﷺ, he made him welcome."
+  },
+  {
+   "t": "Be fair to everyone",
+   "d": "He was fair even with people who were against him."
+  },
+  {
+   "t": "Keep small habits",
+   "d": "Two rak'ahs when he went out, and two when he came in."
+  },
+  {
+   "t": "Be brave for Allah",
+   "d": "He felt afraid, and he still did what was right."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What was Abdullah ibn Rawahah famous for?",
+   "o": [
+    "Building houses",
+    "His poems",
+    "Sailing ships",
+    "Taming horses"
+   ],
+   "a": 1,
+   "why": "He was one of the poets of the Prophet ﷺ."
+  },
+  {
+   "q": "Whose words did the Prophet ﷺ chant while digging the trench?",
+   "o": [
+    "Umar's",
+    "Khalid's",
+    "Bilal's",
+    "Abdullah ibn Rawahah's"
+   ],
+   "a": 3,
+   "why": "Al-Bara heard him chanting the words of Ibn Rawahah."
+  },
+  {
+   "q": "What did he do each time he left home or came back?",
+   "o": [
+    "He prayed two rak'ahs",
+    "He made a poem",
+    "He rang a bell",
+    "He fed a cat"
+   ],
+   "a": 0,
+   "why": "His widow said that he never left this out."
+  },
+  {
+   "q": "What did he do when the people of Khaybar said his number was too high?",
+   "o": [
+    "He shouted at them",
+    "He went home",
+    "He made them a fair offer",
+    "He took all the dates"
+   ],
+   "a": 2,
+   "why": "He offered to pick the dates himself and give them half of what he had said."
+  },
+  {
+   "q": "How did the people of Madinah first hear about Mu'tah?",
+   "o": [
+    "A bird brought a letter",
+    "The Prophet ﷺ told them, before any rider came",
+    "A trader told them",
+    "They saw the army come back"
+   ],
+   "a": 1,
+   "why": "He told them with tears in his eyes."
+  }
+ ],
+ "order": [
+  {
+   "t": "One of twelve leaders",
+   "y": "About 1 BH"
+  },
+  {
+   "t": "The rider with good news",
+   "y": "2 AH"
+  },
+  {
+   "t": "His words in the dust",
+   "y": "5 AH"
+  },
+  {
+   "t": "Walking into Makkah",
+   "y": "7 AH"
+  },
+  {
+   "t": "The third to hold the banner",
+   "y": "8 AH"
+  }
+ ],
+ "orderShow": [
+  2,
+  4,
+  0,
+  3,
+  1
+ ]
+}

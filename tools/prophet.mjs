@@ -81,6 +81,7 @@ export default function prophetStory(STORY){
     ['kabshah',2],
     ['umm-mundhir',2],
     ['umm-waraqah',0],
+    ['ibn-rawahah',1],['ibn-rawahah',4],['ibn-rawahah',8],['salamah-akwa',1],['salamah-akwa',2],['salamah-akwa',3],['salamah-akwa',8],['abu-said',3],['abu-said',4],['ibn-mazun',6],['ibn-mazun',8],['hanzalah',5],['ibn-fuhayrah',3],['ibn-fuhayrah',5],
     ['arqam',1],['arqam',2],['arqam',5],['miqdad',3],['miqdad',5],['miqdad',7],['miqdad',8],['zaynab',7],['ruqayyah',5],['umm-kulthum',6],
     
     ['umar',0],['umar',1],['umar',2],

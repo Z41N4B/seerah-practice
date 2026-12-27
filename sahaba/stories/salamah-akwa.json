@@ -1,0 +1,375 @@
+{
+ "short": "Salamah",
+ "name": "Salamah ibn al-Akwa'",
+ "ar": "سلمة بن الأكوع",
+ "born": -17,
+ "died": 74,
+ "noAge": true,
+ "rad": "رضي الله عنه",
+ "src": "From Sahih Muslim and Sahih al-Bukhari",
+ "tnote": "Written from the classical books, in simple words. Almost all of this story is told by Salamah himself in Sahih Muslim (1729 and 1807) and Sahih al-Bukhari (3041, 4196, 4206, 4272 and 7087). A few details are from al-Tabaqat of Ibn Sa'd (volume 4, page 230), Siyar A'lam al-Nubala (volume 3, pages 330–331), al-Isti'ab (volume 2, page 639), al-Isabah (volume 3, page 127) and Fath al-Bari (volume 7, pages 460–461, and volume 13, pages 41–42). The books do not agree on how old he was when he died, so this story does not show his age. The books also differ on when the camels were taken: Sahih Muslim puts it three days before Khaybar.",
+ "cover": {
+  "art": "sd_cover",
+  "quotes": [
+   {
+    "ar": "خَيْرَ رَجَّالَتِنَا سَلَمَةُ",
+    "en": "The best of our soldiers on foot is Salamah.",
+    "by": "The Prophet ﷺ (Sahih Muslim 1807)"
+   }
+  ],
+  "kid": "Meet Salamah, one of the fastest runners in Arabia! People said that he could run faster than a horse. One day he chased a whole band of raiders, all by himself, on foot. The Prophet ﷺ said about him: {q} Ready? Then run with him!",
+  "adult": "Salamah ibn Amr ibn al-Akwa' was from the tribe of Aslam, and is known by his grandfather's name. Ibn Abd al-Barr calls him brave, a fine archer, generous and good. Ibn Hajar says that he could outrun a horse. After a day that he spent chasing raiders on foot, the Prophet ﷺ said: {q}",
+  "facts": [
+   "Of the tribe of Aslam",
+   "Pledged three times under the tree",
+   "Ran faster than a horse",
+   "In seven battles with the Prophet ﷺ"
+  ]
+ },
+ "scenes": [
+  {
+   "v": 6,
+   "when": "About 6 AH",
+   "title": "He left everything",
+   "art": "jr_cover",
+   "ssrc": "Sahih Muslim 1807",
+   "quotes": [
+    {
+     "ar": "وَتَرَكْتُ أَهْلِي وَمَالِي، مُهَاجِرًا إِلَى اللَّهِ وَرَسُولِهِ",
+     "en": "I left my family and my wealth, to come to Allah and His Messenger.",
+     "by": "Salamah"
+    }
+   ],
+   "kid": "Salamah left his family and all that he had to be with the Prophet ﷺ in Madinah. {q} Now he had nothing, so he found work. He looked after the horse of Talhah ibn Ubaydullah. He gave it water and brushed its back, and Talhah shared his food with him.",
+   "adult": "The books do not say when Salamah became a Muslim. He told his son Iyas how he lived in those days: {q} He worked for Talhah ibn Ubaydullah. He watered his horse, rubbed it down, served him, and ate from his food. The first great event we know he was at is al-Hudaybiyah, in 6 AH.",
+   "word": [
+    "Emigrant",
+    "Someone who leaves home for the sake of Allah."
+   ],
+   "think": "Salamah did simple work gladly. What simple work do you do at home?"
+  },
+  {
+   "v": 6,
+   "when": "6 AH (al-Hudaybiyah)",
+   "title": "Three times under the tree",
+   "art": "sh_cover",
+   "ssrc": "Sahih Muslim 1807",
+   "quotes": [
+    {
+     "ar": "أَلَا تُبَايِعُنِي؟ يَا سَلَمَةُ!",
+     "en": "Will you not give me your pledge, Salamah?",
+     "by": "The Prophet ﷺ"
+    }
+   ],
+   "kid": "The Muslims were camped near Makkah. Under a tree, they came one after another to give the Prophet ﷺ their promise. Salamah was one of the first. A little later the Prophet ﷺ called him again. I have already promised, he said. Do it again! So he did. Then, when almost everyone had finished, the Prophet ﷺ said: {q} I promised at the start, and in the middle! Again, said the Prophet ﷺ. So Salamah promised three times!",
+   "adult": "There were fourteen hundred of them at al-Hudaybiyah. Salamah gave his pledge under the tree among the very first people. When the line was half done, the Prophet ﷺ told him to pledge, and he did it again. Near the end the Prophet ﷺ asked: {q} He said that he had done so at the start and in the middle, and he was told to do it once more. Al-Bukhari also has this, with two pledges. When someone asked Salamah later what they had promised that day, he said: to the death.",
+   "word": [
+    "Pledge",
+    "A serious promise."
+   ],
+   "think": "Why do you think Salamah was happy to promise again?"
+  },
+  {
+   "v": 6,
+   "when": "6 AH (al-Hudaybiyah)",
+   "title": "The shield he gave away",
+   "art": "tl_cover",
+   "ssrc": "Sahih Muslim 1807",
+   "quotes": [
+    {
+     "ar": "اللَّهُمَّ! أَبْغِنِي حَبِيبًا هُوَ أَحَبُّ إِلَيَّ مِنْ نَفْسِي",
+     "en": "O Allah, find me a friend who is dearer to me than myself.",
+     "by": "An old saying, repeated by the Prophet ﷺ"
+    }
+   ],
+   "kid": "The Prophet ﷺ had seen that Salamah had nothing to protect him, so he gave him a shield. Later he asked: Salamah, where is the shield that I gave you? Salamah said: I met my uncle Amir. He had nothing either, so I gave it to him! The Prophet ﷺ laughed. You are like the man in the old saying, he said: {q}",
+   "adult": "Between the pledges the Prophet ﷺ noticed that Salamah had no weapon, and gave him a leather shield. By the third pledge it was gone. Salamah explained that he had met his uncle Amir, who had none, and had given it to him. The Prophet ﷺ laughed and said that he was like the man of old who said: {q} Then the Makkans sent to ask for peace, and the two sides made a treaty.",
+   "word": [
+    "Shield",
+    "Something held in front of you to keep you safe in a fight."
+   ],
+   "think": "Have you ever given away something that you needed too?"
+  },
+  {
+   "v": 7,
+   "when": "About 7 AH (Dhu Qarad)",
+   "title": "A shout from the hill",
+   "art": "sd_bows",
+   "ssrc": "Sahih al-Bukhari 3041",
+   "quotes": [
+    {
+     "ar": "أَنَا ابْنُ الْأَكْوَعِ",
+     "en": "I am the son of al-Akwa'!",
+     "by": "Salamah"
+    },
+    {
+     "ar": "يَا ابْنَ الْأَكْوَعِ: مَلَكْتَ فَأَسْجِحْ",
+     "en": "Son of al-Akwa', you have won, so be gentle.",
+     "by": "The Prophet ﷺ"
+    }
+   ],
+   "kid": "Early one morning, Salamah heard bad news. Raiders had stolen the Prophet's ﷺ milk camels! He climbed a hill and shouted three times, so loudly that all of Madinah heard him. Then he ran after them, alone, on foot! He shot his arrows and called out: {q} He took back every camel before the raiders could even stop to drink. Then the Prophet ﷺ came with his men. They are thirsty, said Salamah. Send people after them! But the Prophet ﷺ said: {q}",
+   "adult": "Salamah was on his way to the pastures outside Madinah when a servant told him that men of Ghatafan and Fazarah had driven off the Prophet's ﷺ milk camels. He gave three shouts of alarm that were heard from one side of Madinah to the other, and set off after them on foot. He shot at them, calling: {q} He got the camels back before the raiders could drink. In Sahih Muslim he also made them drop more than thirty cloaks and thirty spears, and he piled stones on each thing so that the Prophet ﷺ would find it. When the Prophet ﷺ arrived, Salamah asked him to send men after the thirsty raiders, and he answered: {q}",
+   "word": [
+    "Raiders",
+    "People who attack suddenly to steal."
+   ],
+   "think": "Salamah had won. Why is it good to be gentle when you win?"
+  },
+  {
+   "v": 7,
+   "when": "About 7 AH (the way home)",
+   "title": "The great race",
+   "art": "sd_road",
+   "ssrc": "Sahih Muslim 1807",
+   "quotes": [
+    {
+     "ar": "ذَرْنِي فَلِأُسَابِقَ الرَّجُلَ",
+     "en": "Let me race this man!",
+     "by": "Salamah"
+    }
+   ],
+   "kid": "The Prophet ﷺ let Salamah ride behind him on his own camel, al-Adba. On the way, a man who had never lost a race kept calling: Will anyone race me to Madinah? Salamah could not sit still! He asked the Prophet ﷺ: {q} If you like, said the Prophet ﷺ. Salamah jumped down and ran. He did not go too fast at first. He let the man lead, and saved his breath. Then he flew! He tapped the man on the back and said: You are beaten, by Allah! And he reached Madinah first.",
+   "adult": "In the morning the Prophet ﷺ praised Abu Qatadah as the best of the horsemen and Salamah as the best of those on foot. He gave Salamah two shares, one of a horseman and one of a foot soldier, and let him ride behind him on his camel al-Adba. One of the Ansar, who had never been outrun, kept calling for someone to race him to Madinah. Salamah asked: {q} The Prophet ﷺ left it to him. Salamah held back over one rise or two to save his breath, then ran until he caught up. He struck the man between the shoulders and told him that he was beaten. I think so too, said the man. Salamah reached Madinah before him.",
+   "word": [
+    "Al-Adba",
+    "The name of a camel of the Prophet ﷺ."
+   ],
+   "think": "Salamah asked first, and he saved his strength. What can we learn from how he raced?"
+  },
+  {
+   "v": 7,
+   "when": "7 AH (Khaybar)",
+   "title": "Two rewards for Amir",
+   "art": "jf_khaybar",
+   "ssrc": "Sahih Muslim 1807",
+   "quotes": [
+    {
+     "ar": "كَذَبَ مَنْ قَالَ ذَلِكَ. بَلْ لَهُ أَجْرُهُ مَرَّتَيْنِ",
+     "en": "Whoever said that is wrong. No, he has his reward twice.",
+     "by": "The Prophet ﷺ"
+    }
+   ],
+   "kid": "On the road to Khaybar, Salamah's uncle Amir sang to the travellers, and the Prophet ﷺ asked Allah to have mercy on him. In the battle, Amir's own sword slipped and hurt him, and he died. Some people said: His good deeds are lost! Salamah ran to the Prophet ﷺ, crying. Is it true? he asked. The Prophet ﷺ said: {q}",
+   "adult": "Amir had led the singing on the road, and the Prophet ﷺ had prayed for Allah's mercy on him. In the fighting Amir's sword was short. It swung back, struck his own knee, and he died of the wound. Some of the Companions said that his deeds had come to nothing because he had killed himself. Salamah came to the Prophet ﷺ weeping and asked him. He answered: {q} In al-Bukhari he put two fingers together and said that Amir had two rewards.",
+   "word": [
+    "Reward",
+    "The good that Allah gives for what we do for Him."
+   ],
+   "think": "Salamah went and asked, instead of believing what people said. When is that a good idea?"
+  },
+  {
+   "v": 7,
+   "when": "7 AH (Khaybar)",
+   "title": "Leading Ali by the hand",
+   "art": "al2_cover",
+   "ssrc": "Sahih Muslim 1807",
+   "quotes": [
+    {
+     "ar": "لَأُعْطِيَنَّ الرَّايَةَ رَجُلًا يُحِبُّ اللَّهَ وَرَسُولَهُ، أَوْ يُحِبُّهُ اللَّهُ وَرَسُولُهُ",
+     "en": "I will give the banner to a man who loves Allah and His Messenger, or whom Allah and His Messenger love.",
+     "by": "The Prophet ﷺ"
+    }
+   ],
+   "kid": "The Prophet ﷺ gave Salamah a special job. He said: {q} Then he sent him to bring that man. It was Ali! But Ali's eyes were so sore that he could not see well. So Salamah took him by the hand and led him all the way. The Prophet ﷺ put a little of his saliva on Ali's eyes, and they were healed. Then he gave Ali the banner.",
+   "adult": "The Prophet ﷺ then sent Salamah to fetch Ali ibn Abi Talib, who had an eye infection, and said: {q} Salamah brought him, leading him by the hand. The Prophet ﷺ put some of his saliva on Ali's eyes. He was cured, and he was given the banner. Khaybar was opened at his hands.",
+   "word": [
+    "Khaybar",
+    "A place of forts and palm trees, north of Madinah."
+   ],
+   "think": "Leading someone by the hand is a small job. Why was it important?"
+  },
+  {
+   "v": 7,
+   "when": "7 AH (Khaybar)",
+   "title": "The wound that stopped hurting",
+   "art": "sd_sword",
+   "ssrc": "Sahih al-Bukhari 4206",
+   "quotes": [
+    {
+     "ar": "فَمَا اشْتَكَيْتُهَا حَتَّى السَّاعَةِ",
+     "en": "It has not hurt me from then until now.",
+     "by": "Salamah"
+    }
+   ],
+   "kid": "Many years later, a man named Yazid saw a mark on Salamah's leg. What is that? he asked. Salamah said: I was hit there at Khaybar. People cried: Salamah is hurt! So I went to the Prophet ﷺ. He blew on it gently, three times. {q}",
+   "adult": "Yazid ibn Abi Ubayd, who had been freed by Salamah, saw the scar of a blow on his leg and asked about it. Salamah said that he was struck at Khaybar, and people said that Salamah was done for. He came to the Prophet ﷺ, who blew on it three times. {q} It was a mercy from Allah, through His Prophet ﷺ.",
+   "word": [
+    "Scar",
+    "A mark left on the skin after a wound has healed."
+   ],
+   "think": "Whom do we ask when we want to be healed?"
+  },
+  {
+   "v": 7,
+   "when": "On a campaign (the books give no date)",
+   "title": "A heap as big as a goat",
+   "art": "ub_dates",
+   "ssrc": "Sahih Muslim 1729",
+   "quotes": [
+    {
+     "ar": "فَأَكَلْنَا حَتَّى شَبِعْنَا جَمِيعًا",
+     "en": "We ate until every one of us was full.",
+     "by": "Salamah"
+    }
+   ],
+   "kid": "On one journey the food ran out, and everyone was very hungry. The Prophet ﷺ asked them to bring what they had left and put it on one leather mat. Salamah stretched up to see. The whole heap was only as big as a goat sitting down! And there were fourteen hundred people. Then they began to eat. {q} They even filled their bags! After that, one man brought a little water, and everyone made wudu from it.",
+   "adult": "They were so hungry that they thought of killing some of their riding camels. The Prophet ﷺ told them to gather what was left in their bags on a leather sheet. Salamah stretched to guess its size: about that of a goat sitting down, for fourteen hundred people. {q} Then they filled their bags. A man brought a little water in a small skin. It was poured into a bowl, and all fourteen hundred made wudu from it, using plenty.",
+   "word": [
+    "Barakah",
+    "Goodness that Allah puts in something, so that a little becomes enough."
+   ],
+   "think": "Everyone put in the little they had. What can happen when we share?"
+  },
+  {
+   "v": 36,
+   "when": "After Uthman was killed in 35 AH",
+   "title": "The big hand",
+   "art": "ad_rabadha",
+   "ssrc": "Siyar 3/330",
+   "quotes": [
+    {
+     "ar": "بَايَعتُ بِيَدِي هَذِهِ رَسُوْلَ اللهِ -صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ -",
+     "en": "With this hand of mine I gave my pledge to the Messenger of Allah ﷺ.",
+     "by": "Salamah"
+    }
+   ],
+   "kid": "When Salamah was older, there was trouble among the Muslims. He went to live quietly in the desert, at a place called al-Rabadhah. He married there and had children. Visitors came to see him. He held out a hand so big that it looked like a camel's foot! {q} The visitors took that hand and kissed it. And if anyone asked him for something for the sake of Allah, he never said no.",
+   "adult": "After the killing of Uthman, Salamah left Madinah for al-Rabadhah, where he married and had children. Abd al-Rahman ibn Razin visited him there with others. Salamah brought out a huge hand, like the foot of a camel, and said: {q} They took it and kissed it. Yazid said that nobody ever asked Salamah for something by the Face of Allah without being given it, although Salamah did not like people to ask in that way.",
+   "word": [
+    "Al-Rabadhah",
+    "A quiet place in the desert, east of Madinah."
+   ],
+   "think": "What would you like your hands to be remembered for?"
+  },
+  {
+   "v": 74,
+   "when": "74 AH",
+   "title": "Home to Madinah",
+   "art": "ad_dusk",
+   "ssrc": "Sahih al-Bukhari 7087",
+   "quotes": [
+    {
+     "ar": "لَا، وَلَكِنَّ رَسُولَ اللهِ ﷺ أَذِنَ لِي فِي الْبَدْوِ",
+     "en": "No. The Messenger of Allah ﷺ gave me permission to live in the desert.",
+     "by": "Salamah"
+    }
+   ],
+   "kid": "When Salamah was very old, a harsh ruler named al-Hajjaj said to him: Did you turn your back on Madinah to live in the desert? Salamah was not afraid of him. {q} He had done nothing wrong. Then, just a few nights before he died, he came back to Madinah. The man who had once raced to be first in the city came home to it at the end.",
+   "adult": "Someone who had emigrated to the Prophet ﷺ was not supposed to go back to desert life. Al-Hajjaj accused Salamah of that, and he replied: {q} He stayed in the desert until a few nights before his death. Then he came down to Madinah and died there. This was in 74 AH, which Ibn Hajar calls the correct date. Others said 64 AH, or the end of Mu'awiyah's rule. Some said that he was eighty, but al-Dhahabi and Ibn Hajar did not accept that, because it would make him a child at al-Hudaybiyah. Al-Dhahabi says that he was in his nineties.",
+   "word": [
+    "Permission",
+    "Being told that you may do something."
+   ],
+   "think": "How did Salamah stay calm when he was blamed for something he had not done?"
+  }
+ ],
+ "lessons": [
+  {
+   "t": "Do not wait for others",
+   "d": "He saw something wrong, called for help, and ran to stop it."
+  },
+  {
+   "t": "Be gentle when you win",
+   "d": "The Prophet ﷺ taught him to stop when he had won."
+  },
+  {
+   "t": "Give, even when you have little",
+   "d": "He gave away the shield that he needed himself."
+  },
+  {
+   "t": "Ask before you believe",
+   "d": "He asked the Prophet ﷺ about his uncle, and found out the truth."
+  },
+  {
+   "t": "Keep your promise",
+   "d": "He pledged three times, and he was proud of it all his life."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "How many times did Salamah give his pledge in Sahih Muslim?",
+   "o": [
+    "Once",
+    "Twice",
+    "Three times",
+    "Ten times"
+   ],
+   "a": 2,
+   "why": "At the start, in the middle and at the end."
+  },
+  {
+   "q": "What did he do with the shield?",
+   "o": [
+    "He gave it to his uncle",
+    "He lost it",
+    "He sold it",
+    "He broke it"
+   ],
+   "a": 0,
+   "why": "His uncle Amir had nothing to protect him."
+  },
+  {
+   "q": "What did the raiders steal?",
+   "o": [
+    "Gold",
+    "Dates",
+    "Horses",
+    "The Prophet's ﷺ milk camels"
+   ],
+   "a": 3,
+   "why": "Salamah ran after them on foot and got them back."
+  },
+  {
+   "q": "How did he win the race?",
+   "o": [
+    "He took a short cut",
+    "He saved his breath, then ran his fastest",
+    "He rode a horse",
+    "He started first"
+   ],
+   "a": 1,
+   "why": "He let the other man lead, then he passed him."
+  },
+  {
+   "q": "How big was the heap of food for fourteen hundred people?",
+   "o": [
+    "As big as a house",
+    "As big as a camel",
+    "As big as a goat sitting down",
+    "As big as a hill"
+   ],
+   "a": 2,
+   "why": "Everyone ate until they were full."
+  }
+ ],
+ "order": [
+  {
+   "t": "Three times under the tree",
+   "y": "6 AH"
+  },
+  {
+   "t": "A shout from the hill",
+   "y": "About 7 AH"
+  },
+  {
+   "t": "Leading Ali by the hand",
+   "y": "7 AH, at Khaybar"
+  },
+  {
+   "t": "The big hand",
+   "y": "After 35 AH"
+  },
+  {
+   "t": "Home to Madinah",
+   "y": "74 AH"
+  }
+ ],
+ "orderShow": [
+  2,
+  4,
+  0,
+  3,
+  1
+ ]
+}

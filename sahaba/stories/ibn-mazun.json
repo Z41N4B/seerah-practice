@@ -1,0 +1,310 @@
+{
+ "short": "Uthman",
+ "name": "Uthman ibn Maz'un",
+ "ar": "عثمان بن مظعون",
+ "born": -30,
+ "died": 2,
+ "noAge": true,
+ "rad": "رضي الله عنه",
+ "src": "From Sahih al-Bukhari and Ibn Hisham's Sirah",
+ "tnote": "Written from the classical books, in simple words: Sahih al-Bukhari (3841, 3929, 5073 and 7018), Musnad Ahmad (2919, 25893 and 26308), Sunan Abi Dawud (3163 and 3206), the Sirah of Ibn Hisham (volume 1, pages 322–323 and 369–371), al-Tabaqat of Ibn Sa'd (volume 3, pages 301–305), al-Isti'ab (volume 3, pages 1053–1055), Siyar A'lam al-Nubala (volume 1, pages 153–160), al-Isabah (volume 4, pages 381–382) and Fath al-Bari (volume 7, page 153, and volume 9, page 118). The books do not say when he was born, so this story does not show his age. Where scholars differ about a report, the story says so. The talk with Umm al-Ala is shortened here. Weak stories about him are left out.",
+ "cover": {
+  "art": "zh_banner",
+  "quotes": [
+   {
+    "ar": "أَرْضَى بِجِوَارِ اللَّهِ، وَلَا أُرِيدُ أَنْ أَسْتَجِيرَ بِغَيْرِهِ",
+    "en": "I am content with the protection of Allah, and I do not want to be protected by anyone else.",
+    "by": "Uthman ibn Maz'un (Ibn Hisham's Sirah)"
+   }
+  ],
+  "kid": "Meet Uthman ibn Maz'un! He is not Uthman ibn Affan, the caliph. He is another Uthman, and he was one of the very first Muslims. A powerful man kept him safe, but he gave that safety back! He said: {q} Why would he do that? Come and see.",
+  "adult": "Uthman ibn Maz'un, called Abu as-Sa'ib, was from Banu Jumah of Quraysh. He became a Muslim after only thirteen men, travelled to Abyssinia, and was at Badr. Al-Dhahabi counts him among the leaders of the Muhajirun and the God-fearing friends of Allah. When he gave up the protection of a chief of Quraysh, he said: {q} His wife was Khawlah bint Hakim.",
+  "facts": [
+   "Of Banu Jumah, of Quraysh",
+   "Muslim after only thirteen men",
+   "Went to Abyssinia and to Madinah",
+   "The first of the Muhajirun buried in al-Baqi'"
+  ]
+ },
+ "scenes": [
+  {
+   "v": -13,
+   "when": "About 13 BH (the first days of Islam)",
+   "title": "Five friends in one hour",
+   "art": "kj_cover",
+   "ssrc": "al-Tabaqat 3/301",
+   "kid": "It is told that five friends went together to see the Prophet ﷺ. Uthman was one of them. Abd al-Rahman ibn Awf and Abu Ubaydah went too! The Prophet ﷺ told them about Islam and what it asks of us. All five of them believed. They all became Muslim in the same hour!",
+   "adult": "Ibn Ishaq says that Uthman became a Muslim after thirteen men. Ibn Sa'd has a report, with a weak chain, that he went to the Prophet ﷺ with Ubaydah ibn al-Harith, Abd al-Rahman ibn Awf, Abu Salamah and Abu Ubaydah ibn al-Jarrah. The Prophet ﷺ explained Islam to them, and they all accepted it in one hour. This was before the Prophet ﷺ began to teach in the house of al-Arqam.",
+   "word": [
+    "Muhajirun",
+    "The Muslims who left Makkah and moved to Madinah."
+   ],
+   "think": "Who are the friends who help you to do good things?"
+  },
+  {
+   "v": -12,
+   "when": "In Makkah (the books give no year)",
+   "title": "The verse that settled his heart",
+   "art": "learn",
+   "ssrc": "Musnad Ahmad 2919",
+   "quotes": [
+    {
+     "ar": "إِنَّ اللهَ يَأْمُرُ بِالْعَدْلِ وَالْإِحْسَانِ وَإِيتَاءِ ذِي الْقُرْبَى",
+     "en": "Indeed, Allah orders justice and good conduct and giving to relatives…",
+     "by": "The Qur'an, Surah an-Nahl 16:90"
+    },
+    {
+     "ar": "فَذَلِكَ حِينَ اسْتَقَرَّ الْإِيمَانُ فِي قَلْبِي، وَأَحْبَبْتُ مُحَمَّدًا",
+     "en": "That was when faith settled in my heart, and I loved Muhammad.",
+     "by": "Uthman ibn Maz'un"
+    }
+   ],
+   "kid": "It is told that Uthman was walking past the Prophet's ﷺ house. Will you not sit down? asked the Prophet ﷺ. So he sat, and they talked. Suddenly the Prophet ﷺ looked up at the sky. Then he turned and listened, as if someone was speaking to him. I have never seen you do that before! said Uthman. The Prophet ﷺ told him that Jibril had just come to him, with these words from Allah: {q} Uthman said: {q}",
+   "adult": "Ibn Abbas told how Uthman was sitting with the Prophet ﷺ in front of his house in Makkah when the Prophet ﷺ raised his eyes to the sky, then turned aside and nodded as if he were taking something in. Uthman watched it all and asked about it. The Prophet ﷺ was pleased that he had noticed. He said that the messenger of Allah, the angel, had just come to him with this verse: {q} Uthman said: {q} Scholars differ about this report. Ibn Kathir called its chain good, while the modern editors of the Musnad call it weak because of one narrator.",
+   "word": [
+    "Revelation",
+    "The words of Allah that came down to the Prophet ﷺ."
+   ],
+   "think": "The verse tells us to be fair, to be good, and to give to our family. Which could you do today?"
+  },
+  {
+   "v": -8,
+   "when": "About 8 BH",
+   "title": "Across the sea",
+   "art": "ar_sea",
+   "ssrc": "Ibn Hisham's Sirah 1/322–323, 369",
+   "kid": "Life in Makkah was getting harder. So a small group of Muslims left for Abyssinia, a land across the sea with a fair king. Uthman was in the first group. Some say that he was their leader! Later they heard wonderful news: the people of Makkah have become Muslim! They hurried home. But it was not true. Now they were back, and it was not safe.",
+   "adult": "Ibn Ishaq names him among the first ten who left for Abyssinia, and Ibn Hisham heard from a scholar that he was their leader. After a time a rumour reached them that Makkah had accepted Islam. They came back and found that it was false. No one could enter safely without the protection of a powerful man. Uthman entered under the protection of al-Walid ibn al-Mughirah, one of the chiefs of Quraysh.",
+   "word": [
+    "Protection",
+    "A promise by a strong person: anyone who hurts you will have to answer to me."
+   ],
+   "think": "How do you feel when good news turns out not to be true?"
+  },
+  {
+   "v": -8,
+   "when": "About 8 BH (back in Makkah)",
+   "title": "He gave his safety back",
+   "art": "zh_kaaba",
+   "ssrc": "Ibn Hisham's Sirah 1/370",
+   "quotes": [
+    {
+     "ar": "قَدْ أَحْبَبْتُ أَنْ لَا أَسْتَجِيرَ بِغَيْرِ اللَّهِ",
+     "en": "I would love to have no protector but Allah.",
+     "by": "Uthman ibn Maz'un"
+    }
+   ],
+   "kid": "Because of al-Walid's promise, nobody dared to touch Uthman. He walked about safely, morning and evening. But every day he saw his friends being hurt because they believed in Allah. He thought: I am safe, and they are not. That is not right! So he went to al-Walid and gave his protection back. Did someone hurt you? asked al-Walid. No, said Uthman. They went to the Ka'bah, so that everyone would hear it. Al-Walid was good to me and kept his word, he said. But {q}",
+   "adult": "This report comes from Ibn Ishaq through a man he does not name, but the writers of the Sirah have always told it. Uthman saw what the other Companions were suffering while he came and went in safety under an idol worshipper's promise, and he felt that something was missing in himself. He told al-Walid that he had kept his word well, and that he was giving his protection back. Al-Walid asked him to do it in public, as it had been given in public. At the mosque Uthman said that he had found him faithful and generous. {q}",
+   "word": [
+    "Ka'bah",
+    "The House of Allah in Makkah. Muslims face it when they pray."
+   ],
+   "think": "Uthman chose to stand with his friends. When is that hard to do?"
+  },
+  {
+   "v": -8,
+   "when": "About 8 BH (the same day)",
+   "title": "The poet and the blue eye",
+   "art": "zh_market",
+   "ssrc": "Ibn Hisham's Sirah 1/370–371",
+   "quotes": [
+    {
+     "ar": "أَلَا كُلُّ شَيْءٍ مَا خَلَا اللَّهَ بَاطِلُ",
+     "en": "Everything except Allah is empty!",
+     "by": "The poet Labid"
+    },
+    {
+     "ar": "إِنِّي لَفِي جِوَارِ مَنْ هُوَ أَعَزُّ مِنْكَ وَأَقْدَرُ",
+     "en": "I am under the protection of One who is mightier than you, and more able.",
+     "by": "Uthman ibn Maz'un, to al-Walid"
+    }
+   ],
+   "kid": "Then Uthman sat with some people who were listening to Labid, a famous poet. Labid said: {q} True! said Uthman. Labid went on: And every joy must come to an end. Not true! said Uthman. The joy of Paradise never ends! Labid was cross, and a man stood up and hit Uthman in the eye. Al-Walid saw it. You were safe with me! he said. But Uthman was not sorry. {q}",
+   "adult": "Labid ibn Rabi'ah, who was not yet a Muslim, was reciting to a group of Quraysh: {q} You have spoken the truth, said Uthman. The next half of the line said that every joy must pass away. That is false, he said: the joy of Paradise does not pass away. There was an argument, and a man struck him in the eye and bruised it. Al-Walid said that his eye could have done without that. Uthman answered that his good eye was in need of what had happened to its sister, for the sake of Allah: {q} He was offered protection again, and he refused. The Prophet ﷺ himself later praised the first half of Labid's line as the truest words a poet had said (Sahih al-Bukhari 3841).",
+   "word": [
+    "Paradise",
+    "The Garden that Allah has made ready for the believers. Its joy never ends."
+   ],
+   "think": "Everything here comes to an end, but Paradise does not. How does that help when something is hard?"
+  },
+  {
+   "v": 0,
+   "when": "The year of the Hijra",
+   "title": "Whose guest will he be?",
+   "art": "us_cover",
+   "ssrc": "Sahih al-Bukhari 3929",
+   "kid": "Uthman moved to Madinah with his family. The people of Madinah were so kind that they all wanted to have a guest! So they drew lots to make it fair. Uthman went to the family of a lady named Umm al-Ala. She was happy to have him in her home.",
+   "adult": "When the Muhajirun came to Madinah, the Ansar drew lots to decide who would host whom, and Uthman fell to the family of Umm al-Ala. She had given her own pledge to the Prophet ﷺ, and she told this story herself. Al-Waqidi says that all of the family of Maz'un left Makkah, men and women, so that their houses stood locked and empty. The Prophet ﷺ made Uthman a brother of Abu al-Haytham ibn at-Tayyihan.",
+   "word": [
+    "To draw lots",
+    "To choose by chance, so that it is fair for everyone."
+   ],
+   "think": "How would you make a guest feel at home?"
+  },
+  {
+   "v": 1,
+   "when": "In Madinah, about 1 to 2 AH",
+   "title": "Do not forget your family",
+   "art": "ib_mat",
+   "ssrc": "Musnad Ahmad 26308",
+   "quotes": [
+    {
+     "ar": "فَإِنَّ لِأَهْلِكَ عَلَيْكَ حَقًّا، وَإِنَّ لِضَيْفِكَ عَلَيْكَ حَقًّا، وَإِنَّ لِنَفْسِكَ عَلَيْكَ حَقًّا، فَصُمْ وَأَفْطِرْ، وَصَلِّ وَنَمْ",
+     "en": "Your family has a right over you, your guest has a right over you, and your own self has a right over you. So fast, and also eat. Pray, and also sleep.",
+     "by": "The Prophet ﷺ"
+    }
+   ],
+   "kid": "Uthman loved to worship Allah. He fasted every day, and he prayed all night, every night. But his wife looked sad and tired. Aishah noticed, and she told the Prophet ﷺ. He sent for Uthman and asked him: Do you not want to follow my way? Oh yes, I do! said Uthman. The Prophet ﷺ told him that he himself slept and prayed, and fasted and ate. Then he said: {q}",
+   "adult": "Aishah said that Khuwaylah bint Hakim, Uthman's wife, came to her looking neglected. Her husband fasted all day and prayed all night, and it was as if she had no husband. The Prophet ﷺ sent for him and asked whether he had turned away from his way. No, by Allah, he said: your way is what I am looking for. The Prophet ﷺ told him that he himself slept and prayed, fasted and broke his fast, and had a family life. {q} In another sound report he told him that monasticism was not prescribed for us, and asked whether he was not an example for him. In al-Bukhari, Sa'd ibn Abi Waqqas also says that the Prophet ﷺ did not allow Uthman to give up family life for worship.",
+   "word": [
+    "Sunnah",
+    "The way of the Prophet ﷺ."
+   ],
+   "think": "What do your family, your body and your guests need from you?"
+  },
+  {
+   "v": 2,
+   "when": "2 AH (after Badr)",
+   "title": "The spring that kept flowing",
+   "art": "tf_spring",
+   "ssrc": "Sahih al-Bukhari 3929, 7018",
+   "quotes": [
+    {
+     "ar": "ذَاكِ عَمَلُهُ يَجْرِي لَهُ",
+     "en": "That is his good work, flowing for him.",
+     "by": "The Prophet ﷺ"
+    }
+   ],
+   "kid": "Uthman fought at Badr. Not long after that, he became very ill. Umm al-Ala looked after him in her house, but he died. Allah has surely honoured you! she said over him. The Prophet ﷺ asked her how she could know that. Only Allah knows what is in a person's heart. But he said that he hoped for good for Uthman. Umm al-Ala was sad, and she fell asleep. In her dream she saw a spring of flowing water that belonged to Uthman! She told the Prophet ﷺ, and he said: {q}",
+   "adult": "Umm al-Ala nursed him in her home until he died, and they wrapped him in his clothes. She said that she bore witness that Allah had honoured him. The Prophet ﷺ asked her how she knew, and said that he hoped for good for him. No one can be certain about another person's standing with Allah, unless Allah has made it known. She said that she never again declared anyone to be pure. She slept, sad about it, and saw a flowing spring that was Uthman's. The Prophet ﷺ told her: {q} Aishah said that she saw the Prophet ﷺ kiss Uthman after he had died, with tears running down. At-Tirmidhi called that report good and sound, though some later scholars find its chain weak.",
+   "word": [
+    "Good deeds",
+    "The good things we do for Allah. Their reward can go on after we die."
+   ],
+   "think": "What good thing could go on flowing after you?"
+  },
+  {
+   "v": 2,
+   "when": "2 AH",
+   "title": "A stone for a brother",
+   "art": "sl_cloak",
+   "ssrc": "Sunan Abi Dawud 3206",
+   "kid": "Uthman was the first of the Muhajirun to be buried in al-Baqi', the burial ground of Madinah. The Prophet ﷺ asked a man to bring a stone, but it was too heavy for him. So the Prophet ﷺ rolled up his sleeves and carried it himself! He put it at the head of the grave. He called Uthman his brother. He wanted to know the grave again, and to bury his own family near it.",
+   "adult": "Al-Muttalib told this from someone who had seen it. The man who was sent could not lift the stone, so the Prophet ﷺ went to it, bared his forearms, carried it and set it at the head of the grave. The one who saw it said that it was as if he could still see the whiteness of his arms. The Prophet ﷺ said that by it he would know the grave of his brother, and would bury beside him those of his family who died. Most say that Uthman died in 2 AH, after Badr. Al-Dhahabi and others put it in Sha'ban 3 AH.",
+   "word": [
+    "Al-Baqi'",
+    "The burial ground of Madinah, beside the Prophet's ﷺ mosque."
+   ],
+   "think": "The Prophet ﷺ did this work with his own hands. What does that show us?"
+  }
+ ],
+ "lessons": [
+  {
+   "t": "Stand with your friends",
+   "d": "He did not want to be safe while they were being hurt."
+  },
+  {
+   "t": "Allah is the best protector",
+   "d": "He gave up the promise of a chief and trusted Allah."
+  },
+  {
+   "t": "Keep a balance",
+   "d": "Worship Allah, and look after your family and yourself too."
+  },
+  {
+   "t": "Only Allah knows hearts",
+   "d": "We hope for good for people, and we leave the judging to Allah."
+  },
+  {
+   "t": "Good deeds keep flowing",
+   "d": "In the dream, his good work was like a spring."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Why did Uthman give back al-Walid's protection?",
+   "o": [
+    "Al-Walid was unkind to him",
+    "He was leaving Makkah",
+    "His friends were being hurt while he was safe",
+    "He forgot about it"
+   ],
+   "a": 2,
+   "why": "He wanted no protector but Allah."
+  },
+  {
+   "q": "What did he say never ends?",
+   "o": [
+    "The joy of Paradise",
+    "A poem",
+    "The desert",
+    "The night"
+   ],
+   "a": 0,
+   "why": "Labid had said that every joy comes to an end."
+  },
+  {
+   "q": "What did the Prophet ﷺ teach him about worship?",
+   "o": [
+    "Never sleep",
+    "Pray and also sleep, fast and also eat",
+    "Fast every day",
+    "Live alone"
+   ],
+   "a": 1,
+   "why": "Your family, your guest and your own self all have rights."
+  },
+  {
+   "q": "What did Umm al-Ala see in her dream?",
+   "o": [
+    "A white horse",
+    "A garden gate",
+    "A bright star",
+    "A flowing spring"
+   ],
+   "a": 3,
+   "why": "The Prophet ﷺ said it was his good work, flowing for him."
+  },
+  {
+   "q": "Who carried the stone to his grave?",
+   "o": [
+    "Umar",
+    "The Prophet ﷺ himself",
+    "Al-Walid",
+    "Two strong men"
+   ],
+   "a": 1,
+   "why": "It was too heavy for the man who was sent."
+  }
+ ],
+ "order": [
+  {
+   "t": "Five friends in one hour",
+   "y": "About 13 BH"
+  },
+  {
+   "t": "Across the sea",
+   "y": "About 8 BH"
+  },
+  {
+   "t": "He gave his safety back",
+   "y": "Back in Makkah"
+  },
+  {
+   "t": "Do not forget your family",
+   "y": "In Madinah"
+  },
+  {
+   "t": "A stone for a brother",
+   "y": "2 AH"
+  }
+ ],
+ "orderShow": [
+  2,
+  4,
+  0,
+  3,
+  1
+ ]
+}

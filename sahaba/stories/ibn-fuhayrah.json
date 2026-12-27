@@ -1,0 +1,306 @@
+{
+ "short": "Amir",
+ "name": "Amir ibn Fuhayrah",
+ "ar": "عامر بن فهيرة",
+ "born": -36,
+ "died": 4,
+ "rad": "رضي الله عنه",
+ "src": "From Sahih al-Bukhari",
+ "tnote": "Written from the classical books, in simple words: Sahih al-Bukhari (3905, 3906, 4091 and 4093), Musnad Ahmad (24360), the Sirah of Ibn Hisham (volume 1, pages 318 and 588–589, and volume 2, pages 183–187), al-Tabaqat of Ibn Sa'd (volume 3, pages 173–174), al-Isti'ab (volume 2, page 796) and Fath al-Bari (volume 7, pages 237 and 390). His birth year is worked out from Ibn Sa'd, who says that he was forty when he died. The books say that he was hurt for his faith, but they do not say how, so this story does not either.",
+ "cover": {
+  "art": "uq_sheep",
+  "quotes": [
+   {
+    "ar": "فَلَا يَفْطُنُ بِهِ أَحَدٌ مِنَ الرِّعَاءِ",
+    "en": "And none of the other shepherds noticed him.",
+    "by": "Aishah (Sahih al-Bukhari 4093)"
+   }
+  ],
+  "kid": "Meet Amir ibn Fuhayrah, a quiet shepherd with a very big secret! When the Prophet ﷺ and Abu Bakr hid in the cave, they needed food. Who could bring it without being seen? Amir and his sheep! {q} Come and walk with him.",
+  "adult": "Amir ibn Fuhayrah was a slave in Makkah who became a Muslim very early and was set free by Abu Bakr. He was trusted with one of the greatest secrets of the Hijra. Aishah told how he came and went with his flock near the cave: {q} The old books describe him as trustworthy and good in his Islam.",
+  "facts": [
+   "A slave set free by Abu Bakr",
+   "Brought milk to the cave of Thawr",
+   "Travelled with the Prophet ﷺ to Madinah",
+   "Martyred at Bi'r Ma'unah"
+  ]
+ },
+ "scenes": [
+  {
+   "v": -13,
+   "when": "About 13 BH (the first days of Islam)",
+   "title": "A slave who believed",
+   "art": "kh_sun",
+   "ssrc": "al-Tabaqat 3/173",
+   "kid": "Amir was a slave in Makkah. He had to do what his owner told him. But nobody can own a heart! When Amir heard about Islam, he believed. He was one of the first. Some people hurt him to make him give up his faith. He did not give it up.",
+   "adult": "Amir was born among the tribe of al-Azd, and he belonged to at-Tufayl ibn Abdullah, Aishah's half-brother through her mother. Ibn Sa'd says that he became a Muslim before the Prophet ﷺ entered the house of al-Arqam. Urwah counts him among the weak believers, who had no one strong to protect them and were hurt so that they would leave their religion.",
+   "word": [
+    "Slave",
+    "A person who was owned by someone else. Islam taught people to set slaves free."
+   ],
+   "think": "What helps you to stay strong when someone is unkind?"
+  },
+  {
+   "v": -12,
+   "when": "The early years in Makkah (the books give no year)",
+   "title": "Free!",
+   "art": "ab_chain",
+   "ssrc": "Ibn Hisham's Sirah 1/318",
+   "kid": "Abu Bakr could not bear to see Muslims being hurt. He used his own money to buy slaves, and then he set them free! He freed Bilal, and he freed Amir too. Now Amir could go anywhere he liked. He stayed close to Abu Bakr, looked after his sheep, and everyone knew that he could be trusted.",
+   "adult": "Abu Bakr bought him from at-Tufayl and set him free. Ibn Ishaq names him with Bilal among the seven people whom Abu Bakr freed for the sake of Islam. He went on looking after Abu Bakr's milk sheep. Az-Zuhri, one of the early scholars, called him trustworthy, a man to be relied on, and good in his Islam.",
+   "word": [
+    "Trustworthy",
+    "Someone who keeps a secret and keeps a promise."
+   ],
+   "think": "Abu Bakr spent his money to help people. What could you share?"
+  },
+  {
+   "v": 0,
+   "when": "The Hijra (three nights)",
+   "title": "Milk at the cave",
+   "art": "ab_cave",
+   "ssrc": "Sahih al-Bukhari 3905",
+   "quotes": [
+    {
+     "ar": "يَفْعَلُ ذَلِكَ فِي كُلِّ لَيْلَةٍ مِنْ تِلْكَ اللَّيَالِي الثَّلَاثِ",
+     "en": "He did that every night of those three nights.",
+     "by": "Aishah"
+    }
+   ],
+   "kid": "The Prophet ﷺ and Abu Bakr were hiding in a cave on Mount Thawr. All of Quraysh was looking for them! By day, Amir took his sheep out with the other shepherds, just like always. When it got dark, he quietly led them to the cave. Now there was fresh, warm milk to drink! Before the sun came up, he called his sheep and slipped away. {q} And nobody found out.",
+   "adult": "They hid in the cave for three nights. Abdullah, the son of Abu Bakr, listened to the talk of Makkah by day and brought them the news at dark. Amir grazed Abu Bakr's milk sheep, brought them to the cave when part of the night had passed, and the two of them had fresh milk. While it was still dark he called the flock away. {q} It is also told that the sheep walked over Abdullah's footprints and hid them, but that detail is not in al-Bukhari.",
+   "word": [
+    "Thawr",
+    "A mountain south of Makkah with a small cave near the top."
+   ],
+   "think": "Amir did something very important in a very quiet way. When could you do that?"
+  },
+  {
+   "v": 0,
+   "when": "The Hijra (on the road)",
+   "title": "Four on the road",
+   "art": "sz_road",
+   "ssrc": "Sahih al-Bukhari 3905, 4093",
+   "quotes": [
+    {
+     "ar": "وَانْطَلَقَ مَعَهُمَا عَامِرُ بْنُ فُهَيْرَةَ، وَالدَّلِيلُ، فَأَخَذَ بِهِمْ طَرِيقَ السَّوَاحِلِ",
+     "en": "Amir ibn Fuhayrah and the guide set out with them, and he took them by the road along the coast.",
+     "by": "Aishah"
+    }
+   ],
+   "kid": "After three nights, it was time to leave for Madinah. The Prophet ﷺ and Abu Bakr had two camels. A guide showed them the way. And who else went with them? Amir! {q} He did not have his own camel, so they took turns to let him ride behind them. Imagine that! A man who was once a slave, riding with the Messenger of Allah ﷺ.",
+   "adult": "On the third morning the guide brought the two camels. Aishah said: {q} In another narration she says that the Prophet ﷺ and Abu Bakr took turns to carry him behind them until they reached Madinah. Of all the people of Makkah, he was the one chosen to serve them on that journey.",
+   "word": [
+    "Guide",
+    "Someone who knows the way and leads others."
+   ],
+   "think": "Who would you choose to go with you on an important journey?"
+  },
+  {
+   "v": 0,
+   "when": "The Hijra (on the road)",
+   "title": "The letter on leather",
+   "art": "zt_cover",
+   "ssrc": "Sahih al-Bukhari 3906",
+   "quotes": [
+    {
+     "ar": "فَأَمَرَ عَامِرَ بْنَ فُهَيْرَةَ فَكَتَبَ فِي رُقْعَةٍ مِنْ أَدِيمٍ",
+     "en": "He told Amir ibn Fuhayrah, and he wrote it on a piece of leather.",
+     "by": "Suraqah ibn Malik"
+    }
+   ],
+   "kid": "A rider named Suraqah chased after them to win a prize. But his horse sank into the sand, again and again! Then he knew that Allah was protecting the Prophet ﷺ. Please write me a letter that says I am safe, he asked. The Prophet ﷺ turned to Amir. {q} So the shepherd could write! Not many people could, in those days.",
+   "adult": "Suraqah told this himself. He had followed them for the reward that Quraysh had offered, and his horse sank into the ground. He asked for a letter of safety. {q} Then the Prophet ﷺ went on his way. Few people in Arabia could write at that time. Ibn Ishaq's version says that Abu Bakr wrote it, but al-Bukhari's report is the stronger one.",
+   "word": [
+    "Leather",
+    "The skin of an animal, made soft. People used it for writing."
+   ],
+   "think": "Amir was a shepherd, and he had learned to write. What would you love to learn?"
+  },
+  {
+   "v": 1,
+   "when": "1 AH (the first months in Madinah)",
+   "title": "The fever, and a dua",
+   "art": "pr_cover",
+   "ssrc": "Musnad Ahmad 24360",
+   "quotes": [
+    {
+     "ar": "اللهُمَّ حَبِّبْ إِلَيْنَا الْمَدِينَةَ، كَمَا حَبَّبْتَ إِلَيْنَا مَكَّةَ وَأَشَدَّ",
+     "en": "O Allah, make us love Madinah as You made us love Makkah, and even more.",
+     "by": "The Prophet ﷺ"
+    }
+   ],
+   "kid": "In Madinah many of the Muslims fell ill with a bad fever. Abu Bakr, Bilal and Amir were all sick in one house. They missed their home. Aishah came to see how they were, and she told the Prophet ﷺ. He looked up at the sky and made dua: {q} He also asked Allah to take the fever away. And they did come to love Madinah!",
+   "adult": "Aishah asked permission to visit her father, Amir and Bilal, and asked each of them how he felt. Each answered with lines of poetry. Amir's spoke of tasting death before it had come. She told the Prophet ﷺ, who looked up at the sky and said: {q} He asked for blessing in the food of Madinah, and for its fever to be moved away to al-Juhfah. The editors of the Musnad call the hadith sound, though this chain is weak. Al-Bukhari's own version names only Abu Bakr and Bilal.",
+   "word": [
+    "Dua",
+    "Talking to Allah and asking Him for what we need."
+   ],
+   "think": "Have you ever moved to a new place? What helped you to love it?"
+  },
+  {
+   "v": 2,
+   "when": "2 to 3 AH",
+   "title": "At Badr and Uhud",
+   "art": "ub_badr",
+   "ssrc": "al-Tabaqat 3/174",
+   "kid": "The Prophet ﷺ made Amir a brother of al-Harith ibn Aws, a young man of Madinah. When the battles came, the quiet shepherd was there. He was at Badr, and he was at Uhud too. He was never far from the Prophet ﷺ and Abu Bakr.",
+   "adult": "When he came to Madinah he stayed with Sa'd ibn Khaythamah, and the Prophet ﷺ made him a brother of al-Harith ibn Aws, the nephew of Sa'd ibn Mu'adh. All the books agree that he fought at Badr and at Uhud. The man who had once been owned by another man now stood in the first rank of the Muslims.",
+   "word": [
+    "Badr",
+    "The first big battle of the Muslims, in 2 AH."
+   ],
+   "think": "What do you think Amir felt, standing beside his friends?"
+  },
+  {
+   "v": 4,
+   "when": "Safar, 4 AH (Bi'r Ma'unah)",
+   "title": "Raised to the sky",
+   "art": "tf_bird",
+   "ssrc": "Sahih al-Bukhari 4093",
+   "quotes": [
+    {
+     "ar": "لَقَدْ رَأَيْتُهُ بَعْدَمَا قُتِلَ رُفِعَ إِلَى السَّمَاءِ",
+     "en": "I saw him, after he was killed, being raised up to the sky.",
+     "by": "Amir ibn al-Tufayl, the leader of the enemy"
+    }
+   ],
+   "kid": "The Prophet ﷺ sent a group of his best companions to teach people about Islam. Amir was one of them. But near a well called Ma'unah they were betrayed and attacked, and almost all of them were killed. The leader of the enemy pointed to one of the martyrs. Who is this? he asked. This is Amir ibn Fuhayrah. The man was amazed. He said: {q} Allah had honoured the shepherd whom no one used to notice.",
+   "adult": "Four months after Uhud, the Prophet ﷺ sent a group of the best Muslims towards Najd. Al-Bukhari says that there were seventy, and Ibn Ishaq says forty. At the well of Ma'unah, Amir ibn al-Tufayl and his allies attacked and killed them. Urwah ibn az-Zubayr tells in Sahih al-Bukhari that Amir ibn al-Tufayl asked a prisoner about one of the dead, and was told that it was Amir ibn Fuhayrah. He said: {q} He saw him between the sky and the earth, he said, and then he was set down. Urwah also said that his body was not found when they were buried, and people believed that the angels had buried him. He was forty years old.",
+   "word": [
+    "To betray",
+    "To break a promise and hurt the people who trusted you."
+   ],
+   "think": "Even his enemy saw how Allah honoured him. What does that tell you?"
+  },
+  {
+   "v": 4,
+   "when": "4 AH",
+   "title": "A message for their brothers",
+   "art": "um_dawn",
+   "ssrc": "Sahih al-Bukhari 4093",
+   "quotes": [
+    {
+     "ar": "رَبَّنَا أَخْبِرْ عَنَّا إِخْوَانَنَا بِمَا رَضِينَا عَنْكَ وَرَضِيتَ عَنَّا",
+     "en": "Our Lord, tell our brothers about us: that we are pleased with You, and You are pleased with us.",
+     "by": "The martyrs of Bi'r Ma'unah"
+    }
+   ],
+   "kid": "The Prophet ﷺ told the people in Madinah the sad news. But there was something beautiful in it too. The martyrs had asked Allah for one thing: {q} And Allah gave them what they asked! He let their brothers know. It is told that one of the enemies could not forget how a Muslim had died that day, saying that he had won. He asked what the man had won. Paradise! they told him. So he became a Muslim too.",
+   "adult": "The Prophet ﷺ told the people that their companions had been struck down, and that they had asked their Lord: {q} And Allah told their brothers about them. The Prophet ﷺ was deeply grieved. The man who is said to have killed Amir was Jabbar ibn Salma. It is told that when he struck him, he heard him say that he had won, by Allah. He asked what that meant, was told that it meant Paradise, and became a Muslim because of it. That report comes with a gap in its chain. A sound hadith tells of nearly the same words from Haram ibn Milhan, who was killed on the same day (Sahih al-Bukhari 4091).",
+   "word": [
+    "To be pleased",
+    "To be happy with someone. Nothing is better than Allah being pleased with us."
+   ],
+   "think": "What would you like Allah to be pleased with you for?"
+  }
+ ],
+ "lessons": [
+  {
+   "t": "No one can own your heart",
+   "d": "He was a slave, but he chose to believe."
+  },
+  {
+   "t": "Be someone people can trust",
+   "d": "He kept the greatest secret in Makkah."
+  },
+  {
+   "t": "Quiet work matters",
+   "d": "No one noticed him, but Allah saw everything."
+  },
+  {
+   "t": "Keep learning",
+   "d": "The shepherd could write when a letter was needed."
+  },
+  {
+   "t": "Allah gives honour",
+   "d": "The man no one noticed was raised up to the sky."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Who set Amir free?",
+   "o": [
+    "Umar",
+    "Abu Bakr",
+    "Suraqah",
+    "Abu Sufyan"
+   ],
+   "a": 1,
+   "why": "Abu Bakr bought him and set him free, like Bilal."
+  },
+  {
+   "q": "What did he bring to the cave?",
+   "o": [
+    "Sheep, for fresh milk",
+    "Bread",
+    "A letter",
+    "Horses"
+   ],
+   "a": 0,
+   "why": "He came every night for three nights."
+  },
+  {
+   "q": "What did he write the letter on?",
+   "o": [
+    "A leaf",
+    "A stone",
+    "A wall",
+    "A piece of leather"
+   ],
+   "a": 3,
+   "why": "It was a letter of safety for Suraqah."
+  },
+  {
+   "q": "What did the Prophet ﷺ ask Allah for when they had a fever?",
+   "o": [
+    "Rain",
+    "New clothes",
+    "To make them love Madinah",
+    "A big army"
+   ],
+   "a": 2,
+   "why": "As they loved Makkah, and even more."
+  },
+  {
+   "q": "What did the leader of the enemy see?",
+   "o": [
+    "A bright star",
+    "Amir being raised up to the sky",
+    "A big cloud",
+    "A white horse"
+   ],
+   "a": 1,
+   "why": "Urwah tells it in Sahih al-Bukhari."
+  }
+ ],
+ "order": [
+  {
+   "t": "A slave who believed",
+   "y": "About 13 BH"
+  },
+  {
+   "t": "Milk at the cave",
+   "y": "The Hijra"
+  },
+  {
+   "t": "The letter on leather",
+   "y": "On the road to Madinah"
+  },
+  {
+   "t": "The fever, and a dua",
+   "y": "1 AH"
+  },
+  {
+   "t": "Raised to the sky",
+   "y": "4 AH"
+  }
+ ],
+ "orderShow": [
+  2,
+  4,
+  0,
+  3,
+  1
+ ]
+}
