@@ -6,150 +6,284 @@
  "died": -8,
  "noAge": true,
  "rad": "رضي الله عنها",
+ "src": "From Musnad Ahmad, Ibn Hisham's Sirah and al-Isabah",
+ "tnote": "Written from the classical books, in simple words: Musnad Ahmad (439, 3832 and 22609), Sahih al-Bukhari (3857), Sahih Muslim (2915), Sunan Ibn Majah (150), Jami' al-Tirmidhi (3798), the Mustadrak of al-Hakim (3362 and 5666), the Sirah of Ibn Hisham (volume 1, pages 319–320), al-Tabaqat of Ibn Sa'd (volume 3, page 188, volume 4, page 101 and volume 8, page 207), al-Isti'ab (volume 4, pages 1863–1864), al-Isabah (volume 8, pages 189–190) and al-Bidayah wa al-Nihayah (volume 4, page 147). Her father's name is read as Khayyat, Khubbat or Khabat. The books give no year for her birth or death, so the years here are only a guess. One report says that all who were hurt in those days, except Bilal, were forced to say things they did not mean. Ibn Ishaq and Ibn Sa'd say that Sumayyah never gave in, and this story follows them.",
  "cover": {
   "art": "sm2_cover",
-  "kid": "Meet Sumayyah, the mother of Ammar ibn Yasir! She was one of the very first people to declare that she was Muslim, and she stayed strong in her faith even when cruel people hurt her for it. She was the first person to be martyred for Islam. The Prophet ﷺ told her family: {q} Come and follow her story, one scene at a time.",
-  "adult": "Sumayyah bint Khayyat, once a slave girl in a Makkan household, wife of Yasir and mother of Ammar, was among the first seven who openly declared their Islam. Without a powerful clan to protect them, the family bore the cruelty of Quraysh, and Sumayyah refused to give up her faith until she was killed, the first martyr in Islam. The Prophet ﷺ would pass by and say: {q}",
-  "facts": [
-   "Mother of Ammar ibn Yasir",
-   "One of the first seven to declare Islam",
-   "The first martyr in Islam",
-   "A woman of great courage"
-  ],
   "quotes": [
    {
-    "ar": "صَبْرًا آلَ يَاسِرٍ، مَوْعِدُكُمُ الجَنَّةُ",
-    "en": "Be patient, family of Yasir! Your promised meeting place is Paradise.",
-    "by": "The Prophet ﷺ (a report in Sirat Ibn Hisham, from Ibn Ishaq)"
+    "ar": "صَبْرًا آلَ يَاسِرٍ مَوْعِدُكُمُ الْجَنَّةُ",
+    "en": "Be patient, family of Yasir! Your meeting place is Paradise.",
+    "by": "The Prophet ﷺ, as Ibn Ishaq reports it"
    }
+  ],
+  "kid": "Sumayyah was old, she was not rich, and she had no big family to protect her. But inside she was very, very strong! She was one of the first Muslims, and nobody could make her give up her faith. The Prophet ﷺ told her family: {q}",
+  "adult": "Sumayyah was a slave woman in the household of Abu Hudhayfah ibn al-Mughirah in Makkah, the wife of Yasir and the mother of Ammar. She was among the first seven to show their Islam openly, and she became the first martyr in Islam. The books tell us little about her, but every one of them tells us that. To her family the Prophet ﷺ said: {q}",
+  "facts": [
+   "Mother of Ammar",
+   "Wife of Yasir, from Yemen",
+   "One of the first seven to show their Islam",
+   "The first martyr in Islam"
   ]
  },
  "scenes": [
   {
-   "v": -30,
-   "when": "About 40 BH to 20 BH (worked out: before Islam; the book gives no year)",
-   "title": "A family in Makkah",
-   "art": "ah_door",
-   "kid": "Sumayyah lived in Makkah in the house of a man called Abu Hudhayfah of the tribe of Makhzum. She was not free: she worked in his house. A man called Yasir had come all the way from Yemen and stayed in Makkah, and Sumayyah married him. Abu Hudhayfah was kind, and set the family free. Sumayyah and Yasir had a son called Ammar.",
-   "adult": "Yasir came to Makkah from Yemen with his two brothers; they went home, but he stayed, taking the protection of Abu Hudhayfah ibn al-Mughirah of Banu Makhzum. Sumayyah was a slave girl in Abu Hudhayfah's house, intelligent and sensible, and he married her to Yasir. Their son Ammar was born, and Abu Hudhayfah, a kind man, freed the family, though they remained under the patronage of Makhzum and had no strong clan of their own.",
+   "v": -45,
+   "when": "In Makkah, long before Islam",
+   "title": "Yasir stays in Makkah",
+   "art": "ad_road",
+   "ssrc": "al-Tabaqat 4/101 (history, no full chain)",
+   "kid": "Three brothers came all the way from Yemen to Makkah. They were looking for a lost brother! Then two of them went home again. But the third one, Yasir, stayed. He married Sumayyah, and they had a son. They called him Ammar.",
+   "adult": "Yasir ibn Amir and his brothers al-Harith and Malik came from Yemen to look for another brother of theirs. The books do not say that they found him. Two of them went home, and Yasir stayed under the protection of Abu Hudhayfah ibn al-Mughirah of Banu Makhzum. Abu Hudhayfah married him to Sumayyah, a slave woman of his. When Ammar was born, he set him free. They had another son too, Abdullah.",
    "word": [
-    "Hurriyah",
-    "Freedom."
+    "Yemen",
+    "A land in the south of Arabia."
    ],
-   "think": "Sumayyah's family had no powerful tribe to protect them. Why does Islam care so much about people who are weak?",
-   "pg": ""
+   "think": "How far would you go to look for someone you love?"
   },
   {
    "v": -13,
-   "when": "About 13 BH (worked out: the first years of Islam)",
-   "title": "Among the first seven",
-   "art": "su_cover",
+   "when": "In Makkah, the first years of Islam",
+   "title": "When there were so few",
+   "art": "um_dawn",
+   "ssrc": "Sahih al-Bukhari 3857; Fath al-Bari 7/24; al-Tabaqat 4/101",
    "quotes": [
     {
-     "ar": "أَوَّلُ مَنْ أَظْهَرَ إِسْلَامَهُ سَبْعَةٌ: رَسُولُ اللَّهِ ﷺ، وَأَبُو بَكْرٍ، وَعَمَّارٌ، وَأُمُّهُ سُمَيَّةُ، وَصُهَيْبٌ، وَبِلَالٌ، وَالمِقْدَادُ",
-     "en": "The first to show their Islam openly were seven: the Messenger of Allah ﷺ, Abu Bakr, Ammar and his mother Sumayyah, Suhayb, Bilal and al-Miqdad.",
-     "by": "Abdullah ibn Mas'ud (Musnad Ahmad 3832)"
+     "ar": "رَأَيْتُ رَسُولَ اللهِ ﷺ وَمَا مَعَهُ إِلَّا خَمْسَةُ أَعْبُدٍ وَامْرَأَتَانِ، وَأَبُو بَكْرٍ",
+     "en": "I saw the Messenger of Allah ﷺ when there was no one with him but five slaves, two women and Abu Bakr.",
+     "by": "Ammar, Sumayyah's son"
     }
    ],
-   "kid": "When the Prophet ﷺ began calling people to Islam, Sumayyah, her husband Yasir and their son Ammar all believed. They were brave enough to tell everyone they were Muslim! Abdullah ibn Mas'ud said: {q} In Islam, it does not matter if you are rich or poor, free or not: what matters is your faith.",
-   "adult": "Sumayyah, Yasir and Ammar all accepted Islam at the very beginning, and did not hide it. Abdullah ibn Mas'ud said: {q} In a society that measured people by lineage and wealth, the religion they had embraced held that the most honoured in the sight of Allah is the most God-fearing (Surat al-Hujurat 49:13).",
+   "kid": "Then the Prophet ﷺ began to teach people about Allah. Sumayyah believed! Yasir believed! And Ammar and his brother believed too. How many Muslims were there then? Ammar remembered: {q} That is not even ten people! And perhaps one of those two women was his mother.",
+   "adult": "When Allah brought Islam, writes Ibn Sa'd, Yasir, Sumayyah, Ammar and his brother Abdullah became Muslims. We are not told who was first in the family. Ammar said: {q} Ibn Hajar thinks that the two women were Khadijah, and either Umm Ayman or Sumayyah.",
    "word": [
-    "Iman",
-    "Faith: believing in Allah with your heart."
+    "Few",
+    "Not many."
    ],
-   "think": "Sumayyah was brave enough to say openly that she was Muslim. What helps you to be brave about your faith?",
-   "pg": ""
+   "think": "Is it hard to do the right thing when only a few others do it?"
+  },
+  {
+   "v": -12,
+   "when": "In Makkah, soon after",
+   "title": "One of the first seven",
+   "art": "su_cover",
+   "ssrc": "Musnad Ahmad 3832; Sunan Ibn Majah 150 (good chain)",
+   "quotes": [
+    {
+     "ar": "أَوَّلَ مَنْ أَظْهَرَ إِسْلَامَهُ سَبْعَةٌ: رَسُولُ اللَّهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ، وَأَبُو بَكْرٍ، وَعَمَّارٌ، وَأُمُّهُ سُمَيَّةُ، وَصُهَيْبٌ، وَبِلَالٌ، وَالْمِقْدَادُ",
+     "en": "The first to show their Islam openly were seven: the Messenger of Allah ﷺ, Abu Bakr, Ammar and his mother Sumayyah, Suhayb, Bilal and al-Miqdad.",
+     "by": "Ibn Mas'ud"
+    }
+   ],
+   "kid": "Most Muslims kept their faith a secret, because it was dangerous. But seven people were not going to hide it! {q} Did you see it? Six men, and one woman. That was Sumayyah!",
+   "adult": "Ibn Mas'ud counted them: {q} He explained what it meant. Allah protected the Prophet ﷺ through his uncle, and Abu Bakr through his people. The others had nobody. To say it out loud was one thing for a man with a strong clan. It was quite another for a woman like Sumayyah, who had none.",
+   "word": [
+    "Openly",
+    "Not hiding it."
+   ],
+   "think": "What do you do that shows you are a Muslim?"
+  },
+  {
+   "v": -9,
+   "when": "In Makkah, the hard years",
+   "title": "Patience, family of Yasir!",
+   "art": "kh_sun",
+   "ssrc": "Ibn Hisham 1/319–320; al-Bidayah 4/147; al-Mustadrak 5666; al-Isabah 6/500 (several chains, each with a small weakness)",
+   "quotes": [
+    {
+     "ar": "صَبْرًا آلَ يَاسِرٍ مَوْعِدُكُمُ الْجَنَّةُ",
+     "en": "Be patient, family of Yasir! Your meeting place is Paradise.",
+     "by": "The Prophet ﷺ"
+    }
+   ],
+   "kid": "The leaders of Makkah were very cruel to them. They took Sumayyah, Yasir and Ammar out into the hot, hot sun and hurt them. Leave Islam! they said. The Prophet ﷺ was so sad to see it, but he could not stop them. He told the family: {q} Think of that. He promised them Paradise!",
+   "adult": "They were a household of Islam, says Ibn Ishaq. When the heat of midday was at its worst, Banu Makhzum would take out Ammar, his father and his mother and hurt them on the burning ground of Makkah. The Prophet ﷺ had no power to stop it. He passed by and said: {q} The report has come down by several roads, and each of them has a small weakness, but together the scholars find them good.",
+   "word": [
+    "Patience",
+    "To stay strong and calm when life is hard."
+   ],
+   "think": "What helps you to be patient?"
   },
   {
    "v": -8,
-   "when": "About 10 BH to 7 BH (worked out: the hardest years in Makkah)",
-   "title": "Patient until Paradise",
-   "art": "kh_sun",
+   "when": "In Makkah, before the Hijra",
+   "title": "She would not give up",
+   "art": "ad_dusk",
+   "ssrc": "Ibn Hisham 1/320; al-Tabaqat 8/207; al-Isabah 8/190",
    "quotes": [
     {
-     "ar": "صَبْرًا آلَ يَاسِرٍ، مَوْعِدُكُمُ الجَنَّةُ",
-     "en": "Be patient, family of Yasir! Your promised meeting place is Paradise.",
-     "by": "The Prophet ﷺ (a report in Sirat Ibn Hisham, from Ibn Ishaq)"
+     "ar": "وَهِيَ تَأْبَى إلَّا الْإِسْلَامَ",
+     "en": "She refused everything but Islam.",
+     "by": "Ibn Ishaq, about Sumayyah"
     }
    ],
-   "kid": "Some leaders of Quraysh, like Abu Jahl, were angry that Sumayyah's family had become Muslim. Because the family had no strong tribe to protect them, they hurt them badly, out in the hot sun, to make them give up Islam. The Prophet ﷺ passed by and could not stop them, but he comforted them: {q} Sumayyah would not give up her faith, and Abu Jahl killed her. She was the first martyr in Islam, and the Prophet ﷺ promised her family Paradise.",
-   "adult": "Banu Makhzum would take Ammar, his father and his mother out in the heat of noon and torment them on the scorching ground of Makkah. The Prophet ﷺ passed by them and said: {q} Abu Jahl tried threats and pressure to make Sumayyah recant, but she refused, and in his rage he struck her with a spear and killed her. Ibn Sa'd says she was the first martyr in Islam. Yasir too died under the persecution. Years later, at Badr, Abu Jahl himself was killed.",
+   "kid": "Day after day they told Sumayyah to leave Islam. She was old and weak. All she had to do was say yes. But she said no! {q} In the end Abu Jahl killed her. She was the very first martyr in Islam. We believe that martyrs are with Allah, and that He gives them the best reward.",
+   "adult": "She was hurt so that she would leave her religion, writes Ibn Sa'd, and she did not, and was patient. She was by then a very old, weak woman. Ibn Ishaq has only a few words for the end: they killed her, and {q} It was Abu Jahl who did it. Mujahid, the great student of Ibn Abbas, said that the first martyr in Islam was Sumayyah, the mother of Ammar. What became of Yasir, the sound books do not clearly say.",
    "word": [
-    "Shahidah",
-    "A woman who is martyred for the sake of Allah."
+    "Martyr",
+    "Someone who dies for the sake of Allah."
    ],
-   "think": "Sumayyah stayed strong even when it was terribly hard. What does her story teach us about loving Allah?",
-   "pg": ""
+   "think": "What would you never give up?"
+  },
+  {
+   "v": -7,
+   "when": "In Makkah (the books give no year)",
+   "title": "How is your heart?",
+   "art": "ae_lamp",
+   "ssrc": "al-Mustadrak 3362; Tafsir al-Tabari 17/304; al-Tabaqat 3/188",
+   "quotes": [
+    {
+     "ar": "كَيْفَ تَجِدُ قَلْبَكَ؟",
+     "en": "How do you find your heart?",
+     "by": "The Prophet ﷺ"
+    },
+    {
+     "ar": "مُطْمَئِنٌّ بِالْإِيمَانِ",
+     "en": "At rest, with faith.",
+     "by": "Ammar"
+    }
+   ],
+   "kid": "They hurt Sumayyah's son Ammar too. They would not stop until he said bad words that he did not mean. Then he came to the Prophet ﷺ and cried. The Prophet ﷺ wiped away his tears. {q} he asked. {q} said Ammar. Then it was all right! Allah knows what is in our hearts.",
+   "adult": "They did not leave Ammar alone until he had spoken against the Prophet ﷺ and praised their idols. He came to him in great distress. {q} he ﷺ asked. {q} said Ammar. If they do it again, the Prophet ﷺ told him, then do the same. Many of the early teachers say that Surah an-Nahl 16:106 came down about him: it excuses a person who is forced to say something while his heart is at rest with faith.",
+   "word": [
+    "Forced",
+    "Made to do something you do not want to do."
+   ],
+   "think": "Who wipes away your tears?"
+  },
+  {
+   "v": 5,
+   "when": "5 AH, digging the trench at Madinah",
+   "title": "Son of Sumayyah",
+   "art": "nu_trench",
+   "ssrc": "Musnad Ahmad 22609; Sahih Muslim 2915; Jami' al-Tirmidhi 3798",
+   "quotes": [
+    {
+     "ar": "بُؤْسَ ابْنِ سُمَيَّةَ",
+     "en": "What hardship for the son of Sumayyah!",
+     "by": "The Prophet ﷺ"
+    },
+    {
+     "ar": "ائْذَنُوا لَهُ، مَرْحَبًا بِالطَّيِّبِ المُطَيَّبِ",
+     "en": "Let him in. Welcome to the good one, made good!",
+     "by": "The Prophet ﷺ, when Ammar came to his door"
+    }
+   ],
+   "kid": "Years later the Muslims were digging a long trench around Madinah. Ammar was working so hard! The Prophet ﷺ gently wiped the dust from his head. {q} he said. He had not forgotten Ammar's mother. And one day, when Ammar knocked at the door, the Prophet ﷺ said: {q}",
+   "adult": "A man was usually called by his father's name. While Ammar was digging the trench, the Prophet ﷺ wiped his head and called him by his mother's: {q} Ali told of another day, when Ammar asked to come in: {q} Ammar was at Badr, Uhud, the Trench and all the battles beside the Prophet ﷺ, and he lived to be a very old man. Through him his mother's name was never forgotten.",
+   "word": [
+    "Trench",
+    "A long, deep ditch."
+   ],
+   "think": "What good thing did you get from your mother?"
   }
  ],
  "lessons": [
   {
-   "t": "Faith is what matters",
-   "d": "Not money, family or power."
+   "t": "Strength is in the heart",
+   "d": "She was old and weak, and nobody could make her give up."
   },
   {
-   "t": "Be brave",
-   "d": "Sumayyah declared her Islam openly."
-  },
-  {
-   "t": "Be patient",
+   "t": "Be patient for the sake of Allah",
    "d": "The Prophet ﷺ promised her family Paradise."
+  },
+  {
+   "t": "Stand up for the truth",
+   "d": "She was one of seven who did not hide their Islam."
+  },
+  {
+   "t": "Allah knows your heart",
+   "d": "Ammar's heart was full of faith, whatever they made him say."
+  },
+  {
+   "t": "Honour your mother",
+   "d": "The Prophet ﷺ called Ammar the son of Sumayyah."
   }
  ],
  "quiz": [
   {
+   "q": "Where did her husband Yasir come from?",
+   "o": [
+    "Yemen",
+    "Persia",
+    "Egypt",
+    "Madinah"
+   ],
+   "a": 0,
+   "why": "He came to look for his brother, and he stayed."
+  },
+  {
    "q": "Who was Sumayyah's son?",
    "o": [
     "Bilal",
-    "Ammar ibn Yasir",
     "Suhayb",
-    "Khabbab"
+    "Ammar",
+    "Zayd"
    ],
-   "a": 1,
-   "why": "Her husband was Yasir."
+   "a": 2,
+   "why": "The Prophet ﷺ called him the son of Sumayyah."
   },
   {
-   "q": "What was special about Sumayyah?",
+   "q": "How many people first showed their Islam openly?",
    "o": [
-    "She was the first martyr in Islam",
-    "She was a queen",
-    "She was a poet",
-    "She lived in Syria"
+    "Seventy",
+    "Seven",
+    "Seven hundred",
+    "Two"
    ],
-   "a": 0,
-   "why": "She would not give up her faith."
+   "a": 1,
+   "why": "Sumayyah was one of the seven."
   },
   {
    "q": "What did the Prophet ﷺ promise the family of Yasir?",
    "o": [
     "Gold",
-    "A house in Makkah",
-    "Paradise",
-    "A horse"
+    "A big house",
+    "New camels",
+    "Paradise"
    ],
-   "a": 2,
-   "why": "He told them to be patient."
+   "a": 3,
+   "why": "Your meeting place is Paradise, he said."
+  },
+  {
+   "q": "What was Sumayyah the first of?",
+   "o": [
+    "The first queen",
+    "The first martyr in Islam",
+    "The first trader",
+    "The first poet"
+   ],
+   "a": 1,
+   "why": "She refused everything but Islam."
   }
  ],
  "order": [
   {
-   "t": "A family in Makkah",
-   "y": "Before Islam"
+   "t": "Yasir stays in Makkah",
+   "y": "Long before Islam"
   },
   {
-   "t": "Among the first seven",
-   "y": "About 13 BH"
+   "t": "One of the first seven",
+   "y": "The first years of Islam"
   },
   {
-   "t": "Patient until Paradise",
-   "y": "Before the Hijrah"
+   "t": "Patience, family of Yasir!",
+   "y": "The hard years"
+  },
+  {
+   "t": "She would not give up",
+   "y": "Before the Hijra"
+  },
+  {
+   "t": "Son of Sumayyah",
+   "y": "5 AH"
   }
  ],
  "orderShow": [
   2,
+  4,
   0,
+  3,
   1
- ],
- "src": "Great Women of Islam",
- "tnote": "Retold in simple words from Mahmood Ahmad Ghadanfar's English book Great Women of Islam. Where the Arabic words were found in the books of hadith and seerah, they are shown too."
+ ]
 }

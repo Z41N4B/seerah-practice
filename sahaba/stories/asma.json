@@ -5,287 +5,435 @@
  "born": -27,
  "died": 73,
  "rad": "رضي الله عنها",
- "pages": "463–470",
+ "src": "From Sahih al-Bukhari, Sahih Muslim and Musnad Ahmad",
+ "tnote": "Written from the classical books, in simple words: Sahih al-Bukhari (184, 1054, 1796, 2590, 2591, 2620, 2979, 3905, 3907, 3909, 5224, 5388 and 5469), Sahih Muslim (906, 2069, 2146, 2182 and 2545), al-Adab al-Mufrad (280), Musnad Ahmad (26942, 26957 and 26967), the Sirah of Ibn Hisham (volume 1, page 488), al-Tabaqat of Ibn Sa'd (volume 8, pages 196–201), Hilyat al-Awliya (volume 2, page 55), al-Isabah (volume 8, pages 13–14 and 284), Siyar A'lam al-Nubala (volume 2, pages 288–293), Tarikh al-Islam (volume 2, page 785) and Fath al-Bari (volume 5, page 234, volume 7, pages 236 and 248–249 and volume 9, page 324). She died in 73 AH. Her son Urwah said that she was a hundred years old; by another reckoning she was about ninety-one. Some famous tales are left out because we found no sound chain for them, such as the promise of two belts in Paradise.",
  "cover": {
   "art": "as_cover",
-  "kid": "Meet Asma bint Abi Bakr! Her father was Abu Bakr al-Siddiq, her sister was Aishah, her husband was al-Zubayr, and her son was Abdullah ibn al-Zubayr. All of them were companions of the Prophet ﷺ! Asma was one of the very first Muslims. She was brave, clever and very generous, and she lived to be a hundred. The historians said: {q} Come and follow her story, one scene at a time.",
-  "adult": "This woman Companion gathered glory from every side. Her father was a Companion, her grandfather a Companion, her sister a Companion, her husband a Companion, and her son a Companion; that is enough honour and pride for her. Her father was al-Siddiq, the close friend of the noble Messenger in his life and his successor after his death. Her grandfather was Abu Atiq, Abu Bakr's father. Her sister was the Mother of the Believers, Aishah, the pure and declared innocent. Her husband was the disciple (hawari: a helper, and the disciples of the messengers are their special helpers) of the Messenger of Allah, al-Zubayr ibn al-Awwam. Her son was Abdullah ibn al-Zubayr. In short, she is Asma bint Abi Bakr al-Siddiq, and that is enough. The historians said of her: {q}",
-  "facts": [
-   "Daughter of Abu Bakr",
-   "Sister of Aishah",
-   "Wife of al-Zubayr",
-   "Book pages 463–470"
-  ],
   "quotes": [
    {
-    "ar": "عمرت أسماء مائة عام ولم يسقط لها سن ولا ضرس، ولم يغب من عقلها شيء",
-    "en": "Asma lived for a hundred years, and she did not lose a single tooth, and nothing of her mind was lost.",
-    "by": "The historians (at the head of the chapter)"
+    "ar": "فَسُمِّيتُ ذَاتَ النِّطَاقَيْنِ",
+    "en": "And so I was called: she of the two belts.",
+    "by": "Asma"
    }
+  ],
+  "kid": "Asma was the daughter of Abu Bakr and the big sister of A'ishah. She was quick, brave and very generous! When the Prophet ﷺ was leaving Makkah and needed something to tie up his food, she tore her own belt in two. She said: {q}",
+  "adult": "Asma bint Abi Bakr was one of the first Muslims, the wife of al-Zubayr ibn al-Awwam and the mother of Abdullah and Urwah. She was A'ishah's older sister through their father. She, her father, her grandfather and her son Abdullah were all Companions. She lived to a great age, and never stopped being proud of the name she had earned as a young woman: {q}",
+  "facts": [
+   "Daughter of Abu Bakr",
+   "Older sister of A'ishah",
+   "Wife of al-Zubayr",
+   "She of the two belts"
   ]
  },
  "scenes": [
   {
-   "v": -13,
-   "when": "About 13 BH",
-   "pg": "463–464",
-   "title": "Number eighteen",
+   "v": -12,
+   "when": "In Makkah, the first years of Islam",
+   "title": "One of the very first",
    "art": "ub_house",
-   "kid": "Asma was one of the very first people to become Muslim. Only seventeen people, men and women, became Muslim before her! That is a great honour.",
-   "adult": "Asma was one of the women who were first to Islam: no one went before her to this great honour except seventeen people, men and women.",
+   "ssrc": "al-Isabah 8/13–14; al-Isti'ab 4/1782 (history)",
+   "kid": "Asma lived in Makkah with her father, Abu Bakr. He was one of the very first Muslims, and Asma became a Muslim early too! There were only a few of them then. Ibn Ishaq counted: seventeen people had become Muslims before her. Later she married al-Zubayr, one of the bravest of the Companions.",
+   "adult": "Ibn Ishaq writes that Asma became a Muslim in Makkah after seventeen others. We found no report that tells how it happened. Her mother was Qutaylah of Quraysh, whom Abu Bakr had divorced before Islam. Asma had a full brother, Abdullah, and A'ishah was her sister through their father. She married al-Zubayr ibn al-Awwam, the son of the Prophet's ﷺ aunt Safiyyah.",
    "word": [
-    "Sabiqun",
-    "The first ones: the people who became Muslim very early."
+    "Generous",
+    "Happy to give to others."
    ],
-   "think": "Imagine being one of the first eighteen Muslims. How would you feel?"
-  },
-  {
-   "v": -5,
-   "when": "About 13 BH to 1 BH (the book gives no date)",
-   "pg": "464",
-   "title": "Married to al-Zubayr",
-   "art": "as_horse",
-   "kid": "Asma married al-Zubayr ibn al-Awwam. He was a poor young man, with no servant to help him and no money to look after his family, except a horse. Asma was a wonderful wife. She helped him, looked after his horse, fed it, and crushed date stones to feed it. Then Allah gave al-Zubayr so much that he became one of the richest companions.",
-   "adult": "Al-Zubayr ibn al-Awwam married her when he was a poor young man, with no servant to do his work and no money to provide for his family except a horse he owned. She was the best of righteous wives to him: she served him, cared for his horse, saw to its needs, and crushed date stones for its fodder, until Allah opened things up for him and he became one of the richest of the Companions.",
-   "word": [
-    "Nawa",
-    "Date stones. They were crushed to feed animals."
-   ],
-   "think": "Asma worked hard to help her husband when they were poor. How can we help our families?"
+   "think": "What good thing would you like to be one of the first to do?"
   },
   {
    "v": 0,
-   "when": "About 1 BH to 1 AH (the time of the Hijra)",
-   "pg": "464",
-   "title": "The one with two belts",
+   "when": "In Makkah, the night before the Hijra",
+   "title": "Tear it in two!",
    "art": "as_belt",
-   "kid": "When the Prophet ﷺ and her father Abu Bakr left Makkah for Madinah, Asma made food for their journey and filled a water skin. But she could not find anything to tie them with. So she tore her own waist-belt in two! She tied the food bag with one half and the water skin with the other. The Prophet ﷺ made dua that Allah would give her two belts in Paradise instead of that one. From then on she was called Dhat al-Nitaqayn, the one with two belts.",
-   "adult": "She was called Dhat al-Nitaqayn (the one with the two belts) because, on the day the Messenger ﷺ and her father emigrated to Madinah, she prepared provisions for them and made ready a water skin for them. When she could find nothing to tie them with, she split her belt in two, tied the food bag with one and the water skin with the other. The Prophet ﷺ prayed that Allah would give her in exchange two belts in Paradise, and so she was called Dhat al-Nitaqayn.",
-   "word": [
-    "Nitaq",
-    "A belt or band tied around the waist."
-   ],
-   "think": "Asma used what she had to help the Prophet ﷺ. What could you use to help someone today?"
-  },
-  {
-   "v": 0,
-   "when": "About 1 BH to 1 AH (the time of the Hijra)",
-   "pg": "465–466",
-   "title": "Stones in a bag",
-   "art": "as_stones",
+   "ssrc": "Sahih al-Bukhari 2979, 3905 and 3907; Fath al-Bari 7/236",
    "quotes": [
     {
-     "ar": "يا أبت، انظر كم ترك لنا من المال",
-     "en": "Father, see how much money he has left us.",
-     "by": "Asma, to her grandfather Abu Quhafa"
+     "ar": "مَا أَجِدُ شَيْئًا أَرْبِطُهُ إِلَّا نِطَاقِي، قَالَ: فَشُقِّيهِ، فَفَعَلْتُ",
+     "en": "I said: I cannot find anything to tie it with except my belt. He said: Then tear it! And I did.",
+     "by": "Asma, about her father Abu Bakr"
     }
    ],
-   "kid": "Asma was clever in difficult moments. When Abu Bakr left with the Prophet ﷺ, he took all his money with him, about six thousand dirhams, and left nothing for his family. His father, Abu Quhafa, who was blind and not yet Muslim, came to the house. He told Asma he thought Abu Bakr had hurt them by taking his money as well as himself. Asma said: No, grandfather, he has left us lots of money! She put some pebbles in the little hole in the wall where they kept the money, and covered them with a cloth. Then she took the old man's hand and said: {q} He put his hand on the bag and said: That's fine. If he has left you all this, he has done well. She did this to calm him down, and so that he would not give them anything of his own, because she did not want an idol worshipper to have a favour over her, even her grandfather.",
-   "adult": "Asma was also wise, and knew how to act well in difficult situations. When al-Siddiq went out emigrating with the Messenger of Allah ﷺ, he took all his money with him, some six thousand dirhams, and left nothing for his family. When his father Abu Quhafa, who was still an idolater, learned he had gone, he came to his house and told Asma that, by Allah, he could see that he had grieved them with his money after grieving them with himself. She said: no, father, he has left us a lot of money. Then she took pebbles and put them in the niche where they used to keep money, threw a cloth over them, took her grandfather's hand (he was blind) and said: {q} He put his hand on it and said that it was fine; if he had left them all this, he had done well. She wanted by this to calm the old man, and so that he would not give her anything of his money, because she disliked letting an idolater do her a favour, even if he was her grandfather.",
+   "kid": "Quick, quick! The Prophet ﷺ and Abu Bakr were leaving for Madinah. Asma made food for the journey and put it in a bag. But how could she close it? There was no string anywhere! {q} So she tore her belt in two. After that everybody called her: she of the two belts.",
+   "adult": "The food for the journey was made in Abu Bakr's house, in great haste. When it was ready there was nothing to tie up the food bag and the water skin. {q} In those days a woman wore a long cloth tied around her waist when she worked. Ibn Hajar says that she used one half for the food and went on wearing the other. A'ishah, who was there, remembered it too.",
    "word": [
-    "Hikma",
-    "Wisdom: knowing the right thing to do and say."
+    "Belt",
+    "Here: a cloth tied around the waist."
    ],
-   "think": "Asma found a clever way to calm her grandfather. What was clever about it?"
+   "think": "When did you find a clever way to fix a problem?"
+  },
+  {
+   "v": 0,
+   "when": "In Makkah, just after they had left",
+   "title": "Stones under a cloth",
+   "art": "as_stones",
+   "ssrc": "Musnad Ahmad 26957 (good chain); Ibn Hisham 1/488",
+   "quotes": [
+    {
+     "ar": "وَلَكِنِّي أَرَدْتُ أَنْ أُسَكِّنَ الشَّيْخَ بِذَلِكَ",
+     "en": "But I wanted to calm the old man with it.",
+     "by": "Asma"
+    }
+   ],
+   "kid": "Abu Bakr had taken all his money with him, to help the Prophet ﷺ. Then Grandfather came to the house. He was blind, and he was very worried. Has he left you with nothing? Asma did not want him to be sad. She put stones in the place where her father used to keep his money, and laid a cloth over them. Then she took Grandfather's hand and put it on top. Ah, he said, that is good. {q} said Asma later.",
+   "adult": "Abu Bakr took all he had with him, five or six thousand dirhams. His father Abu Quhafah, who had lost his sight, came in and feared that his son had left the family with neither himself nor his money. No, Grandfather, said Asma, he has left us much good. She put stones in the hollow in the wall where the money used to be, covered them with a cloth and laid his hand on it. If he has left you this, he said, he has done well. By Allah, he had left us nothing, she told people afterwards. {q}",
+   "word": [
+    "Calm",
+    "Quiet and not worried."
+   ],
+   "think": "How do you help someone who is worried?"
   },
   {
    "v": 1,
-   "when": "About 1 AH",
-   "pg": "464–465",
+   "when": "At Quba, 1 AH",
    "title": "The first baby",
    "art": "ib_cradle",
-   "kid": "When Asma was able to move to Madinah, she was nearly ready to have a baby, but she made the long, hard journey anyway. As soon as she reached Quba, near Madinah, her son Abdullah was born. The Muslims shouted Allahu akbar and La ilaha illa Allah with joy, because he was the first baby born to the Muhajirun in Madinah! He was carried to the Prophet ﷺ and put in his lap. The Prophet ﷺ put a little of his blessed saliva in the baby's mouth, did tahnik for him, and made dua for him. So the first thing to go into Abdullah's tummy was the Prophet's ﷺ saliva.",
-   "adult": "When it became possible for her to emigrate to Madinah, fleeing with her religion to Allah and His Messenger, she was in the last days of carrying her son Abdullah ibn al-Zubayr, but that did not stop her from bearing the hardships of the long journey. As soon as she reached Quba (a village about two miles from Madinah), she gave birth to her baby. The Muslims cried Allahu akbar and La ilaha illa Allah, because he was the first child born to the Muhajirun in Madinah. He was carried to the Messenger of Allah ﷺ and put in his lap. He took some of his saliva and put it in the child's mouth, then did tahnik for him (chewed something and put it on his palate) and made dua for him. So the first thing to enter his stomach was the saliva of the Messenger of Allah ﷺ.",
-   "word": [
-    "Tahnik",
-    "Rubbing a little softened date, or saliva, on a new baby's gums. The Prophet ﷺ did this for babies."
+   "ssrc": "Sahih al-Bukhari 3909 and 5469; Sahih Muslim 2146; Fath al-Bari 7/248–249",
+   "quotes": [
+    {
+     "ar": "ثُمَّ دَعَا لَهُ وَبَرَّكَ عَلَيْهِ، وَكَانَ أَوَّلَ مَوْلُودٍ وُلِدَ فِي الْإِسْلَامِ",
+     "en": "Then he prayed for him and blessed him. He was the first child born in Islam.",
+     "by": "Asma"
+    }
    ],
-   "think": "Why do you think the Muslims were so happy when Abdullah was born?"
+   "kid": "Asma travelled to Madinah too, although she was soon going to have a baby! At Quba, just outside the city, her little boy was born. She took him to the Prophet ﷺ, who laid him on his lap. He asked for a date. They had to look for a while before they found one! He chewed it and put a little in the baby's mouth. He named him Abdullah. {q} How happy the Muslims were!",
+   "adult": "She left Makkah when her time was near, stopped at Quba and gave birth there. She laid the child in the lap of the Prophet ﷺ. A'ishah remembered how they searched for a date until they found one; he softened it and put it in the baby's mouth, stroked him and named him Abdullah. {q} Ibn Hajar explains that he was the first child born to the emigrants in Madinah. The joy was great, because it had been said that they would have no children there.",
+   "word": [
+    "Bless",
+    "To ask Allah to give lasting good."
+   ],
+   "think": "What do you know about the day you were born?"
+  },
+  {
+   "v": 3,
+   "when": "In Madinah, the first years",
+   "title": "Date stones on her head",
+   "art": "as_horse",
+   "ssrc": "Sahih al-Bukhari 5224; Fath al-Bari 9/324",
+   "quotes": [
+    {
+     "ar": "فَكَأَنَّمَا أَعْتَقَنِي",
+     "en": "It was as if he had set me free!",
+     "by": "Asma"
+    }
+   ],
+   "kid": "Asma and al-Zubayr were poor. They had a camel for carrying water, and a horse. Asma fed the horse, fetched the water and made the dough. But she could not bake well! So her kind neighbours baked for her. She also carried heavy date stones home on her head, a long, long way. One day the Prophet ﷺ met her and wanted to let her ride on his camel. But she was shy, and he understood. Then Abu Bakr sent her someone to look after the horse. {q} she said.",
+   "adult": "When she married him, al-Zubayr had no land and no money. She told of those years herself: feeding the horse, drawing water, mending the bucket and kneading dough, while her neighbours of the Ansar baked her bread, and they were true friends, she said. She carried date stones on her head from a field about two miles away. The Prophet ﷺ met her on the road and made his camel kneel, so that she could ride behind him. He saw that she was shy, and went on. That you had to carry those stones, said al-Zubayr, was harder for me than if you had ridden with him. At last Abu Bakr sent a servant who took over the care of the horse. {q}",
+   "word": [
+    "Dough",
+    "Flour and water mixed to make bread."
+   ],
+   "think": "Which work at home is hard, and who does it?"
+  },
+  {
+   "v": 5,
+   "when": "In Madinah",
+   "title": "The poor man in the shade",
+   "art": "zh_market",
+   "ssrc": "Sahih Muslim 2182",
+   "quotes": [
+    {
+     "ar": "إِنِّي رَجُلٌ فَقِيرٌ. أَرَدْتُ أَنْ أَبِيعَ فِي ظِلِّ دَارِكِ",
+     "en": "I am a poor man. I would like to sell my things in the shade of your house.",
+     "by": "The poor man"
+    }
+   ],
+   "kid": "One day a man came to Asma. He said: {q} Asma wanted to say yes! But what if al-Zubayr said no? She had an idea. Come back and ask me when my husband is here, she said. So he came again. Is there no other house in Madinah but mine? asked Asma. Then al-Zubayr said: Why do you stop a poor man from selling? That was just what she had hoped for! So the man sold his things there, until he had earned some money.",
+   "adult": "He came to her and said: {q} Asma knew that if she agreed first, al-Zubayr might refuse. So she told the man to come and ask her while al-Zubayr was there. When he did, she made as if she did not like it. Has Madinah no house but mine? And al-Zubayr said: What is the matter with you, that you stop a poor man from selling? So the man traded there until he had earned something.",
+   "word": [
+    "Shade",
+    "A cool place out of the sun."
+   ],
+   "think": "How could you help someone in a clever way?"
+  },
+  {
+   "v": 7,
+   "when": "In Madinah, after al-Hudaybiyah",
+   "title": "Be good to your mother",
+   "art": "ah_door",
+   "ssrc": "Sahih al-Bukhari 2620; Fath al-Bari 5/234; al-Isabah 8/284",
+   "quotes": [
+    {
+     "ar": "نَعَمْ صِلِي أُمَّكِ",
+     "en": "Yes, be good to your mother.",
+     "by": "The Prophet ﷺ"
+    }
+   ],
+   "kid": "Someone was at the door. It was Asma's mother! She had come all the way from Makkah. But she was not a Muslim. She still prayed to idols. Asma did not know what to do. So she asked the Prophet ﷺ: My mother has come to me, and she hopes that I will be kind to her. May I? And he said: {q}",
+   "adult": "Asma's mother Qutaylah came to visit her at a time when there was peace with Quraysh. She still worshipped idols, and she came hoping for her daughter's kindness and afraid that she would be turned away. That is how most scholars explain it, says Ibn Hajar. Asma went to the Prophet ﷺ and asked whether she should be good to her. {q} The books do not tell us whether her mother ever became a Muslim.",
+   "word": [
+    "Be good to",
+    "To visit, to help and to be kind."
+   ],
+   "think": "What can you do today to be good to your mother?"
+  },
+  {
+   "v": 8,
+   "when": "In Madinah, in the time of the Prophet ﷺ",
+   "title": "Give, and do not count",
+   "art": "ar_purses",
+   "ssrc": "Sahih al-Bukhari 2590 and 2591",
+   "quotes": [
+    {
+     "ar": "أَنْفِقِي، وَلَا تُحْصِي فَيُحْصِيَ اللهُ عَلَيْكِ، وَلَا تُوعِي فَيُوعِيَ اللهُ عَلَيْكِ",
+     "en": "Spend, and do not count, or Allah will count against you. Do not hold it back, or Allah will hold back from you.",
+     "by": "The Prophet ﷺ"
+    }
+   ],
+   "kid": "Asma wanted to give to the poor. But she had no money of her own, only what al-Zubayr brought home. May I give some of it? she asked the Prophet ﷺ. Yes! he said. And he told her: {q} Asma never forgot it.",
+   "adult": "Messenger of Allah, she asked, I have nothing but what al-Zubayr brings home to me. Shall I give from it? He told her to give. {q} The rest of her life shows how well she had listened.",
+   "word": [
+    "Hold back",
+    "To keep something instead of giving it."
+   ],
+   "think": "What could you give away without counting?"
+  },
+  {
+   "v": 10,
+   "when": "In Madinah, about 10 AH",
+   "title": "The day the sun went dark",
+   "art": "as_night",
+   "ssrc": "Sahih al-Bukhari 184 and 1054; Sahih Muslim 906",
+   "quotes": [
+    {
+     "ar": "هَذِهِ أَضْعَفُ مِنِّي، فَأَقُومُ",
+     "en": "I said to myself: she is weaker than I am. And so I kept standing.",
+     "by": "Asma"
+    }
+   ],
+   "kid": "It was day, but suddenly the sun went dark! People were praying in the mosque. What is happening? Asma asked A'ishah. A'ishah was praying, so she only pointed to the sky. Asma stood and prayed too. The Prophet ﷺ prayed for a very, very long time. Asma was so tired that she wanted to sit down! Then she saw a woman who was weaker than she was, and still standing. {q}",
+   "adult": "At the eclipse of the sun Asma came in and found the people standing in prayer. A'ishah, who was praying too, pointed to the sky. A sign? asked Asma, and she nodded. The Prophet ﷺ stood so long that Asma almost fainted and poured water over her head. When she wanted to sit down she looked at a woman weaker than herself. {q} She also remembered that he ﷺ told people to set slaves free at the time of an eclipse.",
+   "word": [
+    "Eclipse",
+    "When the moon hides the sun for a while."
+   ],
+   "think": "What helps you to keep going when you are tired?"
   },
   {
    "v": 20,
-   "when": "About 11 AH to 73 AH (the book gives no date)",
-   "pg": "465",
-   "title": "Two kinds of giving",
-   "art": "ar_purses",
+   "when": "In Madinah, after the time of the Prophet ﷺ",
+   "title": "Two sisters, two ways to give",
+   "art": "zh_gift",
+   "ssrc": "al-Adab al-Mufrad 280 (sound chain); al-Tabaqat 8/198",
    "quotes": [
     {
-     "ar": "ما رأيت امرأتين قط أجود من خالتي عائشة وأمي أسماء، لكن جودهما مختلف.. أما خالتي فكانت تجمع الشيء إلى الشيء حتى إذا اجتمع عندها ما يكفي قسمته بين ذوي الحاجات.. وأما أمي فكانت لا تمسك شيئاً إلى الغد...",
-     "en": "I never saw two women more generous than my aunt Aishah and my mother Asma, but their generosity was different. My aunt used to save things up little by little, and when she had enough she shared it out among people in need. And my mother would not keep anything until the next day...",
-     "by": "Abdullah ibn al-Zubayr, her son"
+     "ar": "أَمَّا عَائِشَةُ فَكَانَتْ تَجْمَعُ الشَّيْءَ إِلَى الشَّيْءِ، حَتَّى إِذَا كَانَ اجْتَمَعَ عِنْدَهَا قَسَمَتْ، وَأَمَّا أَسْمَاءُ فَكَانَتْ لَا تُمْسِكُ شَيْئًا لِغَدٍ",
+     "en": "A'ishah used to put one thing with another until she had enough, and then she shared it out. But Asma never kept anything for tomorrow.",
+     "by": "Abdullah, Asma's son"
     }
    ],
-   "kid": "Asma had many good qualities, and she was so generous that people used her as an example. Her son Abdullah said: {q}",
-   "adult": "Asma bint Abi Bakr combined qualities of goodness, noble traits and sound intelligence that are found together only in a rare few men. She was so generous that she was used as an example. Her son Abdullah told: {q}",
+   "kid": "Asma and her sister A'ishah both loved to give. But they did it in different ways! Asma's son Abdullah said: {q} Which way is better? Both are beautiful! Asma told her daughters: Do not wait until you have something left over. If you wait, you will never have it. And if you give, you will not miss it!",
+   "adult": "I have never seen two women more generous than A'ishah and Asma, said her son Abdullah ibn al-Zubayr, and each had her own way. {q} Asma used to tell her daughters and her family to spend and to give, and not to wait until there was something to spare: whoever waits for that will never have it, and whoever gives will not miss what is gone.",
    "word": [
-    "Jud",
-    "Generosity: giving freely."
+    "Left over",
+    "What remains when you have used the rest."
    ],
-   "think": "Aishah saved up to give, and Asma gave every day. Which way would you choose, and why?"
+   "think": "Do you like to save up a big gift, or give a little right away?"
+  },
+  {
+   "v": 40,
+   "when": "In Madinah, when her son Urwah was grown up",
+   "title": "One verse, a long time",
+   "art": "ae_lamp",
+   "ssrc": "al-Hilyah 2/55 (history)",
+   "kid": "One day her son Urwah came to see her. She was praying. She read one verse of the Qur'an again and thought about it: how Allah saves people from the Fire and is good to them. She asked Allah to keep her safe, and she cried. Urwah waited and waited. Then he went to the market. And when he came back, she was still there, praying and crying!",
+   "adult": "Urwah tells that he came in while his mother was praying and heard her recite a verse of Surah al-Tur (52:27), in which the people of Paradise say that Allah was good to them and saved them from the burning punishment. She stopped at it and asked Allah for His protection. He stood and waited, but she went on. At last he went to the market, and when he returned she was still weeping and asking.",
+   "word": [
+    "Verse",
+    "One small part of a surah of the Qur'an."
+   ],
+   "think": "Is there a verse of the Qur'an that you think about often?"
+  },
+  {
+   "v": 58,
+   "when": "In Makkah or Madinah, after A'ishah had died",
+   "title": "The cloak she kept",
+   "art": "sd_jubba",
+   "ssrc": "Musnad Ahmad 26942; Sahih Muslim 2069",
+   "quotes": [
+    {
+     "ar": "هَذِهِ جُبَّةُ رَسُولِ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ كَانَ يَلْبَسُهَا",
+     "en": "This is the cloak of the Messenger of Allah ﷺ. He used to wear it.",
+     "by": "Asma"
+    }
+   ],
+   "kid": "Asma had a treasure at home. It was not gold! One day she took it out and showed it to a visitor. It was a cloak. {q} First A'ishah had looked after it. When A'ishah died, Asma took it and kept it safe.",
+   "adult": "Her freed servant Abdullah came to her with a question about clothes, and she brought out a long cloak of thick cloth with edges of brocade. {q} It had been with A'ishah until she died, she said, and then Asma had taken it. The family honoured it, and washed it for those who were ill.",
+   "word": [
+    "Treasure",
+    "Something very precious."
+   ],
+   "think": "What do you keep because it reminds you of someone?"
+  },
+  {
+   "v": 60,
+   "when": "At al-Hajun in Makkah",
+   "title": "We camped here with him",
+   "art": "us_valley",
+   "ssrc": "Sahih al-Bukhari 1796",
+   "quotes": [
+    {
+     "ar": "صَلَّى اللهُ عَلَى مُحَمَّدٍ، لَقَدْ نَزَلْنَا مَعَهُ هَا هُنَا وَنَحْنُ يَوْمَئِذٍ خِفَافٌ، قَلِيلٌ ظَهْرُنَا قَلِيلَةٌ أَزْوَادُنَا",
+     "en": "May Allah bless Muhammad! We camped right here with him. We were light in those days: we had few animals and little food.",
+     "by": "Asma"
+    }
+   ],
+   "kid": "There was a place in Makkah called al-Hajun. Every time Asma went past it, she stopped being just an old lady on a road. She remembered! {q} They had not had much. But they had been together with the Prophet ﷺ.",
+   "adult": "Her freed servant Abdullah used to hear her say the same words each time she passed al-Hajun, in Makkah: {q} So many years had gone by, and what she remembered was how little they had carried, and who had been with them.",
+   "word": [
+    "Camp",
+    "To stay somewhere with tents."
+   ],
+   "think": "Which place makes you remember something beautiful?"
+  },
+  {
+   "v": 72,
+   "when": "In Makkah, when she was very old",
+   "title": "Proud of two belts",
+   "art": "ar_gate",
+   "ssrc": "Sahih al-Bukhari 5388; Sahih Muslim 2545; Musnad Ahmad 26967",
+   "quotes": [
+    {
+     "ar": "هَلْ تَدْرِي مَا كَانَ النِّطَاقَانِ؟ إِنَّمَا كَانَ نِطَاقِي شَقَقْتُهُ نِصْفَيْنِ",
+     "en": "Do you know what the two belts were? It was my own belt, and I tore it in two.",
+     "by": "Asma, to her son"
+    }
+   ],
+   "kid": "Her son Abdullah was a grown man now, a leader. Some people wanted to tease him. Son of the woman with two belts! they called. Asma was not ashamed at all! My son, she said, they tease you about the two belts. {q} One half was for the Prophet's ﷺ water, and the other for his food! There was nothing better to be proud of.",
+   "adult": "There was fighting between Muslims in those years, and some of those who were against her son Abdullah mocked him with his mother's name. She told him: {q} With one she had tied the water skin of the Messenger of Allah ﷺ, and the other she had used for his food. When she was very old and had lost her sight, she stood before a powerful governor without fear and told him the truth to his face. Of her son she said that he was good to his parents, and that he fasted and prayed much.",
+   "word": [
+    "Ashamed",
+    "Feeling bad about yourself."
+   ],
+   "think": "What are you proud of, even if someone teases you?"
   },
   {
    "v": 73,
-   "when": "About 73 AH (worked out: the end of Abdullah ibn al-Zubayr)",
-   "pg": "466–468",
-   "title": "Advice to her son",
-   "art": "as_kaaba",
-   "quotes": [
-    {
-     "ar": "إن كنت تعتقد أنك على حق، وتدعو إلى حق، فاصبر وجالد كما صبر أصحابك الذين قتلوا تحت رايتك... وإن كنت إنما أردت الدنيا فلبئس العبد أنت: أهلكت نفسك، وأهلكت رجالك",
-     "en": "If you believe that you are in the right, and calling to what is right, then be patient and fight on, as your companions who were killed under your banner were patient... But if you only wanted this world, then what a bad servant you are: you have destroyed yourself, and destroyed your men.",
-     "by": "Asma, to her son Abdullah"
-    }
-   ],
-   "kid": "Even if history forgot everything else about Asma, it would never forget how wise, firm and full of faith she was at her last meeting with her son Abdullah. After Yazid ibn Mu'awiyah died, many lands pledged loyalty to Abdullah ibn al-Zubayr as caliph. But the Umayyads sent a huge army against him, led by al-Hajjaj. In the end most of Abdullah's men left him, and he and the few who stayed went to the Ka'bah. A few hours before the end, he went to see his mother Asma. She was very old by then and blind. He told her almost everyone had left him, and the Umayyads promised him whatever he wanted if he gave up. What did she think? She said: {q} He said that he would surely be killed that day. She told him that was better than handing himself over to al-Hajjaj.",
-   "adult": "If history forgot all of Asma bint Abi Bakr's stands, it will never forget her sound mind, firm resolve and strong faith when she met her son Abdullah for the last time. Her son Abdullah ibn al-Zubayr had been given the pledge of the caliphate after the death of Yazid ibn Mu'awiyah, and the Hijaz, Egypt, Iraq, Khurasan and most of al-Sham submitted to him. But Banu Umayyah soon sent a huge army against him under al-Hajjaj ibn Yusuf al-Thaqafi. Fierce battles raged between the two sides, in which Ibn al-Zubayr showed the kind of heroism that suits a brave horseman. But his supporters began to drift away from him little by little, and he took refuge in the Sacred House of Allah, he and those with him, sheltering in the sanctuary of the Ka'bah. Some hours before his death he went in to his mother Asma, who was then a very old woman and blind. He greeted her; she returned his greeting and asked what had brought him at this hour, while the rocks of al-Hajjaj's catapults were falling on his troops in the Haram and shaking the houses of Makkah. He said he had come to consult her: people had abandoned him, out of fear of al-Hajjaj or desire for what he had, even his children and family; only a few men remained, and however great their endurance they could not hold out more than an hour or two; and the messengers of Banu Umayyah were offering him whatever he wanted of this world if he laid down his arms and pledged to Abd al-Malik ibn Marwan. What did she think? She raised her voice and said it was his own matter and he knew himself best: {q} He said he would surely be killed that day. She said that was better for him than to hand himself to al-Hajjaj of his own choice, so that the boys of Banu Umayyah could play with his head.",
-   "word": [
-    "Thabat",
-    "Standing firm and not giving up what is right."
-   ],
-   "think": "Asma told her son to stand firm only if he was in the right. Why did that matter so much?"
-  },
-  {
-   "v": 73,
-   "when": "About 73 AH (worked out)",
-   "pg": "468–469",
-   "title": "A mother's dua",
-   "art": "as_night",
-   "quotes": [
-    {
-     "ar": "اللهم ارحم طول قيامه وشدة نحيبه في سواد الليل والناس نيام... اللهم ارحم جوعه وظمأه في هواجر المدينة ومكة وهو صائم... اللهم ارحم بره بأبيه وأمه... اللهم إني قد سلمته لأمرك، ورضيت بما قضيت له؛ فأثبني عليه ثواب الصابرين",
-     "en": "O Allah, have mercy on his long standing in prayer, and his deep weeping in the dark of the night while people slept... O Allah, have mercy on his hunger and thirst in the midday heat of Madinah and Makkah while he was fasting... O Allah, have mercy on his kindness to his father and mother... O Allah, I have handed him over to Your command, and I am content with what You have decreed for him; so give me for him the reward of the patient.",
-     "by": "Asma, raising her hands to the sky"
-    }
-   ],
-   "kid": "Abdullah told his mother he did not fear death, and he had only come so that she would know he had never done wrong on purpose. He asked her not to be sad if he was killed. She said: Praise be to Allah, who has made you as He loves and as I love. Then she said: Come close, my son, so I can smell you and touch you, because this may be the last time. He bent over her hands and feet, kissing them, and she smelled his head and face and kissed him. Then her hands felt something on his body. What is this you are wearing, Abdullah? My armour, he said. She told him this is not what someone wanting martyrdom wears, and to take it off. He took it off and went back to fight, saying: Don't stop making dua for me, mother. She raised her hands to the sky and said: {q}",
-   "adult": "He said he did not fear being killed; he only feared that they would mutilate him. She said there is nothing after death that a person need fear, for the slaughtered sheep is not pained by its skinning. His face lit up and he said: how blessed you are as a mother, and how blessed your fine qualities; he had only come at this hour to hear from her what he had heard; Allah knew he had not weakened nor grown feeble, and He was witness that he had not risen for love of this world and its finery, but out of anger for Allah that His sanctities should be violated; and he was now going to what she loved, so if he was killed she should not grieve over him, and should hand her affair over to Allah. She said she would only grieve over him if he were killed for falsehood. He said she could be sure her son had never deliberately done a wrong, nor any shameful deed, nor been unjust in Allah's judgement, nor betrayed a promise of safety, nor deliberately wronged a Muslim or a non-Muslim under protection, and nothing had been dearer to him than the pleasure of Allah; he did not say this to praise himself, for Allah knew him better, but to bring patience into her heart. She said: praise be to Allah, who has made you as He loves and as I love. Come close to me, my son, so I can smell your scent and touch your body, for this may be the last time with you. Abdullah bent over her hands and feet covering them with kisses, and she moved her nose over his head, face and neck, smelling and kissing him, and let her hands feel his body; then she soon pushed them away from him, asking what he was wearing. He said: my armour. She said this was not the dress of one who wants martyrdom; take it off, for that is braver and lighter, and wear long trousers instead, so that if you fall you will stay covered. Abdullah ibn al-Zubayr took off his armour, tightened his trousers, and went to the Haram to continue the fight, saying: do not stop making dua for me, mother. She raised her palms to the sky, saying: {q}",
-   "word": [
-    "Sabr",
-    "Patience: staying calm and trusting Allah when something is very hard."
-   ],
-   "think": "Asma made dua for all the good things her son did. What good things would you like people to remember about you?"
-  },
-  {
-   "v": 73,
-   "when": "About 73 AH",
-   "pg": "470",
+   "when": "In Makkah, 73 AH",
    "title": "A hundred years",
    "art": "ms_dusk",
-   "kid": "Before the sun set that day, Abdullah ibn al-Zubayr had returned to his Lord. Just over ten days later, his mother Asma passed away too. She was a hundred years old, and she still had all her teeth, and her mind was as sharp as ever.",
-   "adult": "The sun did not set that day before Abdullah ibn al-Zubayr had joined his Lord. And not more than ten-odd days had passed after his death before his mother Asma bint Abi Bakr joined him. She had reached a hundred years of age, and had not lost a tooth or a molar, and nothing of her mind had gone.",
-   "word": [
-    "Umr",
-    "A lifetime: how long someone lives."
+   "ssrc": "al-Tabaqat 8/198–201; al-Isabah 8/13–14; Siyar 2/290",
+   "quotes": [
+    {
+     "ar": "وَمَا يَغْفِرُهُ اللهُ أَكْثَرُ",
+     "en": "And what Allah forgives is more.",
+     "by": "Asma"
+    }
    ],
-   "think": "Asma lived a long life full of good deeds. What good deeds would you like to fill your life with?"
+   "kid": "Asma grew very, very old. Her son Urwah said that she was a hundred, and that she still had all her teeth! She could not see any more. But she still prayed. It is told that someone sat beside her and helped her: now stand, now sit! When her head hurt, she laid her hand on it and said that it was because of her mistakes. {q} She died in Makkah, a few days after her son Abdullah.",
+   "adult": "A visitor found her very old and blind, and praying, with someone beside her to tell her when to stand and when to sit. When she had a headache she would put her hand on her head and say that it was for her sins. {q} She reached a hundred years, says Urwah, without losing a tooth, and her mind was clear. In 73 AH her son Abdullah was killed in Makkah, and she died there a few nights after him. Al-Dhahabi says that she was the last to die of the men and women who had made the Hijra.",
+   "word": [
+    "Forgive",
+    "To let go of a mistake."
+   ],
+   "think": "How would you like to help someone who is very old?"
   }
  ],
  "lessons": [
   {
-   "t": "Help in any way you can",
-   "d": "Asma tore her own belt in two to help the Prophet ﷺ on his journey."
+   "t": "Use what you have",
+   "d": "She had no string, so she tore her belt in two."
   },
   {
-   "t": "Be clever and kind",
-   "d": "She calmed her blind grandfather with a bag of pebbles."
+   "t": "Calm those who worry",
+   "d": "She found a way to make her blind grandfather feel better."
   },
   {
-   "t": "Work hard for your family",
-   "d": "She helped her husband when they were poor."
+   "t": "Be good to your mother",
+   "d": "The Prophet ﷺ told her to be kind to her mother, who was not a Muslim."
   },
   {
-   "t": "Give generously",
-   "d": "She would not keep anything until the next day."
+   "t": "Give today",
+   "d": "She never kept anything for tomorrow."
   },
   {
-   "t": "Stand firm for what is right",
-   "d": "She told her son to be patient only if he was on the truth, and made dua for him."
+   "t": "Be proud of doing good",
+   "d": "When people laughed at the two belts, she was not ashamed."
   }
  ],
  "quiz": [
   {
-   "q": "Who was Asma's father?",
+   "q": "Why was Asma called she of the two belts?",
    "o": [
-    "Umar",
-    "Uthman",
-    "Abu Bakr al-Siddiq",
-    "Ali"
+    "She sold belts",
+    "She tore her belt in two for the Prophet ﷺ",
+    "She liked bright clothes",
+    "She won them in a race"
    ],
-   "a": 2,
-   "why": "She was the daughter of Abu Bakr al-Siddiq, and the sister of Aishah."
+   "a": 1,
+   "why": "She used it to tie up the food for the Hijra."
   },
   {
-   "q": "Why was Asma called \"the one with two belts\"?",
-   "o": [
-    "She tore her belt in two to tie the food and water for the Hijra",
-    "She had two favourite belts",
-    "She made belts to sell",
-    "She wore two belts every day"
-   ],
-   "a": 0,
-   "why": "She used half her belt for the food bag and half for the water skin."
-  },
-  {
-   "q": "What did Asma put in the bag for her grandfather to feel?",
+   "q": "What did she put under the cloth for her grandfather?",
    "o": [
     "Gold",
     "Dates",
-    "Bread",
-    "Pebbles"
-   ],
-   "a": 3,
-   "why": "She put pebbles where the money was kept and covered them with a cloth."
-  },
-  {
-   "q": "What was special about her son Abdullah?",
-   "o": [
-    "He was born in Makkah",
-    "He was the first baby born to the Muhajirun in Madinah",
-    "He was a king",
-    "He was born in Abyssinia"
-   ],
-   "a": 1,
-   "why": "He was born at Quba, the first baby of the Muhajirun in Madinah."
-  },
-  {
-   "q": "How old was Asma when she died?",
-   "o": [
-    "Fifty",
-    "Seventy",
-    "A hundred",
-    "Ninety"
+    "Stones",
+    "Bread"
    ],
    "a": 2,
-   "why": "She lived to a hundred, with all her teeth and a sharp mind."
+   "why": "She wanted to calm him."
+  },
+  {
+   "q": "What did the Prophet ﷺ say about her mother?",
+   "o": [
+    "Yes, be good to your mother",
+    "Send her away",
+    "Do not open the door",
+    "Ask your neighbours"
+   ],
+   "a": 0,
+   "why": "Her mother was not a Muslim, but Asma was told to be kind to her."
+  },
+  {
+   "q": "What happened when Asma prayed for so long with the Prophet ﷺ?",
+   "o": [
+    "It was raining",
+    "A camel ran away",
+    "It was snowing",
+    "The sun had gone dark"
+   ],
+   "a": 3,
+   "why": "It was an eclipse of the sun."
+  },
+  {
+   "q": "How did Asma give to others?",
+   "o": [
+    "Only once a year",
+    "She kept nothing for tomorrow",
+    "She counted everything first",
+    "She gave only to her family"
+   ],
+   "a": 1,
+   "why": "A'ishah saved up first; Asma gave at once."
   }
  ],
  "order": [
   {
-   "t": "Number eighteen",
-   "y": "About 13 BH"
-  },
-  {
-   "t": "The one with two belts",
-   "y": "About 1 BH to 1 AH"
+   "t": "Tear it in two!",
+   "y": "The Hijra"
   },
   {
    "t": "The first baby",
-   "y": "About 1 AH"
+   "y": "1 AH"
   },
   {
-   "t": "Advice to her son",
-   "y": "About 73 AH"
+   "t": "Be good to your mother",
+   "y": "After al-Hudaybiyah"
+  },
+  {
+   "t": "The day the sun went dark",
+   "y": "About 10 AH"
   },
   {
    "t": "A hundred years",
-   "y": "About 73 AH"
+   "y": "73 AH"
   }
  ],
  "orderShow": [
-  3,
-  0,
+  2,
   4,
-  1,
-  2
+  0,
+  3,
+  1
  ]
 }

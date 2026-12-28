@@ -5,423 +5,414 @@
  "born": -43,
  "died": 32,
  "rad": "رضي الله عنه",
- "pages": "254–261",
+ "src": "From Sahih al-Bukhari, Sahih Muslim and Ibn Hisham's Sirah",
+ "tnote": "Written from the classical books, in simple words: Sahih al-Bukhari (1274, 1860, 2048, 3141, 3700, 3780, 5729 and 7207), Sahih Muslim (274), Jami' al-Tirmidhi (2464, 3747 and 3749), Musnad Ahmad (13863, 24724 and 26694), the Mustadrak of al-Hakim (5333, 5336, 5341 and 5345), the Sirah of Ibn Hisham (volume 1, pages 250–252 and 321–323, and volume 2, pages 83 and 632), al-Tabaqat of Ibn Sa'd (volume 3, pages 92–100), al-Bidayah wa al-Nihayah (volume 10, pages 253–256), Siyar A'lam al-Nubala (volume 1, pages 74–92) and al-Isabah (volume 4, pages 290–293). The famous story of his seven hundred camels is left out, because Imam Ahmad and other scholars of hadith rejected it.",
  "cover": {
   "art": "ar_cover",
-  "kid": "Meet Abd al-Rahman! Before Islam his name was Abd Amr, and the Prophet ﷺ gave him his new name. He was one of the very first Muslims, and one of the ten who were given the good news of Paradise. Allah made him very rich, and he gave, and gave, and gave. Come and follow his story, one scene at a time.",
-  "adult": "Abd al-Rahman ibn Awf was one of the eight who were first to Islam, one of the ten given the good news of Paradise, one of the six of the council (shura) on the day the caliph after al-Faruq was chosen, and one of the few who gave religious rulings in Madinah while the Messenger of Allah ﷺ was alive among the Muslims. Before Islam his name was Abd Amr; when he became Muslim, the noble Messenger called him Abd al-Rahman. His story runs from Makkah to Abyssinia and Madinah, through great wealth given away for the sake of Allah.",
-  "facts": [
-   "Son of Awf",
-   "From Makkah, of Quraysh",
-   "Lived about 75 years",
-   "Book pages 254–261"
+  "quotes": [
+   {
+    "ar": "فَلَقَدْ رَأَيْتُنِي وَلَوْ رَفَعْتُ حَجَرًا لَرَجَوْتُ أَنْ أُصِيبَ ذَهَبًا أَوْ فِضَّةً",
+    "en": "I saw myself, that if I had lifted a stone, I would have hoped to find gold or silver.",
+    "by": "Abd al-Rahman (Musnad Ahmad 13863)"
+   }
   ],
-  "quotes": []
+  "kid": "Abd al-Rahman came to Madinah with nothing. Did he ask people for money? No! He asked the way to the market. Allah blessed his work so much that he said: {q} He became very rich. And then he gave, and gave, and gave!",
+  "adult": "Abd al-Rahman ibn Awf of Banu Zuhrah was one of the first eight Muslims and one of the ten who were promised Paradise. He left all he had in Makkah and began again in Madinah as a trader. He said of those days: {q} His wealth grew, and he used it for others, and he was always afraid that it might harm him.",
+  "facts": [
+   "Of Quraysh, of Banu Zuhrah",
+   "One of the first eight Muslims",
+   "One of the ten promised Paradise",
+   "A trader who loved to give"
+  ]
  },
  "scenes": [
   {
    "v": -13,
-   "when": "About 13 BH",
-   "pg": "254",
-   "title": "Two days after Abu Bakr",
+   "when": "In Makkah, the first days of Islam",
+   "title": "A new name",
    "art": "ub_house",
-   "kid": "Abd al-Rahman became Muslim very early, just two days after Abu Bakr, before the Prophet ﷺ began meeting the Muslims in the house of al-Arqam. Before Islam his name was Abd Amr, and the Prophet ﷺ gave him his new name, Abd al-Rahman.",
-   "adult": "Abd al-Rahman ibn Awf became Muslim before the noble Messenger entered the house of al-Arqam, two days after Abu Bakr al-Siddiq. The house of al-Arqam was a house in Makkah where the Messenger called people to Islam; it belonged to al-Arqam ibn Abd Manaf al-Makhzumi and was called the House of Islam. His name before Islam had been Abd Amr; when he became Muslim, the noble Messenger called him Abd al-Rahman.",
-   "word": [
-    "Dar al-Arqam",
-    "The house of al-Arqam in Makkah, where the Prophet ﷺ called people to Islam."
-   ],
-   "think": "Abd al-Rahman was given a new name when he became Muslim. What does your name mean?"
-  },
-  {
-   "v": -8,
-   "when": "About 13 BH to 8 BH (worked out: the early years in Makkah)",
-   "pg": "254",
-   "title": "Steady, then to Abyssinia",
-   "art": "ar_sea",
-   "kid": "Like the other first Muslims, Abd al-Rahman was hurt and treated badly for believing in Allah. He was patient and stayed firm. Then, like many of the Muslims, he left Makkah to keep his religion safe, and travelled to Abyssinia.",
-   "adult": "He met in the way of Allah the torment that the first Muslims met. He was patient and steadfast, held firm and stayed true, and he fled with his religion to Abyssinia, as many of them fled with their religion.",
-   "word": [
-    "Abyssinia",
-    "A land across the Red Sea, in Africa. Today it is Ethiopia."
-   ],
-   "think": "Why do you think the Muslims left their homes to keep their religion safe?"
-  },
-  {
-   "v": 1,
-   "when": "About 1 AH",
-   "pg": "255",
-   "title": "Show me the market",
-   "art": "ar_market",
+   "ssrc": "Ibn Hisham 1/250–252; al-Mustadrak 5336",
    "quotes": [
     {
-     "ar": "بارك الله لك في أهلك ومالك... ولكن دلني على السوق...",
-     "en": "May Allah bless you in your family and your wealth... but show me the way to the market...",
-     "by": "Abd al-Rahman, to Sa'd ibn al-Rabi'"
-    }
-   ],
-   "kid": "When the Prophet ﷺ and his companions moved to Madinah, Abd al-Rahman was one of the first to go. In Madinah, the Prophet ﷺ made each Muslim from Makkah the brother of a Muslim from Madinah. Abd al-Rahman's new brother was Sa'd ibn al-Rabi'. Sa'd had more money than anyone in Madinah, and he offered him one of his two gardens, and more besides. Abd al-Rahman thanked him and said: {q} So Sa'd showed him the way, and Abd al-Rahman started to trade: buying, selling, making a profit and saving.",
-   "adult": "When the Messenger and his companions were given permission to emigrate to Madinah, he was in the vanguard of the emigrants who emigrated for Allah and His Messenger. When the Messenger ﷺ began making brothers of the Muhajirun and the Ansar, he made him the brother of Sa'd ibn al-Rabi' al-Ansari. Sa'd told his brother that he was the richest man in Madinah, that he had two gardens and two wives, and asked him to see which garden he liked best so that he could give it up to him, and which wife pleased him so that he could divorce her for him. Abd al-Rahman said to his Ansari brother: {q} Sa'd showed him the way, and he began to trade: buying and selling, making a profit and saving.",
-   "word": [
-    "Muhajir and Ansari",
-    "A Muhajir moved from Makkah to Madinah for Allah. An Ansari was a Muslim of Madinah who helped them."
-   ],
-   "think": "Abd al-Rahman wanted to earn his own living instead of taking a gift. Why is that a good thing?"
-  },
-  {
-   "v": 1,
-   "when": "About 1 AH (worked out: soon after he began trading)",
-   "pg": "255",
-   "title": "A wedding feast",
-   "art": "ar_feast",
-   "quotes": [
-    {
-     "ar": "مهيم",
-     "en": "Mahyam? (a Yemeni word that shows surprise)",
-     "by": "The Prophet ﷺ"
-    },
-    {
-     "ar": "وما أعطيت زوجتك من المهر؟!",
-     "en": "And what did you give your wife as her mahr?!",
-     "by": "The Prophet ﷺ"
-    },
-    {
-     "ar": "أولم، ولو بشاة، بارك الله لك في مالك....",
-     "en": "Give a wedding feast, even with one sheep; may Allah bless you in your wealth....",
-     "by": "The Prophet ﷺ"
-    },
-    {
-     "ar": "فأقبلت الدنيا علي حتى رأيتني لو رفعت حجراً لتوقعت أن أجد تحته ذهباً أو فضة",
-     "en": "Then this world came to me, until I felt that if I lifted a stone, I would expect to find gold or silver under it.",
+     "ar": "كَانَ اسْمِي فِي الْجَاهِلِيَّةِ عَبْدَ عَمْرٍو فَسَمَّانِي رَسُولُ اللَّهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ عَبْدَ الرَّحْمَنِ",
+     "en": "Before Islam my name was Abd Amr, and the Messenger of Allah ﷺ named me Abd al-Rahman.",
      "by": "Abd al-Rahman"
     }
    ],
-   "kid": "Soon he had saved enough money to marry. He came to the Prophet ﷺ with the smell of wedding perfume still on him, and the Prophet ﷺ said: {q} He told the Prophet ﷺ that he had got married. The Prophet ﷺ asked: {q} He said: gold as heavy as a date stone. The Prophet ﷺ said: {q} And Abd al-Rahman said: {q}",
-   "adult": "Before long he had gathered a woman's mahr and married, and he came to the Messenger ﷺ with traces of perfume on him. The Messenger ﷺ said to him: {q} He said that he had married. He said: {q} He answered: the weight of a date stone in gold. He said: {q} Abd al-Rahman said: {q}",
+   "kid": "Abu Bakr was a kind man, and people loved to sit with him. He told his friends about Islam. Abd al-Rahman listened and believed! He was one of the first eight Muslims. And he got a new name. He said: {q} Abd al-Rahman means the servant of the Most Merciful.",
+   "adult": "Ibn Ishaq writes that Abu Bakr was easy to be with, a trader of good character, and that he spoke about Islam to those he trusted. Uthman, al-Zubayr, Abd al-Rahman, Sa'd and Talhah all said yes. He brought them to the Prophet ﷺ, and they became Muslims and prayed. These were the first eight, with Ali, Zayd and Abu Bakr himself. Abd al-Rahman remembered what changed for him: {q}",
    "word": [
-    "Walima",
-    "A wedding feast. Awlim means: make a wedding feast."
+    "Merciful",
+    "Very kind and forgiving."
    ],
-   "think": "The Prophet ﷺ said even one sheep is enough for a wedding feast. Why might that be?"
+   "think": "What does your own name mean?"
+  },
+  {
+   "v": -8,
+   "when": "In Makkah, about five years after the revelation began",
+   "title": "Over the sea",
+   "art": "ar_sea",
+   "ssrc": "Ibn Hisham 1/321–323; Siyar 1/75",
+   "quotes": [
+    {
+     "ar": "فَإِنَّ بِهَا مَلِكًا لَا يُظْلَمُ عِنْدَهُ أَحَدٌ",
+     "en": "There is a king there with whom no one is treated unfairly.",
+     "by": "The Prophet ﷺ, about Abyssinia"
+    }
+   ],
+   "kid": "The leaders of Makkah hurt the Muslims. The Prophet ﷺ was sad for them. He told them about a land across the sea called Abyssinia. {q} So a small group set off to be safe there. Abd al-Rahman was one of the very first to go!",
+   "adult": "When the Prophet ﷺ saw how his Companions were suffering and that he could not protect them, he told them that they could go to Abyssinia: {q} This was the first hijrah in Islam. Ibn Ishaq names Abd al-Rahman among the first ten who went. Many years later Uthman saw him on the road to Makkah and said that no one could claim to be better than him in the two hijrahs.",
+   "word": [
+    "Hijrah",
+    "Leaving your home for the sake of Allah."
+   ],
+   "think": "What would you miss if you had to move far away?"
+  },
+  {
+   "v": 1,
+   "when": "1 AH, Madinah",
+   "title": "Where is your market?",
+   "art": "ar_market",
+   "ssrc": "Sahih al-Bukhari 2048 and 3780; Musnad Ahmad 13863",
+   "quotes": [
+    {
+     "ar": "بَارَكَ اللهُ لَكَ فِي أَهْلِكَ وَمَالِكَ، أَيْنَ سُوقُكُمْ؟",
+     "en": "May Allah bless you in your family and your wealth. Where is your market?",
+     "by": "Abd al-Rahman"
+    }
+   ],
+   "kid": "Abd al-Rahman came to Madinah with nothing. The Prophet ﷺ made him a brother of Sa'd ibn al-Rabi'. I am rich, said Sa'd. Take half of all I have! How kind! But Abd al-Rahman said: {q} He went to the market and worked. That day he came home with butter and dried cheese that he had earned himself!",
+   "adult": "The Prophet ﷺ made each Muslim from Makkah a brother of one from Madinah. Sa'd ibn al-Rabi' was among the richest of the Ansar, and he offered his new brother half of his wealth. It is hard to say which is more beautiful, the offer or the answer: {q} They showed him the market of Banu Qaynuqa'. He bought and sold, and came back with some dried curd and butter. The next morning he went again, and the morning after that.",
+   "word": [
+    "Market",
+    "A place where people buy and sell."
+   ],
+   "think": "What can you do by yourself, without asking for help?"
   },
   {
    "v": 2,
-   "when": "About 2 AH",
-   "pg": "256",
-   "title": "Badr",
-   "art": "ub_badr",
-   "kid": "At the battle of Badr, Abd al-Rahman fought hard for Allah, and he struck down one of the enemies of Allah, Umayr ibn Uthman.",
-   "adult": "On the day of Badr, Abd al-Rahman ibn Awf strove in the way of Allah as He deserves to be striven for, and he killed the enemy of Allah, Umayr ibn Uthman ibn Ka'b al-Taymi.",
-   "word": [
-    "Jihad",
-    "Striving hard for the sake of Allah."
+   "when": "Soon after, in Madinah",
+   "title": "A wedding meal",
+   "art": "ar_feast",
+   "ssrc": "Sahih al-Bukhari 2048",
+   "quotes": [
+    {
+     "ar": "أَوْلِمْ وَلَوْ بِشَاةٍ",
+     "en": "Hold a wedding meal, even with just one sheep.",
+     "by": "The Prophet ﷺ"
+    }
    ],
-   "think": "What does it mean to try your very hardest for Allah?"
+   "kid": "One day Abd al-Rahman came by, and there was a yellow mark of perfume on him. The Prophet ﷺ saw it. Have you got married? he asked. Yes! said Abd al-Rahman, to a woman of the Ansar. The Prophet ﷺ was glad, and he told him: {q}",
+   "adult": "It was not long before he had enough of his own to marry. He came with a trace of yellow scent on him, and the Prophet ﷺ noticed. Had he married? Whom? And what had he given her? A piece of gold the weight of a date stone, he said. The Prophet ﷺ told him: {q} A man who had arrived with nothing could now invite his friends to eat.",
+   "word": [
+    "Wedding",
+    "When two people get married."
+   ],
+   "think": "What good news would you share with your friends?"
+  },
+  {
+   "v": 2,
+   "when": "2 AH, Badr",
+   "title": "Two boys at Badr",
+   "art": "ub_badr",
+   "ssrc": "Sahih al-Bukhari 3141",
+   "quotes": [
+    {
+     "ar": "يَا عَمِّ هَلْ تَعْرِفُ أَبَا جَهْلٍ؟",
+     "en": "Uncle, do you know Abu Jahl?",
+     "by": "One of the boys"
+    }
+   ],
+   "kid": "At Badr, Abd al-Rahman stood in the row. He looked to his right and to his left. There were only two young boys beside him! He wished for bigger men. Then one boy gave him a little push and whispered: {q} The other boy whispered the same! They had heard that Abu Jahl said bad things about the Prophet ﷺ. They were small, but they were very brave.",
+   "adult": "He told this story himself. Standing in the row on the day of Badr, he found a very young man of the Ansar on each side of him, and he wished that he had stronger men there. Then one of them nudged him: {q} He had heard that this man insulted the Messenger of Allah ﷺ. A moment later the other nudged him and asked the same, each in secret from his friend. Abd al-Rahman was amazed at them. When he saw Abu Jahl moving among the people, he pointed him out.",
+   "word": [
+    "Brave",
+    "Doing the right thing even when it is scary."
+   ],
+   "think": "When did someone small surprise you?"
   },
   {
    "v": 3,
-   "when": "About 3 AH",
-   "pg": "256",
-   "title": "Twenty wounds at Uhud",
+   "when": "3 AH, Uhud",
+   "title": "He did not run",
    "art": "ar_uhud",
-   "kid": "At the battle of Uhud, when many people were frightened, Abd al-Rahman stood firm. He stayed even when some people ran away. When he came out of the battle he had more than twenty wounds, and some of them were very deep.",
-   "adult": "On the day of Uhud he held firm when feet slipped, and stood fast when those who fled were routed. He came out of the battle with twenty-odd wounds, some of them so deep that a man's hand could go into them.",
+   "ssrc": "al-Tabaqat 3/95; Ibn Hisham 2/83; al-Mustadrak 5345 (no full chain)",
+   "kid": "At Uhud things went wrong, and many people ran. Abd al-Rahman stayed with the Prophet ﷺ! It is told that he was hurt in more than twenty places. One wound was in his leg, and after that he always walked with a limp. But he never stopped going out with the Prophet ﷺ.",
+   "adult": "Ibn Sa'd writes that he stood firm with the Prophet ﷺ on the day of Uhud when people turned back. The histories tell that he was struck on the mouth, had twenty wounds or more, and limped from one in his leg. There is no complete chain for the details, though the books repeat them. He was at Badr, Uhud, the Trench and all the rest.",
    "word": [
-    "Steadfast",
-    "Staying firm and not giving up, even when things are frightening."
+    "Limp",
+    "To walk with one leg that hurts."
    ],
-   "think": "What helps you stay brave when other people are scared?"
+   "think": "What helps you to keep going when it is hard?"
   },
   {
-   "v": 9,
-   "when": "About 9 AH (worked out: Tabuk was the last expedition)",
-   "pg": "256–257",
-   "title": "The army of hardship",
-   "art": "ar_tabuk",
-   "quotes": [],
-   "kid": "The Prophet ﷺ was getting ready for Tabuk, his very last expedition. Lots of money was needed: the Roman army was huge, it was a year of drought in Madinah, the journey was long, and there were not enough camels to ride. Some believers came asking to go, but there was nothing for them to ride on, and they went away crying. So the army was called the army of hardship. The Prophet ﷺ asked the Muslims to give, and Abd al-Rahman gave two hundred uqiyas of gold! ",
-   "adult": "When the Messenger ﷺ resolved on the expedition of Tabuk, the last expedition of his life, the need for money was no less than the need for men. The Roman army was plentiful and numerous, the year in Madinah was a year of drought, the journey was long, provisions were few and mounts fewer still, so much so that a group of believers came to the Messenger asking him to take them with him, and he turned them back because he could find nothing to carry them on. They went away with their eyes overflowing with tears of grief that they had nothing to spend; they were called al-Bakka'un, the weepers, and the army was called the army of hardship. Then the Messenger ﷺ commanded his companions to spend in the way of Allah, seeking their reward from Allah, and the Muslims rushed to answer. In the vanguard of those who gave was Abd al-Rahman ibn Awf, who gave two hundred uqiyas of gold. ",
-   "word": [
-    "Uqiya",
-    "A measure of weight, used for gold and silver."
+   "v": 6,
+   "when": "6 AH, Madinah",
+   "title": "The turban",
+   "art": "zh_banner",
+   "ssrc": "Ibn Hisham 2/632 (one narrator not named); al-Tabaqat 3/96",
+   "quotes": [
+    {
+     "ar": "فَاعْتَمَّ، فَإِنَّهُ أَحْسَنُ وَأَعْرَفُ",
+     "en": "Tie it like this. It is better, and it is well known.",
+     "by": "The Prophet ﷺ, as Ibn Ishaq tells it"
+    }
    ],
-   "think": "What did Abd al-Rahman mean when he said he had left his family what Allah promised?"
+   "kid": "The Prophet ﷺ was sending Abd al-Rahman on a long journey as a leader. It is told that he called him close, undid his black turban and tied it again with his own hands! {q} he said. Then Bilal gave him the flag, and off he went.",
+   "adult": "Ibn Umar was there, as Ibn Ishaq tells it. Abd al-Rahman came in the morning in a black cotton turban. The Prophet ﷺ brought him near, undid it, and tied it again himself, with about four fingers of cloth hanging behind. {q} he said, and he told Bilal to hand him the flag. His orders were strict, and one of them was not to kill any child. The journey was to Dumat al-Jandal, and it is told that the chief of that place became a Muslim.",
+   "word": [
+    "Turban",
+    "A long cloth wound around the head."
+   ],
+   "think": "Who helps you to get ready for a big day?"
   },
   {
-   "v": 9,
-   "when": "About 9 AH (worked out)",
-   "pg": "257",
-   "title": "Leading the prayer at Tabuk",
-   "art": "ar_prayer",
-   "kid": "The army reached Tabuk. When it was time to pray, the Prophet ﷺ was away, so Abd al-Rahman led the Muslims in prayer. The first rak'a was nearly over when the Prophet ﷺ arrived, joined the people praying, and prayed behind Abd al-Rahman! What an honour!",
-   "adult": "The army went on to Tabuk, and there Allah honoured Abd al-Rahman ibn Awf as He had honoured no other Muslim. The time of prayer came while the Messenger of Allah ﷺ was away, so Abd al-Rahman led the Muslims. The first rak'a was nearly finished when the Messenger of Allah ﷺ caught up with the people praying, followed Abd al-Rahman ibn Awf and prayed behind him. The book asks: is there any honour greater than to become imam for the master of creation, the imam of the prophets, Muhammad ibn Abdullah?",
-   "word": [
-    "Imam",
-    "The person who leads the prayer, while everyone follows him."
-   ],
-   "think": "How do you think Abd al-Rahman felt when the Prophet ﷺ prayed behind him?"
-  },
-  {
-   "v": 12,
-   "when": "About 11 AH onwards (after the Prophet ﷺ passed away)",
-   "pg": "258",
-   "title": "Caring for the Mothers of the Believers",
-   "art": "ar_howdah",
-   "kid": "After the Prophet ﷺ passed away, Abd al-Rahman took care of the Prophet's ﷺ wives, the Mothers of the Believers. He looked after their needs, went with them when they travelled, made Hajj with them, put green covers over their howdahs, and stopped with them in the places they liked.",
-   "adult": "When the Messenger ﷺ joined the Highest Companion (that is, when he died), Abd al-Rahman ibn Awf took charge of the affairs of the Mothers of the Believers. He saw to their needs, went out with them when they went out, made Hajj with them when they made Hajj, put green cloaks over their howdahs, and stopped with them in the places they were glad to stop. That was an honour for Abd al-Rahman, and a trust from the Mothers of the Believers that he had every right to be proud of.",
-   "word": [
-    "Howdah",
-    "A covered seat on a camel's back, for women to ride in."
-   ],
-   "think": "Who could you help and look after?"
-  },
-  {
-   "v": 15,
-   "when": "About 11 AH to 32 AH (the book gives no date)",
-   "pg": "258",
-   "title": "Forty thousand dinars",
+   "v": 8,
+   "when": "In the time of the Prophet ﷺ (the books give no year)",
+   "title": "He gave, and gave again",
    "art": "ar_purses",
-   "quotes": [
-    {
-     "ar": "لا يحنو عليكن من بعدي إلا الصابرون",
-     "en": "None will be tender towards you after me except the patient ones.",
-     "by": "The Prophet ﷺ, as Aishah told it"
-    }
-   ],
-   "kid": "Abd al-Rahman was so kind to the Muslims and the Mothers of the Believers. Once he sold some land for forty thousand dinars and shared all of it among Banu Zuhra, the family of the Prophet's ﷺ mother, the poor Muslims, the Muhajirun and the Prophet's ﷺ wives. When Aishah received her share, she asked who had sent it. When she heard it was Abd al-Rahman, she told them what the Prophet ﷺ had said: {q}",
-   "adult": "His kindness to the Muslims and to the Mothers of the Believers reached the point that he sold land of his for forty thousand dinars and divided all of it among Banu Zuhra (they were the people of Aminah bint Wahb, the Messenger's ﷺ mother), the poor of the Muslims, the Muhajirun and the wives of the Prophet ﷺ. When he sent the Mother of the Believers Aishah her share of that money, she asked who had sent it, and was told: Abd al-Rahman ibn Awf. She said that the Messenger of Allah ﷺ had said: {q}",
+   "ssrc": "al-Bidayah 10/253–254 (from al-Zuhri, broken chain)",
+   "kid": "Abd al-Rahman worked hard, and he became rich. What did he do with it? It is told that he gave away half of all he had! Then he gave 40,000 coins. Then 40,000 gold coins! Then he gave 500 horses, and 500 camels too. Most of his money came from buying and selling.",
+   "adult": "Al-Zuhri counts his gifts in the time of the Prophet ﷺ: half of his wealth, which was four thousand, then forty thousand, then forty thousand dinars, then five hundred horses in the way of Allah, and then five hundred riding camels. Most of his money came from trade, he adds. Al-Zuhri lived later and does not say who told him, so we give it as a report. That he was a man who gave a great deal is known from sound hadith too.",
    "word": [
-    "Dinar",
-    "A gold coin."
+    "Generous",
+    "Happy to give and share."
    ],
-   "think": "Why do you think the Prophet ﷺ said that patient people would be the ones to care for his family?"
+   "think": "What could you share this week?"
   },
   {
-   "v": 20,
-   "when": "About 11 AH to 32 AH (the book gives no date)",
-   "pg": "258–259",
-   "title": "Seven hundred camels",
+   "v": 9,
+   "when": "9 AH, on the journey to Tabuk",
+   "title": "The Prophet ﷺ prays behind him",
+   "art": "ar_prayer",
+   "ssrc": "Sahih Muslim 274",
+   "quotes": [
+    {
+     "ar": "دَعْهُ",
+     "en": "Leave him.",
+     "by": "The Prophet ﷺ, to al-Mughirah"
+    }
+   ],
+   "kid": "One morning on the way to Tabuk, it was time for Fajr. The Prophet ﷺ was a little late. So the people asked Abd al-Rahman to lead the prayer. Then the Prophet ﷺ came! Abd al-Rahman wanted to step back. Al-Mughirah wanted to move him too. {q} said the Prophet ﷺ. And he prayed behind Abd al-Rahman! Afterwards he told everyone that they had done well to pray on time.",
+   "adult": "Al-Mughirah had been with the Prophet ﷺ, helping him with his wudu. When they came back, the people were already praying Fajr behind Abd al-Rahman, and one rak'ah was over. He felt that the Prophet ﷺ was there and began to move back, but he ﷺ signed to him to go on. Al-Mughirah wanted to move him. {q} After the salam, the Prophet ﷺ stood up and completed the rak'ah he had missed. The people were alarmed. He told them that they had done well, pleased that they had prayed in time.",
+   "word": [
+    "Lead the prayer",
+    "To stand in front so that others pray behind you."
+   ],
+   "think": "How do you feel when someone trusts you?"
+  },
+  {
+   "v": 18,
+   "when": "About 18 AH, on the road to al-Sham",
+   "title": "The plague",
    "art": "ar_caravan",
+   "ssrc": "Sahih al-Bukhari 5729",
    "quotes": [
     {
-     "ar": "بارك الله له فيما أعطاه في الدنيا، ولثواب الآخرة أعظم، فلقد سمعت رسول الله ﷺ يقول: (يدخل عبد الرحمن بن عوف الجنة حبواً)",
-     "en": "May Allah bless him in what He gave him in this world, and the reward of the Hereafter is greater; for I heard the Messenger of Allah ﷺ say: (Abd al-Rahman ibn Awf will enter Paradise crawling).",
-     "by": "Aishah, Mother of the Believers"
+     "ar": "إِذَا سَمِعْتُمْ بِهِ بِأَرْضٍ فَلَا تَقْدَمُوا عَلَيْهِ، وَإِذَا وَقَعَ بِأَرْضٍ وَأَنْتُمْ بِهَا فَلَا تَخْرُجُوا فِرَارًا مِنْهُ",
+     "en": "If you hear of it in a land, do not go to it. And if it comes to a land while you are there, do not leave to run away from it.",
+     "by": "The Prophet ﷺ"
     }
    ],
-   "kid": "The Prophet's ﷺ dua stayed with Abd al-Rahman all his life, and he became the richest of all the Companions. His caravans went in and out of Madinah, bringing wheat, flour, ghee, clothes, pots, perfume and everything people needed. One day a caravan of seven hundred camels arrived. The ground shook and there was a great rumbling! Aishah asked what it was, and was told it was Abd al-Rahman's caravan of seven hundred camels, carrying wheat, flour and food. Aishah said: {q}",
-   "adult": "The Messenger's ﷺ dua that Allah bless Abd al-Rahman ibn Awf stayed over him, shading him as long as his life lasted, until he became the richest and wealthiest of the Companions. His trade grew and increased, and his caravans kept coming and going between Madinah and the lands around it, carrying wheat, flour, ghee, clothes, vessels, perfume and all that people needed, and taking away whatever was left over from what they produced. One day a caravan of Abd al-Rahman ibn Awf arrived in Madinah, made up of seven hundred mounts carrying provisions, goods and everything people needed. When it entered Madinah the ground shook with it, and a rumbling and a clamour were heard. Aishah asked what the shaking was, and was told: a caravan of Abd al-Rahman ibn Awf, seven hundred she-camels carrying wheat, flour and food. Aishah said: {q}",
+   "kid": "Umar was the leader now. He was on his way to al-Sham when he heard that there was a terrible sickness there! Should they go on or turn back? Everyone had a different idea. Then Abd al-Rahman came. I know something about this, he said. I heard the Prophet ﷺ say: {q} Umar thanked Allah, and they went home.",
+   "adult": "At a place called Sargh, Umar learnt that plague had broken out in al-Sham. He asked the Muhajirun, then the Ansar, then the elders of Quraysh, and decided to turn back. Are we running from the decree of Allah? asked Abu Ubaydah. Yes, said Umar, from the decree of Allah to the decree of Allah. Then Abd al-Rahman, who had been away on some errand, came with what nobody else there had remembered: {q} Umar praised Allah and turned round.",
    "word": [
-    "Caravan",
-    "A line of camels carrying goods from place to place."
+    "Plague",
+    "A dangerous sickness that spreads quickly."
    ],
-   "think": "How can money be used to please Allah?"
+   "think": "How do we keep others safe when we are ill?"
   },
   {
-   "v": 20,
-   "when": "About 11 AH to 32 AH (the book gives no date)",
-   "pg": "259",
-   "title": "All of it for Allah",
-   "art": "ar_gate",
+   "v": 23,
+   "when": "At the end of 23 AH, Madinah",
+   "title": "Asking everyone",
+   "art": "ib_council",
+   "ssrc": "Sahih al-Bukhari 3700 and 7207; Siyar 1/86",
    "quotes": [
     {
-     "ar": "لئن استطعت لأدخلنها قائماً... أشهدك يا أمه أن هذه العير جميعها بأحمالها وأقتابها وأحلاسها في سبيل الله",
-     "en": "If I am able, I will surely enter it standing... I call you to witness, O mother, that this caravan, all of it, with its loads and its saddles and its saddle-cloths, is in the way of Allah.",
-     "by": "Abd al-Rahman, to Aishah"
+     "ar": "فَوَاللهِ مَا اكْتَحَلْتُ هَذِهِ اللَّيْلَةَ بِكَبِيرِ نَوْمٍ",
+     "en": "By Allah, I have hardly slept tonight.",
+     "by": "Abd al-Rahman"
     }
    ],
-   "kid": "Before the camels had even knelt down, someone ran to tell Abd al-Rahman what Aishah had said, and the good news of Paradise. He hurried to Aishah and asked if she had really heard it from the Prophet ﷺ. She said yes. He was overjoyed, and said: {q}",
-   "adult": "Before the camels had knelt, a messenger was carrying the Mother of the Believers' words to Abd al-Rahman ibn Awf and giving him the good news of Paradise. As soon as the good news reached his ears, he rushed to Aishah and asked her, calling her mother, whether she had heard that from the Messenger of Allah ﷺ. She said yes. He flew with joy, and said: {q}",
+   "kid": "Before Umar died, he named six good men. One of them would be the next leader. Did Abd al-Rahman want to be the leader? No! He said: I will not try for it. If you like, I will help you choose. For days he asked people what they thought. {q} he said. In the morning they all chose Uthman.",
+   "adult": "When Umar was wounded at Fajr, it was Abd al-Rahman's hand that he took, so that he would finish leading the prayer. Umar left the choice of the next caliph to six men. Abd al-Rahman told the others that he would not compete with them, and offered to choose one of them instead. They agreed. He spent his nights asking and listening. {q} he told al-Miswar, when he knocked on his door late one night. In the morning the people gave Uthman their pledge. Al-Dhahabi counts it among the best things he ever did that he took himself out.",
    "word": [
-    "Fi sabil Allah",
-    "\"In the way of Allah\": for the sake of Allah, to please Him."
+    "Leader",
+    "Someone who guides and looks after others."
    ],
-   "think": "Abd al-Rahman gave the whole caravan away at once. What made him so generous?"
+   "think": "Why is it good to ask others before you decide?"
   },
   {
-   "v": 25,
-   "when": "About 11 AH to 32 AH (the book gives no date)",
-   "pg": "260",
-   "title": "Giving with both hands",
-   "art": "ar_coins2",
-   "kid": "From that bright day, Abd al-Rahman gave more and more, with both hands, in secret and in the open. He gave forty thousand silver dirhams, then forty thousand gold dinars, then two hundred uqiyas of gold. He gave five hundred horses to people striving for Allah, and then one thousand five hundred camels to others.",
-   "adult": "From that bright, radiant day on which he was given the good news of Paradise, his eagerness to pour out his wealth grew greater still. He began to spend it with both hands, right and left, in secret and in the open. He gave forty thousand dirhams of silver in charity, then followed them with forty thousand dinars of gold, then gave two hundred uqiyas of gold. He mounted fighters in the way of Allah on five hundred horses, then mounted others on one thousand five hundred camels.",
-   "word": [
-    "Dirham",
-    "A silver coin."
+   "v": 26,
+   "when": "In Madinah (the books give no year)",
+   "title": "Caring for the mothers",
+   "art": "ar_howdah",
+   "ssrc": "Musnad Ahmad 24724 and 26694; Jami' al-Tirmidhi 3749; Sahih al-Bukhari 1860",
+   "quotes": [
+    {
+     "ar": "سَقَى اللهُ عَبْدَ الرَّحْمَنِ بْنَ عَوْفٍ مِنْ سَلْسَبِيلِ الْجَنَّةِ",
+     "en": "May Allah give Abd al-Rahman ibn Awf to drink from Salsabil in Paradise.",
+     "by": "A'ishah"
+    }
    ],
-   "think": "Abd al-Rahman gave in secret as well as in the open. Why is giving in secret special?"
+   "kid": "The wives of the Prophet ﷺ are the Mothers of the Believers. Who looked after them when he had died? Abd al-Rahman did! He sold some land for 40,000 gold coins. He gave the money to the poor, to the people of the Hijra and to the Mothers of the Believers. When A'ishah got her share, she made dua for him: {q}",
+   "adult": "He sold land to Uthman for forty thousand dinars and divided it among the poor of Banu Zuhrah, the Muhajirun and the Mothers of the Believers. When al-Miswar brought A'ishah her part, she remembered the Prophet ﷺ telling his wives that only patient people would be kind to them after him. {q} she said. Yet he was worried about himself. I am one of the richest of Quraysh, he said to Umm Salamah, and I am afraid that it has ruined me. Spend, my son, she told him.",
+   "word": [
+    "Salsabil",
+    "A spring in Paradise."
+   ],
+   "think": "How can you look after an older person you love?"
   },
   {
-   "v": 25,
-   "when": "About 11 AH to 32 AH (the book gives no date)",
-   "pg": "261",
-   "title": "The shroud of Mus'ab",
+   "v": 29,
+   "when": "In his later years",
+   "title": "Tears over a meal",
    "art": "ar_food",
+   "ssrc": "Sahih al-Bukhari 1274; Jami' al-Tirmidhi 2464",
    "quotes": [
     {
-     "ar": "لقد قتل مصعب بن عمير - وهو خير مني - فما وجدنا له إلا كفناً إن غطى رأسه بدت رجلاه، وإن غطى رجليه بدا رأسه. ثم بسط الله لنا من الدنيا ما بسط... وإني لأخشى أن يكون ثوابنا قد عجل لنا...",
-     "en": "Mus'ab ibn Umayr was killed - and he was better than me - and we found nothing for him except a shroud: if it covered his head, his feet showed, and if it covered his feet, his head showed. Then Allah opened up this world for us as much as He did... And I fear that our reward has been given to us early...",
-     "by": "Abd al-Rahman, looking at his food"
+     "ar": "قُتِلَ مُصْعَبُ بْنُ عُمَيْرٍ، وَكَانَ خَيْرًا مِنِّي، فَلَمْ يُوجَدْ لَهُ مَا يُكَفَّنُ فِيهِ إِلَّا بُرْدَةٌ",
+     "en": "Mus'ab ibn Umayr was killed, and he was better than me, and there was nothing to shroud him in except a cloak.",
+     "by": "Abd al-Rahman"
     }
    ],
-   "kid": "All that money never led Abd al-Rahman astray or changed him. If people saw him among his servants, they could not even tell which one he was! One day, when he was fasting, some food was brought to him. He looked at it and said: {q} Then he cried and cried, until he could not eat the food.",
-   "adult": "But all that wealth did not lead Abd al-Rahman ibn Awf astray, nor change him, so that when people saw him among his servants they could not tell him apart from them. One day food was brought to him while he was fasting. He looked at it, then said: {q} Then he began to weep and sob, until he turned away from the food.",
+   "kid": "One day someone brought Abd al-Rahman his food. He looked at it, and he thought of his old friends. {q} Then he began to cry. He had so much now, and his friends had had so little. He never forgot them.",
+   "adult": "His food was put in front of him. {q} He said the same about Hamzah, or another man. I am afraid, he said, that our good things have been given to us early, in this life. Then he wept. He once put it another way: with the Messenger of Allah ﷺ they were tested with hardship and were patient; after him they were tested with ease, and were not patient.",
    "word": [
-    "Kafan",
-    "A shroud: the simple cloth a Muslim is wrapped in after death."
+    "Shroud",
+    "The cloth around someone who has died."
    ],
-   "think": "Why do you think Abd al-Rahman cried when he saw the food?"
+   "think": "Whom do you remember when you have something nice?"
   },
   {
    "v": 32,
-   "when": "About 32 AH (the timeline's date; the book gives no year)",
-   "pg": "260",
-   "title": "His last gifts",
-   "art": "ar_will",
-   "quotes": [
-    {
-     "ar": "سقاه الله من ماء السلسبيل",
-     "en": "May Allah give him to drink from the water of Salsabil.",
-     "by": "Aishah, who often made this dua for him (Salsabil is a spring in Paradise)"
-    }
-   ],
-   "kid": "When Abd al-Rahman was dying, he set many of his servants free. He left four hundred gold dinars for every man still alive who had fought at Badr; there were a hundred of them, and they all took it. He left a lot of money for each of the Mothers of the Believers too, and Aishah often made this dua for him: {q} He still left his family so much: a thousand camels, a hundred horses and three thousand sheep, and each of his four wives received eighty thousand. There was so much gold and silver that it was cut up with axes!",
-   "adult": "When death came to Abd al-Rahman ibn Awf he freed a great many of his slaves. He left in his will four hundred dinars of gold to every man still alive of the people of Badr; they all took it, and they numbered a hundred. He left a large sum to each of the Mothers of the Believers, so that the Mother of the Believers Aishah often made this dua for him: {q} After all of that he left his heirs wealth almost beyond counting: a thousand camels, a hundred horses and three thousand sheep. His wives were four, and the quarter of the eighth that was each one's share came to eighty thousand. Of gold and silver he left what was divided among his heirs with axes, until the men's hands were sore from cutting it. All of that, the book says, was by the blessing of the Messenger of Allah's ﷺ dua that his wealth be blessed.",
-   "word": [
-    "Wasiyya",
-    "A will: what someone asks to be done with their wealth after they die."
-   ],
-   "think": "Abd al-Rahman remembered the people of Badr in his will. Who would you want to remember?"
-  },
-  {
-   "v": 32,
-   "when": "About 32 AH (the timeline's date; the book gives no year)",
-   "pg": "261",
-   "title": "Farewell",
+   "when": "32 AH, Madinah",
+   "title": "Goodbye, Ibn Awf",
    "art": "ar_dusk",
+   "ssrc": "al-Mustadrak 5333 and 5341; al-Bidayah 10/255–256; al-Tabaqat 3/100",
    "quotes": [
     {
-     "ar": "لقد أدركت صفوها، وسبقت زيفها يرحمك الله",
-     "en": "You found what was pure in this world, and left before what was false in it. May Allah have mercy on you.",
-     "by": "Ali ibn Abi Talib, at his funeral"
+     "ar": "اذْهَبْ يَا ابْنَ عَوْفٍ فَقَدْ أَدْرَكْتَ صَفْوَهَا، وَسَبَقْتَ رَنْقَهَا",
+     "en": "Go, Ibn Awf. You reached its clear water, and you left before it became muddy.",
+     "by": "Ali"
     }
    ],
-   "kid": "Tuba for Abd al-Rahman! That means so much goodness and happiness, because the Prophet ﷺ himself gave him the good news of Paradise. His body was carried to his grave by Sa'd ibn Abi Waqqas, Uthman ibn Affan led the prayer over him, and Ali ibn Abi Talib walked with his funeral and said: {q}",
-   "adult": "Tuba to Abd al-Rahman ibn Awf, a thousand times over (tuba means goodness and happiness), for the truthful and trusted one, Muhammad ibn Abdullah ﷺ, gave him the good news of Paradise. His bier was carried to his last resting place by the Messenger of Allah's maternal uncle, Sa'd ibn Abi Waqqas; Dhu al-Nurayn, Uthman ibn Affan, prayed over him; and the Commander of the Believers, Ali ibn Abi Talib, walked with his funeral, saying: {q}",
+   "kid": "When Abd al-Rahman was old, he became very ill. It is told that he left a gift of 400 gold coins for every man of Badr who was still alive. Then he died. Uthman led the prayer for him, and his old friend Sa'd helped to carry him. Ali said goodbye to him: {q}",
+   "adult": "He fainted in his illness, and those around him thought that he had died. When he woke, the first thing he told them was to say Allahu Akbar. He lived for about a month more. It is told that he left four hundred dinars to each man of Badr who was still living, a hundred of them, and that even Uthman and Ali took their share. Uthman prayed over him, Sa'd ibn Abi Waqqas helped to carry the bier, and he was buried in al-Baqi'. Most books say that he was seventy-five. {q} said Ali.",
    "word": [
-    "Tuba",
-    "Great goodness and happiness."
+    "Al-Baqi'",
+    "The graveyard of Madinah."
    ],
-   "think": "Ali said Abd al-Rahman took the best of this world and left before the worst. What did he mean?"
+   "think": "What would you like people to remember about you?"
   }
  ],
  "lessons": [
   {
-   "t": "Work hard and earn your own living",
-   "d": "Abd al-Rahman asked for the way to the market, not for a gift."
+   "t": "Work for what you need",
+   "d": "He asked for the way to the market, not for money."
   },
   {
-   "t": "Give, and Allah gives more",
-   "d": "The more he gave, the more Allah blessed his wealth."
+   "t": "Give a lot, and give often",
+   "d": "He gave horses, camels, land and gold."
   },
   {
-   "t": "Money is a test",
-   "d": "All his wealth never changed him. He even wept, remembering Mus'ab, in case his reward had come too soon."
+   "t": "You do not have to be the boss",
+   "d": "He helped others to choose, and did not choose himself."
   },
   {
-   "t": "Care for others",
-   "d": "He looked after the Mothers of the Believers, the people of Badr and the poor."
+   "t": "Share what you know",
+   "d": "His one hadith kept many people safe."
   },
   {
-   "t": "Hold firm",
-   "d": "He was patient in Makkah and stood firm at Uhud, with more than twenty wounds."
+   "t": "Remember old friends",
+   "d": "He wept when he thought of Mus'ab."
   }
  ],
  "quiz": [
   {
-   "q": "What was Abd al-Rahman's name before Islam?",
+   "q": "What did he ask for in Madinah?",
    "o": [
-    "Abd al-Uzza",
-    "Abd Manaf",
-    "Abd Amr",
-    "Abd Shams"
+    "A palace",
+    "A horse",
+    "The way to the market",
+    "A gold ring"
    ],
    "a": 2,
-   "why": "His name was Abd Amr, and the Prophet ﷺ called him Abd al-Rahman when he became Muslim."
+   "why": "He wanted to work and earn his own money."
   },
   {
-   "q": "When Sa'd ibn al-Rabi' offered him a garden, what did Abd al-Rahman ask for?",
+   "q": "What did the Prophet ﷺ tell him to have when he married?",
    "o": [
-    "The way to the market",
-    "A house of his own",
-    "A camel",
-    "A bag of gold"
+    "A wedding meal",
+    "A new house",
+    "A long journey",
+    "A race"
    ],
    "a": 0,
-   "why": "He thanked Sa'd and asked him to show him the way to the market, so he could trade."
+   "why": "Even with just one sheep!"
   },
   {
-   "q": "How much gold did Abd al-Rahman give for Tabuk?",
+   "q": "What happened on the way to Tabuk?",
    "o": [
-    "Ten uqiyas",
-    "Nothing",
-    "One dinar",
-    "Two hundred uqiyas"
-   ],
-   "a": 3,
-   "why": "He gave two hundred uqiyas of gold for the army of hardship."
-  },
-  {
-   "q": "Who prayed behind Abd al-Rahman at Tabuk?",
-   "o": [
-    "Abu Bakr",
-    "The Prophet ﷺ",
-    "Umar",
-    "Ali"
+    "He lost his camel",
+    "The Prophet ﷺ prayed behind him",
+    "It snowed",
+    "He found gold"
    ],
    "a": 1,
-   "why": "The Prophet ﷺ arrived during the first rak'a and prayed behind him."
+   "why": "And the Prophet ﷺ said that they had done well."
   },
   {
-   "q": "What did he do with the caravan of seven hundred camels?",
+   "q": "What did he know about the plague?",
    "o": [
-    "He gave all of it in the way of Allah",
-    "He sold it in Makkah",
-    "He kept it for his family",
-    "He sent it to Yemen"
+    "How to cure it",
+    "Who brought it",
+    "Nothing at all",
+    "A hadith of the Prophet ﷺ"
    ],
-   "a": 0,
-   "why": "When he heard the good news of Paradise, he gave the whole caravan, with its loads, in the way of Allah."
+   "a": 3,
+   "why": "Do not go to it, and do not run away from it."
+  },
+  {
+   "q": "Why did he cry over his food?",
+   "o": [
+    "It was too hot",
+    "He thought of his old friends",
+    "He did not like it",
+    "He was not hungry"
+   ],
+   "a": 1,
+   "why": "Mus'ab had had only one cloak."
   }
  ],
  "order": [
   {
-   "t": "Two days after Abu Bakr",
-   "y": "About 13 BH"
+   "t": "A new name",
+   "y": "The first days of Islam"
   },
   {
-   "t": "Show me the market",
-   "y": "About 1 AH"
+   "t": "Where is your market?",
+   "y": "1 AH"
   },
   {
-   "t": "Twenty wounds at Uhud",
-   "y": "About 3 AH"
+   "t": "The Prophet ﷺ prays behind him",
+   "y": "9 AH"
   },
   {
-   "t": "The army of hardship",
-   "y": "About 9 AH"
+   "t": "Asking everyone",
+   "y": "23 AH"
   },
   {
-   "t": "Farewell",
-   "y": "About 32 AH"
+   "t": "Goodbye, Ibn Awf",
+   "y": "32 AH"
   }
  ],
  "orderShow": [
+  2,
   4,
-  1,
-  3,
   0,
-  2
+  3,
+  1
  ]
 }

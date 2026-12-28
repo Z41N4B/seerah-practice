@@ -6,333 +6,439 @@
  "died": 32,
  "noAge": true,
  "rad": "رضي الله عنه",
- "pages": "140–147",
+ "src": "From Sahih al-Bukhari, Sahih Muslim and Musnad Ahmad",
+ "tnote": "Written from the classical books, in simple words: Sahih al-Bukhari (30, 1406, 3366, 3514, 3522, 3861, 6050 and 6268), Sahih Muslim (1825, 1826, 2473, 2625 and 2626), Jami' al-Tirmidhi (1956 and 3801), Musnad Ahmad (21373, 21428 and 21467), the Mustadrak of al-Hakim (5451), the Sirah of Ibn Hisham (volume 2, pages 523–524), al-Isti'ab (volume 1, pages 252–253), al-Isabah (volume 7, pages 105–109), Siyar A'lam al-Nubala (volume 2, pages 50–75) and Fath al-Bari (volume 1, pages 86–87, volume 3, page 274 and volume 7, pages 175–176). Most say that he died in 32 AH; some say 31. The books do not say when he was born. The two sound reports of how he met the Prophet ﷺ differ, so the story follows al-Bukhari. The tale that he laid his cheek on the ground for Bilal is left out, because we did not find it in the classical books.",
  "cover": {
   "art": "ad_cover",
-  "kid": "Meet Abu Dharr! His real name was Jundub ibn Junadah, and he came from the tribe of Ghifar, who lived in a desert valley on the road to Makkah. He was brave, clever and truthful, and he could not stand the idols his people worshipped. He walked all the way to Makkah to meet the Prophet ﷺ, and he was one of the very first Muslims. Come and follow his story, one scene at a time.",
-  "adult": "In the valley of Waddan, which links Makkah with the outside world, lived the tribe of Ghifar. Ghifar lived on the little that the caravans of Quraysh going to and from al-Sham gave it, and sometimes it lived by robbing these caravans if they did not give it enough. Jundub ibn Junadah, known as Abu Dharr, was one of the sons of this tribe, but he stood out among them for his bold heart, sound mind and far sight. The book gives no year for his birth, so this story does not show his age.",
-  "facts": [
-   "Jundub ibn Junadah",
-   "Of the tribe of Ghifar",
-   "One of the first Muslims",
-   "Book pages 140–147"
+  "quotes": [
+   {
+    "ar": "مَا أَظَلَّتِ الخَضْرَاءُ وَلَا أَقَلَّتِ الغَبْرَاءُ أَصْدَقَ مِنْ أَبِي ذَرٍّ",
+    "en": "The sky has not shaded, and the earth has not carried, anyone more truthful than Abu Dharr.",
+    "by": "The Prophet ﷺ"
+   }
   ],
-  "quotes": []
+  "kid": "Abu Dharr came from the desert. He travelled all the way to Makkah to look for the Prophet ﷺ. He loved the truth, and he said it out loud! In a report that al-Tirmidhi called good, the Prophet ﷺ said about him: {q}",
+  "adult": "His name was Jundub ibn Junadah, though the books differ about it, and he belonged to Ghifar, a tribe on the trade road to Syria. He was among the early Muslims, wanted little of this world and never learned to keep the truth to himself. Al-Tirmidhi gives these words of the Prophet ﷺ about him and calls the report good: {q}",
+  "facts": [
+   "From the tribe of Ghifar",
+   "Came to Makkah to find the Prophet ﷺ",
+   "Famous for telling the truth",
+   "Lived a very simple life"
+  ]
  },
  "scenes": [
   {
-   "v": -13,
-   "when": "About some years before Islam (the book gives no date)",
-   "pg": "140–141",
-   "title": "Waiting for a new Prophet",
+   "v": -14,
+   "when": "In the land of Ghifar, before he met the Prophet ﷺ",
+   "title": "Praying in the night",
    "art": "ad_valley",
-   "kid": "Abu Dharr was very unhappy with the idols his people worshipped instead of Allah. He did not like the bad religion and the silly beliefs he saw among the Arabs. He was hoping that a new Prophet would come, to fill people's minds and hearts and bring them out of the darkness into the light.",
-   "adult": "He was deeply troubled by the idols his people worshipped instead of Allah, and rejected the corruption of religion and the foolishness of belief he found among the Arabs. He looked forward to the appearance of a new prophet who would fill people's minds and hearts and bring them out of the darkness into the light.",
-   "word": [
-    "Sanam",
-    "An idol: a statue that people worshipped instead of Allah."
-   ],
-   "think": "Abu Dharr knew the idols were wrong. How do you think he knew?"
-  },
-  {
-   "v": -13,
-   "when": "About 13 BH (worked out: soon after the Prophet ﷺ began calling to Islam)",
-   "pg": "141",
-   "title": "Go and find out",
-   "art": "ad_road",
+   "ssrc": "Sahih Muslim 2473; Siyar 2/50",
    "quotes": [
     {
-     "ar": "انطلق - لا أبا لك - إلى مكة، وقف على أخبار هذا الرجل الذي يزعم أنه نبي، وأنه يأتيه وحي من السماء، واسمع شيئاً من قوله واحمله إلي",
-     "en": "Go, good fellow, to Makkah, and find out about this man who claims to be a prophet, and that revelation comes to him from the sky. Listen to some of what he says, and bring it to me.",
-     "by": "Abu Dharr, to his brother Unays"
-    }
-   ],
-   "kid": "Then news reached Abu Dharr, out in the desert, about a new Prophet in Makkah. He said to his brother Unays: {q} Unays went to Makkah, met the Prophet ﷺ and listened to him. When he came back, Abu Dharr ran to meet him, eager for news. Unays said: By Allah, I saw a man calling people to the best manners, and saying words that are not poetry. What do people say about him? They say he is a magician, a fortune-teller and a poet. Abu Dharr said: You have not quenched my thirst. Will you look after my family while I go and see for myself? Unays said yes, but be careful of the people of Makkah.",
-   "adult": "Then the news of the new prophet who had appeared in Makkah reached Abu Dharr in his desert, and he said to his brother Unays: {q} Unays went to Makkah, met the Messenger ﷺ and heard from him, then went back to the desert. Abu Dharr met him and eagerly asked him about the new prophet. He said that, by Allah, he had seen a man calling to noble character, and saying words that are not poetry. He asked what people say about him. He said: they say he is a magician, a soothsayer and a poet. Abu Dharr said that, by Allah, he had not quenched his thirst nor met his need; would he look after his family while he went to see for himself? He said yes, but to be wary of the people of Makkah.",
-   "word": [
-    "Wahy",
-    "Revelation: the words Allah sent down to His prophets."
-   ],
-   "think": "Abu Dharr wanted to see for himself. Why is it good to find things out for yourself?"
-  },
-  {
-   "v": -13,
-   "when": "About 13 BH (worked out)",
-   "pg": "141–143",
-   "title": "Three nights with Ali",
-   "art": "ad_mosque",
-   "quotes": [
-    {
-     "ar": "والله، إنه لرسول الله حقاً، وإنه... وإنه.... فإذا أصبحنا فاتبعني حيثما سرت، فإن رأيت شيئاً أخافه عليك وقفت كأني أريق الماء، فإن مضيت فاتبعني حتى تدخل مدخلي",
-     "en": "By Allah, he is truly the Messenger of Allah, and he is... and he is.... In the morning, follow me wherever I go. If I see anything that worries me for your sake, I will stop as if I am pouring out some water. If I walk on, follow me until you go in where I go in.",
-     "by": "Ali ibn Abi Talib, to Abu Dharr"
-    }
-   ],
-   "kid": "Abu Dharr packed some food and a small water skin and walked to Makkah. He was nervous, because he had heard how angry the Quraysh were with anyone who followed Muhammad. So he did not ask anyone about him, in case they were an enemy. When night came, he lay down in the mosque. Ali ibn Abi Talib passed by, saw he was a stranger, and took him home as his guest. In the morning Abu Dharr went back to the mosque, and neither of them asked the other anything. The same thing happened the next night. On the third night Ali asked: Won't you tell me why you came to Makkah? Abu Dharr made him promise to help, then told him: I have come from far away to meet the new Prophet and hear what he says. Ali's face lit up with joy, and he said: {q}",
-   "adult": "Abu Dharr packed provisions for himself, took a small water skin with him, and set out the next morning for Makkah, wanting to meet the Prophet and learn about him himself. He reached Makkah wary and afraid of its people, for news had reached him of how angry Quraysh were for their gods and how they punished anyone who thought of following Muhammad. So he did not want to ask anyone about Muhammad, because he did not know whether the one he asked would be a supporter or an enemy. When night came he lay down in the Mosque. Ali ibn Abi Talib passed him, recognised that he was a stranger, and told him to come with him. He went with him and spent the night at his house; in the morning he took his water skin and food bag and went back to the Mosque, without either of them asking the other anything. Abu Dharr spent his second day without getting to know the Prophet; when evening came he took his place in the Mosque, and Ali passed and asked whether it was not time for the man to know his home. He took him with him again and he spent the second night with him, and neither asked the other anything. On the third night Ali asked his guest whether he would not tell him what had brought him to Makkah. Abu Dharr said that if he gave him a promise to guide him to what he sought, he would; Ali gave him the promise he wanted. Abu Dharr said he had come to Makkah from far away seeking to meet the new prophet and hear something of what he says. Ali's face lit up, and he said: {q}",
-   "word": [
-    "Dayf",
-    "A guest: someone you welcome into your home."
-   ],
-   "think": "Ali looked after a stranger for three nights without asking questions. What does that teach us about guests?"
-  },
-  {
-   "v": -13,
-   "when": "About 13 BH (worked out)",
-   "pg": "143–144",
-   "title": "The first salam",
-   "art": "ub_house",
-   "quotes": [
-    {
-     "ar": "السلام عليك يا رسول الله",
-     "en": "Peace be upon you, O Messenger of Allah.",
+     "ar": "أُصَلِّي عِشَاءً، حَتَّى إِذَا كَانَ مِنْ آخِرِ اللَّيْلِ أُلْقِيْتُ كَأَنِّي خِفَاءٌ حَتَّى تَعْلُوَنِي الشَّمْسُ",
+     "en": "I used to pray at night until, at the end of the night, I dropped down like a cloak, until the sun rose over me.",
      "by": "Abu Dharr"
-    },
-    {
-     "ar": "وعليك سلام الله ورحمته وبركاته",
-     "en": "And upon you be the peace of Allah, His mercy and His blessings.",
-     "by": "The Prophet ﷺ"
     }
    ],
-   "kid": "Abu Dharr could hardly sleep that night, he so wanted to see the Prophet ﷺ. In the morning Ali walked to the Prophet's ﷺ house, and Abu Dharr followed right behind him, not looking at anything else, until they went in. Abu Dharr said: {q} The Prophet ﷺ answered: {q} So Abu Dharr was the first person ever to greet the Prophet ﷺ with the greeting of Islam! After that, everyone began to use it. The Prophet ﷺ invited him to Islam and recited Qur'an to him, and before he even left, Abu Dharr said the words of truth and became Muslim. He was the fourth or fifth person to become Muslim.",
-   "adult": "Abu Dharr's bed did not rest under him all night, out of longing to see the Prophet and eagerness to hear something of what was revealed to him. In the morning Ali set off with his guest to the house of the noble Messenger, and Abu Dharr walked behind him, following his steps, turning to nothing, until they went in to the Prophet. Abu Dharr said: {q} The Messenger said: {q} So Abu Dharr was the first to greet the Messenger with the greeting of Islam, and after that it spread and became general. The Messenger ﷺ turned to Abu Dharr, calling him to Islam, and recited the Qur'an to him. Before long he declared the word of truth and entered the new religion before leaving his place, so he was the fourth or fifth person to become Muslim.",
+   "kid": "All around Abu Dharr, people prayed to idols. But Abu Dharr prayed to Allah! He had not even met the Prophet ﷺ yet. Nobody had taught him how to pray, so he turned whichever way Allah turned him. {q}",
+   "adult": "Long afterwards he told his nephew that he had prayed for some years before he met the Prophet ﷺ. To whom? asked the nephew. To Allah. And which way did you face? Wherever Allah turned me, he said. {q} One wording has three years, another two.",
    "word": [
-    "Salam",
-    "Peace: the greeting of Islam, as-salamu alaykum."
+    "Idol",
+    "A statue that people pray to."
    ],
-   "think": "Every time we say as-salamu alaykum, we are using the greeting Abu Dharr first said to the Prophet ﷺ. What does it mean?"
+   "think": "When do you like to talk to Allah?"
   },
   {
-   "v": -13,
-   "when": "About 13 BH (worked out)",
-   "pg": "144",
-   "title": "Shouting it out at the Ka'bah",
+   "v": -12,
+   "when": "In the land of Ghifar, in the Makkan years",
+   "title": "Go and find out!",
+   "art": "ad_road",
+   "ssrc": "Sahih al-Bukhari 3861; Sahih Muslim 2473",
+   "quotes": [
+    {
+     "ar": "رَأَيْتُهُ يَأْمُرُ بِمَكَارِمِ الْأَخْلَاقِ، وَكَلَامًا مَا هُوَ بِالشِّعْرِ",
+     "en": "I saw him telling people to have the best manners, and I heard words that are not poetry.",
+     "by": "Abu Dharr's brother"
+    }
+   ],
+   "kid": "Then Abu Dharr heard some news. There was a man in Makkah who said that he was a prophet! Ride there and find out about him, he told his brother. His brother rode off, listened, and came back. {q} But Abu Dharr wanted to know more. I must go myself, he thought.",
+   "adult": "He sent his brother to Makkah to hear the man to whom, it was said, news came from heaven. {q} You have not given me what I wanted, said Abu Dharr. In Sahih Muslim the brother is called Unays, and he was a poet himself. People call him a poet, a fortune-teller and a sorcerer, Unays said there, but I have set his words beside every kind of poetry and they do not fit. By Allah, he is truthful.",
+   "word": [
+    "Manners",
+    "How you behave towards others."
+   ],
+   "think": "What would you want to ask, if you were Abu Dharr?"
+  },
+  {
+   "v": -12,
+   "when": "In Makkah, beside the Kaaba",
+   "title": "The quiet stranger",
+   "art": "ad_mosque",
+   "ssrc": "Sahih al-Bukhari 3522 and 3861",
+   "quotes": [
+    {
+     "ar": "فَإِنَّهُ حَقٌّ، وَهُوَ رَسُولُ اللهِ ﷺ",
+     "en": "It is true, and he is the Messenger of Allah ﷺ.",
+     "by": "Ali"
+    }
+   ],
+   "kid": "Abu Dharr took some food and an old water skin and went to Makkah. He did not know what the Prophet ﷺ looked like, and he did not dare to ask. At night a young man saw him. It was Ali! He saw that Abu Dharr was a stranger, and took him home. But neither of them asked the other anything. The next night it was the same. On the third day Ali asked: Won't you tell me why you came? Abu Dharr told him. Then Ali said: {q}",
+   "adult": "It was not safe in Makkah to ask about the Prophet ﷺ, so Abu Dharr sat in the mosque and waited. Ali noticed the stranger and gave him a place to sleep, and neither asked the other a question. On the third day Ali did ask, and Abu Dharr answered only after Ali had promised to guide him. {q} In another report in al-Bukhari, Abu Dharr tells it himself, with two meetings instead of three days.",
+   "word": [
+    "Stranger",
+    "Someone nobody there knows."
+   ],
+   "think": "How can you be kind to someone who is new?"
+  },
+  {
+   "v": -12,
+   "when": "In Makkah, the next morning",
+   "title": "Show me Islam",
+   "art": "ah_door",
+   "ssrc": "Sahih al-Bukhari 3522 and 3861; Sahih Muslim 2473; Fath al-Bari 7/175–176",
+   "quotes": [
+    {
+     "ar": "فَقُلْتُ لَهُ اعْرِضْ عَلَيَّ الْإِسْلَامَ فَعَرَضَهُ فَأَسْلَمْتُ مَكَانِي",
+     "en": "I said to him: Show me Islam. He showed it to me, and I became a Muslim right there.",
+     "by": "Abu Dharr"
+    }
+   ],
+   "kid": "Ali had a secret sign. Walk behind me, he said. If I see danger, I will stand by the wall as if I am mending my shoe, and you just walk on! So they went through the streets, one behind the other. Ali went in at a door, and Abu Dharr went in after him. There was the Prophet ﷺ! {q}",
+   "adult": "Ali went ahead and Abu Dharr followed, until both had come in to the Prophet ﷺ. {q} Sahih Muslim has another telling: Abu Dharr stayed by the Kaaba for thirty days with nothing but Zamzam water, and met the Prophet ﷺ and Abu Bakr there at night. Scholars have found it hard to join the two. Some books call him the fourth or fifth Muslim, but Ibn Hajar thinks that he came a good while after the beginning.",
+   "word": [
+    "Sign",
+    "Something you do to tell a friend something without words."
+   ],
+   "think": "Which secret sign would you choose?"
+  },
+  {
+   "v": -12,
+   "when": "In Makkah, by the Kaaba",
+   "title": "With his loudest voice",
    "art": "zh_kaaba",
+   "ssrc": "Sahih al-Bukhari 3522 and 3861; Fath al-Bari 7/175",
    "quotes": [
     {
-     "ar": "لا تخبر بإسلامك أحداً في مكة، فإني أخاف عليك أن يقتلوك",
-     "en": "Do not tell anyone in Makkah that you have become Muslim, for I am afraid they will kill you.",
-     "by": "The Prophet ﷺ"
-    },
-    {
-     "ar": "يا معشر قريش، إني أشهد أن لا إله إلا الله وأن محمداً رسول الله",
-     "en": "O people of Quraysh, I bear witness that there is no god but Allah, and that Muhammad is the Messenger of Allah!",
-     "by": "Abu Dharr, at the Ka'bah"
-    },
-    {
-     "ar": "ألم أنهك عن إعلان إسلامك؟!",
-     "en": "Did I not tell you not to announce your Islam?!",
-     "by": "The Prophet ﷺ"
+     "ar": "أَشْهَدُ أَنْ لَا إِلَهَ إِلَّا اللهُ، وَأَنَّ مُحَمَّدًا رَسُولُ اللهِ",
+     "en": "I bear witness that there is no god but Allah, and that Muhammad is the Messenger of Allah.",
+     "by": "Abu Dharr"
     }
    ],
-   "kid": "Abu Dharr stayed with the Prophet ﷺ in Makkah, who taught him about Islam and some Qur'an. Then the Prophet ﷺ told him: {q} But Abu Dharr said he would not leave Makkah until he had called out the truth in the middle of the Quraysh. He went to the mosque, where the Quraysh were sitting and talking, and called out at the top of his voice: {q} They jumped up and beat him badly. Al-Abbas, the Prophet's ﷺ uncle, threw himself over Abu Dharr to protect him and told them: Do you want to kill a man from Ghifar, when your trade caravans pass through their land? So they let him go. When Abu Dharr came back to the Prophet ﷺ and he saw how hurt he was, the Prophet ﷺ said: {q} Abu Dharr said: O Messenger of Allah, it was something I needed to do, and I have done it.",
-   "adult": "The book lets Abu Dharr tell the rest. He said he stayed after that with the Messenger of Allah in Makkah, who taught him Islam and taught him some of the Qur'an, then said to him: {q} He said that, by the One in whose hand his soul is, he would not leave Makkah until he had come to the Mosque and cried out the call of truth among Quraysh; and the Messenger was silent. He came to the Mosque while Quraysh were sitting talking, went into the middle of them and called out at the top of his voice: {q} His words had barely touched the people's ears before they all took fright, leapt up from their gatherings, called him a renegade, rose against him and began beating him to death. Al-Abbas ibn Abd al-Muttalib, the Prophet's uncle, reached him and threw himself over him to protect him from them, then turned to them and said: woe to you! Will you kill a man of Ghifar, when your caravans pass through their land? So they left him. When he recovered he came to the Messenger of Allah ﷺ, and when he saw what had happened to him he said: {q} He said: O Messenger of Allah, it was a need in my soul, and I fulfilled it.",
+   "kid": "Keep it hidden for now and go home to your people, the Prophet ﷺ told him. But Abu Dharr wanted everyone to know! He went to the Kaaba and called out with his loudest voice: {q} The men of Quraysh were angry and hurt him. Then al-Abbas, the Prophet's ﷺ uncle, ran up and protected him. The next day Abu Dharr did it again! And al-Abbas saved him again.",
+   "adult": "The Prophet ﷺ told him to go back to his people and wait for news. By the One in whose hand is my soul, said Abu Dharr, I will call it out among them. {q} They beat him to the ground, until al-Abbas threw himself over him and warned them: this man is from Ghifar, and your trade road to Syria goes past his people! The next day the same thing happened again. Ibn Hajar explains that Abu Dharr took the advice to hide his faith as kindness and not as an order.",
    "word": [
-    "Shahada",
-    "Bearing witness: there is no god but Allah, and Muhammad is His Messenger."
+    "Bear witness",
+    "To say that you know something is true."
    ],
-   "think": "Abu Dharr was very brave, but the Prophet ﷺ had warned him. Why is it important to listen to good advice?"
+   "think": "When is it hard to say what you believe?"
   },
   {
-   "v": -11,
-   "when": "About 13 BH to 1 AH (worked out: from then until the Prophet ﷺ came to Madinah)",
-   "pg": "145",
-   "title": "Back to Ghifar",
+   "v": -1,
+   "when": "In the land of Ghifar, until the Hijra and after",
+   "title": "A whole tribe",
    "art": "ad_tents",
+   "ssrc": "Sahih Muslim 2473; Sahih al-Bukhari 3514; Siyar 2/53",
    "quotes": [
     {
-     "ar": "الحق بقومك، وخبرهم بما رأيت وما سمعت، وادعهم إلى الله، لعل الله ينفعهم بك ويؤجرك فيهم.... فإذا بلغك أني ظهرت فتعال إلي",
-     "en": "Go back to your people. Tell them what you have seen and heard, and call them to Allah. Perhaps Allah will benefit them through you, and reward you for them.... And when you hear that I have prevailed, come to me.",
-     "by": "The Prophet ﷺ"
-    },
-    {
-     "ar": "ما لي رغبة عن دينك، فإني قد أسلمت وصدقت أيضاً",
-     "en": "I do not want to turn away from your religion. I too have become Muslim and believed.",
-     "by": "Unays, his brother"
-    },
-    {
-     "ar": "غفار غفر الله لها، وأسلم سالمها الله",
-     "en": "Ghifar, may Allah forgive it; and Aslam, may Allah keep it safe.",
+     "ar": "أَسْلَمُ سَالَمَهَا اللهُ وَغِفَارُ غَفَرَ اللهُ لَهَا",
+     "en": "Aslam: may Allah keep them safe. Ghifar: may Allah forgive them.",
      "by": "The Prophet ﷺ"
     }
    ],
-   "kid": "The Prophet ﷺ told him: {q} Abu Dharr went home. His brother Unays met him and asked what he had done. Abu Dharr said: I have become Muslim and believed. Before long, Allah opened Unays's heart, and he said: {q} Then they went to their mother and invited her to Islam, and she became Muslim too. From that day the believing family called the people of Ghifar to Allah, and never got tired of it, until many of them became Muslim and began to pray. Others said they would wait until the Prophet ﷺ came to Madinah. When he came, they became Muslim, and the Prophet ﷺ said: {q}",
-   "adult": "He said: {q} Abu Dharr said he went until he came to his people's homes, and his brother Unays met him and asked what he had done. He said he had become Muslim and believed. Before long Allah opened his chest and he said: {q} Then they went to their mother and called her to Islam, and she said she did not want to turn away from their religion; she too had become Muslim. From that day the believing family went out calling the people of Ghifar to Allah, not tiring of it nor growing weary, until a great many of Ghifar became Muslim and the prayer was established among them. A group of them said they would stay on their religion until the Messenger came to Madinah, and then become Muslim. When the Messenger came to Madinah they became Muslim, and he said: {q}",
+   "kid": "Abu Dharr went home and told his brother. His brother became a Muslim! Then he told his mother. She became a Muslim too! Then he told his tribe, and half of them became Muslims. The others waited until the Prophet ﷺ came to Madinah, and then they followed. Then another tribe, Aslam, joined in too! The Prophet ﷺ made a dua for them: {q}",
+   "adult": "Will you take the message to your people for me? the Prophet ﷺ had asked him. Perhaps Allah will do them good through you and reward you for them. First came his brother and his mother. Then half of Ghifar became Muslims, and their chief led them in the prayer; the other half followed when the Prophet ﷺ came to Madinah. After them came the tribe of Aslam, and said: we accept what our brothers have accepted. {q} In Arabic it is a play on words, because each prayer sounds like the name of the tribe.",
    "word": [
-    "Da'wa",
-    "Calling people to Islam with kindness."
+    "Tribe",
+    "A very big family group."
    ],
-   "think": "Abu Dharr started with his own family. Who could you share good things with first?"
+   "think": "Who would you tell first about something wonderful?"
   },
   {
    "v": 5,
-   "when": "About 5 AH (worked out: after the Trench)",
-   "pg": "145–146",
-   "title": "Serving in Madinah",
-   "art": "ms_lamp",
-   "kid": "Abu Dharr stayed in his desert while the battles of Badr, Uhud and the Trench passed. Then he came to Madinah to stay close to the Prophet ﷺ, and asked to serve him. The Prophet ﷺ agreed, and Abu Dharr was so happy to be his companion and his helper. The Prophet ﷺ always treated him specially and honoured him. Every time they met, the Prophet ﷺ shook his hand and smiled at him with joy.",
-   "adult": "Abu Dharr stayed in his desert until Badr, Uhud and the Trench had passed. Then he came to Madinah and devoted himself to the Messenger of Allah ﷺ, asking his permission to serve him. He gave him permission, and he enjoyed his company and was happy to serve him. The Messenger of Allah ﷺ kept favouring him and honouring him; he never met him once without shaking his hand and smiling at him with joy.",
-   "word": [
-    "Suhba",
-    "Being a companion: spending time with someone and learning from them."
+   "when": "In Madinah",
+   "title": "An unkind word",
+   "art": "sl_cloak",
+   "ssrc": "Sahih al-Bukhari 30 and 6050; Fath al-Bari 1/86–87",
+   "quotes": [
+    {
+     "ar": "هُمْ إِخْوَانُكُمْ، جَعَلَهُمُ اللهُ تَحْتَ أَيْدِيكُمْ، فَمَنْ جَعَلَ اللهُ أَخَاهُ تَحْتَ يَدِهِ، فَلْيُطْعِمْهُ مِمَّا يَأْكُلُ، وَلْيُلْبِسْهُ مِمَّا يَلْبَسُ",
+     "en": "They are your brothers. Allah has put them under your care. Whoever has his brother under his care should feed him from what he eats himself, and dress him in what he wears himself.",
+     "by": "The Prophet ﷺ"
+    }
    ],
-   "think": "The Prophet ﷺ always smiled when he met Abu Dharr. How can a smile make someone feel?"
+   "kid": "After some years Abu Dharr moved to Madinah. One day he was angry with a man and said something mean about the man's mother. The Prophet ﷺ heard of it. He told Abu Dharr that this was a bad habit from the days before Islam. And about servants he said: {q} Abu Dharr never forgot it. Years later people saw him with his servant, and the two were dressed alike!",
+   "adult": "Abu Dharr came to Madinah when Badr and Uhud were already over; many say after the Trench as well. He told this story about himself. In a quarrel he had shamed a man through his mother, who was not an Arab. There is still something of the days of ignorance in you, the Prophet ﷺ told him. Even now, at my age? he asked. Yes. {q} Nor should they be given work that is too much for them without help. That was why he and his servant wore the same kind of cloth. Al-Bukhari does not name the other man.",
+   "word": [
+    "Servant",
+    "Someone who works for another person."
+   ],
+   "think": "What can you do after you have said something unkind?"
+  },
+  {
+   "v": 6,
+   "when": "In Madinah",
+   "title": "More water in the soup",
+   "art": "jf_pot",
+   "ssrc": "Musnad Ahmad 21428 (sound chain); Sahih Muslim 2625",
+   "quotes": [
+    {
+     "ar": "وَإِذَا صَنَعْتَ مَرَقَةً فَأَكْثِرْ مَاءَهَا، ثُمَّ انْظُرْ أَهْلَ بَيْتٍ مِنْ جِيرَانِكَ فَأَصِبْهُمْ مِنْهُ بِمَعْرُوفٍ",
+     "en": "When you make soup, put in plenty of water. Then look to a family among your neighbours, and kindly give them some of it.",
+     "by": "The Prophet ﷺ"
+    }
+   ],
+   "kid": "Do you have only a little soup? The Prophet ﷺ gave Abu Dharr a good idea! {q} So there is enough for the family next door too. Yum!",
+   "adult": "Abu Dharr used to call the Prophet ﷺ his dear friend, and he passed on the advice that he had been given. {q} Nobody needs to be rich for this. A little more water is enough.",
+   "word": [
+    "Neighbour",
+    "Someone who lives near you."
+   ],
+   "think": "What could your family share with a neighbour?"
+  },
+  {
+   "v": 7,
+   "when": "In Madinah",
+   "title": "A smile is a gift",
+   "art": "ah_road",
+   "ssrc": "Jami' al-Tirmidhi 1956 (good); Sahih Muslim 2626",
+   "quotes": [
+    {
+     "ar": "تَبَسُّمُكَ فِي وَجْهِ أَخِيكَ لَكَ صَدَقَةٌ",
+     "en": "When you smile at your brother, it counts for you as charity.",
+     "by": "The Prophet ﷺ"
+    },
+    {
+     "ar": "وَإِمَاطَتُكَ الحَجَرَ وَالشَّوْكَةَ وَالعَظْمَ عَنِ الطَّرِيقِ لَكَ صَدَقَةٌ",
+     "en": "And when you clear a stone, a thorn or a bone from the road, it counts for you as charity.",
+     "by": "The Prophet ﷺ"
+    }
+   ],
+   "kid": "What can you give when you have no money? Abu Dharr learned it from the Prophet ﷺ. {q} That is easy! And there is more: {q} So everybody can give something, every day.",
+   "adult": "Charity is not only money. {q} The same report counts showing the way to someone who is lost, helping someone who sees badly, and pouring water from your bucket into your brother's. {q} And in Sahih Muslim the Prophet ﷺ tells Abu Dharr not to think little of any good deed, even if it is only to meet his brother with a cheerful face.",
+   "word": [
+    "Charity",
+    "Something good you give for the sake of Allah."
+   ],
+   "think": "Who will you smile at today?"
+  },
+  {
+   "v": 7,
+   "when": "In Madinah",
+   "title": "Which mosque was first?",
+   "art": "ub_judge",
+   "ssrc": "Sahih al-Bukhari 3366",
+   "quotes": [
+    {
+     "ar": "ثُمَّ أَيْنَمَا أَدْرَكَتْكَ الصَّلَاةُ بَعْدُ فَصَلِّهْ فَإِنَّ الْفَضْلَ فِيهِ",
+     "en": "Then, wherever you are when the time for prayer comes, pray there, for the good is in that.",
+     "by": "The Prophet ﷺ"
+    }
+   ],
+   "kid": "Abu Dharr loved to ask questions! Which mosque was the very first on earth? The Sacred Mosque in Makkah, said the Prophet ﷺ. And then? Al-Aqsa Mosque in Jerusalem. How long was there between them? Forty years. And then the Prophet ﷺ told him: {q}",
+   "adult": "Many hadith have come down to us because Abu Dharr asked. Here he wanted to know which mosque was put on earth first, which came next, and how many years lay between them. He was told: the Sacred Mosque, then al-Aqsa, and forty years. The answer ended with something that he could use every day: {q}",
+   "word": [
+    "Al-Aqsa",
+    "The famous mosque in Jerusalem."
+   ],
+   "think": "What question would you like to ask about Islam?"
+  },
+  {
+   "v": 8,
+   "when": "Outside Madinah, one evening",
+   "title": "A mountain of gold",
+   "art": "ub_uhud",
+   "ssrc": "Sahih al-Bukhari 6268",
+   "quotes": [
+    {
+     "ar": "مَا أُحِبُّ أَنَّ أُحُدًا لِي ذَهَبًا يَأْتِي عَلَيَّ لَيْلَةٌ أَوْ ثَلَاثٌ عِنْدِي مِنْهُ دِينَارٌ إِلَّا أَرْصُدُهُ لِدَيْنٍ",
+     "en": "I would not like to have Uhud in gold and still have one dinar of it with me after a night, or three, except one that I keep to pay a debt.",
+     "by": "The Prophet ﷺ"
+    }
+   ],
+   "kid": "One evening Abu Dharr was walking with the Prophet ﷺ. In front of them stood the big mountain, Uhud. Imagine it was all made of gold! The Prophet ﷺ said: {q} He would give it all to people, like this, and like this, and like this! And he showed it with his hand.",
+   "adult": "They were walking over the black stones outside Madinah when Uhud came into view. {q} The rest he would give away to the servants of Allah: like this, and like this, and like this, and he showed it with his hand. If we want to know why Abu Dharr kept so little for himself all his life, here is a good part of the answer.",
+   "word": [
+    "Dinar",
+    "A gold coin."
+   ],
+   "think": "What would you do with a mountain of gold?"
+  },
+  {
+   "v": 9,
+   "when": "In Madinah",
+   "title": "Not a leader",
+   "art": "ms_lamp",
+   "ssrc": "Sahih Muslim 1825 and 1826; Siyar 2/75",
+   "quotes": [
+    {
+     "ar": "يَا أَبَا ذَرٍّ، إِنِّي أَرَاكَ ضَعِيْفاً، وَإِنِّي أُحِبُّ لَكَ مَا أُحِبُّ لِنَفْسِي، لاَ تَأَمَّرَنَّ عَلَى اثْنَيْنِ",
+     "en": "Abu Dharr, I see that you are weak, and I love for you what I love for myself. Do not be a leader, not even over two people.",
+     "by": "The Prophet ﷺ"
+    }
+   ],
+   "kid": "Abu Dharr asked: Will you not give me a post as a leader? The Prophet ﷺ tapped him on the shoulder and said: {q} Was Abu Dharr sad? The books do not say. But he knew that the Prophet ﷺ told him this out of love. Not everyone has to be a leader!",
+   "adult": "The Prophet ﷺ told him that leading people is a trust, and that on the Day of Judgement it will be a matter of regret, except for one who takes it rightly and does all that it asks of him. {q} Al-Dhahabi explains it: Abu Dharr was strong and brave in body. But a leader needs patience and a gentle way with people, and Abu Dharr had a sharpness in him. So he was given honest advice, from someone who wished him well.",
+   "word": [
+    "Trust",
+    "Something you must take good care of."
+   ],
+   "think": "What are you good at, and what is not for you?"
+  },
+  {
+   "v": 9,
+   "when": "On the road to Tabuk, 9 AH",
+   "title": "Someone is walking alone",
+   "art": "ah_sun",
+   "ssrc": "Ibn Hisham 2/523–524; Siyar 2/56 (weak chain)",
+   "kid": "An old story tells of the long, hot journey to Tabuk. Abu Dharr's camel was too slow, and he was left behind! So he put his things on his own back and went on foot. Far away, someone saw a man walking all alone. Let it be Abu Dharr! said the Prophet ﷺ. They looked and looked. By Allah, it is Abu Dharr!",
+   "adult": "Ibn Ishaq tells this story, which has become very famous. In it the Prophet ﷺ says that Abu Dharr walks alone, will die alone and will be raised alone. Scholars differ about it: Ibn Hajar called its chain weak, and Ibn Kathir called it good. So we tell it as an old story, and do not count those words among the sure sayings of the Prophet ﷺ.",
+   "word": [
+    "On foot",
+    "Walking, and not riding."
+   ],
+   "think": "What helps you to keep going when it gets hard?"
   },
   {
    "v": 30,
-   "when": "About 11 AH to 32 AH (worked out: after the Prophet ﷺ passed away)",
-   "pg": "146",
-   "title": "To al-Rabadha",
+   "when": "At al-Rabadhah, in the time of Uthman",
+   "title": "A quiet place in the desert",
    "art": "ad_rabadha",
-   "kid": "When the Prophet ﷺ passed away, Abu Dharr could not bear to stay in Madinah, now that it was empty of the Prophet ﷺ. He moved to the desert of al-Sham and stayed there while Abu Bakr and Umar were the leaders of the Muslims. When Uthman was leader, Abu Dharr lived in Damascus. He saw some Muslims loving this world and its comforts, and it upset him so much that he spoke out about it strongly. Uthman called him to Madinah. But people there loved the world too, and they did not like how harshly Abu Dharr spoke to them. So Uthman told him to move to al-Rabadha, a small village near Madinah. He lived there, far away from people, wanting nothing of what they had.",
-   "adult": "When the noble Messenger joined the Highest Companion, Abu Dharr could not bear to stay in Madinah after it was empty of its master and his gatherings were bare of guidance, so he left for the desert of al-Sham and stayed there through the caliphates of al-Siddiq and al-Faruq. In the caliphate of Uthman he stayed in Damascus, and he saw the Muslims turning towards the world and sinking in luxury in a way that alarmed him and drove him to condemn it. Uthman ibn Affan called him to Madinah and he came, but he soon grew tired of people's desire for the world, and people grew tired of his harshness towards them and his denouncing them. So Uthman told him to move to al-Rabadha, a small village near Madinah. He went there and lived far from people, wanting none of the goods of this world they had, holding to the way of the Messenger and his two companions: preferring what lasts to what passes (the Hereafter to this world).",
-   "word": [
-    "Zuhd",
-    "Wanting very little of this world, because you care about the next."
-   ],
-   "think": "Abu Dharr did not want the comforts of this world. What mattered more to him?"
-  },
-  {
-   "v": 31,
-   "when": "About 25 AH to 32 AH (worked out: at al-Rabadha; the book gives no date)",
-   "pg": "146–147",
-   "title": "An empty house",
-   "art": "ad_house",
+   "ssrc": "Sahih al-Bukhari 1406; Siyar 2/67; Fath al-Bari 3/274",
    "quotes": [
     {
-     "ar": "لنا بيت هناك (يعني الآخرة) نرسل إليه صالح متاعنا",
-     "en": "We have a house over there (meaning the Hereafter), and we send our good things ahead to it.",
+     "ar": "لاَ حَاجَةَ لِي فِي ذَلِكَ، يَكْفِي أَبَا ذَرٍّ صُرَيْمَتُهُ",
+     "en": "I do not need that. Abu Dharr's own little herd is enough for him.",
      "by": "Abu Dharr"
     }
    ],
-   "kid": "Once a man came into Abu Dharr's house and looked all around, but there were no things in it. He asked: Abu Dharr, where are your things?! Abu Dharr said: {q} The man understood, and said: But you need some things while you live in this house. Abu Dharr answered: But the owner of this house will not leave us in it. Another time, the governor of al-Sham sent him three hundred dinars, and told him to use them for whatever he needed. Abu Dharr sent them back and said: Could the governor of al-Sham not find a servant of Allah who cares less about money than me?!",
-   "adult": "A man came in to him once and looked all round his house, and found no goods in it. He asked: O Abu Dharr, where are your goods?! He said: {q} The man understood what he meant and said that he must have some goods as long as he was in this house (meaning this world). He answered: but the owner of the house will not leave us in it. The governor of al-Sham sent him three hundred dinars, telling him to use them for his needs; he sent them back and said: did the governor of al-Sham not find a servant of Allah more worthless to him than me?",
+   "kid": "When Abu Dharr was old, he went to live in a quiet place in the desert. It was called al-Rabadhah. Uthman was the leader of the Muslims then, and he wanted to give him camels. But Abu Dharr said: {q} He had a few animals, a simple house and his prayers. He was content.",
+   "adult": "After the death of Abu Bakr he lived in Syria, and later he came back to Madinah. There so many people crowded around him that it was, he said, as if they had never seen him before. He spoke to Uthman about it, and moved to al-Rabadhah, some three days from Madinah. Uthman offered him camels. {q} Asked about it later, he said that he would listen and obey, whoever was set over him. Ibn Hajar notes that Abu Dharr himself made clear that he had chosen this place.",
    "word": [
-    "Akhira",
-    "The Hereafter: the life after this one, which lasts forever."
+    "Content",
+    "Happy with what you have."
    ],
-   "think": "Abu Dharr said he was sending his good things ahead to the next life. What did he mean?"
+   "think": "What do you really need to be happy?"
   },
   {
    "v": 32,
-   "when": "About 32 AH (the book says the thirty-second year of the Hijra)",
-   "pg": "147",
-   "title": "The most truthful",
+   "when": "At al-Rabadhah, about 32 AH",
+   "title": "Watch the road",
    "art": "ad_dusk",
+   "ssrc": "Musnad Ahmad 21373 (good chain) and 21467; al-Mustadrak 5451; al-Isabah 7/109",
    "quotes": [
     {
-     "ar": "ما أقلت الغبراء ولا أظلت الخضراء من رجل أصدق من أبي ذر",
-     "en": "The dusty earth has not carried, nor has the green sky shaded, a man more truthful than Abu Dharr.",
-     "by": "The Prophet ﷺ (the dusty one is the earth, and the green one is the sky)"
+     "ar": "رَاقِبِي الطَّرِيقَ",
+     "en": "Watch the road!",
+     "by": "Abu Dharr"
     }
    ],
-   "kid": "In the thirty-second year after the Hijra, Abu Dharr passed away. He was the worshipper who wanted nothing of this world, about whom the Prophet ﷺ had said: {q}",
-   "adult": "In the thirty-second year of the Hijra the hand of death took the worshipper who wanted little of this world, of whom the Messenger ﷺ said: {q}",
+   "kid": "Abu Dharr was very ill. His wife wept, because they were all alone in the desert. Who would help her? But Abu Dharr was calm. The Prophet ﷺ had once said that one of them would die in an empty land, and that a group of believers would come to him. That is me, he said. {q} She looked and looked. And then riders came! Abu Dharr? they called, and they hurried to him. So he was not alone at the end.",
+   "adult": "His wife told it herself. He had been sitting in a group when the Prophet ﷺ said that one of them would die in an empty land, and that a group of believers would be with him. All the others had since died in towns or among people. {q} How can anyone come, she asked, when the pilgrims have already gone by? But riders did come, and they stayed with him and buried him. Most books say that Abdullah ibn Mas'ud led the prayer over him; others name Jarir ibn Abdullah. Most give the year as 32 AH.",
    "word": [
-    "Sidq",
-    "Truthfulness: always telling the truth."
+    "Believers",
+    "People who believe in Allah."
    ],
-   "think": "The Prophet ﷺ said no one was more truthful than Abu Dharr. Why is being truthful so important?"
+   "think": "Who has helped you just when you needed it?"
   }
  ],
  "lessons": [
   {
-   "t": "Look into the truth yourself",
-   "d": "Abu Dharr was not happy with second-hand news, so he went to Makkah himself."
+   "t": "Go and look for the truth",
+   "d": "He travelled to Makkah himself to find the Prophet ﷺ."
   },
   {
-   "t": "Spread the salam",
-   "d": "He was the first to greet the Prophet ﷺ with as-salamu alaykum."
+   "t": "Learn from your mistakes",
+   "d": "After one unkind word he treated his servant like a brother."
   },
   {
-   "t": "Be brave for the truth",
-   "d": "He called out the shahada in the middle of the Quraysh."
+   "t": "Share with your neighbours",
+   "d": "Put more water in the soup, and there is enough for them too."
   },
   {
-   "t": "Start with your family",
-   "d": "His brother and his mother became Muslim, and then half his tribe."
+   "t": "Small good deeds count",
+   "d": "Even a smile is charity."
   },
   {
-   "t": "Send your good ahead",
-   "d": "He kept nothing for this world, saying his real house was in the Hereafter."
+   "t": "Be happy with little",
+   "d": "His own little herd was enough for him."
   }
  ],
  "quiz": [
   {
-   "q": "What was Abu Dharr's real name?",
+   "q": "Who took Abu Dharr home when he was a stranger in Makkah?",
    "o": [
-    "Jundub ibn Junadah",
-    "Amir ibn Abdullah",
-    "Abd Amr",
-    "Hind"
+    "Umar",
+    "Ali",
+    "Bilal",
+    "Khalid"
    ],
-   "a": 0,
-   "why": "His name was Jundub ibn Junadah, of the tribe of Ghifar."
+   "a": 1,
+   "why": "Ali saw that he was a stranger and gave him a place to sleep."
   },
   {
-   "q": "Who looked after Abu Dharr for three nights in Makkah?",
+   "q": "What was Ali's secret sign?",
    "o": [
-    "Abu Bakr",
-    "Umar",
-    "Ali ibn Abi Talib",
-    "Al-Abbas"
+    "He would sing",
+    "He would wave a flag",
+    "He would stand as if he were mending his shoe",
+    "He would clap"
    ],
    "a": 2,
-   "why": "Ali took him home as his guest, then led him to the Prophet ﷺ."
+   "why": "Then Abu Dharr would know that there was danger."
   },
   {
-   "q": "What was Abu Dharr the first person to do?",
+   "q": "What should you do when you cook soup?",
    "o": [
-    "Build a mosque",
-    "Greet the Prophet ﷺ with as-salamu alaykum",
-    "Recite Qur'an aloud",
-    "Go to Abyssinia"
+    "Add water and share it with the neighbours",
+    "Eat it all quickly",
+    "Hide it",
+    "Throw it away"
    ],
-   "a": 1,
-   "why": "He was the first to greet the Prophet ﷺ with the greeting of Islam."
+   "a": 0,
+   "why": "The Prophet ﷺ told Abu Dharr so."
   },
   {
-   "q": "Who saved Abu Dharr when Quraysh were beating him?",
+   "q": "What counts as charity, even without money?",
    "o": [
-    "Hamzah",
-    "Abu Talib",
-    "Khalid",
-    "Al-Abbas"
+    "Sleeping",
+    "Shouting",
+    "Running fast",
+    "A smile"
    ],
    "a": 3,
-   "why": "Al-Abbas protected him, reminding Quraysh that their caravans passed through Ghifar."
+   "why": "Clearing a stone from the road counts too."
   },
   {
-   "q": "Where did Abu Dharr say his \"house\" for his good things was?",
+   "q": "What did Abu Dharr say when Uthman offered him camels?",
    "o": [
-    "In Damascus",
-    "In the Hereafter",
-    "In Makkah",
-    "In al-Rabadha"
+    "Give me a hundred",
+    "My own little herd is enough",
+    "I want a palace",
+    "Only white ones"
    ],
    "a": 1,
-   "why": "He said: we have a house over there, meaning the Hereafter."
+   "why": "He was content with little."
   }
  ],
  "order": [
   {
-   "t": "Go and find out",
-   "y": "About 13 BH"
+   "t": "Go and find out!",
+   "y": "In the Makkan years"
   },
   {
-   "t": "The first salam",
-   "y": "About 13 BH"
+   "t": "With his loudest voice",
+   "y": "By the Kaaba"
   },
   {
-   "t": "Serving in Madinah",
-   "y": "About 5 AH"
+   "t": "An unkind word",
+   "y": "In Madinah"
   },
   {
-   "t": "To al-Rabadha",
-   "y": "About 11 AH to 32 AH"
+   "t": "A quiet place in the desert",
+   "y": "In the time of Uthman"
   },
   {
-   "t": "The most truthful",
+   "t": "Watch the road",
    "y": "About 32 AH"
   }
  ],

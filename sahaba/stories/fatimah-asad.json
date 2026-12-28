@@ -6,130 +6,267 @@
  "died": 4,
  "noAge": true,
  "rad": "رضي الله عنها",
+ "src": "From Sahih Muslim, al-Tabaqat of Ibn Sa'd and al-Dhahabi's Siyar",
+ "tnote": "Written from the classical books, in simple words: Sahih Muslim (1807 and 2071), Musnad Ahmad (16538), the Mustadrak of al-Hakim (4573), the Sirah of Ibn Hisham (volume 1, page 246), al-Tabaqat of Ibn Sa'd (volume 1, page 96 and volume 8, page 178), al-Isti'ab (volume 4, page 1891), Usd al-Ghabah (volume 7, pages 212–213), Siyar A'lam al-Nubala (volume 2, page 118), Fath al-Bari (volume 10, pages 297–298) and al-Mu'jam al-Kabir of al-Tabarani (volume 24, page 353). The books do not give the year of her birth, and only one late book gives a year for her death, so the years here are only a guess. Some famous words about her, such as the Prophet ﷺ calling her his mother after his mother, come only in weak reports and are left out.",
  "cover": {
   "art": "fs_cover",
-  "kid": "Meet Fatimah bint Asad, the mother of Ali and Ja'far! When the Prophet ﷺ was a little orphan boy, she looked after him in her home as if he were her own son, and he loved her like a mother. When he became a Prophet, she believed in him. Come and follow her story, one scene at a time.",
-  "adult": "Fatimah bint Asad ibn Hashim was the wife of Abu Talib and mother of Ali, Ja'far and Aqil, and mother-in-law of the Prophet's ﷺ daughter Fatimah. When the orphaned Muhammad ﷺ came into Abu Talib's care, she looked after him like her own child, and he honoured her as a mother all his life. She accepted Islam, bore the boycott, and made the hijrah to Madinah.",
+  "kid": "Fatimah bint Asad was the mother of Ali and Ja'far. When the Prophet ﷺ was a boy and had no father or mother, he came to live in her home! Later she became a Muslim and moved to Madinah. He never forgot her. He used to visit her and have his midday rest in her house.",
+  "adult": "Fatimah, the daughter of Asad ibn Hashim, was the wife of Abu Talib and the mother of Talib, Aqil, Ja'far, Ali, Umm Hani and Jumanah. The Prophet ﷺ grew up in that house. She became a Muslim, made the Hijra and died in Madinah while he was alive. Ibn Sa'd says of her that she was a good woman, and that the Prophet ﷺ used to visit her and rest in her house at midday.",
   "facts": [
-   "Wife of Abu Talib",
    "Mother of Ali and Ja'far",
-   "Cared for the Prophet ﷺ as a boy",
-   "Made the hijrah to Madinah"
-  ],
-  "quotes": []
+   "Wife of Abu Talib",
+   "Of Banu Hashim",
+   "Moved to Madinah for Allah"
+  ]
  },
  "scenes": [
   {
    "v": -45,
-   "when": "About 45 BH (worked out: the Prophet ﷺ was about eight)",
-   "title": "A mother for an orphan",
-   "art": "ib_cradle",
-   "kid": "The Prophet ﷺ lost his father before he was born, and his mother when he was six. Then his grandfather Abd al-Muttalib looked after him, but he passed away too, when the Prophet ﷺ was about eight. So his uncle Abu Talib took him home, and Abu Talib's wife, Fatimah bint Asad, cared for him like her own son. Abu Talib noticed that whenever young Muhammad ﷺ ate with the children, there was enough food for everyone!",
-   "adult": "When Abd al-Muttalib died, the guardianship of the eight-year-old orphan Muhammad ﷺ passed to his uncle Abu Talib, and Abu Talib's wife Fatimah bint Asad, herself of Banu Hashim, cared for him through his boyhood and youth as if he were her own. The book reports that he remembered later how she would go hungry so that he could eat, and that he would rise to greet her and call her mother; and that Abu Talib held up his good manners and cleanliness as an example to his own children. (Reports in the books of seerah.)",
+   "when": "In Makkah, when he ﷺ was about eight",
+   "title": "A boy comes to stay",
+   "art": "ad_house",
+   "ssrc": "al-Tabaqat 1/96 (history, weak chain)",
+   "kid": "Muhammad ﷺ was a boy of about eight. His father, his mother and now his grandfather had died. So his uncle Abu Talib took him home. That was Fatimah's home too! They were not rich, and there were many children. It is told that when he ate with them, there was enough for everyone, with some left over!",
+   "adult": "When his grandfather Abd al-Muttalib died, his uncle Abu Talib took him ﷺ in, and so he grew up in the home of Abu Talib and Fatimah. The histories tell that Abu Talib had little money and loved him more than his own children. When the family ate without him they were still hungry, and when he ate with them there was food left over. Wait until my son comes, Abu Talib would say. The books do not say what Fatimah did or said in those years, and we do not add to them.",
    "word": [
-    "Yatim",
-    "An orphan: a child whose father has died."
+    "Uncle",
+    "The brother of your father or mother."
    ],
-   "think": "Fatimah bint Asad cared for an orphan as if he were her own. How can we be kind to children who have lost a parent?",
-   "pg": ""
+   "think": "How would you welcome a new child into your home?"
   },
   {
-   "v": -13,
-   "when": "About 13 BH to 3 BH (worked out: in Makkah; the book gives no year)",
-   "title": "A believing mother",
-   "art": "jf_court",
-   "kid": "When the Prophet ﷺ began calling his family to Islam, Fatimah bint Asad believed in him. Her son Ali was one of the very first Muslims. Her son Ja'far, whom she loved dearly, had to leave for Abyssinia with his wife Asma to be safe, and she missed him very much. Then she lived through the hard years of the boycott in the valley, patient and strong.",
-   "adult": "When the Prophet ﷺ called his kin to Islam, Fatimah bint Asad accepted. Her son Ali was among the first Muslims, and her son Ja'far, whom she loved especially, led the emigrants to Abyssinia with his wife Asma bint Umays, and won over the Negus with his eloquence. She bore the separation for the sake of Islam, and endured the three years of the boycott in Shi'b Abi Talib with fortitude.",
-   "word": [
-    "Sabr",
-    "Patience in hard times."
+   "v": -23,
+   "when": "In Makkah, about ten years before the revelation",
+   "title": "Little lion",
+   "art": "ib_cradle",
+   "ssrc": "Sahih Muslim 1807; Musnad Ahmad 16538; al-Mustadrak 4573",
+   "quotes": [
+    {
+     "ar": "أَنَا الَّذِي سَمَّتْنِي أُمِّي حَيْدَرَهْ",
+     "en": "I am the one whose mother named me Haydarah, the lion!",
+     "by": "Ali, many years later"
+    }
    ],
-   "think": "Fatimah bint Asad let her son go far away to keep his faith safe. Why was that brave?",
-   "pg": ""
+   "kid": "Fatimah had a new baby boy. What should she call him? She called him Lion! It is told that his father was away. When he came home, he chose another name: Ali. But Ali never forgot the name that his mother gave him. When he was a grown man he said proudly: {q}",
+   "adult": "At Khaybar, long afterwards, Ali spoke a line of poetry about himself: {q} That much is in Muslim's Sahih. Ibn Qutaybah heard the story behind it from someone of Abu Talib's family. Fatimah gave birth while Abu Talib was away, and she named the boy after her own father, Asad, which also means lion. When Abu Talib came home, he preferred the name Ali.",
+   "word": [
+    "Lion",
+    "A big, strong wild cat."
+   ],
+   "think": "Does your family have a special name for you?"
+  },
+  {
+   "v": -15,
+   "when": "In Makkah, a few years before the revelation",
+   "title": "A year with little food",
+   "art": "jf_drought",
+   "ssrc": "Ibn Hisham 1/246 (from Mujahid)",
+   "kid": "One year there was very little food in Makkah. Abu Talib and Fatimah had many children to feed. Muhammad ﷺ was grown up now, and he wanted to help. Let us each take one of the boys, he said to his uncle al-Abbas. So Ja'far went to live with al-Abbas, and little Ali went to live with Muhammad ﷺ!",
+   "adult": "Mujahid told how a hard year came upon Quraysh. Abu Talib had a large family. He ﷺ went to his uncle al-Abbas, who was better off, and suggested that they lighten the load. Leave me Aqil, said Abu Talib, and do as you like. So al-Abbas took Ja'far, and he ﷺ took Ali into his own home. The boy who had once been taken in by this family was now taking in a child of theirs. Ali was still with him when the revelation came, and he believed.",
+   "word": [
+    "Lighten",
+    "To make something less heavy."
+   ],
+   "think": "How could you make someone else's work lighter?"
   },
   {
    "v": 1,
-   "when": "About 1 AH to 4 AH (worked out: after the Hijrah; sources differ on when she died)",
-   "title": "A hijrah in old age",
+   "when": "After the Hijra (the books give no year)",
+   "title": "She moves to Madinah",
    "art": "su_road",
-   "kid": "Even though she was old, Fatimah bint Asad made the long hijrah to Madinah with the other Muslims. There she saw her son Ali marry the Prophet's ﷺ daughter Fatimah, so now there were two Fatimahs in the family! She passed away in Madinah, and the Prophet ﷺ was very sad to lose the lady who had been like a mother to him.",
-   "adult": "Though advanced in years, Fatimah bint Asad was among the emigrants to Madinah. There her son Ali married the Prophet's ﷺ daughter Fatimah, so that mother-in-law and daughter-in-law shared the same name. She died in Madinah (sources differ on the year), and the Prophet ﷺ grieved for the woman who had mothered him in his childhood.",
-   "word": [
-    "Hijrah",
-    "Leaving home for the sake of Allah."
+   "ssrc": "Siyar 2/118; Usd al-Ghabah 7/212; al-Isti'ab 4/1891",
+   "quotes": [
+    {
+     "ar": "كَانَتْ مِنَ المُهَاجِرَاتِ الأُوَلِ",
+     "en": "She was one of the first women to make the Hijra.",
+     "by": "Al-Dhahabi"
+    }
    ],
-   "think": "Fatimah bint Asad made a long journey even when she was old. What good things can older people teach us?",
-   "pg": ""
+   "kid": "Fatimah became a Muslim. Then the Muslims had to leave Makkah. Fatimah had lived there all her life, and she was not young any more. Did she stay behind? No! She went to Madinah too, for the sake of Allah. {q}",
+   "adult": "The books agree that she became a Muslim, though none of them tells us how or when. Some people said that she died before the Hijra. That is nothing, writes Ibn Abd al-Barr: the truth is that she went to Madinah and died there. Al-Dhahabi says: {q} How she travelled, and with whom, the old books do not tell.",
+   "word": [
+    "Hijra",
+    "The move from Makkah to Madinah for the sake of Allah."
+   ],
+   "think": "What would be the hardest thing to leave behind?"
+  },
+  {
+   "v": 2,
+   "when": "In Madinah, after Ali was married",
+   "title": "Two Fatimahs share the work",
+   "art": "sz_well",
+   "ssrc": "al-Mu'jam al-Kabir 24/353 (broken chain); Siyar 2/118",
+   "quotes": [
+    {
+     "ar": "اكْفِي فَاطِمَةَ بِنْتَ رَسُولِ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ سِقَايَةَ الْمَاءِ",
+     "en": "Fetch the water, so that Fatimah, the daughter of the Messenger of Allah ﷺ, does not have to.",
+     "by": "Ali, to his mother"
+    }
+   ],
+   "kid": "Ali married Fatimah, the daughter of the Prophet ﷺ. Now there were two Fatimahs in the family! It is told that they shared the work. Ali said to his mother: {q} And the young Fatimah ground the grain and made the dough at home. When two people share the work, it is not so heavy!",
+   "adult": "Ali told of the arrangement himself, in a report whose chain has a gap in it. {q} She would also go out for what was needed. His wife would do the work inside, the grinding and the kneading. Al-Dhahabi and Ibn Hajar both use this report to show that Fatimah bint Asad was living in Madinah. It is one of the few glimpses we have of her ordinary days.",
+   "word": [
+    "Dough",
+    "Flour and water mixed together to make bread."
+   ],
+   "think": "Which work do you share at home?"
+  },
+  {
+   "v": 3,
+   "when": "In Madinah",
+   "title": "A guest at midday",
+   "art": "ai_cushion",
+   "ssrc": "al-Tabaqat 8/178 (no chain); al-Isabah",
+   "kid": "In Madinah it is very hot in the middle of the day, and people like to rest. The Prophet ﷺ sometimes went to visit Fatimah bint Asad. He had his midday rest in her house! When he was a boy, he had slept in her home in Makkah. Now he was a guest in her home again.",
+   "adult": "Ibn Sa'd writes two short sentences about her in Madinah. She was a good woman, he says, and the Messenger of Allah ﷺ used to visit her and take his midday rest in her house. It is not much, but it tells us a lot. He had a whole city to look after, and he still made time to sit with the woman in whose home he had grown up.",
+   "word": [
+    "Guest",
+    "Someone who comes to visit."
+   ],
+   "think": "Whom could you visit this week?"
+  },
+  {
+   "v": 4,
+   "when": "In Madinah (the books give no year)",
+   "title": "Scarves for the Fatimahs",
+   "art": "sl_cloak",
+   "ssrc": "Sahih Muslim 2071; Fath al-Bari 10/297–298",
+   "quotes": [
+    {
+     "ar": "شَقِّقْهُ خُمُرًا بَيْنَ الْفَوَاطِمِ",
+     "en": "Cut it into head scarves for the Fatimahs.",
+     "by": "The Prophet ﷺ, to Ali"
+    }
+   ],
+   "kid": "Someone sent the Prophet ﷺ a beautiful silk cloth. Muslim men do not wear silk. So he gave it to Ali and said: {q} The Fatimahs? Yes, there were a few of them in the family! There was the Prophet's ﷺ daughter Fatimah. There was Hamzah's daughter Fatimah. And the scholars say that Ali's mother Fatimah got one too.",
+   "adult": "The ruler of Dumah sent it as a gift, and the Prophet ﷺ handed it to Ali with the words {q} The hadith does not name them. Ibn Qutaybah said that two of them were the Prophet's ﷺ daughter and Fatimah bint Asad, and others added Fatimah the daughter of Hamzah. One version, with a weak chain, lists a scarf for each. If she was still there to wear hers, then she lived later than the fourth year, which one late book gives for her death.",
+   "word": [
+    "Silk",
+    "A soft, shiny cloth."
+   ],
+   "think": "How many people in your family share a name?"
+  },
+  {
+   "v": 4,
+   "when": "In Madinah, while he ﷺ was alive",
+   "title": "Goodbye to a good woman",
+   "art": "sa_garden",
+   "ssrc": "al-Isti'ab 4/1891; al-Mustadrak 4573; Usd al-Ghabah 7/213; Siyar 2/118",
+   "kid": "Fatimah bint Asad died in Madinah, and the old books say that the Prophet ﷺ prayed for her. Some reports tell that he gave his own shirt to wrap her in! They are not strong reports. But we do know that he visited her, and that she was a good woman.",
+   "adult": "She died in Madinah in his lifetime, and the historian Mus'ab says that he ﷺ prayed over her. Several reports tell that he had her shrouded in his own shirt and spoke of how good she had been to him. Every one of their chains is weak, and al-Dhahabi calls the best known of them strange, so we pass this on only as a report. What the books agree on is enough: she believed, she left her home for Allah, and she died as one of the people of Madinah.",
+   "word": [
+    "Shroud",
+    "The cloth around someone who has died."
+   ],
+   "think": "Who has been good to you? How can you thank them?"
   }
  ],
  "lessons": [
   {
-   "t": "Care for orphans",
-   "d": "She raised the Prophet ﷺ like her own son."
+   "t": "Open your home",
+   "d": "The Prophet ﷺ grew up in the house of Abu Talib and Fatimah."
   },
   {
-   "t": "Believe and be patient",
-   "d": "She stayed strong in the boycott."
+   "t": "Share the work",
+   "d": "She fetched the water, and the other Fatimah made the dough."
   },
   {
-   "t": "Never too old to do good",
-   "d": "She made the hijrah in old age."
+   "t": "It is never too late",
+   "d": "She was not young when she moved to Madinah for Allah."
+  },
+  {
+   "t": "Visit the people who cared for you",
+   "d": "The Prophet ﷺ visited her and rested in her house."
+  },
+  {
+   "t": "Tell only what is true",
+   "d": "When we are not sure of a story, we say so."
   }
  ],
  "quiz": [
   {
-   "q": "Who was Fatimah bint Asad's husband?",
+   "q": "Who were two of her sons?",
    "o": [
-    "Hamzah",
-    "Abu Talib",
-    "al-Abbas",
-    "Abu Lahab"
-   ],
-   "a": 1,
-   "why": "He was the Prophet's ﷺ uncle."
-  },
-  {
-   "q": "Which of her sons went to Abyssinia?",
-   "o": [
-    "Ja'far",
-    "Ali",
-    "Aqil",
-    "Talib"
+    "Ali and Ja'far",
+    "Umar and Zayd",
+    "Bilal and Ammar",
+    "Anas and Jabir"
    ],
    "a": 0,
-   "why": "He went with his wife Asma bint Umays."
+   "why": "Aqil and Talib were her sons too."
   },
   {
-   "q": "What did she do for the Prophet ﷺ when he was a boy?",
+   "q": "What did she name her baby Ali at first?",
    "o": [
-    "She taught him to read",
-    "She sent him to Syria",
-    "She cared for him like her own son",
-    "She gave him a horse"
+    "Star",
+    "Sword",
+    "Mountain",
+    "Lion"
+   ],
+   "a": 3,
+   "why": "Ali said so himself, many years later."
+  },
+  {
+   "q": "Who came to live in her home as a boy?",
+   "o": [
+    "Bilal",
+    "Muhammad ﷺ",
+    "Umar",
+    "Khalid"
+   ],
+   "a": 1,
+   "why": "Abu Talib was his uncle."
+  },
+  {
+   "q": "What did the Prophet ﷺ do in her house in Madinah?",
+   "o": [
+    "He kept camels there",
+    "He taught writing there",
+    "He had his midday rest",
+    "He sold dates there"
    ],
    "a": 2,
-   "why": "He was an orphan in Abu Talib's home."
+   "why": "He used to visit her, says Ibn Sa'd."
+  },
+  {
+   "q": "What was the silk cloth cut into?",
+   "o": [
+    "Flags",
+    "Head scarves",
+    "Curtains",
+    "Bags"
+   ],
+   "a": 1,
+   "why": "They were for the Fatimahs."
   }
  ],
  "order": [
   {
-   "t": "A mother for an orphan",
-   "y": "About 45 BH"
+   "t": "A boy comes to stay",
+   "y": "When he ﷺ was about eight"
   },
   {
-   "t": "A believing mother",
-   "y": "In Makkah"
+   "t": "Little lion",
+   "y": "About 23 BH"
   },
   {
-   "t": "A hijrah in old age",
-   "y": "After the Hijrah"
+   "t": "A year with little food",
+   "y": "Before the revelation"
+  },
+  {
+   "t": "She moves to Madinah",
+   "y": "After the Hijra"
+  },
+  {
+   "t": "Goodbye to a good woman",
+   "y": "While he ﷺ was alive"
   }
  ],
  "orderShow": [
-  1,
   2,
-  0
- ],
- "src": "Great Women of Islam",
- "tnote": "Retold in simple words from Mahmood Ahmad Ghadanfar's English book Great Women of Islam. Where the Arabic words were found in the books of hadith and seerah, they are shown too."
+  4,
+  0,
+  3,
+  1
+ ]
 }

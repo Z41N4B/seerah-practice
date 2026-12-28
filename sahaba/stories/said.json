@@ -5,293 +5,405 @@
  "born": -22,
  "died": 51,
  "rad": "رضي الله عنه",
- "pages": "230–235",
+ "src": "From Sahih al-Bukhari, Jami' al-Tirmidhi and Musnad Ahmad",
+ "tnote": "Written from the classical books, in simple words: Sahih al-Bukhari (3198, 3700, 3826–3828, 3862, 3867, 3990 and 4478), Sahih Muslim (1610), Jami' al-Tirmidhi (3748 and 3757), Musnad Ahmad (1629, 1634 and 1640), the Sirah of Ibn Hisham (volume 1, pages 225–226, 253–254, 343–345 and 684), al-Tabaqat of Ibn Sa'd (volume 3, pages 292–294), Siyar A'lam al-Nubala (volume 1, pages 124–140), al-Isabah (volume 3, page 87), al-Bidayah wa al-Nihayah (volume 10, page 208), Hilyat al-Awliya (volume 1, page 95) and al-Riyad al-Nadirah (volume 4, page 343). Most say that he died in 50 or 51 AH, when he was more than seventy, so the year of his birth is worked out. The books differ about why he was away on the day of Badr. That Umar tied him up is in al-Bukhari; the longer story of Umar at their door is famous, but it has no strong chain.",
  "cover": {
   "art": "sz_cover",
-  "kid": "Meet Sa'id ibn Zayd! His story begins with his father, Zayd, who would not worship idols even before Islam, and who searched far and wide for the true religion of Ibrahim. Zayd's last dua was for his son Sa'id. Sa'id became one of the first Muslims and one of the ten who were given the good news of Paradise. Come and follow his story, one scene at a time.",
-  "adult": "The chapter opens with the dua of Zayd, the father of Sa'id, and tells the story of the father before the son: a man of Quraysh who turned away from the idols of his people and searched for the pure religion of Ibrahim, and who prayed that if he himself was kept from the good to come, his son Sa'id would not be kept from it. Sa'id ibn Zayd ibn Amr ibn Nufayl became one of the first Muslims, one of the ten given the good news of Paradise, and the first Muslim governor of Damascus.",
-  "facts": [
-   "Son of Zayd ibn Amr ibn Nufayl",
-   "From Makkah, of Quraysh",
-   "One of the ten promised Paradise",
-   "Book pages 230–235"
+  "quotes": [
+   {
+    "ar": "أَبُو الأَعْوَرِ فِي الجَنَّةِ",
+    "en": "Abu al-A'war is in Paradise.",
+    "by": "Sa'id, about himself, when people made him say it"
+   }
   ],
-  "quotes": []
+  "kid": "Sa'id knew a secret about himself. The Prophet ﷺ had said that ten men were in Paradise. Sa'id told people nine of the names. And the tenth? He went quiet! They had to ask and ask. Then he said it, using his other name: {q} The tenth man was Sa'id!",
+  "adult": "Sa'id ibn Zayd was of Banu Adi, the clan of Umar, and he was married to Umar's sister Fatimah. His father had looked for the religion of Ibrahim before Islam came. Sa'id was one of the earliest Muslims and one of the ten promised Paradise, and he was known also as Abu al-A'war. He never pushed himself forward. When he passed on the hadith about the ten, he named nine and fell silent, until they pressed him: {q}",
+  "facts": [
+   "One of the ten promised Paradise",
+   "Married to Umar's sister Fatimah",
+   "His father looked for the religion of Ibrahim",
+   "Cared for Damascus for a while"
+  ]
  },
  "scenes": [
   {
-   "v": -15,
-   "when": "About 15 BH (the book gives no date; it was before the Prophet ﷺ was sent)",
-   "pg": "230",
-   "title": "Zayd at the festival",
-   "art": "sz_sheep",
-   "quotes": [
-    {
-     "ar": "يا معشر قريش، الشاة خلقها الله، وهو الذي أنزل لها المطر من السماء فرويت، وأنبت لها العشب من الأرض فشبعت، ثم تذبحونها على غير اسمه، إني أراكم قوماً تجهلون",
-     "en": "O people of Quraysh, Allah created the sheep. He is the One who sent down rain for it from the sky, so it drank its fill, and made grass grow for it from the earth, so it ate its fill. Then you slaughter it in a name other than His! I see you are an ignorant people.",
-     "by": "Zayd ibn Amr ibn Nufayl, Sa'id's father"
-    }
-   ],
-   "kid": "Before Islam, Sa'id's father, Zayd, stood away from the crowds and watched the Quraysh at one of their festivals. The men wore expensive turbans and fine cloaks, and the women and children wore their best clothes. Then he saw sheep, all decorated, being led out to be killed for the idols. Zayd leaned his back on the wall of the Ka'bah and said: {q} His uncle al-Khattab, Umar's father, slapped him and told him off. Then they hurt Zayd so much that he left Makkah and went to live on Mount Hira, and al-Khattab sent young men to stop him coming back into Makkah. He could only come in secretly.",
-   "adult": "Zayd ibn Amr ibn Nufayl stood far from the crowd, watching Quraysh celebrate one of their festivals. He saw the men wearing costly silk turbans and strutting in precious Yemeni cloaks; he saw the women and children dressed in splendid clothes and fine garments; and he saw the livestock being led by the wealthy, after they had been decked with every kind of ornament, to be slaughtered before the idols. He stood with his back against the wall of the Ka'bah and said: {q} His uncle al-Khattab, the father of Umar ibn al-Khattab, stood up to him, struck him and told him that he had long been hearing this foolish talk from him and putting up with it until their patience ran out. Then he set the foolish men of his people on him, and they harmed him and kept on hurting him until he left Makkah and took refuge on Mount Hira. Al-Khattab put a group of young men of Quraysh in charge of him to keep him out of Makkah, so that he only entered it secretly.",
-   "word": [
-    "Hanif",
-    "Someone who turns away from false gods and worships Allah alone, like the Prophet Ibrahim."
-   ],
-   "think": "Zayd spoke up even when he was alone. Why is it hard to say what is right when everyone else disagrees?"
-  },
-  {
-   "v": -14,
-   "when": "About 14 BH (the book gives no date; before the Prophet ﷺ was sent)",
-   "pg": "231",
-   "title": "Looking for the religion of Ibrahim",
+   "v": -20,
+   "when": "Before Islam, on the road to al-Sham",
+   "title": "A father looks for the truth",
    "art": "sz_monastery",
+   "ssrc": "Sahih al-Bukhari 3827",
    "quotes": [
     {
-     "ar": "إنك تطلب ديناً لا يوجد اليوم، ولكن الحق ببلدك فإن الله يبعث من قومك من يجدد دين إبراهيم، فإذا أدركته فالتزمه",
-     "en": "You are looking for a religion that is not found today. But go back to your own land, for Allah will send someone from your people who will renew the religion of Ibrahim. If you live to see him, hold on to him.",
-     "by": "A learned monk in al-Sham, to Zayd"
+     "ar": "اللَّهُمَّ إِنِّي أَشْهَدُ أَنِّي عَلَى دِينِ إِبْرَاهِيمَ",
+     "en": "O Allah, I bear witness that I follow the religion of Ibrahim.",
+     "by": "Zayd, Sa'id's father"
     }
    ],
-   "kid": "Zayd met secretly with three men and a woman who also did not like the idols: Waraqa ibn Nawfal, Abdullah ibn Jahsh, Uthman ibn al-Harith and Umayma, the Prophet's ﷺ aunt. He told them their people were following nothing, and had left the religion of Ibrahim, so they should look for the true religion. Zayd travelled far, all the way to al-Sham, looking for the religion of Ibrahim. There he heard of a monk who knew the old scriptures, and told him his story. The monk asked: Are you looking for the religion of Ibrahim, brother from Makkah? Zayd said yes. The monk told him: {q} So Zayd turned back towards Makkah, hurrying to find the promised Prophet.",
-   "adult": "Then Zayd ibn Amr ibn Nufayl met, out of sight of Quraysh, with Waraqa ibn Nawfal, Abdullah ibn Jahsh, Uthman ibn al-Harith and Umayma bint Abd al-Muttalib, the aunt of Muhammad ibn Abdullah, and they began to talk about the error the Arabs had sunk into. Zayd told his companions that, by Allah, they knew their people were following nothing; they had gone wrong about the religion of Ibrahim and opposed it; so they should seek for themselves a religion to follow, if they wanted to be saved. The four went off to the learned men of the Jews, the Christians and others, seeking with them the Hanifiyya, the religion of Ibrahim. Waraqa ibn Nawfal became a Christian; Abdullah ibn Jahsh and Uthman ibn al-Harith reached nothing; and Zayd had a story of his own. He said that he looked into Judaism and Christianity and turned away from them, because he did not find in them anything his heart could rest in, and he travelled through the lands searching for the religion of Ibrahim until he reached al-Sham. He was told of a monk who had knowledge of the Book, went to him and told him his story. The monk asked whether he wanted the religion of Ibrahim, O brother of Makkah. He said yes, that was what he sought. He said: {q} Zayd turned back towards Makkah, hurrying his steps in search of the promised Prophet.",
+   "kid": "Sa'id's father was called Zayd. In Makkah people prayed to idols, but Zayd did not want that. What was the true religion? He travelled all the way to al-Sham to ask! He asked one wise man, and then another. Both told him about Ibrahim, peace be upon him, who worshipped nobody but Allah. That was it! Zayd went out, lifted his hands and said: {q}",
+   "adult": "Long before the first revelation, Zayd ibn Amr ibn Nufayl left Makkah and went to al-Sham to ask about the true religion. He spoke to a scholar of the Jews and then to a scholar of the Christians. Each of them told him of the hanif, the way of Ibrahim, peace be upon him, who was neither a Jew nor a Christian and worshipped none but Allah. When he had heard this from both of them he went out, raised his hands and said: {q}",
    "word": [
-    "Millat Ibrahim",
-    "The religion of the Prophet Ibrahim: worshipping Allah alone."
+    "Idol",
+    "A statue that people pray to."
    ],
-   "think": "Zayd travelled very far to find the truth. How can we look for what is true today?"
+   "think": "What big question would you travel far to ask?"
   },
   {
-   "v": -13,
-   "when": "About 13 BH to 12 BH (worked out: just after the Prophet ﷺ was sent)",
-   "pg": "232",
-   "title": "A father's last dua",
+   "v": -19,
+   "when": "In Makkah, before Islam",
+   "title": "Who made the sheep?",
+   "art": "sz_sheep",
+   "ssrc": "Sahih al-Bukhari 3826",
+   "quotes": [
+    {
+     "ar": "الشَّاةُ خَلَقَهَا اللهُ، وَأَنْزَلَ لَهَا مِنَ السَّمَاءِ الْمَاءَ، وَأَنْبَتَ لَهَا مِنَ الْأَرْضِ",
+     "en": "It was Allah who made the sheep, and sent down water for it from the sky, and made plants grow for it from the earth.",
+     "by": "Zayd, Sa'id's father"
+    }
+   ],
+   "kid": "Back in Makkah, Zayd saw people kill sheep for their idols. That made no sense to him! He told them: {q} So why, he asked, do you not say Allah's name over it?",
+   "adult": "Zayd told Quraysh openly that he did not agree with what they did. They used to slaughter their animals for other than Allah. {q} And then, he said, you slaughter it in a name that is not His! He was a man alone, and he had only his own good sense and what he had learned of Ibrahim, peace be upon him.",
+   "word": [
+    "Slaughter",
+    "To kill an animal for its meat."
+   ],
+   "think": "What do you see around you that Allah made?"
+  },
+  {
+   "v": -19,
+   "when": "By the Kaaba, before Islam",
+   "title": "I will look after her",
+   "art": "as_kaaba",
+   "ssrc": "Sahih al-Bukhari 3828; Siyar 1/128",
+   "quotes": [
+    {
+     "ar": "أَنَا أَكْفِيكَهَا مَئُونَتَهَا",
+     "en": "I will take care of her for you.",
+     "by": "Zayd, Sa'id's father"
+    }
+   ],
+   "kid": "In those days some fathers did not want their baby girls. That was terrible! When Zayd heard about it, he went to the father and said: {q} And he took the little girl home. When she had grown bigger, he went back to her father. Do you want her now? If you like, I will give her to you. And if you like, I will go on caring for her!",
+   "adult": "Asma, the daughter of Abu Bakr, remembered seeing Zayd standing with his back against the Kaaba, telling Quraysh that not one of them followed the religion of Ibrahim but he. Some men of that time would bury a newborn daughter alive. To a man who meant to do it Zayd would say: Do not kill her. {q} When the girl had grown he would offer her back to her father, or go on paying for all she needed. This was the home that Sa'id came from.",
+   "word": [
+    "Care for",
+    "To give someone what they need."
+   ],
+   "think": "Who takes care of you, and how can you thank them?"
+  },
+  {
+   "v": -18,
+   "when": "About five years before the revelation",
+   "title": "A nation all by himself",
    "art": "sz_road",
+   "ssrc": "Siyar 1/134 (good chain); Ibn Hisham 1/225–226",
    "quotes": [
     {
-     "ar": "اللهم إن كنت حرمتني من هذا الخير فلا تحرم منه ابني سعيداً",
-     "en": "O Allah, if You have kept me from this good, then do not keep my son Sa'id from it.",
-     "by": "Zayd ibn Amr ibn Nufayl, Sa'id's father"
-    }
-   ],
-   "kid": "While Zayd was on his way back, Allah sent His Prophet Muhammad ﷺ with guidance and the true religion. But Zayd did not get to meet him. Before he reached Makkah, a group of desert Arabs attacked and killed him. As he was dying, Zayd looked up at the sky and said: {q}",
-   "adult": "While he was still on his way, Allah sent His Prophet Muhammad with the religion of guidance and truth. But Zayd did not reach him: a group of Bedouins came out against him and killed him before he could reach Makkah and fill his eyes with the sight of the Messenger of Allah ﷺ. As Zayd was breathing his last breaths, he raised his eyes to the sky and said: {q}",
-   "word": [
-    "Dua",
-    "Asking Allah for something."
-   ],
-   "think": "Zayd's last wish was good for his son. What good things do your parents wish for you?"
-  },
-  {
-   "v": -13,
-   "when": "About 13 BH",
-   "pg": "232–233",
-   "title": "The dua is answered",
-   "art": "ub_house",
-   "kid": "Allah answered Zayd's dua. As soon as the Prophet ﷺ started calling people to Islam, Sa'id was among the very first to believe. He had grown up in a home where his father could not stand idol worship and had spent his life looking for the truth. Sa'id's wife, Fatimah bint al-Khattab, Umar's sister, became Muslim with him. The Quraysh tried hard to turn the young man away from Islam, but instead, Sa'id and his wife won over one of the strongest men of Quraysh: they were the reason Umar ibn al-Khattab became Muslim! Sa'id was not even twenty years old.",
-   "adult": "Allah, glorified is He, willed to answer Zayd's dua. As soon as the Messenger ﷺ began calling people to Islam, Sa'id ibn Zayd was in the vanguard of those who believed in Allah and affirmed the message of His Prophet. No wonder: Sa'id had grown up in a house that rejected the error Quraysh were in, and was brought up in the lap of a father who spent his life searching for the truth, and died running breathlessly after it. Sa'id did not become Muslim alone: his wife Fatimah bint al-Khattab, the sister of Umar ibn al-Khattab, became Muslim with him. The young man of Quraysh suffered harm from his people that might well have turned him from his religion. But instead of Quraysh turning him from Islam, he and his wife managed to take from them a man of the greatest weight and standing: they were the cause of Umar ibn al-Khattab's Islam. He had become Muslim when he was not yet past twenty.",
-   "word": [
-    "Sabab",
-    "A reason or a means: something Allah uses to make something happen."
-   ],
-   "think": "Sa'id and Fatimah helped Umar find Islam. How can we help others by being good examples?"
-  },
-  {
-   "v": 2,
-   "when": "About 2 AH to 10 AH",
-   "pg": "233",
-   "title": "Every battle but one",
-   "art": "sd_road",
-   "kid": "Sa'id gave all his young strength to serving Islam. He was with the Prophet ﷺ in every battle except Badr. He missed Badr only because the Prophet ﷺ had sent him away on an important job.",
-   "adult": "Sa'id ibn Zayd put all his youthful strength in the service of Islam, for he had become Muslim when he was not yet past twenty. He was present with the Messenger of Allah ﷺ at every battle except Badr; he was absent from it that day only because he was on a task the Prophet ﷺ had given him.",
-   "word": [
-    "Mahamma",
-    "A task or mission someone is sent to do."
-   ],
-   "think": "Sa'id missed Badr because he was doing a job for the Prophet ﷺ. Why is every job for Allah important?"
-  },
-  {
-   "v": 15,
-   "when": "About 15 AH (the book gives no date)",
-   "pg": "233–234",
-   "title": "Yarmuk",
-   "art": "sz_yarmuk",
-   "quotes": [
-    {
-     "ar": "نعم، تقرئه مني ومن المسلمين السلام، وتقول له: يا رسول الله، إنا وجدنا ما وعدنا ربنا حقاً",
-     "en": "Yes. Give him greetings of peace from me and from the Muslims, and say to him: O Messenger of Allah, we have found what our Lord promised us to be true.",
-     "by": "Abu Ubaydah ibn al-Jarrah"
-    }
-   ],
-   "kid": "Later, Sa'id helped the Muslims against the great empires of Persia and Rome. One of his bravest days was the battle of Yarmuk. Sa'id said the Muslims were about twenty-four thousand, and the Romans came at them with one hundred and twenty thousand, moving slowly like mountains, with their priests in front calling out their prayers. When the Muslims saw them, they were frightened. Abu Ubaydah stood and told them to help Allah's religion, and Allah would help them, and to be patient. Then a man came out of the Muslim lines and told Abu Ubaydah he had made up his mind to give his life that very hour. Did Abu Ubaydah have a message for the Prophet ﷺ? Abu Ubaydah said: {q} When Sa'id heard that and saw the man rush towards the enemy, all his fear went away. He knelt down, fixed his spear, and stood firm. The Muslims fought on until Allah gave them victory.",
-   "adult": "He shared with the Muslims in taking the throne of Kisra and bringing down the kingdom of Qaysar, and in every battle the Muslims fought he had brilliant stands and praiseworthy deeds. Perhaps the finest of his heroic acts was the one recorded on the day of Yarmuk, and the book lets him tell some of it. Sa'id said that on the day of Yarmuk they were twenty-four thousand or about that, and the Romans came out against them with one hundred and twenty thousand, advancing with heavy steps as if they were mountains moved by a hidden hand, with bishops, patricians and priests walking in front of them carrying crosses and calling out prayers, which the army repeated behind them with a roar like thunder. When the Muslims saw them like this, their numbers alarmed them and something of fear entered their hearts. Then Abu Ubaydah ibn al-Jarrah rose urging them to fight, telling the servants of Allah to help Allah and He would help them and make their feet firm, that patience is safety from disbelief, pleasing to the Lord and a shield against shame; to point their spears, shield themselves with their shields, and keep silent except for the remembrance of Allah within themselves until he gave them the order, if Allah willed. Sa'id said that then a man came out from the ranks of the Muslims and told Abu Ubaydah that he had resolved to meet his end that very hour, and asked if he had a message to send to the Messenger of Allah ﷺ. Abu Ubaydah said: {q} Sa'id said that as soon as he heard his words and saw him draw his sword and go to meet the enemies of Allah, he threw himself to the ground, knelt on his knees, pointed his spear and struck the first horseman who came at them, then leapt at the enemy; Allah took all the fear from his heart. The people rose up against the Romans and kept fighting them until Allah decreed victory for the believers.",
-   "word": [
-    "Yarmuk",
-    "A river valley in al-Sham, where the Muslims won a great battle against the Roman army."
-   ],
-   "think": "What took away Sa'id's fear?"
-  },
-  {
-   "v": 15,
-   "when": "About 15 AH (the book gives no date; it says this came after Yarmuk)",
-   "pg": "234",
-   "title": "Governor of Damascus",
-   "art": "sz_damascus",
-   "kid": "After that, Sa'id was there when the Muslims entered Damascus. When the city came under the Muslims, Abu Ubaydah made Sa'id its governor. So he was the first Muslim ever to govern Damascus.",
-   "adult": "After that Sa'id ibn Zayd was present at the conquest of Damascus. When it came under the obedience of the Muslims, Abu Ubaydah ibn al-Jarrah made him its governor, so he was the first of the Muslims to rule Damascus.",
-   "word": [
-    "Wali",
-    "A governor: someone put in charge of a city or a land."
-   ],
-   "think": "What do you think makes a good governor?"
-  },
-  {
-   "v": 48,
-   "when": "About 41 AH to 51 AH (worked out: in the time of the Umayyads)",
-   "pg": "234–235",
-   "title": "The flood of al-Aqiq",
-   "art": "sz_flood",
-   "quotes": [
-    {
-     "ar": "يرونني أظلمها!! كيف أظلمها؟! وقد سمعت رسول الله ﷺ يقول: (من ظلم شبراً من الأرض طوقه يوم القيامة من سبع أرضين). اللهم إنها قد زعمت أني ظلمتها، فإن كانت كاذبة، فأعم بصرها وألقها في بئرها الذي تنازعني فيه، وأظهر من حقي نوراً يبين للمسلمين أني لم أظلمها",
-     "en": "They think I wronged her!! How could I wrong her?! I heard the Messenger of Allah ﷺ say: (Whoever takes a hand-span of land unjustly, it will be hung around his neck on the Day of Judgement from seven earths.) O Allah, she has claimed that I wronged her. If she is lying, then take away her sight and throw her into her own well that she is quarrelling with me over, and let my truth shine out, so that it is clear to the Muslims that I did not wrong her.",
-     "by": "Sa'id ibn Zayd"
-    }
-   ],
-   "kid": "In the time of the Umayyads, something happened to Sa'id that the people of Madinah talked about for a long time. A woman called Arwa bint Uways claimed that Sa'id had taken some of her land and joined it to his. She kept repeating it to people, and took her complaint to Marwan, the governor of Madinah. Marwan sent people to talk to Sa'id about it. Sa'id was very upset that people could think this of a companion of the Prophet ﷺ. He said: {q} Not long after, the valley of al-Aqiq flooded as it had never flooded before. The water uncovered the old boundary marker between the two pieces of land that they had argued about, and the Muslims saw that Sa'id had been telling the truth.",
-   "adult": "In the time of Banu Umayyah, something happened to Sa'id ibn Zayd that the people of Yathrib went on talking about for a long time. Arwa bint Uways claimed that Sa'id ibn Zayd had seized some of her land and joined it to his, and she kept repeating that among the Muslims and talking about it. Then she took her case to Marwan ibn al-Hakam, the governor of Madinah, and Marwan sent people to speak to Sa'id about it. The matter weighed heavily on the companion of the Messenger of Allah, and he said: {q} Before long the valley of al-Aqiq (a valley in Madinah where the floodwater runs) flowed with a flood such as it had never flowed with, and it uncovered the boundary they had disagreed over, and it became clear to the Muslims that Sa'id had been truthful.",
-   "word": [
-    "Zulm",
-    "Wrongdoing: being unfair or taking what is not yours."
-   ],
-   "think": "Sa'id cared very much about not taking even a little land unfairly. Why?"
-  },
-  {
-   "v": 48,
-   "when": "About 41 AH to 51 AH (worked out)",
-   "pg": "235",
-   "title": "The dua of the wronged",
-   "art": "sz_well",
-   "quotes": [
-    {
-     "ar": "اتقوا دعوة المظلوم، فإنه ليس بينها وبين الله حجاب",
-     "en": "Beware of the dua of the one who has been wronged, for there is no screen between it and Allah.",
+     "ar": "يَأْتِي أُمَّةً وَحْدَهُ",
+     "en": "He will come as a nation all by himself.",
      "by": "The Prophet ﷺ"
     }
    ],
-   "kid": "Only a month later, the woman lost her sight. One day, while she was walking around that very land, she fell into her own well. Abdullah ibn Umar said that when they were boys, they heard people use her story as a warning. This is not surprising, because the Prophet ﷺ said: {q} So what about when the one who was wronged is Sa'id ibn Zayd, one of the ten who were given the good news of Paradise?",
-   "adult": "The woman stayed only a month after that before she went blind, and while she was walking around that land of hers she fell into her well. Abdullah ibn Umar said that when they were boys they would hear people use her as a curse, wishing on someone that Allah blind him as He blinded al-Arwa. There is nothing surprising in that, for the Messenger ﷺ says: {q} So how much more when the one who was wronged is Sa'id ibn Zayd, one of the ten given the good news of Paradise?!",
+   "kid": "An old man had told Zayd: Go home! A prophet is coming, in your own land. So Zayd went home and waited. But he died before the Prophet ﷺ was sent. Later the Prophet ﷺ spoke about his father. On the last day every nation will come together. And Zayd? {q}",
+   "adult": "Zayd told the Prophet ﷺ himself, before the revelation, about his long search, and about an old man who had sent him home because a prophet was about to appear in his own land. He did not live to see it. It is told that Asma heard him pray: O Allah, if I knew which way You love most, I would worship You in that way, but I do not know. Afterwards the Prophet ﷺ said of him: {q} Ibn Ishaq was told that it was Sa'id and Umar who had asked about him.",
    "word": [
-    "Mazlum",
-    "Someone who has been treated unfairly."
+    "Nation",
+    "A very large group of people who belong together."
    ],
-   "think": "Why should we be very careful never to treat anyone unfairly?"
+   "think": "Would you do the right thing even if you were the only one?"
+  },
+  {
+   "v": -13,
+   "when": "In Makkah, the first years of Islam",
+   "title": "Sa'id and Fatimah say yes",
+   "art": "ub_house",
+   "ssrc": "Ibn Hisham 1/253–254; al-Tabaqat 3/292",
+   "kid": "Then the Prophet ﷺ began to call people to Allah. This was what Zayd had looked for all his life! His son Sa'id became a Muslim very early. And his wife Fatimah did too. She had a brother whom everyone knew. He was strong, and he was not a Muslim yet. His name was Umar!",
+   "adult": "Ibn Ishaq names Sa'id ibn Zayd and his wife Fatimah bint al-Khattab among the earliest Muslims, shortly after the first eight. Ibn Sa'd says that Sa'id accepted Islam before the Prophet ﷺ began to teach in the house of al-Arqam. Fatimah was the sister of Umar, who was still against the Muslims.",
+   "word": [
+    "Early",
+    "Before most others."
+   ],
+   "think": "What would you like to do together with your family for Allah?"
+  },
+  {
+   "v": -8,
+   "when": "In Makkah, the hard years",
+   "title": "Tied up for his faith",
+   "art": "tl_rope",
+   "ssrc": "Sahih al-Bukhari 3862 and 3867; Fath al-Bari 7/176",
+   "quotes": [
+    {
+     "ar": "لَوْ رَأَيْتُنِي مُوثِقِي عُمَرُ عَلَى الْإِسْلَامِ، أَنَا وَأُخْتُهُ، وَمَا أَسْلَمَ",
+     "en": "I remember how Umar tied me up because of Islam, me and his sister, when he had not yet become a Muslim.",
+     "by": "Sa'id"
+    }
+   ],
+   "kid": "Umar found out that Sa'id and Fatimah were Muslims, and he was angry. He tied them up! He wanted them to leave Islam. But they did not. Many years later Sa'id still remembered it: {q} And look what happened then: Umar became one of the best Muslims of all!",
+   "adult": "Years later, in the mosque of Kufa, Sa'id told the people: {q} Ibn Hajar explains that Umar tied him up to shame him and to make him give up Islam. Sa'id did not tell it to blame Umar. He had seen for himself how Allah can change a heart.",
+   "word": [
+    "Remember",
+    "To keep something in your mind."
+   ],
+   "think": "Do you know someone who changed and became kinder?"
+  },
+  {
+   "v": -7,
+   "when": "In Makkah, about 6 years before the Hijra",
+   "title": "Umar at the door",
+   "art": "aj_house",
+   "ssrc": "Ibn Hisham 1/343–345 (famous, no full chain)",
+   "quotes": [
+    {
+     "ar": "مَا أَحْسَنَ هَذَا الْكَلَامَ وَأَكْرَمَهُ",
+     "en": "How beautiful these words are, and how noble!",
+     "by": "Umar"
+    }
+   ],
+   "kid": "The old books tell this story. Khabbab used to come in secret to teach Fatimah the Qur'an. One day he was there with Sa'id and Fatimah, and they had a page with Surah Ta-Ha. Suddenly Umar was at the door! He was very angry. But Sa'id and Fatimah said: Yes, we are Muslims! Then Umar was sorry for his anger, and he asked to read the page. He read and read. {q} he said. And he went to the Prophet ﷺ and became a Muslim.",
+   "adult": "Ibn Ishaq tells it as something that had reached him, without a full chain. Khabbab ibn al-Aratt used to teach Fatimah the Qur'an in secret, and he was with her and Sa'id with a page of Surah Ta-Ha when Umar came to the house in anger. Yes, we have become Muslims, they told him, and we believe in Allah and His Messenger, so do what you like. Umar was sorry for what he had done, and asked for the page. When he had read the beginning he said: {q} Then he asked to be taken to the Prophet ﷺ.",
+   "word": [
+    "Noble",
+    "Very good and worthy of respect."
+   ],
+   "think": "Which part of the Qur'an do you find beautiful?"
+  },
+  {
+   "v": 2,
+   "when": "After Badr, 2 AH",
+   "title": "As if he had been there",
+   "art": "ai_camels",
+   "ssrc": "Ibn Hisham 1/684; al-Tabaqat 3/292; Sahih al-Bukhari 3990",
+   "quotes": [
+    {
+     "ar": "وَكَانَ بَدْرِيًّا",
+     "en": "And he was one of the people of Badr.",
+     "by": "Sahih al-Bukhari, about Sa'id"
+    }
+   ],
+   "kid": "Sa'id moved to Madinah. When the battle of Badr came, he was far away, on the way to al-Sham, and so was Talhah. They came back too late! But the Prophet ﷺ gave Sa'id a share like all the others. And my reward? asked Sa'id. Your reward too! said the Prophet ﷺ. So he was counted with them: {q}",
+   "adult": "Sa'id made the Hijra to Madinah. At the time of Badr he was away towards al-Sham. Ibn Ishaq says only that he was there; al-Waqidi says that the Prophet ﷺ had sent him and Talhah to look for news of the caravan. When he came back the Prophet ﷺ gave him a share and promised him his reward as well. That is why al-Bukhari can write of a man who was not on the field that day: {q} He was at Uhud and at the battles after it.",
+   "word": [
+    "Share",
+    "The part that belongs to you."
+   ],
+   "think": "How would it feel to be counted, even though you came too late?"
+  },
+  {
+   "v": 8,
+   "when": "In the time of the Prophet ﷺ (the books give no year)",
+   "title": "What is in his hand?",
+   "art": "sd_road",
+   "ssrc": "Musnad Ahmad 1634 (sound chain); Sahih al-Bukhari 4478",
+   "quotes": [
+    {
+     "ar": "هَذَا مِنَ المَنِّ",
+     "en": "This is from the manna.",
+     "by": "The Prophet ﷺ"
+    }
+   ],
+   "kid": "One day the Prophet ﷺ came out to his Companions with something in his hand. Do you know what this is? he asked. It was a truffle, a round thing that you can eat. It grows under the sand all by itself! {q} he said. Manna was the food that Allah once sent to the people of Musa, peace be upon him. Nobody had to plant it!",
+   "adult": "Sa'id did not pass on many hadith, but this small moment comes from him. The Messenger of Allah ﷺ came out to them with a truffle in his hand and asked whether they knew what it was. {q} He added that its water is a cure for the eyes. Manna was the food that Allah gave to the Children of Israel. The truffle, too, comes up out of the desert without anyone sowing it.",
+   "word": [
+    "Truffle",
+    "A round food that grows under the ground."
+   ],
+   "think": "Which food makes you say thank you to Allah?"
+  },
+  {
+   "v": 14,
+   "when": "In Damascus, about 14 AH",
+   "title": "Send someone else!",
+   "art": "sz_damascus",
+   "ssrc": "Siyar 1/124–125; al-Riyad al-Nadirah 4/343 (late, no chain); al-Hilyah 1/95",
+   "kid": "The Muslims came to Damascus, a big and beautiful city. Abu Ubaydah made Sa'id the leader there. What an honour! But it is told that Sa'id wrote him a letter. Please send someone who wants this more than I do. I am coming back to you! He did not want to be important. He wanted to be with the others and do the hard work.",
+   "adult": "Sa'id was at the siege and the opening of Damascus, and Abu Ubaydah put him in charge of the city. Al-Dhahabi calls him the first of this nation to govern it. It is told, in a late book, that he soon wrote to Abu Ubaydah that he would not leave the reward of striving to the others and go without it himself, and asked him to send someone who wanted the post more. Abu Ubaydah sent Yazid ibn Abi Sufyan. Abu Nu'aym says of Sa'id that he turned away from office and kept out of the race for the things of this world.",
+   "word": [
+    "Governor",
+    "The leader of a city or a land."
+   ],
+   "think": "Would you rather be the leader or one of the helpers? Why?"
+  },
+  {
+   "v": 23,
+   "when": "In Madinah, 23 AH",
+   "title": "Not on the list",
+   "art": "ib_council",
+   "ssrc": "al-Bidayah 10/208; Siyar 1/138; Sahih al-Bukhari 3700",
+   "kid": "When Umar was dying, he named six men who should choose the next leader. Sa'id was one of the best, but his name was not on the list! Why? Sa'id was from Umar's own family. The scholars say that Umar wanted to be fair. He did not want anyone to choose Sa'id only because he was his relative.",
+   "adult": "Umar named six men to choose the leader after him. All of them were among the ten promised Paradise. Sa'id was one of the ten too and was still alive, but Umar did not name him. Ibn Kathir and al-Dhahabi explain that this was because he was a relative: Umar was afraid that he would be favoured for that reason. We have found no report that Sa'id ever complained.",
+   "word": [
+    "Fair",
+    "Treating everyone in the right way."
+   ],
+   "think": "Is it fair to choose someone only because you are related?"
+  },
+  {
+   "v": 44,
+   "when": "In Kufa, in the time of Mu'awiyah",
+   "title": "Who is the tenth?",
+   "art": "ub_judge",
+   "ssrc": "Jami' al-Tirmidhi 3748 and 3757; Musnad Ahmad 1629 (sound)",
+   "quotes": [
+    {
+     "ar": "فَعَدَّ هَؤُلَاءِ التِّسْعَةَ وَسَكَتَ عَنِ العَاشِرِ",
+     "en": "He counted these nine, and said nothing about the tenth.",
+     "by": "The one who heard him"
+    }
+   ],
+   "kid": "One day Sa'id told some people: The Prophet ﷺ said that ten are in Paradise. Abu Bakr, Umar, Uthman, Ali, al-Zubayr, Talhah, Abd al-Rahman, Abu Ubaydah and Sa'd. Did you count? {q} Who is the tenth? Please, tell us! they said. He did not want to show off. But they asked him by Allah. So he told them: it was he himself!",
+   "adult": "Sa'id passed on that the Prophet ﷺ had said that ten were in Paradise, and he named Abu Bakr, Umar, Uthman, Ali, al-Zubayr, Talhah, Abd al-Rahman, Abu Ubaydah and Sa'd ibn Abi Waqqas. {q} Only when they asked him by Allah did he say that it was he. In another report he told it when someone had spoken badly of a Companion and nobody had said a word against it. Then this quiet man stood up and spoke.",
+   "word": [
+    "Modest",
+    "Not showing off about yourself."
+   ],
+   "think": "When is it good to stay quiet about yourself, and when should you speak up?"
+  },
+  {
+   "v": 46,
+   "when": "Near Madinah, in the time of Mu'awiyah",
+   "title": "Not even a hand-span",
+   "art": "tl_field",
+   "ssrc": "Sahih al-Bukhari 3198; Sahih Muslim 1610; Musnad Ahmad 1640",
+   "quotes": [
+    {
+     "ar": "مَنْ أَخَذَ شِبْرًا مِنَ الْأَرْضِ ظُلْمًا فَإِنَّهُ يُطَوَّقُهُ يَوْمَ الْقِيَامَةِ مِنْ سَبْعِ أَرَضِينَ",
+     "en": "If anyone takes even a hand-span of land unjustly, it will be put around his neck on the Day of Resurrection, from seven earths.",
+     "by": "The Prophet ﷺ"
+    }
+   ],
+   "kid": "A woman said that Sa'id had taken a piece of her land. That was not true! Would I take something that belongs to her? said Sa'id. I heard the Prophet ﷺ say: {q} He would never do that, not even with a tiny piece. But he did not want to fight about it. Let her have it, he said.",
+   "adult": "A woman called Arwa complained to Marwan, the governor of Madinah, that Sa'id had taken some of her land. Marwan sent people to make peace between them. Do you think that I would take anything of what is hers? asked Sa'id. I bear witness that I heard the Messenger of Allah ﷺ say: {q} Then he told them to leave the land to her, and he left the matter to Allah.",
+   "word": [
+    "Hand-span",
+    "As far as your thumb and little finger can stretch."
+   ],
+   "think": "What do you do when someone says you took something, and you did not?"
+  },
+  {
+   "v": 51,
+   "when": "At al-Aqiq near Madinah, about 51 AH",
+   "title": "A friend rides out to him",
+   "art": "ar_dusk",
+   "ssrc": "Sahih al-Bukhari 3990; Siyar 1/139–140; al-Tabaqat 3/293–294",
+   "quotes": [
+    {
+     "ar": "وَأَيُّ طِيْبٍ أَطْيَبُ مِنَ المِسْكِ",
+     "en": "And what perfume is better than musk?",
+     "by": "Ibn Umar"
+    }
+   ],
+   "kid": "Sa'id was old now, and he lived outside Madinah. One Friday Ibn Umar heard that Sa'id was very ill. He got on his animal at once and rode out to him! Then Sa'id died. His old friends took care of him. Shall we use musk for him? they asked Ibn Umar. He said: {q} They carried him to Madinah on their shoulders. Sa'd and Ibn Umar laid him in his grave.",
+   "adult": "Al-Bukhari reports that Ibn Umar was told of Sa'id's illness on a Friday, when the day was already well on. He rode out to him at once, though it meant missing the Friday prayer. Sa'id died at al-Aqiq in 50 or 51 AH, when he was more than seventy. When Ibn Umar was asked whether he should be perfumed with musk, he said: {q} It is told that Sa'd ibn Abi Waqqas washed him. Men carried him to Madinah on their shoulders, and Sa'd and Ibn Umar went down into his grave.",
+   "word": [
+    "Musk",
+    "A very fine perfume."
+   ],
+   "think": "Whom could you visit who is ill or old?"
   }
  ],
  "lessons": [
   {
    "t": "Look for the truth",
-   "d": "Zayd travelled all the way to al-Sham to find the religion of Ibrahim."
+   "d": "His father travelled far to find out how to worship Allah."
   },
   {
-   "t": "Parents' duas matter",
-   "d": "Zayd's last dua was for his son, and Allah answered it."
-  },
-  {
-   "t": "Be a good example",
-   "d": "Sa'id and his wife Fatimah were the reason Umar became Muslim."
+   "t": "Do not show off",
+   "d": "He did not want to say that he was the tenth man."
   },
   {
    "t": "Never take what is not yours",
-   "d": "Sa'id remembered that even a hand-span of land taken unfairly is a great wrong."
+   "d": "Not even a hand-span of land."
   },
   {
-   "t": "Fear the dua of the wronged",
-   "d": "The Prophet ﷺ said there is no screen between it and Allah."
+   "t": "Hearts can change",
+   "d": "Umar tied him up, and later became one of the best Muslims."
+  },
+  {
+   "t": "Speak up for others",
+   "d": "He was quiet about himself, but not when someone spoke badly of a Companion."
   }
  ],
  "quiz": [
   {
-   "q": "Who was Sa'id's father?",
+   "q": "What was Sa'id's father looking for?",
    "o": [
-    "Abu Bakr",
-    "Zayd ibn Amr ibn Nufayl",
-    "Al-Khattab",
-    "Waraqa ibn Nawfal"
-   ],
-   "a": 1,
-   "why": "His father Zayd ibn Amr ibn Nufayl refused to worship idols and searched for the religion of Ibrahim."
-  },
-  {
-   "q": "What did the monk in al-Sham tell Zayd?",
-   "o": [
-    "To stay with him",
-    "To become a monk",
-    "To go home, because a Prophet would come from his people",
-    "To go to Egypt"
+    "Gold",
+    "A lost camel",
+    "The true religion",
+    "A new house"
    ],
    "a": 2,
-   "why": "He said Allah would send someone from his people to renew the religion of Ibrahim."
+   "why": "He found out about the religion of Ibrahim, peace be upon him."
   },
   {
-   "q": "Who became Muslim because of Sa'id and his wife?",
+   "q": "What did his father do for baby girls whom some people did not want?",
    "o": [
-    "Umar ibn al-Khattab",
-    "Abu Jahl",
-    "Khalid ibn al-Walid",
-    "Abu Sufyan"
+    "He took care of them",
+    "He sent them away",
+    "He forgot them",
+    "He sold them"
    ],
    "a": 0,
-   "why": "Sa'id and his wife Fatimah, Umar's sister, were the reason Umar became Muslim."
+   "why": "He told their fathers: I will take care of her for you."
   },
   {
-   "q": "Which city was Sa'id the first Muslim governor of?",
+   "q": "Who tied up Sa'id because he was a Muslim?",
    "o": [
-    "Makkah",
-    "Kufa",
-    "Cairo",
-    "Damascus"
+    "Abu Bakr",
+    "Talhah",
+    "Bilal",
+    "Umar, before he became a Muslim"
    ],
    "a": 3,
-   "why": "Abu Ubaydah made him governor of Damascus after it was conquered."
+   "why": "Later Umar became one of the best Muslims."
   },
   {
-   "q": "What showed that Sa'id had told the truth about the land?",
+   "q": "Who was the tenth man in Paradise that he did not want to name?",
    "o": [
-    "A letter",
-    "A flood that uncovered the boundary",
-    "A witness",
-    "A dream"
+    "His father",
+    "He himself",
+    "Ibn Umar",
+    "Khabbab"
    ],
    "a": 1,
-   "why": "The valley of al-Aqiq flooded and uncovered the old boundary."
+   "why": "He did not want to show off."
+  },
+  {
+   "q": "What did Sa'id do when a woman said he had taken her land?",
+   "o": [
+    "He let her have it",
+    "He built a wall",
+    "He shouted at her",
+    "He moved to Makkah"
+   ],
+   "a": 0,
+   "why": "He would never take land that was not his, and he did not want to fight."
   }
  ],
  "order": [
   {
-   "t": "Zayd at the festival",
-   "y": "About 15 BH"
+   "t": "A father looks for the truth",
+   "y": "Before Islam"
   },
   {
-   "t": "A father's last dua",
-   "y": "About 13 BH to 12 BH"
+   "t": "Tied up for his faith",
+   "y": "In Makkah"
   },
   {
-   "t": "Every battle but one",
-   "y": "About 2 AH to 10 AH"
+   "t": "As if he had been there",
+   "y": "2 AH"
   },
   {
-   "t": "Yarmuk",
-   "y": "About 15 AH"
+   "t": "Send someone else!",
+   "y": "About 14 AH"
   },
   {
-   "t": "The flood of al-Aqiq",
-   "y": "About 41 AH to 51 AH"
+   "t": "A friend rides out to him",
+   "y": "About 51 AH"
   }
  ],
  "orderShow": [
-  4,
   2,
+  4,
   0,
   3,
   1

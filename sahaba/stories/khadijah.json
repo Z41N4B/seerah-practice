@@ -6,245 +6,398 @@
  "died": -3,
  "noAge": true,
  "rad": "رضي الله عنها",
+ "src": "From Sahih al-Bukhari, Musnad Ahmad and Ibn Hisham's Sirah",
+ "tnote": "Written from the classical books, in simple words: Sahih al-Bukhari (3, 3815, 3818, 3820 and 3821), Sahih Muslim (2432, 2435 and 2437), Musnad Ahmad (24864 and 26362), the Mustadrak of al-Hakim (40, 4837, 4838 and 4856), the Sirah of Ibn Hisham (volume 1, pages 187–190, 240, 247–248, 353–354, 416 and 653), al-Tabaqat of Ibn Sa'd (volume 8, pages 13–15), Fath al-Bari (volume 7, pages 134–139) and al-Isabah (volume 8, pages 101–102). The books differ about her age when she married and when she died, so no age is given here. The story of the trade, the marriage and the wheat come from Ibn Ishaq without a full chain, so they are given as reports.",
  "cover": {
   "art": "kj_cover",
-  "kid": "Meet Khadijah, the first wife of the Prophet ﷺ and the very first person to believe in him! She was a clever and honest businesswoman in Makkah, kind and generous, and she gave everything she had to help him. The Prophet ﷺ said: {q} Come and follow her story, one scene at a time.",
-  "adult": "An image of faithfulness, integrity and noble manners, generous, wise and understanding, raised in wealth: Khadijah was the first to have abiding faith in the words of the Prophet ﷺ and to take Islam as her religion and way of life. She was his first wife, and he married no one else while she lived. Revelation came to him in her house; in the boycott she was at his side, giving up every comfort; and she was greeted with salam from her Lord. The Prophet ﷺ said: {q}",
-  "facts": [
-   "The first person to believe in the Prophet ﷺ",
-   "A Mother of the Believers",
-   "Mother of Fatimah, Zaynab, Ruqayyah and Umm Kulthum",
-   "Passed away about 3 years before the Hijrah"
-  ],
   "quotes": [
    {
-    "ar": "خَيْرُ نِسَائِهَا مَرْيَمُ ابْنَةُ عِمْرَانَ، وَخَيْرُ نِسَائِهَا خَدِيجَةُ",
-    "en": "The best of its women was Maryam, the daughter of Imran, and the best of its women is Khadijah.",
-    "by": "The Prophet ﷺ (Sahih al-Bukhari 3432, Sahih Muslim 2430)"
+    "ar": "خَيْرُ نِسَائِهَا مَرْيَمُ، وَخَيْرُ نِسَائِهَا خَدِيجَةُ",
+    "en": "The best of its women was Maryam, and the best of its women was Khadijah.",
+    "by": "The Prophet ﷺ (Sahih al-Bukhari 3815)"
    }
+  ],
+  "kid": "Who was the very first person to believe in the Prophet ﷺ? It was Khadijah, his wife! When he was worried, she comforted him. When others said no, she said yes. The angel Jibril even brought her salam from Allah! The Prophet ﷺ said: {q}",
+  "adult": "Khadijah bint Khuwaylid of Quraysh was called at-Tahirah, the pure one, even before Islam. She was the first wife of the Prophet ﷺ, the mother of all his children except Ibrahim, and the first of all people to believe in him. He married no one else while she lived. The scholars explain that each of these two women was the best of her time: {q}",
+  "facts": [
+   "The first person to believe",
+   "A Mother of the Believers",
+   "Mother of Zaynab, Ruqayyah, Umm Kulthum and Fatimah",
+   "Died about three years before the Hijra"
   ]
  },
  "scenes": [
   {
-   "v": -40,
-   "when": "About 45 BH to 28 BH (worked out: before her marriage; the book gives no year)",
-   "title": "A businesswoman of Makkah",
+   "v": -29,
+   "when": "In Makkah, before prophethood",
+   "title": "The trader of Makkah",
    "art": "ar_caravan",
-   "kid": "Khadijah grew up in a rich and important family of Quraysh. When her father died, she looked after the family business herself, and she was very good at it! Her caravans of camels carried goods all the way to Syria and came back with things to sell in Makkah. She chose honest, hardworking people to travel and trade for her, and shared the profit with them fairly.",
-   "adult": "Khadijah was born in Makkah into a wealthy and respected family of Quraysh; her father, Khuwaylid ibn Asad, was a prosperous merchant. She was twice married before Islam and twice left alone, and gave her attention to raising her children and to the business she had inherited. Her shrewdness made it one of the most widespread among Quraysh. She sent goods to markets as far as Syria, and her agents brought back goods to sell at home, sharing the profit. Everything depended on the honesty of the people who travelled for her, so she chose them with great care.",
-   "word": [
-    "Amanah",
-    "Trustworthiness: doing what you are trusted to do, honestly."
+   "ssrc": "Ibn Hisham 1/187–188 (Ibn Ishaq, no chain)",
+   "quotes": [
+    {
+     "ar": "وَكَانَتْ خَدِيجَةُ بِنْتُ خُوَيْلِدٍ امْرَأَةً تَاجِرَةً ذَاتَ شَرَفٍ وَمَالٍ",
+     "en": "Khadijah bint Khuwaylid was a trader, a woman of honour and wealth.",
+     "by": "Ibn Ishaq"
+    }
    ],
-   "think": "Khadijah chose honest people to work for her. Why is honesty so important in work and trade?",
-   "pg": ""
+   "kid": "The old books say about her: {q} Her camels carried goods all the way to al-Sham! She needed someone honest to lead them. Then she heard about Muhammad ﷺ. He always told the truth, and he always kept things safe. So she asked him to go, and she sent her helper Maysarah with him. The trade went very well!",
+   "adult": "{q} She paid men to trade with her money and gave them a share. When she heard how truthful Muhammad ﷺ was, how well he kept a trust and how good his character was, she offered him more than she gave to others. He went to al-Sham with her helper Maysarah, sold what he had taken and bought other goods. When she sold those in Makkah, her money had doubled, or nearly so.",
+   "word": [
+    "Honest",
+    "Telling the truth and not cheating."
+   ],
+   "think": "Why do people like to buy from someone honest?"
   },
   {
    "v": -28,
-   "when": "About 28 BH (worked out: the Prophet ﷺ was about 25)",
-   "title": "A marriage full of blessing",
+   "when": "In Makkah, before prophethood",
+   "title": "A happy marriage",
    "art": "zh_gift",
-   "kid": "Khadijah heard that a young man called Muhammad ﷺ was so honest that people called him al-Amin, the trustworthy. She asked him to lead her caravan to Syria, and he came back with a big profit. Her servant Maysarah, who went with him, told her how good and honest he was in everything. Khadijah wanted to marry such a good man! A friend asked him, and he agreed. They were married, and had six children: two boys, al-Qasim and Abdullah, who died when they were little, and four girls, Zaynab, Ruqayyah, Umm Kulthum and Fatimah.",
-   "adult": "Khadijah had heard of the honesty and principled conduct of Muhammad ﷺ, and offered him charge of her caravan to Syria, with her trusted servant Maysarah. The venture was very profitable, and Maysarah came back full of praise for his integrity, character and fair dealing. Khadijah, who had refused proposals from some of the noblest men of Quraysh, began to think of marrying him. Her friend Nafisah bint Munyah asked him why he had not married, and whether he would marry a noble lady who wished to marry him; when he learned who she was, he agreed. His uncles made the formal proposal to her family, and the marriage took place. (Reports in the books of seerah.) He was about twenty-five; she is said to have been forty, though one report says twenty-eight. They had six children: al-Qasim and Abdullah, who died young, and Zaynab, Ruqayyah, Umm Kulthum and Fatimah.",
-   "word": [
-    "Al-Amin",
-    "The trustworthy: what the people of Makkah called the Prophet ﷺ."
+   "ssrc": "Ibn Hisham 1/189–190 (Ibn Ishaq, no chain)",
+   "quotes": [
+    {
+     "ar": "وَأَمَانَتِكَ وَحُسْنِ خُلُقِكَ، وَصِدْقِ حَدِيثِكَ",
+     "en": "…your trustworthiness, your good character and your true words.",
+     "by": "Khadijah, as Ibn Ishaq tells it"
+    }
    ],
-   "think": "Khadijah wanted to marry someone because he was good and honest, not because he was rich. What makes a person truly worth admiring?",
-   "pg": ""
+   "kid": "Many men of Quraysh wished to marry Khadijah. But she liked Muhammad ﷺ! Was it because he was rich? No, he was not rich. It is told that she said why, and she spoke of {q} So they were married. He was about twenty-five years old, and they had a loving home.",
+   "adult": "She was a widow, wise and firm, and all her people would have been glad to marry her. It is told that she sent word to Muhammad ﷺ and gave her reasons: their kinship, his honour among his people, {q} He told his uncles, they went to her family, and the two were married. Most books say that he was twenty-five. For her age the books give different numbers, and none of them has a sound chain.",
+   "word": [
+    "Character",
+    "What a person is like inside."
+   ],
+   "think": "What makes someone a good person?"
+  },
+  {
+   "v": -26,
+   "when": "In Makkah, before prophethood",
+   "title": "A boy called Zayd",
+   "art": "zh_market",
+   "ssrc": "Ibn Hisham 1/247–248 (no chain); al-Isabah 8/102",
+   "kid": "One day Khadijah's nephew gave her a boy called Zayd. He was far from his family. Muhammad ﷺ grew fond of him, and Khadijah saw it. So she gave Zayd to him. And what did Muhammad ﷺ do? He set him free! Zayd grew up in their kind home.",
+   "adult": "Her nephew Hakim ibn Hizam came back from al-Sham with some slaves and told her to choose one. She chose Zayd ibn Harithah. When Muhammad ﷺ asked her for him, she gave him, and he set him free and took him as a son, as people did in those days. Ibn Hajar points out what came from this gift: because of her, Zayd was in that house when Islam began, and he was among the very first to believe.",
+   "word": [
+    "Free",
+    "Not owned by anyone."
+   ],
+   "think": "When did you notice what someone would like?"
   },
   {
    "v": -13,
-   "when": "About 13 BH (worked out: the first revelation)",
-   "title": "\"Allah will never disgrace you\"",
+   "when": "The night the revelation began",
+   "title": "Cover me!",
    "art": "ms_night",
+   "ssrc": "Sahih al-Bukhari 3",
    "quotes": [
     {
      "ar": "زَمِّلُونِي زَمِّلُونِي",
-     "en": "Cover me! Cover me!",
-     "by": "The Prophet ﷺ (Sahih al-Bukhari 3)"
+     "en": "Cover me, cover me!",
+     "by": "The Prophet ﷺ"
     },
     {
-     "ar": "كَلَّا وَاللَّهِ مَا يُخْزِيكَ اللَّهُ أَبَدًا، إِنَّكَ لَتَصِلُ الرَّحِمَ، وَتَحْمِلُ الكَلَّ، وَتَكْسِبُ المَعْدُومَ، وَتَقْرِي الضَّيْفَ، وَتُعِينُ عَلَى نَوَائِبِ الحَقِّ",
-     "en": "Never! By Allah, Allah will never disgrace you. You keep good relations with your family, you help those who cannot manage, you give to those who have nothing, you are generous to guests, and you help people through real hardships.",
-     "by": "Khadijah (Sahih al-Bukhari 3)"
+     "ar": "كَلَّا وَاللهِ مَا يُخْزِيكَ اللهُ أَبَدًا، إِنَّكَ لَتَصِلُ الرَّحِمَ، وَتَحْمِلُ الْكَلَّ، وَتَكْسِبُ الْمَعْدُومَ، وَتَقْرِي الضَّيْفَ، وَتُعِينُ عَلَى نَوَائِبِ الْحَقِّ",
+     "en": "Never! By Allah, Allah will never disgrace you. You keep the ties of family, you help the weak, you give to those who have nothing, you are generous to the guest, and you help people in true hardship.",
+     "by": "Khadijah"
     }
    ],
-   "kid": "The Prophet ﷺ used to go to the cave of Hira on a mountain near Makkah to worship Allah. One day the angel Jibril came to him there and said: Read! These were the first verses of the Qur'an. The Prophet ﷺ came home with his heart trembling and said: {q} Khadijah wrapped him up and comforted him. When he told her what had happened, she said: {q} Then she took him to her cousin Waraqah, who knew the old holy books, and Waraqah said it was the same angel who had come to Musa.",
-   "adult": "The Prophet ﷺ would go to the cave of Hira to devote himself to worship. There the angel Jibril came to him and commanded him to read, and the first verses of Surat al-Alaq (96:1–5) were revealed. He returned to Khadijah with his heart trembling, saying: {q} She covered him until his fear left him, and when he told her that he feared for himself, she said: {q} She took him to her cousin Waraqah ibn Nawfal, an old, blind man who had become a Christian and knew the earlier scriptures. Waraqah told him that this was the same angel Allah had sent to Musa, and wished he would be alive when his people drove him out.",
+   "kid": "The Prophet ﷺ used to stay alone in the cave of Hira and worship Allah. When his food was finished, he went home to Khadijah and took some more. Then one night the angel Jibril came to him! He hurried home with his heart shaking. {q} he said. They covered him until he felt calm. He told Khadijah everything. She was not in any doubt: {q}",
+   "adult": "For many nights at a time he ﷺ would worship in the cave of Hira, and then come back to Khadijah for food for as many nights again. When the angel had come to him with the first words of the Qur'an, he returned with his heart trembling: {q} When the fear had left him, he told her what had happened, and that he had been afraid for himself. She answered at once. She did not guess; she looked at the life he had led: {q}",
    "word": [
-    "Wahy",
-    "Revelation: the words Allah sent to His Prophets."
+    "Comfort",
+    "To help someone feel calm and safe."
    ],
-   "think": "Khadijah reminded the Prophet ﷺ of all the good he did. How can we comfort someone who is frightened or worried?",
-   "pg": ""
+   "think": "What do you say to a friend who is afraid?"
+  },
+  {
+   "v": -13,
+   "when": "Soon after that night",
+   "title": "To wise old Waraqah",
+   "art": "ms_books",
+   "ssrc": "Sahih al-Bukhari 3",
+   "quotes": [
+    {
+     "ar": "هَذَا النَّامُوسُ الَّذِي نَزَّلَ اللهُ عَلَى مُوسَى",
+     "en": "This is the angel whom Allah sent down to Musa.",
+     "by": "Waraqah ibn Nawfal"
+    }
+   ],
+   "kid": "Khadijah knew whom to ask! Her cousin Waraqah was very old, and he could no longer see. But he knew the books that came before. She took the Prophet ﷺ to him and asked him to listen. When Waraqah had heard it all, he said: {q} So it was true. Muhammad ﷺ was a prophet!",
+   "adult": "Khadijah took him to her cousin Waraqah ibn Nawfal, who had become a Christian before Islam and used to write from the Injil. He was an old man, and blind. He listened, and he knew what it was: {q} He wished that he were young again, to help when his people drove him out. Will they drive me out? asked the Prophet ﷺ. Yes, said Waraqah: no man has ever brought such a message without meeting enemies. Not long after this, Waraqah died.",
+   "word": [
+    "Injil",
+    "The book Allah gave to the prophet Isa, peace be upon him."
+   ],
+   "think": "Whom do you ask when you need good advice?"
+  },
+  {
+   "v": -12,
+   "when": "The first days of Islam",
+   "title": "The only house of Islam",
+   "art": "ad_house",
+   "ssrc": "Ibn Hisham 1/240; Usd al-Ghabah 7/80; Fath al-Bari 7/138",
+   "quotes": [
+    {
+     "ar": "وَكَانَتْ أَوَّلَ مَنْ آمَنَ بِاللَّهِ وَبِرَسُولِهِ",
+     "en": "She was the first to believe in Allah and in His Messenger.",
+     "by": "Ibn Ishaq"
+    }
+   ],
+   "kid": "Who believed first in the whole wide world? Khadijah! {q} On that first day there was only one house of Islam on the whole earth, and it was hers. Sometimes people said hurtful things to the Prophet ﷺ. Then he came home to Khadijah, and she made him feel better.",
+   "adult": "{q} The Muslims agree about this, writes Ibn al-Athir: no man and no woman came before her. Ibn Ishaq says that whenever people denied him and he came home sad, Allah lifted that sadness through her. She made him firm, she believed him, and she made the way people behaved seem small. As-Suhayli, whom Ibn Hajar quotes, noticed something lovely: on the first day there was no house of Islam on the face of the earth except hers.",
+   "word": [
+    "Believe",
+    "To be sure in your heart that something is true."
+   ],
+   "think": "How can you make your home a happy place to come back to?"
   },
   {
    "v": -8,
-   "when": "About 13 BH to 3 BH (worked out: in Makkah; the book gives no year)",
+   "when": "In Makkah (the books give no year)",
    "title": "Salam from her Lord",
    "art": "ah_milk",
+   "ssrc": "Sahih al-Bukhari 3820; Sahih Muslim 2432; al-Mustadrak 4856",
    "quotes": [
     {
-     "ar": "هَذِهِ خَدِيجَةُ قَدْ أَتَتْ مَعَهَا إِنَاءٌ فِيهِ إِدَامٌ، أَوْ طَعَامٌ أَوْ شَرَابٌ، فَإِذَا هِيَ أَتَتْكَ فَاقْرَأْ عَلَيْهَا السَّلَامَ مِنْ رَبِّهَا وَمِنِّي، وَبَشِّرْهَا بِبَيْتٍ فِي الجَنَّةِ مِنْ قَصَبٍ، لَا صَخَبَ فِيهِ، وَلَا نَصَبَ",
-     "en": "Here is Khadijah coming, with a dish of food or drink. When she reaches you, give her salam from her Lord and from me, and give her the good news of a house in Paradise made of hollow pearl, where there is no noise and no tiredness.",
-     "by": "Jibril, to the Prophet ﷺ (Sahih al-Bukhari 3820)"
+     "ar": "فَاقْرَأْ عَلَيْهَا السَّلَامَ مِنْ رَبِّهَا وَمِنِّي، وَبَشِّرْهَا بِبَيْتٍ فِي الْجَنَّةِ مِنْ قَصَبٍ لَا صَخَبَ فِيهِ وَلَا نَصَبَ",
+     "en": "…give her salam from her Lord and from me, and give her the good news of a house in Paradise made of hollow pearl, with no noise in it and no tiredness.",
+     "by": "The angel Jibril (Sahih al-Bukhari 3820)"
     }
    ],
-   "kid": "Khadijah believed, and she spent her wealth to help the Prophet ﷺ and the Muslims. Her home became a place of peace for him. One day, as she was bringing him some food, the angel Jibril came to the Prophet ﷺ and said: {q} Imagine: Allah Himself sent her salam!",
-   "adult": "Khadijah's house became the centre of the young Muslim community, a place of peace for the Prophet ﷺ, where Jibril often came with revelation. She spent her wealth for the cause of Islam. Her character so pleased Allah that He sent her a special greeting. Abu Hurayrah related that Jibril came to the Prophet ﷺ and said: {q}",
+   "kid": "One day Khadijah was bringing the Prophet ﷺ something to eat or drink. Before she got there, Jibril came! Khadijah is on her way, he told the Prophet ﷺ. When she comes, {q} Imagine it: Allah Himself sent her salam!",
+   "adult": "Jibril came and said that Khadijah was on her way with a dish of food or drink, and that when she arrived he ﷺ should {q} Another report, in al-Hakim, gives her answer: Allah is Peace, she said, and she sent salam back to Jibril and to the Prophet ﷺ. As-Suhayli thought about why the house has no noise and no tiredness. When he called her to Islam, she said yes gladly. He never had to raise his voice or grow tired over it, and so her reward is like what she did.",
    "word": [
     "Salam",
-    "Peace: the greeting of the Muslims, and of the people of Paradise."
+    "Peace, and the greeting of the Muslims."
    ],
-   "think": "Allah sent Khadijah salam because of her faith and her help. What good things could you do to help others?",
-   "pg": ""
+   "think": "What small kind thing could you carry to someone today?"
   },
   {
    "v": -5,
-   "when": "About 7 BH to 4 BH (worked out: the boycott)",
-   "title": "Patient in the valley",
-   "art": "sz_well",
-   "kid": "The leaders of Quraysh were angry that more and more people were becoming Muslim. So they stopped buying from or selling to the Prophet's ﷺ family, and his family had to live in a narrow valley for about three years. Food was very short, and sometimes people ate leaves. Khadijah had grown up rich and comfortable, but she stayed beside the Prophet ﷺ through all of it, patient and brave.",
-   "adult": "When the leaders of Quraysh saw Islam attracting more followers in spite of all they did, they declared a complete boycott of Banu Hashim, in about the seventh year of the mission, and the clan was confined in the valley known as Shi'b Abi Talib. It was so severe that children went hungry and adults ate the leaves of trees. Khadijah, raised in luxury in her father's wealthy home, bore the hardship with patience and courage beside the Prophet ﷺ, and the believers came out of the ordeal stronger and purer than before.",
+   "when": "The years in the valley",
+   "title": "Wheat for his aunt",
+   "art": "th_wheat",
+   "ssrc": "Ibn Hisham 1/353–354 (Ibn Ishaq, without a full chain)",
+   "kid": "The leaders of Makkah were angry. They would not sell anything to the Prophet ﷺ and his family! For two or three years the family stayed in a valley, and they were often hungry. Khadijah was there with him. It is told that her nephew Hakim tried to bring her wheat. Abu Jahl stopped him! But another man said: It is her own food. Let him go!",
+   "adult": "Ibn Ishaq says that this lasted two or three years, and that hardly anything reached them except in secret. People mention, he writes, that Abu Jahl caught Hakim ibn Hizam with a servant who was carrying wheat for his aunt Khadijah. She was with the Messenger of Allah ﷺ in the valley. Abu al-Bakhtari, who was not a Muslim, spoke up: it was her own food, so how could he keep it from her? She had been a rich woman all her life, and she shared the hunger with him.",
    "word": [
-    "Sabr",
-    "Patience: staying steady and trusting Allah when things are hard."
+    "Valley",
+    "Low land between hills."
    ],
-   "think": "Khadijah gave up her comfortable life without complaining. What helps you to be patient when things are hard?",
-   "pg": ""
+   "think": "How can you help someone whom others treat unfairly?"
   },
   {
    "v": -3,
-   "when": "About 3 BH (worked out: the Year of Sadness)",
-   "title": "Never forgotten",
+   "when": "About three years before the Hijra",
+   "title": "Goodbye, Khadijah",
    "art": "ad_dusk",
+   "ssrc": "Ibn Hisham 1/416; al-Mustadrak 4837; al-Isabah 8/101–102",
    "quotes": [
     {
-     "ar": "إِنِّي قَدْ رُزِقْتُ حُبَّهَا",
-     "en": "I was given love for her.",
-     "by": "The Prophet ﷺ, about Khadijah (Sahih Muslim 2435)"
-    },
-    {
-     "ar": "اللَّهُمَّ هَالَةَ",
-     "en": "O Allah, it is Hala!",
-     "by": "The Prophet ﷺ (Sahih al-Bukhari 3821)"
+     "ar": "وَكَانَتْ لَهُ وَزِيرَ صِدْقٍ عَلَى الْإِسْلَامِ، يَشْكُو إلَيْهَا",
+     "en": "She was a true helper to him in Islam, and he would tell her his troubles.",
+     "by": "Ibn Ishaq"
     }
    ],
-   "kid": "Soon after the boycott ended, Khadijah passed away. The Prophet ﷺ was very sad: that year is called the Year of Sadness. He never forgot her. He often talked about her, and he sent gifts of food to her friends. He said: {q} Years later, Khadijah's sister Hala came to his door and asked to come in. Her voice sounded so like Khadijah's that he was moved, and said: {q}",
-   "adult": "Khadijah died soon after the boycott ended, about three years before the Hijrah, and the Prophet ﷺ was heartbroken at the loss of the companion who had stood by him through the hardest years. In the same year his uncle Abu Talib died, and it came to be called the Year of Sadness. He would often speak of her and send portions of meat to her friends, and when Aishah once spoke jealously of her, he said: {q} Years later, in Madinah, her sister Hala bint Khuwaylid asked permission to come in, and he recognised in it Khadijah's way of asking, and was moved, saying: {q}",
+   "kid": "Then came a very sad year. The Prophet's ﷺ uncle Abu Talib died, and Khadijah died too. The old books say about her: {q} She was buried in Makkah, at a place called al-Hajun. He missed her very much. They had been together for about twenty-five years.",
+   "adult": "Khadijah and Abu Talib died in the same year, about three years before the Hijra. Ibn Ishaq writes of her: {q} She was buried at al-Hajun in Makkah, and he says that the Prophet ﷺ went down into her grave himself. Khawlah bint Hakim saw how empty the house had become for him. Yes, he said, she was the mother of the children and the lady of the house. Ibn Hajar calls the chain of that report strong, though the name of the Companion who told it is missing.",
    "word": [
-    "Wafa",
-    "Loyalty: staying faithful to someone, even after they are gone."
+    "Grave",
+    "The place where someone is buried."
    ],
-   "think": "The Prophet ﷺ kept being kind to Khadijah's friends long after she died. How can we stay loyal to people we love?",
-   "pg": ""
+   "think": "What helps when you miss someone?"
+  },
+  {
+   "v": 2,
+   "when": "2 AH, after Badr",
+   "title": "The necklace",
+   "art": "uh_jewels",
+   "ssrc": "Ibn Hisham 1/653; Musnad Ahmad 26362 (good chain)",
+   "quotes": [
+    {
+     "ar": "إنْ رَأَيْتُمْ أَنْ تُطْلِقُوا لَهَا أَسِيرَهَا، وَتَرُدُّوا عَلَيْهَا مَالَهَا، فَافْعَلُوا",
+     "en": "If you think it right to free her captive for her and to give her back what is hers, then do so.",
+     "by": "The Prophet ﷺ"
+    }
+   ],
+   "kid": "Years later there was a battle at Badr. The husband of the Prophet's ﷺ daughter Zaynab was caught. To set him free, Zaynab sent her necklace. The Prophet ﷺ knew it at once! Khadijah had given it to Zaynab on her wedding day. His heart became very soft. He said to his Companions: {q} Yes, Messenger of Allah! they said.",
+   "adult": "A'ishah told this. Zaynab was still in Makkah, and her husband Abu al-As, who was not yet a Muslim, was a captive after Badr. The money that she sent for him had a necklace with it, the one that Khadijah had given her when she was married. When the Prophet ﷺ saw it, he was deeply moved. He did not give an order. He asked: {q} They freed Abu al-As and sent the necklace back to her.",
+   "word": [
+    "Captive",
+    "Someone caught in a war."
+   ],
+   "think": "What do you have that reminds you of someone you love?"
+  },
+  {
+   "v": 4,
+   "when": "In Madinah",
+   "title": "For Khadijah's friends",
+   "art": "ar_food",
+   "ssrc": "Sahih al-Bukhari 3818; Sahih Muslim 2435; Musnad Ahmad 24864",
+   "quotes": [
+    {
+     "ar": "إِنَّهَا كَانَتْ، وَكَانَتْ، وَكَانَ لِي مِنْهَا وَلَدٌ",
+     "en": "She was, and she was… and I had children from her.",
+     "by": "The Prophet ﷺ (Sahih al-Bukhari 3818)"
+    }
+   ],
+   "kid": "The Prophet ﷺ never forgot Khadijah. When he had a sheep to eat, he cut the meat and sent some to Khadijah's friends! He talked about her a lot. A'ishah said that it was as if there were no other woman in the world. And he told her: {q}",
+   "adult": "A'ishah tells this about herself, and very honestly. She had never seen Khadijah, yet she felt jealous of her more than of anyone, because he ﷺ spoke of her so often. He would have a sheep slaughtered and send the pieces to Khadijah's friends. When she said something about it, he answered: {q} In the Musnad he says what she had been to him: she believed in him when people did not, she held him truthful when people called him a liar, and she shared her wealth with him when people kept theirs back.",
+   "word": [
+    "Loyal",
+    "Always staying true to someone."
+   ],
+   "think": "How can you be kind to the friends of someone you love?"
+  },
+  {
+   "v": 5,
+   "when": "In Madinah",
+   "title": "A voice at the door",
+   "art": "zh_door",
+   "ssrc": "Sahih al-Bukhari 3821; Sahih Muslim 2437",
+   "quotes": [
+    {
+     "ar": "اللَّهُمَّ هَالَةَ",
+     "en": "O Allah, let it be Halah!",
+     "by": "The Prophet ﷺ"
+    }
+   ],
+   "kid": "One day someone at the door asked to come in. The Prophet ﷺ stopped. That voice! It sounded just like Khadijah. But who was it? {q} he said. And yes, it was Halah, Khadijah's sister! He was so happy to hear her.",
+   "adult": "Khadijah's sister Halah bint Khuwaylid came and asked to come in. It was the way Khadijah used to ask, and her voice was like her sister's. It moved him ﷺ deeply. {q} he said. Khadijah had died years before, and still one voice at a door was enough to bring her back to his mind. Muslim's telling adds that he was glad.",
+   "word": [
+    "Sister",
+    "A girl or woman with the same mother or father as you."
+   ],
+   "think": "Whose voice makes you happy?"
+  },
+  {
+   "v": 6,
+   "when": "In Madinah",
+   "title": "An old friend comes",
+   "art": "ae_lamp",
+   "ssrc": "al-Mustadrak 40 (al-Hakim and al-Dhahabi: sound)",
+   "quotes": [
+    {
+     "ar": "إِنَّهَا كَانَتْ تَأْتِينَا زَمَنَ خَدِيجَةَ، وَإِنَّ حُسْنَ الْعَهْدِ مِنَ الْإِيمَانِ",
+     "en": "She used to come to us in the time of Khadijah, and keeping old ties well is part of faith.",
+     "by": "The Prophet ﷺ"
+    }
+   ],
+   "kid": "An old woman came to visit. How are you all? the Prophet ﷺ asked her. How have you been since we left? He was so warm and kind to her! When she had gone, A'ishah asked him about it. He said: {q}",
+   "adult": "The old woman said that her name was Jaththamah. No, he told her, you are Hassanah, which has a beautiful meaning. He asked how she was, how her people were and how they had been since he left. A'ishah wondered why he gave an old woman such a welcome. He said: {q} This was the love that Khadijah left behind. It reached even the people who used to knock at her door.",
+   "word": [
+    "Faith",
+    "Believing in Allah, and living by it."
+   ],
+   "think": "Which old friend could you say hello to?"
   }
  ],
  "lessons": [
   {
-   "t": "Be honest in work",
-   "d": "Khadijah's business grew because she chose honest people."
+   "t": "Be a comfort",
+   "d": "Khadijah calmed the Prophet ﷺ when he was afraid."
   },
   {
-   "t": "Comfort the frightened",
-   "d": "She reminded the Prophet ﷺ of the good he did."
+   "t": "Look at good character",
+   "d": "She chose him because he was honest and kind."
   },
   {
-   "t": "Give for Allah",
-   "d": "She spent her wealth to help Islam."
+   "t": "Be quick to say yes to the truth",
+   "d": "She was the first of all people to believe."
   },
   {
-   "t": "Stay loyal",
-   "d": "The Prophet ﷺ never forgot her."
+   "t": "Share what you have",
+   "d": "She helped him with her wealth and went through the hard years with him."
+  },
+  {
+   "t": "Remember old friends",
+   "d": "The Prophet ﷺ sent gifts to Khadijah's friends for years."
   }
  ],
  "quiz": [
   {
-   "q": "What was Khadijah's work in Makkah?",
+   "q": "What was the work of Khadijah?",
    "o": [
-    "She was a teacher",
-    "She ran a big trading business",
-    "She was a poet",
-    "She kept sheep"
+    "She was a trader",
+    "She was a shepherd",
+    "She made swords",
+    "She wrote books"
    ],
-   "a": 1,
-   "why": "Her caravans went as far as Syria."
+   "a": 0,
+   "why": "Her goods travelled all the way to al-Sham."
+  },
+  {
+   "q": "What did the Prophet ﷺ say when he came home from the cave?",
+   "o": [
+    "Bring me food!",
+    "Open the door!",
+    "Cover me, cover me!",
+    "Where is Zayd?"
+   ],
+   "a": 2,
+   "why": "Khadijah comforted him until he was calm."
   },
   {
    "q": "Who was the first person to believe in the Prophet ﷺ?",
    "o": [
+    "Bilal",
     "Khadijah",
-    "Abu Bakr",
     "Umar",
-    "Bilal"
-   ],
-   "a": 0,
-   "why": "She believed in him from the very first day."
-  },
-  {
-   "q": "What did Khadijah say when the Prophet ﷺ came home from Hira afraid?",
-   "o": [
-    "Run away",
-    "Stay home",
-    "Allah will never disgrace you",
-    "Go to the market"
-   ],
-   "a": 2,
-   "why": "She reminded him of all the good he did."
-  },
-  {
-   "q": "Who sent Khadijah salam?",
-   "o": [
-    "The king of Abyssinia",
-    "Abu Talib",
-    "Her sister Hala",
-    "Her Lord, and the angel Jibril"
-   ],
-   "a": 3,
-   "why": "Jibril brought the greeting to the Prophet ﷺ."
-  },
-  {
-   "q": "What is the year she passed away called?",
-   "o": [
-    "The Year of the Elephant",
-    "The Year of Sadness",
-    "The Year of Delegations",
-    "The Year of the Trench"
+    "Hamzah"
    ],
    "a": 1,
-   "why": "Abu Talib also passed away that year."
+   "why": "No man and no woman came before her."
+  },
+  {
+   "q": "What good news did Jibril bring for Khadijah?",
+   "o": [
+    "A new camel",
+    "A long journey",
+    "A bag of gold",
+    "A house in Paradise"
+   ],
+   "a": 3,
+   "why": "It is a house with no noise and no tiredness."
+  },
+  {
+   "q": "To whom did the Prophet ﷺ send meat?",
+   "o": [
+    "Khadijah's friends",
+    "The king of Persia",
+    "Abu Jahl",
+    "Nobody"
+   ],
+   "a": 0,
+   "why": "He never forgot her."
   }
  ],
  "order": [
   {
-   "t": "A businesswoman of Makkah",
-   "y": "Before Islam"
+   "t": "The trader of Makkah",
+   "y": "Before prophethood"
   },
   {
-   "t": "A marriage full of blessing",
-   "y": "About 28 BH"
-  },
-  {
-   "t": "\"Allah will never disgrace you\"",
+   "t": "Cover me!",
    "y": "The first revelation"
   },
   {
-   "t": "Patient in the valley",
-   "y": "The boycott"
+   "t": "Wheat for his aunt",
+   "y": "The years in the valley"
   },
   {
-   "t": "Never forgotten",
-   "y": "The Year of Sadness"
+   "t": "Goodbye, Khadijah",
+   "y": "3 years before the Hijra"
+  },
+  {
+   "t": "The necklace",
+   "y": "2 AH"
   }
  ],
  "orderShow": [
-  3,
-  0,
+  2,
   4,
-  1,
-  2
- ],
- "src": "Great Women of Islam",
- "tnote": "Retold in simple words from Mahmood Ahmad Ghadanfar's English book Great Women of Islam. Where the Arabic words were found in the books of hadith and seerah, they are shown too."
+  0,
+  3,
+  1
+ ]
 }

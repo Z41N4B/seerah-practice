@@ -5,241 +5,293 @@
  "born": -53,
  "died": 20,
  "rad": "رضي الله عنها",
- "pages": "384–391",
+ "src": "From Sahih Muslim, Musnad Ahmad and Ibn Hisham's Sirah",
+ "tnote": "Written from the classical books, in simple words: Sahih al-Bukhari (2753, 3527, 3720 and 4771), Sahih Muslim (205), Musnad Ahmad (1409 and 1418), the Sirah of Ibn Hisham (volume 2, pages 97, 228 and 334), al-Tabaqat of Ibn Sa'd (volume 8, page 34), the Mustadrak of al-Hakim (6864 and 6867), al-Isti'ab (al-Bajawi edition: volume 4, page 1873; al-Turki edition: volume 1, page 85), Usd al-Ghabah (volume 7, page 171), al-Isabah (volume 8, pages 213–214), Siyar A'lam al-Nubala (volume 2, pages 269–271), al-Rawd al-Unuf (volume 6, page 324) and Fath al-Bari (volume 6, page 248). She died in 20 AH, aged seventy-three. She is the Prophet's ﷺ aunt, and not Safiyyah bint Huyayy, his wife. The joke about old women and Paradise is left out: the old report does not say that it was about her.",
  "cover": {
   "art": "sf_fort",
-  "kid": "Meet Safiyyah bint Abd al-Muttalib, the aunt of the Prophet ﷺ! She was wise, strong and brave, and the mother of al-Zubayr ibn al-Awwam, the Prophet's ﷺ special helper. She was nearly sixty when she went out with the Muslims to the battle of Uhud. The book's heading says: {q} Come and follow her story, one scene at a time.",
-  "adult": "Who is this lady of sound judgement and calm good sense, whom men took into account a thousand times over? Who is this brave Companion who was the first woman to kill an idolater in Islam? Who is this firm woman who brought up for the Muslims the first horseman to draw a sword in the way of Allah? She is Safiyyah bint Abd al-Muttalib al-Hashimiyya al-Qurashiyya, the aunt of the Messenger of Allah ﷺ. The chapter's heading: {q}",
-  "facts": [
-   "Aunt of the Prophet ﷺ",
-   "Mother of al-Zubayr ibn al-Awwam",
-   "Defended the women and children at the Trench",
-   "Book pages 384–391"
-  ],
   "quotes": [
    {
-    "ar": "صفية أول امرأة مسلمة قتلت مشركاً دفاعاً عن دين الله",
-    "en": "Safiyyah was the first Muslim woman to kill an idolater, in defence of the religion of Allah.",
-    "by": "The heading of the chapter"
+    "ar": "وَلَقَدْ وَجَدَتْ عَلَى مَصْرَعِ أَخِيْهَا حَمْزَةَ، وَصَبَرَتْ، وَاحْتَسَبَتْ",
+    "en": "She grieved when her brother Hamzah was killed, and she was patient and hoped for the reward of Allah.",
+    "by": "al-Dhahabi"
    }
+  ],
+  "kid": "Safiyyah was the Prophet's ﷺ aunt, the sister of brave Hamzah and the mother of brave al-Zubayr. And she was brave and strong herself! But she was also patient when she was very sad. An old book says about her: {q}",
+  "adult": "Safiyyah was a daughter of Abd al-Muttalib, a full sister of Hamzah and the mother of al-Zubayr ibn al-Awwam. Al-Dhahabi holds that she was the only one of the Prophet's ﷺ aunts to become a Muslim; others count Arwa too. The books tell us little about her, but what they tell shows a strong woman. {q}",
+  "facts": [
+   "The Prophet's ﷺ aunt",
+   "Sister of Hamzah",
+   "Mother of al-Zubayr",
+   "Buried in al-Baqi'"
   ]
  },
  "scenes": [
   {
-   "v": -40,
-   "when": "About 50 BH to 13 BH (worked out: before the Prophet ﷺ was sent; the book gives no year)",
-   "pg": "384–385",
-   "title": "Bringing up a hero",
-   "art": "sd_quiver",
-   "quotes": [
-    {
-     "ar": "من قال قد أبغضته فقد كذب... وإنما أضربه لكي يلب... ويهزم الجيش ويأتي بالسلب",
-     "en": "Whoever says I hate him has lied... I am only hard on him so that he grows up wise... and defeats armies, and comes home with the spoils.",
-     "by": "Safiyyah, in a short poem about her son"
-    }
-   ],
-   "kid": "Safiyyah came from the noblest family. Her father was Abd al-Muttalib, the grandfather of the Prophet ﷺ and the leader of Quraysh. Her mother was Hala, the sister of Aminah, the Prophet's ﷺ mother. Her second husband was al-Awwam, the brother of Khadijah, and her son was al-Zubayr ibn al-Awwam. Her husband died and left her with little al-Zubayr. She brought him up to be tough and brave, to ride horses and to fight. She gave him arrows and bows to play with, and made him face anything scary. If she saw him hesitate, she was strict with him, so much so that one of his uncles told her off and said: That is not how to treat a child! She answered with a little poem: {q}",
-   "adult": "Glory surrounded Safiyyah bint Abd al-Muttalib on every side. Her father was Abd al-Muttalib ibn Hashim, the grandfather of the Prophet, the leader of Quraysh and its obeyed master. Her mother was Hala bint Wahb, the sister of Aminah bint Wahb, the mother of the Messenger. Her first husband was al-Harith ibn Harb, the brother of Abu Sufyan ibn Harb, the leader of Banu Umayya, and he died. Her second husband was al-Awwam ibn Khuwaylid, the brother of Khadijah bint Khuwaylid, the lady of the women of the Arabs in the Jahiliyyah and the first of the Mothers of the Believers in Islam. Her son was al-Zubayr ibn al-Awwam, the special helper of the Messenger of Allah ﷺ. After this nobility, is there any nobility souls aspire to other than the nobility of faith?! Her husband al-Awwam ibn Khuwaylid died and left her a small child, her son al-Zubayr. She brought him up hard and tough, raised him on horsemanship and war, and made his games the sharpening of arrows and the mending of bows. She made a habit of throwing him into every frightening place and pushing him into every danger. If she saw him hold back or hesitate, she struck him hard, until one of his uncles reproached her for it, saying: this is not how a child is struck; you strike him like one who hates him, not like a mother. She answered in verse: {q}",
-   "word": [
-    "Tarbiya",
-    "Bringing up a child well."
-   ],
-   "think": "Safiyyah wanted her son to be strong and brave. What good things do our parents want us to become?"
-  },
-  {
-   "v": -13,
-   "when": "About 13 BH to 1 BH (worked out: early in Makkah)",
-   "pg": "385–386",
-   "title": "I cannot help you against Allah",
+   "v": -30,
+   "when": "In Makkah, before Islam",
+   "title": "A strong family",
    "art": "makkah",
+   "ssrc": "al-Isti'ab 4/1873; Siyar 2/269–270; al-Isabah 8/213–214 (history)",
+   "kid": "Safiyyah grew up in Makkah. Her father was Abd al-Muttalib, the grandfather of the Prophet ﷺ. Her brother was Hamzah. So she was the Prophet's ﷺ aunt, but she was only about as old as he was! When she grew up she had sons. One of them was al-Zubayr, and he became a great hero.",
+   "adult": "She was seventy-three when she died in 20 AH, so she was about the same age as the Prophet ﷺ. Her mother was Halah, of Banu Zuhrah, the clan of the Prophet's ﷺ mother. Safiyyah's first husband died. Then she married al-Awwam ibn Khuwaylid, the brother of Khadijah, and had three sons with him: al-Zubayr, al-Sa'ib and Abd al-Ka'bah.",
+   "word": [
+    "Aunt",
+    "The sister of your father or mother."
+   ],
+   "think": "What do you like about your aunts and uncles?"
+  },
+  {
+   "v": -10,
+   "when": "On the hill of al-Safa, in the first years of Islam",
+   "title": "He called her name",
+   "art": "ah_hills",
+   "ssrc": "Sahih Muslim 205; Sahih al-Bukhari 2753, 3527 and 4771",
    "quotes": [
     {
-     "ar": "يا فاطمة بنت محمد، يا صفية بنت عبد المطلب، يا بني عبد المطلب، إني لا أملك لكم من الله شيئاً",
-     "en": "O Fatimah, daughter of Muhammad! O Safiyyah, daughter of Abd al-Muttalib! O sons of Abd al-Muttalib! I cannot do anything for you against Allah.",
+     "ar": "يَا فَاطِمَةُ بِنْتَ مُحَمَّدٍ! يَا صَفِيَّةُ بِنْتَ عَبْدِ الْمُطَّلِبِ! يَا بَنِي عَبْدِ الْمُطَّلِبِ! لَا أَمْلِكُ لَكُمْ مِنَ اللَّهِ شَيْئًا. سَلُونِي مِنْ مَالِي مَا شِئْتُمْ",
+     "en": "Fatimah, daughter of Muhammad! Safiyyah, daughter of Abd al-Muttalib! Children of Abd al-Muttalib! I can do nothing for you against Allah. Ask me for whatever you like of my wealth.",
      "by": "The Prophet ﷺ"
     }
    ],
-   "kid": "When Allah sent His Prophet ﷺ with guidance and the true religion, He told him to start with his own close family. So the Prophet ﷺ gathered the family of Abd al-Muttalib, women and men, old and young, and said to them: {q} Then he invited them to believe in Allah and to accept his message. Some of them came to the light of Allah, and some turned away. Safiyyah was among the very first group of believers. When Allah gave His Prophet ﷺ and the believers permission to move to Madinah, this noble lady of Banu Hashim left Makkah and all her happy memories behind, and went to Madinah, taking her religion to Allah and His Messenger ﷺ.",
-   "adult": "When Allah sent His Prophet with the religion of guidance and truth, and sent him as a warner and a bringer of good news to people, and ordered him to begin with his nearest kin, he gathered the family of Abd al-Muttalib, their women and their men, their elders and their young, and addressed them, saying: {q} Then he called them to believe in Allah and urged them to accept his message. Some of them came to the divine light and some turned away from its brightness. Safiyyah bint Abd al-Muttalib was in the first group of the believers, the affirmers of the truth. Then Safiyyah joined the procession of light, she and her young son al-Zubayr ibn al-Awwam, and suffered what the first Muslims suffered of the cruelty and tyranny of Quraysh. When Allah permitted His Prophet and the believers with him to emigrate to Madinah, the Hashimi lady left Makkah behind her with all its sweet memories and its proud history, and headed for Madinah, emigrating with her religion to Allah and His Messenger.",
+   "kid": "Allah told the Prophet ﷺ to warn his own family first. So he stood on the hill of al-Safa and called. He called his daughter by her name, and he called his aunt by her name too! {q} That means: it is not enough to be the family of the Prophet ﷺ. Each of us has to believe and do good.",
+   "adult": "It was when the verse about warning his nearest family was sent down (Qur'an 26:214). {q} In al-Bukhari's version he calls her the aunt of the Messenger of Allah, and says the same to her as to all of Quraysh. He would gladly share his money with those he loved. But nobody could believe in their place.",
    "word": [
-    "Ahl",
-    "Family. The Prophet ﷺ began by inviting his own family to Islam."
+    "Warn",
+    "To tell someone about a danger."
    ],
-   "think": "The Prophet ﷺ told his own family that only their own faith and deeds would help them with Allah. What does that teach us?"
+   "think": "What good thing can nobody else do for you?"
+  },
+  {
+   "v": 1,
+   "when": "From Makkah to Madinah",
+   "title": "With her son to Madinah",
+   "art": "sd_road",
+   "ssrc": "al-Tabaqat 8/34; al-Isabah 8/214; Siyar 2/270 (history)",
+   "kid": "Safiyyah became a Muslim. She gave the Prophet ﷺ her promise, and she left Makkah for Madinah. Her son al-Zubayr went too. The old books do not tell us what happened on the way. But we know that she was one of the first women to make this journey!",
+   "adult": "I do not know, writes al-Dhahabi, whether she became a Muslim with her brother Hamzah or with her son al-Zubayr. He counts her among the first women who emigrated. Ibn Sa'd says that she gave the Prophet ﷺ her pledge, and Ibn Hajar that she made the journey with al-Zubayr. More than this we did not find.",
+   "word": [
+    "Promise",
+    "When you say you will surely do something."
+   ],
+   "think": "Which promise is important to you?"
   },
   {
    "v": 3,
-   "when": "About 3 AH (worked out: Uhud)",
-   "pg": "386–387",
-   "title": "Have you run from the Messenger of Allah?",
-   "art": "ar_uhud",
+   "when": "At Uhud, 3 AH",
+   "title": "Two cloths for Hamzah",
+   "art": "tq_shroud",
+   "ssrc": "Musnad Ahmad 1418 (good chain)",
    "quotes": [
     {
-     "ar": "ويحكم، أنهزمتم عن رسول الله؟!!",
-     "en": "Shame on you! Have you run away from the Messenger of Allah?!!",
+     "ar": "هَذَانِ ثَوْبَانِ جِئْتُ بِهِمَا لِأَخِي حَمْزَةَ",
+     "en": "These are two cloths that I have brought for my brother Hamzah.",
      "by": "Safiyyah"
     }
    ],
-   "kid": "Even though Safiyyah was nearly sixty, she has stories of courage that history still praises. On the day of Uhud she went out with a group of women to help the Muslim army. She carried water, gave drinks to the thirsty, sharpened arrows and mended bows. She also wanted to watch the battle closely, because her nephew Muhammad ﷺ was there, her brother Hamzah, the lion of Allah, was there, and her son al-Zubayr was there. When she saw the Muslims scattering away from the Prophet ﷺ, with only a few left around him, and the idolaters close to reaching him, she threw down her water bag and rushed forward like a lioness protecting her cubs. She grabbed a spear from one of the Muslims who was running away, and went forward through the rows, calling out to the Muslims: {q}",
-   "adult": "Although the great lady was then nearly sixty years of age, there are stands of hers in the fields of jihad that history still tells of with praise and admiration. It is enough for us to mention two of them: the first was on the day of Uhud, and the second on the day of the Trench. As for Uhud, she went out with the army of the Muslims with a group of women, striving in the way of Allah. She carried water, gave drink to the thirsty, sharpened arrows and mended bows. She also had another aim: to follow the battle with all her senses. No wonder: in its field was her nephew Muhammad, the Messenger of Allah; her brother Hamzah ibn Abd al-Muttalib, the lion of Allah; and her son al-Zubayr ibn al-Awwam, the special helper of the Prophet of Allah. And in the battle was the fate of Islam itself, which she had embraced willingly and for which she had emigrated hoping for reward, and through which she had seen the way to Paradise. When she saw the Muslims falling away from the Messenger of Allah ﷺ, with only a few of them left, and saw the idolaters about to reach the Prophet and finish him, she threw her water skin to the ground and rushed like a lioness whose cubs have been attacked. She snatched the spear from the hand of one of those running away, and went on splitting the ranks with it, striking faces with its point, and roaring at the Muslims: {q}",
+   "kid": "At Uhud, Safiyyah's brother Hamzah was killed. She came hurrying along. The Prophet ﷺ did not want her to see something so sad, and al-Zubayr ran to stop her. But she was strong, and she pushed him away! The Messenger of Allah ﷺ wants you to stop, he said. And she stopped at once. {q} Beside Hamzah lay a man of the Ansar who had no cloth. So they gave one to Hamzah and one to him.",
+   "adult": "Al-Zubayr told it himself. The woman, the woman! called the Prophet ﷺ, when he saw someone hurrying towards the fallen. Al-Zubayr saw that it was his mother. She pushed him in the chest, for she was a strong woman, until he told her that the Messenger of Allah ﷺ insisted. Then she stood still. {q} Next to Hamzah lay a man of the Ansar without a shroud. It did not seem right to give Hamzah two and him none. So each had one, and because one cloth was larger, they drew lots.",
    "word": [
-    "Shaja'a",
-    "Courage: being brave, even when you are afraid."
+    "Shroud",
+    "The cloth in which a person is buried."
    ],
-   "think": "Safiyyah was nearly sixty, but she ran forward to protect the Prophet ﷺ. Where did her courage come from?"
+   "think": "When was it hard for you to stop, and you did it anyway?"
   },
   {
    "v": 3,
-   "when": "About 3 AH (worked out: Uhud)",
-   "pg": "387–388",
-   "title": "Content with what Allah decides",
+   "when": "At Uhud, 3 AH",
+   "title": "I will be patient",
    "art": "jh_grave",
+   "ssrc": "Ibn Hisham 2/97 (no full chain); Usd al-Ghabah 7/171",
    "quotes": [
     {
-     "ar": "المرأة يا زبير... المرأة يا زبير...",
-     "en": "The woman, Zubayr... the woman, Zubayr...",
-     "by": "The Prophet ﷺ"
-    },
-    {
-     "ar": "خل سبيلها يا زبير",
-     "en": "Let her through, Zubayr.",
-     "by": "The Prophet ﷺ"
-    },
-    {
-     "ar": "إن ذلك في الله... لقد رضيت بقضاء الله... والله لأصبرن، ولأحتسبن إن شاء الله",
-     "en": "That was for the sake of Allah... I am content with what Allah has decided... By Allah, I will be patient, and hope for my reward from Allah, if Allah wills.",
+     "ar": "لَأَحْتَسِبَنَّ وَلَأَصْبِرَنَّ إنْ شَاءَ اللَّهُ",
+     "en": "I will hope for the reward of Allah and be patient, if Allah wills.",
      "by": "Safiyyah"
     }
    ],
-   "kid": "When the Prophet ﷺ saw her coming, he was afraid she would see her brother Hamzah lying martyred, and that the enemy had treated his body very badly. So he pointed to her son al-Zubayr and said: {q} Al-Zubayr went to her and said: Mother, stay back! Stay back, mother! She said: Move aside! He said: The Messenger of Allah ﷺ tells you to go back. She said: Why? I have heard what was done to my brother, and that was for the sake of Allah. The Prophet ﷺ said: {q} So he let her go. When the battle was over, Safiyyah stood by her brother Hamzah and saw what had been done to him. She asked Allah to forgive him, and said: {q}",
-   "adult": "When the Prophet ﷺ saw her coming, he feared she would see her brother Hamzah lying slain, the idolaters having mutilated him in the most hideous way. So he pointed to her son al-Zubayr, saying: {q} Al-Zubayr came up to her and said: mother, away... away, mother. She said: move aside, may you have no mother. He said: the Messenger of Allah orders you to go back. She said: and why?! It has reached me that my brother has been mutilated, and that was for Allah. The Messenger said to him: {q} and he let her through. When the battle had laid down its burdens, Safiyyah stood over her brother Hamzah and found that his belly had been split open, his liver taken out, his nose cut off, his ears cut off, and his face disfigured. She asked Allah to forgive him and began saying: {q}",
+   "kid": "Another old book tells us what she said that day. She was so sad about her brother! But she said: {q} Then they let her go to him. She made dua for Hamzah and asked Allah to forgive him.",
+   "adult": "Ibn Ishaq has another telling, without a full chain. Here al-Zubayr asks her to turn back, and she answers that she already knows what happened to her brother, and that it was for the sake of Allah. {q} Let her go to him, said the Prophet ﷺ. She looked at her brother and prayed for him, said that we belong to Allah and return to Him, and asked forgiveness for him. Then he was buried.",
    "word": [
-    "Rida",
-    "Being content with what Allah has decided."
+    "Patient",
+    "Staying calm, even when it is hard."
    ],
-   "think": "Safiyyah was terribly sad, but she said she was content with Allah's decision. How can we be patient when something sad happens?"
+   "think": "What helps you when you are sad?"
   },
   {
    "v": 5,
-   "when": "About 5 AH (worked out: the Trench)",
-   "pg": "388–391",
-   "title": "At Hassan's fort",
-   "art": "sf_fort",
-   "quotes": [
-    {
-     "ar": "قد علمنا أن محمداً لم يكن ليترك النساء والأطفال من غير حماة",
-     "en": "We should have known that Muhammad would not leave the women and children without anyone to protect them.",
-     "by": "Some of the Jews of Banu Qurayzah, to each other"
-    }
-   ],
-   "kid": "Whenever the Prophet ﷺ went out to battle, he would put the women and children in the forts, so that no enemy could attack them in Madinah while the men were away. At the battle of the Trench, he put his wives, his aunt Safiyyah and other Muslim women and children in the fort of Hassan ibn Thabit, one of the strongest and hardest to reach forts in Madinah. The Muslim men were out at the edges of the trench, facing Quraysh and their allies. In the darkness before dawn, Safiyyah saw a shadow moving. She listened and looked hard, and saw a man from the Jews coming up to the fort, walking around it to find out who was inside. She realised he was a spy, sent to find out whether there were any men in the fort to protect it, or only women and children. She thought: The Jews of Banu Qurayzah have broken their promise to the Messenger of Allah ﷺ and joined Quraysh against the Muslims. There is no Muslim man here to defend us, and the Prophet ﷺ and his companions are far away facing the enemy. If this enemy of Allah tells his people the truth, they will attack the women and children, and that would be a disaster for the Muslims. So she tied her headscarf tight, tied up her clothes, took a tent pole on her shoulder, and went down to the gate of the fort. She opened it a little, very carefully, and watched the enemy closely. When he came close enough, she struck him hard on the head, again and again, until he could not get up. When the other men of Banu Qurayzah, waiting below, saw what had happened to their spy, they said: {q} And they went away. May Allah be pleased with Safiyyah bint Abd al-Muttalib. She was a wonderful example for Muslim women: she brought up her only son well, she was patient when she lost her brother, and in hard times she showed she was wise, firm and brave. And history wrote in its brightest pages that she was the first woman in Islam to kill an idolater.",
-   "adult": "As for her stand on the day of the Trench, there is a story about it that shows the cleverness, intelligence, courage and firmness woven into her; here is her news as the books of history keep it. It was the way of the Messenger of Allah ﷺ, whenever he resolved on a campaign, to put the women and children in the forts, for fear that Madinah would be attacked treacherously while its protectors were away. On the day of the Trench he put his women, his aunt and a group of the women of the Muslims in a fort of Hassan ibn Thabit's that he had inherited from his fathers, one of the strongest forts of Madinah and the hardest to reach. While the Muslims were stationed at the edges of the Trench facing Quraysh and its allies, busy with the women and children by facing the enemy, Safiyyah bint Abd al-Muttalib saw a figure moving in the dark of dawn. She listened closely and looked hard, and there was a man of the Jews coming to the fort, and he began walking around it, feeling out the news of who was in it. She realised that he was a spy for Banu Qurayzah come to learn whether in the fort there were men to defend those inside, or whether it held nothing within its walls but women and children. She said to herself: the Jews of Banu Qurayzah have broken the covenant between them and the Messenger of Allah ﷺ and backed Quraysh and its allies against the Muslims; there is no one of the Muslims between us and them to defend us, and the Messenger of Allah and those with him are stationed facing the enemy. If the enemy of Allah manages to carry the truth of our situation to his people, the Jews will take the women captive and enslave the children, and it will be a catastrophe for the Muslims. At that she hurried to her head covering and wrapped it on her head, and went to her clothes and tied them round her waist, and took a tent pole on her shoulder, and went down to the gate of the fort and opened it a crack, carefully and skilfully, and began watching the enemy of Allah through it, alert and wary. When she was certain that he had come to a place where she could reach him, she charged at him with a fierce, firm charge and struck him with the pole on his head and threw him to the ground; then she followed the first blow with a second and a third until she had finished him, and his breath went still between his ribs. Then she hurried to him, cut off his head with a knife she had with her, and threw the head from the top of the fort, so that it rolled down its slopes until it came to rest in front of the Jews who were waiting below. When the Jews saw their companion's head, some of them said to others: {q} Then they went back the way they had come. May Allah be pleased with Safiyyah bint Abd al-Muttalib. She was an ideal example for the Muslim woman: she brought up her only son and brought him up well; she was struck in her brother and was beautifully patient; hardships tested her and found her a firm, sensible, brave woman. And history wrote in the brightest of its pages that Safiyyah bint Abd al-Muttalib was the first woman to kill an idolater in Islam.",
+   "when": "In a fort in Madinah, the Trench, 5 AH",
+   "title": "Little boys on the lookout",
+   "art": "br_fort",
+   "ssrc": "Sahih al-Bukhari 3720; Musnad Ahmad 1409 (sound chain); Ibn Hisham 2/228",
+   "kid": "A big army came to Madinah. The men stood at the trench, and the women and children were in a strong fort. Safiyyah's little grandson Abdullah was there with his friend Umar. They wanted to see! So first one boy lifted up the other, and then they changed places. Then Abdullah saw his father on his horse! It was al-Zubayr, Safiyyah's son, riding out to bring news to the Prophet ﷺ.",
+   "adult": "Abdullah ibn al-Zubayr remembered all his life how he and Umar ibn Abi Salamah took turns lifting each other up in the fort of Hassan, and how he recognised his father riding past. This report does not name Safiyyah; Ibn Ishaq says that she was in that fort. The Prophet ﷺ had asked who would bring him news. When al-Zubayr came back, he ﷺ said to him: may my father and my mother be your ransom.",
    "word": [
-    "Hisn",
-    "A fort: a strong building to keep people safe."
+    "Fort",
+    "A strong building that keeps people safe."
    ],
-   "think": "Safiyyah thought quickly and protected everyone in the fort. What does being brave and wise together look like?"
+   "think": "What have you seen from high up?"
+  },
+  {
+   "v": 5,
+   "when": "In the same fort, 5 AH",
+   "title": "The tent pole",
+   "art": "br_wall",
+   "ssrc": "Ibn Hisham 2/228; al-Mustadrak 6867; Fath al-Bari 6/248; al-Rawd al-Unuf 6/324 (scholars differ)",
+   "kid": "It is told that a man from the enemy walked round and round the fort. Safiyyah watched him. What if he told the others that there were only women and children inside? The Muslim men were far away at the trench. So she tied up her dress, took a tent pole, went down and stopped him. The women and children were safe!",
+   "adult": "Ibn Ishaq tells how she saw the man circling the fort and feared that he would show the enemy the way in. She went down with a tent pole and killed him. The story is famous, but scholars differ about it. Al-Hakim called one version sound, and al-Dhahabi answered that its teller never met Safiyyah. Ibn Hajar spoke of a strong chain, and al-Suhayli of a broken one. The old books add some words about another Companion that several scholars rejected, so we leave them out.",
+   "word": [
+    "Tent pole",
+    "The long stick that holds up a tent."
+   ],
+   "think": "When did you do something brave to help others?"
+  },
+  {
+   "v": 7,
+   "when": "At Khaybar, 7 AH",
+   "title": "A mother's worry",
+   "art": "jf_khaybar",
+   "ssrc": "Ibn Hisham 2/334 (broken chain); al-Tabaqat 8/34",
+   "kid": "It is told that at Khaybar a strong fighter called out: Who will fight me? Al-Zubayr stepped forward. His mother was so worried! She told the Prophet ﷺ how afraid she was for her son, and he comforted her. And al-Zubayr won. Even brave mothers worry about their children!",
+   "adult": "Hisham ibn Urwah, her great-grandson, used to tell this, without naming who told him. He will kill my son, Messenger of Allah! said Safiyyah. No, he answered, your son will kill him, if Allah wills. And so it was. Ibn Sa'd adds that the Prophet ﷺ gave her a share of the harvest of Khaybar.",
+   "word": [
+    "Comfort",
+    "To make someone feel better."
+   ],
+   "think": "Who worries about you, because they love you?"
+  },
+  {
+   "v": 11,
+   "when": "In Madinah, 11 AH",
+   "title": "You were our hope",
+   "art": "ms_night",
+   "ssrc": "al-Isti'ab 1/85; Siyar 2/271 (not certain)",
+   "kid": "When the Prophet ﷺ died, all of Madinah was sad. Old books have a poem about it, and they say that it is Safiyyah's. In it she says that he was their hope, that he was kind to them and never harsh, and that he was a guide and a teacher.",
+   "adult": "Several mourning poems are given under her name. In one, she speaks to the Prophet ﷺ himself: you were our hope, kind to us and never harsh, merciful, a guide and a teacher. We cannot be sure that she made it, for other books give the same poem to her sister Arwa. After another of these poems al-Dhahabi writes that Allah knows best whether it is truly hers.",
+   "word": [
+    "Poem",
+    "Words put together beautifully, often with a rhyme."
+   ],
+   "think": "What would you put in a poem about the Prophet ﷺ?"
+  },
+  {
+   "v": 20,
+   "when": "In Madinah, 20 AH",
+   "title": "A long life",
+   "art": "ar_dusk",
+   "ssrc": "al-Isti'ab 4/1873; al-Mustadrak 6864; Siyar 2/271 (history)",
+   "kid": "Safiyyah lived a long time. She died when Umar was the leader of the Muslims. She was seventy-three years old. It is told that Umar himself led the prayer for her. She was buried in al-Baqi', the graveyard of Madinah, where so many of the Companions rest.",
+   "adult": "She died in 20 AH, during the rule of Umar, at the age of seventy-three. An old historian says that Umar led the funeral prayer. Her grave is in al-Baqi', beside the yard of the house of al-Mughirah ibn Shu'bah. We found no story about her last days.",
+   "word": [
+    "Al-Baqi'",
+    "The old graveyard of Madinah."
+   ],
+   "think": "What would you like to remember about Safiyyah?"
   }
  ],
  "lessons": [
   {
-   "t": "Bring children up strong",
-   "d": "Safiyyah raised al-Zubayr to be brave."
+   "t": "Do good yourself",
+   "d": "Even the family of the Prophet ﷺ had to believe and do good themselves."
   },
   {
-   "t": "Our own deeds count",
-   "d": "\"I cannot do anything for you against Allah.\""
+   "t": "Be patient when you are sad",
+   "d": "She hoped for the reward of Allah when Hamzah was killed."
   },
   {
-   "t": "Stand up for the Prophet ﷺ",
-   "d": "Nearly sixty, she ran forward at Uhud."
+   "t": "Stop when it matters",
+   "d": "She stopped as soon as she heard that the Prophet ﷺ wanted it."
   },
   {
-   "t": "Be patient and content",
-   "d": "\"I am content with what Allah has decided.\""
+   "t": "Share fairly",
+   "d": "Two men had one cloth each, and not one man both."
   },
   {
-   "t": "Think fast and act bravely",
-   "d": "She protected the women and children at the Trench."
+   "t": "Look after others",
+   "d": "It is told that she kept the women and children in the fort safe."
   }
  ],
  "quiz": [
   {
    "q": "How was Safiyyah related to the Prophet ﷺ?",
    "o": [
-    "His sister",
-    "His aunt",
-    "His cousin",
-    "His wife"
+    "She was his sister",
+    "She was his daughter",
+    "She was his aunt",
+    "She was his neighbour"
    ],
-   "a": 1,
+   "a": 2,
    "why": "She was the daughter of Abd al-Muttalib, his grandfather."
   },
   {
-   "q": "Who was Safiyyah's son?",
+   "q": "Who was her brave brother?",
    "o": [
-    "Al-Zubayr ibn al-Awwam",
-    "Talhah",
-    "Ali",
-    "Hamzah"
+    "Hamzah",
+    "Umar",
+    "Bilal",
+    "Khalid"
    ],
    "a": 0,
-   "why": "He became the Prophet's ﷺ special helper."
+   "why": "They had the same father and the same mother."
   },
   {
-   "q": "What did Safiyyah say when she heard what had happened to her brother Hamzah?",
+   "q": "What did she bring to Uhud?",
    "o": [
-    "I want revenge",
-    "Why him?",
-    "I am content with what Allah has decided",
-    "Nothing"
+    "Dates",
+    "Two cloths",
+    "A horse",
+    "A letter"
    ],
-   "a": 2,
-   "why": "She said she would be patient and hope for reward from Allah."
+   "a": 1,
+   "why": "They were for her brother Hamzah."
   },
   {
-   "q": "Where were the women and children kept at the battle of the Trench?",
+   "q": "Who else got one of the cloths?",
    "o": [
-    "In the mosque",
-    "In a cave",
-    "In the market",
-    "In Hassan ibn Thabit's fort"
+    "A king",
+    "A trader",
+    "Nobody",
+    "A man of the Ansar"
    ],
    "a": 3,
-   "why": "It was one of the strongest forts in Madinah."
+   "why": "He had no shroud of his own."
   },
   {
-   "q": "What did Safiyyah use to protect the fort?",
+   "q": "What did the two little boys do in the fort?",
    "o": [
-    "A tent pole",
-    "A bow",
-    "A sword",
-    "A rope"
+    "They slept",
+    "They lifted each other up to see",
+    "They baked bread",
+    "They hid under a carpet"
    ],
-   "a": 0,
-   "why": "She struck the spy at the gate."
+   "a": 1,
+   "why": "Abdullah saw his father riding past."
   }
  ],
  "order": [
   {
-   "t": "Bringing up a hero",
-   "y": "Before Islam"
-  },
-  {
-   "t": "I cannot help you against Allah",
+   "t": "He called her name",
    "y": "In Makkah"
   },
   {
-   "t": "Have you run from the Messenger of Allah?",
-   "y": "About 3 AH"
+   "t": "With her son to Madinah",
+   "y": "The Hijra"
   },
   {
-   "t": "At Hassan's fort",
-   "y": "About 5 AH"
+   "t": "Two cloths for Hamzah",
+   "y": "3 AH"
+  },
+  {
+   "t": "The tent pole",
+   "y": "5 AH"
+  },
+  {
+   "t": "A long life",
+   "y": "20 AH"
   }
  ],
  "orderShow": [
   2,
+  4,
   0,
   3,
   1

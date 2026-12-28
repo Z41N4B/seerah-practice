@@ -6,265 +6,322 @@
  "died": 17,
  "noAge": true,
  "rad": "رضي الله عنه",
- "pages": "392–399",
+ "src": "From Sahih Muslim, Musnad Ahmad and Ibn Hisham's Sirah",
+ "tnote": "Written from the classical books, in simple words: Sahih Muslim (2967), Musnad Ahmad (17574 and 17575), Sahih al-Bukhari (5412), the Sirah of Ibn Hisham (volume 1, pages 324, 365, 479, 592, 602–604 and 680), al-Tabaqat of Ibn Sa'd (volume 3, pages 72–73 and volume 7, pages 3–5), the Mustadrak of al-Hakim (5136–5138), al-Isti'ab (volume 3, pages 1026–1028), al-Isabah (volume 4, pages 363–364), Siyar A'lam al-Nubala (volume 1, page 304), the Tarikh of al-Tabari (volume 3, pages 591–597), Tarikh al-Islam (volume 2, page 77), al-Bidayah wa al-Nihayah (volume 10, pages 56–57) and Fath al-Bari (volume 11, page 290). Most say that he died in 17 AH, aged fifty-seven; others say 14, 15 or 20 AH. The story of the women with the banners is left out, because it comes in a broken report and is not about him.",
  "cover": {
   "art": "ut_reeds",
-  "kid": "Meet Utbah ibn Ghazwan! He was the seventh person ever to become Muslim, and he fought at Badr, Uhud and the Battle of the Trench. Umar sent him with a small army to open the city of al-Ubullah in Iraq, and then he built a new city there, called Basra. Even as its leader, he lived in a tent. Umar said about him: {q} Come and follow his story, one scene at a time.",
-  "adult": "Utbah ibn Ghazwan was one of the first seven to become Muslim on the face of the earth, emigrated in both Hijrahs, and was a fighter known at Badr, Uhud, the Trench and al-Yamamah. Umar sent him to open al-Ubullah, and he planned the city of Basra and built its great mosque. Umar ibn al-Khattab said about him: {q} The book gives no year for his birth, so this story does not show his age.",
-  "facts": [
-   "The seventh person to become Muslim",
-   "Fought at Badr, Uhud and the Trench",
-   "Opened al-Ubullah and built Basra",
-   "Book pages 392–399"
-  ],
   "quotes": [
    {
-    "ar": "إن لعتبة بن غزوان من الإسلام مكاناً",
-    "en": "Utbah ibn Ghazwan has a high place in Islam.",
-    "by": "Umar ibn al-Khattab"
+    "ar": "وَإِنِّي أَعُوذُ بِاللهِ أَنْ أَكُونَ فِي نَفْسِي عَظِيمًا وَعِنْدَ اللهِ صَغِيرًا",
+    "en": "I ask Allah to protect me from being great in my own eyes and small in the sight of Allah.",
+    "by": "Utbah"
    }
+  ],
+  "kid": "Utbah was tall and handsome, and he was good with a bow. Once he was so poor that he ate leaves. Later he was the leader of a whole new city! But he did not want to feel important. He said: {q}",
+  "adult": "Utbah ibn Ghazwan came from Banu Mazin and lived in Makkah as an ally of Quraysh. He was among the very first Muslims, went to Abyssinia and then to Madinah, and was at Badr. In the time of Umar he founded the city of Basra. His sermon there is in Sahih Muslim, and one line of it tells us who he was: {q}",
+  "facts": [
+   "One of the first few Muslims",
+   "Went to Abyssinia and to Madinah",
+   "Was at Badr",
+   "Founded the city of Basra"
   ]
  },
  "scenes": [
   {
-   "v": 14,
-   "when": "About 14 AH (worked out: the wars with Persia in Umar's time)",
-   "pg": "392–393",
-   "title": "Umar's sleepless night",
-   "art": "night",
+   "v": -12,
+   "when": "In Makkah, the first years of Islam",
+   "title": "Leaves to eat",
+   "art": "sl_palms",
+   "ssrc": "Musnad Ahmad 17575; Sahih Muslim 2967; Sahih al-Bukhari 5412",
    "quotes": [
     {
-     "ar": "وجدته... نعم وجدته",
-     "en": "I have found him... yes, I have found him!",
-     "by": "Umar ibn al-Khattab"
+     "ar": "وَلَقَدْ رَأَيْتُنِي سَابِعَ سَبْعَةٍ مَعَ رَسُولِ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ مَا لَنَا طَعَامٌ إِلَّا وَرَقَ الشَّجَرِ، حَتَّى قَرِحَتْ أَشْدَاقُنَا",
+     "en": "I remember when I was one of seven with the Messenger of Allah ﷺ. We had no food but the leaves of trees, until the corners of our mouths were sore.",
+     "by": "Utbah"
     }
    ],
-   "kid": "One night, after the Isha prayer, Umar ibn al-Khattab, the Commander of the Believers, went to bed. He wanted some rest, so that he would have strength to walk around the city at night keeping it safe. But he could not sleep. News had come that every time the Muslims were about to beat the Persian armies, more help reached them. He was told that the city of al-Ubullah was one of the main places sending money and men to the Persians. Umar decided to send an army to open al-Ubullah and cut off that help. But he had very few men left, because the young, the middle-aged and the old men of the Muslims had all gone out to fight in the way of Allah, and only a few were left in Madinah. So he did what he was known for: when the army was small, he chose a strong leader to make up for it. He went through his men in his mind, one after another, and then he called out: {q} Then he went to bed saying: He is a fighter who was at Badr, Uhud and the Trench, and al-Yamamah too, and no sword or arrow of his ever missed. He made both Hijrahs, and he was the seventh of the first seven people on earth to become Muslim. In the morning, he said: Call me Utbah ibn Ghazwan. He gave him the banner over three hundred and some men, and promised to send more men after him.",
-   "adult": "The Commander of the Believers, Umar ibn al-Khattab, went to his bed after the Isha prayer, wanting to take a share of rest to help him with his night patrol. But sleep fled from the caliph's eyes, because the post had brought him news that the defeated armies of Persia facing the Muslims, every time his soldiers were about to finish them off, received help from here and there, and soon regained their strength and started fighting again. He was told that the city of al-Ubullah was one of the most important sources supplying the defeated Persian armies with money and men. So he resolved to send an army to open al-Ubullah and cut off its supplies to the Persians; but he ran into the small number of men he had, because the young men, the middle-aged and the old men of the Muslims had gone out walking through the wide paths of the earth as fighters in the way of Allah, until only a very few remained with him in Madinah. So he turned to his well-known way: making up for the small size of the army with the strength of the commander. He spread out the quiver of his men before him and began testing their arrows one after another, and before long he called out: {q} Then he went to his bed saying: he is a fighter known by Badr, Uhud, the Trench and their sisters; and al-Yamamah bore witness to him and his stands; no sword of his ever failed, and no arrow of his ever missed. Then he emigrated in both Hijrahs, and he was the seventh of seven who became Muslim on the face of the earth. When morning came, he said: call me Utbah ibn Ghazwan; and he tied the banner for him over three hundred and some men, and promised to support him with more men as they became available.",
+   "kid": "Utbah was one of the first few Muslims. It was a hard time, and they were often hungry. Many years later he told people about it: {q} Leaves! But they stayed with the Prophet ﷺ.",
+   "adult": "Utbah belonged to the earliest group of Muslims. As a ruler, long afterwards, he told the people how it had begun: {q} Some scholars take this to mean that he was the seventh person to become a Muslim. Sa'd ibn Abi Waqqas used the same words about himself, so perhaps it means only that they were seven together at that time.",
    "word": [
-    "Qa'id",
-    "A leader of an army."
+    "Sore",
+    "When a part of your body hurts."
    ],
-   "think": "Umar picked a strong leader to make up for a small army. Why does a good leader matter so much?"
+   "think": "How do you feel when you are hungry, and who helps you?"
   },
   {
-   "v": 14,
-   "when": "About 14 AH",
-   "pg": "393–394",
-   "title": "Umar's advice",
+   "v": -11,
+   "when": "In the same hard years",
+   "title": "One cloak for two",
+   "art": "sl_cloak",
+   "ssrc": "Musnad Ahmad 17575; Sahih Muslim 2967",
+   "quotes": [
+    {
+     "ar": "وَإِنِّي الْتَقَطْتُ بُرْدَةً فَشَقَّقْتُهَا بَيْنِي وَبَيْنَ سَعْدٍ",
+     "en": "I found a cloak, and I tore it in two for me and Sa'd.",
+     "by": "Utbah"
+    }
+   ],
+   "kid": "One day Utbah found a cloak. How lucky! Now he had something warm to wear. But his friend Sa'd had nothing. So what did Utbah do? {q} Half for Sa'd, half for Utbah! And later? Both of them became leaders of great cities.",
+   "adult": "They were as short of clothes as they were of food. {q} Each of the two wrapped himself in his half. The other man was Sa'd ibn Abi Waqqas. And today, Utbah went on, there is not one of us who has not become the ruler of some city. He did not say it to boast. Ibn Hajar explains that he wanted the people to know where he had come from.",
+   "word": [
+    "Cloak",
+    "A wide piece of clothing worn on top."
+   ],
+   "think": "What could you share in two halves?"
+  },
+  {
+   "v": -8,
+   "when": "Across the sea, before the Hijra",
+   "title": "To Abyssinia and back",
+   "art": "ar_sea",
+   "ssrc": "Ibn Hisham 1/324 and 1/365; al-Tabaqat 3/72 (history)",
+   "kid": "Life in Makkah became too hard. So Utbah went on a ship, over the sea to Abyssinia, where a good king ruled. After some time he came back to Makkah, to be near the Prophet ﷺ again. But then the Prophet ﷺ moved to Madinah. And Utbah was still in Makkah! How could he get there?",
+   "adult": "Ibn Ishaq names Utbah among those who went to Abyssinia, and again among those who came back to Makkah and stayed there until they could go to Madinah. The books give us only his name on these lists, and no story of his life there.",
+   "word": [
+    "Abyssinia",
+    "A land in Africa across the sea from Arabia."
+   ],
+   "think": "What would you miss most if you had to move far away?"
+  },
+  {
+   "v": 1,
+   "when": "On the way to Madinah, 1 AH",
+   "title": "Running to the other side",
    "art": "sd_banner",
+   "ssrc": "Ibn Hisham 1/592 (history)",
+   "kid": "Utbah and his friend al-Miqdad had a plan. Some men of Quraysh were riding out against the Muslims. The two friends rode along with them! Quraysh did not know what they were planning. When the two groups met, Utbah and al-Miqdad ran over to the Muslims. They were free!",
+   "adult": "Soon after the Hijra a party of Quraysh met a party of Muslims led by Ubaydah ibn al-Harith. There was no real battle that day. But two men left the side of Quraysh and went over to the Muslims: al-Miqdad ibn Amr and Utbah ibn Ghazwan. They were Muslims already, says Ibn Ishaq, and had come out with Quraysh only so that they could reach the others. So they came to Madinah, where a family of the Ansar took Utbah in.",
+   "word": [
+    "Plan",
+    "What you think out before you do it."
+   ],
+   "think": "When did you and a friend make a good plan together?"
+  },
+  {
+   "v": 2,
+   "when": "On a journey, 2 AH",
+   "title": "Two friends and a lost camel",
+   "art": "us_camel",
+   "ssrc": "Ibn Hisham 1/602–604 (history)",
+   "kid": "The Prophet ﷺ sent a small group on a journey. Utbah and Sa'd had one camel between them, and they took turns to ride. Then the camel ran off! The two friends stayed behind to look for it. They were gone for a long time, and the Prophet ﷺ was worried about them. But then they came home, safe and well!",
+   "adult": "On the journey that Abdullah ibn Jahsh led, Utbah and Sa'd ibn Abi Waqqas shared one camel and rode it by turns. Near a place called Bahran they lost it and stayed behind to search. The others went on without them, and so the two were not there when fighting broke out at Nakhlah. In Madinah the Prophet ﷺ feared for them and would not settle matters with Quraysh until they were back. At last they came.",
+   "word": [
+    "Take turns",
+    "First one, and then the other."
+   ],
+   "think": "What do you share by taking turns?"
+  },
+  {
+   "v": 2,
+   "when": "At Badr, 2 AH, and after",
+   "title": "The archer",
+   "art": "sd_bows",
+   "ssrc": "Ibn Hisham 1/680; Siyar 1/304; al-Mustadrak 5136 and 5137",
    "quotes": [
     {
-     "ar": "يا عتبة، إني قد وجهتك إلى أرض الأبلة، وهي حصن من حصون الأعداء، فأرجو الله أن يعينك عليها. فإذا نزلت بها فادع قومها إلى الله، فمن أجابك فاقبل منه، ومن أبى فخذ منه الجزية عن صغار وذلة... وإلا فضع في رقابهم السيف في غير هوادة. واتق الله يا عتبة فيما وليت عليه. وإياك أن تنازعك نفسك إلى كبر يفسد عليك آخرتك. واعلم أنك صحبت رسول الله ﷺ، فأعزك الله به بعد الذلة، وقواك به بعد الضعف، حتى صرت أميراً مسلطاً، وقائداً مطاعاً، تقول فيسمع منك، وتأمر فيطاع أمرك؛ فيا لها من نعمة إذا هي لم تبطرك وتخدعك وتهو بك إلى جهنم، أعاذك الله وأعاذني منها",
-     "en": "Utbah, I am sending you to the land of al-Ubullah, which is one of the enemy's strongholds, and I hope Allah will help you against it. When you arrive, call its people to Allah. Accept it from whoever answers you; and whoever refuses, take the jizyah from him, humbled... and otherwise, fight them with the sword without slackening. Fear Allah, Utbah, in what you are put in charge of. And beware of your soul pulling you towards pride that would ruin your Hereafter. Know that you were a companion of the Messenger of Allah ﷺ, and Allah gave you honour through him after you were low, and strength through him after you were weak, until you became a commander with power, a leader who is obeyed: you speak and are listened to, and you order and are obeyed. What a blessing this is, if it does not make you proud, fool you, and drag you down into Hell! May Allah protect you and me from it.",
-     "by": "Umar ibn al-Khattab, to Utbah"
+     "ar": "وَكَانَ أَحَدَ الرُّمَاةِ المَذْكُوْرِيْنَ",
+     "en": "He was one of the well-known archers.",
+     "by": "al-Dhahabi"
     }
    ],
-   "kid": "When the small army was about to leave, Umar stood to say goodbye to its leader Utbah and give him advice. He said: {q}",
-   "adult": "When the small army was about to set off, al-Faruq stood to bid farewell to its commander Utbah and advise him, and said to him: {q}",
+   "kid": "Utbah was at Badr with the Prophet ﷺ, and he was there at the other battles too. What was he good at? {q}",
+   "adult": "His name is on Ibn Ishaq's list of the men of Badr, together with Khabbab, a man whom he had set free. The historians say that he was at all the battles beside the Prophet ﷺ. {q} They do not tell us of any one shot of his.",
    "word": [
-    "Kibr",
-    "Pride: thinking you are better than others. Islam warns us against it."
+    "Archer",
+    "Someone who shoots with a bow and arrows."
    ],
-   "think": "Umar warned Utbah that being a leader could make him proud. Why can power be dangerous for a person's heart?"
+   "think": "What are you good at, and how can you use it to help?"
   },
   {
    "v": 14,
-   "when": "About 14 AH",
-   "pg": "394–396",
-   "title": "Hungry in the land of reeds",
-   "art": "ut_reeds",
-   "quotes": [
-    {
-     "ar": "هذا سم أعده لكم العدو، فلا تقربنه",
-     "en": "This is poison the enemy has left ready for you. Do not go near it.",
-     "by": "One of the army"
-    }
-   ],
-   "kid": "Utbah set off with his men, his wife, and five other women, the wives and sisters of soldiers, until they stopped in a land full of reeds, not far from al-Ubullah. They had nothing to eat. When they became very hungry, Utbah told some of them: Look for something to eat in this land. One of them later told the story: While we were searching, we went into a thick wood and found two baskets. In one were dates, and in the other were small white seeds covered with yellow husks. We pulled them back to the camp. One of us looked at the seeds and said: {q} So we ate the dates. While we were doing that, a horse broke its rope, came to the basket of seeds and started eating. By Allah, we were going to slaughter it before it died, so we could eat its meat. But its owner said: Leave it. I will watch it tonight, and if it looks like it is dying, I will slaughter it. In the morning the horse was perfectly well. My sister cooked some of the seeds in a pot over the fire. The husks split open and white grains came out. We put them in a big dish to eat, and Utbah said to us: Say bismillah and eat. We ate, and it was delicious! Later we found out that its name was rice.",
-   "adult": "Utbah ibn Ghazwan went on with his men, and with him his wife and five women, wives and sisters of the soldiers, until they stopped in a land of reeds not far from the city of al-Ubullah. They had nothing with them to eat. When hunger grew hard on them, Utbah said to a group of them: search this land for something for us to eat. They went out searching for something to fill their hunger, and they had a story with the food, which one of them told: while we were searching for something to eat, we went into a thicket, and there were two baskets: in one were dates, and in the other small white seeds covered with yellow husks. We dragged them until we brought them near the camp. One of us looked at the basket with the seeds and said: {q} So we turned to the dates and began eating from them. While we were doing that, a horse cut its halter, came to the basket of seeds and began eating from it. By Allah, we were about to slaughter it before it died, to make use of its meat. But its owner stood up to us and said: leave it; I will guard it tonight, and if I feel it is dying, I will slaughter it. In the morning we found the horse well, with no harm in it. My sister said: brother, I heard my father say: poison does no harm if it is put on the fire and cooked through. Then she took some of the seeds, put them in a pot, and lit a fire under it. Soon she said: come and see how its colour has turned red. Then its husk began to split, and white grains came out of it. We put it in a big dish to eat, and Utbah said to us: mention the name of Allah over it and eat. We ate, and it was the most delicious food. Afterwards we learned that its name was rice.",
-   "word": [
-    "Bismillah",
-    "In the name of Allah. We say it before we eat."
-   ],
-   "think": "The army was careful not to eat something unknown until they saw it was safe. Why is it wise to be careful with food you do not know?"
-  },
-  {
-   "v": 14,
-   "when": "About 14 AH",
-   "pg": "396–397",
-   "title": "The banners of the women",
+   "when": "In the time of Umar, 14 AH",
+   "title": "Far, far to the east",
    "art": "ut_banners",
+   "ssrc": "al-Tabari 3/591–594 (history, weak chains)",
    "quotes": [
     {
-     "ar": "والله لقد تركتهم وهم يكتالون الذهب والفضة اكتيالاً",
-     "en": "By Allah, I left them measuring out gold and silver by the bowlful!",
-     "by": "One of Utbah's men, in Madinah"
+     "ar": "وَاتَّقِ اللَّهَ مَا اسْتَطَعْتَ، وَاحْكُمْ بِالْعَدْلِ، وَصَلِّ الصَّلاةَ لِوَقْتِهَا، وَأَكْثِرْ ذِكْرَ اللَّهِ",
+     "en": "Fear Allah as much as you can, judge fairly, pray each prayer on time and remember Allah often.",
+     "by": "Umar"
     }
    ],
-   "kid": "Al-Ubullah was a strong city with walls, on the bank of the river Tigris. The Persians kept their weapons there, and used the towers of its forts to watch for enemies. But that did not stop Utbah, even though he had only six hundred fighters and a few women, and only swords and spears. He had to use his cleverness. He made banners for the women, tied to the ends of spears, and told them to walk behind the army. He said: When we get close to the city, kick up dust behind us until it fills the sky. When they came near al-Ubullah, the Persian soldiers came out and saw the Muslims coming. They saw the banners waving behind them and dust filling the air, and said to each other: This is just the front of the army. Behind them is a huge army raising the dust, and we are few. Fear crept into their hearts, and they rushed to the ships on the Tigris, carrying whatever was light and precious, and ran away. Utbah entered al-Ubullah without losing a single man. Then he opened the towns and villages around it. They gained more treasure than could be counted. When one of his men went back to Madinah, people asked him: How are the Muslims in al-Ubullah? He said: What are you asking about?! {q} So people began to travel to al-Ubullah.",
-   "adult": "Al-Ubullah, to which Utbah ibn Ghazwan headed with his small army, was a fortified city standing on the banks of the Tigris. The Persians had made it a store for their weapons, and made the towers of its forts watch-posts to observe their enemies. But that did not stop Utbah from attacking it, despite the small number of his men and their weapons: only six hundred fighters had gathered with him, accompanied by a small group of women, and he had no weapons but swords and spears; so he had no choice but to use his intelligence. Utbah prepared banners for the women, raised on the shafts of spears, and ordered them to walk with them behind the army, and said to them: when we come near the city, stir up the dust behind us until you fill the air with it. When they came near al-Ubullah, the Persian soldiers came out to them and saw them advancing on them. They looked at the banners fluttering behind them, and found the dust filling the air behind them. Some said to others: they are the vanguard of the army, and behind them is a huge army raising the dust, and we are few. Then fear crept into their hearts and panic took hold of them, and they began carrying what was light in weight and high in price, racing each other to board the ships anchored in the Tigris, and turning their backs. Utbah entered al-Ubullah without losing one of his men; then he opened the cities and villages around it, and gained from that spoils too many to count. So much so that one of his men returned to Madinah, and people asked him: how are the Muslims in al-Ubullah? He said: what are you asking about?! {q} And people began travelling to al-Ubullah.",
+   "kid": "Now Umar was the leader of the Muslims. He sent Utbah far to the east with a few hundred men. Go until you come to the very end of the land of the Arabs, he said, and stay there! It is told that he gave him some good advice for the journey: {q}",
+   "adult": "Umar sent Utbah with a small army to the place where the land of the Arabs ends and the land of the Persians begins, and told him to settle there. An old history gives the advice that he sent with him: {q} The port of al-Ubullah came into the hands of the Muslims. It is told that Umar also wrote to warn him against pride.",
    "word": [
-    "Hila",
-    "A clever plan."
+    "Advice",
+    "Good words that help you know what to do."
    ],
-   "think": "Utbah used a clever plan instead of fighting a bigger army head on. How can thinking carefully help us solve hard problems?"
+   "think": "Which piece of this advice would you like to follow today?"
+  },
+  {
+   "v": 14,
+   "when": "By the reeds, about 14 AH",
+   "title": "This is the place!",
+   "art": "sd_river",
+   "ssrc": "al-Tabari 3/594 (weak chain); Tarikh al-Islam 2/77",
+   "kid": "They came to a place where tall reeds grew. It is told that they heard the frogs: croak, croak! Utbah looked around. On one side was dry land, and on the other side green land. This is the place that Umar meant! he said. Settle here, in the name of Allah. And so a new city began. It is called Basra, and it is still there today!",
+   "adult": "An old history tells that Utbah saw the reeds growing and heard the croaking of the frogs, and knew that this was the place he had been told to look for: the last of the dry land and the first of the green. Khalid ibn Umayr, who was with him, remembered that he found rough white stones there and said: This is al-Basrah. Settle in it, in the name of Allah.",
+   "word": [
+    "Reeds",
+    "Tall, stiff grass that grows by the water."
+   ],
+   "think": "What would you build first in a new city?"
   },
   {
    "v": 15,
-   "when": "About 14 AH to 15 AH",
-   "pg": "397–398",
-   "title": "A new city, and a tent",
+   "when": "In the new city, about 15 AH",
+   "title": "A mosque of reeds",
    "art": "ut_tent",
-   "kid": "Then Utbah saw that if his soldiers stayed in the cities they had opened, they would get used to a soft, easy life, and pick up the habits of the people there, and lose their strength to keep going in the way of Allah. So he wrote to Umar, asking permission to build a new city called Basra, and described the place he had chosen. Umar gave him permission. Utbah planned the new city, and the very first thing he built was its great mosque. That is not surprising: from the mosque he and his companions went out to strive in the way of Allah, and from the mosque they asked Allah for help against His enemies. Then the soldiers hurried to take plots of land and build houses. But Utbah did not build a house for himself. He stayed living in a tent made of cloth, because he had something in mind.",
-   "adult": "At that, Utbah ibn Ghazwan saw that his soldiers staying in the opened cities would accustom them to the soft life, make them take on the character of the people of those lands, and blunt their determination to keep fighting. So he wrote to Umar ibn al-Khattab asking permission to build Basra, and described to him the place he had chosen for it, and he gave him permission. Utbah planned the new city, and the first thing he built was its great mosque. And no wonder: from the mosque he and his companions went out as fighters in the way of Allah, and through the mosque he and his companions sought victory over the enemies of Allah. Then the soldiers raced to take plots of land and build houses. But Utbah did not build a house for himself; he remained living in a tent of cloth, because he had kept something hidden in his heart.",
+   "ssrc": "al-Tabaqat 7/3–4; al-Isti'ab 3/1027 (history)",
+   "kid": "What did they build first? A mosque! They had no stones for it, so they built it out of reeds. And what did Utbah build for himself? A palace? No, nothing at all! He was the leader of the city, but he lived in a tent.",
+   "adult": "Utbah had a man called Mihjan ibn al-Adra mark out the great mosque of Basra, and it was built of reeds. Ibn Sa'd writes that he built the mosque and did not build a house for himself there. He had a tent made out of cloaks.",
    "word": [
-    "Masjid",
-    "A mosque: a place where Muslims pray together."
+    "Leader",
+    "The one who guides the others."
    ],
-   "think": "Utbah built the mosque first, before any houses. What does that show about what mattered most to him?"
+   "think": "Why do you think he built the mosque and not a house for himself?"
   },
   {
    "v": 16,
-   "when": "About 15 AH to 17 AH (worked out: before his death; the book gives no year)",
-   "pg": "398–399",
-   "title": "This world is ending",
+   "when": "In Basra, a Friday or another day of gathering",
+   "title": "The words everyone remembered",
    "art": "um_minaret",
+   "ssrc": "Musnad Ahmad 17575; Sahih Muslim 2967; Fath al-Bari 11/290",
    "quotes": [
     {
-     "ar": "أيها الناس، إن الدنيا قد آذنت بالانقضاء، وإنكم منتقلون عنها إلى دار لا زوال فيها، فانتقلوا إليها بخير أعمالكم. ولقد رأيتني سابع سبعة مع رسول الله ﷺ، وما لنا طعام غير ورق الشجر حتى قرحت منه أشداقنا. ولقد التقطت بردة ذات يوم فشققتها بيني وبين سعد بن أبي وقاص، فاتزرت بنصفها، واتزر سعد بنصفها الآخر. فإذا نحن اليوم لم يبق منا واحد إلا وهو أمير على مصر من الأمصار... وإني أعوذ بالله أن أكون عظيماً عند نفسي صغيراً عند الله",
-     "en": "People, this world has announced that it is ending, and you are moving from it to a home that never ends, so move there with your best deeds. I remember being the seventh of seven with the Messenger of Allah ﷺ, and we had no food but the leaves of trees, until the corners of our mouths were sore from it. One day I found a cloak, and I tore it in two between me and Sa'd ibn Abi Waqqas: I wore half of it as a wrap, and Sa'd wore the other half. And today, every one of us is the governor of a city... And I seek refuge with Allah from being great in my own eyes and small in the sight of Allah.",
-     "by": "Utbah ibn Ghazwan, in the mosque (this speech is in Sahih Muslim)"
+     "ar": "وَإِنَّكُمْ مُنْتَقِلُونَ مِنْهَا إِلَى دَارٍ لَا زَوَالَ لَهَا، فَانْتَقِلُوا بِخَيْرِ مَا بِحَضْرَتِكُمْ",
+     "en": "You are going to move from this world to a home that never ends. So move there with the best that you have!",
+     "by": "Utbah"
     }
    ],
-   "kid": "Utbah saw that the good things of this world were pouring in on the Muslims in Basra, so much that it could make a person forget himself. His men, who not long before had known no food better than boiled rice, had started tasting the sweets and fancy dishes of the Persians, and liking them. He was afraid they would lose their religion for the sake of this world, and he cared for their Hereafter more than for this life. So he gathered the people in the mosque and gave them a speech. He said: {q} Then he chose a man to lead them in his place, said goodbye to them, and set off for Madinah.",
-   "adult": "Utbah saw that the world had come to the Muslims in Basra in a way that makes a man forget himself, and that his men, who not long before had known no food better than husked boiled rice, had tasted the dishes of the Persians, such as faludhaj and lawzinaj (sweets made with flour, ghee and honey, and with almonds) and others, and found them delicious. He feared for their religion from their worldly life, and was more concerned for the Hereafter than for this passing world. So he gathered the people in the mosque and gave them a speech. He said: {q} Then he appointed a man over them in his place, bid them farewell, and went on to Madinah.",
+   "kid": "One day Utbah stood up and spoke to all the people. This world is like the last few drops in a cup, he said. Soon they are gone! {q} What are the best things to take? Good deeds! And he told them about Paradise. Its gate is so wide that you would need forty years to walk across it. And one day it will be full of people!",
+   "adult": "Khalid ibn Umayr heard this sermon and passed it on. This world, said Utbah, has announced that it is ending, and nothing is left of it but the drops at the bottom of a cup. {q} He told them that between the two sides of a gate of Paradise there is a journey of forty years, and that a day will come when it is crowded. Then he told them of the leaves and of the cloak, and asked Allah to protect him from being great in his own eyes and small in Allah's sight.",
    "word": [
-    "Dunya",
-    "This world and its life, which will come to an end."
+    "Sermon",
+    "A talk that reminds people of Allah."
    ],
-   "think": "Utbah reminded the people that they once ate tree leaves, and now they were rich. Why is it important to remember where we started?"
+   "think": "Which good deed would you like to take with you?"
   },
   {
    "v": 17,
-   "when": "About 17 AH (worked out: his death; the book gives no year)",
-   "pg": "399",
-   "title": "O Allah, don't send me back",
+   "when": "On the road back to Basra, about 17 AH",
+   "title": "He did not want to rule",
    "art": "ay_camel",
+   "ssrc": "al-Bidayah 10/56–57; al-Tabaqat 7/5; al-Isabah 4/364 (history)",
    "quotes": [
     {
-     "ar": "اللهم لا تردني إليها... اللهم لا تردني إليها",
-     "en": "O Allah, do not send me back to it... O Allah, do not send me back to it.",
-     "by": "Utbah ibn Ghazwan"
+     "ar": "فَتَأَسَّفَ عَلَيْهِ عُمَرُ، وَأَثْنَى عَلَيْهِ خَيْرًا",
+     "en": "Umar was sad about him, and said good things of him.",
+     "by": "Ibn Kathir"
     }
    ],
-   "kid": "When Utbah reached Umar, he asked him to let him stop being governor, but Umar would not let him stop. Utbah asked again and again, but Umar insisted and ordered him to go back to Basra. Utbah had to obey Umar, even though he did not want to. He got on his camel, saying: {q} Allah answered his dua. Before he had gone very far from Madinah, his camel stumbled, and he fell from it and passed away. May Allah have mercy on him.",
-   "adult": "When he came to al-Faruq, he asked to be excused from the governorship, but he did not excuse him. He pressed him, but the caliph insisted with him and ordered him to return to Basra. So he submitted to Umar's command unwillingly, mounted his camel, and said: {q} Allah answered his dua, for he had not gone far from Madinah before his camel stumbled, and he fell down from it, and left this life.",
+   "kid": "Utbah went on hajj, and there he met Umar. Please, let someone else be the leader of Basra, he said. But Umar trusted him and said no. So Utbah set out on the long way back. But he never came to Basra. He died on the journey. {q}",
+   "adult": "The histories tell that Utbah made the hajj, met Umar there and asked to be released from his office. Umar would not hear of it and told him to go back. He is said to have prayed that he would not have to rule there again. He died on the road; Ibn Sa'd says that it was of an illness, at Ma'din Bani Sulaym, and that he had governed for six months. {q} His servant Suwayd brought the little he had to Umar.",
    "word": [
-    "Amana",
-    "A trust: something you must look after carefully. Leading people is a heavy trust."
+    "Trust",
+    "To be sure that someone will do right."
    ],
-   "think": "Utbah did not want to be a leader, because he feared it would harm his heart. What does that teach us about power?"
+   "think": "Would you like to be the leader of a city? Why, or why not?"
   }
  ],
  "lessons": [
   {
-   "t": "Choose good leaders",
-   "d": "Umar picked Utbah because of his strength and faith."
+   "t": "Share in halves",
+   "d": "He tore his cloak in two, for himself and for Sa'd."
   },
   {
-   "t": "Beware of pride",
-   "d": "Umar warned him that power could make him proud."
+   "t": "Do not feel too important",
+   "d": "He asked Allah to keep him from being great in his own eyes."
   },
   {
-   "t": "Use your mind",
-   "d": "Utbah's banners and dust frightened a much bigger army."
+   "t": "Take good deeds with you",
+   "d": "This world ends, and we move to a home that lasts."
   },
   {
-   "t": "Put the mosque first",
-   "d": "The first thing he built in Basra was its mosque."
+   "t": "Remember the hard days",
+   "d": "As a leader he still told people that he had once eaten leaves."
   },
   {
-   "t": "Stay humble",
-   "d": "He lived in a tent and remembered eating tree leaves."
+   "t": "The mosque comes first",
+   "d": "He built a mosque, and no house for himself."
   }
  ],
  "quiz": [
   {
-   "q": "Which number Muslim was Utbah?",
+   "q": "What did the first Muslims eat when they had nothing else?",
    "o": [
-    "The seventh",
-    "The first",
-    "The hundredth",
-    "The tenth"
-   ],
-   "a": 0,
-   "why": "He was the seventh of the first seven people to become Muslim."
-  },
-  {
-   "q": "What did the hungry army find in the basket?",
-   "o": [
-    "Bread",
-    "Rice",
-    "Meat",
-    "Gold"
+    "Honey",
+    "Leaves",
+    "Fish",
+    "Bread"
    ],
    "a": 1,
-   "why": "They thought it was poison at first."
+   "why": "They ate them until their mouths were sore."
   },
   {
-   "q": "How did Utbah frighten the Persian soldiers?",
+   "q": "What did Utbah do with the cloak that he found?",
    "o": [
-    "With elephants",
-    "With fire",
-    "Women with banners raised dust behind the army",
-    "With drums"
+    "He sold it",
+    "He hid it",
+    "He shared it with Sa'd",
+    "He gave it to a king"
    ],
    "a": 2,
-   "why": "The Persians thought a huge army was coming."
+   "why": "He tore it in two halves."
   },
   {
-   "q": "What did Utbah build first in Basra?",
+   "q": "Which city did Utbah found?",
    "o": [
-    "A palace",
-    "A market",
-    "A wall",
-    "The mosque"
-   ],
-   "a": 3,
-   "why": "And he lived in a tent himself."
-  },
-  {
-   "q": "What did Utbah and Sa'd share when they were poor?",
-   "o": [
-    "One cloak, torn in two",
-    "A horse",
-    "A house",
-    "A sword"
+    "Basra",
+    "Damascus",
+    "Cairo",
+    "Makkah"
    ],
    "a": 0,
-   "why": "He shared it with Sa'd ibn Abi Waqqas."
+   "why": "It is told that he heard the frogs in the reeds there."
+  },
+  {
+   "q": "What was the first mosque of Basra made of?",
+   "o": [
+    "Gold",
+    "Snow",
+    "Glass",
+    "Reeds"
+   ],
+   "a": 3,
+   "why": "And Utbah himself lived in a tent."
+  },
+  {
+   "q": "What did he ask Umar?",
+   "o": [
+    "For a bigger house",
+    "To let someone else be the leader",
+    "For a new camel",
+    "To make him a king"
+   ],
+   "a": 1,
+   "why": "He did not want to rule."
   }
  ],
  "order": [
   {
-   "t": "Umar's sleepless night",
+   "t": "One cloak for two",
+   "y": "In Makkah"
+  },
+  {
+   "t": "Running to the other side",
+   "y": "1 AH"
+  },
+  {
+   "t": "This is the place!",
    "y": "About 14 AH"
   },
   {
-   "t": "Hungry in the land of reeds",
-   "y": "On the way"
+   "t": "The words everyone remembered",
+   "y": "In Basra"
   },
   {
-   "t": "The banners of the women",
-   "y": "At al-Ubullah"
-  },
-  {
-   "t": "A new city, and a tent",
-   "y": "Building Basra"
-  },
-  {
-   "t": "O Allah, don't send me back",
+   "t": "He did not want to rule",
    "y": "About 17 AH"
   }
  ],

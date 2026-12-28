@@ -5,370 +5,445 @@
  "born": -40,
  "died": 18,
  "rad": "رضي الله عنه",
- "pages": "90–96",
+ "src": "From Sahih al-Bukhari, Sahih Muslim and al-Mustadrak",
+ "tnote": "Written from the classical books, in simple words: Sahih al-Bukhari (3158, 3744, 4360–4362, 4380 and 5729), Sahih Muslim (1935 and 2419), Jami' al-Tirmidhi (3748), Musnad Ahmad (1698 and 16823), the Mustadrak of al-Hakim (207, 5144, 5146, 5148, 5150 and 5156), the Sirah of Ibn Hisham (volume 1, pages 252, 329 and 584, and volume 2, pages 80 and 623–624), al-Tabaqat of Ibn Sa'd (volume 3, pages 312–316 and volume 7, page 269), Siyar A'lam al-Nubala (volume 1, pages 7–23 and 456), al-Isabah (volume 3, pages 475–478), al-Bidayah wa al-Nihayah (volume 5, pages 396–397 and volume 10, page 42) and Fath al-Bari (volume 8, pages 74–78). Nearly all agree that he died in 18 AH, and most say that he was fifty-eight. No book gives the year of his birth, so that year is worked out. The books differ about whether he went to Abyssinia, about the year of the great fish, and about where his grave is.",
  "cover": {
   "art": "ub_cover",
-  "kid": "Meet Abu Ubaydah! His real name was Amir. He had a bright, kind face, and he was tall and thin. He was gentle, very humble and very shy, but when things got serious he was as brave as a lion. The book says he was like a shining sword. The Prophet ﷺ said about him: {q} And Abdullah ibn Umar said: {q} Come and follow his story, one scene at a time.",
-  "adult": "Abu Ubaydah was Amir ibn Abdullah ibn al-Jarrah al-Fihri al-Qurashi, known by his kunya, Abu Ubaydah. The book describes him as fair and radiant of face, slim, tall and light-bearded: the eye was at ease looking at him, people felt comfortable meeting him, and the heart felt at peace with him. He was gentle, very humble and deeply modest, yet when matters became serious he went out like a charging lion. The book likens him to the blade of a sword in its brilliance and its sharpness. The chapter opens with the Prophet's ﷺ words about him: {q} Abdullah ibn Umar described him, with Abu Bakr and Uthman, like this: {q} His story runs from the first days of Islam in Makkah to the plague in Sham.",
-  "facts": [
-   "Son of Abdullah",
-   "From Makkah, of Quraysh",
-   "Lived about 58 years",
-   "Book pages 90–96"
-  ],
   "quotes": [
    {
-    "ar": "لكل أمة أمين، وأمين هذه الأمة أبو عبيدة",
-    "en": "For every Ummah there is a trustworthy one, and the trustworthy one of this Ummah is Abu Ubaydah.",
-    "by": "The Prophet ﷺ (at the head of the chapter)"
-   },
-   {
-    "ar": "ثلاثة من قريش أصبح الناس وجوهاً، وأحسنها أخلاقاً، وأثبتها حياءً، إن حدثوك لم يَكْذِبوك، وإن حدثتهم لم يُكَذِّبوك: أبو بكر الصديق، وعثمان بن عفان، وأبو عبيدة بن الجراح",
-    "en": "Three from Quraysh are the brightest of people in faces, and the best of them in character, and the firmest of them in modesty: if they speak to you, they do not lie to you, and if you speak to them, they do not call you a liar: Abu Bakr al-Siddiq, and Uthman ibn Affan, and Abu Ubaydah ibn al-Jarrah.",
-    "by": "Abdullah ibn Umar"
+    "ar": "إِنَّ لِكُلِّ أُمَّةٍ أَمِينًا، وَإِنَّ أَمِينَنَا، أَيَّتُهَا الْأُمَّةُ، أَبُو عُبَيْدَةَ بْنُ الْجَرَّاحِ",
+    "en": "Every nation has a trustworthy one, and our trustworthy one, O nation, is Abu Ubaydah ibn al-Jarrah.",
+    "by": "The Prophet ﷺ"
    }
+  ],
+  "kid": "Abu Ubaydah was tall and thin, gentle and easy to be with. He led great armies, but his own house was almost empty! And there was one thing that everybody knew about him: you could trust him. The Prophet ﷺ said: {q}",
+  "adult": "His name was Amir ibn Abdullah ibn al-Jarrah, of the clan of al-Harith ibn Fihr in Quraysh, and he was one of the first Muslims. The Prophet ﷺ named him among ten who would be in Paradise. He led the Muslims in al-Sham in the time of Umar, and the plague took him there in 18 AH. The Prophet ﷺ gave him a title that nobody else has: {q}",
+  "facts": [
+   "The trustworthy one of this nation",
+   "One of the ten promised Paradise",
+   "Leader of the army of the coast",
+   "Leader in al-Sham"
   ]
  },
  "scenes": [
   {
    "v": -13,
-   "when": "About 13 BH · the first years of Islam",
-   "pg": "90–91",
-   "title": "The day after Abu Bakr",
+   "when": "In Makkah, the first years of Islam",
+   "title": "Five men in one hour",
    "art": "ub_house",
-   "kid": "Abu Ubaydah was one of the very first people to become Muslim. He became Muslim just one day after Abu Bakr, and it was Abu Bakr who helped him. Then Abu Bakr took him, with Abd al-Rahman ibn Awf, Uthman ibn Maz'un and al-Arqam, to the Prophet ﷺ, and together they said the word of truth in front of him. The book says they were like the first foundation stones of a great building: the building of Islam.",
-   "adult": "Abu Ubaydah was among the very first to come to Islam. He became Muslim the day after Abu Bakr did, and at Abu Bakr's own hands. Abu Bakr then went with him, and with Abd al-Rahman ibn Awf, Uthman ibn Maz'un and al-Arqam ibn Abi al-Arqam, to the Prophet ﷺ, and they declared the word of truth before him. The book calls them the first foundations on which the great edifice of Islam was raised.",
+   "ssrc": "Siyar 1/7–8 (weak chain); Ibn Hisham 1/252 and 1/329",
+   "kid": "In Makkah there were only a few Muslims. It is told that one day five men went to see the Prophet ﷺ together. Abu Ubaydah was one of them! The Prophet ﷺ told them about Islam. And all five became Muslims in the very same hour. Later Abu Ubaydah left Makkah and went to live in Madinah.",
+   "adult": "It is told that Uthman ibn Maz'un, Ubaydah ibn al-Harith, Abd al-Rahman ibn Awf, Abu Salamah and Abu Ubaydah went together to the Messenger of Allah ﷺ. He offered them Islam and told them what it asks, and they accepted it in one hour, before he ﷺ began to teach in the house of al-Arqam. Ibn Ishaq names him right after the first eight. Some histories say that he also went to Abyssinia for a time, and others do not mention it. Then he made the Hijra to Madinah, and he was at Badr.",
    "word": [
-    "The word of truth",
-    "Saying that there is no god but Allah and that Muhammad ﷺ is His Messenger."
+    "Hour",
+    "Here: a short time."
    ],
-   "think": "Abu Bakr helped his friend find Islam. How could you help a friend do something good?"
-  },
-  {
-   "v": -6,
-   "when": "About 13 BH to 1 BH · the years in Makkah",
-   "pg": "91",
-   "title": "Steady through the hard years",
-   "art": "ub_makkah",
-   "kid": "In Makkah, life was very hard for the first Muslims. People were cruel to them, and they felt pain and sadness. Abu Ubaydah was there for all of it, from the very beginning to the very end. He stayed firm, and he was true to Allah and His Messenger ﷺ every single time.",
-   "adult": "Abu Ubaydah lived through the Muslims' harsh experience in Makkah from its beginning to its end. With the early Muslims he endured its violence, its hardships, its pains and its sorrows, which the book says went beyond anything the followers of any religion on earth had suffered. He stood firm through the trial, and was true to Allah and His Messenger in every situation.",
-   "word": [
-    "Trial",
-    "A hard test."
-   ],
-   "think": "What helps you stay patient when something is hard?"
-  },
-  {
-   "v": 2,
-   "when": "About 2 AH",
-   "pg": "91–92",
-   "title": "A hard test at Badr",
-   "art": "ub_badr",
-   "quotes": [
-    {
-     "ar": "لَا تَجِدُ قَوْمًا يُؤْمِنُونَ بِاللَّهِ وَالْيَوْمِ الْآخِرِ يُوَادُّونَ مَنْ حَادَّ اللَّهَ وَرَسُولَهُ وَلَوْ كَانُوا آبَاءَهُمْ أَوْ أَبْنَاءَهُمْ أَوْ إِخْوَانَهُمْ أَوْ عَشِيرَتَهُمْ أُولَٰئِكَ كَتَبَ فِي قُلُوبِهِمُ الْإِيمَانَ وَأَيَّدَهُمْ بِرُوحٍ مِنْهُ وَيُدْخِلُهُمْ جَنَّاتٍ تَجْرِي مِنْ تَحْتِهَا الْأَنْهَارُ خَالِدِينَ فِيهَا رَضِيَ اللَّهُ عَنْهُمْ وَرَضُوا عَنْهُ أُولَٰئِكَ حِزْبُ اللَّهِ أَلَا إِنَّ حِزْبَ اللَّهِ هُمُ الْمُفْلِحُونَ",
-     "en": "You will not find a people who believe in Allah and the Last Day having affection for those who oppose Allah and His Messenger, even if they were their fathers or their sons or their brothers or their kindred. Those - He has decreed within their hearts faith and supported them with spirit from Him. And We will admit them to gardens beneath which rivers flow, wherein they abide eternally. Allah is pleased with them, and they are pleased with Him - those are the party of Allah. Unquestionably, the party of Allah - they are the successful.",
-     "by": "Allah, in the Qur'an: Surat al-Mujadila 58:22 (English: Sahih International)"
-    }
-   ],
-   "kid": "At the battle of Badr, Abu Ubaydah moved bravely through the lines, and the enemy riders kept away from him. But one man from the enemy army kept getting in his way. Again and again, Abu Ubaydah turned aside to keep away from him. The man would not stop, and he blocked Abu Ubaydah's path. In the end Abu Ubaydah struck him with his sword, and the man fell. That man was Abu Ubaydah's own father, who was fighting against Islam. The book says Abu Ubaydah was not fighting his father, but the shirk his father stood for. Allah sent down this ayah about it: {q}",
-   "adult": "At Badr, Abu Ubaydah moved among the ranks with the charge of one who does not fear death, so that the polytheists dreaded him and the horsemen of Quraysh kept clear of him wherever he faced them. One man, though, kept appearing in his way in every direction, and Abu Ubaydah kept turning aside from his path and avoiding meeting him. The man pressed into the attack, and Abu Ubaydah turned aside from him more and more, until the man blocked his paths and stood between him and fighting the enemies of Allah. When he could bear it no longer, he struck the man's head with his sword and split it, and the man fell dead before him. That man was his father, Abdullah ibn al-Jarrah. The book says Abu Ubaydah did not kill his father: he killed shirk in the person of his father. Allah revealed this verse about Abu Ubaydah and his father: {q}",
-   "word": [
-    "Shirk",
-    "Worshipping anything other than Allah, or alongside Him. It is the opposite of tawhid."
-   ],
-   "think": "Abu Ubaydah tried again and again to keep away from that man. What does that tell you about him?"
+   "think": "Which good thing would you like to start together with your friends?"
   },
   {
    "v": 3,
-   "when": "About 3 AH",
-   "pg": "93–94",
-   "title": "Guarding the Prophet ﷺ at Uhud",
+   "when": "At Uhud, 3 AH",
+   "title": "Two rings of iron",
    "art": "ub_uhud",
+   "ssrc": "al-Bidayah 5/396–397; Ibn Hisham 2/80 (well known, weak chain)",
    "quotes": [
     {
-     "ar": "أقسم عليك أن تترك ذلك لي",
-     "en": "I swear to you: leave that to me.",
-     "by": "Abu Ubaydah, to Abu Bakr"
+     "ar": "فَكَانَ سَاقِطَ الثَّنِيَّتَيْنِ",
+     "en": "And so his two front teeth were missing.",
+     "by": "Ibn Hisham"
     }
    ],
-   "kid": "At the battle of Uhud, things went badly for the Muslims, and an enemy voice kept shouting, asking people to show him where the Prophet ﷺ was. Abu Ubaydah was one of ten people who stood close around the Prophet ﷺ to protect him. When the battle was over, the Prophet ﷺ was hurt. One of his teeth was broken, his forehead was cut, and two metal rings from his armour were stuck in his cheek. Abu Bakr came to pull them out, but Abu Ubaydah said to him: {q} So Abu Bakr let him do it. Abu Ubaydah was afraid of hurting the Prophet ﷺ if he used his hand. So he bit firmly on one ring with his front tooth and pulled it out, and his own front tooth fell out. Then he did the same with the other ring, and another front tooth fell out. Abu Bakr said that Abu Ubaydah was one of the finest-looking people with missing front teeth.",
-   "adult": "On the day of Uhud, when the Muslims were routed and the polytheists' crier began calling out for people to show him Muhammad ﷺ, Abu Ubaydah was one of the ten who surrounded the Messenger ﷺ to defend him with their chests from the polytheists' spears. When the battle was over, the Messenger's ﷺ tooth had been broken, his forehead gashed, and two rings of his armour had sunk into his cheek. Abu Bakr came forward to pull them out, and Abu Ubaydah said to him: {q} So Abu Bakr left it to him. Fearing that pulling them out by hand would hurt the Messenger of Allah ﷺ, Abu Ubaydah bit hard on the first with his front tooth and drew it out, and his front tooth fell out. Then he bit on the other with his other front tooth and pulled it out, and his second front tooth fell. Abu Bakr said that Abu Ubaydah was among the finest of people with broken front teeth.",
+   "kid": "At Uhud the Prophet ﷺ was hurt. Two rings from his helmet were stuck in his face! It is told that Abu Bakr ran to help him. But someone was running even faster: Abu Ubaydah! Please, leave this to me, he begged. He did not want to pull with his hand, because that might hurt the Prophet ﷺ. So he pulled out each ring with his teeth. And each time, one of his own teeth fell out! {q} People said that he still looked handsome.",
+   "adult": "It is told that Abu Bakr was hurrying to the Prophet ﷺ when he saw a man going faster than he could. It was Abu Ubaydah. Two rings of the helmet had gone into the cheeks of the Prophet ﷺ. Abu Bakr went to take them out, but Abu Ubaydah begged him, by his right over him, to leave it to him. He did not like to use his hand and cause him ﷺ pain, so he gripped the first ring with his teeth, and a front tooth came out with it. Then he did the same with the second. {q} And yet, the report says, he was among the best-looking of people with missing teeth.",
    "word": [
-    "Thaniyya",
-    "A front tooth. The thanaya are the teeth at the front of the mouth."
+    "Helmet",
+    "A hard hat that protects the head."
    ],
-   "think": "Abu Ubaydah cared more about the Prophet ﷺ not being hurt than about his own teeth. Who do you take care of?"
+   "think": "Have you ever been extra gentle, so that you would not hurt someone?"
+  },
+  {
+   "v": 6,
+   "when": "By the coast, some years after the Hijra",
+   "title": "One date a day",
+   "art": "ub_dates",
+   "ssrc": "Sahih al-Bukhari 4360 and 4361; Sahih Muslim 1935",
+   "quotes": [
+    {
+     "ar": "نَمَصُّهَا كَمَا يَمَصُّ الصَّبِيُّ. ثُمَّ نَشْرَبُ عَلَيْهَا مِنَ الْمَاءِ. فَتَكْفِينَا يَوْمَنَا إِلَى اللَّيْلِ",
+     "en": "We sucked it as a baby does, and then we drank some water after it, and that was enough for us until the night.",
+     "by": "Jabir, who was there"
+    }
+   ],
+   "kid": "The Prophet ﷺ sent three hundred men to the coast, with Abu Ubaydah as their leader. But their food was running out! So Abu Ubaydah put all the food together, to share it fairly. It was only two bags of dates. At first everyone got a little. Then everyone got just one date a day. One date! What did they do with it? {q} And when the dates were finished, they ate leaves.",
+   "adult": "Jabir ibn Abdullah was one of the three hundred. When the food ran low on the way, Abu Ubaydah had all of it brought together. It came to two bags of dates, and he gave out a little each day, until it was one date for each man. Someone asked Jabir later what they did with one date. {q} And what good was a single date? We felt its loss, he said, when it was gone. After that they were so hungry that they ate leaves, and so they were called the Army of the Leaves.",
+   "word": [
+    "Share",
+    "To give everyone a part."
+   ],
+   "think": "How would you share a small bag of dates with many friends?"
+  },
+  {
+   "v": 6,
+   "when": "By the sea, a little later",
+   "title": "A fish like a hill",
+   "art": "ar_sea",
+   "ssrc": "Sahih al-Bukhari 4360–4362; Sahih Muslim 1935",
+   "quotes": [
+    {
+     "ar": "كُلُوا، رِزْقًا أَخْرَجَهُ اللهُ، أَطْعِمُونَا إِنْ كَانَ مَعَكُمْ",
+     "en": "Eat! It is food that Allah brought out for you. And give us some, if you have any with you.",
+     "by": "The Prophet ﷺ"
+    }
+   ],
+   "kid": "They came to the sea. And there on the beach lay a fish as big as a small hill! Was it all right to eat it? Abu Ubaydah thought about it, and then he said: Eat! They ate from it for many days. It was so big that thirteen men could sit in the hole of its eye! And a camel could walk under its ribs. Back in Madinah they told the Prophet ﷺ. He said: {q} They brought him some, and he ate it.",
+   "adult": "The sea had thrown out a huge animal, called al-anbar. At first Abu Ubaydah said that it was dead meat, which a Muslim does not eat. Then he thought again: they were messengers of the Messenger of Allah ﷺ, on Allah's path, and in real need. So he told them to eat. They ate from it for many days, until their strength came back. Thirteen men sat in the hollow of its eye, and a camel with its saddle passed under two of its ribs without touching them. In Madinah the Prophet ﷺ said: {q} Some of it was brought to him and he ate.",
+   "word": [
+    "Rib",
+    "One of the long, curved bones in the chest."
+   ],
+   "think": "When did help come to you just when you needed it?"
   },
   {
    "v": 8,
-   "when": "About 8 AH (worked out; the book gives no date)",
-   "pg": "93",
-   "title": "One date a day",
-   "art": "ub_dates",
-   "kid": "Abu Ubaydah was not only trustworthy, he was strong too. Once the Prophet ﷺ sent a group of his companions to meet a caravan of Quraysh, and he made Abu Ubaydah their leader. The only food he had to give them was one leather bag of dates. So Abu Ubaydah gave each man one date a day! Each man sucked his date slowly, like a baby feeding, then drank some water after it, and that one date was enough for him until night.",
-   "adult": "Abu Ubaydah was not only trustworthy; he joined strength to trustworthiness, and that strength showed in more than one place. It showed on the day the Messenger ﷺ sent a group of his companions to meet a caravan of Quraysh. He made Abu Ubaydah their leader and gave them a leather bag of dates as provision, having nothing else to give them. Abu Ubaydah gave each man one date a day. The man would suck it as an infant sucks at its mother's breast, then drink water on it, and it sufficed him for his day until night.",
-   "word": [
-    "Caravan",
-    "A line of camels carrying goods for trade across the desert. The book's word is 'ir, which it explains as a caravan."
+   "when": "Dhat al-Salasil, about 8 AH",
+   "title": "I will obey you",
+   "art": "sd_banner",
+   "ssrc": "Ibn Hisham 2/623–624; Musnad Ahmad 1698; Siyar 1/8–9",
+   "quotes": [
+    {
+     "ar": "إنْ عَصَيْتَنِي أَطَعْتُكَ",
+     "en": "If you do not listen to me, I will listen to you.",
+     "by": "Abu Ubaydah"
+    }
    ],
-   "think": "How would you share food fairly if there was very little?"
+   "kid": "Amr ibn al-As was leading an army, and he needed help. So the Prophet ﷺ sent Abu Ubaydah with more men. And he told him: Do not disagree with each other! But when they met, there was a problem. Who was the leader now? I am, said Amr. Abu Ubaydah could have argued. But he remembered what the Prophet ﷺ had told him. He said: {q} And so Amr was the leader, and Abu Ubaydah prayed behind him.",
+   "adult": "The Prophet ﷺ had sent Amr ibn al-As with an army, and when Amr asked for more men he sent him Abu Ubaydah with some of the earliest Muslims, Abu Bakr and Umar among them. Do not disagree, he told him ﷺ as he left. Amr held that he was the leader of them all. Ibn Ishaq says that Abu Ubaydah was a gentle, easy man, to whom the things of this world were light. He told Amr what the Prophet ﷺ had said to him, and then: {q} So Amr led the prayer, and there was no quarrel.",
+   "word": [
+    "Disagree",
+    "To think differently and argue about it."
+   ],
+   "think": "When is it better to let someone else be the leader?"
   },
   {
    "v": 9,
-   "when": "About 9 AH (worked out; the book gives no date)",
-   "pg": "92–93",
-   "title": "The strong, trustworthy one",
+   "when": "In Madinah, about 9 AH",
+   "title": "Stand, Abu Ubaydah!",
    "art": "ub_judge",
+   "ssrc": "Sahih al-Bukhari 4380; Sahih Muslim 2419; al-Mustadrak 5156; Ibn Hisham 1/584",
    "quotes": [
     {
-     "ar": "إئتوني العشية أبعث معكم القوي الأمين",
-     "en": "Come to me in the evening; I will send with you the strong, the trustworthy.",
-     "by": "The Prophet ﷺ, to the delegation"
+     "ar": "لَأَبْعَثَنَّ مَعَكُمْ رَجُلًا أَمِينًا حَقَّ أَمِينٍ",
+     "en": "I will send with you a man who is truly trustworthy.",
+     "by": "The Prophet ﷺ"
     },
     {
-     "ar": "اخرج معهم فاقض بينهم بالحق فيما اختلفوا فيه",
-     "en": "Go out with them, and judge between them with the truth in what they differed in.",
-     "by": "The Prophet ﷺ, to Abu Ubaydah"
-    },
-    {
-     "ar": "ذهب بها أبو عبيدة",
-     "en": "Abu Ubaydah went off with it.",
-     "by": "Umar ibn al-Khattab"
+     "ar": "هَذَا أَمِينُ هَذِهِ الْأُمَّةِ",
+     "en": "This is the trustworthy one of this nation.",
+     "by": "The Prophet ﷺ"
     }
    ],
-   "kid": "A group of Christians came to the Prophet ﷺ. They asked him to send a man he was pleased with, to judge between them in some money matters they could not agree about. The Prophet ﷺ answered them: {q} Umar went early to the noon prayer, because he so much hoped to be the man chosen. After the prayer, the Prophet ﷺ looked to his right and to his left, and Umar even stretched up tall so that he would be seen! But the Prophet ﷺ kept looking until he saw Abu Ubaydah. He called him and said: {q} And Umar said: {q}",
-   "adult": "The book says his strength of faith, his sincerity to the religion and his trustworthiness over the Ummah of Muhammad reached a height that great souls long for. Muhammad ibn Ja'far related that a delegation of Christians came to the Messenger of Allah ﷺ and, calling him Abu al-Qasim, asked him to send with them a man from his companions whom he was pleased with, to judge between them in matters of their wealth over which they had disagreed, for the Muslims were acceptable to them. The Prophet ﷺ answered: {q} Umar ibn al-Khattab said that he went early to the Zuhr prayer, and that he had never loved leadership as he loved it that day, hoping to be the one so described. When the Messenger of Allah ﷺ had led them in Zuhr, he began looking to his right and his left, and Umar kept raising himself up so that he would see him. But the Prophet ﷺ went on turning his gaze among them until he saw Abu Ubaydah ibn al-Jarrah, called him and said: {q} Umar said: {q}",
+   "kid": "Visitors came to Madinah from Najran, far in the south. Send a man with us whom we can trust, they said. The Prophet ﷺ answered: {q} Who would it be? All the Companions hoped! Even Umar stretched up tall, so that he would be seen. Then the Prophet ﷺ said: Stand up, Abu Ubaydah! And when he stood, the Prophet ﷺ said: {q}",
+   "adult": "The men of Najran asked for a trustworthy man, and for no one but a trustworthy man. The Prophet ﷺ said: {q} His Companions looked up, each one hoping. Umar said that he had never cared to be a leader except on that day, and that he stretched himself up in the hope of being chosen. He told Abu Ubaydah ibn al-Jarrah to stand, and when he stood he said: {q} In another report, people from Yemen asked for someone to teach them Islam and the Sunnah, and he ﷺ took Abu Ubaydah by the hand and said the same.",
    "word": [
-    "Amin",
-    "Trustworthy: someone you can trust with anything, who keeps promises and never cheats."
+    "Trustworthy",
+    "Someone you can always trust."
    ],
-   "think": "Umar hoped so much to be chosen, and someone else was picked. How do you feel when that happens to you?"
+   "think": "What would make people say that you can be trusted?"
   },
   {
-   "v": 11,
-   "when": "About 11 AH",
-   "pg": "94",
-   "title": "The day of the Saqifah",
-   "art": "ub_saqifa",
+   "v": 9,
+   "when": "In Madinah, about 9 or 10 AH",
+   "title": "The money from al-Bahrayn",
+   "art": "ar_coins",
+   "ssrc": "Sahih al-Bukhari 3158; Fath al-Bari 6/262",
    "quotes": [
     {
-     "ar": "إن لكل أمة أميناً، وأنت أمين هذه الأمة",
-     "en": "Indeed, for every Ummah there is a trustworthy one, and you are the trustworthy one of this Ummah.",
-     "by": "The Prophet ﷺ, as Umar heard him say it"
-    },
-    {
-     "ar": "ما كنت لأتقدم بين يدي رجل أمره رسول الله ﷺ أن يؤمنا في الصلاة فأمنا حتى مات",
-     "en": "I was not one to step forward before a man whom the Messenger of Allah ﷺ commanded to lead us in the prayer, so he led us until he died.",
-     "by": "Abu Ubaydah, to Umar"
+     "ar": "فَوَاللهِ لَا الْفَقْرَ أَخْشَى عَلَيْكُمْ، وَلَكِنْ أَخْشَى عَلَيْكُمْ أَنْ تُبْسَطَ عَلَيْكُمُ الدُّنْيَا",
+     "en": "By Allah, it is not being poor that I fear for you. I fear for you that this world will be spread out before you.",
+     "by": "The Prophet ﷺ"
     }
    ],
-   "kid": "Abu Ubaydah was with the Prophet ﷺ in every battle, until the Prophet ﷺ passed away. Then the Muslims met to choose a leader. Umar asked Abu Ubaydah to hold out his hand, so that Umar could give him his pledge, and told him what he had heard the Prophet ﷺ say: {q} Abu Ubaydah answered: {q} So the Muslims gave their pledge to Abu Bakr, and Abu Ubaydah helped him with the best and most honest advice.",
-   "adult": "Abu Ubaydah was present at every battle with the Messenger of Allah ﷺ from the time he became his companion until death came to the Prophet ﷺ. On the day of the Saqifah, the day Abu Bakr was given the pledge in the Saqifah of Banu Sa'ida, Umar ibn al-Khattab told Abu Ubaydah to stretch out his hand so that he could pledge to him, and gave as his reason what he had heard the Messenger of Allah ﷺ say: {q} Abu Ubaydah answered: {q} Then the pledge was given to Abu Bakr al-Siddiq, and Abu Ubaydah was the best of sincere advisers to him in the truth and the most generous of helpers to him in good.",
+   "kid": "The Prophet ﷺ sent Abu Ubaydah to al-Bahrayn to bring back money for the Muslims. He came home with it all. The people heard about it, and they all came to pray Fajr with the Prophet ﷺ! When he saw them, he smiled. He guessed why they had come! Be glad, he told them. But then he taught them something important: {q} He did not want them to race each other for money.",
+   "adult": "The people of al-Bahrayn had made peace, and Abu Ubaydah was sent to bring their tax. When the Ansar heard that he was back, they came to the dawn prayer with the Prophet ﷺ, and stood in his way afterwards. He smiled when he saw them. I think you have heard that Abu Ubaydah has brought something, he said. Yes, they said. He told them to be glad and to hope for what would please them, and then: {q} People before them had raced each other for the world, he said, and he feared that they would do the same.",
    "word": [
-    "Saqifah",
-    "A covered meeting place. The day of the Saqifah means the day of the pledge to Abu Bakr, in the Saqifah of Banu Sa'ida."
+    "Al-Bahrayn",
+    "At that time, the land along the east coast of Arabia."
    ],
-   "think": "Abu Ubaydah could have become the leader, but he did not. Why do you think he chose Abu Bakr?"
+   "think": "What makes you happier: having more, or sharing more?"
   },
   {
-   "v": 15,
-   "when": "About 13 AH to 17 AH · Umar's time",
-   "pg": "95",
-   "title": "Leading the armies in Sham",
+   "v": 13,
+   "when": "In al-Sham, in the time of Umar",
+   "title": "Two leaders, no envy",
    "art": "ub_sham",
-   "kid": "Abu Bakr chose Umar to be the next leader, and Abu Ubaydah obeyed Umar in everything, except for one time. You will find out soon what it was! Abu Ubaydah led the Muslim armies in Sham, from one victory to the next, until Allah opened all of Sham to the Muslims through him. They reached the river Euphrates in the east and the land called Asia Minor in the north.",
-   "adult": "Abu Bakr entrusted the caliphate after him to al-Faruq, Umar, and Abu Ubaydah obeyed him and never disobeyed him in any matter except once. That once came while Abu Ubaydah was in Sham, leading the Muslim armies from victory to victory until Allah opened all the lands of Sham at his hands, reaching the Euphrates in the east and Asia Minor in the north.",
-   "word": [
-    "Sham",
-    "The lands north of Arabia: today Syria, Lebanon, Jordan and Palestine."
+   "ssrc": "Musnad Ahmad 16823 (broken chain); Siyar 1/21–22",
+   "quotes": [
+    {
+     "ar": "بُعِثَ عَلَيْكُمْ أَمِينُ هَذِهِ الْأُمَّةِ",
+     "en": "The trustworthy one of this nation has been sent to you.",
+     "by": "Khalid"
+    },
+    {
+     "ar": "خَالِدٌ سَيْفٌ مِنْ سُيُوفِ اللهِ عَزَّ وَجَلَّ، وَنِعْمَ فَتَى الْعَشِيرَةِ",
+     "en": "Khalid is one of the swords of Allah, and what a fine young man of his people!",
+     "by": "The Prophet ﷺ, as Abu Ubaydah told it"
+    }
    ],
-   "think": "Can you guess what the one time was when Abu Ubaydah did not do what Umar asked?"
+   "kid": "Khalid ibn al-Walid was the leader in al-Sham. Then Umar made Abu Ubaydah the leader instead. Was Khalid angry? It is told that he said to the people: {q} And did Abu Ubaydah show off? No! He told them what he had heard the Prophet ﷺ say: {q} Each of them said something good about the other.",
+   "adult": "When Umar became the leader of the Muslims, he gave the command in al-Sham to Abu Ubaydah in place of Khalid ibn al-Walid. It is told that the letter reached Abu Ubaydah and that he kept it to himself for a while. Al-Dhahabi puts this down to his faith, his gentleness and his patience. The histories differ about the details. It is told that Khalid said to the people: {q} And that Abu Ubaydah answered with words he had heard from the Prophet ﷺ: {q}",
+   "word": [
+    "Envy",
+    "Feeling bad because someone else has something good."
+   ],
+   "think": "What good thing can you say about someone who was chosen instead of you?"
+  },
+  {
+   "v": 14,
+   "when": "In al-Sham, in the time of Umar",
+   "title": "After hardship, relief",
+   "art": "ub_letter",
+   "ssrc": "Siyar 1/15 (strong chain)",
+   "quotes": [
+    {
+     "ar": "مَا نَزَلَ بِعَبْدٍ مُؤْمِنٍ شِدَّةٌ، إِلاَّ جَعَلَ اللهُ بَعْدَهَا فَرَجاً، وَإِنَّهُ لاَ يَغْلِبُ عُسْرٌ يُسْرَيْنِ",
+     "en": "No hardship comes to a believing servant without Allah giving relief after it. One hardship will never beat two eases.",
+     "by": "Umar, in his letter"
+    }
+   ],
+   "kid": "Abu Ubaydah was in trouble! In al-Sham the enemy was all around him. Far away in Madinah, Umar heard about it. He could not be there, but he could write a letter. And what a letter! {q}",
+   "adult": "News reached Umar that Abu Ubaydah was surrounded in al-Sham and that the enemy was pressing him hard. He wrote to him: {q} He was thinking of the words of the Qur'an that speak of ease with hardship, twice over (94:5–6). Abu Ubaydah wrote back with a verse of the Qur'an of his own.",
+   "word": [
+    "Relief",
+    "The good feeling when something hard is over."
+   ],
+   "think": "Who could you cheer up with a letter or a message?"
+  },
+  {
+   "v": 17,
+   "when": "In al-Sham, when Umar came to visit",
+   "title": "Umar walks through the water",
+   "art": "sd_river",
+   "ssrc": "al-Mustadrak 207 (sound chain)",
+   "quotes": [
+    {
+     "ar": "إِنَّا كُنَّا أَذَلَّ قَوْمٍ فَأَعَزَّنَا اللَّهُ بِالْإِسْلَامِ",
+     "en": "We were the lowest of people, and Allah gave us honour through Islam.",
+     "by": "Umar"
+    }
+   ],
+   "kid": "Umar was now the leader of all the Muslims, and he came to visit al-Sham. On the way there was water to cross. Umar got down from his camel. He took off his shoes, put them on his shoulder and walked through the water, leading his camel! Abu Ubaydah was worried. What will the people of the town think? But Umar told him: {q} We do not need to look grand!",
+   "adult": "Abu Ubaydah was with Umar when they came to a place where the road went through water. Umar got down, took off his leather socks, laid them on his shoulder, took the rein of his camel and waded in. Commander of the Believers, do you do this? asked Abu Ubaydah. I would not like the people of the town to see you so. If only someone other than you had said it, Abu Ubaydah, Umar answered. {q} And if we look for honour in anything else, he said, Allah will bring us low.",
+   "word": [
+    "Honour",
+    "Being respected."
+   ],
+   "think": "What makes a person truly great?"
+  },
+  {
+   "v": 17,
+   "when": "In al-Sham, on a visit of Umar",
+   "title": "The empty house",
+   "art": "aj_house",
+   "ssrc": "Siyar 1/16–17 (good men, but a gap in the chain)",
+   "quotes": [
+    {
+     "ar": "إِنَّ هَذَا سَيُبَلِّغُنَا المَقِيْلَ",
+     "en": "This will be enough to bring us to our resting place.",
+     "by": "Abu Ubaydah"
+    }
+   ],
+   "kid": "It is told that all the leaders came out to meet Umar. But Umar looked around. Where is my brother Abu Ubaydah? he asked. Then he came, on a camel with a simple rope. They went to his house. And what was in it? A sword, a shield and a saddle. That was all! Why don't you get some things? asked Umar. Abu Ubaydah said: {q} He did not need more than that.",
+   "adult": "It is told that the commanders and the great men came out to welcome Umar, and that he asked: Where is my brother Abu Ubaydah? He came on a camel led by a rope, and greeted him. Umar sent the others away and went with him to where he lived. In the house of the man who led all al-Sham he saw nothing but a sword, a shield and a saddle. You could have got yourself some things, he said. Abu Ubaydah answered: {q}",
+   "word": [
+    "Shield",
+    "Something you hold in front of you to be safe."
+   ],
+   "think": "Which of your things do you really need?"
+  },
+  {
+   "v": 17,
+   "when": "In the time of Umar",
+   "title": "Seven for one, five for another",
+   "art": "zh_purse",
+   "ssrc": "Siyar 1/456; al-Tabaqat 3/315–316; al-Mustadrak 5144",
+   "quotes": [
+    {
+     "ar": "أَتَمَنَّى بَيْتًا مَمْلُوءًا رِجَالًا مِثْلَ أَبِي عُبَيْدَةَ بْنِ الْجَرَّاحِ",
+     "en": "I wish for a house full of men like Abu Ubaydah ibn al-Jarrah.",
+     "by": "Umar"
+    }
+   ],
+   "kid": "One day Umar sent a boy to Abu Ubaydah with four hundred gold coins. Then wait a little, he told him, and see what he does! Abu Ubaydah said a prayer for Umar. Then he called his helper. Take these seven to this person, and these five to that one! Soon all of it was gone. Another time Umar said to his friends: Make a wish! They all wished for something. And what did Umar wish for? {q}",
+   "adult": "Umar gave a boy four hundred dinars to take to Abu Ubaydah, and told him to stay in the house for a while and see what he did with them. May Allah be good to him and have mercy on him, said Abu Ubaydah. Then he sent seven to one person and five to another, until there was nothing left. Umar sent the same to Mu'adh ibn Jabal, who gave his away too. They are brothers, he said gladly, one like the other. Another report tells that Umar asked his companions to make a wish. When each had wished, he said: {q}",
+   "word": [
+    "Dinar",
+    "A gold coin."
+   ],
+   "think": "If you had a house full of something, what would you wish for?"
   },
   {
    "v": 18,
-   "when": "About 18 AH (worked out from the plague in Sham)",
-   "pg": "95",
-   "title": "A letter from Umar",
-   "art": "ub_letter",
+   "when": "At Sargh, on the road to al-Sham, about 17 or 18 AH",
+   "title": "The green side and the dry side",
+   "art": "sl_valley",
+   "ssrc": "Sahih al-Bukhari 5729",
    "quotes": [
     {
-     "ar": "إني بدت لي إليك حاجة لا غنى لي عنك فيها، فإن أتاك كتابي ليلاً فإني أعزم عليك ألا تصبح حتى تركب إلي، وإن أتاك نهاراً فإني أعزم عليك ألا تمسي حتى تركب إلي",
-     "en": "A need for you has come up, and I cannot manage it without you. So if my letter reaches you at night, I urge you by Allah not to let morning come before you ride to me; and if it reaches you by day, I urge you by Allah not to let evening come before you ride to me.",
-     "by": "Umar ibn al-Khattab, in his letter to Abu Ubaydah"
+     "ar": "نَعَمْ، نَفِرُّ مِنْ قَدَرِ اللهِ إِلَى قَدَرِ اللهِ",
+     "en": "Yes. We run from what Allah has decreed to what Allah has decreed.",
+     "by": "Umar"
     }
    ],
-   "kid": "Then a terrible sickness called the plague came to Sham. It took the lives of very many people. Umar sent a messenger to Abu Ubaydah with this letter: {q} When Abu Ubaydah read it, he said he knew what Umar needed him for: Umar wanted to keep him alive, but Abu Ubaydah knew he would not stay alive.",
-   "adult": "Then a plague struck Sham such as people had never known, mowing people down. Umar ibn al-Khattab at once sent a messenger to Abu Ubaydah with this letter: {q} When Abu Ubaydah took al-Faruq's letter, he said that he understood why the Commander of the Believers needed him: Umar wanted to save someone who was not going to survive.",
+   "kid": "Umar was on his way to al-Sham again. Abu Ubaydah came to meet him with bad news: a terrible sickness was spreading there. Umar decided to turn back. Are you running away from what Allah has decided? asked Abu Ubaydah. {q} said Umar. Then he explained it. If a valley has a green side and a dry side, and you take your camels to the green side, isn't that also what Allah decided? Then a Companion told them what the Prophet ﷺ had taught: if there is a plague in a land, do not go there. And if you are already there, do not run away from it.",
+   "adult": "At Sargh Abu Ubaydah and the other commanders met Umar and told him that the plague had broken out in al-Sham. Umar asked the Companions for their advice, and then decided to turn back. Is this running from the decree of Allah? asked Abu Ubaydah. If only someone else had said it, said Umar. {q} And he gave him the picture of a valley with a green side and a dry one: whichever side you graze your camels on, you do it by the decree of Allah. Then Abd al-Rahman ibn Awf came and told them what he had heard from the Prophet ﷺ: not to enter a land where there is plague, and not to leave a land in order to run from it. Umar praised Allah and went home.",
    "word": [
     "Plague",
-    "A deadly sickness that spreads quickly from person to person."
+    "A sickness that spreads fast to many people."
    ],
-   "think": "Why do you think Umar asked Abu Ubaydah to come so quickly, by night or by day?"
+   "think": "How do you keep yourself and others safe when you are ill?"
   },
   {
    "v": 18,
-   "when": "About 18 AH (worked out from the plague in Sham)",
-   "pg": "95–96",
-   "title": "Staying with his soldiers",
+   "when": "In al-Sham, 18 AH",
+   "title": "I will not leave them",
    "art": "ub_tents",
+   "ssrc": "al-Mustadrak 5146 (good chain); al-Bidayah 10/42",
    "quotes": [
     {
-     "ar": "يا أمير المؤمنين، إني قد عرفت حاجتك إلي، وإني في جند من المسلمين ولا أجد بنفسي رغبة عن الذي يصيبهم... ولا أريد فراقهم حتى يقضي الله في وفيهم أمره... فإذا أتاك كتابي هذا فحللني من عزمك، وائذن لي بالبقاء",
-     "en": "O Commander of the Believers, I understand why you need me. But I am with an army of the Muslims, and I have no wish to keep myself away from what is happening to them... I do not want to leave them until Allah decides what He wills for me and for them... So when this letter reaches you, release me from your oath, and let me stay.",
-     "by": "Abu Ubaydah, in his letter to Umar"
+     "ar": "إِنِّي فِي جَيْشٍ مِنْ جُيُوشِ الْمُسْلِمِينَ لَسْتُ أَرْغَبُ بِنَفْسِي عَنِ الَّذِي أَصَابَهُمْ",
+     "en": "I am in one of the armies of the Muslims, and I will not put myself above what has come to them.",
+     "by": "Abu Ubaydah, in his letter"
     }
    ],
-   "kid": "Abu Ubaydah wrote back to Umar: {q} This was the one time he did not do what Umar asked! When Umar read the letter, he cried so much that the people around him asked if Abu Ubaydah had died. Umar told them no, but that death was near him.",
-   "adult": "Then Abu Ubaydah wrote to him: {q} When Umar read the letter he wept until his eyes overflowed, so that those with him, seeing how hard he wept, asked whether Abu Ubaydah had died. Umar told them that he had not, but that death was near him.",
+   "kid": "Umar went home, but Abu Ubaydah stayed with his soldiers. Umar was afraid for him. So he wrote him a letter: I need you for something. Come! Abu Ubaydah understood. Umar wanted to save him from the sickness! May Allah have mercy on him, he said. But he wrote back: {q} When Umar read it, he cried.",
+   "adult": "Umar wrote to him that something had come up for which he could not do without him. Abu Ubaydah saw what lay behind it. May Allah have mercy on the Commander of the Believers, he said; he wants to keep people who will not stay. He wrote back: {q} When Umar read the letter he wept, and the people asked whether Abu Ubaydah had died. No, he said, but it is as if he had. Then he told him to take the people to higher, healthier ground, and Abu Ubaydah did as he was asked.",
    "word": [
-    "Amir al-Mu'minin",
-    "\"Commander of the Believers\": the title the Muslims gave their caliph."
+    "Loyal",
+    "Staying with your people, also when it is hard."
    ],
-   "think": "Abu Ubaydah chose to stay with the people he led. What makes a good leader?"
+   "think": "Who stays with you when things are hard?"
   },
   {
    "v": 18,
-   "when": "About 18 AH (worked out from the plague in Sham)",
-   "pg": "96",
-   "title": "His last advice",
+   "when": "In al-Sham, 18 AH",
+   "title": "Goodbye to a clean heart",
    "art": "ub_dusk",
+   "ssrc": "al-Mustadrak 5148 (weak chain) and 5150; al-Isabah 3/478",
    "quotes": [
     {
-     "ar": "إني موصيكم بوصية إن قبلتموها لن تزالوا بخير: أقيموا الصلاة، وصوموا شهر رمضان، وتصدقوا، وحجوا واعتمروا، وتواصوا، وانصحوا لأمرائكم ولا تغشوهم ولا تلهكم الدنيا، فإن المرء لو عمر ألف حول ما كان له بد من أن يصير إلى مصرعي هذا الذي ترون... والسلام عليكم ورحمة الله",
-     "en": "I am giving you some advice; if you accept it, you will always be in good: establish the prayer, and fast the month of Ramadan, and give charity, and make Hajj and make Umrah, and advise one another, and be sincere to your leaders and do not cheat them, and do not let the world distract you; for even if a man were given a life of a thousand years, he could not escape coming to this place where you see me lying... And peace be upon you, and the mercy of Allah.",
-     "by": "Abu Ubaydah, to his army"
+     "ar": "وَلَا أَبَرَّ صَدْرًا، وَلَا أَبْعَدَ غَائِلَةً، وَلَا أَشَدَّ حُبًّا لِلْعَاقِبَةِ، وَلَا أَنْصَحَ لِلْعَامَّةِ مِنْهُ",
+     "en": "Nor one with a kinder heart, or further from doing harm, or with more love for the life to come, or who wished people better than he did.",
+     "by": "Mu'adh ibn Jabal"
     }
    ],
-   "kid": "Umar was right. Soon Abu Ubaydah caught the plague. When he was dying, he gave his soldiers this last advice: {q} Then he turned to Mu'adh ibn Jabal and told him to lead the people in prayer. Soon after that, Abu Ubaydah passed away.",
-   "adult": "Al-Faruq's foreboding did not prove false: before long Abu Ubaydah was struck by the plague. When death came to him, he gave his army his last advice: {q} Then he turned to Mu'adh ibn Jabal and told him to lead the people in prayer. Before long, his pure soul departed.",
+   "kid": "Then Abu Ubaydah became ill too. It is told that he asked his friend Mu'adh to lead the people in prayer. And then he died. Mu'adh stood up and spoke to the people. He said that he had never seen anyone with less anger in his heart. {q} That was Abu Ubaydah, the trustworthy one.",
+   "adult": "The plague of Amwas took him in 18 AH, when he was fifty-eight. The books differ about whether his grave is at Amwas, at Fihl or at Baysan. It is told that he told Mu'adh ibn Jabal to lead the prayer, and that Mu'adh prayed over him and spoke to the people. You have lost a man, he said, and I do not claim that I ever saw a servant of Allah with less spite than him. {q}",
    "word": [
-    "Wasiyya",
-    "Last advice that someone gives before they die."
+    "Spite",
+    "Wanting to hurt someone."
    ],
-   "think": "Which part of Abu Ubaydah's advice could you do this week?"
-  },
-  {
-   "v": 18,
-   "when": "About 18 AH (worked out from the plague in Sham)",
-   "pg": "96",
-   "title": "Mu'adh speaks",
-   "art": "night",
-   "quotes": [
-    {
-     "ar": "أيها الناس: إنكم قد فجعتم برجل - والله - ما أعلم أني رأيت رجلاً أبر صدراً، ولا أبعد غائلة، ولا أشد حباً للعاقبة، ولا أنصح للعامة منه، فترحموا عليه يرحمكم الله",
-     "en": "O people: you have lost a man who, by Allah, I do not think I have ever seen bettered: no one had a purer heart, or was further from betrayal, or loved the Hereafter more, or was more sincere to ordinary people. So ask Allah to have mercy on him, and may Allah have mercy on you.",
-     "by": "Mu'adh ibn Jabal, to the people"
-    }
-   ],
-   "kid": "Then Mu'adh ibn Jabal stood up and said to the people: {q} You can read Mu'adh's own story on this timeline too!",
-   "adult": "Then Mu'adh stood and said: {q} Mu'adh's own story, which ends in the same plague, is on this timeline too.",
-   "word": [
-    "Rahma",
-    "Mercy. Muslims ask Allah to have mercy on those who have died."
-   ],
-   "think": "If people described you one day, what would you like them to say?"
+   "think": "What would you like people to say about your heart?"
   }
  ],
  "lessons": [
   {
    "t": "Be someone people can trust",
-   "d": "The Prophet ﷺ called Abu Ubaydah the trustworthy one of this Ummah. Being trustworthy means keeping promises and never cheating."
+   "d": "The Prophet ﷺ called him the trustworthy one of this nation."
   },
   {
-   "t": "Gentle and strong together",
-   "d": "He was gentle, humble and shy, yet as brave as a lion when it mattered."
+   "t": "Share fairly",
+   "d": "He put all the food together, so that everyone got the same."
   },
   {
-   "t": "Allah and His Messenger ﷺ come first",
-   "d": "At Badr and at Uhud he showed that nothing came before Allah and His Messenger ﷺ."
+   "t": "Do not fight over who is the leader",
+   "d": "He let Amr lead, because the Prophet ﷺ had told them not to disagree."
   },
   {
-   "t": "Share fairly and stay with your people",
-   "d": "One date a day for each man, and he stayed with his soldiers when danger came."
+   "t": "You do not need many things",
+   "d": "It is told that his house had only a sword, a shield and a saddle."
   },
   {
-   "t": "Humility and honest advice",
-   "d": "He would not step ahead of Abu Bakr, and he gave his leaders sincere, honest advice."
+   "t": "Stay with your people",
+   "d": "He would not save himself and leave his soldiers behind."
   }
  ],
  "quiz": [
   {
    "q": "What did the Prophet ﷺ call Abu Ubaydah?",
    "o": [
+    "The fastest rider",
+    "The trustworthy one of this nation",
     "The sword of Allah",
-    "The best rider",
-    "The trustworthy one of this Ummah",
-    "The first teacher"
-   ],
-   "a": 2,
-   "why": "The Prophet ﷺ said that every Ummah has a trustworthy one, and that the trustworthy one of this Ummah is Abu Ubaydah."
-  },
-  {
-   "q": "At Uhud, how did Abu Ubaydah pull out the two metal rings?",
-   "o": [
-    "With his teeth",
-    "With a knife",
-    "With a rope",
-    "With a cloth"
-   ],
-   "a": 0,
-   "why": "He was afraid that using his hand would hurt the Prophet ﷺ, so he pulled them out with his front teeth, and lost two of his own teeth."
-  },
-  {
-   "q": "On the journey with one bag of dates, how many dates did each man get a day?",
-   "o": [
-    "A whole bag",
-    "Ten",
-    "Five",
-    "One"
-   ],
-   "a": 3,
-   "why": "Abu Ubaydah gave each man one date a day, and it was enough for him until night."
-  },
-  {
-   "q": "At the Saqifah, why would Abu Ubaydah not let Umar pledge to him?",
-   "o": [
-    "He wanted to go back to Makkah first",
-    "He would not step ahead of the man the Prophet ﷺ had made imam of the prayer",
-    "He was busy getting the army ready for Sham",
-    "He thought he was too young to lead the Muslims"
+    "The father of the poor"
    ],
    "a": 1,
-   "why": "He would not go ahead of Abu Bakr, whom the Prophet ﷺ had told to lead the Muslims in prayer."
+   "why": "He said it when the people of Najran asked for a man they could trust."
   },
   {
-   "q": "What did Abu Ubaydah do when Umar asked him to leave Sham during the plague?",
+   "q": "How much food did each man get on the way to the coast, near the end?",
    "o": [
-    "He left that same night",
-    "He sent someone else",
-    "He asked to stay with his soldiers",
-    "He went to Yemen"
+    "One date a day",
+    "A loaf of bread",
+    "A bowl of milk",
+    "Three fish"
+   ],
+   "a": 0,
+   "why": "They sucked it slowly and drank some water."
+  },
+  {
+   "q": "What did they find by the sea?",
+   "o": [
+    "A ship full of gold",
+    "A lost camel",
+    "A fish as big as a small hill",
+    "A palm tree"
    ],
    "a": 2,
-   "why": "He wrote back asking Umar to let him stay with the Muslim army. It was the only time he did not do what Umar asked."
+   "why": "Thirteen men could sit in the hole of its eye!"
+  },
+  {
+   "q": "What did Umar wish for?",
+   "o": [
+    "A house full of gold",
+    "A faster horse",
+    "A long life",
+    "A house full of men like Abu Ubaydah"
+   ],
+   "a": 3,
+   "why": "Good people were worth more to him than gold."
+  },
+  {
+   "q": "Why did Abu Ubaydah not go home when the sickness came?",
+   "o": [
+    "He had lost his camel",
+    "He did not want to leave his soldiers",
+    "He could not read the letter",
+    "He was too busy trading"
+   ],
+   "a": 1,
+   "why": "He wrote that he would not put himself above them."
   }
  ],
  "order": [
   {
-   "t": "A hard test at Badr",
-   "y": "About 2 AH"
+   "t": "Five men in one hour",
+   "y": "The first years of Islam"
   },
   {
-   "t": "Guarding the Prophet ﷺ at Uhud",
-   "y": "About 3 AH"
+   "t": "Two rings of iron",
+   "y": "3 AH"
   },
   {
-   "t": "The strong, trustworthy one",
+   "t": "Stand, Abu Ubaydah!",
    "y": "About 9 AH"
   },
   {
-   "t": "The day of the Saqifah",
-   "y": "About 11 AH"
+   "t": "Two leaders, no envy",
+   "y": "The time of Umar"
   },
   {
-   "t": "Staying with his soldiers",
-   "y": "About 18 AH"
+   "t": "I will not leave them",
+   "y": "18 AH"
   }
  ],
  "orderShow": [

@@ -6,234 +6,375 @@
  "died": 24,
  "noAge": true,
  "rad": "رضي الله عنها",
+ "src": "From Sahih al-Bukhari, Sahih Muslim and Sunan Ibn Majah",
+ "tnote": "Written from the classical books, in simple words: Sahih al-Bukhari (3737 and 4120), Sahih Muslim (1771, 2453 and 2454), Sunan Ibn Majah (1635 and 3336), Jami' al-Tirmidhi (1991), the Sirah of Ibn Hisham (volume 2, page 459), al-Tabaqat of Ibn Sa'd (volumes 1 and 8), Dala'il al-Nubuwwah of Abu Nu'aym (106), al-Isabah (volume 8, pages 358–362), Fath al-Bari (volumes 7 and 8), al-Bidayah wa al-Nihayah (volume 3, page 423) and Siyar A'lam al-Nubala (volume 2, pages 223–227). No book gives the year of her birth. Some say that she died five months after the Prophet ﷺ. Others say that she lived until after Umar, and Ibn Hajar finds that stronger. The words my mother after my mother are often quoted about her, but they have no sound chain, so they are not given here as a hadith.",
  "cover": {
   "art": "ba_cover",
-  "kid": "Meet Barakah, known as Umm Ayman! She came from Abyssinia, and she looked after the Prophet ﷺ from the day he was born. When his mother passed away, Barakah cared for him like a mother. She was one of the very first to believe in him, and she was the mother of Usamah ibn Zayd. She was close to the Prophet ﷺ all through his life. Come and follow her story, one scene at a time.",
-  "adult": "Barakah, the young Abyssinian girl, was taken into the household of Abdullah, son of Abd al-Muttalib, and looked after his wife Aminah. She cared for the Prophet ﷺ from his birth, raised him after his mother's death, believed in him among the first, and was close to him from his birth until his death, the only person of whom that is true. Her roots were unknown, but her devotion to Islam was strong and unshakeable. The book gives no year for her birth, so this story does not show her age.",
+  "quotes": [
+   {
+    "ar": "انْطَلِقْ بِنَا إِلَى أُمِّ أَيْمَنَ نَزُورُهَا",
+    "en": "Come with us to Umm Ayman. Let us visit her.",
+    "by": "Abu Bakr, to Umar (Sahih Muslim 2454)"
+   }
+  ],
+  "kid": "Who held the Prophet ﷺ when he was a baby, cooked for him when he was grown up, and even scolded him a little? Her name was Barakah, and people called her Umm Ayman. She came from Abyssinia. She knew him all his life, and she was like a mother to him. Even the great Abu Bakr said: {q}",
+  "adult": "Umm Ayman, whose name was Barakah, was an Abyssinian who served in the house of Abdullah, the father of the Prophet ﷺ. She looked after his son from birth and lived to see him leave this world. The hadith show how much room there was in their bond for warmth, for laughter and even for scolding. After his death the leaders of the Muslims kept up his custom. {q} said Abu Bakr to Umar.",
   "facts": [
    "From Abyssinia",
-   "Cared for the Prophet ﷺ from his birth",
-   "Mother of Ayman and of Usamah ibn Zayd",
-   "Passed away in Uthman's time"
-  ],
-  "quotes": []
+   "Looked after the Prophet ﷺ as a child",
+   "Mother of Ayman and Usamah",
+   "Visited by Abu Bakr and Umar"
+  ]
  },
  "scenes": [
   {
-   "v": -54,
-   "when": "About 54 BH (worked out: just before the Prophet ﷺ was born)",
-   "title": "In the house of Abdullah",
-   "art": "ad_house",
-   "kid": "We do not know how Barakah, a young girl from Abyssinia, came to Makkah. Many boys and girls were brought there and sold, and some had cruel masters. But Barakah was one of the lucky ones: she was taken into the home of a kind man, Abdullah, the son of Abd al-Muttalib. When Abdullah married Aminah, Barakah looked after her too. Soon after the wedding, Abdullah went away with a trading caravan to Sham, and while he was away, Aminah found she was expecting a baby. Then very sad news came: Abdullah had died in Yathrib on the way home. Barakah stayed by Aminah's side and looked after her through the long days and nights.",
-   "adult": "We do not know precisely how the young Abyssinian girl came to be for sale in Makkah, nor who her mother or father were. Many boys and girls, Arabs and non-Arabs, were captured and brought to the city's slave market; some fell into the hands of cruel masters, and a few were taken into gentle homes. Barakah was one of the fortunate ones: she was taken in by the generous Abdullah, son of Abd al-Muttalib, and when he married Aminah she looked after her affairs too. (Az-Zuhri, quoted in Sahih Muslim 1771, says: Umm Ayman was a servant girl of Abdullah ibn Abd al-Muttalib, and she was from Abyssinia.) Soon after the marriage Abdullah left with a trading caravan for Sham, and news later came that he had died in Yathrib. Barakah stayed with Aminah, nursing her day and night until her child was born.",
-   "word": [
-    "Amanah",
-    "Trustworthiness. Barakah was a loyal, trustworthy helper."
-   ],
-   "think": "Barakah stayed with Aminah through very sad times. How can we help someone who is sad?",
-   "pg": ""
-  },
-  {
    "v": -53,
-   "when": "About 53 BH (worked out: the Year of the Elephant)",
-   "title": "A baby in her arms",
+   "when": "In Makkah, the year he ﷺ was born",
+   "title": "From the very first day",
    "art": "ba_star",
-   "kid": "In the Year of the Elephant, Aminah gave birth to a baby boy: Muhammad ﷺ. Barakah was one of the first to hold him in her arms! His grandfather Abd al-Muttalib took him to the Ka'bah, and all of Makkah celebrated. As was the custom, the baby went to the desert to be looked after by Halimah. When he came back to Makkah after a few years, Aminah welcomed him with tenderness, and Barakah welcomed him with joy.",
-   "adult": "The Prophet ﷺ was born in the Year of the Elephant, when Abrahah's army had come against the Ka'bah and been destroyed. When he was born, Barakah was among the first to hold him. His grandfather took him to the Ka'bah and celebrated his birth. Barakah stayed with Aminah while the child was sent to the desert with Halimah, and when he was brought back to Makkah, Aminah received him with tenderness and love, and Barakah welcomed him with joy.",
-   "word": [
-    "Mawlid",
-    "The birth of the Prophet ﷺ."
+   "ssrc": "Sahih Muslim 1771; Fath al-Bari 5/245",
+   "quotes": [
+    {
+     "ar": "فَكَانَتْ أُمُّ أَيْمَنَ تَحْضُنُهُ",
+     "en": "So Umm Ayman looked after him.",
+     "by": "Al-Zuhri (in Sahih Muslim)"
+    }
    ],
-   "think": "Barakah knew the Prophet ﷺ from the day he was born. How do you think she felt as she watched him grow up?",
-   "pg": ""
+   "kid": "In a house in Makkah lived a girl from Abyssinia, far across the sea. Her name was Barakah, which means blessing. A baby was born in that house: Muhammad ﷺ! His father had died before he was born. His mother Aminah needed help. {q} She was there from the very beginning.",
+   "adult": "Al-Zuhri gives her story in a few lines. She served Abdullah ibn Abd al-Muttalib and came from Abyssinia. When Aminah gave birth to the Messenger of Allah ﷺ, after his father had died, {q} She went on doing so until he grew up. The books do not say how she had come to Makkah, or how old she was then.",
+   "word": [
+    "Blessing",
+    "Something good that Allah gives."
+   ],
+   "think": "Who looked after you when you were a baby?"
   },
   {
    "v": -47,
-   "when": "About 47 BH (worked out: when the Prophet ﷺ was about six)",
-   "title": "The journey to al-Abwa",
+   "when": "On the road from Madinah, when he ﷺ was six",
+   "title": "The way home from al-Abwa",
    "art": "ar_howdah",
-   "kid": "When Muhammad ﷺ was about six years old, his mother Aminah wanted to visit her husband Abdullah's grave in Yathrib. Aminah, Muhammad ﷺ and Barakah set off together on a camel with a big caravan. Much of the way, the little boy slept with his arms around Barakah's neck. In Yathrib he stayed with his mother's relatives, Banu an-Najjar, while Aminah visited the grave. On the way home, at a place called al-Abwa, Aminah became very ill and passed away. Barakah was heartbroken. She brought the little orphan back to Makkah, to his grandfather Abd al-Muttalib, and stayed to look after him. When his grandfather died two years later, she went with him to his uncle Abu Talib's house, and kept caring for him until he grew up.",
-   "adult": "When Muhammad ﷺ was six, his mother decided to visit the grave of her husband in Yathrib. Aminah, Muhammad ﷺ and Barakah set off in a small howdah on a large camel, part of a caravan going north. Much of the time the boy slept with his arms around Barakah's neck. In Yathrib the boy stayed with his mother's relatives of Banu an-Najjar while Aminah visited the grave. On the way back to Makkah Aminah fell seriously ill, and at al-Abwa, halfway between Yathrib and Makkah, she died. Barakah buried her and returned with the orphan to Makkah, placing him in the care of his grandfather and staying in the house to look after him. When Abd al-Muttalib died two years later, she went with the child to the house of his uncle Abu Talib, and went on caring for him until he grew up. (Az-Zuhri says in Sahih Muslim 1771 that Umm Ayman looked after him until he grew up, and then he freed her.)",
+   "ssrc": "al-Bidayah 3/423; al-Tabaqat 1/93–94",
+   "kid": "When Muhammad ﷺ was six, his mother took him to visit his family in Madinah. Umm Ayman came too. They rode on two camels and stayed for a month. But on the way home his mother became ill, and she died at a place called al-Abwa. Now he had no father and no mother. It is told that Umm Ayman brought the little boy all the way home.",
+   "adult": "Ibn Ishaq says that Aminah died at al-Abwa, between Makkah and Madinah, when her son ﷺ was six. She had taken him to see his father's relatives, Banu Adi ibn an-Najjar. Al-Waqidi, whose reports are weak but who knew the old family stories, adds that Umm Ayman was with them, on two camels. She had cared for him together with his mother. After al-Abwa she cared for him without her.",
    "word": [
-    "Yatim",
-    "An orphan: a child whose father has died. The Prophet ﷺ was an orphan."
+    "Relatives",
+    "People who belong to your family."
    ],
-   "think": "The Prophet ﷺ lost both his parents when he was little, and Barakah looked after him. Why does Islam ask us to be so kind to orphans?",
-   "pg": ""
+   "think": "What could you do for a friend who is very sad?"
   },
   {
-   "v": -25,
-   "when": "About 28 BH to 15 BH (worked out: after the Prophet's ﷺ marriage to Khadijah)",
-   "title": "Umm Ayman",
+   "v": -45,
+   "when": "In Makkah, when he ﷺ was a boy",
+   "title": "He never complained",
+   "art": "sz_well",
+   "ssrc": "Dala'il al-Nubuwwah of Abu Nu'aym 106; al-Tabaqat 1/95 (weak chains)",
+   "quotes": [
+    {
+     "ar": "مَا رَأَيْتُ رَسُولَ اللَّهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ شَكَا جُوعًا قَطُّ وَلَا عَطَشًا",
+     "en": "I never saw the Messenger of Allah ﷺ complain of hunger or of thirst.",
+     "by": "Umm Ayman, as it is told"
+    }
+   ],
+   "kid": "The boy lived with his grandfather now. Take good care of my son, Barakah! the grandfather used to say. It is told that Umm Ayman remembered how he was as a child: {q} In the morning he drank some Zamzam water. When they offered him food, he would sometimes say: I am full, thank you.",
+   "adult": "Two old reports, both with weak chains, let us look into those years. In one of them Abd al-Muttalib tells her not to take her eyes off the boy, because he had found him playing far from the house. In the other she remembers: {q} He would drink some Zamzam in the morning, and when a meal was offered he often said that he had had enough. She also saw him weep, at eight, when his grandfather died.",
+   "word": [
+    "Zamzam",
+    "The water from the well beside the Ka'bah."
+   ],
+   "think": "How do you ask for things without complaining?"
+  },
+  {
+   "v": -28,
+   "when": "When he ﷺ grew up",
+   "title": "Free!",
    "art": "ae_cover",
-   "kid": "When Muhammad ﷺ married Khadijah, Barakah stayed with them. He freed her, and Khadijah encouraged her to marry. She married Ubayd ibn Zayd, a man from Yathrib, and had a son called Ayman. From then on, people called her Umm Ayman, the mother of Ayman. Her husband passed away, and she came back to Makkah to live with the Prophet ﷺ and Khadijah again. Living in the same house were Ali ibn Abi Talib and Zayd ibn Harithah.",
-   "adult": "After Muhammad ﷺ married Khadijah, Barakah stayed with them in Khadijah's house, and he freed her. With Khadijah's encouragement she married Ubayd ibn Zayd of the Khazraj, from Yathrib, and gave birth to a son, Ayman, from whom she took the name Umm Ayman. Her marriage did not last long: her husband died, and she returned to Makkah to live with the Prophet ﷺ in Khadijah's house, where Ali ibn Abi Talib, Hind (Khadijah's daughter) and Zayd ibn Harithah also lived.",
+   "ssrc": "Sahih Muslim 1771; Siyar A'lam al-Nubala 2/223",
+   "kid": "When Muhammad ﷺ had grown up, he did something wonderful. He told Umm Ayman that she was free! Nobody owned her any more. She could go wherever she liked. She married, and she had a little boy called Ayman. That is why people called her Umm Ayman. It means the mother of Ayman.",
+   "adult": "He ﷺ set her free when he was grown. Ibn Sa'd says that it was when he married Khadijah. She married Ubayd, of al-Khazraj, and had a son, Ayman. Ibn Hajar noticed something unusual. The son was not called after his father, as was the custom, but Ayman the son of Umm Ayman, because his mother was so honoured and so well known in the Prophet's ﷺ house.",
    "word": [
-    "Kunya",
-    "A name like Umm Ayman (mother of Ayman) or Abu Bakr, which people use to show respect."
+    "Freed",
+    "No longer a slave."
    ],
-   "think": "People called Barakah 'Umm Ayman' after her son. Do you know anyone called by a kunya?",
-   "pg": ""
+   "think": "What does it mean to you to be free?"
   },
   {
-   "v": -10,
-   "when": "About 13 BH to 1 BH (worked out: the Makkah years of Islam)",
-   "title": "Among the first believers",
-   "art": "pr_cover",
-   "kid": "When Allah made Muhammad ﷺ a Prophet, Umm Ayman and Zayd ibn Harithah were among the very first to believe in him. They were brave, and helped the Muslims even when Quraysh were hurting them. Later, Umm Ayman married Zayd ibn Harithah, and they had a son, Usamah. The Prophet ﷺ loved Usamah very much, and people called him the beloved son of the beloved.",
-   "adult": "When Muhammad ﷺ was given prophethood, Barakah and Zayd were among the first to believe, and they bore with the early Muslims the persecution of Quraysh. The English book says they risked their lives to carry news to the Muslims. The Prophet ﷺ married her to Zayd ibn Harithah (as az-Zuhri says in Sahih Muslim 1771), and they were blessed with a son, Usamah. The Prophet ﷺ loved Usamah as his own, and the Muslims called him the beloved, son of the beloved.",
+   "v": -8,
+   "when": "In Makkah, after the revelation began",
+   "title": "Usamah is born",
+   "art": "ur2_cover",
+   "ssrc": "Sahih Muslim 1771; al-Tabaqat 8/179; Siyar 2/223–224",
+   "kid": "Umm Ayman became a Muslim early on. She married Zayd ibn Harithah, whom the Prophet ﷺ loved like a son. They had a baby boy: Usamah! The Prophet ﷺ loved little Usamah very much. So one house was full of people whom the Prophet ﷺ loved.",
+   "adult": "After her first marriage she became the wife of Zayd ibn Harithah, the Prophet's ﷺ freed man. Ibn Sa'd places this after prophethood had begun. Their son was Usamah. People called Zayd the beloved of the Messenger of Allah ﷺ, and they called Usamah the beloved one, son of the beloved one. Al-Dhahabi counts Umm Ayman among the first women who made the Hijra.",
    "word": [
-    "As-Sabiqun",
-    "The first ones: the earliest people to believe."
+    "Beloved",
+    "Someone who is loved very much."
    ],
-   "think": "Umm Ayman believed in the Prophet ﷺ straight away, because she knew him so well. What does that tell us about his character?",
-   "pg": ""
+   "think": "What do you love most about your family?"
   },
   {
    "v": 1,
-   "when": "About 1 AH (worked out: after the Hijrah)",
-   "title": "Walking to Madinah",
+   "when": "1 AH, the Hijra",
+   "title": "The road to Madinah",
    "art": "sz_road",
-   "kid": "When the Prophet ﷺ moved to Madinah, he left Umm Ayman in Makkah to look after some things for his family. Later she made the long journey to Madinah on her own, walking through the desert and the mountains, in the burning heat. She kept going because she loved the Prophet ﷺ so much. When she arrived, her feet were sore and swollen, and her face was covered in dust. (A report in the books of history.)",
-   "adult": "When the Prophet ﷺ migrated to Madinah, he left Umm Ayman behind in Makkah to look after certain affairs of his household. Eventually she migrated on her own, making the long journey through desert and mountains, it is said on foot, in killing heat and blowing sand, carried along by her deep love for the Prophet ﷺ. When she reached Madinah her feet were sore and swollen and her face covered with dust. (A report in the books of history.)",
+   "ssrc": "Fath al-Bari 7/225; Siyar 2/224",
+   "kid": "The Prophet ﷺ was in Madinah, and he sent Zayd to bring the family. Umm Ayman packed up and set off with her two boys. The Prophet's ﷺ daughters travelled with them. The old books also tell a story about the journey: she was fasting, it was hot, and she had no water. Then a bucket of cool water came down to her on a white rope! Allah knows best how it was.",
+   "adult": "In A'ishah's account Zayd brought his wife Umm Ayman and her sons Ayman and Usamah, together with Fatimah, Umm Kulthum and Sawdah. A well-known story shows her on this road fasting and terribly thirsty, until a bucket on a white rope came down to her from the sky. All its versions go back to one man, who did not say from whom he had it. So we tell it as a story that people loved, and not as something established.",
    "word": [
-    "Hijrah",
-    "Moving to Madinah for the sake of Allah."
+    "Hijra",
+    "The move of the Muslims from Makkah to Madinah."
    ],
-   "think": "Umm Ayman walked all the way to Madinah. What would you be willing to do for the sake of Allah?",
-   "pg": ""
+   "think": "What would you pack for a long journey?"
+  },
+  {
+   "v": 3,
+   "when": "3 AH, Uhud",
+   "title": "Water for the wounded",
+   "art": "ua_cover",
+   "ssrc": "al-Isabah 8/361, from al-Waqidi",
+   "kid": "There was a battle at the mountain of Uhud, and many Muslims were hurt. Umm Ayman was no longer young. But she was there! The old books tell that she carried water to the thirsty men and looked after their wounds. Helping can be brave too.",
+   "adult": "Al-Waqidi writes that Umm Ayman was at Uhud, where she gave the men water and treated the wounded, and that later she was at Khaybar as well. His word alone is not strong evidence for scholars of hadith, but the historians have passed it on. She had spent her life caring for others, and there she did the same in the middle of a battle.",
+   "word": [
+    "Wounded",
+    "Hurt, with cuts or other injuries."
+   ],
+   "think": "How can you help when someone is hurt?"
+  },
+  {
+   "v": 4,
+   "when": "In Madinah",
+   "title": "A loaf from home",
+   "art": "si_dough",
+   "ssrc": "Sunan Ibn Majah 3336",
+   "quotes": [
+    {
+     "ar": "طَعَامٌ نَصْنَعُهُ بِأَرْضِنَا، فَأَحْبَبْتُ أَنْ أَصْنَعَ مِنْهُ لَكَ رَغِيفًا",
+     "en": "It is a food that we make in our land, and I wanted to make you a loaf of it.",
+     "by": "Umm Ayman, to the Prophet ﷺ"
+    }
+   ],
+   "kid": "One day Umm Ayman baked a special loaf. She sifted the flour until it was fine and white. What is this? asked the Prophet ﷺ. {q} she said. How kind! But he ﷺ liked simple bread. He told her to put the brown bits back into the flour and then make the dough again.",
+   "adult": "She sifted flour and baked for the Prophet ﷺ the fine bread of Abyssinia. {q} she told him. He asked her to put back what she had sifted out and to knead it again. After more than fifty years she still thought of the food of her own country, and she wanted to share it with him. And he, who could have been served the best, kept to the plain bread that everyone ate.",
+   "word": [
+    "Sift",
+    "To shake flour through tiny holes to make it fine."
+   ],
+   "think": "Which food from your family would you like to share?"
+  },
+  {
+   "v": 5,
+   "when": "About 5 AH, Madinah",
+   "title": "My palm trees!",
+   "art": "sl_palms",
+   "ssrc": "Sahih al-Bukhari 4120; Sahih Muslim 1771; Fath al-Bari 7/411",
+   "quotes": [
+    {
+     "ar": "كَلَّا وَالَّذِي لَا إِلَهَ إِلَّا هُوَ لَا يُعْطِيكَهُمْ وَقَدْ أَعْطَانِيهَا",
+     "en": "Never, by the One besides whom there is no god! He will not give them to you when he has given them to me.",
+     "by": "Umm Ayman, to young Anas"
+    }
+   ],
+   "kid": "Anas's family had lent some palm trees to the Prophet ﷺ, and he had let Umm Ayman use them. Now it was time to give them back. But Umm Ayman thought that they were hers! She put her cloth around Anas's neck and said: {q} The Prophet ﷺ did not get cross. Let him go, he said, and I will give you this many trees. Never! And this many? Never! In the end she got about ten times as many!",
+   "adult": "People had given the Prophet ﷺ the use of some of their palms, and he returned them when he no longer needed them. Anas came for his family's trees and met Umm Ayman, who caught him by the neck with a cloth. {q} The Prophet ﷺ raised his offer again and again until she had ten times as many, or nearly. Ibn Hajar explains that she thought the trees had been given to her for good. The Prophet ﷺ was gentle with her because of the right she had over him as the one who had raised him.",
+   "word": [
+    "Lend",
+    "To let someone use something for a while."
+   ],
+   "think": "How do you stay calm when someone does not understand you?"
+  },
+  {
+   "v": 6,
+   "when": "In Madinah",
+   "title": "Scolded!",
+   "art": "ae_milk",
+   "ssrc": "Sahih Muslim 2453",
+   "quotes": [
+    {
+     "ar": "فَنَاوَلَتْهُ إِنَاءً فِيهِ شَرَابٌ",
+     "en": "She handed him a cup with something to drink.",
+     "by": "Anas"
+    }
+   ],
+   "kid": "The Prophet ﷺ liked to visit Umm Ayman. One day Anas went with him. {q} But the Prophet ﷺ did not drink it. Perhaps he was fasting. And what did Umm Ayman do? She scolded him! Everyone else spoke to him very softly. But she had looked after him since he was tiny. He let her, and he kept on visiting her.",
+   "adult": "Anas went with him to her house. {q} I do not know, he says, if she happened to find him fasting, or if he did not want it. She raised her voice and grumbled at him. The scholars explain that she could be so free with him because she had nursed and raised him. The Companions lowered their voices before the Messenger of Allah ﷺ. In this one house he could still be scolded like a son.",
+   "word": [
+    "Scold",
+    "To tell someone off."
+   ],
+   "think": "Who tells you to eat and drink properly?"
+  },
+  {
+   "v": 7,
+   "when": "In Madinah (the books give no year)",
+   "title": "The child of a camel",
+   "art": "us_camel",
+   "ssrc": "Siyar 2/225 (a weak chain); Jami' al-Tirmidhi 1991",
+   "quotes": [
+    {
+     "ar": "أَحْمِلُكِ عَلَى وَلَدِ النَّاقَةِ",
+     "en": "I will let you ride on the child of a she-camel.",
+     "by": "The Prophet ﷺ, as it is told"
+    }
+   ],
+   "kid": "It is told that Umm Ayman asked the Prophet ﷺ for a camel to ride. {q} he said. A baby camel? But it cannot carry me! she said. I do not want it! He was joking. Think about it: every big camel is the child of a mother camel! The Prophet ﷺ made jokes, but he never told a lie, not even for fun.",
+   "adult": "The books tell the joke about Umm Ayman with a weak chain: {q} It cannot carry me, she protests, and I do not want it. In a sound hadith in al-Tirmidhi the same thing happens to a man who is not named, and the Prophet ﷺ asks him: is any camel born of anything but a she-camel? Whoever it was, the joke tells us about him ﷺ. He teased people whom he loved, and what he said was still true.",
+   "word": [
+    "Joke",
+    "Something funny that makes people laugh."
+   ],
+   "think": "Can you make someone laugh without saying anything untrue?"
   },
   {
    "v": 8,
-   "when": "About 3 AH to 8 AH (worked out: Uhud to Hunayn)",
-   "title": "Water for the wounded",
-   "art": "ar_uhud",
-   "kid": "In Madinah, Umm Ayman helped the Muslims in every way she could. At the Battle of Uhud she gave water to the thirsty and looked after the wounded. She went with the Prophet ﷺ to Khaybar and Hunayn too. Her son Ayman was martyred at Hunayn, and her husband Zayd was martyred at Mu'tah. She was patient through all of it.",
-   "adult": "At Madinah, Umm Ayman played her full part in the affairs of the Muslims. At Uhud she gave water to the thirsty and tended the wounded, and she went with the Prophet ﷺ on some campaigns, to Khaybar and Hunayn among them. Her son Ayman, a devoted companion of the Prophet ﷺ, was martyred at Hunayn in 8 AH, and her husband Zayd was killed at Mu'tah after a lifetime of service to the Prophet ﷺ and to Islam.",
+   "when": "8 AH, Hunayn",
+   "title": "Ayman's day",
+   "art": "ad_tents",
+   "ssrc": "Ibn Hisham 2/459; Fath al-Bari 8/32",
+   "kid": "It was a hard year for Umm Ayman. Her husband Zayd died as a martyr at Mu'tah. Then came the battle of Hunayn. Suddenly many people ran away. But a small group stayed close to the Prophet ﷺ, and her son Ayman was one of them! He died there as a martyr. His mother had taught him well.",
+   "adult": "In the eighth year she lost Zayd at Mu'tah and, some months later, her first son at Hunayn. When the army was thrown back in the valley, the Prophet ﷺ stood firm with a few around him. Ibn Hajar says that Ayman was killed at that very moment. Ibn Ishaq puts his name first among the martyrs of that day, and he counts him with Banu Hashim, the Prophet's ﷺ own family. The books do not tell us what his mother said.",
    "word": [
-    "Sabr",
-    "Patience when hard things happen."
+    "Firm",
+    "Strong and not moving away."
    ],
-   "think": "Umm Ayman lost her son and her husband in the way of Allah. How did her faith help her stay patient?",
-   "pg": ""
+   "think": "When is it hard to stay with a friend?"
   },
   {
    "v": 11,
-   "when": "About 11 AH (worked out: after the Prophet ﷺ passed away)",
+   "when": "11 AH, after the Prophet ﷺ had died",
    "title": "Why Umm Ayman cried",
    "art": "ae_lamp",
+   "ssrc": "Sahih Muslim 2454; Sunan Ibn Majah 1635",
    "quotes": [
     {
-     "ar": "مَا أَبْكِي أَنْ لاَ أَكُونَ أَعْلَمُ أَنَّ مَا عِنْدَ اللَّهِ خَيْرٌ لِرَسُولِهِ ﷺ، وَلَكِنْ أَبْكِي أَنَّ الْوَحْيَ قَدِ انْقَطَعَ مِنَ السَّمَاءِ",
-     "en": "I am not crying because I do not know that what Allah has is better for His Messenger ﷺ. I am crying because the revelation from the sky has stopped.",
-     "by": "Umm Ayman, to Abu Bakr and Umar (Sahih Muslim 2454)"
+     "ar": "وَلَكِنْ أَبْكِي أَنَّ الْوَحْيَ قَدِ انْقَطَعَ مِنَ السَّمَاءِ",
+     "en": "But I weep because the revelation from heaven has stopped.",
+     "by": "Umm Ayman"
     }
    ],
-   "kid": "After the Prophet ﷺ passed away, Abu Bakr said to Umar: Let us go and visit Umm Ayman, as the Messenger of Allah ﷺ used to visit her. When they came to her, she began to cry. They said: Why are you crying? What Allah has is better for His Messenger ﷺ. She said: {q} Then Abu Bakr and Umar started crying with her. Umm Ayman passed away in the time of Uthman. She had been close to the Prophet ﷺ from the day he was born until the day he died.",
-   "adult": "After the Prophet ﷺ died, Abu Bakr said to Umar: come with us to Umm Ayman, to visit her as the Messenger of Allah ﷺ used to visit her. When they reached her, she wept. They said: what makes you weep? What is with Allah is better for His Messenger ﷺ. She said: {q} And she moved them to tears, and they began to weep with her (Sahih Muslim 2454). Barakah was unique in being close to the Prophet ﷺ throughout his life, from his birth until his death. She died during the caliphate of Uthman.",
+   "kid": "The Prophet ﷺ had died. Abu Bakr said to Umar: Let us visit Umm Ayman, just as he used to visit her. When they came in, she began to cry. Why are you crying? they asked. What Allah has for him is better. I know that, she said. {q} No more new ayat would come down! Then Abu Bakr and Umar cried too, and they all sat there together.",
+   "adult": "Abu Bakr was now the caliph, but he made time for this. He and Umar went to see her, as the Messenger of Allah ﷺ used to do. She wept when they came. Do you not know, they said, that what is with Allah is better for His Messenger? I am not weeping because I do not know that, she said. {q} That moved them, and they began to weep with her. She had been there before the first ayah came down. She knew what had come to an end.",
    "word": [
-    "Wahy",
-    "Revelation: Allah's words sent to the Prophet ﷺ."
+    "Visit",
+    "To go and see someone."
    ],
-   "think": "Umm Ayman cried because the revelation had stopped. Why was the Qur'an coming down such a special blessing?",
-   "pg": ""
+   "think": "Which older person could you visit this week?"
+  },
+  {
+   "v": 24,
+   "when": "Later years, Madinah",
+   "title": "Loved for her sake",
+   "art": "us2_cover",
+   "ssrc": "Sahih al-Bukhari 3737; al-Isabah 8/361–362",
+   "quotes": [
+    {
+     "ar": "لَوْ رَأَى هَذَا رَسُولُ اللهِ ﷺ لَأَحَبَّهُ",
+     "en": "If the Messenger of Allah ﷺ had seen him, he would have loved him.",
+     "by": "Ibn Umar"
+    }
+   ],
+   "kid": "Many years later Ibn Umar saw a man in the mosque who was praying too fast. Pray again! he told him. Then he asked: Who is that? He is the grandson of Umm Ayman, someone said. Ibn Umar's voice became soft: {q} The Prophet ﷺ had loved Umm Ayman and all her children. May Allah be pleased with her.",
+   "adult": "The man was al-Hajjaj, the son of Ayman. When Ibn Umar learnt who he was, he said: {q} And he spoke of his ﷺ love for all the children of Umm Ayman. As for her last days, some say that she died five months after the Prophet ﷺ. But there is also a sound report that she wept when Umar was killed, and by this she lived until about 24 AH. Her grave is not known. Her name means blessing.",
+   "word": [
+    "Grandson",
+    "The son of your son or daughter."
+   ],
+   "think": "How can we show love to the family of someone we love?"
   }
  ],
  "lessons": [
   {
-   "t": "Be loyal",
-   "d": "Barakah cared for the Prophet ﷺ his whole life."
+   "t": "Care for others",
+   "d": "She looked after the Prophet ﷺ from the day he was born."
   },
   {
-   "t": "Look after orphans",
-   "d": "She raised him after his mother died."
+   "t": "Visit older people",
+   "d": "The Prophet ﷺ, Abu Bakr and Umar all visited her."
   },
   {
-   "t": "Believe with your whole heart",
-   "d": "She was one of the very first believers."
+   "t": "Be gentle when people are upset",
+   "d": "The Prophet ﷺ was patient about the palm trees."
   },
   {
-   "t": "Be patient",
-   "d": "She lost her son and husband in the way of Allah."
+   "t": "Joke, but tell the truth",
+   "d": "Every camel is the child of a camel!"
   },
   {
-   "t": "Love the revelation",
-   "d": "She cried because the Qur'an had stopped coming down."
+   "t": "Love the Qur'an",
+   "d": "She wept because the revelation had stopped."
   }
  ],
  "quiz": [
   {
-   "q": "Where did Barakah come from?",
+   "q": "Where did Umm Ayman come from?",
    "o": [
     "Persia",
-    "Abyssinia",
-    "Yemen",
-    "Sham"
-   ],
-   "a": 1,
-   "why": "She came to Makkah as a young girl."
-  },
-  {
-   "q": "Where did Aminah pass away?",
-   "o": [
-    "Makkah",
-    "Taif",
-    "Al-Abwa",
-    "Yathrib"
-   ],
-   "a": 2,
-   "why": "Barakah brought the little Prophet ﷺ back to Makkah."
-  },
-  {
-   "q": "Why was Barakah called Umm Ayman?",
-   "o": [
-    "Her son was called Ayman",
-    "Her father was Ayman",
-    "She came from Ayman",
-    "It was a nickname for her kindness"
-   ],
-   "a": 0,
-   "why": "Umm Ayman means the mother of Ayman."
-  },
-  {
-   "q": "Who was Umm Ayman's son with Zayd ibn Harithah?",
-   "o": [
-    "Ali",
-    "Anas",
-    "Ayman",
-    "Usamah"
+    "Egypt",
+    "Al-Sham",
+    "Abyssinia"
    ],
    "a": 3,
-   "why": "The Prophet ﷺ loved Usamah very much."
+   "why": "She once baked the Prophet ﷺ a loaf like those from her own land."
   },
   {
-   "q": "Why did Umm Ayman cry after the Prophet ﷺ passed away?",
+   "q": "What did she want to keep?",
    "o": [
-    "The revelation from the sky had stopped",
-    "She was lonely",
-    "She was ill",
-    "She was poor"
+    "Some palm trees",
+    "A gold ring",
+    "A boat",
+    "A sword"
    ],
    "a": 0,
-   "why": "Abu Bakr and Umar cried with her."
+   "why": "The Prophet ﷺ gave her about ten times as many."
+  },
+  {
+   "q": "What did she do when the Prophet ﷺ did not drink?",
+   "o": [
+    "She left the house",
+    "She scolded him",
+    "She fell asleep",
+    "She sang"
+   ],
+   "a": 1,
+   "why": "She had looked after him since he was a baby."
+  },
+  {
+   "q": "Who came to visit her after the Prophet ﷺ died?",
+   "o": [
+    "A king and a queen",
+    "Two traders",
+    "Abu Bakr and Umar",
+    "Nobody"
+   ],
+   "a": 2,
+   "why": "They visited her as he used to do."
+  },
+  {
+   "q": "Why did she cry?",
+   "o": [
+    "She had lost her camel",
+    "The revelation had stopped",
+    "She was hungry",
+    "The bread was burnt"
+   ],
+   "a": 1,
+   "why": "No more new ayat would come from heaven."
   }
  ],
  "order": [
   {
-   "t": "A baby in her arms",
-   "y": "53 BH"
+   "t": "From the very first day",
+   "y": "The year he ﷺ was born"
   },
   {
-   "t": "The journey to al-Abwa",
-   "y": "About 47 BH"
+   "t": "Free!",
+   "y": "When he ﷺ grew up"
   },
   {
-   "t": "Among the first believers",
-   "y": "In Makkah"
+   "t": "The road to Madinah",
+   "y": "1 AH"
   },
   {
-   "t": "Walking to Madinah",
-   "y": "After the Hijrah"
+   "t": "Ayman's day",
+   "y": "8 AH"
   },
   {
    "t": "Why Umm Ayman cried",
@@ -241,12 +382,10 @@
   }
  ],
  "orderShow": [
-  3,
-  0,
-  4,
   2,
+  4,
+  0,
+  3,
   1
- ],
- "src": "Hamid's book",
- "tnote": "Retold in simple words from Abdul Wahid Hamid's English book Companions of the Prophet. Where the Arabic words were found in the books of hadith and seerah, they are shown too."
+ ]
 }
