@@ -1,0 +1,363 @@
+{
+ "short": "Kharijah",
+ "name": "Kharijah ibn Zayd",
+ "ar": "خارجة بن زيد",
+ "born": 30,
+ "died": 100,
+ "noAge": true,
+ "rad": "رحمه الله",
+ "src": "From Sahih al-Bukhari, the Mustadrak and Siyar A'lam al-Nubala",
+ "tnote": "Written from the classical books, in simple words: Sahih al-Bukhari (2049, 2807, 4988 and 7195), the Mustadrak of al-Hakim (4906 and 6553), al-Tabaqat of Ibn Sa'd (volume 1, page 274, and volume 5, pages 201–202) and Siyar A'lam al-Nubala (volume 1, pages 318–319, volume 4, pages 437–441, and volume 5, page 118). His birth is worked out from one report, that he was seventy when he died in 100 AH; others say that he died in 99 AH. The first scenes are about his family, before he was born. The report about Abu Bakr's cloak has a weak chain, and several reports about his later life come only through al-Waqidi, so they are given here as reports.",
+ "cover": {
+  "art": "ii_cover",
+  "quotes": [
+   {
+    "ar": "وَيَنْتَهِي النَّاسُ إِلَى قَوْلِهِمَا",
+    "en": "…and the people would accept what the two of them said.",
+    "by": "Mus'ab al-Zubayri, about Kharijah and Talhah ibn Abdullah (Siyar A'lam al-Nubala)"
+   }
+  ],
+  "kid": "Kharijah's father was Zayd ibn Thabit, who wrote down the Qur'an! His grandfather was Sa'd, who wanted to give away half of everything he had. Kharijah grew up with their stories. He became a wise and fair man. When people did not agree, they came to him and his friend, {q}",
+  "adult": "Kharijah ibn Zayd was one of the seven great scholars of Madinah. His father was Zayd ibn Thabit, who wrote for the Prophet ﷺ. His mother was Umm Sa'd, the daughter of Sa'd ibn al-Rabi', who was killed at Uhud. Kharijah and his friend Talhah were asked for judgements in their time, {q} To understand him, we have to begin with his family.",
+  "facts": [
+   "Of the Ansar of Madinah",
+   "Son of Zayd ibn Thabit",
+   "One of the seven scholars of Madinah",
+   "Shared out people's property fairly"
+  ]
+ },
+ "scenes": [
+  {
+   "v": 1,
+   "when": "1 AH, long before he was born",
+   "title": "Half of everything",
+   "art": "ar_coins2",
+   "ssrc": "Sahih al-Bukhari 2048 and 2049",
+   "quotes": [
+    {
+     "ar": "أُقَاسِمُكَ مَالِي نِصْفَيْنِ",
+     "en": "I will share my wealth with you, half and half.",
+     "by": "Sa'd ibn al-Rabi'"
+    }
+   ],
+   "kid": "This is a story about Kharijah's grandfather Sa'd. When the Muslims came to Madinah, they had left everything behind. The Prophet ﷺ made Sa'd and Abd al-Rahman ibn Awf brothers. Sa'd was rich. He said to his new brother: {q} Half! Abd al-Rahman said: May Allah bless you. Just show me the way to the market!",
+   "adult": "The family into which Kharijah was born had given a famous example. When the Prophet ﷺ made brothers of the Muhajirun and the Ansar, his mother's father, Sa'd ibn al-Rabi', was joined with Abd al-Rahman ibn Awf. {q} he offered. Abd al-Rahman thanked him with a dua and asked only for the way to the market. One man would give half, and the other would not take it.",
+   "word": [
+    "Ansar",
+    "The Muslims of Madinah who helped the Prophet ﷺ."
+   ],
+   "think": "What could you share, half and half?"
+  },
+  {
+   "v": 3,
+   "when": "3 AH, at Uhud",
+   "title": "His grandfather's message",
+   "art": "ar_uhud",
+   "ssrc": "the Mustadrak 4906; Siyar 1/319",
+   "quotes": [
+    {
+     "ar": "أَجِدُ رِيْحَ الجَنَّةِ",
+     "en": "I smell the scent of Paradise.",
+     "by": "Sa'd ibn al-Rabi'"
+    }
+   ],
+   "kid": "After the battle of Uhud the Prophet ﷺ asked about Sa'd. He sent young Zayd to find him. Give him my salam, he said, and ask him how he is. Zayd found Sa'd lying on the ground, badly hurt. Sa'd sent his salam back to the Prophet ﷺ and said: {q} Then he died. Years later, Zayd married Sa'd's daughter, and Kharijah was their son!",
+   "adult": "Kharijah told this from his own father. After the battle the Prophet ﷺ sent Zayd ibn Thabit to look for Sa'd, to greet him and to ask how he was. Zayd found him in his last moments. Sa'd returned the greeting and said: Tell him, Messenger of Allah, {q} And he told his people, the Ansar, to protect the Prophet ﷺ as long as one of them was alive. The man who carried the message later became the husband of Sa'd's daughter.",
+   "word": [
+    "Message",
+    "Words that you send to someone."
+   ],
+   "think": "Who would you like to send a kind message to?"
+  },
+  {
+   "v": 4,
+   "when": "After Uhud, in Madinah",
+   "title": "The girls' fair share",
+   "art": "kh_box",
+   "ssrc": "Siyar 1/319",
+   "quotes": [
+    {
+     "ar": "يَقْضِي اللهُ فِي ذَلِكَ",
+     "en": "Allah will judge in this.",
+     "by": "The Prophet ﷺ"
+    }
+   ],
+   "kid": "Sa'd had left two daughters. But their uncle took all the money and left nothing for them! Their mother came to the Prophet ﷺ and told him. He said: {q} Then a verse of the Qur'an came down. Girls must have their share too! The Prophet ﷺ told the uncle to give the girls and their mother what was theirs.",
+   "adult": "Sa'd's widow came with her two girls. Their father had been killed at Uhud, she said, and their uncle had taken everything. {q} the Prophet ﷺ answered. Then the verses of inheritance came down. He told the uncle to give the two girls two thirds and their mother an eighth, and to keep what was left. Sa'd's daughter Umm Sa'd became Kharijah's mother.",
+   "word": [
+    "Inheritance",
+    "What a person leaves for the family when they die."
+   ],
+   "think": "How do you feel when something is not shared fairly?"
+  },
+  {
+   "v": 5,
+   "when": "In the Prophet's ﷺ time",
+   "title": "Learnt in half a month",
+   "art": "zt_tablet",
+   "ssrc": "Sahih al-Bukhari 7195; Siyar 4/440",
+   "quotes": [
+    {
+     "ar": "فَمَا مَرَّ بِي نِصْفُ شَهْرٍ حَتَّى تَعَلَّمْتُ",
+     "en": "Not half a month had passed before I had learnt it.",
+     "by": "Zayd ibn Thabit"
+    }
+   ],
+   "kid": "Kharijah's father told him about when he was young. The Prophet ﷺ wanted someone to help him with letters. He asked Zayd to learn the writing of the Jews. That is a whole new alphabet! But Zayd worked hard. {q} After that he wrote the letters for the Prophet ﷺ, and he read to him the letters that came back.",
+   "adult": "It is through Kharijah that we know this about his father. The Prophet ﷺ asked Zayd, who was still very young, to learn the writing of the Jews. {q} he said. From then on he wrote the Prophet's ﷺ letters to them and read out theirs. Kharijah grew up with a father who had seen that learning is a way to serve.",
+   "word": [
+    "Alphabet",
+    "All the letters of a language."
+   ],
+   "think": "What new thing would you like to learn in two weeks?"
+  },
+  {
+   "v": 12,
+   "when": "In the time of Abu Bakr",
+   "title": "A cloak for his mother",
+   "art": "sd_jubba",
+   "ssrc": "the Mustadrak 6553 (the chain is weak)",
+   "quotes": [
+    {
+     "ar": "هَذِهِ بِنْتُ مَنْ هُوَ خَيْرٌ مِنِّي وَمِنْكَ",
+     "en": "This is the daughter of a man who was better than me and you.",
+     "by": "Abu Bakr, to Umar"
+    }
+   ],
+   "kid": "Kharijah's mother told him this story. When she was a girl, she went to see Abu Bakr, the caliph. He put his own cloak on the ground so that she could sit on it! Umar came in and asked: Who is she? Abu Bakr said: {q} He meant her father Sa'd, who had died at Uhud. Abu Bakr never forgot him.",
+   "adult": "This report has a weak chain, but it was passed on by Kharijah from his mother. Umm Sa'd came in to Abu Bakr, and he spread out his garment for her to sit on. Umar asked who she was. {q} said Abu Bakr. Who is better than us, asked Umar, except the Messenger of Allah ﷺ? A man, he said, who died in the Prophet's ﷺ time and took his place in Paradise, while you and I are still here.",
+   "word": [
+    "Honour",
+    "Showing someone great respect."
+   ],
+   "think": "How can you make a guest feel special?"
+  },
+  {
+   "v": 25,
+   "when": "In the time of Uthman, when the mushaf was copied",
+   "title": "Looking for one verse",
+   "art": "ab_pages",
+   "ssrc": "Sahih al-Bukhari 2807 and 4988",
+   "quotes": [
+    {
+     "ar": "فَالْتَمَسْنَاهَا فَوَجَدْنَاهَا مَعَ خُزَيْمَةَ بْنِ ثَابِتٍ الْأَنْصَارِيِّ",
+     "en": "So we looked for it, and we found it with Khuzaymah ibn Thabit al-Ansari.",
+     "by": "Zayd ibn Thabit"
+    }
+   ],
+   "kid": "Kharijah's father had the biggest job of all: to write down the Qur'an, every single word. One day he could not find a verse in writing. He knew it by heart! He had heard the Prophet ﷺ recite it. But he wanted to see it written down too. {q} Then he put it in its place. That is how careful he was!",
+   "adult": "Al-Zuhri heard this from Kharijah, who had heard it from his father. While they were copying the mushaf, Zayd missed a verse of Surat al-Ahzab, which he had often heard the Prophet ﷺ recite. He knew it, but he was looking for it in writing. {q} And they put it in its surah. Kharijah learnt from him what it means to be careful with a trust.",
+   "word": [
+    "Careful",
+    "Taking time so that you do not make a mistake."
+   ],
+   "think": "What do you do very carefully?"
+  },
+  {
+   "v": 43,
+   "when": "Before 45 AH, in Madinah",
+   "title": "I was his neighbour",
+   "art": "ay_cover",
+   "ssrc": "al-Tabaqat 1/274",
+   "kid": "Some people came to Kharijah's father. Tell us what the Prophet ﷺ was like! they said. Zayd said: I was his neighbour. When words of the Qur'an came down, he sent for me and I wrote them. When we talked about everyday things, he talked with us. When we talked about food, he talked about it too! Kharijah listened. The Prophet ﷺ was the greatest of men, and he was a kind and friendly neighbour.",
+   "adult": "Kharijah was there, it seems, when a group asked his father about the character of the Messenger of Allah ﷺ. What shall I tell you? said Zayd. I was his neighbour. When revelation came to him, he sent for me and I wrote it down. When we spoke of this world, he spoke of it with us, and when we spoke of food, he spoke of it with us. Kharijah told it to his own son Sulayman, who told it to others.",
+   "word": [
+    "Neighbour",
+    "Someone who lives near you."
+   ],
+   "think": "What makes a good neighbour?"
+  },
+  {
+   "v": 80,
+   "when": "In Madinah (the books give no year)",
+   "title": "Sharing it out fairly",
+   "art": "tb_shr",
+   "ssrc": "Siyar 4/439",
+   "quotes": [
+    {
+     "ar": "وَيَقْسِمَانِ المَوَارِيْثَ بَيْنَ أَهْلِهَا مِنَ الدُّوْرِ، وَالنَّخِيْلِ، وَالأَمْوَالِ",
+     "en": "They used to divide what was left behind among the families: houses, palm trees and money.",
+     "by": "Mus'ab al-Zubayri"
+    }
+   ],
+   "kid": "Do you remember the two girls who got their fair share? Now Sa'd's daughter had a grown-up son, Kharijah, and he helped other families to share! When someone died, people asked him and his friend Talhah: Who gets the house? Who gets the palm trees? {q} Everyone trusted them, because they were fair to all.",
+   "adult": "Zayd ibn Thabit was known as the best of the Companions in the rules of inheritance, and his son carried that knowledge on. Kharijah and Talhah ibn Abdullah ibn Awf were the two men to whom people turned. {q} They wrote people's documents for them too. The grandson of Sa'd spent his life making sure that no one's share was taken away.",
+   "word": [
+    "Trust",
+    "Believing that someone will do what is right."
+   ],
+   "think": "How would you share a cake so that everyone is happy?"
+  },
+  {
+   "v": 87,
+   "when": "87 AH, in Madinah",
+   "title": "Ten men to help him",
+   "art": "ib_council",
+   "ssrc": "Siyar 5/118",
+   "quotes": [
+    {
+     "ar": "مَا أُرِيْدُ أَنْ أَقْطَعَ أَمراً إِلاَّ بِرَأْيِكُم",
+     "en": "I do not want to decide anything without hearing what you think.",
+     "by": "Umar ibn Abd al-Aziz"
+    }
+   ],
+   "kid": "A new leader came to Madinah. He was young, and his name was Umar ibn Abd al-Aziz. What was the first thing he did? He prayed, and then he called ten wise men. Kharijah was one of them, and so was Salim, the grandson of Umar. {q} he told them. And if you see anyone being unfair, tell me!",
+   "adult": "It is told that on his first day as governor, Umar ibn Abd al-Aziz called ten scholars of the city, Kharijah and Salim ibn Abdullah among them. I have called you for something that will bring you reward, he said. {q} He asked them, before Allah, to tell him of any wrong that they saw or heard about. They thanked him and went home. It was a good beginning.",
+   "word": [
+    "Advice",
+    "Telling someone what you think is best to do."
+   ],
+   "think": "Who do you ask when you have to decide something?"
+  },
+  {
+   "v": 99,
+   "when": "In the time of the caliph Umar ibn Abd al-Aziz",
+   "title": "Not only for me",
+   "art": "ar_purses",
+   "ssrc": "Siyar 4/439",
+   "quotes": [
+    {
+     "ar": "فَإِنْ عَمَّهُمْ أَمِيْرُ المُؤْمِنِيْنَ بِهَذَا، فَعَلْتُ",
+     "en": "If the Commander of the Faithful gives this to all of them, I will take it.",
+     "by": "Kharijah"
+    }
+   ],
+   "kid": "It is told that the caliph wanted to give Kharijah some extra money. Hooray? No! Kharijah went to the governor and said: There are other people just like me. {q} But if it is only for me, I do not want it. That would not be fair. Another time a caliph did give him money, and he shared it all out!",
+   "adult": "Umar ibn Abd al-Aziz, now caliph, ordered that Kharijah be paid what had once been cut from his allowance. He walked to the governor of Madinah and explained that others were in the same position. {q} If it was for him alone, he did not wish it, because people would speak badly of the caliph. Umar wrote back that there was not enough money for everyone; if there had been, he would have done it. Both of them were being fair.",
+   "word": [
+    "Allowance",
+    "Money that is paid to someone every year or month."
+   ],
+   "think": "Would you say no to a present if your friends got nothing?"
+  },
+  {
+   "v": 100,
+   "when": "100 AH, say most; Madinah",
+   "title": "Seventy steps",
+   "art": "dd_hill",
+   "ssrc": "Siyar 4/439–440",
+   "quotes": [
+    {
+     "ar": "ثُلْمَةٌ -وَاللهِ- فِي الإِسْلاَمِ",
+     "en": "By Allah, this is a gap in Islam!",
+     "by": "Umar ibn Abd al-Aziz"
+    }
+   ],
+   "kid": "It is told that Kharijah had a dream. He was building steps, one after another, until there were seventy. Then they fell down. I am seventy years old now, he said. And that year he died. When the caliph heard it, he was very sad. {q} he said. A good teacher is like a stone in a wall. When he is gone, you can see the empty place.",
+   "adult": "I dreamt that I built seventy steps, he said, and when I had finished them they fell. This year I have completed seventy years. He died in that same year. The news was brought to Umar ibn Abd al-Aziz in Sham. He said the words that Muslims say at a loss, that we belong to Allah and return to Him. Then he struck one hand on the other and said: {q}",
+   "word": [
+    "Gap",
+    "An empty place where something is missing."
+   ],
+   "think": "What have you learnt from a teacher that you will always keep?"
+  }
+ ],
+ "lessons": [
+  {
+   "t": "Listen to your family stories",
+   "d": "He passed on what his mother and father told him."
+  },
+  {
+   "t": "Share fairly",
+   "d": "He gave every family its right share."
+  },
+  {
+   "t": "Be careful",
+   "d": "His father looked for one verse until he found it in writing."
+  },
+  {
+   "t": "Think of others too",
+   "d": "He did not want a gift that was only for him."
+  },
+  {
+   "t": "Ask for advice",
+   "d": "Even a ruler asked ten wise men."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What did his grandfather Sa'd offer?",
+   "o": [
+    "A camel",
+    "A sword",
+    "Half of all he had",
+    "A book"
+   ],
+   "a": 2,
+   "why": "He offered it to Abd al-Rahman ibn Awf."
+  },
+  {
+   "q": "What was his father Zayd's great work?",
+   "o": [
+    "Writing down the Qur'an",
+    "Building ships",
+    "Selling cloth",
+    "Growing dates"
+   ],
+   "a": 0,
+   "why": "He wrote for the Prophet ﷺ."
+  },
+  {
+   "q": "Where did Abu Bakr let his mother sit?",
+   "o": [
+    "On a throne",
+    "On his own cloak",
+    "On a camel",
+    "On a stone"
+   ],
+   "a": 1,
+   "why": "He wanted to honour her father Sa'd, the story says."
+  },
+  {
+   "q": "What did people ask Kharijah to do?",
+   "o": [
+    "To sing",
+    "To cook",
+    "To race",
+    "To share things out fairly"
+   ],
+   "a": 3,
+   "why": "Houses, palm trees and money."
+  },
+  {
+   "q": "Why did he not want the extra money?",
+   "o": [
+    "He was angry",
+    "Others like him would not get it",
+    "It was too heavy",
+    "He had lost his bag"
+   ],
+   "a": 1,
+   "why": "He wanted it to be fair for everyone."
+  }
+ ],
+ "order": [
+  {
+   "t": "Half of everything",
+   "y": "1 AH"
+  },
+  {
+   "t": "His grandfather's message",
+   "y": "3 AH"
+  },
+  {
+   "t": "Looking for one verse",
+   "y": "In Uthman's time"
+  },
+  {
+   "t": "Ten men to help him",
+   "y": "87 AH"
+  },
+  {
+   "t": "Seventy steps",
+   "y": "100 AH"
+  }
+ ],
+ "orderShow": [
+  2,
+  4,
+  0,
+  3,
+  1
+ ]
+}

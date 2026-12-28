@@ -1,0 +1,370 @@
+{
+ "short": "Salim ibn Abdullah",
+ "name": "Salim ibn Abdullah ibn Umar",
+ "ar": "سالم بن عبد الله بن عمر",
+ "born": 30,
+ "died": 106,
+ "noAge": true,
+ "rad": "رحمه الله",
+ "src": "From Sahih al-Bukhari and Siyar A'lam al-Nubala",
+ "tnote": "Written from the classical books, in simple words: Sahih al-Bukhari (483, 1121, 1122, 1535, 1660, 1663 and 2442), the Zuhd of Ahmad (1738), al-Tabaqat of Ibn Sa'd (volume 5, pages 153–155), al-Ma'rifah of al-Fasawi (volume 1, page 556) and Siyar A'lam al-Nubala (volume 4, pages 457–467). He was born in the time of Uthman, but no book gives the year. Most say that he died in 106 AH; others say 105, 107 or 108. The story of the caliph at the Ka'bah and the story of the visitors from Egypt are famous, but their chains are broken, so they are given here as reports. The story that his mother was a Persian princess has no chain, so it is left out.",
+ "cover": {
+  "art": "pr_cover",
+  "quotes": [
+   {
+    "ar": "وَكَانَ سَالِمٌ أَشْبَهَ وَلَدِ عَبْدِ اللهِ بِهِ",
+    "en": "And of all the children of Abdullah, Salim was the most like him.",
+    "by": "Sa'id ibn al-Musayyab (Siyar A'lam al-Nubala)"
+   }
+  ],
+  "kid": "Salim's grandfather was Umar, the great caliph! His father was Abdullah ibn Umar, who loved to do everything just as the Prophet ﷺ did. And Salim? {q} He wore simple clothes, he carried his own shopping, and he was not afraid to tell the truth.",
+  "adult": "Salim was the son of Abdullah ibn Umar and the grandson of Umar ibn al-Khattab. He lived in Madinah and is counted in a well-known list of its seven great scholars. It was said that of Umar's children Abdullah was the most like him. {q} When al-Zuhri tells a hadith from Salim, from his father, many scholars call it the soundest of all chains.",
+  "facts": [
+   "Grandson of Umar ibn al-Khattab",
+   "Lived in Madinah",
+   "Learnt most from his father",
+   "Wore clothes worth two dirhams"
+  ]
+ },
+ "scenes": [
+  {
+   "v": 30,
+   "when": "In the time of Uthman (the books give no year)",
+   "title": "A special name",
+   "art": "sm_cover",
+   "ssrc": "Siyar 4/459",
+   "quotes": [
+    {
+     "ar": "بِاسْمِ سَالِمٍ مَوْلَى أَبِي حُذَيْفَةَ",
+     "en": "After Salim, the freed slave of Abu Hudhayfah.",
+     "by": "Abdullah ibn Umar"
+    }
+   ],
+   "kid": "Abdullah ibn Umar had a baby boy. What should he call him? He could have picked the name of a king. But he said: {q} That Salim had once been a slave. Then he learnt the Qur'an so well that he led the prayer for the Muslims! What a good name for a baby.",
+   "adult": "It is told that Ibn Umar asked Sa'id ibn al-Musayyab if he knew why he had named his son Salim. Then he told him: {q} That Salim was one of the first Muslims and one of the best readers of the Qur'an. A grandson of the caliph was named after a man who had been a slave. In that house, people were honoured for their faith.",
+   "word": [
+    "Freed",
+    "No longer a slave."
+   ],
+   "think": "Do you know why you were given your name?"
+  },
+  {
+   "v": 45,
+   "when": "As he grew up in Madinah",
+   "title": "His father's dream",
+   "art": "ms_lamp",
+   "ssrc": "Sahih al-Bukhari 1121 and 1122",
+   "quotes": [
+    {
+     "ar": "نِعْمَ الرَّجُلُ عَبْدُ اللهِ لَوْ كَانَ يُصَلِّي مِنَ اللَّيْلِ",
+     "en": "What a good man Abdullah is! If only he would pray at night.",
+     "by": "The Prophet ﷺ"
+    }
+   ],
+   "kid": "Salim loved to tell a story about his father. When Abdullah was a boy, he used to sleep in the mosque. One night he had a dream, and an angel said to him: Do not be afraid! His sister Hafsah told the Prophet ﷺ about it. He said: {q} And what did Abdullah do? From then on, said Salim, he slept only a little at night.",
+   "adult": "One of the hadith that Salim passed on is about his own father. As a young man Ibn Umar slept in the mosque, and there he had a dream that frightened him, until an angel told him not to fear. Hafsah told it to the Prophet ﷺ, who said: {q} Salim adds at the end: After that he slept only a little at night. One gentle word had changed a whole life.",
+   "word": [
+    "Angel",
+    "A being made of light, who does what Allah tells it."
+   ],
+   "think": "Has someone told you a kind word that helped you to do better?"
+  },
+  {
+   "v": 68,
+   "when": "When his father was old",
+   "title": "An old man kisses an old man",
+   "art": "ae_cover",
+   "ssrc": "Siyar 4/460",
+   "quotes": [
+    {
+     "ar": "شَيْخٌ يُقَبِّلُ شَيْخاً",
+     "en": "An old man kisses an old man!",
+     "by": "Abdullah ibn Umar"
+    }
+   ],
+   "kid": "Salim grew up, and his hair turned grey. But his father still loved to give him a kiss! Then he laughed and said: {q} Some people said: You love Salim too much! But Abdullah did not mind at all. A father's love does not stop when you are big.",
+   "adult": "Nafi' tells that Ibn Umar used to kiss his grown son and say: {q} It is told that people blamed him for being so fond of Salim. He answered them with a line of poetry: Salim was as dear to him as the skin between the eye and the nose. It is a tender picture of a man whom we mostly know for his strictness with himself.",
+   "word": [
+    "Fond",
+    "Loving someone very much."
+   ],
+   "think": "How do people in your family show their love?"
+  },
+  {
+   "v": 72,
+   "when": "About 72 AH, at Arafah",
+   "title": "Speaking up at Arafah",
+   "art": "ms_arafa",
+   "ssrc": "Sahih al-Bukhari 1660 and 1663",
+   "quotes": [
+    {
+     "ar": "إِنْ كُنْتَ تُرِيدُ أَنْ تُصِيبَ السُّنَّةَ الْيَوْمَ، فَاقْصُرِ الْخُطْبَةَ وَعَجِّلِ الْوُقُوفَ",
+     "en": "If you want to follow the Sunnah today, make the sermon short and hurry to the standing.",
+     "by": "Salim, to al-Hajjaj"
+    }
+   ],
+   "kid": "It was the biggest day of Hajj. The leader was al-Hajjaj, a hard man, and many people were afraid of him. He rode between Salim and his father. Then Salim spoke up! {q} Al-Hajjaj looked at Salim's father. Was it true? He has told the truth, said Ibn Umar. Salim was polite, and he was brave.",
+   "adult": "The caliph had ordered al-Hajjaj to follow Ibn Umar in the Hajj. At noon on the day of Arafah, Ibn Umar called him out of his tent, and the governor rode between father and son. Salim tells what he said to him: {q} Al-Hajjaj looked at Ibn Umar, who said: He has told the truth. To give plain advice to a harsh ruler, in few words and without insult, takes courage.",
+   "word": [
+    "Arafah",
+    "The plain near Makkah where the pilgrims stand and make dua."
+   ],
+   "think": "When is it hard to say what is right?"
+  },
+  {
+   "v": 80,
+   "when": "On the road between Madinah and Makkah",
+   "title": "He prayed here",
+   "art": "sd_road",
+   "ssrc": "Sahih al-Bukhari 483 and 1535",
+   "quotes": [
+    {
+     "ar": "رَأَيْتُ سَالِمَ بْنَ عَبْدِ اللهِ يَتَحَرَّى أَمَاكِنَ مِنَ الطَّرِيقِ فَيُصَلِّي فِيهَا",
+     "en": "I saw Salim ibn Abdullah looking for certain places on the road and praying there.",
+     "by": "Musa ibn Uqbah"
+    }
+   ],
+   "kid": "When Salim travelled, he did something special. A friend tells us: {q} Why there? Salim's father had shown him! And his father had seen the Prophet ﷺ pray in those very places. He even made his camel kneel where the Prophet ﷺ had stopped for the night.",
+   "adult": "Musa ibn Uqbah travelled with him. {q} He said that his father had prayed there, and that his father had seen the Prophet ﷺ pray there. At Dhu al-Hulayfah he made them kneel their camels in the place where the Prophet ﷺ had rested. When Musa compared what Salim showed him with what Nafi' had told him, the two agreed on nearly every place.",
+   "word": [
+    "Memory",
+    "Keeping something in your mind."
+   ],
+   "think": "Is there a place that your family remembers in a special way?"
+  },
+  {
+   "v": 93,
+   "when": "In the market of Madinah",
+   "title": "I will carry it myself",
+   "art": "ar_market",
+   "ssrc": "Siyar 4/459–461",
+   "quotes": [
+    {
+     "ar": "بَلْ أَنَا أَحْمِلُهَا",
+     "en": "No, I will carry it myself.",
+     "by": "Salim"
+    }
+   ],
+   "kid": "Salim went to the market himself, just as his father used to. One day he bought a cloak and took it with him to the mosque. A young man there said: Won't you send someone to carry it for you? After all, Salim was a famous man! But he said: {q} And off he went with his cloak.",
+   "adult": "Malik said that no one in Salim's time was more like the good people of the past in simple living. He wore a garment worth two dirhams, and he did his own shopping. Once he put down a new cloak beside the son of Umar ibn Abd al-Aziz, who asked him if he would not send someone to carry it. {q} he said. When his pay came, he first paid his debts, then he gave some away and kept what his family needed.",
+   "word": [
+    "Dirham",
+    "A silver coin."
+   ],
+   "think": "What can you carry or do for yourself?"
+  },
+  {
+   "v": 96,
+   "when": "In Madinah (the books give no year)",
+   "title": "Where is Salim?",
+   "art": "ah_camel",
+   "ssrc": "Siyar 4/459",
+   "quotes": [
+    {
+     "ar": "هَا أَنَا ذَا، فَمَا جَاءَ بِكُم؟",
+     "en": "Here I am! What brings you?",
+     "by": "Salim"
+    }
+   ],
+   "kid": "It is told that some people came all the way from Egypt to learn from Salim. A man in a rough woollen cloth came out to them. He had been looking after a sick camel, and his hands were dirty. Is your master at home? they asked. Who do you want? said the man. Salim! they said. And he said: {q} They had thought that he was the servant! Salim just sat down and answered their questions.",
+   "adult": "The story goes that visitors from Egypt stood at his door and heard a camel groaning inside. The man who came out wore a wrap of wool, and they took him for a servant. Whom do you want? he asked. Salim, they said. {q} Ask what you like, he told them, and he sat down and taught them, with the marks of his work still on his hands. Ibn Ishaq, who had seen him, also says that Salim wore wool and worked with his own hands.",
+   "word": [
+    "Servant",
+    "Someone who works for another person."
+   ],
+   "think": "Have you ever been wrong about someone because of their clothes?"
+  },
+  {
+   "v": 97,
+   "when": "In the time of the caliph Sulayman",
+   "title": "Clothes do not lift you up",
+   "art": "fy_palace",
+   "ssrc": "Siyar 4/461",
+   "quotes": [
+    {
+     "ar": "مَا رَأَيْتُ هَذِهِ الثِّيَابَ الَّتِي عَلَى خَالِي وَضَعَتْهُ فِي مَكَانِكَ، وَلاَ رَأَيْتُ ثِيَابَكَ هَذِهِ رَفَعَتْكَ إِلَى مَكَانِ خَالِي ذَاكَ",
+     "en": "I have not seen the clothes that my uncle wears put him down in your place. And I have not seen these clothes of yours lift you up to his place.",
+     "by": "Umar ibn Abd al-Aziz"
+    }
+   ],
+   "kid": "It is told that Salim visited the caliph in his old, rough clothes. The caliph was so happy to see him that he gave him the seat next to his own! A man in fine, costly clothes laughed at Salim. Could he not wear something better? he said. Then Umar ibn Abd al-Aziz answered him: {q} The man had nothing more to say.",
+   "adult": "He came to the caliph Sulayman in thick, worn clothes, it is told, and Sulayman made him sit beside him on his own seat. From the back of the room a man in costly dress asked why he could not have put on something finer. Umar ibn Abd al-Aziz, whose mother was a granddaughter of Umar, called Salim his uncle. He said: {q}",
+   "word": [
+    "Costly",
+    "Something for which you pay a lot of money."
+   ],
+   "think": "What makes a person great, if it is not their clothes?"
+  },
+  {
+   "v": 99,
+   "when": "99 AH, when Umar became caliph",
+   "title": "A letter to the new caliph",
+   "art": "zt_scrolls",
+   "ssrc": "the Zuhd of Ahmad 1738",
+   "quotes": [
+    {
+     "ar": "فَإِنَّ عَوْنَ اللَّهِ عَلَى قَدْرِ النِّيَّةِ",
+     "en": "For Allah's help comes in the measure of the intention.",
+     "by": "Salim"
+    }
+   ],
+   "kid": "Umar ibn Abd al-Aziz became the caliph. He wanted to be fair, just like Salim's grandfather Umar. But it was such a big job! So he wrote a letter to Salim and asked for help. Salim wrote back: If you really want to do good, Allah will help you. {q} It means: the more you truly want to do good, the more Allah helps you.",
+   "adult": "The new caliph wrote that he had been tested with a task that he had not asked for. He wanted the letters and judgements of Umar ibn al-Khattab, so that he could follow them. Salim answered honestly: You are not in Umar's time, and you do not have Umar's men. But if you want what is right, Allah will help you and bring you helpers from where you do not expect. {q}",
+   "word": [
+    "Intention",
+    "What you want in your heart when you do something."
+   ],
+   "think": "What good thing do you truly want to do?"
+  },
+  {
+   "v": 106,
+   "when": "In the time of the caliph Hisham",
+   "title": "In Allah's house",
+   "art": "um_kaaba",
+   "ssrc": "Siyar 4/466",
+   "quotes": [
+    {
+     "ar": "إِنِّي أَسْتَحْيِي مِنَ اللهِ أَنْ أَسْأَلَ فِي بَيْتِهِ غَيْرَهُ",
+     "en": "I am shy before Allah to ask anyone but Him in His own house.",
+     "by": "Salim"
+    }
+   ],
+   "kid": "It is told that the caliph Hisham met Salim inside the Ka'bah. The caliph was very rich. Ask me for anything you need! he said. But Salim said: {q} So the caliph waited until they were outside. Now ask me! he said. Salim said: I did not even ask Allah for riches, and He owns everything. So why should I ask you?",
+   "adult": "This story is famous, though its chain is broken. Hisham came into the Ka'bah and found Salim there, and he offered to give him whatever he needed. {q} he said. When they had gone out, Hisham offered again. Something of this world, or of the next? asked Salim. Of this world, said the caliph. By Allah, he said, I have not asked for this world from the One who owns it. So how could I ask for it from one who does not?",
+   "word": [
+    "Shy",
+    "Here it means: having too much respect to do something."
+   ],
+   "think": "What would you like to ask Allah for?"
+  },
+  {
+   "v": 106,
+   "when": "106 AH, say most; Madinah",
+   "title": "Care for your brother",
+   "art": "sl_cloak",
+   "ssrc": "al-Tabaqat 5/153–154; Sahih al-Bukhari 2442",
+   "quotes": [
+    {
+     "ar": "وَمَنْ كَانَ فِي حَاجَةِ أَخِيهِ كَانَ اللهُ فِي حَاجَتِهِ",
+     "en": "And whoever helps his brother in his need, Allah helps him in his need.",
+     "by": "The Prophet ﷺ, told by Salim from his father"
+    }
+   ],
+   "kid": "Some children had no father, so Salim took care of them. When their clothes grew old, he put them away safely for them. He had learnt this from his father, and his father had learnt it from the Prophet ﷺ: {q} When Salim died, so many people came to pray for him that there was no room! They had to pray outside, at al-Baqi.",
+   "adult": "One of them, Abd al-Rahman ibn al-Mujabbar, remembered it as an old man: We were orphans in Salim's care, and he used to collect our worn clothes and put them away for us. It was the hadith that he had passed on from his father: {q} He died in Madinah just after the Hajj. The caliph Hisham, who had come from Makkah, led the prayer for him, and it was held at al-Baqi because the crowd was so great.",
+   "word": [
+    "Orphan",
+    "A child whose father has died."
+   ],
+   "think": "Who could you help today?"
+  }
+ ],
+ "lessons": [
+  {
+   "t": "Tell the truth politely",
+   "d": "He spoke up to a hard ruler."
+  },
+  {
+   "t": "Do your own work",
+   "d": "He carried his own cloak from the market."
+  },
+  {
+   "t": "Clothes do not make you great",
+   "d": "He sat by the caliph in rough wool."
+  },
+  {
+   "t": "Ask Allah first",
+   "d": "In Allah's house he asked only Allah."
+  },
+  {
+   "t": "Take care of orphans",
+   "d": "He looked after them and their things."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Who was Salim's grandfather?",
+   "o": [
+    "Abu Bakr",
+    "Uthman",
+    "Umar",
+    "Ali"
+   ],
+   "a": 2,
+   "why": "He was the son of Abdullah, the son of Umar."
+  },
+  {
+   "q": "After whom was he named?",
+   "o": [
+    "A freed slave",
+    "A king",
+    "A poet",
+    "A rich man"
+   ],
+   "a": 0,
+   "why": "That Salim knew the Qur'an very well."
+  },
+  {
+   "q": "Why did he stop at certain places on the road?",
+   "o": [
+    "To eat",
+    "The Prophet ﷺ had prayed there",
+    "To sell things",
+    "To sleep all day"
+   ],
+   "a": 1,
+   "why": "His father had shown him the places."
+  },
+  {
+   "q": "Who carried his cloak from the market?",
+   "o": [
+    "A servant",
+    "His son",
+    "A camel",
+    "Salim himself"
+   ],
+   "a": 3,
+   "why": "He said: No, I will carry it myself."
+  },
+  {
+   "q": "What did he say inside the Ka'bah?",
+   "o": [
+    "Give me gold",
+    "I am shy to ask anyone but Allah here",
+    "I am hungry",
+    "I want to be a ruler"
+   ],
+   "a": 1,
+   "why": "It is Allah's house."
+  }
+ ],
+ "order": [
+  {
+   "t": "A special name",
+   "y": "In Uthman's time"
+  },
+  {
+   "t": "Speaking up at Arafah",
+   "y": "About 72 AH"
+  },
+  {
+   "t": "Clothes do not lift you up",
+   "y": "In Sulayman's time"
+  },
+  {
+   "t": "A letter to the new caliph",
+   "y": "99 AH"
+  },
+  {
+   "t": "Care for your brother",
+   "y": "106 AH"
+  }
+ ],
+ "orderShow": [
+  2,
+  4,
+  0,
+  3,
+  1
+ ]
+}

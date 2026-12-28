@@ -1,0 +1,363 @@
+{
+ "short": "Raja",
+ "name": "Raja ibn Haywah al-Kindi",
+ "ar": "رجاء بن حيوة الكندي",
+ "born": 40,
+ "died": 112,
+ "noAge": true,
+ "rad": "رحمه الله",
+ "src": "From Musnad Ahmad, Siyar A'lam al-Nubala and al-Bidayah wa al-Nihayah",
+ "tnote": "Written from the classical books, in simple words: Musnad Ahmad (22140), Sahih Muslim (595), al-Zuhd of Ahmad (1721), al-Ma'rifah of al-Fasawi (volume 1, pages 577–578, and volume 2, page 370), Siyar A'lam al-Nubala (volume 4, pages 557–561, and volume 5, pages 123–126 and 136) and al-Bidayah wa al-Nihayah (volume 12). No book gives the year of his birth. The story of the sealed letter comes by several ways that agree on the main points. The story of the Dome of the Rock has a very weak chain, and the one about forgiving has none, so we only say that they are told.",
+ "cover": {
+  "art": "ub_letter",
+  "quotes": [
+   {
+    "ar": "وَاللَّهِ لَا أُخْبِرُكَ حَرْفًا وَاحِدًا",
+    "en": "By Allah, I will not tell you one letter of it.",
+    "by": "Raja"
+   }
+  ],
+  "kid": "A caliph is ill. He writes a name on a letter, and the letter is closed with a seal. Only one man may know the name. Princes ask him. Even his friend asks him! But Raja says: {q} Come and meet the man who could keep a secret, and who helped to give the Muslims one of their best leaders.",
+  "adult": "Raja ibn Haywah was a scholar of Sham whom three caliphs trusted with their affairs. He did not use his place at court for himself. His best-known deed is the counsel that he gave to the dying Sulayman ibn Abd al-Malik, which led to the caliphate of Umar ibn Abd al-Aziz. When people tried to learn the name in the sealed letter, he said: {q}",
+  "facts": [
+   "A scholar of Sham",
+   "Adviser to caliphs",
+   "Kept the secret of the sealed letter",
+   "A close friend of Umar ibn Abd al-Aziz"
+  ]
+ },
+ "scenes": [
+  {
+   "v": 62,
+   "when": "As a student in Sham",
+   "title": "Nothing like it",
+   "art": "ar_food",
+   "ssrc": "Musnad Ahmad 22140",
+   "quotes": [
+    {
+     "ar": "عَلَيْكَ بِالصَّوْمِ؛ فَإِنَّهُ لَا مِثْلَ لَهُ",
+     "en": "Hold to fasting, for there is nothing like it.",
+     "by": "The Prophet ﷺ, to Abu Umamah"
+    }
+   ],
+   "kid": "Raja learnt from Abu Umamah, a friend of the Prophet ﷺ. Abu Umamah told him: I asked the Prophet ﷺ to tell me a good deed to do. He said: {q} After that Abu Umamah and his family fasted very often. If people saw smoke from their kitchen in the daytime, they said: They must have a guest today!",
+   "adult": "Raja passed on from the Companion Abu Umamah that he had asked the Prophet ﷺ for a deed to do, and he said: {q} From then on Abu Umamah, his wife and his servant were hardly seen except fasting. If smoke rose from their house by day, people knew that a guest had come. Raja kept both the words and the picture of a home that had taken them to heart.",
+   "word": [
+    "Fasting",
+    "Not eating or drinking from dawn until sunset, for Allah."
+   ],
+   "think": "Which good deed would you like to do often?"
+  },
+  {
+   "v": 72,
+   "when": "In Jerusalem, about 72 AH",
+   "title": "The gold for the dome",
+   "art": "dd_palace",
+   "ssrc": "al-Bidayah 12/41–44; Fada'il al-Bayt al-Muqaddas 1/355–356 (a very weak chain)",
+   "quotes": [
+    {
+     "ar": "إِنَّمَا قُمْنَا بِهَذَا الْبَيْتِ لِلَّهِ تَعَالَى",
+     "en": "We only did this work for Allah, the Most High.",
+     "by": "Raja and Yazid, as it is told"
+    }
+   ],
+   "kid": "In Jerusalem there is a beautiful building with a golden dome: the Dome of the Rock. It is told that the caliph asked Raja and a man named Yazid to look after the money for building it. When it was finished, a lot of gold was left over. Keep it as a gift! said the caliph. But they said no. {q} So the gold was melted and put on the dome!",
+   "adult": "Later books say that the caliph Abd al-Malik put Raja ibn Haywah and Yazid ibn Sallam in charge of the spending when the Dome of the Rock was built. When the work was done and money remained, he offered it to them. {q} they wrote back, and they would sooner have added their wives' jewellery to it. So the gold was melted and laid on the dome. The chain of this report is very weak, but it shows how people remembered him.",
+   "word": [
+    "Dome",
+    "A round roof."
+   ],
+   "think": "What would you do for Allah without being paid?"
+  },
+  {
+   "v": 78,
+   "when": "In the time of the caliph Abd al-Malik",
+   "title": "What Allah loves",
+   "art": "jf_court",
+   "ssrc": "Wafayat al-A'yan 2/302 (no chain)",
+   "kid": "It is told that a caliph was very angry with a man. If I ever catch him, he said, I will punish him! One day the man was caught. Then Raja stood up and said: Allah has given you what you love. So now do what Allah loves, and forgive! The caliph listened. He forgave the man, and he was even kind to him.",
+   "adult": "Ibn Khallikan tells it without a chain. Abd al-Malik had sworn what he would do to a certain man if Allah ever put him in his power. When that day came, Raja stood up. Commander of the Faithful, he said, Allah has done for you what you love, so do what Allah loves and forgive. The caliph pardoned him and treated him well. Raja did not argue about whether the anger was right. He showed him something better.",
+   "word": [
+    "Forgive",
+    "To stop being angry and not to punish."
+   ],
+   "think": "What helps you to calm down when you are angry?"
+  },
+  {
+   "v": 90,
+   "when": "In Sham, as a scholar",
+   "title": "Letter by letter",
+   "art": "zt_pen",
+   "ssrc": "Siyar A'lam al-Nubala 4/559; Sahih Muslim 595",
+   "quotes": [
+    {
+     "ar": "رَأَيْتُ ثَلاَثَةً مَا رَأَيْتُ مِثْلَهُم",
+     "en": "I have seen three people whose like I have never seen.",
+     "by": "Ibn Awn"
+    }
+   ],
+   "kid": "The scholar Ibn Awn travelled a lot. {q} he said. One lived in Iraq and one in Arabia. The third was Raja in Sham! When Raja told a hadith, he did not change even one letter. And do you say SubhanAllah, Alhamdulillah and Allahu Akbar after the prayer? Raja was one of the people who passed that hadith on.",
+   "adult": "{q} said Ibn Awn: Ibn Sirin in Iraq, al-Qasim ibn Muhammad in the Hijaz and Raja ibn Haywah in Sham. Some fine scholars passed on the meaning of a hadith, but these three repeated it letter by letter. In Sahih Muslim, Ibn Ajlan tells the hadith about the words of praise after each prayer. I told it to Raja, he adds, and Raja told it to him as well, with his own chain from Abu Hurayrah.",
+   "word": [
+    "Hadith",
+    "A report about what the Prophet ﷺ said or did."
+   ],
+   "think": "Can you repeat a sentence without changing a single word?"
+  },
+  {
+   "v": 99,
+   "when": "99 AH, Dabiq in Sham",
+   "title": "Who should lead?",
+   "art": "ib_tents",
+   "ssrc": "al-Bidayah 12/650–651; Siyar 5/124",
+   "quotes": [
+    {
+     "ar": "أَعْلَمُهُ وَاللَّهِ خَيِّرًا فَاضِلًا مُسْلِمًا",
+     "en": "By Allah, I know him to be a good man, an excellent man and a true Muslim.",
+     "by": "Raja, about Umar ibn Abd al-Aziz"
+    }
+   ],
+   "kid": "The caliph Sulayman was very ill in his camp. Who should lead the Muslims after him? My son? he asked. He is still a child, said Raja, and he told him to choose a good man. Then the caliph asked: What do you think of Umar ibn Abd al-Aziz? {q} said Raja. So the caliph wrote down the name and closed the letter with a seal. Now it was a secret!",
+   "adult": "Sulayman ibn Abd al-Malik thought of a son who was not yet grown. Raja told him that one of the things that protects a caliph in his grave is to leave a righteous man over the Muslims. Another son was far away with the army. What do you think of Umar ibn Abd al-Aziz? asked Sulayman. {q} He feared that his brothers would not accept it, so Yazid ibn Abd al-Malik was named to come after Umar. The letter was sealed, and the family promised to obey whoever was named in it.",
+   "word": [
+    "Seal",
+    "A stamp of wax that keeps a letter closed."
+   ],
+   "think": "What makes someone a good leader?"
+  },
+  {
+   "v": 99.1,
+   "when": "99 AH, the same days",
+   "title": "Not one letter",
+   "art": "hd_cover",
+   "ssrc": "al-Bidayah 12/651–652; Siyar 5/124",
+   "quotes": [
+    {
+     "ar": "لَا أُخْبِرُكَ حَرْفًا وَاحِدًا مِمَّا أَسَرَّ إِلَيَّ",
+     "en": "I will not tell you one letter of what he told me in secret.",
+     "by": "Raja"
+    }
+   ],
+   "kid": "Everyone wanted to know the name! Hisham, the caliph's brother, came to Raja. Is it me? Please tell me! Then Umar came, and he was worried. I am afraid that it is me, he said. I do not want it! Tell me, so that I can ask him to choose someone else. Raja liked them both. But a secret is a secret. {q} he said.",
+   "adult": "Two men came to him, one after the other. Umar feared that he had been named and begged Raja by their friendship to tell him while there was still time to be excused. Hisham hoped that it was himself and reminded him of their old bond. The caliph asked me to keep it secret, said Raja, and shall I tell you? {q} It would have been easy to please a friend, or to win the favour of a prince. He gave both the same answer.",
+   "word": [
+    "Secret",
+    "Something that you promised not to tell."
+   ],
+   "think": "When is it right to keep a secret, and when should you tell a grown-up?"
+  },
+  {
+   "v": 99.2,
+   "when": "Safar 99 AH, Dabiq",
+   "title": "The letter is opened",
+   "art": "zt_scrolls",
+   "ssrc": "Siyar 5/123 and 5/125–126; al-Bidayah 12/688",
+   "quotes": [
+    {
+     "ar": "وَاللهِ إِنَّ هَذَا لأَمْرٌ مَا سَأَلْتُهُ اللهَ قَطُّ",
+     "en": "By Allah, this is something that I never asked Allah for.",
+     "by": "Umar ibn Abd al-Aziz"
+    }
+   ],
+   "kid": "The caliph died. Raja asked everyone to promise once more to follow the name in the letter. Then he opened it. Umar ibn Abd al-Aziz! Was Umar happy? No! His legs would not carry him, and people had to help him up. {q} he said. Raja thought he might be too weak for it. But soon he saw how strong Umar was.",
+   "adult": "Raja kept the news of the death until the family had promised again. Then he read out the letter in the mosque. Umar was sitting there and could not get up until they took him by the arms and brought him to the minbar. {q} he said in one report. He told the people that he was not one who makes new things, but one who follows. I thought that he would be weak, said Raja later. But when I saw how he set to work on his letters, I knew that he would be strong.",
+   "word": [
+    "Minbar",
+    "The steps in a mosque where the speaker stands."
+   ],
+   "think": "Have you ever been given a big job that you did not ask for?"
+  },
+  {
+   "v": 99.3,
+   "when": "99 AH, the first evening",
+   "title": "My own mule",
+   "art": "af_mule",
+   "ssrc": "Siyar 5/125; Tahdhib al-Kamal 9/155",
+   "quotes": [
+    {
+     "ar": "دَابَّتِي أَرْفَقُ لِي",
+     "en": "My own animal suits me better.",
+     "by": "Umar ibn Abd al-Aziz"
+    }
+   ],
+   "kid": "They brought the finest horses for the new caliph. {q} said Umar, and he got onto his own mule! They wanted to take him to the caliph's house. No, he said, Sulayman's family still lives there. My tent is enough for me. That evening he asked Raja to find him someone who could write, and he began to work at once. Later he put aside a fine garment and said: This is for my close friend Raja.",
+   "adult": "After the burial the horses of the caliphs were led up. {q} said Umar, and he rode away on his mule. He would not have Sulayman's family moved out of their home. His own tent was enough. The same evening he asked Raja for a scribe and dictated a letter to be sent to every land. Their friendship lasted. When garments came to him from Yemen, he put one aside and said: This is for my close friend, Raja ibn Haywah.",
+   "word": [
+    "Scribe",
+    "Someone whose job is to write."
+   ],
+   "think": "Do you need the best and newest things to do a good job?"
+  },
+  {
+   "v": 100,
+   "when": "100 AH, one evening with the caliph",
+   "title": "The lamp goes dim",
+   "art": "ae_lamp",
+   "ssrc": "al-Zuhd 1721; al-Ma'rifah wa al-Tarikh 1/577–578; Siyar 5/136",
+   "quotes": [
+    {
+     "ar": "لَيْسَ مِنْ مُرُوءَةِ الرَّجُلِ اسْتِخْدَامُ ضَيْفِهِ",
+     "en": "It is not good manners for a man to make his guest work.",
+     "by": "Umar ibn Abd al-Aziz"
+    }
+   ],
+   "kid": "One night Raja was sitting with the caliph Umar. The lamp grew dim. A young servant was asleep beside them. Shall I wake him? asked Raja. No, let him sleep. Shall I do it, then? {q} said Umar. So the caliph himself got up and poured in the oil. When he came back he said: I got up as Umar, and I came back as Umar! Helping does not make anyone smaller.",
+   "adult": "I never saw anyone with a more complete mind than your father, Raja told Umar's son, and then he told him about this night. The lamp was failing and the servant slept. Shall I wake him? He has only just gone to sleep. Then shall I see to it? {q} said Umar. He put off his cloak, filled the lamp and trimmed it. I got up and I was Umar ibn Abd al-Aziz, he said, and I came back and I am Umar ibn Abd al-Aziz.",
+   "word": [
+    "Dim",
+    "Not bright any more."
+   ],
+   "think": "What small job could you do today without being asked?"
+  },
+  {
+   "v": 102,
+   "when": "After 101 AH",
+   "title": "The One I leave them for",
+   "art": "us_split",
+   "ssrc": "Siyar 4/560; al-Ma'rifah wa al-Tarikh 2/370",
+   "quotes": [
+    {
+     "ar": "يَكْفِيْنِي الَّذِي أَدَعُهُم لَهُ",
+     "en": "The One for whose sake I leave them is enough for me.",
+     "by": "Raja"
+    }
+   ],
+   "kid": "After Umar died, there was a new caliph. He wanted Raja to stay close to him. But Raja asked to be left at home. People were worried. You used to visit the rulers, and now you have stopped! Are you not afraid that they will be angry? {q} said Raja. Whom did he mean? Allah!",
+   "adult": "Yazid ibn Abd al-Malik came to Jerusalem and asked for Raja's company, and he asked to be excused. Someone warned him that such people do harm to those who leave them. I hope, he said, that the One for whom I leave them will protect me from them. In the shorter report he says: {q} He had stood beside rulers when he could do some good there, and he could walk away when he thought that better.",
+   "word": [
+    "Enough",
+    "As much as you need."
+   ],
+   "think": "When was it hard for you to say no?"
+  },
+  {
+   "v": 112,
+   "when": "112 AH, his last years",
+   "title": "A friend with no faults",
+   "art": "uhs_cover",
+   "ssrc": "Siyar A'lam al-Nubala 4/558",
+   "quotes": [
+    {
+     "ar": "مَنْ لَمْ يُؤَاخِ إِلاَّ مَنْ لاَ عَيْبَ فِيْهِ، قَلَّ صَدِيْقُهُ",
+     "en": "Whoever will only be friends with someone who has no faults will have few friends.",
+     "by": "Raja, as it is told"
+    }
+   ],
+   "kid": "Do you have a friend who sometimes makes mistakes? Of course! Everyone does. It is told that Raja said: {q} And if you are cross about every little mistake, you will have many enemies! Raja had been a good friend all his life. He died in the year 112. May Allah have mercy on him.",
+   "adult": "Among the sayings handed down from him, without a chain, is this one: {q} Whoever blames his brothers for every mistake, it goes on, will have many enemies. It fits a man who lived among powerful and difficult people and tried to bring out the good in them. Al-Dhahabi wrote that he had a high place with Sulayman and with Umar, and that Allah brought good things about through his hands. He died in 112 AH.",
+   "word": [
+    "Fault",
+    "Something that is not perfect in a person."
+   ],
+   "think": "What do you like about a friend, even when they make mistakes?"
+  }
+ ],
+ "lessons": [
+  {
+   "t": "Keep a promise to be silent",
+   "d": "He gave the prince and his friend the same answer."
+  },
+  {
+   "t": "Give honest advice",
+   "d": "He told the caliph to choose a good man."
+  },
+  {
+   "t": "Help people to forgive",
+   "d": "He asked the caliph to do what Allah loves."
+  },
+  {
+   "t": "Tell it exactly",
+   "d": "He passed on hadith letter by letter."
+  },
+  {
+   "t": "Be patient with friends",
+   "d": "No friend is without faults."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Whose name was in the sealed letter?",
+   "o": [
+    "Hisham",
+    "Raja",
+    "Abu Umamah",
+    "Umar ibn Abd al-Aziz"
+   ],
+   "a": 3,
+   "why": "Raja had told the caliph that he was a good man."
+  },
+  {
+   "q": "What did Raja say when people asked him for the name?",
+   "o": [
+    "He would not tell one letter",
+    "He told only Umar",
+    "He wrote it on a wall",
+    "He had forgotten it"
+   ],
+   "a": 0,
+   "why": "The caliph had asked him to keep it secret."
+  },
+  {
+   "q": "Who filled the lamp?",
+   "o": [
+    "The servant",
+    "Raja",
+    "The caliph himself",
+    "A neighbour"
+   ],
+   "a": 2,
+   "why": "He did not want his guest to work, or to wake the servant."
+  },
+  {
+   "q": "What did the new caliph ride?",
+   "o": [
+    "A white horse",
+    "His own mule",
+    "A camel with gold",
+    "Nothing, he walked"
+   ],
+   "a": 1,
+   "why": "He said that it suited him better."
+  },
+  {
+   "q": "What did the Prophet ﷺ tell Abu Umamah to hold to?",
+   "o": [
+    "Trading",
+    "Travelling",
+    "Fasting",
+    "Building"
+   ],
+   "a": 2,
+   "why": "He ﷺ said that there is nothing like it."
+  }
+ ],
+ "order": [
+  {
+   "t": "Nothing like it",
+   "y": "As a student"
+  },
+  {
+   "t": "Who should lead?",
+   "y": "99 AH"
+  },
+  {
+   "t": "The letter is opened",
+   "y": "Safar 99 AH"
+  },
+  {
+   "t": "The lamp goes dim",
+   "y": "100 AH"
+  },
+  {
+   "t": "A friend with no faults",
+   "y": "112 AH"
+  }
+ ],
+ "orderShow": [
+  2,
+  4,
+  0,
+  3,
+  1
+ ]
+}

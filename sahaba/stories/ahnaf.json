@@ -1,0 +1,363 @@
+{
+ "short": "Al-Ahnaf",
+ "name": "Al-Ahnaf ibn Qays",
+ "ar": "الأحنف بن قيس",
+ "born": -14,
+ "died": 67,
+ "noAge": true,
+ "rad": "رحمه الله",
+ "src": "From Musnad Ahmad, the Zuhd of Ahmad and Siyar A'lam al-Nubala",
+ "tnote": "Written from the classical books, in simple words: Musnad Ahmad (20357, 21452 and 23161), Sahih al-Bukhari (31), the Zuhd of Ahmad (1294, 1295, 1296 and 1306), the Mustadrak of al-Hakim (6572 and 6573), Tahdhib al-Kamal (volume 2, page 285), Usd al-Ghabah (volume 1, page 179, and volume 4, page 412), Tarikh al-Islam (volume 2, page 434) and Siyar A'lam al-Nubala (volume 4, pages 86–97). No book gives the year of his birth. He died in Kufah in 67 AH; others say 71 or 72. The dua of the Prophet ﷺ for him is famous, but its chain is weak, so it is given here as a report. Many of his sayings are told without a full chain. The wars between the Muslims are not told here.",
+ "cover": {
+  "art": "sb_cover",
+  "quotes": [
+   {
+    "ar": "إِنِّي لَسْتُ بِحَلِيمٍ وَلَكِنِّي أَتَحَلَّمُ",
+    "en": "I am not a patient man, but I make myself patient.",
+    "by": "Al-Ahnaf (the Zuhd of Ahmad)"
+   }
+  ],
+  "kid": "Do you sometimes get angry? Everyone does! Al-Ahnaf was the calmest man of all the Arabs. People even said: As patient as al-Ahnaf! But he told them a secret: {q} He had to practise, just like you. Come and see how he did it.",
+  "adult": "Al-Ahnaf ibn Qays was the chief of Tamim in Basra. He became a Muslim in the lifetime of the Prophet ﷺ but never met him. His patience was so well known that people made a proverb of it. The Arabic word is hilm: to stay calm and kind when you could be angry. He did not claim that he was born with it. {q} he said.",
+  "facts": [
+   "Chief of the tribe of Tamim",
+   "Lived in Basra",
+   "Famous for his patience",
+   "Learnt from Umar and Abu Dharr"
+  ]
+ },
+ "scenes": [
+  {
+   "v": -13,
+   "when": "When he was a baby (the books give no year)",
+   "title": "His mother's song",
+   "art": "ib_cradle",
+   "ssrc": "the Mustadrak 6572; Siyar 4/86 and 4/94",
+   "quotes": [
+    {
+     "ar": "مَا كَانَ فِي الْحَيِّ غُلَامٌ مِثْلَهُ",
+     "en": "…there would be no boy in the whole clan like him.",
+     "by": "Al-Ahnaf's mother"
+    }
+   ],
+   "kid": "A baby boy was born with feet that turned inwards. His mother loved him so much! She sang to him: If it were not for his little foot, {q} People called him al-Ahnaf, which means the one with the turned foot. He was small, and he did not look like a hero. But when he spoke, everyone listened!",
+   "adult": "His own name was al-Dahhak, say most, but everyone called him al-Ahnaf, because his feet turned inwards from birth. His mother used to say over him that, but for the bend in his foot, {q} A man who saw him years later said that he was not good to look at. But when he spoke, he showed who he really was.",
+   "word": [
+    "Clan",
+    "A big group of families that belong together."
+   ],
+   "think": "What is special about you that people cannot see?"
+  },
+  {
+   "v": 9,
+   "when": "In the Prophet's ﷺ time",
+   "title": "Do not get angry",
+   "art": "uh_cover",
+   "ssrc": "Musnad Ahmad 20357",
+   "quotes": [
+    {
+     "ar": "لَا تَغْضَبْ",
+     "en": "Do not get angry.",
+     "by": "The Prophet ﷺ"
+    }
+   ],
+   "kid": "Al-Ahnaf had an uncle named Jariyah. Jariyah asked the Prophet ﷺ: Tell me something that will help me. But make it short, so that I can remember it! The Prophet ﷺ said: {q} Jariyah asked again. Do not get angry, he said. He asked again and again, and each time the answer was the same! Al-Ahnaf heard this from his uncle, and he kept it all his life.",
+   "adult": "Al-Ahnaf passed on this hadith from Jariyah ibn Qudamah, whom he called his uncle. Jariyah had asked for a few words that would help him, short enough to keep in mind. The answer was: {q} He asked several times more, and each time he was given the same answer. Al-Ahnaf's whole life looks like an effort to live by those words.",
+   "word": [
+    "Angry",
+    "The hot feeling when something upsets you."
+   ],
+   "think": "What helps you to calm down?"
+  },
+  {
+   "v": 14,
+   "when": "As a young man (the books give no year)",
+   "title": "Who taught you?",
+   "art": "zk_tent",
+   "ssrc": "Tarikh al-Islam 2/434; Usd al-Ghabah 4/412",
+   "kid": "People asked al-Ahnaf: Who taught you to be so patient? From Qays ibn Asim, he said. Qays was a chief who had met the Prophet ﷺ. One day people brought Qays the saddest news a father can hear. He did not shout. He did not hurt anyone. He stayed calm and did what was right. Al-Ahnaf was there, and he never forgot it.",
+   "adult": "Patience can be learnt from people. Asked where he had got his, al-Ahnaf named Qays ibn Asim, a chief of his tribe. The Prophet ﷺ had called Qays the chief of the people of the tents. It is told that al-Ahnaf saw him on the worst day of his life, when he was brought news of his son's death at the hand of a relative. He did not raise his voice, he took no revenge, and he sent a large gift to the boy's mother.",
+   "word": [
+    "Patience",
+    "Staying calm when something is hard."
+   ],
+   "think": "Who do you know who stays calm? What do they do?"
+  },
+  {
+   "v": 18,
+   "when": "In the time of Umar, in Madinah",
+   "title": "A year with Umar",
+   "art": "pr_cover",
+   "ssrc": "Siyar 4/88–89 and 4/91; Tahdhib al-Kamal 2/285",
+   "quotes": [
+    {
+     "ar": "فِيْهِمُ الصَّالِحُ وَالطَّالِحُ",
+     "en": "Among them are good people and bad people.",
+     "by": "Al-Ahnaf, about his tribe"
+    }
+   ],
+   "kid": "It is told that Umar kept al-Ahnaf with him for a whole year, to see if he was really good inside. And he was! One day Umar said something bad about al-Ahnaf's tribe. Al-Ahnaf stood up politely. May I speak? he asked. You blamed them all, he said. But they are like all people: {q} You are right, said Umar. The great leader was not too proud to say so.",
+   "adult": "Umar had been warned of people with clever tongues and false hearts, so it is told that he kept the young speaker by him for a year. At the end he told him: You are a believer with a clever tongue. Once Umar spoke badly of the whole of Tamim. Al-Ahnaf asked for leave to speak and said that they were only like other people: {q} You are right, said Umar. When a rival wanted to add something, Umar told him to sit down: Your chief has said enough for you.",
+   "word": [
+    "Tribe",
+    "A very large family group."
+   ],
+   "think": "Is it fair to blame a whole group for what one person did?"
+  },
+  {
+   "v": 28,
+   "when": "In the time of Uthman, in Makkah",
+   "title": "Good news by the Ka'bah",
+   "art": "um_kaaba",
+   "ssrc": "Musnad Ahmad 23161; the Mustadrak 6573 (the chain is weak)",
+   "kid": "This story is told about al-Ahnaf. He was walking around the Ka'bah when a man took his hand. Shall I tell you some good news? the man said. Long ago the Prophet ﷺ sent me to your people to teach them about Islam. And you told them: This man is only calling us to good! I told the Prophet ﷺ what you said. And he made dua for you! Nothing gave al-Ahnaf more hope than that.",
+   "adult": "This report is famous, but its chain is not strong. A man met al-Ahnaf in tawaf and reminded him of an old day, when he had come from the Prophet ﷺ to call Banu Sa'd to Islam. The young al-Ahnaf had spoken up: You call only to what is good. The man had carried those words back, and the Prophet ﷺ had asked Allah to forgive al-Ahnaf. Of all that he had, al-Ahnaf used to say, there was nothing that he put more hope in.",
+   "word": [
+    "Tawaf",
+    "Walking around the Ka'bah seven times."
+   ],
+   "think": "What good word could you say about someone today?"
+  },
+  {
+   "v": 30,
+   "when": "Before 32 AH, in Jerusalem",
+   "title": "The man who bowed so often",
+   "art": "tb_tb",
+   "ssrc": "Musnad Ahmad 21452",
+   "quotes": [
+    {
+     "ar": "مَا مِنْ عَبْدٍ يَسْجُدُ لِلَّهِ سَجْدَةً، إِلَّا رَفَعَهُ اللهُ بِهَا دَرَجَةً، وَحَطَّ عَنْهُ بِهَا خَطِيئَةً، وَكَتَبَ لَهُ بِهَا حَسَنَةً",
+     "en": "No servant makes one sajdah to Allah but Allah raises him a step by it, takes away a sin and writes down a good deed for him.",
+     "by": "The Prophet ﷺ, told by Abu Dharr"
+    }
+   ],
+   "kid": "In the mosque in Jerusalem al-Ahnaf saw a man who made sajdah again and again. Do you even know how many you have prayed? he asked him. If I do not know, said the man, Allah knows! Then he began to cry, because he remembered the Prophet ﷺ. He told al-Ahnaf what he had said: {q} Who are you? asked al-Ahnaf. It was Abu Dharr, the friend of the Prophet ﷺ! Al-Ahnaf felt very small.",
+   "adult": "He came into Bayt al-Maqdis and found a man making many sajdahs, and it bothered him. Do you know if you stopped on an odd or an even number? he asked. If I do not know, Allah knows, said the man. Three times he began, My beloved Abu al-Qasim ﷺ told me, and wept, before he could finish: {q} Then al-Ahnaf asked who he was. He was Abu Dharr. And I felt very small, says al-Ahnaf, who tells this against himself.",
+   "word": [
+    "Sajdah",
+    "When we put our face on the ground for Allah."
+   ],
+   "think": "How do you feel when you make sajdah?"
+  },
+  {
+   "v": 36,
+   "when": "36 AH, near Basra",
+   "title": "Go back home",
+   "art": "zh_choice",
+   "ssrc": "Sahih al-Bukhari 31; Usd al-Ghabah 1/179",
+   "kid": "There was a sad time when some Muslims did not agree, and they went out to fight. Al-Ahnaf took his sword and went too. On the way he met Abu Bakrah, a Companion. Where are you going? asked Abu Bakrah. Go back! And he told him that the Prophet ﷺ had warned the Muslims not to fight one another. Al-Ahnaf listened. He turned round and stayed out of the fight.",
+   "adult": "In the time of trouble al-Ahnaf set out with his sword to help one side. Abu Bakrah met him and told him to go back, for he had heard the Prophet ﷺ give a grave warning about Muslims who meet each other with swords. Al-Ahnaf turned back and kept out of the fighting that day. The scholars teach that we speak only well of the Companions who took part. Each did what they believed was right.",
+   "word": [
+    "Peace",
+    "When people do not fight and are safe."
+   ],
+   "think": "What can you do when two friends quarrel?"
+  },
+  {
+   "v": 45,
+   "when": "In Basra (the books give no year)",
+   "title": "Ten words for one",
+   "art": "dd_hill",
+   "ssrc": "Siyar 4/92–93; the Zuhd of Ahmad 1295",
+   "quotes": [
+    {
+     "ar": "لَكِنَّكَ إِنْ قُلْتَ عَشْراً لَمْ تَسْمَعْ وَاحِدَةً",
+     "en": "But you, if you say ten, will not hear even one.",
+     "by": "Al-Ahnaf"
+    }
+   ],
+   "kid": "It is told that an angry man shouted at al-Ahnaf: If you say one bad word to me, I will say ten to you! What did al-Ahnaf do? He said calmly: {q} And that was the end of the quarrel! It takes two people to quarrel. If one of them stops, it is over.",
+   "adult": "It is told that a man quarrelled with him and said: If you say one word, you will hear ten! {q} said al-Ahnaf. He also told how he dealt with anyone who was against him. If the man was above him, he gave him his due. If he was below him, he did not lower himself to answer. And if he was his equal, he tried to be the kinder of the two. I am not patient by nature, he used to say. I make myself patient.",
+   "word": [
+    "Quarrel",
+    "An angry fight with words."
+   ],
+   "think": "What could you say the next time someone shouts at you?"
+  },
+  {
+   "v": 50,
+   "when": "In Basra (the books give no year)",
+   "title": "A talk with the ants",
+   "art": "tb_az",
+   "ssrc": "the Zuhd of Ahmad 1296",
+   "kid": "One day there were ants all over al-Ahnaf's house. They were a real trouble! Did he stamp on them? No. It is told that he had a chair put next to their hole. He sat down and praised Allah. Then he spoke to the ants: You have troubled us. Please stop, or we will have to trouble you! And, so the story goes, the ants went away.",
+   "adult": "The Zuhd of Ahmad has this small story, told by al-Hasan. Ants had become many and were troubling al-Ahnaf. He called for a chair and had it put by their hole. He praised Allah as one does before a speech, and gave them fair warning: You have troubled us, so stop, or we will trouble you. They stopped and went away, the story says. It shows how people thought of him: a man who would talk first, even to ants.",
+   "word": [
+    "Warning",
+    "Telling someone before something happens."
+   ],
+   "think": "How can you be gentle with small animals?"
+  },
+  {
+   "v": 55,
+   "when": "In his later years, in Basra",
+   "title": "By the light of his lamp",
+   "art": "us_lamp",
+   "ssrc": "Siyar 4/91–92; the Zuhd of Ahmad 1294",
+   "quotes": [
+    {
+     "ar": "إِنِّي أُعِدُّهُ لِسَفَرٍ طَوِيْلٍ",
+     "en": "I am getting ready for a long journey.",
+     "by": "Al-Ahnaf, about his fasting"
+    }
+   ],
+   "kid": "At night, when it was quiet, al-Ahnaf sat by his lamp. He asked himself: Ahnaf, why did you do that today? Then he tried to do better the next day. When he was alone, he asked for his Qur'an. He fasted even when he was old. People said: It makes you weak! {q} he said. He meant the journey to Allah.",
+   "adult": "He was hardly ever alone without calling for the mushaf, said one who knew him, and most of his prayer was at night. By the lamp he used to question himself: Ahnaf, what made you do such a thing on such a day? People told him that he was old and that fasting made him weak. {q} he answered. His eye had been blind for forty years, and he said that he had not complained of it to anyone. (If something hurts you, do tell a grown-up!)",
+   "word": [
+    "Journey",
+    "A long trip from one place to another."
+   ],
+   "think": "Think of today. What went well? What will you do better tomorrow?"
+  },
+  {
+   "v": 58,
+   "when": "In the time of Mu'awiyah",
+   "title": "Why are you silent?",
+   "art": "jf_court",
+   "ssrc": "Siyar 4/92",
+   "quotes": [
+    {
+     "ar": "أَخْشَى اللهَ إِنْ كَذَبْتُ، وَأَخْشَاكُم إِنْ صَدَقْتُ",
+     "en": "I fear Allah if I lie, and I fear you if I tell the truth.",
+     "by": "Al-Ahnaf"
+    }
+   ],
+   "kid": "One day al-Ahnaf sat with Mu'awiyah, the caliph. Everyone was talking. Only al-Ahnaf said nothing. Why are you silent? the caliph asked him. Al-Ahnaf said: {q} He was honest, and he was polite too. He would not say something untrue just to please people.",
+   "adult": "Al-Hasan tells that people were talking about some matter before Mu'awiyah while al-Ahnaf kept silent. The caliph turned to him by name: Abu Bahr, why do you not speak? {q} he said. In one short line he had refused to flatter and had insulted no one. He used to say, too, that he never spoke of anyone who had just left him, except with good.",
+   "word": [
+    "Honest",
+    "Always telling the truth."
+   ],
+   "think": "What can you do when you do not want to lie but do not want to hurt anyone?"
+  },
+  {
+   "v": 67,
+   "when": "67 AH, say most; Kufah",
+   "title": "Loved and missed",
+   "art": "ah3_cover",
+   "ssrc": "Siyar 4/96",
+   "quotes": [
+    {
+     "ar": "لَقَدْ عِشْتَ مَوْدُوْداً حَمِيْداً",
+     "en": "You lived loved and praised.",
+     "by": "An old woman at his grave"
+    }
+   ],
+   "kid": "Al-Ahnaf went to visit a friend in Kufah, and there he died. Many people came to his funeral, and even the ruler walked with them. An old woman stopped her camel. Who is this? she asked. Al-Ahnaf, they said. Then she spoke to him: {q} He had not been the strongest man, or the most handsome. But he had been patient and kind, and people loved him.",
+   "adult": "He was visiting Mus'ab ibn az-Zubayr, the governor of Iraq and his friend, when he died in Kufah. Mus'ab walked in the funeral without his cloak. It is told that an old woman of his own clan rode up as he was being lowered into the grave and asked who it was. You may have been before us in enjoying him while he lived, she said, but you shall not be before us in praising him now. {q}",
+   "word": [
+    "Funeral",
+    "When people come together to pray for someone who has died and bury them."
+   ],
+   "think": "How would you like people to remember you?"
+  }
+ ],
+ "lessons": [
+  {
+   "t": "You can learn to be patient",
+   "d": "He said: I make myself patient."
+  },
+  {
+   "t": "Do not get angry",
+   "d": "The Prophet ﷺ said it again and again."
+  },
+  {
+   "t": "Do not judge by looks",
+   "d": "When he spoke, people saw who he was."
+  },
+  {
+   "t": "Do not blame everyone",
+   "d": "In every group there are good people and bad people."
+  },
+  {
+   "t": "Look back at your day",
+   "d": "At night he asked himself what he could do better."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What did the Prophet ﷺ tell Jariyah again and again?",
+   "o": [
+    "Do not run",
+    "Do not sleep",
+    "Do not get angry",
+    "Do not eat"
+   ],
+   "a": 2,
+   "why": "Al-Ahnaf kept this all his life."
+  },
+  {
+   "q": "Who taught al-Ahnaf patience?",
+   "o": [
+    "Qays ibn Asim",
+    "A king",
+    "A poet",
+    "His horse"
+   ],
+   "a": 0,
+   "why": "He saw how calm Qays stayed on a very hard day."
+  },
+  {
+   "q": "What did al-Ahnaf say about being patient?",
+   "o": [
+    "It is easy",
+    "I make myself patient",
+    "Only old people can do it",
+    "I was born patient"
+   ],
+   "a": 1,
+   "why": "He had to practise."
+  },
+  {
+   "q": "Who was the man who made so many sajdahs?",
+   "o": [
+    "Umar",
+    "Bilal",
+    "Khalid",
+    "Abu Dharr"
+   ],
+   "a": 3,
+   "why": "He wept when he remembered the Prophet ﷺ."
+  },
+  {
+   "q": "What did he do about the ants?",
+   "o": [
+    "He stamped on them",
+    "He talked to them first",
+    "He moved house",
+    "He shouted"
+   ],
+   "a": 1,
+   "why": "He gave them a warning first, the story says."
+  }
+ ],
+ "order": [
+  {
+   "t": "His mother's song",
+   "y": "As a baby"
+  },
+  {
+   "t": "A year with Umar",
+   "y": "In Umar's time"
+  },
+  {
+   "t": "Go back home",
+   "y": "36 AH"
+  },
+  {
+   "t": "Why are you silent?",
+   "y": "In Mu'awiyah's time"
+  },
+  {
+   "t": "Loved and missed",
+   "y": "67 AH"
+  }
+ ],
+ "orderShow": [
+  2,
+  4,
+  0,
+  3,
+  1
+ ]
+}

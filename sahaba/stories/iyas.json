@@ -1,0 +1,384 @@
+{
+ "short": "Iyas",
+ "name": "Iyas ibn Mu'awiyah al-Muzani",
+ "ar": "إياس بن معاوية المزني",
+ "born": 46,
+ "died": 122,
+ "noAge": true,
+ "rad": "رحمه الله",
+ "src": "From Musnad Ahmad, al-Turuq al-Hukmiyyah and al-Bidayah wa al-Nihayah",
+ "tnote": "Written from the classical books, in simple words: Musnad Ahmad (15581 and 15583), the introduction of Sahih Muslim, al-Ma'rifah of al-Fasawi (volume 2, pages 94–96), Akhbar al-Qudat of Waki' (volume 1, pages 313 and 344), Tahdhib al-Kamal (volume 3, from page 407), al-Turuq al-Hukmiyyah of Ibn al-Qayyim (volume 1, pages 30–32) and al-Bidayah wa al-Nihayah (volume 13, pages 117–126). No book gives the year of his birth, and he died in 121 or 122 AH. The books love stories about his cleverness, and many of them have no full chain. We say so where it matters.",
+ "cover": {
+  "art": "tb_shr",
+  "quotes": [
+   {
+    "ar": "كَذَلِكَ أَنَا لَا أَقْضِي حَتَّى أَفْهَمَ",
+    "en": "So it is with me: I do not judge until I understand.",
+    "by": "Iyas"
+   }
+  ],
+  "kid": "Two people both say: It is mine! Who is telling the truth? In Basra there was a judge who could find out. He used a comb, a tree and a few quiet questions. His name was Iyas, and he was one of the cleverest people of his time. {q} he said.",
+  "adult": "Iyas ibn Mu'awiyah was judge of Basra in the time of Umar ibn Abd al-Aziz, and his sharp mind became a proverb among the Arabs. He was the grandson of a Companion and the son of a scholar. Behind the clever stories is a man who feared Allah, wept at the weight of being a judge and knew his own faults. {q} he told someone who thought that he was too quick.",
+  "facts": [
+   "Judge of Basra",
+   "Grandson of a Companion",
+   "Famous for his cleverness",
+   "Loved his mother dearly"
+  ]
+ },
+ "scenes": [
+  {
+   "v": 46,
+   "when": "A story from his own family",
+   "title": "Grandfather's story",
+   "art": "ah_sun",
+   "ssrc": "Musnad Ahmad 15581 and 15583",
+   "quotes": [
+    {
+     "ar": "فَدَعَا لَهُ وَمَسَحَ رَأْسَهُ",
+     "en": "He prayed for him and wiped his head.",
+     "by": "About the Prophet ﷺ and Qurrah"
+    }
+   ],
+   "kid": "The grandfather of Iyas was called Qurrah, and he had met the Prophet ﷺ! He came with some people of his tribe to make a promise to him. And what did the Prophet ﷺ do? {q} The top of the Prophet's ﷺ shirt was open that day. Qurrah never forgot it. After that his son and his grandson wore their shirts open too, in summer and in winter!",
+   "adult": "Qurrah ibn Iyas came to the Prophet ﷺ with a group from Muzaynah and gave his pledge. {q} The Prophet's ﷺ shirt was unbuttoned at the neck. The man who passed on this hadith said that he never saw Mu'awiyah, the son of Qurrah, or Mu'awiyah's own son with their buttons done up, summer or winter. This is the house in which Iyas grew up, where even a small thing about the Prophet ﷺ was remembered with love.",
+   "word": [
+    "Pledge",
+    "A serious promise."
+   ],
+   "think": "What story does your family like to tell?"
+  },
+  {
+   "v": 66,
+   "when": "In Damascus, when he was young",
+   "title": "The truth is bigger",
+   "art": "sz_damascus",
+   "ssrc": "al-Bidayah 13/117; Tahdhib al-Kamal 3/415",
+   "quotes": [
+    {
+     "ar": "إِنْ كَانَ كَبِيرًا فَالْحَقُّ أَكْبَرُ مِنْهُ",
+     "en": "If he is big, the truth is bigger than him.",
+     "by": "Iyas"
+    }
+   ],
+   "kid": "It is told that young Iyas had a problem with an old man, and they went to a judge. The judge said: He is old and you are young. You should not talk to him like that! Iyas answered politely but bravely: {q} Be quiet! said the judge. But then who will speak for me? asked Iyas. Even a child may say what is true.",
+   "adult": "The story is set before a judge of the caliph Abd al-Malik in Damascus. {q} said the young Iyas. Told to be silent, he asked who would then put his case. I do not think you will say one true word before you leave, said the judge. I bear witness that there is no god but Allah, answered Iyas. Al-Mizzi notes that the same story is also told about Shurayh the judge, so we cannot be sure whose it was.",
+   "word": [
+    "Judge",
+    "Someone who listens to both sides and decides what is fair."
+   ],
+   "think": "How can you say something true and still be polite?"
+  },
+  {
+   "v": 75,
+   "when": "In Basra, with his father",
+   "title": "My own fault",
+   "art": "tb_az",
+   "ssrc": "al-Bidayah 13/126; al-Tabaqat 7/175; al-Ma'rifah 2/96",
+   "quotes": [
+    {
+     "ar": "إِنَّ النَّاسَ يَلِدُونَ أَبْنَاءً، وَوَلَدْتُ أَبًا",
+     "en": "People have sons, but I had a father!",
+     "by": "His father, about Iyas"
+    }
+   ],
+   "kid": "Iyas looked after his father so well that his father joked: {q} He helped him with everything, so that his father had time to worship Allah. But was Iyas proud? No! He said that everyone should know their own fault. And what is yours? people asked him. I talk too much! said Iyas.",
+   "adult": "How is your son to you? someone asked Mu'awiyah ibn Qurrah. The best of sons, he said. He has taken care of my worldly affairs and left me free for the next life. It is also told that he said: {q} Iyas himself said that a person who does not know his own fault is a fool. And what is yours, Abu Wathilah? they asked. Too much talking, he said.",
+   "word": [
+    "Fault",
+    "Something that we do not do well and can work on."
+   ],
+   "think": "What could you do to make life easier for your parents?"
+  },
+  {
+   "v": 90,
+   "when": "When Anas ibn Malik was very old",
+   "title": "A hair and the new moon",
+   "art": "ib_dusk",
+   "ssrc": "Wafayat al-A'yan 1/250 (no chain)",
+   "kid": "It is told that people were looking for the new moon of Ramadan. Old Anas, the friend of the Prophet ﷺ, pointed at the sky. I see it! he said. But nobody else could see anything. Iyas looked closely at Anas. A white hair from his eyebrow was hanging in front of his eye! Iyas smoothed it down gently. Now show us the moon, he said. Anas looked again. I do not see it, he said.",
+   "adult": "Ibn Khallikan tells this without a chain. Anas ibn Malik, by then nearly a hundred years old, was sure that he could see the new moon, and he pointed to it, but no one else could find it. Iyas saw that a hair of his eyebrow had bent over his eye. He did not correct the old Companion in front of the people. He stroked the hair back into place and asked him to show them once more.",
+   "word": [
+    "Eyebrow",
+    "The line of hair above your eye."
+   ],
+   "think": "How can you help someone without making them feel bad?"
+  },
+  {
+   "v": 99,
+   "when": "About 99 AH, in Basra",
+   "title": "The man who said no",
+   "art": "tb_st",
+   "ssrc": "Fath al-Bari 13/142; Tahdhib al-Kamal 3/419",
+   "quotes": [
+    {
+     "ar": "لَا أَتَقَلَّدُ ذَلِكَ",
+     "en": "I will not take that on.",
+     "by": "Iyas"
+    }
+   ],
+   "kid": "Basra needed a judge. The people asked Iyas to choose one for them. {q} he said. He knew how hard it is to be fair to everyone. So they asked: If you found a good man, would you tell us? Yes, he said. And should he say yes? Yes, said Iyas. Well, we have found him, they said. It is you! They kept asking until he agreed.",
+   "adult": "Umar ibn Abd al-Aziz was caliph, and his governor Adi ibn Artah was looking for a judge. The books tell in different ways how Iyas tried to avoid it. In one of them the people asked him to choose for them, and he said: {q} They asked if he would name a man whom he approved of, and if that man ought to accept. He said yes to both. Then we approve of you, they said, and they did not leave him until he took the post.",
+   "word": [
+    "Post",
+    "An important job."
+   ],
+   "think": "Why might a good person be afraid of a big job?"
+  },
+  {
+   "v": 99.2,
+   "when": "About 99 AH, his first days as judge",
+   "title": "The judge who cried",
+   "art": "jf_lamp",
+   "ssrc": "Tahdhib al-Kamal 3/420; Akhbar al-Qudat 1/313; Qur'an 21:78–79",
+   "quotes": [
+    {
+     "ar": "وَكُلًّا آتَيْنَا حُكْمًا وَعِلْمًا",
+     "en": "And to each of them We gave judgement and knowledge.",
+     "by": "Allah, about Dawud and Sulayman (Qur'an 21:79)"
+    }
+   ],
+   "kid": "Al-Hasan al-Basri came to visit the new judge, and he found him crying. Iyas was afraid that he might make a mistake! Al-Hasan told him about two prophets, Dawud and his son Sulayman, peace be upon them. They were judges too. One day Sulayman found the better answer. But Allah did not blame Dawud. He said about them both: {q} That was a comfort for a judge who was trying his best.",
+   "adult": "Humayd was there when al-Hasan came in and Iyas was weeping. He was thinking of the hadith that warns judges how few of them are safe. Al-Hasan answered him with the story of Dawud and Sulayman in the Qur'an. Allah gave Sulayman the understanding of that case, and He says of them: {q} He praised Sulayman, said al-Hasan, and He did not blame Dawud. The judge who truly tries is not like the one who does wrong knowingly.",
+   "word": [
+    "Blame",
+    "To say that something is someone's fault."
+   ],
+   "think": "What helps you when you are afraid of making a mistake?"
+  },
+  {
+   "v": 99.4,
+   "when": "While he was judge of Basra",
+   "title": "Bring me a comb",
+   "art": "tb_is",
+   "ssrc": "al-Turuq al-Hukmiyyah 1/30–31; Tahdhib al-Kamal 3/423–424",
+   "quotes": [
+    {
+     "ar": "ائْتُونِي بِمُشْطٍ",
+     "en": "Bring me a comb.",
+     "by": "Iyas"
+    }
+   ],
+   "kid": "Two men came to Iyas with two woolly wraps, one red and one green. The red one is mine! said one. No, it is mine! said the other. They had both gone to wash, and one had walked off with the wrong wrap. Nobody had seen it. {q} said Iyas. A comb? He had their hair combed. Red wool came out of one man's hair, and green wool out of the other's. Now everybody knew!",
+   "adult": "One man said that he had left his wrap by the water, that the other had put his own beneath it, come out first and gone away with the wrong one. Do you have a witness? asked Iyas. No, he said. {q} said Iyas. Each man's head was combed. Threads of red wool came from one and threads of green from the other, and he gave each of them the wrap that matched. He had found a witness that could not lie.",
+   "word": [
+    "Witness",
+    "Someone who saw what happened."
+   ],
+   "think": "What clues would you have looked for?"
+  },
+  {
+   "v": 99.6,
+   "when": "While he was judge of Basra",
+   "title": "Has he reached the tree?",
+   "art": "fr_cover",
+   "ssrc": "al-Bidayah 13/124; Tahdhib al-Kamal 3/424 (no full chain)",
+   "quotes": [
+    {
+     "ar": "فَقِفْ عِنْدَهَا لَعَلَّكَ تَتَذَكَّرُ",
+     "en": "Stand beside it. Perhaps you will remember.",
+     "by": "Iyas"
+    }
+   ],
+   "kid": "It is told that a man gave his money to a friend to keep. Later the friend said: What money? You gave me nothing! Iyas asked the first man: Where did you give it to him? By a tree in a garden, he said. Go there! said Iyas. {q} The friend had to sit and wait. After a while Iyas asked him: Has he reached the tree yet? Not yet, said the friend. Oh! So he did know the tree! He had to give the money back.",
+   "adult": "The story comes from the historian al-Mada'ini, and it is the most famous one about him. One man said that he had left money with another, who denied it. Where? By a tree in a garden. Go to it, said Iyas. {q} He went on with his other cases while the second man sat there and grew careless. Then he asked him, as if by the way, whether his friend would have arrived by now. Not yet, he said. A man who had never been there could not have known. He gave back all of it.",
+   "word": [
+    "Deny",
+    "To say that something is not true."
+   ],
+   "think": "How did the man give himself away?"
+  },
+  {
+   "v": 100,
+   "when": "While he was judge of Basra",
+   "title": "Three or two?",
+   "art": "ub_judge",
+   "ssrc": "al-Ma'rifah wa al-Tarikh 2/94",
+   "quotes": [
+    {
+     "ar": "فَأَيُّهُمْ أَكْثَرُ ثَلَاثَةٌ أَوِ اثنين",
+     "en": "Which is more, three or two?",
+     "by": "Iyas"
+    }
+   ],
+   "kid": "You decide too fast! a man told Iyas. Iyas asked him: {q} Three, said the man. How fast you understood! said Iyas. But everyone knows that! said the man. It is the same with me, said Iyas. I do not decide until I understand. When he was not sure, he asked another scholar for help.",
+   "adult": "Ibn al-Ahtam told him that he judged before he understood, and that he did not care what he wore. {q} asked Iyas. Three, of course. How quickly you understood! Who would not understand that? So it is with me, said Iyas: I do not judge until I understand. As for clothes, he would rather wear a garment that protected him than one that he had to protect. Ibn Kathir mentions that when a case was unclear to him, he sent to Ibn Sirin and asked.",
+   "word": [
+    "Decide",
+    "To make up your mind."
+   ],
+   "think": "When is it better to be slow, and when can you be quick?"
+  },
+  {
+   "v": 105,
+   "when": "With his friend Sufyan",
+   "title": "Your brother is not safe",
+   "art": "halaqa",
+   "ssrc": "al-Bidayah 13/121; al-Ma'rifah wa al-Tarikh 2/95",
+   "quotes": [
+    {
+     "ar": "أَفَسَلِمَ مِنْكَ الرُّومُ وَالسِّنْدُ وَالْهِنْدُ وَالتُّرْكُ وَلَمْ يَسْلَمْ مِنْكَ أَخُوكَ الْمُسْلِمُ",
+     "en": "So the Romans, Sind, Hind and the Turks are safe from you, but your Muslim brother is not safe from you?",
+     "by": "Iyas"
+    }
+   ],
+   "kid": "A man named Sufyan said something bad about someone who was not there. Iyas looked at him. Have you fought the Romans? he asked. No, said Sufyan. Have you fought other faraway armies? No! Then Iyas said: {q} Sufyan understood. Words can hurt too, even when the person cannot hear them. He never did it again.",
+   "adult": "Sufyan ibn Husayn tells this about himself. He had spoken ill of a man in front of Iyas, who looked him in the face and began to ask him about wars. Had he fought the Romans? Sind, Hind, the Turks? No, he said. {q} I never went back to it after that, said Sufyan. Iyas had not shouted or given a long speech. One question was enough.",
+   "word": [
+    "Backbiting",
+    "Saying bad things about someone who is not there."
+   ],
+   "think": "What can you do when others talk badly about someone?"
+  },
+  {
+   "v": 110,
+   "when": "On the day of Arafah, and later",
+   "title": "Two open doors",
+   "art": "ms_arafa",
+   "ssrc": "Akhbar al-Qudat 1/344; al-Birr wa al-Silah of Ibn al-Jawzi, no. 60",
+   "quotes": [
+    {
+     "ar": "كَانَ لِي بَابَانِ مَفْتُوحَانِ إِلَى الْجَنَّةِ، وَغُلِقَ أَحَدُهُمَا",
+     "en": "I had two doors open to the Garden, and one of them has been closed.",
+     "by": "Iyas, when his mother died"
+    }
+   ],
+   "kid": "It was the day of Arafah, a very special day for dua. Iyas was on his way to the mosque. Suddenly he stopped. My mother is upset with me, he said. I do not want to make dua until she is happy again. He went back, sat down in front of her and lowered his head for a long time. Then he came out: She is pleased! When she died, he cried. {q} He meant that being good to our mother and our father leads to Paradise.",
+   "adult": "Sufyan ibn Husayn was with him that day. People used to gather in the mosque on the day of Arafah to make dua. My mother is angry with me, said Iyas, and I do not like to go to the dua while she is. He sat before her, his hands on his cheeks and his head bowed, until she forgave him. Humayd tells of the day she died. Why do you weep? they asked him. {q}",
+   "word": [
+    "Pleased",
+    "Happy with someone."
+   ],
+   "think": "Is there anyone you should say sorry to today?"
+  },
+  {
+   "v": 122,
+   "when": "About 122 AH, his last years",
+   "title": "Remember what I say",
+   "art": "sa_cover",
+   "ssrc": "Introduction of Sahih Muslim; al-Bidayah 13/122–123",
+   "quotes": [
+    {
+     "ar": "احْفَظْ عَلَيَّ مَا أَقُولُ لَكَ",
+     "en": "Remember what I tell you.",
+     "by": "Iyas, to Sufyan"
+    }
+   ],
+   "kid": "After about a year Iyas stopped being a judge, and al-Hasan al-Basri took his place. But people still came to learn from him. Recite a surah to me and tell me what it means, he said to Sufyan. Then he said: {q} Do not pass on strange and shocking stories! He knew that people stop trusting someone who does. He died in about the year 122. May Allah have mercy on him.",
+   "adult": "Imam Muslim put one piece of his advice at the front of his Sahih. I see that you love the knowledge of the Qur'an, Iyas told Sufyan ibn Husayn, and he had him recite a surah and explain it. {q} Then he warned him to beware of shocking reports in hadith, for hardly anyone carries them without being brought low and called a liar. It is also told that he called a truthful tongue the noblest thing about a person. He died in 121 or 122 AH.",
+   "word": [
+    "Trust",
+    "To believe that someone tells the truth."
+   ],
+   "think": "How can you check a story before you tell it to others?"
+  }
+ ],
+ "lessons": [
+  {
+   "t": "Listen before you decide",
+   "d": "He did not judge until he understood."
+  },
+  {
+   "t": "Make up with your mother first",
+   "d": "He went back before he made dua."
+  },
+  {
+   "t": "Do not talk behind backs",
+   "d": "One question taught Sufyan for life."
+  },
+  {
+   "t": "Know your own fault",
+   "d": "Iyas said that he talked too much."
+  },
+  {
+   "t": "Say what is true",
+   "d": "The truth is bigger than anyone."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What did Iyas use to find the owner of the red wrap?",
+   "o": [
+    "A lamp",
+    "A comb",
+    "A dog",
+    "A letter"
+   ],
+   "a": 1,
+   "why": "Wool was left in their hair."
+  },
+  {
+   "q": "What did Iyas say was his own fault?",
+   "o": [
+    "He slept too long",
+    "He was always late",
+    "He talked too much",
+    "He ate too fast"
+   ],
+   "a": 2,
+   "why": "He said that everyone should know their own fault."
+  },
+  {
+   "q": "Why did he turn back on the day of Arafah?",
+   "o": [
+    "His mother was upset with him",
+    "He was hungry",
+    "It was raining",
+    "He forgot his shoes"
+   ],
+   "a": 0,
+   "why": "He wanted her to be pleased before he made dua."
+  },
+  {
+   "q": "What did Iyas do when he was asked to be the judge?",
+   "o": [
+    "He asked for a lot of money",
+    "He danced",
+    "He ran a race",
+    "He said no at first"
+   ],
+   "a": 3,
+   "why": "He knew how hard it is to be fair."
+  },
+  {
+   "q": "What were the two doors to the Garden?",
+   "o": [
+    "Two mosques",
+    "His mother and his father",
+    "Two books",
+    "His two houses"
+   ],
+   "a": 1,
+   "why": "He cried when his mother died, because one door had closed."
+  }
+ ],
+ "order": [
+  {
+   "t": "The truth is bigger",
+   "y": "When he was young"
+  },
+  {
+   "t": "The man who said no",
+   "y": "About 99 AH"
+  },
+  {
+   "t": "The judge who cried",
+   "y": "His first days as judge"
+  },
+  {
+   "t": "Your brother is not safe",
+   "y": "Later, with Sufyan"
+  },
+  {
+   "t": "Remember what I say",
+   "y": "His last years"
+  }
+ ],
+ "orderShow": [
+  2,
+  4,
+  0,
+  3,
+  1
+ ]
+}

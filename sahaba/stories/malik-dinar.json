@@ -1,0 +1,349 @@
+{
+ "short": "Malik ibn Dinar",
+ "name": "Malik ibn Dinar",
+ "ar": "مالك بن دينار",
+ "born": 55,
+ "died": 130,
+ "noAge": true,
+ "rad": "رحمه الله",
+ "src": "From Siyar A'lam al-Nubala, Kitab al-Masahif and Sifat al-Safwah",
+ "tnote": "Written from the classical books, in simple words: Kitab al-Masahif of Ibn Abi Dawud (volume 1, pages 295–296), Musnad Ahmad (22143), Hilyat al-Awliya (volume 6, page 248), Sifat al-Safwah (volume 2, pages 162–169) and Siyar A'lam al-Nubala (volume 5, pages 362–364). He is not Imam Malik of Madinah. His birth year is not known, and the books differ about the year of his death: 123, 127, 130 or 131 AH. Many stories about him have weak or broken chains. A well-known tale says that he once drank wine and changed after a dream about his little daughter. We found it only in a late book, without any chain, so it is not told here.",
+ "cover": {
+  "art": "am2_cover",
+  "quotes": [
+   {
+    "ar": "هَذَا -وَاللهِ- الكَسْبُ الحَلاَلُ",
+    "en": "This, by Allah, is honest earning.",
+    "by": "Jabir ibn Zayd, about his work"
+   }
+  ],
+  "kid": "Scratch, scratch goes the pen. In a small house in Basra a man is writing out the Qur'an by hand, word after word. It takes him four months! He has very little, and his door has no lock. But his heart is full. A scholar saw his work and said: {q} His name was Malik ibn Dinar.",
+  "adult": "Malik ibn Dinar was the son of a captive brought from the east. He lived in Basra as a freed man and earned his bread by copying the Qur'an. He learnt from Anas ibn Malik and al-Hasan al-Basri. The scholar Jabir ibn Zayd found him at his writing and said: {q} He became known as one of the great worshippers of his city, a man who owned almost nothing and did not miss it.",
+  "facts": [
+   "Copied the Qur'an for a living",
+   "Lived in Basra",
+   "Son of a captive from the east",
+   "Lived a very simple life"
+  ]
+ },
+ "scenes": [
+  {
+   "v": 78,
+   "when": "In Basra, as a young man",
+   "title": "Dear to Anas",
+   "art": "us_cover",
+   "ssrc": "Siyar A'lam al-Nubala 5/363–364",
+   "quotes": [
+    {
+     "ar": "إِنِّي لأَدعُو لَكُم فِي الأَسحَارِ",
+     "en": "I pray for you in the last part of the night.",
+     "by": "Anas ibn Malik, to Malik and his friends"
+    }
+   ],
+   "kid": "Old Anas had served the Prophet ﷺ when he was a boy. Now three young men came to visit him: Malik, Thabit and Yazid. Anas was so happy! How like the friends of Muhammad ﷺ you are! he said. {q} Think of it: while they slept, an old friend of the Prophet ﷺ was asking Allah to bless them.",
+   "adult": "Malik told this himself. He went with Thabit and Yazid al-Raqashi to visit Anas ibn Malik. How like the Companions of Muhammad ﷺ you are, said Anas. He told them that they were dearer to him than his own many children, unless these were as good as they were. {q} Malik's father had been brought to Iraq as a captive from Sijistan or Kabul. The son was now loved like family by a Companion.",
+   "word": [
+    "Captive",
+    "Someone taken prisoner in a war."
+   ],
+   "think": "For whom would you like to make dua tonight?"
+  },
+  {
+   "v": 85,
+   "when": "In Basra, at his work",
+   "title": "The pen and the page",
+   "art": "zt_cover",
+   "ssrc": "Siyar A'lam al-Nubala 5/364",
+   "quotes": [
+    {
+     "ar": "هَذَا -وَاللهِ- الكَسْبُ الحَلاَلُ",
+     "en": "This, by Allah, is honest earning.",
+     "by": "Jabir ibn Zayd"
+    }
+   ],
+   "kid": "There were no printers then. If you wanted a Qur'an, someone had to write it by hand. That was Malik's work! One day the scholar Jabir ibn Zayd came by. Is this all that you do? he asked. You write out the Book of Allah? {q} It was honest work, and it was beautiful work too.",
+   "adult": "Jabir ibn Zayd, a leading scholar of Basra, came in while Malik was writing. Have you no other work than this, Malik, he asked, than copying the Book of Allah? Then he said: {q} It took Malik about four months to finish one copy. From this he lived: he ate from the work of his own hand.",
+   "word": [
+    "Honest",
+    "Fair and true, without cheating."
+   ],
+   "think": "What work would you be proud to do?"
+  },
+  {
+   "v": 90,
+   "when": "In Basra, at his work",
+   "title": "Only what is mine",
+   "art": "ar_coins2",
+   "ssrc": "Kitab al-Masahif 1/295–296; Siyar 5/364",
+   "quotes": [
+    {
+     "ar": "أَخَذَ مَا يَعْلَمُ أَنَّهُ أُجْرَتُهُ، وَيَرُدُّ مَا سِوَى ذَلِكَ",
+     "en": "He took what he knew to be his pay and gave back the rest.",
+     "by": "Isa ibn Hanifah, about Malik"
+    }
+   ],
+   "kid": "How much does your Qur'an cost? people asked. Malik did not name a price. They gave him what they wanted. And if they gave him too much? {q} He left his money at the grocer's shop and got his bread from there until it was used up. He ate very simple food. He chose that for himself. Good food is a gift from Allah too!",
+   "adult": "He copied the Qur'an at home and did not bargain over it. When his pay was brought to him, {q} He would leave the money with the grocer and eat from it, mostly plain bread. A year might pass, he said, in which he ate meat only from his sacrifice at Eid. This was his own choice, not a rule for others: Allah has made good food lawful. Sulayman al-Taymi said that he had met no one who cared less for this world.",
+   "word": [
+    "Pay",
+    "Money that you get for your work."
+   ],
+   "think": "What would you do if a shop gave you too much change?"
+  },
+  {
+   "v": 95,
+   "when": "His house in Basra",
+   "title": "No lock and no key",
+   "art": "kh_box",
+   "ssrc": "Sifat al-Safwah 2/162 and 2/166",
+   "kid": "Malik's house had no lock and no key. Why should it? There was almost nothing in it! It is told that one day there was a fire. People came running: Your house, your house! Malik walked out with just two things, his Qur'an and his blanket. He was not worried about the rest. The people with many things had much more to carry!",
+   "adult": "The books tell that he said he needed no lock and no key, and that anyone who took something from his house was welcome to it. When fire broke out, he came out with the Qur'an and a blanket. Abu Yahya, the house! they called. He told them that there was hardly anything in it to be sorry for. The chains of these reports are weak, but they all paint the same man: someone who could leave everything behind in a moment.",
+   "word": [
+    "Blanket",
+    "A warm cover for sleeping."
+   ],
+   "think": "Which two things would you take with you?"
+  },
+  {
+   "v": 97,
+   "when": "In Basra (the books give no year)",
+   "title": "The little water-bag",
+   "art": "rb_door",
+   "ssrc": "Sifat al-Safwah 2/168 (a weak chain)",
+   "kid": "It is told that a friend gave Malik a present: a small leather bag for water. After a while Malik brought it back. Did you not like it? Oh yes! said Malik. But when I go to the mosque, a thought keeps coming to me: Malik, someone is stealing your water-bag! Now my heart is busy with it. Malik wanted to think of Allah when he prayed, and not of a bag.",
+   "adult": "Al-Harith ibn Nabhan said that he had given him a small water-bag, and that Malik used it for a while and then returned it. When I go to the mosque, he explained, Satan comes to me and says that my water-bag has been stolen, and it has taken up my heart. There is a smile in the story, and a true point: it is not always we who own our things. Sometimes they own us.",
+   "word": [
+    "Leather",
+    "Strong material made from animal skin."
+   ],
+   "think": "What do you think about when you should be praying?"
+  },
+  {
+   "v": 99,
+   "when": "One night in Basra",
+   "title": "The thief at prayer",
+   "art": "tb_rk",
+   "ssrc": "Siyar 5/363 and Tarikh al-Islam 8/216–217 (a broken chain)",
+   "quotes": [
+    {
+     "ar": "جَاءَ لِيَسرِقَ، فَسَرَقْنَاهُ",
+     "en": "He came to steal, so we stole him!",
+     "by": "Malik, as it is told"
+    }
+   ],
+   "kid": "It is told that one night a thief crept into Malik's house. He looked and looked. Nothing! Then he heard a friendly voice: You found nothing of this world. Would you like something for the next one? Yes, said the thief in surprise. Then wash for prayer and pray two rak'ahs, said Malik. He did! And then they went out to the mosque together. Who is that? asked the people. {q} said Malik.",
+   "adult": "Al-Dhahabi gives it with the words: it is said. A thief came in and found nothing to take. Malik greeted him and offered him something of the next life instead. Make wudu and pray two rak'ahs, he said. The man did so, sat with him, and went out with him to the mosque. When people asked who he was, Malik said: {q} The books do not say what became of the man. They only show a host who was not angry, and who had something to give even in an empty house.",
+   "word": [
+    "Wudu",
+    "Washing before the prayer."
+   ],
+   "think": "How could kindness change someone who did wrong?"
+  },
+  {
+   "v": 101,
+   "when": "In the time of Umar ibn Abd al-Aziz",
+   "title": "The true ascetic",
+   "art": "uaz_cover",
+   "ssrc": "Musnad Ahmad 22143; al-Bidayah 12/699",
+   "quotes": [
+    {
+     "ar": "إِنَّمَا الزَّاهِدُ عُمَرُ بْنُ عَبْدِ الْعَزِيزِ الَّذِي أَتَتْهُ الدُّنْيَا فَتَرَكَهَا",
+     "en": "The true ascetic is Umar ibn Abd al-Aziz. The world came to him, and he left it.",
+     "by": "Malik"
+    }
+   ],
+   "kid": "People praised Malik. Look how simply he lives! they said. But Malik shook his head. {q} Umar was the caliph. He could have had palaces and gold, and he chose to live simply. Malik did not want to be called the best. He was happy to point to someone better.",
+   "adult": "People say that Malik ibn Dinar is an ascetic, he remarked. {q} He meant that it is one thing to do without what you never had, and another to be offered everything and to let it go. It is also told that he said: if a caller at the door of the mosque asked for the worst man inside to come out, no one would be there before me. That is how he saw himself.",
+   "word": [
+    "Ascetic",
+    "Someone who chooses to live with very little, for Allah."
+   ],
+   "think": "Whom do you know who is good at something and does not boast?"
+  },
+  {
+   "v": 105,
+   "when": "In Basra (the books give no year)",
+   "title": "Ask the jug!",
+   "art": "am2_ship",
+   "ssrc": "Sifat al-Safwah 2/166",
+   "kid": "A trader was in trouble. Some men had stopped his ship and wanted money from him. He ran to Malik for help. Malik got up at once and went to the men. Let his ship go, he said. And they did! Then they asked him: Please make dua for us. Malik pointed to the jug where they kept the money they took from people. Ask the jug to make dua for you! he said. How can I pray for you, when a thousand people pray against you?",
+   "adult": "Toll-men had held a trader's boat, and he came to Malik. Malik rose and walked to them himself. They welcomed him and let the ship go, and then they asked him for a dua. There stood the jug in which they put what they had taken. Tell the jug to pray for you, he said. How should I pray for you while a thousand pray against you? Do you think that one is answered and a thousand are not? He did not flatter them, even after they had done him a favour.",
+   "word": [
+    "Toll",
+    "Money that people must pay to pass."
+   ],
+   "think": "Whom could you help today by going along with them?"
+  },
+  {
+   "v": 110,
+   "when": "In Basra (the books give no year)",
+   "title": "They learn from him",
+   "art": "ib_mat",
+   "ssrc": "Sifat al-Safwah 2/169",
+   "kid": "Malik saw a man who rushed through his prayer, up and down, up and down. How sorry I am for his children! said Malik. His friend was puzzled. He is the one who prays badly. Why are you sorry for his children? Because he is their father, said Malik, and they learn from him! Little ones copy the big ones. And who copies you?",
+   "adult": "He saw a man praying carelessly and said how much he pitied the man's family. The man prays badly, someone said, and you pity his family? He is the eldest among them, Malik replied, and they learn from him. He saw further than the one prayer in front of him. Children do what they see at home, both the good and the careless.",
+   "word": [
+    "Copy",
+    "To do the same as someone else."
+   ],
+   "think": "Who learns from watching you?"
+  },
+  {
+   "v": 115,
+   "when": "At night, in his house",
+   "title": "The secret watcher",
+   "art": "tb_za",
+   "ssrc": "Sifat al-Safwah 2/166–167; Hilyat al-Awliya 6/248",
+   "kid": "Al-Mughirah was married to Malik's daughter. One night he wondered: What does Malik do when everyone is asleep? So he hid and watched. Malik ate his bread. Then he stood up to pray. He stood there and asked Allah again and again to forgive him and to keep him safe, until the morning came! Al-Mughirah tiptoed away. He did not tell Malik that he had seen him.",
+   "adult": "Al-Mughirah, his son-in-law, watched him in secret one night. Malik ate his bread and rose to pray. Then he took hold of his beard and said over and over, until dawn, that when Allah gathers the first and the last, He should keep the grey hair of Malik ibn Dinar from the Fire. Al-Mughirah slipped away unseen. When Malik's daughter died and al-Mughirah offered him his share of what she had left, Malik told him to keep it.",
+   "word": [
+    "Son-in-law",
+    "The husband of your daughter."
+   ],
+   "think": "Which good deed could you do without telling anyone?"
+  },
+  {
+   "v": 120,
+   "when": "As an old teacher in Basra",
+   "title": "The best thing in the world",
+   "art": "fa_cover",
+   "ssrc": "Siyar 5/363; Sifat al-Safwah 2/162",
+   "quotes": [
+    {
+     "ar": "خَرَجَ أَهْلُ الدُّنْيَا مِنَ الدُّنْيَا وَلَمْ يَذوقُوا أَطْيَبَ شَيْءٍ فِيْهَا",
+     "en": "The people of this world left it without tasting the best thing in it.",
+     "by": "Malik"
+    }
+   ],
+   "kid": "What is the best thing in the whole world? Honey? Dates? Malik said: {q} And what is that? they asked. Knowing Allah! he said. He also asked the people who knew the Qur'an by heart: What has the Qur'an planted in your hearts? For him the Qur'an was like spring rain. It makes good things grow!",
+   "adult": "{q} What is it, Abu Yahya? they asked. Knowing Allah, the Most High, he said. He had spent his life writing out the Qur'an, and he asked those who carried it: What has the Qur'an planted in your hearts? The Qur'an, he said, is the spring of the believer, as the rain is the spring of the earth. The ink on the page was not enough for him. Something had to grow.",
+   "word": [
+    "Spring",
+    "The time of year when plants begin to grow."
+   ],
+   "think": "What has the Qur'an planted in your heart?"
+  },
+  {
+   "v": 130,
+   "when": "About 130 AH, Basra",
+   "title": "Looking up",
+   "art": "tb_ay",
+   "ssrc": "Siyar A'lam al-Nubala 5/363",
+   "kid": "Malik was old and very ill. His friends came to sit with him. He lifted his eyes and spoke to Allah: You know that I did not love to stay in this world just to eat and to have fun! What he had loved was the Qur'an, the quiet night and helping people. He died in Basra in about the year 130. May Allah have mercy on him.",
+   "adult": "Hazm al-Qut'i was with him at the end. Malik raised his eyes and said that Allah knew he had not loved to stay in this world for the sake of his stomach or his desires. He died in Basra in about 130 AH. He left no wealth and no great book of his own. He left the Qur'ans that he had written, and people who remembered how light a life can be.",
+   "word": [
+    "Desire",
+    "Something that you want very much."
+   ],
+   "think": "What do you love that has nothing to do with money?"
+  }
+ ],
+ "lessons": [
+  {
+   "t": "Earn honestly",
+   "d": "He took only the pay that was his."
+  },
+  {
+   "t": "Do not let things fill your heart",
+   "d": "He gave back the little water-bag."
+  },
+  {
+   "t": "Be kind to those who do wrong",
+   "d": "It is told that he invited a thief to pray."
+  },
+  {
+   "t": "Remember who is watching you",
+   "d": "Children learn from how we pray."
+  },
+  {
+   "t": "Let the Qur'an grow in you",
+   "d": "He called it the spring of the believer."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What was his work?",
+   "o": [
+    "Building ships",
+    "Copying the Qur'an",
+    "Selling perfume",
+    "Keeping sheep"
+   ],
+   "a": 1,
+   "why": "One copy took him about four months."
+  },
+  {
+   "q": "What did he do when people paid him too much?",
+   "o": [
+    "He bought a horse",
+    "He hid it",
+    "He gave back the rest",
+    "He asked for more"
+   ],
+   "a": 2,
+   "why": "He took only what he knew to be his pay."
+  },
+  {
+   "q": "What did he carry out of the fire?",
+   "o": [
+    "The Qur'an and a blanket",
+    "A bag of gold",
+    "A chair",
+    "A lamp and a jug"
+   ],
+   "a": 0,
+   "why": "There was hardly anything else in his house."
+  },
+  {
+   "q": "Whom did he call the true ascetic?",
+   "o": [
+    "Himself",
+    "The trader",
+    "Al-Mughirah",
+    "Umar ibn Abd al-Aziz"
+   ],
+   "a": 3,
+   "why": "The world came to Umar, and he left it."
+  },
+  {
+   "q": "What did he say was the best thing in the world?",
+   "o": [
+    "Honey",
+    "Knowing Allah",
+    "A long sleep",
+    "A big house"
+   ],
+   "a": 1,
+   "why": "He said that many people leave the world without tasting it."
+  }
+ ],
+ "order": [
+  {
+   "t": "Dear to Anas",
+   "y": "As a young man"
+  },
+  {
+   "t": "The pen and the page",
+   "y": "At his work"
+  },
+  {
+   "t": "The true ascetic",
+   "y": "In the time of Umar ibn Abd al-Aziz"
+  },
+  {
+   "t": "The best thing in the world",
+   "y": "As an old teacher"
+  },
+  {
+   "t": "Looking up",
+   "y": "About 130 AH"
+  }
+ ],
+ "orderShow": [
+  2,
+  4,
+  0,
+  3,
+  1
+ ]
+}

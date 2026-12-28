@@ -1,0 +1,342 @@
+{
+ "short": "Alqamah",
+ "name": "Alqamah ibn Qays",
+ "ar": "علقمة بن قيس",
+ "born": -8,
+ "died": 62,
+ "noAge": true,
+ "rad": "رحمه الله",
+ "src": "From Sahih al-Bukhari, Musnad Ahmad and Siyar A'lam al-Nubala",
+ "tnote": "Written from the classical books, in simple words: Sahih al-Bukhari (1987, 3742, 3761 and 4391), Musnad Ahmad (3709, 3826 and 4006), al-Tabaqat of Ibn Sa'd (volume 6, pages 147–152), Hilyat al-Awliya (volume 2, pages 99–101), Fath al-Bari (volume 8, page 101) and Siyar A'lam al-Nubala (volume 4, pages 53–61). Al-Dhahabi says that he was born in the days of the Prophet's ﷺ message, but no book gives the year. Most say that he died in 62 AH; others say 61, 63, 65, 72 or 73. The saying that he lived for ninety years comes only with the date 72, so no age is given here. The wars between the Muslims are left out.",
+ "cover": {
+  "art": "am2_cover",
+  "quotes": [
+   {
+    "ar": "فَإِذَا رَأَيْتَ عَلْقَمَةَ، فَلاَ يَضُرُّكَ أَنْ لاَ تَرَى عَبْدَ اللهِ",
+    "en": "If you have seen Alqamah, it does not matter that you did not see Abdullah ibn Mas'ud.",
+    "by": "Said of him in Kufah (Siyar A'lam al-Nubala)"
+   }
+  ],
+  "kid": "Alqamah had a beautiful voice. When he read the Qur'an, his teacher said: Read slowly! He wanted to hear every word. His teacher was Ibn Mas'ud, a close friend of the Prophet ﷺ. Alqamah became so much like him that people said: {q} But Alqamah did not want to be famous at all. He liked to feed his sheep!",
+  "adult": "Alqamah ibn Qays was of al-Nakha', a tribe of Yemen. Ibn Mas'ud said that he once heard the Prophet ﷺ make dua for this tribe, or praise it, until he wished that he was one of them. Alqamah never met the Prophet ﷺ. He settled in Kufah and stayed close to Ibn Mas'ud until he was the leading scholar of the city. Of the two it was said: {q}",
+  "facts": [
+   "Of al-Nakha', a tribe of Yemen",
+   "Lived in Kufah",
+   "The student closest to Ibn Mas'ud",
+   "Teacher of Ibrahim al-Nakha'i"
+  ]
+ },
+ "scenes": [
+  {
+   "v": 21,
+   "when": "In Kufah, in Ibn Mas'ud's time",
+   "title": "Hand in hand",
+   "art": "ib_mat",
+   "ssrc": "Musnad Ahmad 4006; al-Tabaqat 6/149",
+   "quotes": [
+    {
+     "ar": "أَشْهَدُ أَنْ لَا إِلَهَ إِلَّا اللهُ، وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ",
+     "en": "I bear witness that there is no god but Allah, and I bear witness that Muhammad is His servant and His Messenger.",
+     "by": "From the tashahhud"
+    }
+   ],
+   "kid": "Do you know the words we say when we sit in the prayer? The Prophet ﷺ took Ibn Mas'ud by the hand and taught him those words. Later Ibn Mas'ud took Alqamah by the hand and taught him. And when Alqamah was a teacher, he took his own student by the hand! The words end like this: {q} From hand to hand, they came all the way to us.",
+   "adult": "Al-Qasim ibn Mukhaymirah said that Alqamah took him by the hand and told him: Ibn Mas'ud took my hand, and the Messenger of Allah ﷺ took Ibn Mas'ud's hand and taught him the tashahhud. In it are the words: {q} Alqamah's nephew al-Aswad saw Ibn Mas'ud teach it to him as carefully as he taught him a surah of the Qur'an.",
+   "word": [
+    "Tashahhud",
+    "The words we say when we sit in the prayer."
+   ],
+   "think": "Who taught you how to pray?"
+  },
+  {
+   "v": 22,
+   "when": "In Kufah, before 32 AH",
+   "title": "Read, Alqamah!",
+   "art": "learn",
+   "ssrc": "Sahih al-Bukhari 4391; Fath al-Bari 8/101",
+   "quotes": [
+    {
+     "ar": "مَا أَقْرَأُ شَيْئًا إِلَّا وَهُوَ يَقْرَؤُهُ",
+     "en": "I read nothing that he does not read too.",
+     "by": "Ibn Mas'ud, about Alqamah"
+    }
+   ],
+   "kid": "One day Khabbab came to visit. He was one of the first Muslims. He asked Ibn Mas'ud: Can these young men read the Qur'an as you do? Ibn Mas'ud said: Read, Alqamah! A man said: Why him? He is not the best of us! But Alqamah read fifty verses of Surat Maryam. He has done well! said Khabbab. And Ibn Mas'ud said: {q}",
+   "adult": "Khabbab asked if the young men in the circle could read as their teacher did. Ibn Mas'ud offered to let one of them read, and he chose Alqamah. Someone asked why, since he was not the best reader among them. Alqamah simply read: fifty verses of Surat Maryam. Khabbab said that he had done well. Then Ibn Mas'ud said: {q} Ibn Hajar calls this a great honour for Alqamah.",
+   "word": [
+    "Verse",
+    "A small part of a surah. It is also called an ayah."
+   ],
+   "think": "Which surah do you like to read out loud?"
+  },
+  {
+   "v": 24,
+   "when": "In Kufah, in Ibn Mas'ud's time",
+   "title": "A rider under a tree",
+   "art": "fr_cover",
+   "ssrc": "Musnad Ahmad 3709",
+   "quotes": [
+    {
+     "ar": "إِنَّمَا مَثَلِي وَمَثَلُ الدُّنْيَا كَرَاكِبٍ ظَلَّ تَحْتَ شَجَرَةٍ، ثُمَّ رَاحَ وَتَرَكَهَا",
+     "en": "I and this world are like a rider who rested in the shade of a tree, and then went on and left it.",
+     "by": "The Prophet ﷺ"
+    }
+   ],
+   "kid": "Ibn Mas'ud told Alqamah about a day with the Prophet ﷺ. The Prophet ﷺ had slept on a rough mat, and it left marks on his side. Ibn Mas'ud felt sad. Shall we put something soft on it for you? he asked. But the Prophet ﷺ said: {q} This world is only a short rest on the way. Alqamah never forgot it.",
+   "adult": "Among the hadith that Alqamah learnt from Ibn Mas'ud was this one. The Messenger of Allah ﷺ lay down on a mat and it marked his side. When he woke, Ibn Mas'ud stroked the place with his hand and asked why he had not let them spread something over the mat. What have I to do with this world? he answered. {q} In Alqamah's own simple life, we can see that he took it to heart.",
+   "word": [
+    "Mat",
+    "A thin cover for the floor, made from palm leaves."
+   ],
+   "think": "What could you be happy without?"
+  },
+  {
+   "v": 29,
+   "when": "Before 32 AH, in Sham",
+   "title": "A good friend, please",
+   "art": "sz_damascus",
+   "ssrc": "Sahih al-Bukhari 3742 and 3761",
+   "quotes": [
+    {
+     "ar": "اللَّهُمَّ يَسِّرْ لِي جَلِيسًا صَالِحًا",
+     "en": "O Allah, make it easy for me to find a good person to sit with.",
+     "by": "Alqamah's own dua"
+    }
+   ],
+   "kid": "Alqamah went on a long journey to Sham. He did not know anyone there. So he went into the mosque and prayed, and then he said: {q} He sat down with some people. An old man came and sat right next to him! Who is this? asked Alqamah. It was Abu ad-Darda, a friend of the Prophet ﷺ! Alqamah told him: I asked Allah for a good friend, and He sent me you.",
+   "adult": "When he came to Sham, he prayed two rak'ahs and then asked: {q} He sat down with a group, and an old man came and sat at his side. It was Abu ad-Darda. Alqamah told him about his dua. When Abu ad-Darda heard that he was from Kufah, he reminded him of the good people he already had there: Ibn Mas'ud, Ammar and Hudhayfah.",
+   "word": [
+    "Sham",
+    "The land around Damascus and Jerusalem."
+   ],
+   "think": "What makes someone a good friend to sit with?"
+  },
+  {
+   "v": 35,
+   "when": "In Madinah, in A'ishah's time",
+   "title": "A little, but always",
+   "art": "ae_cover",
+   "ssrc": "Sahih al-Bukhari 1987",
+   "quotes": [
+    {
+     "ar": "كَانَ عَمَلُهُ دِيمَةً",
+     "en": "What he did, he kept on doing.",
+     "by": "A'ishah, about the Prophet ﷺ"
+    }
+   ],
+   "kid": "Alqamah had a question for A'ishah, the wife of the Prophet ﷺ. Did he choose special days to do more good things? No, she said. {q} He did not do a lot one day and then stop. It was like soft rain that goes on and on. A small good deed that you do every day is a beautiful thing.",
+   "adult": "Alqamah asked A'ishah whether the Messenger of Allah ﷺ used to choose certain days for extra worship. No, she said. {q} The word she used is the one for quiet rain that goes on without stopping. Then she added: Which of you could do what he could do? It is an answer that gives hope: what we do may be small, as long as we keep to it.",
+   "word": [
+    "Steady",
+    "Going on in the same way, without stopping."
+   ],
+   "think": "Which small good deed could you do every day?"
+  },
+  {
+   "v": 40,
+   "when": "After Ibn Mas'ud died (32 AH)",
+   "title": "The one most like him",
+   "art": "tb_aw",
+   "ssrc": "Siyar 4/55 and 4/59; al-Tabaqat 6/147",
+   "quotes": [
+    {
+     "ar": "قُوْمُوا بِنَا إِلَى أَشْبَهِ النَّاسِ بِعَبْدِ اللهِ هَدْياً وَدَلاًّ وَسَمْتاً",
+     "en": "Let us go to the one who is most like Abdullah ibn Mas'ud in his way, his manner and his calm.",
+     "by": "Abu Ma'mar"
+    }
+   ],
+   "kid": "Ibn Mas'ud had tried to live just as the Prophet ﷺ did. And Alqamah tried to live just as Ibn Mas'ud did. After Ibn Mas'ud died, people missed him. Then a man named Abu Ma'mar said to his friends: {q} They all got up and went with him. Where did they go? They sat down with Alqamah!",
+   "adult": "People said that Ibn Mas'ud was like the Prophet ﷺ in his way and manner, and that Alqamah was like Ibn Mas'ud. Abu Ma'mar said to his friends: {q} So we went with him, they said, until we sat with Alqamah. Abu Zabyan was asked why he went to Alqamah when there were still Companions to ask. He said that he had seen some of the Companions themselves put questions to Alqamah.",
+   "word": [
+    "Manner",
+    "The way a person speaks and behaves."
+   ],
+   "think": "Whose good manners would you like to copy?"
+  },
+  {
+   "v": 44,
+   "when": "In Kufah (the books give no year)",
+   "title": "Like a page before my eyes",
+   "art": "aam_cover",
+   "ssrc": "Siyar 4/55 and 4/57; Hilyat al-Awliya 2/99",
+   "quotes": [
+    {
+     "ar": "مَا حَفِظْتُ وَأَنَا شَابٌّ، فَكَأَنِّي أَنْظُرُ إِلَيْهِ فِي قِرْطَاسٍ أَوْ رُقْعَةٍ",
+     "en": "What I learnt by heart when I was young, it is as if I am looking at it on a sheet of paper.",
+     "by": "Alqamah"
+    }
+   ],
+   "kid": "Alqamah had learnt many things when he was young. When he was older, he still knew them! {q} How did he do it? He said things again and again, so that they would not get lost. And he used to say to his friends: Come, walk with us, let us grow in faith! Then they learnt together.",
+   "adult": "He said of his own memory: {q} But he did not trust to memory alone. Go over the hadith again and again, he told his students, so that it is not lost. It is told that he finished the Qur'an every five days. And he used to say to his friends: Come, walk with us, let us grow in faith. By that he meant learning the religion together.",
+   "word": [
+    "By heart",
+    "When you know something without looking at it."
+   ],
+   "think": "What have you learnt by heart? Say it again today!"
+  },
+  {
+   "v": 48,
+   "when": "In Kufah (the books give no year)",
+   "title": "We have no right to your money",
+   "art": "us_camel",
+   "ssrc": "al-Tabaqat 6/150; Hilyat al-Awliya 2/100",
+   "kid": "Alqamah sold an animal to a man. Later the man came back. He did not like it any more! He wanted to give it back, and he brought some extra money for Alqamah too. But Alqamah said: This is our animal. What right do we have to your money? He took the animal and gave the man all of his money back.",
+   "adult": "He sold a camel, or some other riding animal, and the buyer changed his mind. The man wanted to return it and to add a few dirhams for the trouble. Alqamah answered: This is our animal, so what right have we to your money? He took it back and returned the money. Another time a man came and insulted him. Alqamah answered only with a verse of the Qur'an about those who hurt the believers, and said nothing else.",
+   "word": [
+    "Fair",
+    "Giving everyone what is right."
+   ],
+   "think": "When did someone treat you fairly?"
+  },
+  {
+   "v": 55,
+   "when": "In his later years, in Kufah",
+   "title": "This is Alqamah!",
+   "art": "nm_sheep",
+   "ssrc": "Siyar 4/58–59",
+   "quotes": [
+    {
+     "ar": "أَكْرَهُ أَنْ يُقَالَ: هَذَا عَلْقَمَةُ",
+     "en": "I do not like people to say: This is Alqamah!",
+     "by": "Alqamah"
+    }
+   ],
+   "kid": "People told Alqamah: Come and sit in the big mosque, and we will all sit around you! But he said: {q} He did not want to be a star. So people found him at home with his sheep. He cut grass for them and fed them. And when they bumped heads, he had a stick to keep them apart!",
+   "adult": "He did teach, and many learnt from him. What he did not like was fame. Friends asked him to sit in the mosque so that people could bring him their questions. {q} he said. He stayed at home, fed his sheep and cut their fodder, and he kept a stick to part them when they butted each other. Once Abu Burdah wrote his name on a list of men who were to visit the caliph. Rub me out, rub me out! said Alqamah.",
+   "word": [
+    "Humble",
+    "Not thinking that you are better than others."
+   ],
+   "think": "Can you do something good today without telling anyone?"
+  },
+  {
+   "v": 62,
+   "when": "62 AH, say most; Kufah",
+   "title": "What he left behind",
+   "art": "ms_dusk",
+   "ssrc": "Siyar 4/60; Hilyat al-Awliya 2/100",
+   "quotes": [
+    {
+     "ar": "إِذَا أَنَا حُضِرْتُ، فَأَجْلِسُوا عِنْدِي مَنْ يُلَقِّنُنِي: لاَ إِلَهَ إِلاَّ اللهُ",
+     "en": "When my death is near, let someone sit with me to remind me to say: There is no god but Allah.",
+     "by": "Alqamah"
+    }
+   ],
+   "kid": "When Alqamah was very ill, he asked for one thing. {q} He wanted those to be his last words. He did not leave gold or silver behind. He had only his house, a horse and his Qur'an. There was a kind man who had looked after him when he was ill, and Alqamah left a gift to him.",
+   "adult": "He told his family: {q} He asked them to bury him soon and to make no great noise about his death. All he left was his house, a horse and a mushaf, and in his will he remembered the freed servant who had cared for him in his illness. Al-Sha'bi later said that if any family was made for Paradise, it was this one: Alqamah and al-Aswad. That was a scholar's praise; only Allah knows who is in Paradise.",
+   "word": [
+    "Mushaf",
+    "A written copy of the Qur'an."
+   ],
+   "think": "How can you thank someone who takes care of you?"
+  }
+ ],
+ "lessons": [
+  {
+   "t": "Sit with good people",
+   "d": "He asked Allah for a good friend."
+  },
+  {
+   "t": "Keep going",
+   "d": "A small good deed, done always, is precious."
+  },
+  {
+   "t": "Say it again and again",
+   "d": "That is how he kept what he learnt."
+  },
+  {
+   "t": "Be fair",
+   "d": "He would not take money that was not his."
+  },
+  {
+   "t": "You do not need to be famous",
+   "d": "He was happy at home with his sheep."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "What did Ibn Mas'ud hold when he taught Alqamah the tashahhud?",
+   "o": [
+    "A stick",
+    "A book",
+    "His hand",
+    "A lamp"
+   ],
+   "a": 2,
+   "why": "The Prophet ﷺ had taken his hand in the same way."
+  },
+  {
+   "q": "Which surah did Alqamah read to Khabbab?",
+   "o": [
+    "Surat Maryam",
+    "Surat al-Fil",
+    "Surat Yusuf",
+    "Surat al-Mulk"
+   ],
+   "a": 0,
+   "why": "He read fifty verses of it."
+  },
+  {
+   "q": "What did he ask Allah for in Sham?",
+   "o": [
+    "A big house",
+    "A good person to sit with",
+    "A fast horse",
+    "Rain"
+   ],
+   "a": 1,
+   "why": "And Abu ad-Darda sat down next to him."
+  },
+  {
+   "q": "What did he do when the buyer brought back the animal?",
+   "o": [
+    "He got angry",
+    "He asked for more money",
+    "He sent him away",
+    "He gave all the money back"
+   ],
+   "a": 3,
+   "why": "He said: What right have we to your money?"
+  },
+  {
+   "q": "Why did he not want to sit in the big mosque with everyone around him?",
+   "o": [
+    "It was too far",
+    "He did not want to be famous",
+    "He was cold",
+    "He did not like to teach"
+   ],
+   "a": 1,
+   "why": "He did not like people to say: This is Alqamah!"
+  }
+ ],
+ "order": [
+  {
+   "t": "Hand in hand",
+   "y": "As a student"
+  },
+  {
+   "t": "A good friend, please",
+   "y": "On a journey to Sham"
+  },
+  {
+   "t": "The one most like him",
+   "y": "After Ibn Mas'ud died"
+  },
+  {
+   "t": "This is Alqamah!",
+   "y": "In his later years"
+  },
+  {
+   "t": "What he left behind",
+   "y": "62 AH"
+  }
+ ],
+ "orderShow": [
+  2,
+  4,
+  0,
+  3,
+  1
+ ]
+}

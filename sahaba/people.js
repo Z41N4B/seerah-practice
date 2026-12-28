@@ -131,6 +131,15 @@ window.SAHABA=(function(){
     {id:'hafsah-sirin',short:"Hafsah bint Sirin",en:"Hafsah bint Sirin",lab:"Hafsah bint Sirin",ar:'حفصة بنت سيرين',born:31,died:105,dApprox:true,fem:true,bornNote:'no book gives the year, so the year here and the ages above are only a guess',diedNote:'after 100 AH, says al-Dhahabi. It was before 110 AH, because her brother Muhammad was at her funeral',g:'purple',page:null,src:"From Sahih al-Bukhari, the Musnad of al-Harith and Siyar A'lam al-Nubala"},
     {id:'amrah',short:"Amrah",en:"Amrah bint Abd al-Rahman",lab:"Amrah bint Abd al-Rahman",ar:'عمرة بنت عبد الرحمن',born:29,died:106,dApprox:true,fem:true,bornNote:'worked out from one report, that she was seventy-seven when she died',diedNote:'98, 103 or 106 AH',g:'purple',page:null,src:"From Sahih al-Bukhari, Sahih Muslim and al-Tabaqat of Ibn Sa'd"},
     {id:'muadhah',short:"Mu'adhah",en:"Mu'adhah al-Adawiyyah",lab:"Mu'adhah al-Adawiyyah",ar:'معاذة العدوية',born:20,died:83,dApprox:true,fem:true,bornNote:'no book gives the year, so the year here and the ages above are only a guess',g:'purple',page:null,src:"From Sahih Muslim, Musnad Ahmad and Siyar A'lam al-Nubala"},
+    {id:'alqamah',short:"Alqamah",en:"Alqamah ibn Qays",lab:"Alqamah ibn Qays",ar:'علقمة بن قيس',born:-8,died:62,dApprox:true,bornNote:'no book gives the year, so the year here and the ages above are only a guess',diedNote:'62 AH, say most; others say 61, 63, 65, 72 or 73 AH',g:'purple',page:null,src:"From Sahih al-Bukhari, Musnad Ahmad and Siyar A'lam al-Nubala"},
+    {id:'aswad',short:"Al-Aswad",en:"Al-Aswad ibn Yazid",lab:"Al-Aswad ibn Yazid",ar:'الأسود بن يزيد',born:-18,died:75,dApprox:true,bornNote:'no book gives the year, so the year here and the ages above are only a guess',diedNote:'75 AH, say most; others say 74 AH',g:'purple',page:null,src:"From Sahih al-Bukhari, Sahih Muslim and Siyar A'lam al-Nubala"},
+    {id:'ahnaf',short:"Al-Ahnaf",en:"Al-Ahnaf ibn Qays",lab:"Al-Ahnaf ibn Qays",ar:'الأحنف بن قيس',born:-14,died:67,dApprox:true,bornNote:'no book gives the year, so the year here and the ages above are only a guess',diedNote:'67 AH; others say 71 or 72 AH',g:'purple',page:null,src:"From Musnad Ahmad, the Zuhd of Ahmad and Siyar A'lam al-Nubala"},
+    {id:'salim-umar',short:"Salim ibn Abdullah",en:"Salim ibn Abdullah ibn Umar",lab:"Salim ibn Abdullah ibn Umar",ar:'سالم بن عبد الله بن عمر',born:30,died:106,dApprox:true,bornNote:'born when Uthman was caliph, between 23 and 35 AH. The year here is only a guess',diedNote:'106 AH, say most; others say 105, 107 or 108 AH',g:'purple',page:null,src:"From Sahih al-Bukhari and Siyar A'lam al-Nubala"},
+    {id:'kharijah',short:"Kharijah",en:"Kharijah ibn Zayd",lab:"Kharijah ibn Zayd",ar:'خارجة بن زيد',born:30,died:100,dApprox:true,bornNote:'worked out from his own words, that he was seventy in the year he died',diedNote:'100 AH, say most; others say 99 AH',g:'purple',page:null,src:"From Sahih al-Bukhari, the Mustadrak and Siyar A'lam al-Nubala"},
+    {id:'tawus',short:"Tawus",en:"Tawus ibn Kaysan",lab:"Tawus ibn Kaysan",ar:'طاووس بن كيسان',born:30,died:106,dApprox:true,bornNote:'no book gives the year, so the year here and the ages above are only a guess',diedNote:'106 AH, say most, in the days of Hajj',g:'purple',page:null,src:"From Sahih al-Bukhari, Sahih Muslim and Siyar A'lam al-Nubala"},
+    {id:'iyas',short:"Iyas",en:"Iyas ibn Mu'awiyah al-Muzani",lab:"Iyas ibn Mu'awiyah al-Muzani",ar:'إياس بن معاوية المزني',born:46,died:122,dApprox:true,bornNote:'no book gives the year, so the year here and the ages above are only a guess',diedNote:'121 or 122 AH',g:'purple',page:null,src:"From Musnad Ahmad, al-Turuq al-Hukmiyyah and al-Bidayah wa al-Nihayah"},
+    {id:'raja',short:"Raja",en:"Raja ibn Haywah al-Kindi",lab:"Raja ibn Haywah al-Kindi",ar:'رجاء بن حيوة الكندي',born:40,died:112,dApprox:true,bornNote:'no book gives the year, so the year here and the ages above are only a guess',diedNote:'112 AH',g:'purple',page:null,src:"From Musnad Ahmad, Siyar A'lam al-Nubala and al-Bidayah wa al-Nihayah"},
+    {id:'malik-dinar',short:"Malik ibn Dinar",en:"Malik ibn Dinar",lab:"Malik ibn Dinar",ar:'مالك بن دينار',born:55,died:130,dApprox:true,bornNote:'no book gives the year, so the year here and the ages above are only a guess',diedNote:'about 130 AH; others say 123, 127 or 131 AH',g:'purple',page:null,src:"From Siyar A'lam al-Nubala, Kitab al-Masahif and Sifat al-Safwah"},
     {id:'fatimah',short:"Fatimah",en:'Fatimah bint Muhammad ﷺ',lab:'Fatimah bint Muhammad ﷺ',ar:'فاطمة بنت محمد ﷺ',born:-18,bornAlt:-14,bornNote:'most reports say she was 29 when she passed away, so born about 18 BH; al-Dhahabi preferred 24 or 25, so born about 14 BH',died:11,dApprox:true,g:'orange',page:null,src:"From Abdul Wahid Hamid's book Companions of the Prophet",fem:true},
     {id:'julaybib',short:"Julaybib",en:'Julaybib',lab:'Julaybib al-Ansari',ar:'جليبيب',born:-25,died:7,dApprox:true,g:'brown',page:null,src:"From Abdul Wahid Hamid's book Companions of the Prophet"},
     {id:'maslamah',short:"Muhammad ibn Maslamah",en:'Muhammad ibn Maslamah',lab:'Muhammad ibn Maslamah al-Ansari',ar:'محمد بن مسلمة',born:-34,died:43,dApprox:true,diedNote:'most historians say 43 AH; al-Waqidi says 46 AH. Both say he lived 77 years',g:'brown',page:null,src:"From Abdul Wahid Hamid's book Companions of the Prophet"},
@@ -251,11 +260,20 @@ window.SAHABA=(function(){
     {id:'abbas',short:"Ibn Abbas",en:'Abdullah ibn Abbas',lab:'Abdullah ibn Abbas',ar:'عبد الله بن عباس',born:-3,died:68,g:'teal',page:174}
   ];
   /* Order the lines by when each person became Muslim. Approximate order and years. */
-  var ORDER=['prophet','khadijah','ali','abu-bakr','hamzah','zayd-h','barakah','zaynab','ruqayyah','umm-kulthum','fatimah','uthman','zubayr','abdurrahman','saad','talha','abu-ubayda','ibn-mazun','arqam','sumayyah','ammar','bilal','ibn-fuhayrah','miqdad','fatimah-asad','umm-ruman','umm-fadl','said','abu-dharr','khabbab','masud','utbah','asma','safiyya','jahsh','jafar','asma-umays','umm-maktum','sawdah','zaynab-k','zaynab-j','umm-salama','ibn-hudhafa','umm-habiba','salim','musab','suhayb','tufayl','aisha','umar','hafsah','ibn-umar','usama','abbas','abbad','maslamah','ubadah','usayd','abu-dujanah','sad-ubadah','saad-muadh','kabshah','thabit-q','anas-nadr','rumaysa','anas','abu-said','hudhayfa','ubayy','nuayman','umm-ammarah','jabir','kaab','ibn-rawahah','abu-ayyub','hassan','muadh','abu-talha','umm-haram','furayah','umm-hisham','asma-yazid','umm-mundhir','umm-waraqah','habib','rubayyi','bara','asim','khuzaymah','khubayb','hanzalah','umayr-s','jamuh','zayd-t','zayd-arqam','rabia','ibn-salam','khawlah','salman','uqbah','ibn-zubayr','julaybib','abu-darda','umayr','hasan','husayn','said-amir','numan','juwayriyah','salamah-akwa','mughirah','nuaym','thumama','abu-al-as','abu-hurayra','safiyyah-h','maymunah','abu-musa','fayruz','khalid','amr-as','abdullah-amr','abbas-am','abu-sufyan-h','hakim','umm-hani','suhayl','muawiyah','ikrima','suraqa','salama-qays','zayd-khayr','adi','wahshi','jarir','majzaa','najashi','uways','abu-muslim','umar-aziz','said-musayyib','urwah','hasan-basri','ibn-sirin','hafsah-sirin','amrah','muadhah','said-jubayr','zayn-abidin','mujahid','qatadah','shabi','shurayh','qasim','ikrimah-ia','abu-uthman-n','abu-aliyah','thabit-b','mutarrif','rabi-khuthaym','ala-ziyad','zuhri','amash','makhul','rabiah-ray','ayyub-s','ibn-munkadir','amr-dinar','sulayman-t','ibn-awn','safwan-s','masruq','nakhai','amr-maymun','abu-wail','sabii','hisham-urwah','abu-burdah','kurayb','ibn-abi-mulaykah','nafi','ata','asim-q','zayd-aslam','abu-hazim','abu-hanifah','ibn-ishaq','shubah','thawri','khalil','malik','layth','uyaynah','shafii','madini','qutaybah','ahmad','bukhari','muslim','ibnmajah','abudawud','tirmidhi','nasai'];
+  var ORDER=['prophet','khadijah','ali','abu-bakr','hamzah','zayd-h','barakah','zaynab','ruqayyah','umm-kulthum','fatimah','uthman','zubayr','abdurrahman','saad','talha','abu-ubayda','ibn-mazun','arqam','sumayyah','ammar','bilal','ibn-fuhayrah','miqdad','fatimah-asad','umm-ruman','umm-fadl','said','abu-dharr','khabbab','masud','utbah','asma','safiyya','jahsh','jafar','asma-umays','umm-maktum','sawdah','zaynab-k','zaynab-j','umm-salama','ibn-hudhafa','umm-habiba','salim','musab','suhayb','tufayl','aisha','umar','hafsah','ibn-umar','usama','abbas','abbad','maslamah','ubadah','usayd','abu-dujanah','sad-ubadah','saad-muadh','kabshah','thabit-q','anas-nadr','rumaysa','anas','abu-said','hudhayfa','ubayy','nuayman','umm-ammarah','jabir','kaab','ibn-rawahah','abu-ayyub','hassan','muadh','abu-talha','umm-haram','furayah','umm-hisham','asma-yazid','umm-mundhir','umm-waraqah','habib','rubayyi','bara','asim','khuzaymah','khubayb','hanzalah','umayr-s','jamuh','zayd-t','zayd-arqam','rabia','ibn-salam','khawlah','salman','uqbah','ibn-zubayr','julaybib','abu-darda','umayr','hasan','husayn','said-amir','numan','juwayriyah','salamah-akwa','mughirah','nuaym','thumama','abu-al-as','abu-hurayra','safiyyah-h','maymunah','abu-musa','fayruz','khalid','amr-as','abdullah-amr','abbas-am','abu-sufyan-h','hakim','umm-hani','suhayl','muawiyah','ikrima','suraqa','salama-qays','zayd-khayr','adi','wahshi','jarir','majzaa','najashi','uways','abu-muslim','ahnaf','umar-aziz','raja','said-musayyib','urwah','hasan-basri','ibn-sirin','hafsah-sirin','amrah','muadhah','said-jubayr','zayn-abidin','mujahid','tawus','qatadah','shabi','shurayh','iyas','qasim','salim-umar','kharijah','ikrimah-ia','abu-uthman-n','abu-aliyah','thabit-b','malik-dinar','mutarrif','rabi-khuthaym','ala-ziyad','zuhri','amash','makhul','rabiah-ray','ayyub-s','ibn-munkadir','amr-dinar','sulayman-t','ibn-awn','safwan-s','masruq','alqamah','aswad','nakhai','amr-maymun','abu-wail','sabii','hisham-urwah','abu-burdah','kurayb','ibn-abi-mulaykah','nafi','ata','asim-q','zayd-aslam','abu-hazim','abu-hanifah','ibn-ishaq','shubah','thawri','khalil','malik','layth','uyaynah','shafii','madini','qutaybah','ahmad','bukhari','muslim','ibnmajah','abudawud','tirmidhi','nasai'];
   PEOPLE.sort(function(a,b){return ORDER.indexOf(a.id)-ORDER.indexOf(b.id)});
   PEOPLE.forEach(function(p){p.ten=['abdurrahman','saad','abu-ubayda','talha','said','abu-bakr','umar','uthman','ali','zubayr'].indexOf(p.id)>-1});
   /* When each became Muslim. c:1 = a child at the time (no dot on the line); u:1 = the year is not sure (a faded dot). */
   var ISLAM={
+    alqamah:{y:10,n:'the books do not say when. He was born in the time of the Prophet ﷺ but never met him',u:1},
+    aswad:{y:9,n:'in the time of the Prophet ﷺ, but he never met him (the books do not say when)',u:1},
+    ahnaf:{y:8,n:'in the time of the Prophet ﷺ, but he never met him (the books do not say when)',u:1},
+    'salim-umar':{y:30,n:'born to a Muslim family',c:1},
+    kharijah:{y:30,n:'born to Muslim parents',c:1},
+    tawus:{y:30,n:'the books do not say when, so this is only a guess',c:1},
+    iyas:{y:46,n:'born to a Muslim family',c:1},
+    raja:{y:40,n:'the books do not say when, so this is only a guess',c:1},
+    'malik-dinar':{y:55,n:'the books do not say when, so this is only a guess',c:1},
     najashi:{y:-7,n:'after the Muslims came to his land. Scholars differ about the year',u:1},
     uways:{y:5,n:'in the time of the Prophet ﷺ (the books do not say when)',u:1},
     'abu-muslim':{y:9,n:'in Yemen, in the time of the Prophet ﷺ (the books do not say when)',u:1},
@@ -460,6 +478,15 @@ window.SAHABA=(function(){
     'abu-hurayra':{y:7,n:'in the land of Daws, through al-Tufayl ibn Amr. Sources differ on when: some say years before, others near the time he came to Madinah, at Khaybar in 7 AH',u:1}
   };
   var FATHERS={
+    alqamah:{n:'Qays ibn Abdullah',ar:'قيس بن عبد الله',note:"of an-Nakha', a tribe of Yemen"},
+    aswad:{n:'Yazid ibn Qays',ar:'يزيد بن قيس',note:"of an-Nakha'; he was the brother of Alqamah"},
+    ahnaf:{n:"Qays ibn Mu'awiyah",ar:'قيس بن معاوية',note:"of Banu Sa'd, of the tribe of Tamim"},
+    'salim-umar':{n:'Abdullah ibn Umar',ar:'عبد الله بن عمر',note:'the Companion; his grandfather was Umar ibn al-Khattab'},
+    kharijah:{n:'Zayd ibn Thabit',ar:'زيد بن ثابت',note:"the Companion who wrote down the Qur'an"},
+    tawus:{n:'Kaysan',ar:'كيسان',note:'of a Persian family in Yemen'},
+    iyas:{n:"Mu'awiyah ibn Qurrah",ar:'معاوية بن قرة',note:'a scholar of Basra; his grandfather Qurrah was a Companion'},
+    raja:{n:'Haywah',ar:'حيوة',note:'of the tribe of Kindah, in Sham'},
+    'malik-dinar':{n:'Dinar',ar:'دينار',note:'a captive from Sijistan or Kabul'},
     najashi:{note:'the king before him. The books do not agree on his name'},
     uways:{n:'Amir',ar:'عامر',note:'of Qaran, a clan of Murad in Yemen'},
     'abu-muslim':{n:'Thuwab',ar:'ثوب',note:'of Khawlan, in Yemen'},
@@ -662,7 +689,8 @@ window.SAHABA=(function(){
   };
   /* The Companion each of the tabi'een spent the most time with, or learned the most from.
      They sit in the gap next to that person's line. */
-  var NEAR={najashi:'jafar',uways:'umar','abu-muslim':'muadh','hafsah-sirin':'ibn-sirin',amrah:'aisha',muadhah:'aisha',
+  var NEAR={alqamah:'masud',aswad:'masud',ahnaf:'umar','salim-umar':'ibn-umar',kharijah:'zayd-t',tawus:'abbas',iyas:'anas',raja:'umar-aziz','malik-dinar':'hasan-basri',
+    najashi:'jafar',uways:'umar','abu-muslim':'muadh','hafsah-sirin':'ibn-sirin',amrah:'aisha',muadhah:'aisha',
     'said-musayyib':'abu-hurayra',urwah:'aisha','hasan-basri':'umm-salama','ibn-sirin':'abu-hurayra','said-jubayr':'abbas','zayn-abidin':'husayn',
     mujahid:'abbas',qatadah:'anas',shabi:'numan',shurayh:'umar',qasim:'aisha','ikrimah-ia':'abbas','abu-uthman-n':'salman','abu-aliyah':'ubayy',
     'thabit-b':'anas',mutarrif:'ali','rabi-khuthaym':'masud','ala-ziyad':'hasan-basri',zuhri:'said-musayyib',amash:'anas','rabiah-ray':'qasim',
@@ -676,25 +704,29 @@ window.SAHABA=(function(){
   /* Who learnt from whom, among the people on the timeline. Taken from al-Dhahabi's Siyar and the stories in this app.
      Each list is the person's teachers; the "Taught" list in the card is worked out from these. */
   var TEACH={
+    alqamah:['masud','umar','uthman','ali','hudhayfa','salman','abu-darda','aisha'],aswad:['masud','muadh','umar','aisha','bilal','hudhayfa','abu-musa'],
+    ahnaf:['umar','uthman','ali','abu-dharr','masud'],'salim-umar':['ibn-umar','abu-hurayra','abu-ayyub','said-musayyib'],kharijah:['zayd-t','usama'],
+    tawus:['abbas','zayd-t','aisha','abu-hurayra','zayd-arqam','ibn-umar','jabir'],iyas:['anas','said-musayyib','said-jubayr','hasan-basri','nafi'],
+    raja:['muawiyah','abdullah-amr','jabir','abu-said'],'malik-dinar':['anas','ahnaf','hasan-basri','ibn-sirin','qasim','said-jubayr'],
     najashi:['jafar'],uways:['umar','ali'],'abu-muslim':['umar','muadh','abu-ubayda','abu-dharr','ubadah','muawiyah'],
     'hafsah-sirin':['anas','abu-aliyah'],amrah:['aisha','umm-salama','umm-hisham'],muadhah:['aisha','ali'],
-    'said-musayyib':['abu-hurayra','zayd-t','saad','abbas','ibn-umar','aisha','umm-salama'],urwah:['aisha'],qasim:['aisha'],
-    masruq:['abu-bakr','umar','ali','masud','ubayy','muadh','aisha'],'abu-wail':['umar','uthman','ali','masud','muadh','hudhayfa','abu-musa','aisha'],
-    nakhai:['masruq','shurayh'],qatadah:['anas','said-musayyib','hasan-basri','ibn-sirin','hafsah-sirin','muadhah'],
-    zuhri:['anas','said-musayyib','urwah','qasim','zayn-abidin','amrah'],amash:['nakhai','abu-wail','said-jubayr','mujahid','asim-q'],
-    sabii:['abbas','masruq','amr-maymun'],'rabiah-ray':['anas','said-musayyib','qasim'],
-    'ibn-munkadir':['jabir','aisha','abu-hurayra','ibn-umar','abbas','anas'],'amr-dinar':['abbas','jabir','ibn-umar','anas','amrah'],
+    'said-musayyib':['abu-hurayra','zayd-t','saad','abbas','ibn-umar','aisha','umm-salama'],urwah:['aisha','ahnaf'],qasim:['aisha'],
+    masruq:['abu-bakr','umar','ali','masud','ubayy','muadh','aisha'],'abu-wail':['umar','uthman','ali','masud','muadh','hudhayfa','abu-musa','aisha','alqamah'],
+    nakhai:['masruq','shurayh','alqamah','aswad'],qatadah:['anas','said-musayyib','hasan-basri','ibn-sirin','hafsah-sirin','muadhah','raja'],
+    zuhri:['anas','said-musayyib','urwah','qasim','zayn-abidin','amrah','salim-umar','kharijah','tawus','raja'],amash:['nakhai','abu-wail','said-jubayr','mujahid','asim-q','iyas'],
+    sabii:['abbas','masruq','amr-maymun','alqamah','aswad'],'rabiah-ray':['anas','said-musayyib','qasim'],
+    'ibn-munkadir':['jabir','aisha','abu-hurayra','ibn-umar','abbas','anas'],'amr-dinar':['abbas','jabir','ibn-umar','anas','amrah','salim-umar','tawus'],
     'hisham-urwah':['urwah'],'zayd-aslam':['ibn-umar','jabir','anas','zayn-abidin','said-musayyib'],'abu-hazim':['said-musayyib','ibn-munkadir'],
     kurayb:['abbas','umm-fadl'],'ibn-abi-mulaykah':['aisha','abbas'],
-    'said-jubayr':['abbas'],mujahid:['abbas','abu-hurayra','aisha','saad','ibn-umar'],shabi:['saad','abu-musa','abu-hurayra','abbas','ibn-umar','aisha','umm-salama'],
+    'said-jubayr':['abbas'],mujahid:['abbas','abu-hurayra','aisha','saad','ibn-umar','tawus'],shabi:['saad','abu-musa','abu-hurayra','abbas','ibn-umar','aisha','umm-salama','alqamah','aswad'],
     'ikrimah-ia':['abbas','aisha','abu-hurayra','ibn-umar'],'abu-uthman-n':['umar','ali','masud','ubayy','bilal','abu-hurayra','saad','salman'],
     'abu-aliyah':['umar','ali','ubayy','abu-dharr','masud','aisha','abbas'],'thabit-b':['anas','ibn-umar','ibn-zubayr'],mutarrif:['ali','ammar','abu-dharr','uthman','aisha'],
-    'rabi-khuthaym':['masud','abu-ayyub'],'ala-ziyad':['abu-hurayra'],makhul:['anas','said-musayyib'],'amr-maymun':['umar','ali','masud','muadh','abu-hurayra'],
+    'rabi-khuthaym':['masud','abu-ayyub'],'ala-ziyad':['abu-hurayra'],makhul:['anas','said-musayyib','raja'],'amr-maymun':['umar','ali','masud','muadh','abu-hurayra'],
     'abu-burdah':['abu-musa','ali','zubayr','hudhayfa','ibn-salam','abu-hurayra'],'safwan-s':['ibn-umar','anas','jabir','said-musayyib','qasim'],
-    'ayyub-s':['abu-uthman-n','said-jubayr','abu-aliyah','mujahid','hasan-basri','ibn-sirin','hafsah-sirin','muadhah'],'sulayman-t':['anas','abu-uthman-n','hasan-basri','thabit-b','qatadah'],
-    'ibn-awn':['shabi','hasan-basri','ibn-sirin','hafsah-sirin','qasim','mujahid'],
-    nafi:['ibn-umar','aisha','abu-hurayra','umm-salama'],ata:['abbas','aisha','umm-salama','umm-hani','abu-hurayra'],
-    shubah:['qatadah','amash','sabii','hisham-urwah','ayyub-s','asim-q','ibn-ishaq'],thawri:['amash','sabii','hisham-urwah','zayd-aslam','ibn-munkadir','ayyub-s','asim-q','ibn-ishaq'],
+    'ayyub-s':['abu-uthman-n','said-jubayr','abu-aliyah','mujahid','hasan-basri','ibn-sirin','hafsah-sirin','muadhah','iyas'],'sulayman-t':['anas','abu-uthman-n','hasan-basri','thabit-b','qatadah','tawus'],
+    'ibn-awn':['shabi','hasan-basri','ibn-sirin','hafsah-sirin','qasim','mujahid','raja'],
+    nafi:['ibn-umar','aisha','abu-hurayra','umm-salama','salim-umar'],ata:['abbas','aisha','umm-salama','umm-hani','abu-hurayra'],
+    shubah:['qatadah','amash','sabii','hisham-urwah','ayyub-s','asim-q','ibn-ishaq','iyas'],thawri:['amash','sabii','hisham-urwah','zayd-aslam','ibn-munkadir','ayyub-s','asim-q','ibn-ishaq'],
     malik:['nafi','zuhri','rabiah-ray','ibn-munkadir','hisham-urwah','zayd-aslam','abu-hazim','ayyub-s'],layth:['ata','ibn-abi-mulaykah','nafi','zuhri'],
     uyaynah:['amr-dinar','zuhri','amash','sabii','ibn-munkadir','zayd-aslam','abu-hazim','ayyub-s','ibn-ishaq'],
     ahmad:['uyaynah','shafii'],madini:['uyaynah'],qutaybah:['malik','layth'],
