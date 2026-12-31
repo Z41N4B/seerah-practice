@@ -4,171 +4,154 @@
  "ar": "عبد الله بن جحش",
  "born": -37,
  "died": 3,
+ "noAge": true,
  "rad": "رضي الله عنه",
- "pages": "80–87",
+ "src": "From Ibn Hisham's Sirah, Musnad Ahmad and the Mustadrak of al-Hakim",
+ "tnote": "Written from the classical books, in simple words: the Sirah of Ibn Hisham (volume 1, pages 257, 321–324, 470–472, 499, 601–605 and 679, and volume 2, pages 97–98), Musnad Ahmad (1539), the Mustadrak of al-Hakim (2409), the Jami' of Ma'mar (20539), Fath al-Bari (volume 1, page 155), Usd al-Ghabah (volume 3, page 195), al-Isti'ab (volume 3, page 879) and al-Tabaqat of Ibn Sa'd (volume 3, pages 65–67). The books do not give the year he was born. They say he was a little over forty when he was killed at Uhud, in 3 AH. Several well-known reports about him are weak, and the story says so where they are told.",
  "cover": {
   "art": "jh_cover",
-  "kid": "Meet Abdullah ibn Jahsh! He was the Prophet's ﷺ cousin, because his mother Umayma was the Prophet's ﷺ aunt. His sister Zaynab married the Prophet ﷺ and became a Mother of the Believers. Abdullah was one of the first Muslims, and he was the first person ever to be called Amir al-Muminin, the leader of the believers. Come and follow his story, one scene at a time.",
-  "adult": "The chapter is headed: the first to be called Amir al-Muminin. The Companion it tells of is closely tied to the Messenger of Allah ﷺ and one of the people of the first ranks in Islam. He was the son of the Messenger of Allah's ﷺ aunt, for his mother Umayma bint Abd al-Muttalib was the Prophet's aunt. He was the Messenger of Allah's ﷺ brother-in-law, for his sister Zaynab bint Jahsh was the wife of the noble Prophet and one of the Mothers of the Believers. He was the first for whom a banner was tied in Islam, and after that the first to be called Amir al-Muminin. He is Abdullah ibn Jahsh al-Asadi.",
+  "quotes": [],
+  "kid": "Meet Abdullah ibn Jahsh, a cousin of the Prophet ﷺ. He was one of the very first Muslims. He left his home for Allah, he led a secret journey with a sealed letter, and he asked Allah for something very brave. Come and follow his story, one scene at a time.",
+  "adult": "Abdullah ibn Jahsh was the son of Umaymah, the aunt of the Prophet ﷺ, and the brother of Zaynab bint Jahsh, who later became a Mother of the Believers. He became Muslim early, emigrated to Abyssinia and then to Madinah, led the expedition to Nakhlah, fought at Badr and was martyred at Uhud.",
   "facts": [
-   "Son of Jahsh",
    "The Prophet's ﷺ cousin",
-   "Brother of Zaynab bint Jahsh",
-   "Book pages 80–87"
-  ],
-  "quotes": []
+   "One of the first Muslims",
+   "Led the expedition to Nakhlah",
+   "Martyred at Uhud, 3 AH"
+  ]
  },
  "scenes": [
   {
    "v": -13,
-   "when": "About 13 BH (worked out: before the house of al-Arqam)",
-   "pg": "80",
-   "title": "One of the first",
+   "when": "In Makkah, in the first years of Islam",
+   "title": "A cousin who believed early",
    "art": "ub_house",
-   "kid": "Abdullah became Muslim very early, before the Prophet ﷺ started meeting the Muslims in the house of al-Arqam. So he was one of the very first Muslims.",
-   "adult": "Abdullah ibn Jahsh became Muslim before the Prophet ﷺ entered the house of al-Arqam, so he was one of those who were first to Islam.",
+   "ssrc": "Usd al-Ghabah 3/195; Ibn Hisham 1/257; Ibn Sa'd 3/65",
+   "quotes": [],
+   "kid": "Abdullah ibn Jahsh was the Prophet's ﷺ cousin. His mother, Umaymah, was the Prophet's ﷺ aunt. When the Prophet ﷺ began to teach Islam, Abdullah believed very early, when only a few people did. His brother Abu Ahmad believed too.",
+   "adult": "Abdullah ibn Jahsh belonged to the tribe of Asad ibn Khuzaymah, who lived in Makkah as allies of the family of Abd Shams. His mother was Umaymah bint Abd al-Muttalib, so he was the cousin of the Prophet ﷺ and the nephew of Hamzah. The books say that he became Muslim before the Prophet ﷺ began to use the house of al-Arqam. How it happened, they do not say.",
    "word": [
-    "Dar al-Arqam",
-    "The house of al-Arqam in Makkah, where the Prophet ﷺ met the Muslims and taught them."
+    "Cousin",
+    "The child of your uncle or aunt."
    ],
-   "think": "What do you think it was like to be one of the very first Muslims?"
+   "think": "Who in your family helps you to be good?",
+   "pg": ""
   },
   {
    "v": -8,
-   "when": "About 8 BH (worked out: the move to Abyssinia)",
-   "pg": "81",
-   "title": "To Abyssinia",
+   "when": "About 8 BH",
+   "title": "To a fair king",
    "art": "ar_sea",
-   "kid": "Moving away for Allah was not new for Abdullah. Before he went to Madinah, he and some of his family had already gone all the way to Abyssinia, to keep their religion safe.",
-   "adult": "Emigrating to Allah, and leaving family and homeland for His sake, was not new to Abdullah ibn Jahsh: he and some of his relatives had emigrated before that to Abyssinia.",
+   "ssrc": "Ibn Hisham 1/321 and 324",
+   "quotes": [
+    {
+     "ar": "لَوْ خَرَجْتُمْ إلَى أَرْضِ الْحَبَشَةِ فَإِنَّ بِهَا مَلِكًا لَا يُظْلَمُ عِنْدَهُ أَحَدٌ، وَهِيَ أَرْضُ صِدْقٍ",
+     "en": "If you were to go to the land of Abyssinia, for there is a king there with whom nobody is wronged, and it is a land of truth.",
+     "by": "The Prophet ﷺ, to the Muslims (Ibn Hisham 1/321)"
+    }
+   ],
+   "kid": "The Muslims in Makkah were being hurt. The Prophet ﷺ cared for them and told them: {q} So Abdullah went across the sea to Abyssinia, far from home, where he could worship Allah in safety.",
+   "adult": "When the Prophet ﷺ saw what his companions were suffering, and that he could not yet protect them, he said to them: {q} Abdullah ibn Jahsh was among those who went. Later he came back, and in time he set out again, this time for Madinah.",
    "word": [
     "Abyssinia",
-    "A land across the Red Sea, in Africa. Today it is Ethiopia."
+    "A land across the sea from Arabia, in East Africa."
    ],
-   "think": "Abdullah left home twice for Allah. What does that show about him?"
+   "think": "Where do you feel safe?",
+   "pg": ""
   },
   {
    "v": 1,
-   "when": "About 1 AH (worked out: the move to Madinah)",
-   "pg": "80–81",
-   "title": "The whole family goes",
+   "when": "The Hijra to Madinah",
+   "title": "The whole family leaves",
    "art": "jh_empty",
-   "kid": "When the Prophet ﷺ let his companions move to Madinah, Abdullah was the second to go. Only Abu Salamah went before him. This time, his whole family went with him: men and women, old people, young people, boys and girls. Their homes in Makkah were left empty and sad, with the wind blowing through them and the doors banging. Then Abu Jahl took over Abdullah's house, the nicest and richest of them, and used it as if it was his own.",
-   "adult": "When the Prophet ﷺ gave his companions permission to emigrate to Madinah, fleeing with their religion from the harm of Quraysh, Abdullah ibn Jahsh was the second of the emigrants; only Abu Salamah went before him to this honour. This time his emigration was much larger: his family and relatives emigrated, all of Banu Abi (his father's family), men and women, old and young, boys and girls. His house was a house of Islam and his tribe a tribe of faith. No sooner had they left Makkah than their homes looked sad and gloomy, and became empty, as if no one had ever lived in them. Soon after, the leaders of Quraysh went round the districts of Makkah to find out which Muslims had left and which remained, among them Abu Jahl and Utbah ibn Rabi'ah. Utbah looked at the homes of Banu Jahsh, with the dusty winds howling through them and their doors banging. Abu Jahl put his hand on the house of Abdullah ibn Jahsh, the finest and richest of those houses, and began to use it and its goods as an owner uses what he owns.",
+   "ssrc": "Ibn Hisham 1/470–472 and 499",
+   "quotes": [],
+   "kid": "When the time came to move to Madinah, Abdullah ibn Jahsh took his family and his brother Abu Ahmad. Abu Ahmad was blind, and he was a poet. All their clan who were Muslims went too, men and women. Their houses in Makkah stood locked and empty.",
+   "adult": "Abdullah ibn Jahsh was among the first to reach Madinah. He took his family and his blind brother Abu Ahmad, a poet who used to go all over Makkah without anyone to guide him. His whole clan were Muslims and emigrated together, so that their houses in Makkah were locked with nobody living in them.",
    "word": [
-    "Muhajir",
-    "Someone who left Makkah and moved to Madinah for the sake of Allah."
+    "Clan",
+    "A big group of relatives."
    ],
-   "think": "How do you think Abdullah felt when he heard his home had been taken?"
+   "think": "What would you find hardest to leave behind?",
+   "pg": ""
   },
   {
    "v": 1,
-   "when": "About 1 AH (worked out)",
-   "pg": "81–82",
-   "title": "A house in Paradise",
+   "when": "In Madinah, after the Hijra",
+   "title": "A better house",
    "art": "jh_garden",
+   "ssrc": "Ibn Hisham 1/499–500 (Ibn Ishaq, without a chain)",
    "quotes": [
     {
-     "ar": "ألا ترضى يا عبد الله، أن يعطيك الله بها داراً في الجنة؟",
-     "en": "Will you not be pleased, O Abdullah, that Allah gives you in its place a house in Paradise?",
-     "by": "The Prophet ﷺ · from the books of Seerah; no sound hadith found"
-    },
-    {
-     "ar": "فذلك لك",
-     "en": "Then that is yours.",
-     "by": "The Prophet ﷺ · from the books of Seerah; no sound hadith found"
+     "ar": "أَلَا تَرْضَى يَا عَبْدَ اللَّهِ أَنْ يُعْطِيَكَ اللَّهُ بِهَا دَارًا خَيْرًا مِنْهَا فِي الْجَنَّةِ؟ قَالَ: بَلَى، قَالَ: فَذَلِكَ لَكَ",
+     "en": "“Are you not pleased, Abdullah, that Allah should give you a better house than it in Paradise?” He said: “Yes.” He said: “Then that is yours.”",
+     "by": "The Prophet ﷺ, to Abdullah · from the books of Seerah; no sound hadith found"
     }
    ],
-   "kid": "When Abdullah heard what Abu Jahl had done with his house, he told the Prophet ﷺ. The Prophet ﷺ said: {q} Abdullah said: Yes, O Messenger of Allah! The Prophet ﷺ said: {q} Abdullah was happy and content.",
-   "adult": "When news reached Abdullah ibn Jahsh of what Abu Jahl had done with his house, he told the Messenger of Allah ﷺ about it, and the Prophet ﷺ said to him: {q} He said: Yes indeed, O Messenger of Allah. He said: {q} Abdullah's heart was at peace and his eyes were gladdened.",
+   "kid": "Bad news came from Makkah: Abu Sufyan, who was not yet a Muslim, had sold the family's empty house! Abdullah told the Prophet ﷺ. The old books tell that the Prophet ﷺ comforted him: {q}",
+   "adult": "After Banu Jahsh had gone, Abu Sufyan, who had not yet become Muslim, took their house and sold it. Abdullah told the Messenger of Allah ﷺ. Ibn Ishaq tells that he said to him: {q} Ibn Ishaq gives no chain for these words. Years later, when Makkah was opened, Abu Ahmad asked about the house, and then let the matter go.",
    "word": [
-    "Janna",
-    "Paradise: the beautiful home Allah prepares for the believers."
+    "Paradise",
+    "The beautiful home Allah has made for the believers."
    ],
-   "think": "Why was Abdullah happy to lose his house in Makkah?"
+   "think": "What could you give up for Allah?",
+   "pg": ""
   },
   {
    "v": 2,
-   "when": "About 2 AH (worked out: before Badr)",
-   "pg": "82",
-   "title": "The first Amir",
-   "art": "jh_cover",
-   "quotes": [
-    {
-     "ar": "لأؤمرن عليكم أصبركم على الجوع والعطش",
-     "en": "I will put in charge of you the one of you who is most patient with hunger and thirst.",
-     "by": "The Prophet ﷺ · a weak report"
-    }
-   ],
-   "kid": "Abdullah had hardly settled in Madinah when Allah tested him with something very hard. The Prophet ﷺ chose eight of his companions for a mission, the first army task in Islam. Abdullah and Sa'd ibn Abi Waqqas were among them. The Prophet ﷺ said: {q} Then he gave the banner to Abdullah. So Abdullah became the first person to be made Amir, leader, of a group of believers.",
-   "adult": "Abdullah ibn Jahsh had hardly settled in Madinah after the hardship of his first and second emigrations, and had hardly tasted any rest in the care of the Ansar after the harm he had suffered at the hands of Quraysh, when Allah willed that he face the hardest test of his life. The Messenger ﷺ called on eight of his companions to carry out the first military task in Islam, among them Abdullah ibn Jahsh and Sa'd ibn Abi Waqqas, and said: {q} Then he tied their banner for Abdullah ibn Jahsh, so he was the first amir put in command of a group of the believers. (It is also narrated that the first banner tied in Islam was for Hamzah ibn Abd al-Muttalib, and other things are said too.)",
-   "word": [
-    "Amir",
-    "A leader or commander."
-   ],
-   "think": "Why would the most patient person make a good leader?"
-  },
-  {
-   "v": 2,
-   "when": "About 2 AH (worked out)",
-   "pg": "82–83",
+   "when": "In the month of Rajab, 2 AH",
    "title": "The sealed letter",
    "art": "ub_letter",
+   "ssrc": "Ibn Hisham 1/601–602; Fath al-Bari 1/155; Sahih al-Bukhari, Kitab al-Ilm",
    "quotes": [
     {
-     "ar": "إذا نظرت في كتابي هذا فامض حتى تنزل نخلة بين الطائف ومكة، فترصد بها قريشاً، وقف لنا على أخبارهم...",
-     "en": "When you read this letter of mine, travel on until you stop at Nakhla, between al-Ta'if and Makkah. Watch Quraysh from there, and find out their news for us...",
-     "by": "The Prophet's ﷺ letter"
+     "ar": "لَا تَقْرَأْهُ حَتَّى تَبْلُغَ مَكَانَ كَذَا وَكَذَا",
+     "en": "Do not read it until you reach such and such a place.",
+     "by": "The Prophet ﷺ, to the leader of the expedition (Sahih al-Bukhari, Kitab al-Ilm)"
     },
     {
-     "ar": "إن رسول الله ﷺ أمرني أن أمضي إلى نخلة لأرصد قريشاً حتى آتيه بأخبارهم، وقد نهاني عن أن أستكره أحداً منكم على المضي معي، فمن كان يريد الشهادة ويرغب فيها فليصحبني، ومن كره ذلك فليرجع غير مذموم",
-     "en": "The Messenger of Allah ﷺ has ordered me to go on to Nakhla to watch Quraysh, until I bring him their news, and he has forbidden me to force any of you to go on with me. So whoever wants martyrdom and longs for it, let him come with me, and whoever dislikes that, let him go back, and no one will blame him.",
-     "by": "Abdullah ibn Jahsh, to his men"
+     "ar": "سَمْعًا وَطَاعَةً",
+     "en": "We hear and we obey.",
+     "by": "Abdullah ibn Jahsh"
     }
    ],
-   "kid": "The Prophet ﷺ told Abdullah which way to go, and gave him a letter. He told him not to open it until they had travelled for two days. After two days, Abdullah opened it. It said: {q} Abdullah said: We hear and we obey the Prophet of Allah. Then he told his men: {q} They all said: We hear and obey the Messenger of Allah ﷺ. We will go with you wherever the Prophet of Allah ordered you.",
-   "adult": "The noble Messenger set Abdullah ibn Jahsh his direction, gave him a letter, and ordered him not to look in it until after two days' journey. When two days of the expedition had passed, Abdullah looked in the letter, and in it was: {q} As soon as Abdullah finished the letter he said: We hear, and obey the Prophet of Allah. Then he said to his companions: {q} The people said: We hear and obey the Messenger of Allah ﷺ; we will go with you wherever the Prophet of Allah ordered you.",
+   "kid": "The Prophet ﷺ chose Abdullah ibn Jahsh to lead a small group. He gave him a letter and said: {q} After two days of travel, Abdullah opened it. It said to go to a place called Nakhlah and find out news about Quraysh. Abdullah said: {q} He told his friends that nobody had to come if they did not want to. Every one of them went!",
+   "adult": "In Rajab of the second year the Prophet ﷺ sent Abdullah ibn Jahsh with eight of the Emigrants (some say twelve). He wrote him a letter and told him: {q} When they had travelled for two days Abdullah opened it: he was to go on to Nakhlah, between Makkah and al-Ta'if, watch Quraysh and bring back news of them, and force none of his companions. He said: {q} He told them what the letter said, and not one of them turned back. Ibn Hajar judged the story of the letter sound.",
    "word": [
-    "Sariyya",
-    "A small group of soldiers sent out on a mission."
+    "Sealed",
+    "Closed so that nobody can read it early."
    ],
-   "think": "Abdullah did not force anyone to come. Why was that fair?"
+   "think": "Why is it good to follow instructions carefully?",
+   "pg": ""
   },
   {
    "v": 2,
-   "when": "About 2 AH (worked out)",
-   "pg": "83–84",
-   "title": "At Nakhla",
-   "art": "jh_nakhla",
-   "kid": "They travelled to Nakhla and moved around quietly, watching for news of the Quraysh. Then they saw a Quraysh caravan carrying leather, raisins and other goods to trade, with four men. The companions talked about what to do. It was the last day of the sacred months, when the Arabs did not allow fighting. But if they waited until the next day, the caravan would be inside the sacred land of Makkah, where they could not touch it. In the end they decided to attack. One man of Quraysh was killed, two were taken prisoner, and one got away.",
-   "adult": "The people went on until they reached Nakhla and began moving through its paths to watch for news of Quraysh. While they were doing that, they saw in the distance a caravan of Quraysh with four men: Amr ibn al-Hadrami, al-Hakam ibn Kaysan, Uthman ibn Abdullah and his brother al-Mughira. With them was merchandise for Quraysh: leather, raisins and the like, of what Quraysh traded in. The Companions began to consult among themselves. It was the last day of the sacred months (Dhu al-Qa'da, Dhu al-Hijja, Muharram and Rajab, in which the Arabs forbade fighting). They said that if they killed them, they would be killing them in the sacred month, breaking its sanctity and drawing the anger of all the Arabs; and if they left them until this day ended, they would enter the land of the Haram and be safe from them. They kept consulting until they all agreed to attack them, kill them and take what they had as spoils. In moments they killed one of them and captured two, and the fourth escaped from their hands.",
-   "word": [
-    "Sacred months",
-    "Four months of the year when the Arabs did not allow fighting."
-   ],
-   "think": "The companions had to decide quickly. Why is it hard to make a decision in a hurry?"
-  },
-  {
-   "v": 2,
-   "when": "About 2 AH (worked out)",
-   "pg": "84–85",
-   "title": "Not what I ordered",
+   "when": "At Nakhlah, 2 AH",
+   "title": "A mistake and a hard lesson",
    "art": "jh_door",
-   "quotes": [],
-   "kid": "Abdullah and his men came back to Madinah with the two prisoners and the caravan. But when the Prophet ﷺ heard what they had done, he was very unhappy about it. He told them that he had not ordered them to fight in the sacred month. He kept the prisoners until he decided what to do, and he would not take anything from the caravan. Abdullah and his men felt terrible. They were sure they had done wrong by going against what the Prophet ﷺ had ordered. Other Muslims blamed them too. And the Quraysh told all the tribes that Muhammad had broken the sacred month.",
-   "adult": "Abdullah ibn Jahsh and his companions set off for Madinah with the two prisoners and the caravan. When they came to the Messenger of Allah ﷺ and he learned what they had done, he strongly disapproved of it and told them that he had not ordered them to fight in the sacred month. He held back the two prisoners until he could look into their case, and turned away from the caravan, taking nothing from it. At that, Abdullah ibn Jahsh and his companions were full of regret, and were certain they were ruined for going against the command of the Messenger of Allah ﷺ. It grew harder for them when their Muslim brothers began to blame them heavily and turn away from them whenever they passed, saying that they had gone against the command of the Messenger of Allah ﷺ. And they were troubled even more when they learned that Quraysh had taken this incident as a means to attack the Messenger of Allah ﷺ and spread it among the tribes, saying that Muhammad had made the sacred month lawful: he had shed blood in it, taken wealth and captured men.",
-   "word": [
-    "Regret",
-    "Feeling very sorry for something you did."
+   "ssrc": "Ibn Hisham 1/603–604",
+   "quotes": [
+    {
+     "ar": "مَا أَمَرْتُكُمْ بِقِتَالٍ فِي الشَّهْرِ الْحَرَامِ",
+     "en": "I did not order you to fight in the sacred month.",
+     "by": "The Prophet ﷺ, to Abdullah and his companions (Ibn Hisham 1/603)"
+    }
    ],
-   "think": "What should we do when we realise we have made a mistake?"
+   "kid": "At Nakhlah, Abdullah ibn Jahsh's group met a caravan of Quraysh. It was a sacred month, when fighting was not allowed. They were not sure what to do. Then they fought, and a man was killed. Back in Madinah the Prophet ﷺ said: {q} He would not take any of the goods. Abdullah and his friends felt very, very sorry.",
+   "adult": "At Nakhlah they came upon a caravan of Quraysh on the edge of the sacred month of Rajab. They hesitated, then attacked: one man of Quraysh was killed, two were taken prisoner, and the caravan was brought to Madinah. The Prophet ﷺ said: {q} He set the goods and the prisoners aside and would take nothing. The men thought they were ruined, and other Muslims blamed them.",
+   "word": [
+    "Sacred month",
+    "A month in which fighting was not allowed."
+   ],
+   "think": "What do you do after you have made a mistake?",
+   "pg": ""
   },
   {
    "v": 2,
-   "when": "About 2 AH (worked out)",
-   "pg": "85–86",
-   "title": "Good news from Allah",
+   "when": "In Madinah, 2 AH",
+   "title": "Allah sends down the answer",
    "art": "jh_book",
+   "ssrc": "Ibn Hisham 1/604–605",
    "quotes": [
     {
      "ar": "يَسْـَٔلُونَكَ عَنِ ٱلشَّهْرِ ٱلْحَرَامِ قِتَالٍ فِيهِ ۖ قُلْ قِتَالٌ فِيهِ كَبِيرٌ ۖ وَصَدٌّ عَن سَبِيلِ ٱللَّهِ وَكُفْرٌۢ بِهِۦ وَٱلْمَسْجِدِ ٱلْحَرَامِ وَإِخْرَاجُ أَهْلِهِۦ مِنْهُ أَكْبَرُ عِندَ ٱللَّهِ ۚ وَٱلْفِتْنَةُ أَكْبَرُ مِنَ ٱلْقَتْلِ",
@@ -176,156 +159,160 @@
      "by": "Allah, in the Qur'an: Surat al-Baqara 2:217 (English: Sahih International)"
     }
    ],
-   "kid": "Abdullah and his friends were so sad. Then someone came with good news: Allah was pleased with them, and He had sent down Qur'an about it to His Prophet ﷺ! People hugged them and congratulated them, and recited the new verses: {q} After that, the Prophet ﷺ was content. He took the caravan and let the prisoners be ransomed.",
-   "adult": "When the distress grew severe and the trial weighed heavily on them, a bringer of good news came to tell them that Allah, glorified is He, was pleased with what they had done, and had sent down Qur'an about it to His Prophet. Do not ask how great their joy was; people began coming to them, embracing them and congratulating them, reciting the verses of the glorious Qur'an that had come down about what they had done. For Allah, exalted be His word, had sent down to the Prophet: {q} When these noble verses came down, the noble Messenger's ﷺ heart was at ease: he took the caravan, accepted ransom for the two prisoners, and was pleased with what Abdullah ibn Jahsh and his companions had done. Their expedition was a great event in the life of the Muslims: its spoils were the first spoils taken in Islam, the man killed in it was the first idolater whose blood the Muslims shed, its two prisoners were the first prisoners to fall into the hands of the Muslims, its banner was the first banner tied by the hand of the Messenger of Allah ﷺ, and its leader, Abdullah ibn Jahsh, was the first to be called Amir al-Muminin.",
+   "kid": "Quraysh said the Muslims had broken the sacred month. Then Allah sent down verses of the Qur'an: {q} So fighting in that month was a serious thing, but what Quraysh had been doing to the Muslims was even worse. Then Abdullah and his friends asked if they could still hope for a reward, and Allah sent down that such people may hope for His mercy.",
+   "adult": "Quraysh made much of the fighting in the sacred month, and Allah sent down: {q} When the Muslims' worry had lifted, Abdullah and his companions asked whether they might hope for the reward of those who strive. Then came the next verse, 2:218: those who believed, emigrated and strove in the way of Allah hope for the mercy of Allah.",
    "word": [
-    "Fitna",
-    "A great wrong or trial, like stopping people from believing in Allah."
+    "Mercy",
+    "Kindness and forgiveness from Allah."
    ],
-   "think": "How do you think the companions felt when they heard Allah was pleased with them?"
+   "think": "Allah is merciful. How does that help you when you are sorry?",
+   "pg": ""
   },
   {
    "v": 3,
-   "when": "About 3 AH",
-   "pg": "86–87",
-   "title": "Abdullah's dua",
+   "when": "The day of Uhud, 3 AH",
+   "title": "Two friends ask Allah",
    "art": "ar_uhud",
+   "ssrc": "Mustadrak of al-Hakim 2409",
    "quotes": [
     {
-     "ar": "اللهم ارزقني رجلاً شديداً حرده شديداً بأسه أقاتله فيك ويقاتلني، ثم يأخذني فيجدع أنفي وأذني، فإذا لقيتك غداً قلت: فيم جدع أنفك وأذنك؟ فأقول: فيك وفي رسولك، فتقول: صدقت...",
-     "en": "O Allah, grant me a man fierce in his anger and fierce in his strength. I will fight him for You, and he will fight me. Then he will take me and cut off my nose and my ears. Then when I meet You tomorrow, You will say: Why were your nose and your ears cut off? And I will say: For You and for Your Messenger. And You will say: You have spoken the truth...",
-     "by": "Abdullah ibn Jahsh, as Sa'd ibn Abi Waqqas told it"
+     "ar": "أَلَا تَأْتِي نَدْعُو اللَّهَ",
+     "en": "Will you not come, so that we can ask Allah?",
+     "by": "Abdullah, to Sa'd ibn Abi Waqqas (Mustadrak 2409)"
     }
    ],
-   "kid": "Abdullah fought bravely at Badr. Then came Uhud. Before the battle, Abdullah and his friend Sa'd ibn Abi Waqqas went off to one side to make dua. Sa'd asked Allah to help him beat a strong enemy, and Abdullah said Amin. Then Abdullah made his own dua. He did not ask to win. He asked to give everything for Allah: {q} Sa'd said that Abdullah's dua was better than his own.",
-   "adult": "Then came Badr, and Abdullah ibn Jahsh fought in it with the noble effort that suited his faith. Then came Uhud, and Abdullah ibn Jahsh and his companion Sa'd ibn Abi Waqqas had a story there that is not forgotten. Sa'd ibn Abi Waqqas told the story: on the day of Uhud, Abdullah ibn Jahsh met him and asked whether he would not call on Allah. He said yes. They went off to one side, and Sa'd prayed that when he met the enemy, Allah would give him a man of great strength and fierce anger, that he would fight him and he would fight him back, and that Allah would grant him victory over him so that he could kill him and take his spoils. Abdullah ibn Jahsh said Amin to his dua, then said: {q} Sa'd ibn Abi Waqqas said that Abdullah ibn Jahsh's dua was better than his own.",
+   "kid": "On the day of the battle of Uhud, Abdullah ibn Jahsh said to his friend Sa'd ibn Abi Waqqas: {q} They went to a quiet spot. Sa'd asked Allah to help him win. Abdullah asked for something even braver: to fight hard for Allah and to meet Allah as a martyr. Sa'd said later that Abdullah's dua was better than his own.",
+   "adult": "Sa'd ibn Abi Waqqas told his son that on the day of Uhud Abdullah ibn Jahsh said to him: {q} They went aside. Sa'd asked to meet a strong enemy and overcome him. Abdullah asked to meet a strong enemy, to fight him for the sake of Allah, and that when he met Allah he could say that what had happened to him was for Allah and His Messenger, and hear Allah say that he had spoken the truth. Sa'd said that Abdullah's dua was better than his, and that at the end of the day he saw it had been answered. Al-Hakim and al-Dhahabi graded the report sound.",
    "word": [
-    "Amin",
-    "A word said after a dua, meaning: O Allah, answer it."
+    "Martyr",
+    "Someone who dies while striving for Allah."
    ],
-   "think": "Sa'd said Abdullah's dua was better than his own. Why do you think he said that?"
+   "think": "What is the best thing you could ask Allah for?",
+   "pg": ""
   },
   {
    "v": 3,
-   "when": "About 3 AH",
-   "pg": "87",
+   "when": "After the battle of Uhud, 3 AH",
    "title": "With his uncle Hamzah",
    "art": "jh_grave",
-   "kid": "Allah answered Abdullah's dua. He died as a martyr at Uhud that day, just as he had asked, and Allah honoured him in the same way as his uncle Hamzah, the master of the martyrs. The Prophet ﷺ buried them together in one grave, and his tears fell on it.",
-   "adult": "Sa'd said that he saw him at the end of the day: he had been killed and mutilated, and his nose and ears were hanging on a tree by a thread. Allah answered the dua of Abdullah ibn Jahsh and honoured him with martyrdom, as He honoured with it his maternal uncle, the master of the martyrs, Hamzah ibn Abd al-Muttalib. The noble Messenger buried them together in one grave, and his pure tears watered their earth, fragrant with the scent of martyrdom.",
+   "ssrc": "Ibn Hisham 2/97–98; al-Isti'ab 3/879",
+   "quotes": [],
+   "kid": "Abdullah ibn Jahsh was martyred at Uhud. His family said that the Prophet ﷺ buried him in one grave with his uncle Hamzah. When his sister Hamnah heard, she said that we belong to Allah and to Him we return, and she asked Allah to forgive him.",
+   "adult": "Abdullah was killed at Uhud, a little over forty years old. Ibn Ishaq says that Abdullah's family told him that the Prophet ﷺ buried him with Hamzah in one grave, and that he heard this only from them. When his sister Hamnah was told, she said that we belong to Allah and to Him we return, and asked forgiveness for him. It is also told, on weak authority, that the Prophet ﷺ looked after what he left and bought property for his son.",
    "word": [
-    "Sayyid al-Shuhada",
-    "The master of the martyrs: a title of Hamzah ibn Abd al-Muttalib."
+    "Forgive",
+    "To pardon someone and not punish them."
    ],
-   "think": "Abdullah asked Allah for something and Allah gave it to him. What would you ask Allah for?"
+   "think": "What can you say when you hear sad news?",
+   "pg": ""
   }
  ],
  "lessons": [
   {
-   "t": "What we lose for Allah is not lost",
-   "d": "Abu Jahl took his house, but the Prophet ﷺ promised him a house in Paradise."
+   "t": "Believe even when few do",
+   "d": "Abdullah was one of the first Muslims."
   },
   {
-   "t": "Patience makes a leader",
-   "d": "The Prophet ﷺ chose the one most patient with hunger and thirst to lead."
+   "t": "Follow instructions carefully",
+   "d": "He opened the letter only when he was told to."
   },
   {
-   "t": "Do not force people",
-   "d": "Abdullah let any of his men go home without blame."
+   "t": "Own a mistake",
+   "d": "The men at Nakhlah were truly sorry."
   },
   {
-   "t": "Follow orders carefully",
-   "d": "The Prophet ﷺ had sent them to find news, not to fight. Allah forgave them, but it was a hard lesson."
+   "t": "Hope in Allah's mercy",
+   "d": "Allah sent down verses that gave them hope."
   },
   {
-   "t": "Make big duas",
-   "d": "Abdullah asked Allah to accept him completely, and Allah answered."
+   "t": "Ask Allah for great things",
+   "d": "Before Uhud, Abdullah made a brave dua."
   }
  ],
  "quiz": [
   {
    "q": "How was Abdullah related to the Prophet ﷺ?",
    "o": [
-    "He was his uncle",
-    "He was his grandson",
-    "He was not related",
-    "He was his cousin"
+    "His brother",
+    "His uncle",
+    "His cousin",
+    "His grandson"
    ],
-   "a": 3,
-   "why": "His mother Umayma was the Prophet's ﷺ aunt, so he was his cousin."
+   "a": 2,
+   "why": "His mother Umaymah was the Prophet's ﷺ aunt."
   },
   {
-   "q": "What did the Prophet ﷺ promise Abdullah after Abu Jahl took his house?",
+   "q": "Where did Abdullah go when the Muslims were being hurt?",
    "o": [
-    "A house in Paradise",
-    "A new house in Madinah",
-    "A camel",
-    "Gold"
+    "Abyssinia",
+    "Persia",
+    "Egypt",
+    "Yemen"
    ],
    "a": 0,
-   "why": "He said: Will you not be pleased that Allah gives you a house in Paradise in its place?"
+   "why": "A king there wronged nobody."
   },
   {
-   "q": "When was Abdullah allowed to open the letter?",
+   "q": "When was Abdullah to open the letter?",
    "o": [
     "At once",
-    "After one hour",
     "After two days of travel",
-    "When he got back"
-   ],
-   "a": 2,
-   "why": "The Prophet ﷺ told him to open it only after two days of travel."
-  },
-  {
-   "q": "What was Abdullah the first person to be called?",
-   "o": [
-    "Al-Siddiq",
-    "Amir al-Muminin",
-    "Al-Faruq",
-    "Sayf Allah"
+    "When he got home",
+    "After a year"
    ],
    "a": 1,
-   "why": "He was the first to be called Amir al-Muminin, leader of the believers."
+   "why": "That is what he was told."
   },
   {
-   "q": "Who was buried in the same grave as Abdullah?",
+   "q": "What was Abdullah's group asked to do at Nakhlah?",
    "o": [
-    "Sa'd ibn Abi Waqqas",
-    "Abu Salamah",
-    "His uncle Hamzah",
-    "Abu Bakr"
+    "Build a house",
+    "Sell dates",
+    "Fight a great army",
+    "Watch Quraysh and bring news"
    ],
-   "a": 2,
-   "why": "The Prophet ﷺ buried him with his uncle Hamzah, the master of the martyrs."
+   "a": 3,
+   "why": "The letter told them to watch and bring back news."
+  },
+  {
+   "q": "Who made dua with Abdullah before Uhud?",
+   "o": [
+    "Bilal",
+    "Sa'd ibn Abi Waqqas",
+    "Anas",
+    "Salman"
+   ],
+   "a": 1,
+   "why": "They went to a quiet spot together."
   }
  ],
  "order": [
   {
-   "t": "One of the first",
+   "t": "A cousin who believed early",
    "y": "About 13 BH"
   },
   {
-   "t": "To Abyssinia",
+   "t": "To a fair king",
    "y": "About 8 BH"
   },
   {
-   "t": "A house in Paradise",
-   "y": "About 1 AH"
+   "t": "The sealed letter",
+   "y": "2 AH"
   },
   {
-   "t": "The sealed letter",
-   "y": "About 2 AH"
+   "t": "Two friends ask Allah",
+   "y": "3 AH"
   },
   {
    "t": "With his uncle Hamzah",
-   "y": "About 3 AH"
+   "y": "3 AH"
   }
  ],
  "orderShow": [
-  3,
-  1,
-  4,
+  2,
   0,
-  2
+  4,
+  1,
+  3
  ]
 }

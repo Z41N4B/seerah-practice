@@ -4,393 +4,429 @@
  "ar": "جعفر بن أبي طالب",
  "born": -33,
  "died": 8,
+ "noAge": true,
  "rad": "رضي الله عنه",
- "pages": "262–275",
+ "src": "From Sahih al-Bukhari, Sahih Muslim and Musnad Ahmad",
+ "tnote": "Written from the classical books, in simple words: Sahih al-Bukhari (1246, 3708, 3709, 4230, 4231, 4251, 4260, 4261 and 4262), Sahih Muslim (2502), Musnad Ahmad (1740, 1750 and 22551), Sunan Abi Dawud (3132), Jami' al-Tirmidhi (3763 and 3766), the Mustadrak of al-Hakim (4249 and 4941), the Sirah of Ibn Hisham (volume 2, pages 380–381), Siyar A'lam al-Nubala (volume 1, pages 208–217), Fath al-Bari (volume 7, page 76), al-Isabah (volume 1, page 593) and al-Tabaqat of Ibn Sa'd (volume 4, pages 25–26). He was martyred at Mu'tah in 8 AH. The books differ about his age then: 33, 41 or a little over forty.",
  "cover": {
   "art": "jf_cover",
-  "kid": "Meet Ja'far ibn Abi Talib! He was Ali's brother and the Prophet's ﷺ cousin, and he looked so much like the Prophet ﷺ that people with weak eyes sometimes mixed them up. He led the Muslims who moved to Abyssinia, spoke bravely in front of a king, and was so kind to poor people that he was called the Father of the Poor. Come and follow his story, one scene at a time.",
-  "adult": "In Banu Abd Manaf (one of the ancestors of the Messenger ﷺ, whose descendants were the Prophet's nearest clan) there were five men who looked very like the Messenger of Allah ﷺ, so much so that people with weak eyesight often confused them with the Prophet. They were Abu Sufyan ibn al-Harith ibn Abd al-Muttalib, the Messenger's cousin and his foster-brother; Qutham ibn al-Abbas ibn Abd al-Muttalib, also his cousin; al-Sa'ib ibn Ubayd ibn Abd Yazid ibn Hashim, the grandfather of Imam al-Shafi'i; al-Hasan ibn Ali, the grandson of the Messenger of Allah ﷺ, who looked most like the Prophet of the five; and Ja'far ibn Abi Talib, the brother of the Commander of the Believers Ali ibn Abi Talib.",
-  "facts": [
-   "Son of Abu Talib",
-   "Brother of Ali",
-   "Called the Father of the Poor",
-   "Book pages 262–275"
+  "quotes": [
+   {
+    "ar": "أَشْبَهْتَ خَلْقِي وَخُلُقِي",
+    "en": "You are like me in looks and in character.",
+    "by": "The Prophet ﷺ, to Ja'far (Sahih al-Bukhari 4251)"
+   }
   ],
-  "quotes": []
+  "kid": "Meet Ja'far, the cousin of the Prophet ﷺ and the older brother of Ali. He spoke up for the Muslims in front of a king, he loved to feed the poor, and the Prophet ﷺ said to him: {q} Come and follow his story.",
+  "adult": "Ja'far ibn Abi Talib was the cousin of the Prophet ﷺ and ten years older than his brother Ali. He led the Muslims' answer before the Negus of Abyssinia, came home at Khaybar, and was martyred at Mu'tah. The Prophet ﷺ said to him: {q}",
+  "facts": [
+   "The Prophet's ﷺ cousin and Ali's brother",
+   "Spoke before the king of Abyssinia",
+   "Known for feeding the poor",
+   "Martyred at Mu'tah, 8 AH"
+  ]
  },
  "scenes": [
   {
-   "v": -18,
-   "when": "About 20 BH to 13 BH (the book gives no date; it was before the Prophet ﷺ was sent)",
-   "pg": "263–264",
-   "title": "A year of drought",
-   "art": "jf_drought",
-   "quotes": [
-    {
-     "ar": "يا عم، إن أخاك أبا طالب كثير العيال، وقد أصاب الناس ما ترى من شدة القحط ومضض الجوع، فانطلق بنا إليه حتى نحمل عنه بعض عياله؛ فآخذ أنا فتى من بنيه، وتأخذ أنت فتى آخر فنكفيهما عنه",
-     "en": "O uncle, your brother Abu Talib has many children, and people have been struck, as you see, by a terrible drought and the pain of hunger. So come with me to him, so that we can take some of his children off his hands: I will take one of his sons, and you take another, and we will look after them for him.",
-     "by": "Muhammad ﷺ, to his uncle al-Abbas"
-    }
-   ],
-   "kid": "Ja'far's father, Abu Talib, was an important man in Quraysh, but he was poor and had lots of children. Then came a year with no rain. The animals died, and people were so hungry they ate old bones. In the whole family, the ones who had the most were Muhammad ﷺ and his uncle al-Abbas. Muhammad ﷺ said to al-Abbas: {q} Al-Abbas agreed. Abu Talib said they could take any of his sons except Aqil. So Muhammad ﷺ took Ali, and al-Abbas took Ja'far. Ja'far stayed with his uncle al-Abbas until he grew up and became Muslim.",
-   "adult": "Abu Talib, despite his high standing in Quraysh and the loftiness of his place among his people, was poor and had many children. His condition grew worse because of the year of drought that came down on Quraysh, which destroyed the livestock and drove people to eat worn-out bones. In Banu Hashim at that time there was no one better off than Muhammad ibn Abdullah and his uncle al-Abbas. Muhammad said to al-Abbas: {q} Al-Abbas said that he had called him to good and urged him to kindness. They went to Abu Talib and told him they wanted to lighten for him some of the burden of his children until this harm that had touched the people was lifted. He said that if they left him Aqil (Aqil ibn Abi Talib, Ali's brother, older than him), they could do as they wished. Muhammad took Ali and held him close, and al-Abbas took Ja'far and made him part of his family. Ali stayed with Muhammad until Allah sent him with the religion of guidance and truth, and he was the first of the young to believe. Ja'far stayed with his uncle al-Abbas until he grew up, became Muslim and no longer needed him.",
-   "word": [
-    "Qaht",
-    "A drought: a long time with no rain."
-   ],
-   "think": "Muhammad ﷺ thought of a way to help his uncle. How could you help a family that is struggling?"
-  },
-  {
    "v": -13,
-   "when": "About 13 BH (worked out: before the house of al-Arqam)",
-   "pg": "264",
-   "title": "Ja'far and Asma believe",
+   "when": "In Makkah, in the first years of Islam",
+   "title": "One of the first to believe",
    "art": "ub_house",
-   "kid": "Ja'far and his wife Asma bint Umays joined the caravan of light right at the start. They became Muslim through Abu Bakr, before the Prophet ﷺ began meeting the Muslims in the house of al-Arqam. The young couple were hurt by the Quraysh like the other first Muslims, but they were patient, because they knew the way to Paradise is not easy. What hurt them most was that the Quraysh stopped them from worshipping Allah in peace.",
-   "adult": "Ja'far ibn Abi Talib and his wife Asma bint Umays joined the caravan of light from the very beginning of the way: they became Muslim at the hands of al-Siddiq before the Messenger entered the house of al-Arqam (a house in Makkah called the House of Islam, belonging to al-Arqam ibn Abd Manaf al-Makhzumi, where the Messenger ﷺ called people to Islam). The young Hashimi and his young wife suffered the same harm and cruelty from Quraysh as the other first Muslims, and they were patient with the harm, because they both knew that the way to Paradise is covered with thorns and surrounded by hardships. But what spoiled things for them, and for their brothers in Allah, was that Quraysh stood between them and the practice of the rites of Islam, and kept them from tasting the sweetness of worship, lying in wait for them on every side and counting their every breath.",
+   "ssrc": "Siyar 1/216; Ibn Sa'd 4/25",
+   "quotes": [],
+   "kid": "Ja'far was the Prophet's ﷺ cousin, the son of his uncle Abu Talib. Ja'far believed in Islam very early. His wife, Asma bint Umays, was a Muslim too.",
+   "adult": "Ja'far was the son of Abu Talib, the Prophet's ﷺ uncle, and of Fatimah bint Asad. Ibn Ishaq says that he became Muslim after thirty-one people, and others say that it was before the Prophet ﷺ began to use the house of al-Arqam. His wife was Asma bint Umays.",
    "word": [
-    "Dar al-Arqam",
-    "The house of al-Arqam in Makkah, where the Prophet ﷺ met the Muslims and taught them."
+    "Cousin",
+    "The child of your uncle or aunt."
    ],
-   "think": "Ja'far and Asma helped each other stay strong. How can family members help each other do good?"
+   "think": "What good thing would you like to be early to do?",
+   "pg": ""
   },
   {
    "v": -8,
-   "when": "About 8 BH (worked out: the move to Abyssinia)",
-   "pg": "264–266",
+   "when": "In Abyssinia, after 8 BH",
    "title": "Safe with the Najashi",
    "art": "ar_sea",
+   "ssrc": "Siyar 1/208; Musnad Ahmad 1740",
    "quotes": [
     {
-     "ar": "لما نزلنا أرض الحبشة لقينا فيها خير جار، فأمنا على ديننا، وعبدنا الله تعالى ربنا من غير أن نؤذى أو نسمع شيئاً نكرهه",
-     "en": "When we arrived in the land of Abyssinia we found there the best of neighbours. We were safe in our religion, and we worshipped Allah the Exalted, our Lord, without being hurt or hearing anything we disliked.",
-     "by": "Umm Salamah"
+     "ar": "إِنَّ بِأَرْضِ الحَبَشَةِ مَلِكاً لاَ يُظْلَمُ أَحَدٌ عِنْدَهُ، فَالْحَقُوا بِبِلاَدِهِ حَتَّى يَجْعَلَ اللهُ لَكُم فَرَجاً وَمَخْرَجاً",
+     "en": "In the land of Abyssinia there is a king with whom nobody is wronged. Go to his land until Allah makes a way out for you.",
+     "by": "The Prophet ﷺ, to the Muslims (Siyar 1/208, from Umm Salamah)"
+    },
+    {
+     "ar": "جَاوَرْنَا بِهَا خَيْرَ جَارٍ، النَّجَاشِيَّ، أَمِنَّا عَلَى دِينِنَا",
+     "en": "We had the best of neighbours there, the Najashi. We were safe in our religion.",
+     "by": "Umm Salamah (Musnad Ahmad 1740)"
     }
    ],
-   "kid": "So Ja'far asked the Prophet ﷺ if he could move to Abyssinia with his wife and some other companions, and the Prophet ﷺ let them go, though he was sad to see them leave. Ja'far was their leader. In Abyssinia they were looked after by the Najashi, a fair and good king. For the first time since they became Muslim, they felt safe and could worship Allah in peace. Umm Salamah, who was with them, said: {q}",
-   "adult": "When Quraysh harmed the Muslims, Ja'far ibn Abi Talib asked the Messenger of Allah ﷺ for permission to emigrate with his wife and a group of the Companions to the land of Abyssinia, and he gave them permission with sorrow and grief. It was hard for him that these pure and righteous people were forced to leave their homes, and the places where they had played as children and spent their youth, for no crime they had committed except that they said: our Lord is Allah. But he did not have the strength or power to keep the harm of Quraysh from them. The caravan of the first emigrants set off for Abyssinia with Ja'far ibn Abi Talib at their head, and they settled under the protection of the Najashi, its just and righteous king. For the first time since they had become Muslim they tasted safety and enjoyed the sweetness of worship, without anything spoiling the pleasure of their worship or clouding their happiness. Umm Salamah told the story just as she saw it with her eyes and heard it with her ears: {q}",
+   "kid": "The Muslims in Makkah were being hurt, so the Prophet ﷺ said: {q} Ja'far and Asma sailed away with them. The king was called the Najashi. Umm Salamah, who was there too, said: {q} Ja'far's sons were born there.",
+   "adult": "When life in Makkah became very hard, the Prophet ﷺ told his companions: {q} Ja'far went with his wife Asma, and their sons Abdullah, Muhammad and Awn were born there. Umm Salamah remembered: {q}",
    "word": [
-    "Najashi",
-    "The title of the king of Abyssinia."
+    "Neighbour",
+    "Someone who lives near you."
    ],
-   "think": "Why do you think the Najashi was willing to protect strangers?"
+   "think": "How can you be a good neighbour?",
+   "pg": ""
   },
   {
    "v": -7,
-   "when": "About 8 BH to 7 BH (worked out: soon after they arrived)",
-   "pg": "265–267",
+   "when": "In Abyssinia",
    "title": "Gifts from Quraysh",
    "art": "jf_gifts",
+   "ssrc": "Musnad Ahmad 1740",
    "quotes": [
     {
-     "ar": "لا والله، لا أسلمهم لأحد حتى أدعوهم، وأسألهم عما نسب إليهم، فإن كانوا كما يقول هذان الرجلان أسلمتهم لهما، وإن كانوا على غير ذلك حميتهم وأحسنت جوارهم ما جاوروني",
-     "en": "No, by Allah, I will not hand them over to anyone until I call them and ask them about what is said about them. If they are as these two men say, I will hand them over to them. And if they are otherwise, I will protect them and be a good host to them for as long as they stay with me.",
-     "by": "The Najashi"
+     "ar": "لَا أُسْلِمُهُمْ إِلَيْهِمَا، وَلا أُكَادُ قَوْمًا جَاوَرُونِي، وَنَزَلُوا بِلادِي",
+     "en": "I will not hand them over, people who have become my neighbours and settled in my land.",
+     "by": "The Najashi (Musnad Ahmad 1740)"
     }
    ],
-   "kid": "But when the Quraysh heard that the Muslims were safe in Abyssinia, they were furious. They sent two clever men, Amr ibn al-As and Abdullah ibn Abi Rabi'ah, with lots of gifts of fine leather for the king and his church leaders. First they gave every church leader a gift and asked them to help. Then they went to the king, gave him the presents, and told him that some foolish young people had run away from their religion and made up a new one, and their families wanted them back. The church leaders agreed: Send them back! But the king got very angry and said: {q}",
-   "adult": "When Quraysh learned that the Muslims were safe in their religion with the Najashi, they plotted against them and sent two strong men of theirs to him, Amr ibn al-As and Abdullah ibn Abi Rabi'ah, with many gifts for the Najashi and his patriarchs (men of religion among the Christians) of the things from the Hijaz they admired. They told the two to give each patriarch his gift before speaking to the king about the Muslims. When the two arrived in Abyssinia they met the Najashi's patriarchs and gave each his gift, and told them that some foolish youths of theirs had come to the king's land, who had abandoned the religion of their fathers and split their people; when they spoke to the king, they asked them to advise him to hand them over without asking them about their religion, since the nobles of their own people knew them best. The patriarchs agreed. Umm Salamah said there was nothing Amr and his companion disliked more than that the Najashi should send for one of the Muslims and hear what he had to say. Then they came to the Najashi and presented the gifts, and he admired them. They told him that some wicked youths had taken refuge in his kingdom with a religion that neither they nor he knew; they had left their people's religion without entering his; and the nobles of their people had sent them to take them back. The Najashi looked at his patriarchs, and they said that the two had spoken the truth and he should return them. The king became very angry at what his patriarchs said, and said: {q}",
+   "kid": "Quraysh wanted the Muslims back. They sent two clever men with lots of presents for the king and his helpers. But the king would not send anyone away before hearing them. He said: {q} until I have asked them what they say.",
+   "adult": "When Quraysh heard that the Muslims were safe, they sent Amr ibn al-As and Abdullah ibn Abi Rabi'ah, neither yet a Muslim, with presents of fine leather for the king and each of his generals, to ask for them back. The Najashi was angry at the idea of handing them over without a hearing: {q} He would first call them and ask.",
    "word": [
-    "Hadiyya",
-    "A gift or present."
+    "Gift",
+    "A present."
    ],
-   "think": "The king wanted to hear both sides before deciding. Why is that fair?"
+   "think": "Why is it fair to hear both sides?",
+   "pg": ""
   },
   {
    "v": -7,
-   "when": "About 8 BH to 7 BH (worked out)",
-   "pg": "267–269",
+   "when": "Before the throne of the Najashi",
    "title": "Ja'far speaks",
    "art": "jf_court",
+   "ssrc": "Musnad Ahmad 1740",
    "quotes": [
     {
-     "ar": "أيها الملك، كنا قوماً أهل جاهلية؛ نعبد الأصنام، ونأكل الميتة، ونأتي الفواحش، ونقطع الأرحام، ونسيء الجوار، ويأكل القوي منا الضعيف، وبقينا على ذلك حتى بعث الله إلينا رسولاً منا نعرف نسبه وصدقه وأمانته وعفافه... فدعانا إلى الله؛ لنوحده ونعبده ونخلع ما كنا نعبد نحن وآباؤنا من دونه من الحجارة والأوثان...",
-     "en": "O king, we were a people of ignorance. We worshipped idols, ate dead animals, did shameful things, cut off our relatives, treated our neighbours badly, and the strong among us ate up the weak. We stayed like that until Allah sent us a messenger from among us, whose family, truthfulness, trustworthiness and purity we knew... He called us to Allah, to believe in Him alone and worship Him, and to throw away the stones and idols that we and our fathers used to worship besides Him...",
-     "by": "Ja'far ibn Abi Talib, to the Najashi"
+     "ar": "نَقُولُ وَاللهِ مَا عَلَّمَنَا، وَمَا أَمَرَنَا بِهِ نَبِيُّنَا صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ، كَائِنٌ فِي ذَلِكَ مَا هُوَ كَائِنٌ",
+     "en": "By Allah, we will say what we know and what our Prophet ﷺ has told us, whatever happens.",
+     "by": "The Muslims to one another (Musnad Ahmad 1740)"
     },
+    {
+     "ar": "أَيُّهَا الْمَلِكُ، كُنَّا قَوْمًا أَهْلَ جَاهِلِيَّةٍ نَعْبُدُ الْأَصْنَامَ، وَنَأْكُلُ الْمَيْتَةَ وَنَأْتِي الْفَوَاحِشَ، وَنَقْطَعُ الْأَرْحَامَ، وَنُسِيءُ الْجِوَارَ يَأْكُلُ الْقَوِيُّ مِنَّا الضَّعِيفَ، فَكُنَّا عَلَى ذَلِكَ حَتَّى بَعَثَ اللهُ إِلَيْنَا رَسُولًا مِنَّا نَعْرِفُ نَسَبَهُ، وَصِدْقَهُ، وَأَمَانَتَهُ، وَعَفَافَهُ",
+     "en": "O king, we were a people of ignorance. We worshipped idols, ate dead meat, did shameful things, cut our family ties and treated our neighbours badly; the strong among us ate up the weak. We lived like that until Allah sent us a messenger from among us, whose family, truthfulness, trustworthiness and purity we knew.",
+     "by": "Ja'far ibn Abi Talib (Musnad Ahmad 1740)"
+    }
+   ],
+   "kid": "What should they say to a king? They agreed: {q} Ja'far spoke for them all. He said: {q} He said that the Prophet ﷺ taught them to worship Allah alone, to tell the truth, to keep their promises, to be kind to family and neighbours, and to pray.",
+   "adult": "The Muslims agreed among themselves: {q} Ja'far was their speaker. He said: {q} Then he said that this messenger had called them to worship Allah alone, and had ordered truthfulness, keeping a trust, joining family ties, being good neighbours, prayer, charity and fasting, and had forbidden harm, lies and taking the orphan's wealth.",
+   "word": [
+    "Ignorance",
+    "Not knowing what is right."
+   ],
+   "think": "Which of the things Ja'far named can you do today?",
+   "pg": ""
+  },
+  {
+   "v": -7,
+   "when": "Before the throne of the Najashi",
+   "title": "The king weeps",
+   "art": "jf_lamp",
+   "ssrc": "Musnad Ahmad 1740",
+   "quotes": [
     {
      "ar": "كٓهيعٓصٓ ۝ ذِكْرُ رَحْمَتِ رَبِّكَ عَبْدَهُۥ زَكَرِيَّآ ۝ إِذْ نَادَىٰ رَبَّهُۥ نِدَآءً خَفِيًّا ۝ قَالَ رَبِّ إِنِّى وَهَنَ ٱلْعَظْمُ مِنِّى وَٱشْتَعَلَ ٱلرَّأْسُ شَيْبًا وَلَمْ أَكُنۢ بِدُعَآئِكَ رَبِّ شَقِيًّا",
      "en": "Kaf, Ha, Ya, 'Ayn, Sad. [This is] a mention of the mercy of your Lord to His servant Zechariah when he called to his Lord a private supplication. He said, \"My Lord, indeed my bones have weakened, and my head has filled with white, and never have I been in my supplication to You, my Lord, unhappy.\"",
      "by": "Allah, in the Qur'an: Surat Maryam 19:1–4 (English: Sahih International)"
-    }
-   ],
-   "kid": "The Najashi called the Muslims to come and speak. Before going, they agreed to tell the truth about what they believed, and to let Ja'far speak for all of them. The king's church leaders were sitting on his right and left, with their books open in front of them, and Amr and his friend were there too. The king asked: What is this religion you have made for yourselves? Ja'far stepped forward and said: {q} He told the king how the Prophet ﷺ taught them to tell the truth, keep their promises, be kind to family and neighbours, and pray, give zakat and fast. Because they believed, their people had hurt them, so they had come to his land, hoping not to be treated unfairly. The king asked: Do you have anything with you from what your Prophet brought from Allah? Ja'far said yes, and recited the beginning of Surat Maryam: {q} The king cried until his beard was wet with tears, and his church leaders cried until their books were wet.",
-   "adult": "Umm Salamah said that the Najashi then sent for them to come to him. They gathered before going and said to one another that the king would ask them about their religion, so they would declare openly what they believed, and Ja'far ibn Abi Talib alone would speak for them. They went to the Najashi and found he had called his patriarchs, who were sitting on his right and left in their green robes, with their caps on their heads and their books open before them, and with him were Amr ibn al-As and Abdullah ibn Abi Rabi'ah. When they were settled, the Najashi turned to them and asked what this religion was that they had made for themselves, for which they had left their people's religion, and had not entered his religion or the religion of any of these communities. Ja'far ibn Abi Talib stepped forward and said: {q} He went on that the Messenger had commanded them to speak truthfully, fulfil trusts, keep ties of kinship, be good neighbours, and keep away from what is forbidden and from bloodshed; he forbade them shameful deeds, false speech, consuming the wealth of orphans and slandering chaste women; and he commanded them to worship Allah alone without associating anything with Him, to pray, give zakat and fast Ramadan. They believed him, followed what he brought from Allah, held lawful what He made lawful and unlawful what He forbade. But their people attacked them and tormented them with the worst torment to turn them away from their religion and back to idol worship; and when they oppressed them, crushed them and stood between them and their religion, they came out to his land, chose him over anyone else, were glad to be under his protection, and hoped not to be wronged while they were with him. Umm Salamah said that the Najashi turned to Ja'far and asked if he had with him anything of what his Prophet brought from Allah. He said yes. He told him to recite it to him. He recited: {q} until he had finished the beginning of the sura. The Najashi wept until his beard was soaked with tears, and his bishops wept until their books were wet, at what they heard of the words of Allah.",
-   "word": [
-    "Jahiliyyah",
-    "The time of ignorance: how people lived in Arabia before Islam."
-   ],
-   "think": "Ja'far told the truth calmly and clearly. Why was that the best thing to do?"
-  },
-  {
-   "v": -7,
-   "when": "About 8 BH to 7 BH (worked out)",
-   "pg": "269",
-   "title": "From one lamp",
-   "art": "jf_lamp",
-   "quotes": [
+    },
     {
-     "ar": "إن هذا الذي جاء به نبيكم والذي جاء به عيسى ليخرج من مشكاة واحدة",
-     "en": "What your Prophet has brought and what Isa brought come out of one lamp.",
-     "by": "The Najashi"
+     "ar": "إِنَّ هَذَا وَالَّذِي جَاءَ بِهِ مُوسَى لَيَخْرُجُ مِنْ مِشْكَاةٍ وَاحِدَةٍ",
+     "en": "This, and what Musa brought, come out of one and the same lamp.",
+     "by": "The Najashi (Musnad Ahmad 1740)"
     }
    ],
-   "kid": "Then the Najashi said: {q} He meant that it all came from the same light, from Allah. He turned to Amr and his friend and told them to leave, because he would never, ever hand the Muslims over to them. But as they left, Amr said he would come back the next day with something that would make the king angry with the Muslims. His friend Abdullah said: Don't do it, Amr, they are our relatives, even if they disagree with us. Amr would not listen. He planned to tell the king what the Muslims said about Isa, the son of Maryam.",
-   "adult": "Here the Najashi said to them: {q} (A mishkat is something a lamp is placed on; it means they come from one light.). Then he turned to Amr and his companion and told them to go, for by Allah he would never hand them over. Umm Salamah said that when they left the Najashi, Amr ibn al-As threatened them and told his companion that, by Allah, he would come to the king tomorrow and tell him things about them that would fill his heart with rage and his mind with hatred of them, and make him uproot them. Abdullah ibn Abi Rabi'ah told him not to do it, Amr, for they were their relatives, even if they had opposed them. Amr told him to leave that, and swore he would tell the king what would make their feet shake: that they claim Isa son of Maryam is a servant.",
+   "kid": "The king asked to hear something that Allah had sent down. Ja'far recited the beginning of Surat Maryam: {q} The king cried until his beard was wet. His bishops cried too. Then he said: {q} And he said he would never hand the Muslims over.",
+   "adult": "The Najashi asked whether Ja'far had anything with him of what had come from Allah, and Ja'far recited from the beginning of Surat Maryam: {q} The king wept until his beard was wet, and his bishops wept until their books were wet. Then he said: {q} He told the two men that he would never hand the Muslims over to them.",
    "word": [
-    "Mishkat",
-    "A place to put a lamp. Here it means the same light, from Allah."
+    "Recite",
+    "To say words of the Qur'an aloud."
    ],
-   "think": "Abdullah ibn Abi Rabi'ah told Amr to stop. Why do you think he said that?"
+   "think": "How do you feel when you hear the Qur'an?",
+   "pg": ""
   },
   {
    "v": -7,
-   "when": "About 8 BH to 7 BH (worked out)",
-   "pg": "270–271",
+   "when": "The next day",
    "title": "What do you say about Isa?",
-   "art": "jf_court",
+   "art": "hf_court",
+   "ssrc": "Musnad Ahmad 1740",
    "quotes": [
     {
-     "ar": "إنه عبد الله ورسوله، وروحه وكلمته التي ألقاها إلى مريم العذراء البتول",
-     "en": "He is the servant of Allah and His Messenger, and a spirit from Him, and His word which He gave to Maryam, the pure virgin.",
-     "by": "Ja'far ibn Abi Talib, telling the Najashi what the Prophet ﷺ said"
+     "ar": "هُوَ عَبْدُ اللهِ وَرَسُولُهُ، وَرُوحُهُ وَكَلِمَتُهُ أَلْقَاهَا إِلَى مَرْيَمَ الْعَذْرَاءِ الْبَتُولِ",
+     "en": "He is the servant of Allah and His messenger, a spirit from Him and His word which He sent to Maryam, the pure virgin.",
+     "by": "Ja'far, about Isa, peace be upon him (Musnad Ahmad 1740)"
     }
    ],
-   "kid": "The next morning Amr went to the king and said the Muslims said something terrible about Isa, the son of Maryam, and the king should ask them. The Muslims were very worried. They asked each other what they should say. They decided: we will only say what Allah said, and what our Prophet ﷺ brought, whatever happens. When they came in, the king asked: What do you say about Isa son of Maryam? Ja'far said: we say what our Prophet ﷺ brought. He says: {q} The king struck the ground with his hand and said that Isa was not one hair different from what Ja'far had said. His church leaders grumbled, but he did not care. He told the Muslims they were safe in his land, and anyone who hurt them would be punished. He said he would not want a mountain of gold if any of them were harmed. Then he gave Amr and his friend their gifts back, and they left, beaten and ashamed.",
-   "adult": "When the next day came, Amr went in to the Najashi and told him that these people he had sheltered and protected say a terrible thing about Isa son of Maryam, and that he should send for them and ask them what they say about him. Umm Salamah said that when they learned of that, worry and grief came over them like nothing they had faced before. They asked one another what they would say about Isa son of Maryam if the king asked them. They said that, by Allah, they would say about him only what Allah has said, and would not go a fingertip beyond what their Prophet brought, whatever came of it. They agreed that Ja'far ibn Abi Talib would speak for them again. When the Najashi called them, they went in and found his patriarchs with him as before, and Amr and his companion. As soon as they stood before him he asked: what do you say about Isa son of Maryam? Ja'far ibn Abi Talib said that they say about him only what their Prophet ﷺ brought. The Najashi asked what he says about him. Ja'far answered that he says about him: {q} As soon as the Najashi heard Ja'far's words he struck the ground with his hand and said that, by Allah, Isa son of Maryam did not go beyond what their Prophet brought by the measure of a hair. The patriarchs around him snorted in disapproval at what they heard, and he said: even if you snort. Then he turned and told the Muslims to go, they were safe; whoever insulted them would be fined, and whoever opposed them would be punished; and that, by Allah, he would not love to have a mountain of gold if any of them were harmed. Then he looked at Amr and his companion and ordered their gifts returned to these two men, for he had no need of them. Umm Salamah said that Amr and his companion went out broken and defeated, dragging the tails of failure; and they stayed with the Najashi in the best home with the most generous neighbour.",
+   "kid": "Next day the men of Quraysh tried again. They told the king to ask what Muslims say about Isa. The Muslims agreed to say only what Allah said. Ja'far answered: {q} The king picked up a little stick and said that Isa was not even this much more than what Ja'far had said. He gave the presents back, and the Muslims stayed safe.",
+   "adult": "Amr said he would tell the king the next day that the Muslims called Isa a slave. The Muslims again agreed to say only what Allah had said and their Prophet had brought. Asked by the king, Ja'far answered: {q} The Najashi took up a stick from the ground and said that Isa was not more than that even by the length of this stick. He told the Muslims that they were safe in his land, returned the gifts and sent the two men away.",
    "word": [
-    "Isa",
-    "The Prophet Jesus, peace be upon him, the son of Maryam."
+    "Servant of Allah",
+    "Someone who worships and obeys Allah."
    ],
-   "think": "The Muslims decided to say only what Allah said, even if it was risky. Why?"
+   "think": "How can you tell the truth politely?",
+   "pg": ""
   },
   {
    "v": 7,
-   "when": "About 7 AH (the book says the seventh year after the Hijra)",
-   "pg": "272",
-   "title": "Khaybar, or Ja'far?",
+   "when": "At Khaybar, 7 AH",
+   "title": "Two joys at once",
    "art": "jf_khaybar",
+   "ssrc": "Sahih al-Bukhari 4230; Sahih Muslim 2502; Mustadrak 4249 and 4941",
    "quotes": [
     {
-     "ar": "ما أدري بأيهما أنا أشد فرحاً؟! أبفتح خيبر أم بقدوم جعفر؟",
-     "en": "I do not know which of the two makes me happier: the victory at Khaybar, or Ja'far's return?",
-     "by": "The Prophet ﷺ"
+     "ar": "مَا أَدْرِي بِأَيِّهِمَا أَنَا أَفْرَحُ بِفَتْحِ خَيْبَرَ أَمْ بِقُدُومِ جَعْفَرٍ",
+     "en": "I do not know which makes me happier: the opening of Khaybar or the arrival of Ja'far.",
+     "by": "The Prophet ﷺ (Mustadrak 4249) · scholars differ on whether this report is sound"
     }
    ],
-   "kid": "Ja'far and his wife lived safely with the Najashi for ten years. In the seventh year after the Hijra, they left Abyssinia with some other Muslims and came to Madinah. They arrived just as the Prophet ﷺ was coming back from Khaybar, where Allah had given the Muslims victory. The Prophet ﷺ was so happy to see Ja'far that he said: {q}",
-   "adult": "Ja'far ibn Abi Talib and his wife spent ten years in the protection of the Najashi, safe and at peace. In the seventh year of the Hijra they left the land of Abyssinia with a group of Muslims heading for Yathrib. When they reached it, the Messenger of Allah ﷺ was just returning from Khaybar (Jewish fortresses which the Messenger ﷺ conquered in the seventh year of the Hijra, taking much booty), after Allah had opened it for him. He was so delighted at meeting Ja'far that he said: {q}",
+   "kid": "Ja'far stayed far away for many years. At last he and the others sailed home. They reached the Prophet ﷺ just as Khaybar was won. It is told that the Prophet ﷺ hugged him and said: {q}",
+   "adult": "Ja'far stayed in Abyssinia for years, and when Abu Musa's ship landed there he told its people that the Messenger of Allah ﷺ had sent them and told them to stay. They all came back together and found the Prophet ﷺ when he had just opened Khaybar. It is narrated that he embraced Ja'far, kissed him between the eyes and said: {q}",
    "word": [
     "Khaybar",
-    "A place with many forts, north of Madinah."
+    "A town of strong forts north of Madinah."
    ],
-   "think": "Why do you think the Prophet ﷺ was so happy to see Ja'far?"
+   "think": "Who are you happiest to see when they come home?",
+   "pg": ""
   },
   {
    "v": 7,
-   "when": "About 7 AH to 8 AH (worked out: his time in Madinah)",
-   "pg": "272",
-   "title": "Father of the Poor",
+   "when": "In Madinah, 7 AH",
+   "title": "Friend of the poor",
    "art": "jf_pot",
+   "ssrc": "Sahih al-Bukhari 3708 and 4251; Siyar 1/217",
    "quotes": [
     {
-     "ar": "كان خير الناس لنا - معشر المساكين - جعفر بن أبي طالب، فقد كان يمضي بنا إلى بيته فيطعمنا ما يكون عنده، حتى إذا نفد طعامه أخرج لنا العكة التي يوضع فيها السمن وليس فيها شيء، فنشقها ونلعق ما علق بداخلها...",
-     "en": "The best of people to us, the poor, was Ja'far ibn Abi Talib. He used to take us to his house and feed us whatever he had. And when his food ran out, he would bring out for us the leather pot that ghee was kept in, with nothing in it, and we would split it open and lick what was stuck inside...",
-     "by": "Abu Hurayrah"
+     "ar": "وَكَانَ أَخْيَرَ النَّاسِ لِلْمِسْكِينِ جَعْفَرُ بْنُ أَبِي طَالِبٍ",
+     "en": "The best of people to the poor was Ja'far ibn Abi Talib.",
+     "by": "Abu Hurayrah (Sahih al-Bukhari 3708)"
+    },
+    {
+     "ar": "أَشْبَهْتَ خَلْقِي وَخُلُقِي",
+     "en": "You are like me in looks and in character.",
+     "by": "The Prophet ﷺ, to Ja'far (Sahih al-Bukhari 4251)"
     }
    ],
-   "kid": "The poor Muslims were just as happy to have Ja'far back as everyone else. Ja'far was very kind and caring to weak and poor people, so much that he was called Abu al-Masakin, the Father of the Poor. Abu Hurayrah said: {q}",
-   "adult": "The joy of the Muslims in general, and the poor among them especially, at Ja'far's return was no less than the joy of the Messenger ﷺ. Ja'far was very tender towards the weak and very kind to them, so much that he was called Abu al-Masakin, the Father of the Poor. Abu Hurayrah said of him: {q}",
+   "kid": "Abu Hurayrah was often hungry. He said: {q} Ja'far took poor people home and fed them whatever he had. Once he even cut open an empty butter skin so they could lick it! People called him the father of the poor. And the Prophet ﷺ said to him: {q}",
+   "adult": "Abu Hurayrah, who often went hungry, said: {q} Ja'far would take them home and feed them whatever was in the house, until he would even bring out the empty butter skin, which they split open and licked. Abu Hurayrah said elsewhere that they used to call him the father of the poor. After the Umrah of that year the Prophet ﷺ said to him: {q}",
    "word": [
-    "Miskin",
-    "A poor person who does not have enough."
+    "Character",
+    "The way a person behaves."
    ],
-   "think": "Ja'far shared even the last bit of his food. How can we share with people who have less?"
+   "think": "What could you share with someone who has less?",
+   "pg": ""
   },
   {
    "v": 8,
-   "when": "About 8 AH",
-   "pg": "272–274",
-   "title": "Mu'ta",
+   "when": "Sent to Mu'tah, 8 AH",
+   "title": "Three leaders",
+   "art": "sd_banner",
+   "ssrc": "Sahih al-Bukhari 4261; Musnad Ahmad 22551",
+   "quotes": [
+    {
+     "ar": "إِنْ قُتِلَ زَيْدٌ فَجَعْفَرٌ، وَإِنْ قُتِلَ جَعْفَرٌ، فَعَبْدُ اللهِ بْنُ رَوَاحَةَ",
+     "en": "If Zayd is killed, then Ja'far; and if Ja'far is killed, then Abdullah ibn Rawahah.",
+     "by": "The Prophet ﷺ (Sahih al-Bukhari 4261)"
+    },
+    {
+     "ar": "امْضُوا، فَإِنَّكَ لَا تَدْرِي أَيُّ ذَلِكَ خَيْرٌ",
+     "en": "Go on, for you do not know which of the two is better.",
+     "by": "The Prophet ﷺ, to Ja'far (Musnad Ahmad 22551)"
+    }
+   ],
+   "kid": "The Prophet ﷺ sent an army far to the north. He made Zayd ibn Harithah the leader and said: {q} Ja'far was surprised to be put after Zayd. The Prophet ﷺ told him: {q} Ja'far obeyed and went.",
+   "adult": "In 8 AH the Prophet ﷺ sent an army towards al-Sham under Zayd ibn Harithah and said: {q} Abu Qatadah told that Ja'far jumped up and said that he had not expected Zayd to be put over him. The Prophet ﷺ answered: {q} Ja'far went as he was told.",
+   "word": [
+    "Army",
+    "A large group of soldiers."
+   ],
+   "think": "Is it hard when someone else is chosen to lead?",
+   "pg": ""
+  },
+  {
+   "v": 8,
+   "when": "At Mu'tah, 8 AH",
+   "title": "The day of Mu'tah",
    "art": "zh_mutah",
+   "ssrc": "Sahih al-Bukhari 1246, 4260 and 4262",
    "quotes": [
     {
-     "ar": "<span class='verse'><span>يا حبذا الجنة واقترابها</span><span>طيبة وبارد شرابها</span></span><span class='verse'><span>والروم روم قد دنا عذابها</span><span>كافرة بعيدة أنسابها</span></span><span class='verse'><span>علي إذ لاقيتها ضرابها</span><span></span></span>",
-     "en": "How lovely is Paradise, and coming near to it: pure, and cool is its drink. And the Romans are Romans whose punishment has come near: disbelieving, far off in their lineage. It is my duty, when I meet them, to strike them.",
-     "by": "Ja'far ibn Abi Talib, in the battle"
+     "ar": "أَخَذَ الرَّايَةَ زَيْدٌ فَأُصِيبَ، ثُمَّ أَخَذَ جَعْفَرٌ فَأُصِيبَ، ثُمَّ أَخَذَ ابْنُ رَوَاحَةَ فَأُصِيبَ",
+     "en": "Zayd took the banner and was struck down; then Ja'far took it and was struck down; then Ibn Rawahah took it and was struck down.",
+     "by": "The Prophet ﷺ, while tears flowed from his eyes (Sahih al-Bukhari 4262)"
     }
    ],
-   "kid": "Ja'far did not stay long in Madinah. Early in the eighth year, the Prophet ﷺ sent an army to face the Romans in al-Sham. He made Zayd ibn Harithah the leader, and said: if Zayd is killed, then Ja'far leads; if Ja'far is killed, then Abdullah ibn Rawaha; and if he is killed, the Muslims should choose a leader. At Mu'ta the Muslims found a huge army, about two hundred thousand, while they were only three thousand. Zayd fell as a martyr, so Ja'far took the banner and went deep into the enemy's ranks, saying these lines: {q} He fought until his right hand was cut off, so he held the banner in his left. Then his left hand was cut off, so he held the banner against his chest with his arms. Then he was struck down as a martyr, and Abdullah ibn Rawaha took the banner.",
-   "adult": "Ja'far's stay in Madinah did not last long. At the start of the eighth year of the Hijra, the Messenger ﷺ equipped an army to fight the Romans in al-Sham, put Zayd ibn Harithah in command and said that if Zayd was killed or struck down, the commander would be Ja'far ibn Abi Talib; if Ja'far was killed or struck down, the commander would be Abdullah ibn Rawaha; and if Abdullah ibn Rawaha was killed or struck down, the Muslims should choose a commander from among themselves. When the Muslims reached Mu'ta, a village on the high ground of al-Sham in Jordan, they found the Romans had prepared one hundred thousand, backed by another hundred thousand Christian Arabs of the tribes of Lakhm, Judham, Quda'a and others. The Muslim army was three thousand. As soon as the two sides met and the battle turned, Zayd ibn Harithah fell, facing the enemy and not turning his back. Ja'far ibn Abi Talib leapt from the back of his reddish-brown horse, then hamstrung it with his sword so the enemy could never use it after him, took up the banner and pushed deep into the ranks of the Romans, reciting: {q} He kept moving through the enemy's ranks with his sword until a blow struck him and cut off his right hand; he took the banner in his left. Soon another struck him and cut off his left; he held the banner with his chest and upper arms. Soon a third blow struck him and cut him in two. Abdullah ibn Rawaha took the banner from him and kept fighting until he joined his two companions.",
+   "kid": "Far away at Mu'tah, a great battle began. In Madinah, before any messenger arrived, the Prophet ﷺ told the people what had happened. He said: {q} Ja'far was brave and never turned his back.",
+   "adult": "Before any news had reached Madinah, the Prophet ﷺ told the people of the three commanders. He said, with his eyes flowing with tears: {q} Then, he said, one of the swords of Allah took it, and Allah gave them victory. Ibn Umar, who was in that army, found Ja'far among the fallen; none of his many wounds was in his back.",
    "word": [
-    "Liwa",
-    "A banner. Keeping it up showed the army was still standing firm."
+    "Banner",
+    "A flag that an army follows."
    ],
-   "think": "Ja'far never let the banner fall. What did that show about him?"
+   "think": "What does it mean to be brave?",
+   "pg": ""
   },
   {
    "v": 8,
-   "when": "About 8 AH",
-   "pg": "274",
-   "title": "Ja'far's children",
+   "when": "In Madinah, 8 AH",
+   "title": "Caring for Ja'far's children",
    "art": "jf_home",
+   "ssrc": "Musnad Ahmad 1750; Sunan Abi Dawud 3132; Ibn Hisham 2/380–381",
    "quotes": [
     {
-     "ar": "ائتني بأولاد جعفر",
-     "en": "Bring me Ja'far's children.",
-     "by": "The Prophet ﷺ · a weak report"
+     "ar": "اللهُمَّ اخْلُفْ جَعْفَرًا فِي أَهْلِهِ، وَبَارِكْ لِعَبْدِ اللهِ فِي صَفْقَةِ يَمِينِهِ",
+     "en": "O Allah, look after Ja'far's family in his place, and bless Abdullah in what he buys and sells.",
+     "by": "The Prophet ﷺ (Musnad Ahmad 1750)"
     },
     {
-     "ar": "يا رسول الله - بأبي أنت وأمي - ما يبكيك؟! أبلغك عن جعفر وصاحبيه شيء؟!",
-     "en": "O Messenger of Allah, may my father and mother be your ransom, what makes you cry?! Has news reached you about Ja'far and his two companions?!",
-     "by": "Asma bint Umays, Ja'far's wife"
-    },
-    {
-     "ar": "نعم... لقد استشهدوا هذا اليوم",
-     "en": "Yes... they were martyred today.",
-     "by": "The Prophet ﷺ · a weak report"
+     "ar": "الْعَيْلَةَ تَخَافِينَ عَلَيْهِمْ وَأَنَا وَلِيُّهُمْ فِي الدُّنْيَا وَالْآخِرَةِ",
+     "en": "Are you afraid that they will be poor, when I am their guardian in this world and the next?",
+     "by": "The Prophet ﷺ, to Asma (Musnad Ahmad 1750)"
     }
    ],
-   "kid": "When the news of the three leaders reached the Prophet ﷺ, he was deeply sad. He went to Ja'far's house. Asma, Ja'far's wife, was getting ready to welcome her husband home. She had made dough and bread, washed the children, oiled their hair and dressed them. Asma said that when the Prophet ﷺ came in, she saw sadness on his face, and she was afraid, but she did not dare ask about Ja'far. He greeted them and said: {q} The children ran to him happily, pushing to be closest. He bent over them, hugging them and smelling them, with tears in his eyes. Asma said: {q} He said: {q} The children's smiles disappeared when they heard their mother crying, and they stood very still.",
-   "adult": "The news of the deaths of his three commanders reached the Messenger ﷺ, and he grieved for them deeply. He went to the house of his cousin Ja'far ibn Abi Talib and found his wife Asma getting ready to welcome her absent husband: she had kneaded her dough, washed her children, oiled them and dressed them. Asma said that when the Messenger of Allah ﷺ came towards them she saw a veil of sorrow covering his noble face, and fears ran through her, but she did not want to ask him about Ja'far for fear of hearing something she would hate. He greeted them and said: {q} She called them for him, and they rushed to him joyfully, crowding around him, each wanting him for himself. He bent over them and began smelling them, his eyes flowing with tears. She said: {q} He said: {q} At that the smiles vanished from the little faces when they heard their mother weeping and sobbing, and they froze where they were, as if birds were on their heads (a saying for being completely still).",
+   "kid": "The Prophet ﷺ went to Ja'far's home. He hugged the little boys close and cried. He told people to cook food for the family, because they were too sad to cook. Later he said: {q} When their mother worried about them, he said: {q}",
+   "adult": "The Prophet ﷺ asked for Ja'far's sons and wept over them. He told his household to make food for the family of Ja'far, for something had come to them that kept them busy. After three days he came again, called for his brother's sons, and had their heads shaved. He said: {q} When their mother spoke of their being orphans, he said: {q}",
    "word": [
-    "Huzn",
-    "Sadness. Even the Prophet ﷺ cried when he was sad."
+    "Guardian",
+    "Someone who looks after a child."
    ],
-   "think": "How did the Prophet ﷺ show love to Ja'far's children?"
+   "think": "How can you help a family who is sad?",
+   "pg": ""
   },
   {
    "v": 8,
-   "when": "About 8 AH",
-   "pg": "275",
-   "title": "Two wings in Paradise",
+   "when": "After Mu'tah",
+   "title": "Two wings",
    "art": "jf_wings",
+   "ssrc": "Sahih al-Bukhari 3709; Jami' al-Tirmidhi 3763; Fath al-Bari 7/76",
    "quotes": [
     {
-     "ar": "اللهم اخلف جعفراً في ولده... اللهم اخلف جعفراً في أهله...",
-     "en": "O Allah, care for Ja'far's children in his place... O Allah, care for Ja'far's family in his place...",
-     "by": "The Prophet ﷺ"
+     "ar": "رَأَيْتُ جَعْفَرًا يَطِيرُ فِي الجَنَّةِ مَعَ المَلَائِكَةِ",
+     "en": "I saw Ja'far flying in Paradise with the angels.",
+     "by": "The Prophet ﷺ (Jami' al-Tirmidhi 3763)"
     },
     {
-     "ar": "رأيت جعفراً يطير في الجنة مع الملائكة",
-     "en": "I saw Ja'far flying in Paradise with the angels.",
-     "by": "The Prophet ﷺ (Jami' at-Tirmidhi 3763; graded hasan on sunnah.com, and sahih by al-Albani)"
+     "ar": "السَّلَامُ عَلَيْكَ يَا ابْنَ ذِي الْجَنَاحَيْنِ",
+     "en": "Peace be upon you, son of the man with two wings.",
+     "by": "Ibn Umar, to Ja'far's son (Sahih al-Bukhari 3709)"
     }
    ],
-   "kid": "The Prophet ﷺ left, wiping away his tears, and saying: {q} Then he said: {q} Years later, whenever Abdullah ibn Umar greeted Ja'far's son, he would say: Peace be upon you, son of the one with two wings (Sahih al-Bukhari 3709).",
-   "adult": "As for the Messenger of Allah ﷺ, he went on his way wiping away his tears, saying: {q} Then he said: {q} Whenever Abdullah ibn Umar greeted Ja'far's son, he used to say: peace be upon you, son of the one with two wings (Sahih al-Bukhari 3709).",
+   "kid": "Allah gave Ja'far something wonderful. The Prophet ﷺ said: {q} So later, when Ibn Umar met Ja'far's son, he would say: {q}",
+   "adult": "The Prophet ﷺ said: {q} Al-Tirmidhi noted a weakness in this chain, and Ibn Hajar showed that other chains support it. So Ibn Umar, when he greeted Ja'far's son, used to say: {q} Scholars warn us not to picture these wings as we picture a bird's.",
    "word": [
-    "Janah",
-    "A wing."
+    "Angels",
+    "Creatures of light who obey Allah."
    ],
-   "think": "Ja'far is sometimes called Ja'far al-Tayyar, Ja'far who flies. Why do you think that is?"
+   "think": "What would you like Allah to give you in Paradise?",
+   "pg": ""
   }
  ],
  "lessons": [
   {
-   "t": "Help families in need",
-   "d": "The Prophet ﷺ and al-Abbas took in Abu Talib's sons in a year of drought."
+   "t": "Speak the truth with good manners",
+   "d": "Ja'far spoke calmly before a king."
   },
   {
-   "t": "Speak the truth calmly",
-   "d": "Ja'far told the king the truth about Islam, clearly and kindly."
-  },
-  {
-   "t": "Say only what Allah said",
-   "d": "Even when it was risky, the Muslims said only what the Prophet ﷺ taught about Isa."
+   "t": "Be fair",
+   "d": "The Najashi listened before he decided."
   },
   {
    "t": "Feed the poor",
-   "d": "Ja'far shared his last bit of food, and was called the Father of the Poor."
+   "d": "Ja'far shared whatever he had."
   },
   {
-   "t": "Never give up",
-   "d": "At Mu'ta he held the banner up to the very end."
+   "t": "Obey even when surprised",
+   "d": "He went to Mu'tah under Zayd."
+  },
+  {
+   "t": "Care for orphans",
+   "d": "The Prophet ﷺ looked after Ja'far's children."
   }
  ],
  "quiz": [
   {
-   "q": "Who looked after Ja'far when he was a boy?",
+   "q": "Who was Ja'far's younger brother?",
    "o": [
-    "Abu Bakr",
-    "His uncle al-Abbas",
-    "Umar",
-    "Hamzah"
-   ],
-   "a": 1,
-   "why": "In a year of drought, al-Abbas took Ja'far into his family."
-  },
-  {
-   "q": "What did Ja'far recite to the Najashi?",
-   "o": [
-    "Surat al-Fatihah",
-    "Surat Yasin",
-    "The beginning of Surat Maryam",
-    "Surat al-Ikhlas"
+    "Hamzah",
+    "Zayd",
+    "Ali",
+    "Abbas"
    ],
    "a": 2,
-   "why": "He recited the beginning of Surat Maryam, and the king cried."
+   "why": "Both were sons of Abu Talib."
   },
   {
-   "q": "What did the Najashi do with the gifts from Quraysh?",
+   "q": "Which sura did Ja'far recite to the king?",
    "o": [
-    "He gave them back",
-    "He kept them",
-    "He sold them",
-    "He gave them to the Muslims"
+    "Maryam",
+    "Al-Fil",
+    "Al-Kahf",
+    "Yasin"
    ],
    "a": 0,
-   "why": "He told his people to return the gifts, because he had no need of them."
+   "why": "The king wept when he heard it."
   },
   {
-   "q": "What was Ja'far called because he was so kind to poor people?",
+   "q": "What was Ja'far known for?",
    "o": [
-    "The Lion of Allah",
-    "The Truthful",
-    "The Sword of Allah",
-    "The Father of the Poor"
+    "Building houses",
+    "Writing poems",
+    "Trading horses",
+    "Feeding the poor"
    ],
    "a": 3,
-   "why": "He was called Abu al-Masakin, the Father of the Poor."
+   "why": "Abu Hurayrah said he was the best of people to the poor."
   },
   {
-   "q": "What did the Prophet ﷺ see Ja'far with in Paradise?",
+   "q": "When did Ja'far come home?",
    "o": [
-    "A crown",
-    "Two wings",
-    "A horse",
-    "A garden"
+    "Before the Hijra",
+    "When Khaybar was opened",
+    "After Uhud",
+    "At the Farewell Hajj"
    ],
    "a": 1,
-   "why": "He said he saw Ja'far in Paradise with two wings."
+   "why": "He arrived from Abyssinia in 7 AH."
+  },
+  {
+   "q": "What did the Prophet ﷺ see Ja'far doing in Paradise?",
+   "o": [
+    "Riding a camel",
+    "Flying with the angels",
+    "Planting trees",
+    "Sleeping"
+   ],
+   "a": 1,
+   "why": "He said he saw him flying with the angels."
   }
  ],
  "order": [
   {
-   "t": "A year of drought",
-   "y": "About 20 BH to 13 BH"
-  },
-  {
-   "t": "Safe with the Najashi",
-   "y": "About 8 BH"
+   "t": "One of the first to believe",
+   "y": "About 13 BH"
   },
   {
    "t": "Ja'far speaks",
-   "y": "About 8 BH to 7 BH"
+   "y": "About 7 BH"
   },
   {
-   "t": "Khaybar, or Ja'far?",
-   "y": "About 7 AH"
+   "t": "Two joys at once",
+   "y": "7 AH"
   },
   {
-   "t": "Mu'ta",
-   "y": "About 8 AH"
+   "t": "Three leaders",
+   "y": "8 AH"
+  },
+  {
+   "t": "Caring for Ja'far's children",
+   "y": "8 AH"
   }
  ],
  "orderShow": [
-  2,
-  4,
+  3,
   1,
+  4,
   0,
-  3
+  2
  ]
 }

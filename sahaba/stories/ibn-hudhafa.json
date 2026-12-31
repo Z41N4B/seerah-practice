@@ -6,277 +6,345 @@
  "died": 33,
  "noAge": true,
  "rad": "رضي الله عنه",
- "pages": "24–32",
+ "src": "From Sahih al-Bukhari, Musnad Ahmad and Siyar A'lam al-Nubala",
+ "tnote": "Written from the classical books, in simple words: Sahih al-Bukhari (540, 4424, 4584 and 6362), Sahih Muslim (1141), Musnad Ahmad (10531, 11639, 12044 and 21950), the Muwatta of Malik (Hajj 135), Sunan Ibn Majah (2863), the Sirah of Ibn Hisham (volume 1, page 328, and volume 2, page 640), al-Tabaqat of Ibn Sa'd (volume 1, page 199, and volume 4, page 144), Siyar A'lam al-Nubala (volume 2, pages 11–16), al-Isti'ab (volume 3, pages 888–891) and Fath al-Bari (volume 8, pages 59 and 127). The books do not say when he was born, and do not agree whether he was at Badr. The well-known story of how he was held by the Romans and kissed their ruler's head to free other prisoners is told by the historians, but none of its chains is sound, and al-Waqidi says instead that Umar wrote and he was set free. He died in Egypt in the time of Uthman.",
  "cover": {
   "art": "hf_cover",
-  "kid": "Meet Abdullah ibn Hudhafah as-Sahmi! He was an ordinary man of the Arabs, but Islam gave him the chance to stand before the two greatest kings of his time: Kisra, the king of Persia, and Caesar, the great king of the Romans. With each of them he had a story that history still remembers. Umar ibn al-Khattab said about him: {q} Come and follow his story, one scene at a time.",
-  "adult": "The hero of our story is a man of the Companions called Abdullah ibn Hudhafah as-Sahmi. History could have passed him by as it passed millions of Arabs before him, without noticing them or giving them a thought. But great Islam gave Abdullah ibn Hudhafah the chance to meet the two masters of the world in his time: Kisra, king of the Persians, and Caesar, the great king of the Romans; and with each of them he had a story that the memory of time still keeps and the tongue of history still tells. At the head of the chapter are the words of Umar ibn al-Khattab: {q} The book gives no year for his birth or his death, so this story does not show his age.",
+  "quotes": [],
+  "kid": "Meet Abdullah ibn Hudhafah! He carried a letter from the Prophet ﷺ to a great king. He loved a joke. And far from home, he would not give up his faith. Come and follow his story.",
+  "adult": "Abdullah ibn Hudhafah of Banu Sahm of Quraysh was among the early Muslims. He emigrated to Abyssinia, carried the Prophet's ﷺ letter to the ruler of Persia, led a group of soldiers, and in Umar's time was taken prisoner by the Romans.",
   "facts": [
-   "Of Banu Sahm, of Quraysh",
+   "One of the early Muslims",
    "Carried the Prophet's ﷺ letter to Kisra",
-   "Stood firm before Caesar",
-   "Book pages 24–32"
-  ],
-  "quotes": [
-   {
-    "ar": "حق على كل مسلم أن يقبل رأس عبد الله بن حذافة، وأنا أبدأ بذلك",
-    "en": "Every Muslim ought to kiss the head of Abdullah ibn Hudhafah, and I will be the first to do it.",
-    "by": "Umar ibn al-Khattab"
-   }
+   "A man who loved to joke",
+   "Buried in Egypt"
   ]
  },
  "scenes": [
   {
-   "v": 6,
-   "when": "About 6 AH",
-   "pg": "24–25",
-   "title": "Letters to the kings",
-   "art": "ub_letter",
-   "quotes": [
-    {
-     "ar": "أما بعد، فإني أريد أن أبعث بعضكم إلى ملوك الأعاجم، فلا تختلفوا علي كما اختلفت بنو إسرائيل على عيسى بن مريم",
-     "en": "Now then: I want to send some of you to the kings of the non-Arabs, so do not disagree with me as the Children of Israel disagreed with Isa son of Maryam.",
-     "by": "The Prophet ﷺ · from the books of Seerah; no sound hadith found"
-    },
-    {
-     "ar": "نحن يا رسول الله نؤدي عنك ما تريد، فابعثنا حيث شئت",
-     "en": "O Messenger of Allah, we will carry out for you whatever you want, so send us wherever you wish.",
-     "by": "The companions of the Prophet ﷺ · from the books of Seerah; no sound hadith found"
-    }
-   ],
-   "kid": "In the sixth year after the Hijra, the Prophet ﷺ decided to send some of his companions with letters to the kings of the non-Arab lands, inviting them to Islam. He knew how dangerous this was. The messengers would travel to far-away countries they had never seen, they did not know the languages there, and they knew nothing about what those kings were like. And they would be asking the kings to leave their religions, give up their power and greatness, and join the religion of people who, not long before, had been their followers. It was a dangerous journey: whoever went might never come back. So the Prophet ﷺ gathered his companions, stood up to speak, praised Allah, said the shahada, and then said: {q} They answered: {q}",
-   "adult": "Abdullah ibn Hudhafah carried a letter to Kisra, king of the Persians. It was in the sixth year of the Hijra, when the Prophet ﷺ resolved to send a group of his companions with letters to the kings of the non-Arabs, calling them to Islam. The Messenger ﷺ knew how dangerous this mission was. These messengers would go to far-off lands with which they had no acquaintance; they did not know the languages of those lands and knew nothing of the temper of their kings. Then they would be calling these kings to leave their religions, give up their glory and their power, and enter the religion of a people who until very recently had been among their followers. It was a dangerous journey: whoever went on it was as good as lost, and whoever came back from it was as good as born again. So the Messenger ﷺ gathered his companions and stood among them to speak. He praised Allah and glorified Him, said the shahada, and then said: {q} The companions of the Messenger of Allah ﷺ said: {q}",
+   "v": -7,
+   "when": "In the first years of Islam",
+   "title": "Early, and far from home",
+   "art": "ar_sea",
+   "ssrc": "Siyar 2/11–12; Ibn Hisham 1/328; Ibn Sa'd 4/144",
+   "quotes": [],
+   "kid": "Abdullah ibn Hudhafah lived in Makkah. He became a Muslim very early. When the Muslims were being hurt, he sailed across the sea to Abyssinia, where they could worship Allah in safety.",
+   "adult": "Abdullah ibn Hudhafah belonged to Banu Sahm of Quraysh. He accepted Islam early in Makkah and joined the second emigration to Abyssinia, as Ibn Ishaq tells; two of his brothers, Khunays and Qays, were early Muslims too.",
    "word": [
-    "Risala",
-    "A letter. It also means a message, like the message of a prophet."
+    "Early",
+    "Among the first."
    ],
-   "think": "The companions were ready to go anywhere the Prophet ﷺ sent them, even into danger. What gave them such courage?"
+   "think": "What good thing do you want to be among the first to do?",
+   "pg": ""
   },
   {
    "v": 6,
-   "when": "About 6 AH to 7 AH",
-   "pg": "25–27",
-   "title": "In the palace of Kisra",
-   "art": "hf_court",
+   "when": "In Madinah",
+   "title": "\"Who is my father?\"",
+   "art": "ms_lamp",
+   "ssrc": "Sahih al-Bukhari 540 and 6362",
    "quotes": [
     {
-     "ar": "بسم الله الرحمن الرحيم، من محمد رسول الله إلى كسرى عظيم فارس، سلام على من اتبع الهدى...",
-     "en": "In the name of Allah, the Entirely Merciful, the Especially Merciful. From Muhammad, the Messenger of Allah, to Kisra, the great one of Persia. Peace be upon whoever follows the guidance...",
-     "by": "The Prophet ﷺ, in his letter to Kisra · from the books of Seerah; no sound hadith found"
-    },
-    {
-     "ar": "والله ما أبالي على أي حال أكون بعد أن أديت كتاب رسول الله ﷺ",
-     "en": "By Allah, I do not care what happens to me, now that I have delivered the letter of the Messenger of Allah ﷺ.",
-     "by": "Abdullah ibn Hudhafah"
+     "ar": "مَنْ أَبِي؟ قَالَ: أَبُوكَ حُذَافَةُ",
+     "en": "“Who is my father?” He said: “Your father is Hudhafah.”",
+     "by": "Abdullah, and the Prophet ﷺ (Sahih al-Bukhari 540)"
     }
    ],
-   "kid": "The sound hadith says that Abdullah gave the letter to the governor of al-Bahrain, who passed it to Kisra. The books of Seerah tell a longer story. The Prophet ﷺ chose six companions to carry his letters to the kings of the Arabs and the non-Arabs. One of them was Abdullah ibn Hudhafah, and he was chosen to carry the letter to Kisra, the king of Persia. Abdullah said goodbye to his wife and son and set off alone, over high ground and low, with only Allah for company, until he reached Persia. Kisra had his great hall decorated and called the important men of Persia, then let Abdullah in. Abdullah came in wearing a simple, rough cloak, like a man of the desert. But he held his head high and stood tall, with the pride of Islam in his heart. When Kisra saw him, he signalled to a servant to take the letter. Abdullah said: No. The Messenger of Allah ﷺ told me to hand it to you myself, and I do not go against an order of the Messenger of Allah. So Kisra let him come close and hand it over. An Arab clerk read it out: {q} When Kisra heard this, he burned with anger and his face went red, because the Prophet ﷺ had put his own name first. He snatched the letter and tore it up, saying: He writes to me like this, when he is my servant?! Then he had Abdullah thrown out. Abdullah did not know if he would be killed or let go. But he said: {q} He got on his camel and set off. When the Prophet ﷺ heard that Kisra had torn up the letter, he prayed that they would be torn to pieces too.",
-   "adult": "Sahih al-Bukhari (4424) says that the Prophet ﷺ told Abdullah to give the letter to the governor of al-Bahrain, who passed it to Kisra. The longer story of the palace, told here, comes from the books of Seerah. The Messenger ﷺ chose six of the Companions to carry his letters to the kings of the Arabs and the non-Arabs, and one of these six was Abdullah ibn Hudhafah as-Sahmi, who was chosen to carry the Prophet's letter to Kisra, king of the Persians. Abdullah ibn Hudhafah prepared his mount, said goodbye to his wife and son, and went on to his goal, lifted by the high ground and lowered by the low, alone, with no one but Allah with him, until he reached the land of Persia. He asked permission to go in to its king, telling his entourage about the letter he carried. At that, Kisra ordered his hall to be decorated, called the great men of Persia to attend his gathering, and they came; then he permitted Abdullah ibn Hudhafah to come in. Abdullah came in to the master of Persia wrapped in his thin cloak, wearing his thick, coarse outer garment, with the simplicity of the Bedouin on him. But he held his head high and stood tall, the pride of Islam moving in his chest and the dignity of faith burning in his heart. As soon as Kisra saw him approaching, he signalled to one of his men to take the letter from his hand. He said: no. The Messenger of Allah ﷺ only ordered me to hand it to you hand to hand, and I do not go against any order of the Messenger of Allah. Kisra said to his men: let him come near me. He came near Kisra and handed him the letter. Then Kisra called an Arab clerk from the people of al-Hira, a region in Iraq between Najaf and Kufa, and ordered him to open the letter in front of him and read it to him, and in it was: {q} As soon as Kisra heard this much of the letter, the fire of anger blazed in his chest, his face went red and the veins of his neck swelled, because the Messenger ﷺ had begun with himself. He snatched the letter from his clerk's hand and began tearing it up without knowing what was in it, shouting: he writes to me like this, when he is my slave?!! Then he ordered Abdullah ibn Hudhafah to be put out of his gathering, and he was put out. Abdullah ibn Hudhafah left Kisra's gathering not knowing what Allah would do with him: would he be killed, or left free? But it was not long before he said: {q} And he mounted his camel and set off. When Kisra's anger had calmed, he ordered Abdullah to be brought in to him, but he was not found. They searched for him and found no trace of him; they looked for him on the road to the Arabian Peninsula and found he had gone ahead. When the Prophet ﷺ heard that Kisra had torn up the letter, he prayed that they be torn to pieces completely (Sahih al-Bukhari 4424).",
+   "kid": "Some people used to tease Abdullah and say that his father was not really his father. That hurt him. One day in the mosque the Prophet ﷺ said that people could ask him things. Abdullah stood up and asked: {q}",
+   "adult": "Anas told that when people quarrelled with a certain man they would call him the son of someone other than his father. One day, after the noon prayer, the Messenger of Allah ﷺ stood on the pulpit and said that they could ask him. Abdullah ibn Hudhafah al-Sahmi stood up: {q}",
    "word": [
-    "Amana",
-    "A trust: something you have been trusted to do properly."
+    "Tease",
+    "To say things to upset someone."
    ],
-   "think": "Abdullah would not hand the letter to anyone but Kisra himself, because that was what the Prophet ﷺ had said. What does that show about him?"
+   "think": "What can you do if someone is being teased?",
+   "pg": ""
+  },
+  {
+   "v": 6,
+   "when": "At home, that day",
+   "title": "\"I wanted to be at rest\"",
+   "art": "zh_door",
+   "ssrc": "Musnad Ahmad 12044",
+   "quotes": [
+    {
+     "ar": "مَا أَرَدْتَ إِلَى هَذَا؟ قَالَ: أَرَدْتُ أَنْ أَسْتَرِيحَ",
+     "en": "“Why did you want to ask that?” He said: “I wanted to be at rest.”",
+     "by": "His mother, and Abdullah (Musnad Ahmad 12044)"
+    }
+   ],
+   "kid": "His mother was upset that he had asked in front of everyone. She asked him: {q} Now nobody could tease him again, and his heart was calm.",
+   "adult": "His mother was alarmed that he had raised such a question before the people. She said, and he answered: {q} The Prophet's ﷺ words had ended the talk about him.",
+   "word": [
+    "At rest",
+    "Calm, with nothing worrying you."
+   ],
+   "think": "What helps your heart to feel calm?",
+   "pg": ""
   },
   {
    "v": 7,
-   "when": "About 6 AH to 7 AH",
-   "pg": "27–28",
-   "title": "The two messengers from Yemen",
-   "art": "su_road",
+   "when": "About 7 AH",
+   "title": "A letter for a king",
+   "art": "ub_letter",
+   "ssrc": "Sahih al-Bukhari 4424",
    "quotes": [
     {
-     "ar": "ارجعا إلى رحالكما اليوم وأتيا غداً",
-     "en": "Go back to where you are staying today, and come back tomorrow.",
-     "by": "The Prophet ﷺ · from the books of Seerah; no sound hadith found"
-    },
-    {
-     "ar": "لن تلقيا كسرى بعد اليوم... فلقد قتله الله؛ حيث سلط عليه ابنه شيرويه في ليلة كذا... من شهر كذا...",
-     "en": "You will not meet Kisra after today... Allah has killed him, by setting his son Shirawayh against him, on such-and-such a night... of such-and-such a month...",
-     "by": "The Prophet ﷺ · from the books of Seerah; no sound hadith found"
-    },
-    {
-     "ar": "نعم، وقولا له: إن ديني سيبلغ ما وصل إليه ملك كسرى، وإنك إن أسلمت أعطيتك ما تحت يديك، وملكتك على قومك",
-     "en": "Yes. And tell him: my religion will reach as far as the kingdom of Kisra reached; and if you become Muslim, I will give you what is under your hand, and make you king over your people.",
-     "by": "The Prophet ﷺ · from the books of Seerah; no sound hadith found"
-    },
-    {
-     "ar": "لئن كان ما قاله محمد حقاً فهو نبي، وإن لم يكن كذلك فسنرى فيه رأياً",
-     "en": "If what Muhammad said is true, then he is a prophet; and if it is not, we will decide what to do about him.",
-     "by": "Badhan, the governor of Yemen"
+     "ar": "بَعَثَ بِكِتَابِهِ إِلَى كِسْرَى، مَعَ عَبْدِ اللهِ بْنِ حُذَافَةَ السَّهْمِيِّ، فَأَمَرَهُ أَنْ يَدْفَعَهُ إِلَى عَظِيمِ الْبَحْرَيْنِ",
+     "en": "The Messenger of Allah ﷺ sent his letter to Kisra with Abdullah ibn Hudhafah al-Sahmi, and told him to hand it to the ruler of al-Bahrayn.",
+     "by": "Ibn Abbas (Sahih al-Bukhari 4424)"
     }
    ],
-   "kid": "Kisra wrote to Badhan, his governor in Yemen, telling him to send two strong men to bring him this man who had appeared in the Hijaz. Badhan sent two of his best men to the Prophet ﷺ with a letter ordering him to go with them to Kisra. On the way, they met some traders of Quraysh near al-Ta'if and asked about Muhammad. The traders were delighted, thinking Kisra would finish him off. When the two men reached the Prophet ﷺ in Madinah, they gave him Badhan's letter and said: The king of kings, Kisra, has ordered our king to send for you. If you come with us, Kisra will spare you. If you refuse, you know how strong he is. The Prophet ﷺ smiled and said: {q} The next day they asked if he was ready to go to Kisra. He said: {q} They stared at him in amazement and asked: Do you know what you are saying? Shall we write this to Badhan? He said: {q} They went back and told Badhan, who said: {q} Soon a letter came to Badhan from Shirawayh: I have killed Kisra, because of the wrongs he did to our people. When this letter reaches you, get the people there to obey me. As soon as Badhan read it, he threw it aside and announced that he was a Muslim, and so did the Persians with him in Yemen.",
-   "adult": "As for Kisra, he wrote to Badhan, his deputy over Yemen, to send two strong men to this man who had appeared in the Hijaz, ordering them to bring him to him. Badhan sent two of his best men to the Messenger of Allah ﷺ with a letter ordering him to go off with them to meet Kisra without delay, and asked the two men to find out about the Prophet ﷺ, look into his affair and bring back what they learned. The two men set off at speed until they reached al-Ta'if, where they found Quraysh traders and asked them about Muhammad. They said: he is in Yathrib. Then the traders went on to Makkah delighted and full of good cheer, and began congratulating Quraysh and saying: be glad, for Kisra has come against Muhammad and will spare you his harm. As for the two men, they headed towards Madinah until they reached it, met the Prophet ﷺ, handed him Badhan's letter and said to him: the king of kings, Kisra, has written to our king Badhan to send to you someone to bring you to him. We have come to take you with us. If you answer us, we will speak to Kisra in what will benefit you and keep his harm from you; and if you refuse, he is the one whose power and might, and whose ability to destroy you and your people, you know well. The Messenger ﷺ smiled and said to them: {q} When they came to the Prophet ﷺ the next day, they said to him: have you prepared yourself to go with us to meet Kisra? The Prophet said to them: {q} They stared into the Prophet's face, astonishment showing on their faces, and said: do you know what you are saying?! Shall we write that to Badhan?! He said: {q} The two men left the Messenger, came to Badhan and told him the news. He said: {q} It was not long before Shirawayh's letter came to Badhan, and in it: now then, I have killed Kisra, and I only killed him in revenge for our people, for he made it lawful to kill their nobles, take their women captive and plunder their wealth. When this letter of mine reaches you, take the obedience of those with you for me. As soon as Badhan read Shirawayh's letter, he threw it aside and announced his entry into Islam, and the Persians with him in the land of Yemen became Muslim.",
+   "kid": "The Prophet ﷺ wrote to kings and asked them to believe in Allah. He needed brave men to carry the letters. {q} Kisra was the mighty king of Persia.",
+   "adult": "After the peace of al-Hudaybiyyah the Prophet ﷺ wrote to the rulers around Arabia, calling them to Islam. Ibn Abbas said: {q} The ruler of al-Bahrayn was to pass it on to Kisra, the emperor of Persia.",
    "word": [
-    "Ghayb",
-    "The unseen: what people cannot know unless Allah tells them."
+    "Messenger",
+    "Someone who carries a message."
    ],
-   "think": "The Prophet ﷺ told them news from far away that only Allah could have told him. What did that show Badhan?"
+   "think": "What message would you be proud to carry?",
+   "pg": ""
+  },
+  {
+   "v": 7,
+   "when": "At the court of Persia",
+   "title": "Kisra tears the letter",
+   "art": "hf_court",
+   "ssrc": "Sahih al-Bukhari 4424; Ibn Sa'd 1/199",
+   "quotes": [
+    {
+     "ar": "فَلَمَّا قَرَأَهُ مَزَّقَهُ",
+     "en": "When he had read it, he tore it up.",
+     "by": "Ibn Abbas (Sahih al-Bukhari 4424)"
+    }
+   ],
+   "kid": "The letter reached Kisra. He did not like to be asked to obey Allah. {q} But tearing a letter cannot stop the truth. Some years later his great kingdom came to an end.",
+   "adult": "The letter was passed to Kisra. {q} It is reported that the Prophet ﷺ prayed that they would be torn apart completely. Within Umar's time the Persian empire had fallen.",
+   "word": [
+    "Empire",
+    "Many lands under one ruler."
+   ],
+   "think": "Why is it good to listen before we get angry?",
+   "pg": ""
+  },
+  {
+   "v": 9,
+   "when": "In 9 AH",
+   "title": "A joke around the fire",
+   "art": "tf_fire",
+   "ssrc": "Ibn Hisham 2/640; Sunan Ibn Majah 2863",
+   "quotes": [
+    {
+     "ar": "مَنْ أَمَرَكُمْ بِمَعْصِيَةٍ مِنْهُمْ فَلَا تُطِيعُوهُ",
+     "en": "If any of them orders you to disobey Allah, do not obey him.",
+     "by": "The Prophet ﷺ (Ibn Hisham 2/640)"
+    }
+   ],
+   "kid": "Once Abdullah was made leader of some soldiers. He liked to joke. When they had lit a fire, he told them to jump into it! Some got ready, and he said quickly that he was only joking. When the Prophet ﷺ heard, he said: {q}",
+   "adult": "Abu Sa'id al-Khudri, who was there, told that Alqamah ibn Mujazziz let some of his force go on ahead and put Abdullah over them; Abdullah was fond of joking. They lit a fire on the way, and he ordered them by their duty to obey him to leap into it. When he saw that they were about to, he told them to sit, for he was only joking. The Prophet ﷺ said: {q}",
+   "word": [
+    "Disobey",
+    "To do what you have been told not to do."
+   ],
+   "think": "What should you do if someone asks you to do something wrong?",
+   "pg": ""
+  },
+  {
+   "v": 10,
+   "when": "At the Farewell Hajj",
+   "title": "Calling out at Mina",
+   "art": "ah_hills",
+   "ssrc": "al-Muwatta, Hajj 135; Sahih Muslim 1141; Musnad Ahmad 21950",
+   "quotes": [
+    {
+     "ar": "إِنَّمَا هِيَ أَيَّامُ أَكْلٍ وَشُرْبٍ وَذِكْرِ اللَّهِ",
+     "en": "These are days of eating, drinking and remembering Allah.",
+     "by": "The Prophet ﷺ (al-Muwatta) · the saying is sound; that Abdullah called it out is reported with weak chains"
+    }
+   ],
+   "kid": "At the Hajj there were crowds of pilgrims at a place called Mina. It is reported that the Prophet ﷺ sent Abdullah round on his camel to call out: {q} So people knew not to fast on those days.",
+   "adult": "It is reported that in the days of Mina the Messenger of Allah ﷺ sent Abdullah ibn Hudhafah round among the pilgrims on his mount, to announce that they should not fast: {q}",
+   "word": [
+    "Mina",
+    "A valley near Makkah where pilgrims stay."
+   ],
+   "think": "How do you remember Allah on happy days?",
+   "pg": ""
   },
   {
    "v": 19,
-   "when": "About 19 AH (the book says: the nineteenth year of the Hijra)",
-   "pg": "29–31",
-   "title": "A prisoner of Caesar",
+   "when": "In Umar's time, 19 AH",
+   "title": "Taken by the Romans",
    "art": "ay_walls",
-   "quotes": [
-    {
-     "ar": "والله لو أعطيتني جميع ما تملك، وجميع ما ملكته العرب على أن أرجع عن دين محمد طرفة عين ما فعلت",
-     "en": "By Allah, if you gave me everything you own, and everything the Arabs have ever owned, to turn away from the religion of Muhammad for the blink of an eye, I would not do it.",
-     "by": "Abdullah ibn Hudhafah, to Caesar"
-    }
-   ],
-   "kid": "That was Abdullah's meeting with Kisra. His meeting with Caesar, the great king of the Romans, came when Umar ibn al-Khattab was the leader. In the nineteenth year after the Hijra, Umar sent an army to fight the Romans, and Abdullah was in it. Caesar had heard how true the faith of the Muslim soldiers was, and how they were ready to give their lives for Allah and His Messenger. So he ordered his men to bring him any Muslim prisoner alive. And Allah willed that Abdullah ibn Hudhafah was taken prisoner. They brought him to Caesar and said: This is one of the companions of Muhammad who were first to his religion. Caesar looked at him for a long time, then said: I will offer you something. Become a Christian, and I will set you free and treat you with honour. Abdullah said proudly: Never! Death is a thousand times dearer to me than what you are inviting me to. Caesar said: I can see you are a brave man. If you agree, I will make you my partner and share my kingdom with you. Abdullah, in chains, smiled and said: {q} Caesar said: Then I will kill you. Abdullah said: Do what you like. Caesar had him tied up, and told his archers to shoot near him, to scare him, while offering him Christianity again. He refused. They shot near his feet, and offered again. He refused again.",
-   "adult": "This is the story of Abdullah ibn Hudhafah's meeting with Kisra, king of the Persians. As for the story of his meeting with Caesar, the great king of the Romans, it was in the caliphate of Umar ibn al-Khattab, and with him there was a story among the most wonderful of stories. In the nineteenth year of the Hijra, Umar ibn al-Khattab sent an army to fight the Romans, and in it was Abdullah ibn Hudhafah as-Sahmi. Caesar, the great king of the Romans, had heard news of the soldiers of the Muslims: the truth of their faith, the firmness of their belief and their willingness to give their lives in the way of Allah and His Messenger. So he ordered his men, if they captured any of the Muslim prisoners, to keep him alive and bring him to him. Allah willed that Abdullah ibn Hudhafah fell captive in the hands of the Romans, and they carried him to their king and said: this is one of the companions of Muhammad who were first to his religion; he has fallen captive in our hands, so we have brought him to you. The king of the Romans looked at Abdullah ibn Hudhafah for a long time, then said to him: I will offer you something. He said: what is it? He said: I offer you to become a Christian; if you do, I will set you free and honour your stay. The prisoner said with pride and resolve: far from it! Death is a thousand times dearer to me than what you call me to. Caesar said: I see you are a gallant man; if you answer me in what I offer you, I will make you a partner in my rule and share my power with you. The chained prisoner smiled and said: {q} He said: then I will kill you. He said: you and what you want. Then he ordered him to be crucified, and said to his archers, in Roman: shoot him close to his hands, while he offered him Christianity, and he refused. He said: shoot him close to his feet, while he offered him to leave his religion, and he refused.",
+   "ssrc": "Siyar 2/11; al-Isti'ab 3/890–891",
+   "quotes": [],
+   "kid": "Years later Abdullah went with a Muslim army to the lands of the Romans. He was taken prisoner near a city by the sea. They wanted him to leave Islam, but Allah kept him firm.",
+   "adult": "In the time of Umar, Abdullah was taken prisoner by the Romans near Qaysariyyah. Al-Layth ibn Sa'd says that they wanted him to disbelieve, and Allah protected him until He saved him.",
    "word": [
-    "Thabat",
-    "Standing firm: not giving up your faith, whatever happens."
+    "Prisoner",
+    "Someone who is held and cannot go free."
    ],
-   "think": "Caesar offered Abdullah half his kingdom, but he said no. Why was his faith worth more to him than all of that?"
+   "think": "What would you never give up, even when it is hard?",
+   "pg": ""
   },
   {
    "v": 19,
-   "when": "About 19 AH",
-   "pg": "31",
-   "title": "Why he cried",
-   "art": "hf_pot",
-   "quotes": [
-    {
-     "ar": "أبكاني أني قلت في نفسي: تلقى الآن في هذه القدر فتذهب نفسك، وقد كنت أشتهي أن يكون لي بعدد ما في جسدي من شعر أنفس، فتلقى كلها في هذا القدر في سبيل الله",
-     "en": "What made me cry is that I said to myself: now you will be thrown into this pot, and your life will be gone. And I wished I had as many lives as there are hairs on my body, and that all of them could be thrown into this pot for the sake of Allah.",
-     "by": "Abdullah ibn Hudhafah"
-    }
-   ],
-   "kid": "Then Caesar told his men to stop, and had Abdullah taken down. He called for a huge pot. Oil was poured into it and heated over a fire until it boiled. He brought two Muslim prisoners, and one of them was thrown in and martyred in front of Abdullah's eyes. Then Caesar turned to Abdullah and offered him Christianity again, and Abdullah refused even more strongly than before. So Caesar ordered him to be thrown into the pot too. As they took him towards it, tears came into his eyes. Caesar's men said: He is crying! Caesar thought he had become afraid, and said: Bring him back to me. When he stood before him, Caesar offered him Christianity again, and he refused again. Caesar asked: Then what made you cry? Abdullah said: {q}",
-   "adult": "At that he ordered them to stop, and asked for him to be taken down from the wood of the cross. Then he called for a huge pot, poured oil into it and raised it over the fire until it boiled. He called for two of the Muslim prisoners and ordered one of them to be thrown into it; he was thrown in, and before long his flesh came apart and his bones showed bare. Then he turned to Abdullah ibn Hudhafah and called him to Christianity, and he refused more strongly than ever. When he despaired of him, he ordered him to be thrown into the pot in which his two companions had been thrown. When he was taken to it, his eyes filled with tears. Caesar's men said to their king: he has wept. He thought he had become afraid, and said: bring him back to me. When he stood before him, he offered him Christianity, and he refused it. He said: woe to you, then what made you weep?! He said: {q}",
-   "word": [
-    "Shahid",
-    "A martyr: someone who gives his life for the sake of Allah."
-   ],
-   "think": "Abdullah cried because he had only one life to give for Allah. What does that tell us about how much he loved Allah?"
-  },
-  {
-   "v": 19,
-   "when": "About 19 AH",
-   "pg": "31–32",
-   "title": "A kiss for every prisoner",
+   "when": "In Umar's time",
+   "title": "Not for half a kingdom",
    "art": "hf_cover",
+   "ssrc": "Siyar 2/14 (a report that is not sound)",
    "quotes": [
     {
-     "ar": "عدو من أعداء الله، أقبل رأسه فيخلي عني وعن أسارى المسلمين جميعاً، لا ضير في ذلك علي",
-     "en": "An enemy of Allah: I kiss his head, and he sets me free, and all the Muslim prisoners too. There is no harm to me in that.",
-     "by": "Abdullah ibn Hudhafah, to himself"
+     "ar": "لَوْ أَعْطَيْتَنِي جَمِيْعَ مَا تَمْلِكُ، وَجَمِيْعَ مُلْكِ العَرَبِ مَا رَجَعْتُ عَنْ دِيْنِ مُحَمَّدٍ طَرْفَةَ عَيْنٍ",
+     "en": "If you gave me all that you own, and all the kingdom of the Arabs, I would not turn back from the religion of Muhammad for the blink of an eye.",
+     "by": "Abdullah, as the historians tell (Siyar 2/14) · a report that is not sound"
     }
    ],
-   "kid": "Caesar was amazed. He said: Will you kiss my head, and I will let you go? Abdullah asked: And all the Muslim prisoners too? Caesar said: And all the Muslim prisoners too. Abdullah said to himself: {q} So he went close and kissed his head. Caesar ordered all the Muslim prisoners to be gathered and handed over to him. When Abdullah came back to Umar ibn al-Khattab and told him what had happened, Umar was overjoyed. When he looked at all the freed prisoners, he said: Every Muslim ought to kiss the head of Abdullah ibn Hudhafah, and I will be the first. Then he stood up and kissed his head.",
-   "adult": "The tyrant said: will you kiss my head, and I will let you go? Abdullah said to him: and all the Muslim prisoners too? He said: and all the Muslim prisoners too. Abdullah said: I said to myself: {q} Then he came near him and kissed his head, and the king of the Romans ordered that all the Muslim prisoners be gathered for him, and they were handed over to him. Abdullah ibn Hudhafah came to Umar ibn al-Khattab and told him his news. Al-Faruq was overjoyed with it, and when he looked at the prisoners he said: every Muslim ought to kiss the head of Abdullah ibn Hudhafah, and I will be the first to do it. Then he stood and kissed his head.",
+   "kid": "The historians tell that the king offered him half his kingdom if he would leave his faith. Abdullah answered: {q}",
+   "adult": "The historians tell that the Roman ruler offered him a share of his kingdom if he would become a Christian. He answered: {q} None of the chains of this story is sound, though several writers agree on its outline.",
    "word": [
-    "Hikma",
-    "Wisdom: knowing the best thing to do."
+    "Blink",
+    "Closing and opening your eyes very quickly."
    ],
-   "think": "Abdullah did something he did not like, to free all the Muslim prisoners. Why was that a wise choice?"
+   "think": "What is worth more to you than any present?",
+   "pg": ""
+  },
+  {
+   "v": 19,
+   "when": "In Umar's time",
+   "title": "Freedom for the others",
+   "art": "ar_caravan",
+   "ssrc": "Siyar 2/14; al-Isti'ab 3/890; Ibn Sa'd 4/144",
+   "quotes": [
+    {
+     "ar": "حَقٌّ عَلَى كُلِّ مُسْلِمٍ أَنْ يُقَبِّلَ رَأْسَ ابْنِ حُذَافَةَ، وَأَنَا أَبْدَأُ",
+     "en": "Every Muslim ought to kiss the head of Ibn Hudhafah, and I will begin.",
+     "by": "Umar, as the historians tell (Siyar 2/14) · a report that is not sound"
+    }
+   ],
+   "kid": "The historians tell that the king said: kiss my head, and I will let you go. Abdullah agreed only when all the Muslim prisoners would go free too. When they came home, Umar said: {q} And he kissed his head.",
+   "adult": "In the same telling the ruler asked him to kiss his head in return for his freedom, and he agreed on condition that the other Muslim prisoners be freed with him. Umar, hearing of it, said: {q} Al-Waqidi tells it differently: that Umar wrote about him and he was let go.",
+   "word": [
+    "Condition",
+    "Something that must happen before you agree."
+   ],
+   "think": "When have you done something hard to help others?",
+   "pg": ""
+  },
+  {
+   "v": 30,
+   "when": "In Uthman's time",
+   "title": "At rest in Egypt",
+   "art": "su_road",
+   "ssrc": "al-Isti'ab 3/891; al-Isabah 4/52; Siyar 2/16",
+   "quotes": [],
+   "kid": "Abdullah died in Egypt, far from the city where he was born. He is remembered as a brave messenger with a cheerful heart.",
+   "adult": "Abdullah ibn Hudhafah died in Egypt in the caliphate of Uthman and was buried there.",
+   "word": [
+    "Cheerful",
+    "Happy and full of smiles."
+   ],
+   "think": "How do you want people to remember you?",
+   "pg": ""
   }
  ],
  "lessons": [
   {
-   "t": "Be ready when you are needed",
-   "d": "\"Send us wherever you wish.\""
+   "t": "Be brave with the truth",
+   "d": "He carried the Prophet's ﷺ letter to a mighty king."
   },
   {
-   "t": "Do a job exactly as you were told",
-   "d": "He carried the Prophet's ﷺ letter on the long road to Persia."
+   "t": "Joke with care",
+   "d": "A joke must never push people into danger."
   },
   {
-   "t": "Allah tells His Prophet ﷺ the unseen",
-   "d": "The Prophet ﷺ knew Kisra had been killed, far away."
+   "t": "Obey only in what is right",
+   "d": "No one may be obeyed in disobeying Allah."
   },
   {
-   "t": "Never sell your faith",
-   "d": "Not for half a kingdom, not for anything."
+   "t": "Stay firm",
+   "d": "He would not give up his faith."
   },
   {
    "t": "Think of others",
-   "d": "He agreed to the kiss only if all the prisoners were freed."
+   "d": "It is told that he would not be freed alone."
   }
  ],
  "quiz": [
   {
-   "q": "Which king did Abdullah carry the Prophet's ﷺ letter to?",
+   "q": "To which king did Abdullah carry the Prophet's ﷺ letter?",
    "o": [
-    "Caesar",
-    "Kisra, the king of Persia",
+    "Kisra of Persia",
     "The Najashi",
-    "The king of Egypt"
+    "The king of Yemen",
+    "The ruler of Egypt"
    ],
-   "a": 1,
-   "why": "He was chosen to carry the letter to Kisra."
+   "a": 0,
+   "why": "Al-Bukhari tells it."
   },
   {
    "q": "What did Kisra do with the letter?",
    "o": [
-    "Tore it up",
-    "Kissed it",
     "Kept it",
-    "Sent it back"
+    "Tore it up",
+    "Sent gifts",
+    "Hid it"
    ],
-   "a": 0,
-   "why": "The Prophet ﷺ prayed that they be torn to pieces too."
+   "a": 1,
+   "why": "He tore it when he had read it."
   },
   {
-   "q": "What happened to Kisra?",
+   "q": "What did Abdullah tell the soldiers, as a joke?",
    "o": [
-    "He became Muslim",
-    "He came to Madinah",
-    "His own son killed him",
-    "He lived for ever"
+    "To run home",
+    "To sleep",
+    "To jump into a fire",
+    "To sing"
    ],
    "a": 2,
-   "why": "The Prophet ﷺ told the two messengers about it before the news arrived."
+   "why": "Then he said he was only joking."
   },
   {
-   "q": "Why did Abdullah cry in front of Caesar?",
+   "q": "Whom must we not obey?",
    "o": [
-    "He was scared",
-    "He missed home",
-    "He was hungry",
-    "He wished he had more lives to give for Allah"
+    "Our parents",
+    "A teacher",
+    "A friend",
+    "Someone who tells us to disobey Allah"
    ],
    "a": 3,
-   "why": "He wished he had as many lives as hairs on his body."
+   "why": "The Prophet ﷺ said so."
   },
   {
-   "q": "What did Umar do when Abdullah came back?",
+   "q": "Where was Abdullah buried?",
    "o": [
-    "Kissed his head",
-    "Made him a governor",
-    "Gave him gold",
-    "Sent him away"
+    "In Egypt",
+    "In Makkah",
+    "In Persia",
+    "In Abyssinia"
    ],
    "a": 0,
-   "why": "Umar said every Muslim should kiss his head, and did it first."
+   "why": "He died there in Uthman's time."
   }
  ],
  "order": [
   {
-   "t": "Letters to the kings",
-   "y": "About 6 AH"
+   "t": "Early, and far from home",
+   "y": "About 7 BH"
   },
   {
-   "t": "In the palace of Kisra",
-   "y": "About 6 AH"
-  },
-  {
-   "t": "The two messengers from Yemen",
+   "t": "A letter for a king",
    "y": "About 7 AH"
   },
   {
-   "t": "A prisoner of Caesar",
-   "y": "About 19 AH"
+   "t": "A joke around the fire",
+   "y": "9 AH"
   },
   {
-   "t": "A kiss for every prisoner",
-   "y": "About 19 AH"
+   "t": "Taken by the Romans",
+   "y": "19 AH"
+  },
+  {
+   "t": "At rest in Egypt",
+   "y": "Uthman's time"
   }
  ],
  "orderShow": [
