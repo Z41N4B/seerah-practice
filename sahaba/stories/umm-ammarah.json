@@ -6,99 +6,331 @@
  "died": 15,
  "noAge": true,
  "rad": "رضي الله عنها",
+ "src": "From Musnad Ahmad, Jami' al-Tirmidhi, the Sira of Ibn Hisham, al-Maghazi of al-Waqidi and Siyar A'lam al-Nubala",
+ "tnote": "Written from the classical books, in simple words: Musnad Ahmad (15798 and 27060), Jami' al-Tirmidhi (3211 and 785), the Sira of Ibn Hisham (volume 1, pages 466–467), al-Maghazi of al-Waqidi (volume 1, pages 268–273 and volume 2, page 735), Usd al-Ghabah (volume 2, page 675) and Siyar A'lam al-Nubala (volume 2, pages 278–281). We found nothing about her in Sahih al-Bukhari or Sahih Muslim. Most of the details about Uhud and al-Hudaybiyah come from al-Waqidi, whom the scholars of hadith do not rely on, so they are told as reports. The books do not say when she was born or when she died, so the years in the app are only a guess. Her name is also read Nasibah.",
  "cover": {
   "art": "ua_cover",
-  "kid": "Meet Umm Ammarah, one of the bravest women of the Ansar! She was one of only two women at the great pledge of al-Aqabah, and at the Battle of Uhud, when danger came close to the Prophet ﷺ, she stood by him to protect him. It is reported that he said: {q} Come and follow her story, one scene at a time.",
-  "adult": "Nusaybah bint Ka'b, Umm Ammarah, of Banu Mazin ibn an-Najjar, was one of the two women who gave the pledge at the second Aqabah, and her courage at Uhud became famous. She took part in other campaigns, and after the Prophet ﷺ went to al-Yamamah, where her son Habib had been killed by Musaylimah. Of Uhud it is reported that the Prophet ﷺ said: {q}",
+  "quotes": [],
+  "kid": "Meet Umm Ammarah, a brave woman of Madinah! At the Battle of Uhud she stood by the Prophet ﷺ to protect him. Later she asked him a very good question. Come and follow her story.",
+  "adult": "Nusaybah bint Ka'b, Umm Ammarah, was a woman of the Ansar from Banu Mazin. She was at the pledge of al-Aqabah, became famous for her courage at Uhud, and went out again at al-Yamamah.",
   "facts": [
-   "One of two women at the second pledge of al-Aqabah",
-   "Defended the Prophet ﷺ at Uhud",
-   "Mother of Habib ibn Zayd",
-   "Fought at al-Yamamah"
-  ],
-  "quotes": [
-   {
-    "ar": "مَا الْتَفَتُّ يَمِينًا وَلَا شِمَالًا إِلَّا وَأَنَا أَرَاهَا تُقَاتِلُ دُونِي",
-    "en": "I did not turn right or left without seeing her fighting to protect me.",
-    "by": "The Prophet ﷺ, on the day of Uhud (a report in Ibn Sa'd, al-Tabaqat al-Kubra)"
-   }
+   "One of two women at the pledge of al-Aqabah",
+   "Stood by the Prophet ﷺ at Uhud",
+   "Mother of Habib and Abd Allah",
+   "Went to al-Yamamah"
   ]
  },
  "scenes": [
   {
    "v": -1,
-   "when": "About 1 BH (worked out: the second pledge of al-Aqabah)",
-   "title": "A pledge at night",
+   "when": "Al-Aqabah, before the Hijra",
+   "title": "A secret night",
    "art": "aqaba",
+   "ssrc": "Musnad Ahmad 15798; the Sira of Ibn Hisham 1/466",
    "quotes": [
     {
-     "ar": "وَمَعَنَا امْرَأَتَانِ مِنْ نِسَائِنَا: نُسَيْبَةُ بِنْتُ كَعْبٍ، أُمُّ عُمَارَةَ … وَأَسْمَاءُ بِنْتُ عَمْرِو بْنِ عَدِيٍّ",
-     "en": "And with us were two of our women: Nusaybah bint Ka'b, Umm Ammarah … and Asma bint Amr ibn Adi.",
-     "by": "Ka'b ibn Malik (a report in Sirat Ibn Hisham, from Ibn Ishaq)"
+     "ar": "وَمَعَنَا امْرَأَتَانِ مِنْ نِسَائِهِمْ نَسِيبَةُ بِنْتُ كَعْبٍ أُمُّ عُمَارَةَ",
+     "en": "With us were two of their women: Nusaybah bint Ka'b, Umm Ammarah.",
+     "by": "Ka'b ibn Malik (Musnad Ahmad 15798, graded good)"
+    },
+    {
+     "ar": "اذْهَبْنَ فَقَدْ بَايَعَتْكُنَّ",
+     "en": "Go, for I have accepted your pledge.",
+     "by": "The Prophet ﷺ, to the two women, as it is told (Ibn Hisham 1/466)"
     }
    ],
-   "kid": "One night during the Hajj season, seventy-three men from Madinah crept quietly out of their camp at Mina to meet the Prophet ﷺ at a place called al-Aqabah, and promised to protect him if he came to Madinah. Ka'b ibn Malik said: {q} Umm Ammarah was one of only two women there, and she kept her promise all her life.",
-   "adult": "At the second pledge of al-Aqabah, the Muslims of Yathrib slipped out of their camp by night to meet the Prophet ﷺ in the valley by al-Aqabah. Ka'b ibn Malik said: we were seventy-three men, {q} Nusaybah came with her husband Zayd ibn Asim and her sons, and pledged herself to the cause.",
+   "kid": "One night near Makkah, people from Madinah crept out quietly to meet the Prophet ﷺ. They promised to protect him. One of them said: {q} The Prophet ﷺ did not shake women's hands. It is told that he said to them: {q}",
+   "adult": "At al-Aqabah the men of Madinah slipped out by night to pledge to protect the Prophet ﷺ. Ka'b ibn Malik counts about seventy of them, and says: {q} The other woman was Asma bint Amr. The Prophet ﷺ did not shake hands with women; when they agreed, it is told that he said: {q}",
    "word": [
-    "Bay'ah",
-    "A pledge: a solemn promise."
+    "Pledge",
+    "A serious promise."
    ],
-   "think": "Umm Ammarah kept her promise to the Prophet ﷺ all her life. Why is keeping promises so important?",
+   "think": "What promise is important to you?",
    "pg": ""
   },
   {
    "v": 3,
-   "when": "About 3 AH (worked out: the Battle of Uhud)",
-   "title": "A shield at Uhud",
+   "when": "Uhud, early in the day",
+   "title": "Water for the wounded",
    "art": "ar_uhud",
+   "ssrc": "al-Maghazi of al-Waqidi 1/268",
    "quotes": [
     {
-     "ar": "مَا الْتَفَتُّ يَمِينًا وَلَا شِمَالًا إِلَّا وَأَنَا أَرَاهَا تُقَاتِلُ دُونِي",
-     "en": "I did not turn right or left without seeing her fighting to protect me.",
-     "by": "The Prophet ﷺ, on the day of Uhud (a report in Ibn Sa'd, al-Tabaqat al-Kubra) · a weak report"
+     "ar": "خَرَجْت أَوّلَ النّهَارِ إلَى أُحُدٍ، وَأَنَا أَنْظُرُ مَا يَصْنَعُ النّاسُ، وَمَعِي سِقَاءٌ فِيهِ مَاءٌ",
+     "en": "I went out to Uhud early in the day, watching what the people were doing, and I had a water skin with water in it.",
+     "by": "Umm Ammarah, al-Waqidi, a weak source, as it is told"
     }
    ],
-   "kid": "At the Battle of Uhud, Umm Ammarah came to bring water to the thirsty fighters and to look after the wounded. But when the Muslims were in trouble and enemies came close to the Prophet ﷺ, she stood near him with her husband and sons and helped to protect him, and she was wounded many times. It is reported that the Prophet ﷺ said: {q}",
-   "adult": "Umm Ammarah went out to Uhud to give water to the fighters and tend the wounded. When the archers left their post and the Muslims were routed, and the enemy pressed towards the Prophet ﷺ, she joined the few who stood around him, with her husband and her sons, and was wounded many times, one deep wound in her shoulder taking a year to heal. Umar is reported to have heard the Prophet ﷺ say: {q} (Reports in the books of history.)",
+   "kid": "When the Battle of Uhud came, Umm Ammarah went with her family. She took water for people who were hurt. It is told that she said: {q}",
+   "adult": "She went out to Uhud with her husband and her two sons, carrying an old water skin to give drink to the wounded. She is reported to have said: {q}",
    "word": [
-    "Shaja'ah",
-    "Courage: being brave for what is right."
+    "Water skin",
+    "A bag made of leather for carrying water."
    ],
-   "think": "Umm Ammarah protected the Prophet ﷺ when it was most dangerous. Who do you think needs your help and protection?",
+   "think": "How can you help people who are tired or hurt?",
+   "pg": ""
+  },
+  {
+   "v": 3,
+   "when": "Uhud, the hard hour",
+   "title": "A shield for the Prophet ﷺ",
+   "art": "tl_shield",
+   "ssrc": "al-Maghazi of al-Waqidi 1/270",
+   "quotes": [
+    {
+     "ar": "وَأَنَا وَابْنَايَ وَزَوْجِي بَيْنَ يَدَيْهِ نَذُبّ عَنْهُ",
+     "en": "My two sons, my husband and I were in front of him, defending him.",
+     "by": "Umm Ammarah, al-Waqidi, a weak source, as it is told"
+    },
+    {
+     "ar": "أَلْقِ تُرْسَك إلَى مَنْ يُقَاتِلُ",
+     "en": "Throw your shield to someone who is fighting!",
+     "by": "The Prophet ﷺ, al-Waqidi, a weak source, as it is told"
+    }
+   ],
+   "kid": "Then the battle went badly, and only a few stayed near the Prophet ﷺ. It is told that she said: {q} She had no shield. The Prophet ﷺ saw a man leaving with one, and called: {q} She picked it up and used it to guard the Prophet ﷺ.",
+   "adult": "When the Muslims were driven back and fewer than ten were left around the Prophet ﷺ, she reports: {q} He saw that she had no shield, and called to a man who was leaving: {q} She took it up and shielded the Prophet ﷺ with it.",
+   "word": [
+    "Shield",
+    "Something held in front to keep a person safe."
+   ],
+   "think": "Who would you stand by when things are hard?",
+   "pg": ""
+  },
+  {
+   "v": 3,
+   "when": "Uhud, in the battle",
+   "title": "Bandages for her son",
+   "art": "ms2_banner",
+   "ssrc": "al-Maghazi of al-Waqidi 1/270–271",
+   "quotes": [
+    {
+     "ar": "وَمَنْ يُطِيقُ مَا تُطِيقِينَ يَا أُمّ عُمَارَةَ",
+     "en": "And who can bear what you bear, Umm Ammarah?",
+     "by": "The Prophet ﷺ, al-Waqidi, a weak source, as it is told"
+    }
+   ],
+   "kid": "Her son Abd Allah was hurt. Umm Ammarah had cloths ready. She tied up his wound and told him to get up and carry on. The Prophet ﷺ was watching. It is told that he said: {q}",
+   "adult": "Her son Abd Allah was wounded and the bleeding would not stop. She came with bandages she had prepared, bound the wound while the Prophet ﷺ stood watching, and told her son to get up and go on. It is told that the Prophet ﷺ said: {q}",
+   "word": [
+    "Bear",
+    "To carry something heavy or hard without giving up."
+   ],
+   "think": "Who looks after you when you are hurt?",
+   "pg": ""
+  },
+  {
+   "v": 3,
+   "when": "Uhud",
+   "title": "Together in Paradise",
+   "art": "night",
+   "ssrc": "al-Maghazi of al-Waqidi 1/273",
+   "quotes": [
+    {
+     "ar": "اللهُمّ اجْعَلْهُمْ رُفَقَائِي فِي الْجَنّةِ",
+     "en": "O Allah, make them my companions in Paradise.",
+     "by": "The Prophet ﷺ, al-Waqidi, a weak source, as it is told"
+    },
+    {
+     "ar": "مَا أُبَالِي مَا أَصَابَنِي مِنْ الدّنْيَا",
+     "en": "I do not mind now what happens to me in this world.",
+     "by": "Umm Ammarah, al-Waqidi, a weak source, as it is told"
+    }
+   ],
+   "kid": "The Prophet ﷺ asked Allah to bless her family. She asked him to pray that they would be with him in Paradise. It is told that he prayed: {q} Then she said: {q}",
+   "adult": "The Prophet ﷺ is reported to have asked Allah's blessing on her household. She asked him to pray that they might be with him in Paradise, and he said: {q} She answered: {q}",
+   "word": [
+    "Paradise",
+    "The beautiful home Allah promises to good people."
+   ],
+   "think": "What would you ask Allah for?",
+   "pg": ""
+  },
+  {
+   "v": 3,
+   "when": "After Uhud",
+   "title": "How is she?",
+   "art": "us_lamp",
+   "ssrc": "al-Maghazi of al-Waqidi 1/270",
+   "quotes": [
+    {
+     "ar": "مَا وَصَلَ إلَى بَيْتِهِ حَتّى أَرْسَلَ إلَيْهَا عَبْدَ اللهِ بْنَ كَعْبٍ الْمَازِنِيّ يَسْأَلُ عَنْهَا",
+     "en": "Before he reached his house, he sent Abd Allah ibn Ka'b al-Mazini to her to ask how she was.",
+     "by": "Umm Ammarah's story, al-Waqidi, a weak source, as it is told"
+    }
+   ],
+   "kid": "Umm Ammarah had many wounds, and one took a whole year to get better. The Prophet ﷺ did not forget her. It is told: {q} He was glad to hear that she was safe.",
+   "adult": "She came home with many wounds; the worst, on her shoulder, was treated for a year. When the army set out again to Hamra al-Asad she tried to go but could not, because of the bleeding. On the Prophet's ﷺ return, it is told: {q} He was glad to learn that she was safe.",
+   "word": [
+    "Wound",
+    "A hurt on the body."
+   ],
+   "think": "Who could you ask about today?",
+   "pg": ""
+  },
+  {
+   "v": 7,
+   "when": "Makkah, 7 AH",
+   "title": "A journey to the Ka'bah",
+   "art": "sh_cover",
+   "ssrc": "al-Maghazi of al-Waqidi 2/735",
+   "quotes": [
+    {
+     "ar": "شَهِدْت عُمْرَةَ الْقَضِيّةِ مَعَ رَسُولِ اللهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ وَكُنْت قَدْ شَهِدْت الْحُدَيْبِيَةَ",
+     "en": "I was at the Umrah of al-Qada with the Messenger of Allah ﷺ, and I had been at al-Hudaybiyah.",
+     "by": "Umm Ammarah, al-Waqidi, a weak source, as it is told"
+    }
+   ],
+   "kid": "One year the Muslims could not get to the Ka'bah. They stopped at a place called al-Hudaybiyah. The next year they went again. Umm Ammarah was there both times. It is told that she said: {q}",
+   "adult": "She was with the Muslims at al-Hudaybiyah, where they were kept from the Ka'bah, and again the following year when they returned to make that Umrah. She is reported to have said: {q} She remembered seeing the Prophet ﷺ reach the Ka'bah on his camel.",
+   "word": [
+    "Umrah",
+    "A visit to the Ka'bah with special acts of worship."
+   ],
+   "think": "Have you waited a long time for something good?",
+   "pg": ""
+  },
+  {
+   "v": 7,
+   "when": "In Madinah, the year is not told",
+   "title": "What about women?",
+   "art": "learn",
+   "ssrc": "Jami' al-Tirmidhi 3211",
+   "quotes": [
+    {
+     "ar": "مَا أَرَى كُلَّ شَيْءٍ إِلَّا لِلرِّجَالِ وَمَا أَرَى النِّسَاءَ يُذْكَرْنَ بِشَيْءٍ",
+     "en": "I see that everything is for men, and I do not see women mentioned at all.",
+     "by": "Umm Ammarah, to the Prophet ﷺ (al-Tirmidhi 3211, graded good)"
+    }
+   ],
+   "kid": "Umm Ammarah had a question. She went to the Prophet ﷺ and said: {q} Then Allah sent down a verse of the Qur'an that speaks of both men and women.",
+   "adult": "At-Tirmidhi tells that she came to the Prophet ﷺ and said: {q} Then the verse of Surat al-Ahzab (33:35) was revealed, naming Muslim men and Muslim women, believing men and believing women, side by side.",
+   "word": [
+    "Verse",
+    "A part of the Qur'an."
+   ],
+   "think": "What question would you like to ask?",
+   "pg": ""
+  },
+  {
+   "v": 8,
+   "when": "In Madinah, the year is not told",
+   "title": "A guest at her home",
+   "art": "ar_food",
+   "ssrc": "Musnad Ahmad 27060; Jami' al-Tirmidhi 785",
+   "quotes": [
+    {
+     "ar": "الصَّائِمُ إِذَا أُكِلَ عِنْدَهُ، صَلَّتْ عَلَيْهِ الْمَلَائِكَةُ",
+     "en": "When food is eaten near a fasting person, the angels pray for that person.",
+     "by": "The Prophet ﷺ (Musnad Ahmad 27060; al-Tirmidhi grades it good and sound, others call it weak)"
+    }
+   ],
+   "kid": "The Prophet ﷺ visited Umm Ammarah. She brought him food. He asked her to eat too, but she was fasting. It is told that he said: {q}",
+   "adult": "The Prophet ﷺ visited her and she set food before him. When he invited her to eat, she said that she was fasting. It is told that he said: {q}",
+   "word": [
+    "Fasting",
+    "Not eating or drinking from dawn to sunset, for Allah."
+   ],
+   "think": "How can you be kind to someone who is fasting?",
+   "pg": ""
+  },
+  {
+   "v": 11,
+   "when": "The time of Musaylimah",
+   "title": "Her son Habib",
+   "art": "ub_letter",
+   "ssrc": "The Sira of Ibn Hisham 1/466–467; Usd al-Ghabah 2/675",
+   "quotes": [
+    {
+     "ar": "أَتَشْهَدُ أَنَّ مُحَمَّدًا رَسُولُ اللَّهِ؟ فَيَقُولُ: نَعَمْ، فَيَقُولُ: أَفَتَشْهَدُ أَنِّي رَسُولُ اللَّهِ؟ فَيَقُولُ: لَا أَسْمَعُ",
+     "en": "'Do you bear witness that Muhammad is the Messenger of Allah?' Habib said: 'Yes.' 'Do you bear witness that I am the messenger of Allah?' He said: 'I do not hear.'",
+     "by": "Musaylimah and Habib, as it is told (Ibn Hisham 1/466)"
+    }
+   ],
+   "kid": "A man called Musaylimah said he was a prophet. It was not true. He got hold of Umm Ammarah's son Habib and asked him: {q} Habib would not say it, and Musaylimah killed him.",
+   "adult": "Musaylimah falsely claimed to be a prophet. It is told that the Prophet ﷺ had sent her son Habib to him. Musaylimah held him and asked again and again: {q} Habib held firm to the truth, and Musaylimah killed him.",
+   "word": [
+    "Truth",
+    "What is really so."
+   ],
+   "think": "Why is it brave to keep to the truth?",
    "pg": ""
   },
   {
    "v": 12,
-   "when": "About 11 AH to 12 AH (worked out: al-Yamamah)",
-   "title": "At al-Yamamah",
-   "art": "ys_cover",
-   "kid": "Umm Ammarah's son, Habib ibn Zayd, was sent by the Prophet ﷺ with a letter to Musaylimah, the man who falsely said he was a prophet. Musaylimah killed Habib because he would not say Musaylimah was a prophet. Later, when the Muslims went to fight Musaylimah at al-Yamamah, Umm Ammarah went too, although she was older. She was badly hurt and lost her hand, but she was patient. She lived on for some years after.",
-   "adult": "Her son Habib ibn Zayd was sent by the Prophet ﷺ to Musaylimah the Liar, who had him killed when he refused to acknowledge him as a prophet. When Abu Bakr sent the army against Musaylimah, Umm Ammarah went to al-Yamamah, though no longer young. She received many wounds and lost her hand, and bore it with patience. (Reports in the books of history.) She lived some years more, and died in the time of the rightly guided caliphs; the year is not known.",
-   "word": [
-    "Thabat",
-    "Standing firm."
+   "when": "Al-Yamamah, 12 AH",
+   "title": "To al-Yamamah",
+   "art": "sd_banner",
+   "ssrc": "The Sira of Ibn Hisham 1/467; Siyar 2/281",
+   "quotes": [
+    {
+     "ar": "فَخَرَجَتْ إلَى الْيَمَامَةِ مَعَ الْمُسْلِمِينَ، فَبَاشَرَتْ الْحَرْبَ بِنَفْسِهَا",
+     "en": "So she went out to al-Yamamah with the Muslims and took part in the fighting herself.",
+     "by": "Ibn Ishaq, as it is told (Ibn Hisham 1/467)"
+    },
+    {
+     "ar": "فَلَقَدْ رُئِيَ أَبُو بَكْرٍ -رَضِيَ اللهُ عَنْهُ- وَهُوَ خَلِيْفَةٌ يَأْتِيهَا يَسْأَلُ عَنْهَا",
+     "en": "Abu Bakr, may Allah be pleased with him, who was then the caliph, was seen coming to her to ask how she was.",
+     "by": "A report in Siyar 2/281, as it is told"
+    }
    ],
-   "think": "Umm Ammarah stayed strong even after losing her son. Where do you think her strength came from?",
+   "kid": "Later the Muslims went to fight Musaylimah at al-Yamamah. {q} Musaylimah was defeated. It is told that she came home badly hurt and had lost a hand. {q}",
+   "adult": "When the Muslims marched against Musaylimah, Ibn Ishaq relates: {q} She stayed until Musaylimah was killed, and came back with many wounds; other reports add that she lost a hand. {q}",
+   "word": [
+    "Caliph",
+    "A leader of the Muslims after the Prophet ﷺ."
+   ],
+   "think": "Who checks on you when you are not well?",
+   "pg": ""
+  },
+  {
+   "v": 14,
+   "when": "When Umar was caliph",
+   "title": "A fine cloak",
+   "art": "zh_gift",
+   "ssrc": "Siyar 2/281; al-Maghazi of al-Waqidi 1/271",
+   "quotes": [
+    {
+     "ar": "أُتِيَ عُمَرُ بنُ الخَطَّابِ بِمُرُوْطٍ فِيْهَا مِرْطٌ جَيِّدٌ، فَبَعَثَ بِهِ إِلَى أُمِّ عُمَارَةَ",
+     "en": "Some cloaks were brought to Umar ibn al-Khattab, among them a fine one, and he sent it to Umm Ammarah.",
+     "by": "A report in Siyar 2/281, as it is told"
+    }
+   ],
+   "kid": "Years later, Umar was the leader. {q} He had not forgotten how brave she was at Uhud.",
+   "adult": "{q} It is told that some suggested giving it to the new wife of Umar's son, but Umar said that Umm Ammarah had more right to it, and recalled what the Prophet ﷺ had said about her at Uhud.",
+   "word": [
+    "Cloak",
+    "A loose piece of clothing worn over other clothes."
+   ],
+   "think": "How can we honour people who did good?",
    "pg": ""
   }
  ],
  "lessons": [
   {
-   "t": "Keep your promises",
-   "d": "She was true to her pledge at al-Aqabah."
+   "t": "Keep your promise",
+   "d": "She promised at al-Aqabah and stood by it."
+  },
+  {
+   "t": "Help where you can",
+   "d": "She brought water and bandages."
   },
   {
    "t": "Be brave for what is right",
-   "d": "She protected the Prophet ﷺ at Uhud."
+   "d": "She stayed near the Prophet ﷺ when it was hard."
   },
   {
-   "t": "Stand firm",
-   "d": "She stayed strong through loss."
+   "t": "Ask good questions",
+   "d": "She asked why women were not mentioned."
+  },
+  {
+   "t": "Keep to the truth",
+   "d": "Her son Habib would not say what was false."
   }
  ],
  "quiz": [
   {
-   "q": "How many women were at the second pledge of al-Aqabah?",
+   "q": "How many women were at the pledge of al-Aqabah?",
    "o": [
     "Ten",
     "Two",
@@ -109,47 +341,77 @@
    "why": "Umm Ammarah was one of them."
   },
   {
-   "q": "What did Umm Ammarah do at Uhud?",
+   "q": "What did she carry to Uhud for the wounded?",
    "o": [
-    "She protected the Prophet ﷺ",
-    "She stayed home",
-    "She ran away",
-    "She hid"
-   ],
-   "a": 0,
-   "why": "She was wounded many times."
-  },
-  {
-   "q": "Who was Umm Ammarah's son, killed by Musaylimah?",
-   "o": [
-    "Anas",
-    "Zayd",
-    "Habib ibn Zayd",
-    "Usamah"
+    "A lamp",
+    "A book",
+    "Water",
+    "Gold"
    ],
    "a": 2,
-   "why": "He would not say Musaylimah was a prophet."
+   "why": "It is told that she took a water skin."
+  },
+  {
+   "q": "What did she ask the Prophet ﷺ to pray for?",
+   "o": [
+    "That they be with him in Paradise",
+    "A big house",
+    "Many camels",
+    "A long journey"
+   ],
+   "a": 0,
+   "why": "It is told that he prayed for just that."
+  },
+  {
+   "q": "What did she say she did not see mentioned?",
+   "o": [
+    "Children",
+    "Travellers",
+    "Farmers",
+    "Women"
+   ],
+   "a": 3,
+   "why": "Al-Tirmidhi tells it."
+  },
+  {
+   "q": "What was the name of her son who would not obey Musaylimah?",
+   "o": [
+    "Anas",
+    "Habib",
+    "Usamah",
+    "Zayd"
+   ],
+   "a": 1,
+   "why": "He kept to the truth."
   }
  ],
  "order": [
   {
-   "t": "A pledge at night",
-   "y": "About 1 BH"
+   "t": "A secret night",
+   "y": "Before the Hijra"
   },
   {
-   "t": "A shield at Uhud",
-   "y": "About 3 AH"
+   "t": "A shield for the Prophet ﷺ",
+   "y": "Uhud"
   },
   {
-   "t": "At al-Yamamah",
-   "y": "About 12 AH"
+   "t": "A journey to the Ka'bah",
+   "y": "7 AH"
+  },
+  {
+   "t": "To al-Yamamah",
+   "y": "12 AH"
+  },
+  {
+   "t": "A fine cloak",
+   "y": "Umar's time"
   }
  ],
  "orderShow": [
-  1,
   2,
-  0
- ],
- "src": "Great Women of Islam",
- "tnote": "Retold in simple words from Mahmood Ahmad Ghadanfar's English book Great Women of Islam. Where the Arabic words were found in the books of hadith and seerah, they are shown too."
+  4,
+  0,
+  3,
+  1
+ ]
 }

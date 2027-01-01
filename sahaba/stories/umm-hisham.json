@@ -6,155 +6,314 @@
  "died": 50,
  "noAge": true,
  "rad": "رضي الله عنها",
+ "src": "From Sahih al-Bukhari, Sahih Muslim, Musnad Ahmad, al-Mustadrak of al-Hakim, al-Tabaqat of Ibn Sa'd, al-Isti'ab and Siyar A'lam al-Nubala",
+ "tnote": "Written from the classical books, in simple words: Sahih al-Bukhari (4154), Sahih Muslim (872, 873 and 2496), Musnad Ahmad (23677, 24080 and 25182), al-Mustadrak (1050), al-Tabaqat of Ibn Sa'd (volume 1, page 183; volume 8, pages 19 and 325–326), al-Isti'ab (volume 4, pages 1801 and 1963) and Siyar A'lam al-Nubala (volume 2, pages 379–380). Only a little is told about Umm Hisham, so several scenes are about her father, Harithah. The visits to her grandmother, the families who stayed in his house, the houses he gave and the basket of dates are weaker reports, told as 'it is told'. That she was at the pledge of al-Ridwan is said by later scholars. The books do not say when she was born or when she died.",
  "cover": {
   "art": "uhs_cover",
-  "kid": "Meet Umm Hisham, the Prophet's ﷺ next-door neighbour in Madinah! Her family shared one oven with his family, and she learned a whole surah of the Qur'an just by listening to him on Fridays. She said: {q} Come and follow her story, one scene at a time.",
-  "adult": "Umm Hisham bint Harithah ibn an-Nu'man of Banu an-Najjar was the daughter of a generous Companion who gave the Prophet ﷺ house after house in Madinah, and she grew up as his neighbour. She is counted among those who gave the pledge under the tree, and was learned and careful in her religion. She said: {q}",
-  "facts": [
-   "The Prophet's ﷺ neighbour in Madinah",
-   "Daughter of Harithah ibn an-Nu'man",
-   "Learned Surah Qaf from the Prophet ﷺ",
-   "Gave the pledge under the tree"
-  ],
   "quotes": [
    {
-    "ar": "مَا حَفِظْتُ ق، إِلَّا مِنْ فِي رَسُولِ اللَّهِ ﷺ، يَخْطُبُ بِهَا كُلَّ جُمُعَةٍ",
-    "en": "I learned Surah Qaf by heart only from the mouth of the Messenger of Allah ﷺ, who used it in his sermon every Friday.",
-    "by": "Umm Hisham bint Harithah (Sahih Muslim 873)"
+    "ar": "لَقَدْ كَانَ تَنُّورُنَا وَتَنُّورُ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ وَاحِدًا",
+    "en": "Our oven and the oven of the Messenger of Allah ﷺ were one.",
+    "by": "Umm Hisham (Sahih Muslim 873)"
    }
+  ],
+  "kid": "Meet Umm Hisham! Her home in Madinah was very close to the Prophet's ﷺ home. She said: {q} She also learned a surah of the Qur'an by listening to him. Come and follow her story.",
+  "adult": "Umm Hisham bint Harithah was a woman of the Ansar, from the clan of an-Najjar in Madinah. She lived close to the Prophet ﷺ and learned Surah Qaf from his own mouth. She said: {q}",
+  "facts": [
+   "A neighbour of the Prophet ﷺ",
+   "Daughter of Harithah ibn an-Nu'man",
+   "Learned Surah Qaf from the Prophet ﷺ",
+   "Gave her pledge to the Prophet ﷺ"
   ]
  },
  "scenes": [
   {
    "v": 1,
-   "when": "About 1 AH (worked out: after the Hijrah)",
-   "title": "A generous father",
-   "art": "ub_house",
+   "when": "Madinah, after the Hijra",
+   "title": "A home that welcomed people",
+   "art": "aj_house",
+   "ssrc": "al-Isti'ab 4/1801; al-Tabaqat of Ibn Sa'd 1/183 and 8/325–326",
+   "quotes": [],
+   "kid": "Umm Hisham belonged to the Ansar, the helpers of Madinah. It is told that the Prophet ﷺ used to visit her grandmother and eat at her house. It is also told that when his family arrived from Makkah, they stayed in a house of her father, Harithah.",
+   "adult": "Her father was Harithah ibn an-Nu'man and her mother Umm Khalid. It is told that the Prophet ﷺ used to visit and eat with her father's mother, Ja'dah. It is also told that when his daughters, his wife Sawdah and the family of Abu Bakr arrived from Makkah, they were given rooms in a house of Harithah.",
+   "word": [
+    "Ansar",
+    "The people of Madinah who helped the Prophet ﷺ and those who moved there."
+   ],
+   "think": "How can you welcome someone who is new?",
+   "pg": ""
+  },
+  {
+   "v": 1,
+   "when": "Madinah, over the years",
+   "title": "House after house",
+   "art": "ad_house",
+   "ssrc": "Siyar 2/380; al-Tabaqat of Ibn Sa'd 8/19",
    "quotes": [
     {
-     "ar": "دَخَلْتُ الجَنَّةَ فَسَمِعْتُ فِيهَا قِرَاءَةً، قُلْتُ: مَنْ هَذَا؟ قَالُوا: حَارِثَةُ بْنُ النُّعْمَانِ، كَذَاكُمُ البِرُّ، كَذَاكُمُ البِرُّ",
-     "en": "I entered Paradise and heard someone reciting there. I asked: Who is this? They said: Harithah ibn an-Nu'man. That is what being good to your parents brings! That is what being good to your parents brings!",
-     "by": "The Prophet ﷺ (Musnad Ahmad 24080)"
+     "ar": "لَقَدِ اسْتَحْيَيْتُ مِنْ حَارِثَةَ مِمَّا يَتَحَوَّلُ لَنَا عَنْ مَنَازِلِهِ",
+     "en": "I have become shy before Harithah, because of how often he moves out of his houses for us.",
+     "by": "The Prophet ﷺ, as it is told (al-Waqidi, in Siyar 2/380)"
     }
    ],
-   "kid": "When the Prophet ﷺ came to Madinah, Umm Hisham's family lived right next door to the house where he was staying. Her father, Harithah ibn an-Nu'man, was rich and very generous: whenever the Prophet ﷺ needed a new home, Harithah gave him one of his own houses and moved somewhere else! Harithah was also very good to his mother. The Prophet ﷺ said: {q}",
-   "adult": "When the Prophet ﷺ stayed with Abu Ayyub after the Hijrah, the house of Harithah ibn an-Nu'man was next door, and Umm Hisham would cook and send food for the honoured guest. Harithah, a wealthy man who fought at Badr, gave the Prophet ﷺ several of his houses as he needed them for his household. (Reports in the books of seerah.) He was also known for his devotion to his mother. Aishah related that the Prophet ﷺ said: {q}",
+   "kid": "Harithah had houses near the Prophet's ﷺ home. It is told that when the Prophet's ﷺ family grew, Harithah moved out of a house and gave it to them, again and again. The Prophet ﷺ said: {q}",
+   "adult": "It is told that Harithah had several houses near the Prophet's ﷺ, and that each time the Prophet's ﷺ household grew, Harithah moved out of one of them for him. The Prophet ﷺ said: {q} It is also told that Harithah said that he and his wealth belonged to Allah and His Messenger.",
    "word": [
-    "Birr",
-    "Goodness, especially being good to your parents."
+    "Generous",
+    "Happy to give and share."
    ],
-   "think": "Harithah's kindness to his mother was mentioned by the Prophet ﷺ. How can you be good to your mother today?",
+   "think": "What could you share with someone who needs it?",
+   "pg": ""
+  },
+  {
+   "v": 1,
+   "when": "Madinah",
+   "title": "One oven for two homes",
+   "art": "si_dough",
+   "ssrc": "Sahih Muslim 873",
+   "quotes": [
+    {
+     "ar": "لَقَدْ كَانَ تَنُّورُنَا وَتَنُّورُ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ وَاحِدًا. سَنَتَيْنِ أَوْ سَنَةً وَبَعْضَ سَنَةٍ",
+     "en": "Our oven and the oven of the Messenger of Allah ﷺ were one, for two years, or a year and part of a year.",
+     "by": "Umm Hisham (Sahih Muslim 873)"
+    }
+   ],
+   "kid": "An oven is where bread is baked. Umm Hisham's family and the Prophet's ﷺ family shared one! She said: {q}",
+   "adult": "The two homes were so close in daily life that they shared a single oven. Umm Hisham remembered: {q} She was not sure of the exact length, and she said so.",
+   "word": [
+    "Neighbour",
+    "Someone who lives near you."
+   ],
+   "think": "What is one kind thing you can do for a neighbour?",
+   "pg": ""
+  },
+  {
+   "v": 2,
+   "when": "Madinah, on Fridays",
+   "title": "A surah learned by listening",
+   "art": "um_minaret",
+   "ssrc": "Sahih Muslim 872 and 873; al-Mustadrak 1/421",
+   "quotes": [
+    {
+     "ar": "مَا حَفِظْتُ ق إِلَّا مِنْ فِي رَسُولِ اللَّهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ يَقْرَأُ بِهَا فِي كُلِّ يَوْمِ جُمُعَةٍ",
+     "en": "I learned Surah Qaf by heart only from the mouth of the Messenger of Allah ﷺ, who recited it every Friday.",
+     "by": "Umm Hisham (al-Mustadrak 1/421; also in Sahih Muslim 873)"
+    }
+   ],
+   "kid": "On Fridays the Prophet ﷺ spoke to the people from the minbar, and he recited Surah Qaf. Umm Hisham listened again and again. She said: {q}",
+   "adult": "The Prophet ﷺ used to recite Surah Qaf on the minbar when he addressed the people on Friday. By listening week after week, Umm Hisham came to know it by heart. She said: {q}",
+   "word": [
+    "Minbar",
+    "The steps in a mosque where the speaker stands."
+   ],
+   "think": "Which surah would you like to learn by listening?",
    "pg": ""
   },
   {
    "v": 3,
-   "when": "About 1 AH to 3 AH (worked out: her early years as his neighbour)",
-   "title": "One oven, one surah",
-   "art": "ad_house",
+   "when": "Madinah (the year is not told)",
+   "title": "Her father heard in Paradise",
+   "art": "jh_garden",
+   "ssrc": "Musnad Ahmad 24080 and 25182",
    "quotes": [
     {
-     "ar": "وَكَانَ تَنُّورُنَا وَتَنُّورُ رَسُولِ اللَّهِ ﷺ وَاحِدًا",
-     "en": "Our oven and the oven of the Messenger of Allah ﷺ were one and the same.",
-     "by": "Umm Hisham (Sahih Muslim 873)"
+     "ar": "دَخَلْتُ الْجَنَّةَ فَسَمِعْتُ فِيهَا قِرَاءَةً، قُلْتُ: مَنْ هَذَا؟ قَالُوا: حَارِثَةُ بْنُ النُّعْمَانِ كَذَاكُمُ الْبِرُّ، كَذَاكُمُ الْبِرُّ",
+     "en": "I entered Paradise and heard reciting there. I asked: Who is this? They said: Harithah ibn an-Nu'man. Such is goodness to parents, such is goodness to parents!",
+     "by": "The Prophet ﷺ (Musnad Ahmad 24080, sound chain)"
     },
     {
-     "ar": "مَا حَفِظْتُ ق، إِلَّا مِنْ فِي رَسُولِ اللَّهِ ﷺ، يَخْطُبُ بِهَا كُلَّ جُمُعَةٍ",
-     "en": "I learned Surah Qaf by heart only from the mouth of the Messenger of Allah ﷺ, who used it in his sermon every Friday.",
-     "by": "Umm Hisham bint Harithah (Sahih Muslim 873)"
+     "ar": "وَكَانَ أَبَرَّ النَّاسِ بِأُمِّهِ",
+     "en": "And he was the best of people to his mother.",
+     "by": "A narrator of the hadith (Musnad Ahmad 25182)"
     }
    ],
-   "kid": "Umm Hisham's family and the Prophet's ﷺ family were such close neighbours that they baked their bread in the same oven! She said: {q} Every Friday, the Prophet ﷺ gave a talk in the mosque, and he often recited Surah Qaf. Umm Hisham listened carefully, week after week, until she knew it by heart. She said: {q}",
-   "adult": "For a year or two, she said, her family and the Prophet ﷺ shared a single oven: {q} And she learned Surah Qaf from his own recitation in the Friday sermon: {q} The surah, with its reminders of death, resurrection and the Day of Judgement, was one he often recited from the minbar.",
+   "kid": "The Prophet ﷺ had a dream about Umm Hisham's father. He said: {q} Harithah was very good to his mum. The report says: {q}",
+   "adult": "Aishah related that the Prophet ﷺ saw himself in Paradise in a dream. He said: {q} The report adds: {q}",
    "word": [
-    "Jumu'ah",
-    "Friday, and the Friday prayer with its sermon."
+    "Birr",
+    "Goodness, especially being good to your parents."
    ],
-   "think": "Umm Hisham learned a whole surah just by listening carefully. What could you learn by really listening at Jumu'ah?",
+   "think": "How can you be good to your mother today?",
+   "pg": ""
+  },
+  {
+   "v": 3,
+   "when": "Madinah (the year is not told)",
+   "title": "A greeting returned",
+   "art": "ms_lamp",
+   "ssrc": "Musnad Ahmad 23677",
+   "quotes": [
+    {
+     "ar": "فَإِنَّهُ جِبْرِيلُ وَقَدْ رَدَّ عَلَيْكَ السَّلَامَ",
+     "en": "That was Jibril, and he returned your greeting.",
+     "by": "The Prophet ﷺ, to Harithah (Musnad Ahmad 23677, sound chain)"
+    }
+   ],
+   "kid": "One day Harithah passed the Prophet ﷺ, who was sitting with someone. Harithah said salam and walked on. Later the Prophet ﷺ told him: {q} Jibril is the great angel!",
+   "adult": "Harithah told that he passed the Prophet ﷺ while Jibril was sitting with him. He greeted him and went on. When he came back, the Prophet ﷺ asked whether he had seen the one who was with him, and then said: {q}",
+   "word": [
+    "Salam",
+    "The greeting of peace."
+   ],
+   "think": "Who will you greet with salam today?",
    "pg": ""
   },
   {
    "v": 6,
-   "when": "About 6 AH (worked out: al-Hudaybiyyah)",
-   "title": "Under the tree",
+   "when": "Al-Hudaybiyyah, 6 AH",
+   "title": "The pledge under the tree",
    "art": "zk_tent",
-   "kid": "In 6 AH, at al-Hudaybiyyah, the Muslims promised under a tree to stand by the Prophet ﷺ, and Allah said in the Qur'an that He was pleased with them (Surat al-Fath 48:18). The book says Umm Hisham was one of those who gave this pledge. She was known for being very careful with her wudu and her prayers.",
-   "adult": "The English book counts Umm Hisham among those who gave the pledge of ar-Ridwan under the tree at al-Hudaybiyyah, with whom Allah declared Himself pleased (Surat al-Fath 48:18). It describes her as learned in her religion and especially careful about purity, wudu and prayer. The year of her death is not known.",
-   "word": [
-    "Wudu",
-    "Washing in the special way before prayer."
+   "ssrc": "al-Isti'ab 4/1963; Sahih al-Bukhari 4154; Sahih Muslim 2496",
+   "quotes": [
+    {
+     "ar": "أَنْتُمْ خَيْرُ أَهْلِ الْأَرْضِ",
+     "en": "You are the best of the people on earth.",
+     "by": "The Prophet ﷺ, to those at al-Hudaybiyyah (Sahih al-Bukhari 4154)"
+    },
+    {
+     "ar": "لَا يَدْخُلُ النَّارَ، إِنْ شَاءَ اللَّهُ، مِنْ أَصْحَابِ الشَّجَرَةِ، أَحَدٌ. الَّذِينَ بَايَعُوا تَحْتَهَا",
+     "en": "None of the people of the tree, who gave their pledge under it, will enter the Fire, if Allah wills.",
+     "by": "The Prophet ﷺ (Sahih Muslim 2496)"
+    }
    ],
-   "think": "Umm Hisham was careful with her wudu. Why do you think being clean is part of worship?",
+   "kid": "At al-Hudaybiyyah, Muslims gave a serious promise to the Prophet ﷺ under a tree. Scholars say Umm Hisham was one of them. The Prophet ﷺ told the people there: {q} He also said: {q}",
+   "adult": "Scholars say that Umm Hisham was among those who gave the pledge of al-Ridwan under the tree. The reports do not describe what she did there. The Prophet ﷺ said to the people that day: {q} And of all who gave that pledge he said: {q}",
+   "word": [
+    "Pledge",
+    "A serious promise."
+   ],
+   "think": "What good promise can you make and keep?",
+   "pg": ""
+  },
+  {
+   "v": 40,
+   "when": "Years later, when her father was old",
+   "title": "The basket of dates",
+   "art": "ub_dates",
+   "ssrc": "Siyar 2/379",
+   "quotes": [
+    {
+     "ar": "نَحْنُ نَكْفِيْكَ",
+     "en": "We can do it for you.",
+     "by": "His family, as it is told (Siyar 2/379)"
+    }
+   ],
+   "kid": "It is told that when Harithah was old and could not see, he tied a thread from his prayer place to his door. He kept dates beside him. When a poor person came, he followed the thread and gave the dates himself. His family said: {q} But he liked to give with his own hand.",
+   "adult": "It is told, through a broken chain, that after Harithah lost his sight he tied a thread from where he prayed to the door of his room and kept a basket of dates by him. When a poor person greeted him, he followed the thread to hand over the food himself. His family would say: {q}",
+   "word": [
+    "Charity",
+    "Giving to help others."
+   ],
+   "think": "What can you give with your own hand?",
    "pg": ""
   }
  ],
  "lessons": [
   {
-   "t": "Be good to your parents",
-   "d": "Her father's kindness to his mother was praised."
-  },
-  {
    "t": "Be a good neighbour",
-   "d": "They shared an oven with the Prophet ﷺ."
+   "d": "Umm Hisham's family shared an oven with the Prophet's ﷺ family."
   },
   {
-   "t": "Listen and learn",
-   "d": "She learned Surah Qaf by listening."
+   "t": "Listen well",
+   "d": "She learned Surah Qaf by listening on Fridays."
+  },
+  {
+   "t": "Share your home",
+   "d": "It is told that her father gave up his houses for others."
+  },
+  {
+   "t": "Be good to your parents",
+   "d": "Her father was known for his goodness to his mother."
+  },
+  {
+   "t": "Say salam",
+   "d": "Her father greeted the Prophet ﷺ, and Jibril returned the greeting."
   }
  ],
  "quiz": [
   {
-   "q": "Where did Umm Hisham live?",
+   "q": "What did Umm Hisham's family share with the Prophet's ﷺ family?",
    "o": [
-    "In Makkah",
-    "Next door to the Prophet ﷺ in Madinah",
-    "In Syria",
+    "A well",
+    "An oven",
+    "A camel",
+    "A garden"
+   ],
+   "a": 1,
+   "why": "She said their oven and his oven were one."
+  },
+  {
+   "q": "Which surah did she learn by heart from the Prophet ﷺ?",
+   "o": [
+    "Surah Yasin",
+    "Surah al-Mulk",
+    "Surah Qaf",
+    "Surah al-Kahf"
+   ],
+   "a": 2,
+   "why": "He recited it on Fridays."
+  },
+  {
+   "q": "Who was her father?",
+   "o": [
+    "Harithah ibn an-Nu'man",
+    "Abu Ayyub",
+    "Usayd ibn Hudayr",
+    "Zayd ibn Thabit"
+   ],
+   "a": 0,
+   "why": "She is called Umm Hisham bint Harithah."
+  },
+  {
+   "q": "What was her father known for with his mother?",
+   "o": [
+    "He wrote her poems",
+    "He took her on long trips",
+    "He built her a well",
+    "He was very good to her"
+   ],
+   "a": 3,
+   "why": "The Prophet ﷺ spoke of goodness to parents."
+  },
+  {
+   "q": "Where do scholars say Umm Hisham gave a pledge?",
+   "o": [
+    "On a ship",
+    "Under a tree",
+    "In a cave",
     "In Yemen"
    ],
    "a": 1,
-   "why": "Her family shared an oven with his."
-  },
-  {
-   "q": "Which surah did she learn from the Friday sermons?",
-   "o": [
-    "Surah Qaf",
-    "Surah Yasin",
-    "Surah al-Mulk",
-    "Surah al-Kahf"
-   ],
-   "a": 0,
-   "why": "He often recited it on the minbar."
-  },
-  {
-   "q": "Why did the Prophet ﷺ praise her father?",
-   "o": [
-    "He was rich",
-    "He was strong",
-    "He was good to his mother",
-    "He was a poet"
-   ],
-   "a": 2,
-   "why": "He heard his recitation in Paradise."
+   "why": "It was the pledge of al-Ridwan at al-Hudaybiyyah."
   }
  ],
  "order": [
   {
-   "t": "A generous father",
-   "y": "About 1 AH"
+   "t": "A home that welcomed people",
+   "y": "After the Hijra"
   },
   {
-   "t": "One oven, one surah",
+   "t": "One oven for two homes",
    "y": "In Madinah"
   },
   {
-   "t": "Under the tree",
-   "y": "About 6 AH"
+   "t": "A surah learned by listening",
+   "y": "On Fridays"
+  },
+  {
+   "t": "The pledge under the tree",
+   "y": "6 AH"
+  },
+  {
+   "t": "The basket of dates",
+   "y": "Years later"
   }
  ],
  "orderShow": [
-  1,
+  3,
+  0,
+  4,
   2,
-  0
- ],
- "src": "Great Women of Islam",
- "tnote": "Retold in simple words from Mahmood Ahmad Ghadanfar's English book Great Women of Islam. Where the Arabic words were found in the books of hadith and seerah, they are shown too."
+  1
+ ]
 }

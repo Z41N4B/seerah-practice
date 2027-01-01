@@ -6,92 +6,314 @@
  "died": 65,
  "noAge": true,
  "rad": "رضي الله عنها",
+ "src": "From Musnad Ahmad, al-Bukhari's al-Adab al-Mufrad, Jami' al-Tirmidhi, al-Tabaqat of Ibn Sa'd, al-Maghazi of al-Waqidi and Siyar A'lam al-Nubala",
+ "tnote": "Written from the classical books, in simple words: Musnad Ahmad (27572, 27575, 27581, 27587, 27591, 27598 and 27599), al-Bukhari's al-Adab al-Mufrad (1048, graded sound; this is not his Sahih), Jami' al-Tirmidhi (3307, graded good), al-Mu'jam al-Kabir of al-Tabarani (403), al-Tabaqat of Ibn Sa'd (volume 8, pages 9 and 244–245), al-Maghazi of al-Waqidi (volume 1, page 315 and volume 2, page 543), al-Isti'ab, al-Isabah and Siyar A'lam al-Nubala (volume 2, pages 296–297). Most of her reports in Musnad Ahmad, including the wedding milk, have weak chains, and al-Waqidi is counted weak, so these are told as 'it is told'. The well-known message she carried for the women has a weak chain, and some scholars think it was another woman with almost the same name. Umm Amir may be Asma or her sister. The Yarmuk report comes from her freed servant and is fairly strong. The books do not say when she was born or give a sure year of death.",
  "cover": {
   "art": "ay2_cover",
-  "kid": "Meet Asma bint Yazid, a lady of the Ansar who was so good at speaking that she was called the spokeswoman of the women! She helped get Aishah ready for her wedding, asked the Prophet ﷺ questions, and was brave in battle. He once taught her and her friends: {q} Come and follow her story, one scene at a time.",
-  "adult": "Asma bint Yazid ibn as-Sakan of Banu Abd al-Ashhal, known also as Umm Salamah al-Ansariyyah, was famed for her eloquence, and the books of history call her the spokeswoman of the women. She narrated many hadith, was among those who pledged under the tree, and is reported to have fought at Yarmuk. One of her narrations: {q}",
+  "quotes": [],
+  "kid": "Meet Asma bint Yazid, a lady of the Ansar in Madinah! She was not shy to ask the Prophet ﷺ questions. She helped at a wedding, and years later she was brave at a great battle. Come and follow her story.",
+  "adult": "Asma bint Yazid ibn as-Sakan was a woman of the Ansar, of the clan of Abd al-Ashhal. She pledged to the Prophet ﷺ, narrated many hadith, is remembered as the spokeswoman of the women, and is reported to have fought bravely at Yarmuk.",
   "facts": [
-   "A lady of the Ansar, of Banu Abd al-Ashhal",
-   "Known as the spokeswoman of the women",
-   "Helped prepare Aishah for her wedding",
-   "Reported to have fought at Yarmuk"
-  ],
-  "quotes": [
-   {
-    "ar": "لَا تَجْمَعْنَ جُوعًا وَكَذِبًا",
-    "en": "Do not put hunger and a lie together.",
-    "by": "The Prophet ﷺ, to the women (Musnad Ahmad 27560)"
-   }
+   "A woman of the Ansar",
+   "Not shy to ask questions",
+   "Called the spokeswoman of the women",
+   "Lived later in Syria"
   ]
  },
  "scenes": [
   {
    "v": 1,
-   "when": "About 1 AH to 2 AH (worked out: Aishah's wedding)",
-   "title": "Getting the bride ready",
-   "art": "ae_milk",
+   "when": "In Madinah, early on",
+   "title": "The women make a promise",
+   "art": "ad_mosque",
+   "ssrc": "Musnad Ahmad 27572; Jami' al-Tirmidhi 3307; al-Tabaqat of Ibn Sa'd 8/9",
    "quotes": [
     {
-     "ar": "إِنِّي قَيَّنْتُ عَائِشَةَ لِرَسُولِ اللَّهِ ﷺ",
-     "en": "I was the one who got Aishah ready for the Messenger of Allah ﷺ.",
-     "by": "Asma bint Yazid (Musnad Ahmad 27591)"
+     "ar": "إِنِّي لَسْتُ أُصَافِحُ النِّسَاءَ وَلَكِنْ آخُذُ عَلَيْهِنَّ",
+     "en": "I do not shake hands with women, but I take their promise.",
+     "by": "The Prophet ﷺ, to Asma (Musnad Ahmad 27572; these words are supported by other reports)"
+    },
+    {
+     "ar": "لَا تَنُحْنَ",
+     "en": "Do not wail for the dead.",
+     "by": "The Prophet ﷺ (al-Tirmidhi 3307, graded good)"
+    }
+   ],
+   "kid": "The women of Madinah gathered to make a promise to obey Allah and His Messenger ﷺ. Asma asked him to hold out his hand. He said: {q} One woman asked what good thing they must not refuse him. One of his answers was: {q} That means not crying out loudly and wildly when someone dies.",
+   "adult": "When the Prophet ﷺ gathered the Muslim women for the pledge, Asma asked him to stretch out his hand to them. He answered: {q} A woman asked what the good was in which they must not disobey him, and he said: {q} It is reported that Asma's family were among the very first women to pledge.",
+   "word": [
+    "Pledge",
+    "A serious promise."
+   ],
+   "think": "What good promise would you like to keep?",
+   "pg": ""
+  },
+  {
+   "v": 2,
+   "when": "In Madinah, 1 or 2 AH",
+   "title": "Milk for the bride",
+   "art": "ae_milk",
+   "ssrc": "Musnad Ahmad 27591 and 27598",
+   "quotes": [
+    {
+     "ar": "إِنِّي قَيَّنْتُ عَائِشَةَ لِرَسُولِ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ",
+     "en": "I got Aishah ready for the Messenger of Allah ﷺ.",
+     "by": "Asma, as it is told (Musnad Ahmad 27591)"
+    },
+    {
+     "ar": "خُذِي مِنْ يَدِ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ",
+     "en": "Take it from the hand of the Prophet ﷺ.",
+     "by": "Asma, to Aishah, as it is told (Musnad Ahmad 27591)"
     },
     {
      "ar": "لَا تَجْمَعْنَ جُوعًا وَكَذِبًا",
      "en": "Do not put hunger and a lie together.",
-     "by": "The Prophet ﷺ, to the women (Musnad Ahmad 27560)"
+     "by": "The Prophet ﷺ, as it is told (Musnad Ahmad 27598)"
     }
    ],
-   "kid": "Asma helped to get Aishah ready on her wedding day. She said: {q} The Prophet ﷺ came and sat beside Aishah, and a bowl of milk was brought. He drank and offered it to Aishah, who was shy, so Asma told her to take it from the Prophet's ﷺ hand. Then he offered it to Asma and the other women. They said: We don't want any, even though they did! The Prophet ﷺ said kindly: {q} In other words: if you are hungry, say so!",
-   "adult": "Asma related: {q} She called the Prophet ﷺ to see the bride; he sat beside her, and a bowl of milk was brought. He drank, then handed it to Aishah, who lowered her head shyly, until Asma urged her to take it from his hand. Then he offered it to the women with her, who said they had no wish for it, though they wanted it. He said: {q} (The milk scene is also in Aishah's story.)",
+   "kid": "It is told that Asma helped Aishah get ready on her wedding day. She said: {q} A big cup of milk was brought. The Prophet ﷺ drank and gave it to Aishah, who was shy. Asma said: {q} Then the other women were offered some. They said they did not want it. He said: {q} If you are hungry, do not say you are not!",
+   "adult": "Asma is reported to have said: {q} She called him to see the bride, and he sat beside her. He drank from a cup of milk and passed it to Aishah, who lowered her head shyly. Asma told her: {q} The women with Asma were then offered it and said they had no wish for it. He said: {q}",
    "word": [
-    "Sidq",
-    "Truthfulness, even in small things."
+    "Truthful",
+    "Saying what is true, even about small things."
    ],
-   "think": "The women said 'no thank you' when they really wanted the milk. Why does the Prophet ﷺ want us to be truthful even in small things?",
+   "think": "Why should we be truthful even about small things?",
+   "pg": ""
+  },
+  {
+   "v": 3,
+   "when": "After the Battle of Uhud, 3 AH",
+   "title": "Safe after Uhud",
+   "art": "ar_uhud",
+   "ssrc": "al-Maghazi of al-Waqidi 1/315; al-Isti'ab 4/1576",
+   "quotes": [
+    {
+     "ar": "كُلّ مُصِيبَةٍ بَعْدَك جَلَلٌ",
+     "en": "Every trouble is small, as long as you are safe.",
+     "by": "Umm Amir, as it is told (al-Waqidi 1/315)"
+    }
+   ],
+   "kid": "Uhud was a very sad day. Asma's father and her brother died there. It is told that the women were crying when they heard that the Prophet ﷺ was coming back. Umm Amir, who is thought to be Asma, went out and saw him safe. She said: {q}",
+   "adult": "Asma's father Yazid and her brother Amir were killed as martyrs at Uhud. It is told that Umm Amir, who is thought to be Asma or her sister, was mourning with the women when word came that the Prophet ﷺ had arrived. She went out, saw him safe, still in his armour, and said: {q}",
+   "word": [
+    "Martyr",
+    "A person who dies for the sake of Allah."
+   ],
+   "think": "Who do you love so much that their safety makes you feel better?",
+   "pg": ""
+  },
+  {
+   "v": 5,
+   "when": "In Madinah, 5 AH",
+   "title": "Kind words for a sad mother",
+   "art": "tf_tents",
+   "ssrc": "Musnad Ahmad 27581",
+   "quotes": [
+    {
+     "ar": "أَلَا يَرْقَأُ دَمْعُكِ، وَيَذْهَبُ حُزْنُكِ",
+     "en": "Will your tears not stop, and your sadness go away?",
+     "by": "The Prophet ﷺ, to the mother of Sa'd, as it is told (Musnad Ahmad 27581)"
+    }
+   ],
+   "kid": "A brave leader, Sa'd ibn Mu'adh, died. His mother cried loudly. Asma told what the Prophet ﷺ said to her: {q} Then he gave her good news about her son.",
+   "adult": "Asma narrated that when Sa'd ibn Mu'adh, the leader of her own clan, died, his mother cried out. The Prophet ﷺ said to her: {q} Then he gave her good news about her son, and said that the Throne of Allah shook for him. The shaking of the Throne for Sa'd is also told by al-Bukhari and Muslim.",
+   "word": [
+    "Comfort",
+    "To help someone who is sad feel better."
+   ],
+   "think": "How can you comfort a friend who is sad?",
    "pg": ""
   },
   {
    "v": 6,
-   "when": "About 2 AH to 11 AH (worked out: in the Prophet's ﷺ lifetime; the book gives no year)",
+   "when": "The day of Dhu Qarad, 6 AH",
+   "title": "A horse comes home alone",
+   "art": "as_horse",
+   "ssrc": "al-Maghazi of al-Waqidi 2/543",
+   "quotes": [
+    {
+     "ar": "فَحَمِدْنَا اللهَ تَعَالَى عَلَى سَلَامَةِ رَسُولِ اللهِ",
+     "en": "So we praised Allah, the Most High, that the Messenger of Allah was safe.",
+     "by": "Umm Amir, as it is told (al-Waqidi 2/543)"
+    }
+   ],
+   "kid": "Raiders attacked near Madinah. It is told that Umm Amir urged a man to hurry and join the Prophet ﷺ. Later his horse came home without him! The women sent someone to find out about the Prophet ﷺ. He came back with good news. She said: {q}",
+   "adult": "In the raid of Dhu Qarad, Umm Amir tells that she was one of those who urged Muhriz to catch up with the Prophet ﷺ. From their fort they watched the dust, and then a horse came back without its rider. They sent a man of the clan to see that the Prophet ﷺ was safe. She said: {q}",
+   "word": [
+    "Praise",
+    "To thank and honour Allah."
+   ],
+   "think": "When did you last thank Allah for keeping someone safe?",
+   "pg": ""
+  },
+  {
+   "v": 7,
+   "when": "In Madinah (the year is not known)",
+   "title": "Supper for forty",
+   "art": "jf_pot",
+   "ssrc": "al-Tabaqat of Ibn Sa'd 8/244–245",
+   "quotes": [],
+   "kid": "It is told that the Prophet ﷺ prayed at the mosque near Asma's home. She brought him meat and bread. He asked his companions to eat too, saying Allah's name. About forty people ate, and there was still food left!",
+   "adult": "Asma is reported to have seen the Prophet ﷺ pray the sunset prayer in their mosque. She brought him meat and loaves. He told his companions to eat in the name of Allah, and forty people ate, while some of the meat and most of the bread were left. He drank from her water-skin, and she kept it, and gave the sick to drink from it, hoping for blessing.",
+   "word": [
+    "Blessing",
+    "Good that Allah puts in something."
+   ],
+   "think": "What food could you share with others?",
+   "pg": ""
+  },
+  {
+   "v": 7,
+   "when": "In Madinah (the year is not known)",
+   "title": "Not shy to ask",
+   "art": "sa_garden",
+   "ssrc": "al-Adab al-Mufrad 1048",
+   "quotes": [
+    {
+     "ar": "إِيَّاكُنَّ وَكُفْرَ الْمُنْعِمِينَ",
+     "en": "Take care not to be ungrateful to those who do good to you.",
+     "by": "The Prophet ﷺ (al-Adab al-Mufrad 1048, graded sound)"
+    },
+    {
+     "ar": "وَكُنْتُ مِنْ أَجْرَئِهِنَّ عَلَى مَسْأَلَتِهِ",
+     "en": "I was one of the boldest of them in asking him.",
+     "by": "Asma (al-Adab al-Mufrad 1048)"
+    }
+   ],
+   "kid": "One day the Prophet ﷺ passed Asma and her friends. He greeted them and said: {q} Asma wanted to understand. She said: {q} So she asked him what he meant, and he explained: do not forget all the good someone has done for you just because you are angry.",
+   "adult": "The Prophet ﷺ passed by Asma among girls of her age, greeted them and said: {q} She relates: {q} So she asked what this ingratitude was. He gave the example of a wife who, after Allah has blessed her with a husband and child, grows angry and says she has never seen any good from him.",
+   "word": [
+    "Grateful",
+    "Remembering the good and saying thank you."
+   ],
+   "think": "What good has someone done for you that you should remember when you are cross?",
+   "pg": ""
+  },
+  {
+   "v": 8,
+   "when": "In Madinah (the year is not known)",
    "title": "Speaking for the women",
    "art": "ms_books",
-   "kid": "Asma was clever and spoke beautifully. The women of Madinah would ask her to go to the Prophet ﷺ with their questions, so people called her the spokeswoman of the women. She cared that the women learned their religion just as well as the men. The book also says she was one of those who made the pledge under the tree at al-Hudaybiyyah.",
-   "adult": "Asma's speech was well considered and eloquent, and the women would send her to the Prophet ﷺ with their questions, so that the books of history call her khatibat an-nisa', the spokeswoman of the women. She narrated a large number of hadith, many through her student Shahr ibn Hawshab, on manners, worship and the family. The English book also counts her among those who pledged under the tree.",
+   "ssrc": "al-Isti'ab 4/1787–1788; al-Isabah 8/21",
+   "quotes": [],
+   "kid": "The books call Asma the spokeswoman of the women. It is told that she went to the Prophet ﷺ for them. Men went to Friday prayer and to battle, and women cared for homes and children. Would women share the reward? He was pleased with her question and gave her good news to take back.",
+   "adult": "Asma is called in the books the spokeswoman of the women. It is told that she came to the Prophet ﷺ for the women behind her, and asked whether they shared the reward for what men did, such as Friday prayer and striving in battle, while women looked after homes and children. He praised her question to his companions, and gave her good news to take back to the women. This report has a weak chain.",
    "word": [
-    "Su'al",
-    "Asking questions: the key to knowledge."
+    "Reward",
+    "The good that Allah gives for good deeds."
    ],
-   "think": "Asma asked questions so that others could learn too. What question about Islam would you like to ask?",
+   "think": "Which everyday good deeds can earn a reward?",
+   "pg": ""
+  },
+  {
+   "v": 10,
+   "when": "Near the end of the Prophet's ﷺ life",
+   "title": "Holding the camel's rein",
+   "art": "us_camel",
+   "ssrc": "Musnad Ahmad 27575",
+   "quotes": [
+    {
+     "ar": "إِنِّي لَآخِذَةٌ بِزِمَامِ الْعَضْبَاءِ",
+     "en": "I was holding the rein of al-Adba'.",
+     "by": "Asma, as it is told (Musnad Ahmad 27575)"
+    }
+   ],
+   "kid": "Asma told of a special moment. She said: {q} That was the Prophet's ﷺ camel. Just then a whole chapter of the Qur'an, al-Ma'idah, came down to him. It was so weighty that the camel could hardly bear it!",
+   "adult": "Asma is reported to have said: {q} At that moment the whole of Surat al-Ma'idah came down upon the Prophet ﷺ, and from its weight it almost broke the camel's leg. The report does not say on which journey this was.",
+   "word": [
+    "Revelation",
+    "The words Allah sent down to His Prophet."
+   ],
+   "think": "What do you feel when you hear the Qur'an?",
+   "pg": ""
+  },
+  {
+   "v": 11,
+   "when": "In Madinah, 11 AH",
+   "title": "A simple life",
+   "art": "br_shield",
+   "ssrc": "Musnad Ahmad 27587",
+   "quotes": [
+    {
+     "ar": "تُوُفِّيَ يَوْمَ تُوُفِّيَ، وَدِرْعُهُ مَرْهُونَةٌ",
+     "en": "On the day he died, his armour was being held for a debt.",
+     "by": "Asma, about the Prophet ﷺ (Musnad Ahmad 27587; also told by Aishah in al-Bukhari)"
+    }
+   ],
+   "kid": "The Prophet ﷺ lived very simply, even when he led all of Madinah. Asma said: {q} He had left it with a man until he could pay for some barley, a grain used to make bread.",
+   "adult": "Asma related of the Prophet ﷺ: {q} He had pledged it for barley. The leader of the Muslims had lived without piling up wealth.",
+   "word": [
+    "Simple",
+    "Without lots of things."
+   ],
+   "think": "What things do you have that you could do without?",
    "pg": ""
   },
   {
    "v": 15,
-   "when": "About 15 AH (worked out: the Battle of Yarmuk)",
-   "title": "Brave at Yarmuk",
+   "when": "Syria, about 15 AH",
+   "title": "The tent pole at Yarmuk",
    "art": "sz_yarmuk",
-   "kid": "Years after the Prophet ﷺ, the Muslims fought a huge battle against the Roman army at Yarmuk, in Syria. The women stayed in the camp behind the army. It is reported that when enemy soldiers came close to the tents, Asma picked up a tent pole and bravely defended the camp. The Muslims won a great victory. Asma lived for many more years after that.",
-   "adult": "At the great battle of Yarmuk in Syria, the Muslim women held the camp behind the lines and drove back any who fled or broke through. Asma bint Yazid is reported to have killed nine Roman soldiers with the pole of her tent. (A report in the books of history.) She lived long afterwards, settling in Syria, and died in about 65 AH or later (the year is not certain).",
-   "word": [
-    "Shaja'ah",
-    "Courage."
+   "ssrc": "al-Mu'jam al-Kabir 403; Siyar A'lam al-Nubala 2/297",
+   "quotes": [
+    {
+     "ar": "مِنَ المُبَايِعَاتِ المُجَاهِدَاتِ",
+     "en": "One of the women who made the pledge and strove for Allah.",
+     "by": "al-Dhahabi, about Asma (Siyar 2/297)"
+    }
    ],
-   "think": "Asma was brave when danger came close. What helps you to be brave?",
+   "kid": "Years later the Muslims fought a huge Roman army at Yarmuk. It is told that Asma took the pole of her tent and bravely fought the Roman soldiers with it. A history book calls her: {q}",
+   "adult": "At the great battle of Yarmuk in Syria, Asma is reported by her freed servant to have fought Roman soldiers with the pole of her tent. al-Dhahabi describes her as {q}",
+   "word": [
+    "Courage",
+    "Being brave when something is hard."
+   ],
+   "think": "What helps you to be brave?",
+   "pg": ""
+  },
+  {
+   "v": 60,
+   "when": "In Damascus",
+   "title": "A teacher in Syria",
+   "art": "sz_damascus",
+   "ssrc": "Musnad Ahmad 27599; Siyar A'lam al-Nubala 2/297",
+   "quotes": [
+    {
+     "ar": "الَّذِينَ إِذَا رُؤُوا، ذُكِرَ اللهُ تَعَالَى",
+     "en": "Those who, when people see them, make people remember Allah.",
+     "by": "The Prophet ﷺ, on who are the best, as it is told (Musnad Ahmad 27599)"
+    }
+   ],
+   "kid": "Asma lived in Damascus for many years and taught what she had learned. It is told through her that the Prophet ﷺ said who the best people are: {q}",
+   "adult": "Asma lived on in Damascus until the time of Yazid ibn Mu'awiyah, and many learned hadith from her. Among the sayings passed on from her is the Prophet's ﷺ description of the best people: {q} al-Dhahabi thought that a grave in the Bab al-Saghir cemetery there is hers, but this is not certain.",
+   "word": [
+    "Teach",
+    "To help others learn."
+   ],
+   "think": "Who reminds you of Allah when you see them?",
    "pg": ""
   }
  ],
  "lessons": [
   {
-   "t": "Be truthful in small things",
-   "d": "Do not put hunger and a lie together."
+   "t": "Ask so that you learn",
+   "d": "Asma was bold in asking the Prophet ﷺ."
   },
   {
-   "t": "Ask and learn",
-   "d": "Asma asked questions for the women."
+   "t": "Be truthful in small things",
+   "d": "Do not say no when you mean yes."
+  },
+  {
+   "t": "Remember the good",
+   "d": "Do not forget kindness when you are angry."
   },
   {
    "t": "Be brave",
-   "d": "She defended the camp at Yarmuk."
+   "d": "At Yarmuk she fought with her tent pole."
+  },
+  {
+   "t": "Pass on what you know",
+   "d": "She taught others for many years."
   }
  ],
  "quiz": [
@@ -104,18 +326,29 @@
     "Zaynab's"
    ],
    "a": 1,
-   "why": "She brought the Prophet ﷺ to see the bride."
+   "why": "She said she got Aishah ready."
   },
   {
-   "q": "What did the Prophet ﷺ say when the women pretended they did not want milk?",
+   "q": "What was Asma holding when Surat al-Ma'idah came down?",
    "o": [
-    "Do not put hunger and a lie together",
-    "Drink quickly",
-    "Go home",
-    "Milk is for children"
+    "A lamp",
+    "A jar of water",
+    "A book",
+    "The camel's rein"
+   ],
+   "a": 3,
+   "why": "It was the Prophet's ﷺ camel, al-Adba'."
+  },
+  {
+   "q": "What did the Prophet ﷺ warn Asma and her friends about?",
+   "o": [
+    "Being ungrateful",
+    "Sleeping late",
+    "Walking fast",
+    "Eating dates"
    ],
    "a": 0,
-   "why": "He wanted them to be truthful."
+   "why": "He told them not to forget the good done to them."
   },
   {
    "q": "What was Asma called?",
@@ -126,28 +359,47 @@
     "The trader"
    ],
    "a": 2,
-   "why": "She spoke beautifully and asked for others."
+   "why": "She spoke for the women."
+  },
+  {
+   "q": "What did she take up at Yarmuk?",
+   "o": [
+    "A tent pole",
+    "A bow",
+    "A horse",
+    "A shield"
+   ],
+   "a": 0,
+   "why": "Her freed servant told it."
   }
  ],
  "order": [
   {
-   "t": "Getting the bride ready",
-   "y": "About 1 AH"
+   "t": "Milk for the bride",
+   "y": "1 or 2 AH"
   },
   {
-   "t": "Speaking for the women",
-   "y": "In Madinah"
+   "t": "Safe after Uhud",
+   "y": "3 AH"
   },
   {
-   "t": "Brave at Yarmuk",
+   "t": "A horse comes home alone",
+   "y": "6 AH"
+  },
+  {
+   "t": "A simple life",
+   "y": "11 AH"
+  },
+  {
+   "t": "The tent pole at Yarmuk",
    "y": "About 15 AH"
   }
  ],
  "orderShow": [
-  1,
   2,
-  0
- ],
- "src": "Great Women of Islam",
- "tnote": "Retold in simple words from Mahmood Ahmad Ghadanfar's English book Great Women of Islam. Where the Arabic words were found in the books of hadith and seerah, they are shown too."
+  4,
+  0,
+  3,
+  1
+ ]
 }

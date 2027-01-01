@@ -6,117 +6,277 @@
  "died": 28,
  "noAge": true,
  "rad": "رضي الله عنها",
+ "src": "From Sahih al-Bukhari, Sahih Muslim, Sunan Abi Dawud, Siyar A'lam al-Nubala, al-Tabaqat of Ibn Sa'd and al-Bidayah wa al-Nihayah",
+ "tnote": "Written from the classical books, in simple words: Sahih al-Bukhari (2788, 2799, 2801, 2877, 2924, 4091 and 6282), Sahih Muslim (660 and 1912), Sunan Abi Dawud (2491), Siyar A'lam al-Nubala (volume 2, pages 316–317), al-Tabaqat of Ibn Sa'd (volume 8, page 320) and al-Bidayah wa al-Nihayah (volume 10, page 229). The books do not say when she was born or how she became Muslim. The years of the visits are not known. The first journey by sea was in 27 or 28 AH. Most books say she died in Cyprus, but one report in Sahih al-Bukhari says it was after they had landed in Sham. What is said about her grave comes from the history books.",
  "cover": {
   "art": "uh2_cover",
-  "kid": "Meet Umm Haram, a lady of the Ansar and the sister of Umm Sulaym! The Prophet ﷺ often visited her home, and once he woke up smiling and told her about Muslims who would sail across the sea for Allah. She asked to be one of them, and he said: {q} Many years later, it came true. Come and follow her story, one scene at a time.",
-  "adult": "Umm Haram bint Milhan of Banu an-Najjar, sister of Umm Sulaym and of Haram ibn Milhan and wife of Ubadah ibn as-Samit, was one of the women of the Ansar whose home the Prophet ﷺ used to visit. He gave her the good news that she would be among the first Muslims to go to sea in the way of Allah, telling her: {q} She died on that very campaign, in the time of Mu'awiyah.",
+  "quotes": [],
+  "kid": "Meet Umm Haram, a lady of the Ansar and the sister of Umm Sulaym! The Prophet ﷺ used to visit her home. One day he told her about Muslims who would sail the sea for Allah, and she asked to be one of them. Come and follow her story.",
+  "adult": "Umm Haram bint Milhan of Banu an-Najjar, sister of Umm Sulaym and aunt of Anas ibn Malik, was a woman of the Ansar whose home the Prophet ﷺ used to visit. He gave her the good news that she would be among the first Muslims to go to sea in the way of Allah, and it came true many years later.",
   "facts": [
    "A lady of the Ansar",
    "Sister of Umm Sulaym",
    "Wife of Ubadah ibn as-Samit",
-   "Among the first Muslims to sail to sea"
-  ],
-  "quotes": [
-   {
-    "ar": "أَنْتِ مِنَ الأَوَّلِينَ",
-    "en": "You are among the first of them.",
-    "by": "The Prophet ﷺ, to Umm Haram (Sahih al-Bukhari 2788)"
-   }
+   "Sailed with the first Muslims at sea"
   ]
  },
  "scenes": [
   {
    "v": -1,
-   "when": "About 1 BH (worked out: before the Hijrah; the book gives no year)",
+   "when": "In Madinah",
    "title": "A family of the Ansar",
    "art": "sl_palms",
-   "kid": "Umm Haram lived in Madinah, from the tribe of Banu an-Najjar. Her sister was Umm Sulaym, the mother of Anas, and her brother was Haram ibn Milhan. When Mus'ab ibn Umayr came to Madinah to teach Islam, the family became Muslim. Umm Haram married a great Companion, Ubadah ibn as-Samit, and the Prophet ﷺ liked to visit her home and eat with her family.",
-   "adult": "Umm Haram was of Banu an-Najjar of the Khazraj, the Prophet's ﷺ maternal kin in Madinah. Her sister was Umm Sulaym, mother of Anas ibn Malik, and her brothers Haram and Sulaym ibn Milhan were among the Ansar. The family accepted Islam before the Hijrah. She was married to Ubadah ibn as-Samit, and the Prophet ﷺ would visit her and she would give him food (Sahih al-Bukhari 2788).",
+   "ssrc": "Siyar 2/316; al-Tabaqat of Ibn Sa'd 8/320",
+   "quotes": [
+    {
+     "ar": "كَانَتْ مِنْ عِلْيَةِ النِّسَاءِ",
+     "en": "She was one of the finest of women.",
+     "by": "al-Dhahabi (Siyar 2/316)"
+    }
+   ],
+   "kid": "Umm Haram lived in Madinah. Her family was called Banu an-Najjar. Umm Sulaym was her sister, and Anas was her nephew. She became a Muslim and promised to follow the Prophet ﷺ. A writer said about her: {q}",
+   "adult": "Umm Haram was of Banu an-Najjar, of the Ansar. She was the sister of Umm Sulaym and of Haram ibn Milhan, and the aunt of Anas ibn Malik. She became Muslim and gave her pledge to the Prophet ﷺ, and later books name her as the wife of the great Companion Ubadah ibn as-Samit. al-Dhahabi says of her: {q}",
    "word": [
     "Ansar",
     "The helpers: the Muslims of Madinah who welcomed the Prophet ﷺ."
    ],
-   "think": "Umm Haram's home was a welcoming place. How can you make guests feel welcome?",
+   "think": "What would you like people to say about you?",
+   "pg": ""
+  },
+  {
+   "v": 3,
+   "when": "In Madinah (the year is not known)",
+   "title": "A prayer at home",
+   "art": "ib_mat",
+   "ssrc": "Sahih Muslim 660",
+   "quotes": [
+    {
+     "ar": "قُومُوا فَلِأُصَلِّيَ بِكُمْ",
+     "en": "Stand up, so that I may lead you in prayer.",
+     "by": "The Prophet ﷺ (Sahih Muslim 660)"
+    },
+    {
+     "ar": "ثُمَّ دَعَا لَنَا، أَهْلَ الْبَيْتِ، بِكُلِّ خَيْرٍ مِنْ خَيْرِ الدُّنْيَا وَالآخِرَةِ",
+     "en": "Then he prayed for us, the people of the house, for every good thing of this world and the next.",
+     "by": "Anas ibn Malik (Sahih Muslim 660)"
+    }
+   ],
+   "kid": "One day the Prophet ﷺ came to the family. Anas, his mother and his aunt Umm Haram were there. The Prophet ﷺ said: {q} It was not the time of a daily prayer. It was an extra one. Anas said: {q}",
+   "adult": "Anas relates that the Prophet ﷺ came in when only he, his mother Umm Sulaym and his aunt Umm Haram were there, and said: {q} He led them in a prayer outside the times of the obligatory prayers. Anas says: {q}",
+   "word": [
+    "Dua",
+    "Asking Allah for something."
+   ],
+   "think": "What good would you ask Allah to give your family?",
+   "pg": ""
+  },
+  {
+   "v": 3,
+   "when": "In Madinah (the year is not known)",
+   "title": "A welcome on the way to Quba",
+   "art": "su_quba",
+   "ssrc": "Sahih al-Bukhari 6282",
+   "quotes": [
+    {
+     "ar": "كَانَ رَسُولُ اللهِ ﷺ إِذَا ذَهَبَ إِلَى قُبَاءٍ يَدْخُلُ عَلَى أُمِّ حَرَامٍ بِنْتِ مِلْحَانَ فَتُطْعِمُهُ",
+     "en": "Whenever the Messenger of Allah ﷺ went to Quba, he would visit Umm Haram bint Milhan, and she would give him food.",
+     "by": "Anas ibn Malik (Sahih al-Bukhari 6282)"
+    }
+   ],
+   "kid": "Quba is a part of Madinah with palm trees and a mosque. Anas said: {q} What a happy thing, to have such a guest!",
+   "adult": "Umm Haram's home was one the Prophet ﷺ was used to calling at. Anas says: {q} There he would eat, and sometimes rest in the middle of the day.",
+   "word": [
+    "Guest",
+    "A person who visits your home."
+   ],
+   "think": "How can you make a guest feel welcome?",
    "pg": ""
   },
   {
    "v": 4,
-   "when": "About 4 AH (worked out: Bi'r Ma'unah)",
-   "title": "\"I have won!\"",
+   "when": "About 4 AH, at Bi'r Ma'unah",
+   "title": "Her brother says, \"I have won!\"",
    "art": "tl_field",
+   "ssrc": "Sahih al-Bukhari 2801 and 4091",
    "quotes": [
     {
-     "ar": "اللَّهُ أَكْبَرُ، فُزْتُ وَرَبِّ الكَعْبَةِ",
-     "en": "Allahu akbar! I have won, by the Lord of the Ka'bah!",
+     "ar": "اللهُ أَكْبَرُ، فُزْتُ وَرَبِّ الْكَعْبَةِ",
+     "en": "Allah is the Greatest! I have won, by the Lord of the Ka'bah!",
      "by": "Haram ibn Milhan, her brother (Sahih al-Bukhari 2801)"
     }
    ],
-   "kid": "Umm Haram's brother Haram was one of seventy teachers of the Qur'an sent by the Prophet ﷺ to teach a tribe. Haram went ahead to give them the Prophet's ﷺ message, but a man from that tribe struck him with a spear. As he fell, Haram called out: {q} He knew he was going to Paradise. It was very sad for Umm Haram and her family, but they knew Haram had truly won.",
-   "adult": "In 4 AH the Prophet ﷺ sent seventy reciters to Banu Amir. Haram ibn Milhan went ahead to deliver the Prophet's ﷺ message; while he spoke, they signalled to a man who ran him through with a spear, and he cried: {q} The rest of the party, but for one, were killed at Bi'r Ma'unah. The family of Milhan bore the loss with faith.",
+   "kid": "Umm Haram had a brother called Haram. The Prophet ﷺ sent him with a group to another people. Haram went ahead to give them the message of the Prophet ﷺ. While he was speaking, a man attacked him with a spear. Haram said: {q} He died for Allah.",
+   "adult": "The Prophet ﷺ sent Haram ibn Milhan with seventy riders. Haram went ahead to ask for safety so that he could deliver the Prophet's ﷺ message. While he was speaking to them, they signalled to a man who struck him from behind with a spear, and he said: {q}",
    "word": [
-    "Fawz",
-    "Winning: the real success of reaching Paradise."
+    "Martyr",
+    "A Muslim who dies for the sake of Allah."
    ],
-   "think": "Haram said he had 'won' even as he was dying. What does real winning mean for a Muslim?",
+   "think": "Haram called this winning. What does real success mean to you?",
    "pg": ""
   },
   {
-   "v": 8,
-   "when": "About 2 AH to 10 AH (worked out: in the Prophet's ﷺ lifetime; the book gives no year)",
+   "v": 5,
+   "when": "In Madinah (the year is not known)",
    "title": "Like kings on thrones",
    "art": "am2_ship",
+   "ssrc": "Sahih al-Bukhari 2788; Sahih Muslim 1912",
    "quotes": [
     {
-     "ar": "نَاسٌ مِنْ أُمَّتِي عُرِضُوا عَلَيَّ غُزَاةً فِي سَبِيلِ اللَّهِ، يَرْكَبُونَ ثَبَجَ هَذَا البَحْرِ مُلُوكًا عَلَى الأَسِرَّةِ",
-     "en": "Some people of my Ummah were shown to me, going out in the way of Allah, riding the middle of this sea like kings on thrones.",
+     "ar": "نَاسٌ مِنْ أُمَّتِي عُرِضُوا عَلَيَّ غُزَاةً فِي سَبِيلِ اللهِ يَرْكَبُونَ ثَبَجَ هَذَا الْبَحْرِ مُلُوكًا عَلَى الْأَسِرَّةِ",
+     "en": "Some people of my Ummah were shown to me, going out to strive in the way of Allah, riding over this sea like kings on thrones.",
      "by": "The Prophet ﷺ (Sahih al-Bukhari 2788)"
     },
     {
-     "ar": "أَنْتِ مِنَ الأَوَّلِينَ",
-     "en": "You are among the first of them.",
-     "by": "The Prophet ﷺ, to Umm Haram (Sahih al-Bukhari 2788)"
+     "ar": "ادْعُ اللهَ أَنْ يَجْعَلَنِي مِنْهُمْ",
+     "en": "Pray to Allah to make me one of them.",
+     "by": "Umm Haram (Sahih al-Bukhari 2788)"
     }
    ],
-   "kid": "One day the Prophet ﷺ visited Umm Haram, and she gave him some food. He rested and fell asleep, and woke up smiling. She asked: What makes you smile, O Messenger of Allah? He said: {q} Umm Haram said: Pray to Allah to make me one of them! He prayed for her, then slept again and woke up smiling with the same news. She asked again, and he said: {q}",
-   "adult": "Anas related that the Prophet ﷺ visited Umm Haram, who fed him; he slept, then woke laughing. She asked what made him laugh, and he said: {q} She asked him to pray that she be among them, and he prayed for her. He slept again and woke laughing, saying the same of another group, and when she asked again, he said: {q}",
+   "kid": "One day Umm Haram gave the Prophet ﷺ some food, and he fell asleep. He woke up laughing! She asked him why. He said: {q} Umm Haram said: {q} So he prayed for her.",
+   "adult": "The Prophet ﷺ ate at her home and slept, then woke laughing. She asked what made him laugh, and he said: {q} The narrator was not sure if he said 'kings on thrones' or 'like kings on thrones'. She said: {q} And the Prophet ﷺ prayed for her.",
    "word": [
-    "Bisharah",
-    "Good news."
+    "Ummah",
+    "All the people who follow the Prophet ﷺ."
    ],
-   "think": "Umm Haram asked to be part of something good. What good thing would you ask Allah to let you be part of?",
+   "think": "What good thing would you like to be part of?",
+   "pg": ""
+  },
+  {
+   "v": 5,
+   "when": "The same day",
+   "title": "Among the first",
+   "art": "ae_cover",
+   "ssrc": "Sahih al-Bukhari 2788 and 2877",
+   "quotes": [
+    {
+     "ar": "أَنْتِ مِنَ الْأَوَّلِينَ وَلَسْتِ مِنَ الْآخِرِينَ",
+     "en": "You are among the first, and you are not among the later ones.",
+     "by": "The Prophet ﷺ, to Umm Haram (Sahih al-Bukhari 2877)"
+    }
+   ],
+   "kid": "The Prophet ﷺ slept again, and again he woke up laughing. He had seen more people of his Ummah going out for Allah. Umm Haram asked to be with them too. He told her: {q} She would go with the first group.",
+   "adult": "He lay down again and woke laughing, and spoke of people of his Ummah in the same way. Once more she asked him to pray that she be among them. He answered: {q}",
+   "word": [
+    "Good news",
+    "News that makes the heart happy."
+   ],
+   "think": "Why do you think she asked a second time?",
+   "pg": ""
+  },
+  {
+   "v": 20,
+   "when": "Later, on the coast of Hims in Sham",
+   "title": "She remembers his words",
+   "art": "mw_cover",
+   "ssrc": "Sahih al-Bukhari 2924",
+   "quotes": [
+    {
+     "ar": "أَوَّلُ جَيْشٍ مِنْ أُمَّتِي يَغْزُونَ الْبَحْرَ قَدْ أَوْجَبُوا",
+     "en": "The first army of my Ummah to go out by sea have earned Paradise.",
+     "by": "The Prophet ﷺ, told by Umm Haram (Sahih al-Bukhari 2924)"
+    },
+    {
+     "ar": "أَنَا فِيهِمْ قَالَ: أَنْتِ فِيهِمْ",
+     "en": "\"Am I among them?\" He said, \"You are among them.\"",
+     "by": "Umm Haram (Sahih al-Bukhari 2924)"
+    }
+   ],
+   "kid": "Years passed. Umm Haram was with her husband Ubadah by the sea, near the city of Hims. A man came to visit, and she told him what she had heard the Prophet ﷺ say: {q} She had asked: {q}",
+   "adult": "After the Prophet ﷺ had died, Umayr ibn al-Aswad visited Ubadah ibn as-Samit at his building on the coast of Hims, and Umm Haram was with him. She told them that she had heard the Prophet ﷺ say: {q} And she had asked him: {q}",
+   "word": [
+    "Army",
+    "A large group that goes out to defend or to fight."
+   ],
+   "think": "What words would you like to remember all your life?",
+   "pg": ""
+  },
+  {
+   "v": 27,
+   "when": "About 27 or 28 AH",
+   "title": "The first ships",
+   "art": "at_island",
+   "ssrc": "Sahih al-Bukhari 2799; al-Bidayah 10/228–229",
+   "quotes": [
+    {
+     "ar": "فَخَرَجَتْ مَعَ زَوْجِهَا عُبَادَةَ بْنِ الصَّامِتِ غَازِيًا أَوَّلَ مَا رَكِبَ الْمُسْلِمُونَ الْبَحْرَ مَعَ مُعَاوِيَةَ",
+     "en": "So she went out with her husband, Ubadah ibn as-Samit, on the campaign, the first time the Muslims sailed the sea, with Mu'awiyah.",
+     "by": "Anas ibn Malik (Sahih al-Bukhari 2799)"
+    }
+   ],
+   "kid": "At last the day came. The Muslims got into ships and sailed to the island of Cyprus. Anas said: {q} Just as the Prophet ﷺ had told her, she was with the first ones!",
+   "adult": "In the time of the caliph Uthman, Mu'awiyah led the first Muslim expedition by sea, to Cyprus. Anas says: {q} What the Prophet ﷺ had told her came true.",
+   "word": [
+    "Campaign",
+    "A long journey made by an army."
+   ],
+   "think": "How do you feel when a promise comes true?",
+   "pg": ""
+  },
+  {
+   "v": 27,
+   "when": "About 27 or 28 AH",
+   "title": "The end of her journey",
+   "art": "af_mule",
+   "ssrc": "Sahih al-Bukhari 2799; Sunan Abi Dawud 2491",
+   "quotes": [
+    {
+     "ar": "فَقُرِّبَتْ إِلَيْهَا دَابَّةٌ لِتَرْكَبَهَا فَصَرَعَتْهَا فَمَاتَتْ",
+     "en": "An animal was brought near for her to ride, but it threw her, and she died.",
+     "by": "Anas ibn Malik (Sahih al-Bukhari 2799)"
+    }
+   ],
+   "kid": "When it was time to go on, someone brought an animal for Umm Haram to ride. {q} She had gone out for Allah, and she did not come home.",
+   "adult": "As the campaign was returning, {q} Abu Dawud says that she died in Cyprus. One wording in al-Bukhari says that they had already landed in Sham.",
+   "word": [
+    "Return",
+    "To go back home."
+   ],
+   "think": "What good work would you like to be doing all your life?",
    "pg": ""
   },
   {
    "v": 28,
-   "when": "About 28 AH (worked out: the campaign to Cyprus, in Uthman's caliphate)",
-   "title": "Across the sea",
-   "art": "ar_sea",
-   "kid": "Many years later, the Muslims built their first ships and sailed across the sea to the island of Cyprus. Umm Haram, now old, sailed with them, with her husband Ubadah, just as the Prophet ﷺ had said! When they reached the land, her animal threw her off as she was getting on, and she passed away there. She was buried in Cyprus, and people still visit her grave today. The Prophet's ﷺ good news had come true.",
-   "adult": "In about 28 AH, when Mu'awiyah was governor of Syria under Uthman, the Muslims made their first sea expedition, to Cyprus. Umm Haram sailed with them, with her husband Ubadah. Anas said: she rode the sea in the time of Mu'awiyah ibn Abi Sufyan, and was thrown from her mount when she came out of the sea, and died (Sahih al-Bukhari 2788). She was buried on the island, where her tomb near Larnaca is still visited.",
-   "word": [
-    "Bahr",
-    "The sea."
+   "when": "After her death",
+   "title": "The righteous woman",
+   "art": "fr_cover",
+   "ssrc": "al-Bidayah 10/229",
+   "quotes": [
+    {
+     "ar": "قَبْرُ الْمَرْأَةِ الصَّالِحَةِ",
+     "en": "The grave of the righteous woman.",
+     "by": "What people called her grave, as it is told (al-Bidayah 10/229)"
+    }
    ],
-   "think": "The Prophet ﷺ told Umm Haram something that came true many years later. How does that make you feel about his words?",
+   "kid": "The history books say that Umm Haram was buried in Cyprus. People there remembered her. It is told that they called the place: {q} She is remembered for her faith and her wish to do good.",
+   "adult": "The histories say that her grave is in Cyprus, and that it came to be known there as: {q}",
+   "word": [
+    "Righteous",
+    "Someone who is good and obeys Allah."
+   ],
+   "think": "What would you like to be remembered for?",
    "pg": ""
   }
  ],
  "lessons": [
   {
    "t": "Welcome guests",
-   "d": "The Prophet ﷺ visited her home."
+   "d": "Umm Haram gave the Prophet ﷺ food when he visited."
   },
   {
-   "t": "True success is Paradise",
-   "d": "Her brother said he had won."
+   "t": "Ask to be part of good",
+   "d": "She asked to be among those who went out for Allah."
   },
   {
-   "t": "Ask Allah for good",
-   "d": "She asked to be among the sea voyagers."
+   "t": "Be brave for Allah",
+   "d": "Her brother thought of Allah even at the end of his life."
   },
   {
-   "t": "Trust the Prophet's ﷺ words",
-   "d": "They came true years later."
+   "t": "The Prophet's ﷺ words are true",
+   "d": "What he told her happened many years later."
+  },
+  {
+   "t": "Keep going when older",
+   "d": "She still set out many years after she first asked."
   }
  ],
  "quiz": [
@@ -132,37 +292,48 @@
    "why": "Umm Sulaym was the mother of Anas."
   },
   {
-   "q": "What did the Prophet ﷺ see in his dream?",
+   "q": "Where was the Prophet ﷺ going when he used to visit her, as Anas says?",
    "o": [
-    "Muslims sailing the sea like kings on thrones",
-    "A garden",
-    "A big city",
-    "A golden palace"
+    "Quba",
+    "Taif",
+    "Badr",
+    "Khaybar"
    ],
    "a": 0,
-   "why": "They were going out in the way of Allah."
+   "why": "Anas says he visited her when he went to Quba."
+  },
+  {
+   "q": "The people the Prophet ﷺ saw on the sea were like what?",
+   "o": [
+    "Birds in the sky",
+    "Stars at night",
+    "Kings on thrones",
+    "Palm trees"
+   ],
+   "a": 2,
+   "why": "He said they rode the sea like kings on thrones."
   },
   {
    "q": "What did the Prophet ﷺ tell Umm Haram?",
    "o": [
     "You will be a queen",
-    "You will live in Syria",
-    "You are among the first of them",
-    "You will be rich"
-   ],
-   "a": 2,
-   "why": "She joined the first sea expedition."
-  },
-  {
-   "q": "Where is Umm Haram buried?",
-   "o": [
-    "Madinah",
-    "Makkah",
-    "Egypt",
-    "Cyprus"
+    "You will live in Makkah",
+    "You will be rich",
+    "You are among the first"
    ],
    "a": 3,
-   "why": "She passed away there after sailing across the sea."
+   "why": "She sailed with the first Muslims who went to sea."
+  },
+  {
+   "q": "Which island did the first ships sail to?",
+   "o": [
+    "Cyprus",
+    "Bahrain",
+    "Sicily",
+    "Crete"
+   ],
+   "a": 0,
+   "why": "The Muslims sailed to Cyprus."
   }
  ],
  "order": [
@@ -171,7 +342,7 @@
    "y": "Before the Hijrah"
   },
   {
-   "t": "\"I have won!\"",
+   "t": "Her brother says, \"I have won!\"",
    "y": "About 4 AH"
   },
   {
@@ -179,16 +350,19 @@
    "y": "In the Prophet's ﷺ time"
   },
   {
-   "t": "Across the sea",
-   "y": "About 28 AH"
+   "t": "The first ships",
+   "y": "About 27 or 28 AH"
+  },
+  {
+   "t": "The righteous woman",
+   "y": "After her death"
   }
  ],
  "orderShow": [
   2,
   0,
-  3,
-  1
- ],
- "src": "Great Women of Islam",
- "tnote": "Retold in simple words from Mahmood Ahmad Ghadanfar's English book Great Women of Islam. Where the Arabic words were found in the books of hadith and seerah, they are shown too."
+  4,
+  1,
+  3
+ ]
 }

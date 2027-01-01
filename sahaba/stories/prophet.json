@@ -11,7 +11,7 @@
   "kid": "This is the story of the Prophet ﷺ, told through the Companions who were with him. In each scene you meet one of them: a boy who looked after sheep, a young archer, a mother waiting for news, a soldier holding a banner. Put together, their stories follow the life of the Prophet ﷺ from Makkah to Madinah. Come and follow it, one scene at a time.",
   "adult": "These are the scenes from the Companions' stories in which they are with the Prophet ﷺ, set in time order. Together they tell the Seerah through the people who lived it beside him: in Makkah before and after the revelation, on the Hijra, and in Madinah up to his last years. Each scene is retold from that Companion's story, and its date is worked out from what the story tells, so the dates are approximate.",
   "facts": [
-   "468 scenes",
+   "474 scenes",
    "From 116 Companions' stories",
    "In time order"
   ],
@@ -1832,47 +1832,35 @@
    ]
   },
   {
-   "from": "umm-haram",
-   "fi": 0,
-   "fname": "Umm Haram bint Milhan",
-   "v": -1,
-   "when": "About 1 BH (worked out: before the Hijrah; the book gives no year)",
-   "art": "sl_palms",
-   "parts": null,
-   "title": "A family of the Ansar",
-   "pg": "",
-   "kid": "Umm Haram lived in Madinah, from the tribe of Banu an-Najjar. Her sister was Umm Sulaym, the mother of Anas, and her brother was Haram ibn Milhan. When Mus'ab ibn Umayr came to Madinah to teach Islam, the family became Muslim. Umm Haram married a great Companion, Ubadah ibn as-Samit, and the Prophet ﷺ liked to visit her home and eat with her family.",
-   "adult": "Umm Haram was of Banu an-Najjar of the Khazraj, the Prophet's ﷺ maternal kin in Madinah. Her sister was Umm Sulaym, mother of Anas ibn Malik, and her brothers Haram and Sulaym ibn Milhan were among the Ansar. The family accepted Islam before the Hijrah. She was married to Ubadah ibn as-Samit, and the Prophet ﷺ would visit her and she would give him food (Sahih al-Bukhari 2788).",
-   "word": [
-    "Ansar",
-    "The helpers: the Muslims of Madinah who welcomed the Prophet ﷺ."
-   ],
-   "think": "Umm Haram's home was a welcoming place. How can you make guests feel welcome?"
-  },
-  {
    "from": "umm-ammarah",
    "fi": 0,
    "fname": "Umm Ammarah, Nusaybah bint Ka'b",
    "v": -1,
-   "when": "About 1 BH (worked out: the second pledge of al-Aqabah)",
+   "when": "Al-Aqabah, before the Hijra",
    "art": "aqaba",
    "parts": null,
-   "title": "A pledge at night",
+   "title": "A secret night",
    "pg": "",
+   "ssrc": "Musnad Ahmad 15798; the Sira of Ibn Hisham 1/466",
    "quotes": [
     {
-     "ar": "وَمَعَنَا امْرَأَتَانِ مِنْ نِسَائِنَا: نُسَيْبَةُ بِنْتُ كَعْبٍ، أُمُّ عُمَارَةَ … وَأَسْمَاءُ بِنْتُ عَمْرِو بْنِ عَدِيٍّ",
-     "en": "And with us were two of our women: Nusaybah bint Ka'b, Umm Ammarah … and Asma bint Amr ibn Adi.",
-     "by": "Ka'b ibn Malik (a report in Sirat Ibn Hisham, from Ibn Ishaq)"
+     "ar": "وَمَعَنَا امْرَأَتَانِ مِنْ نِسَائِهِمْ نَسِيبَةُ بِنْتُ كَعْبٍ أُمُّ عُمَارَةَ",
+     "en": "With us were two of their women: Nusaybah bint Ka'b, Umm Ammarah.",
+     "by": "Ka'b ibn Malik (Musnad Ahmad 15798, graded good)"
+    },
+    {
+     "ar": "اذْهَبْنَ فَقَدْ بَايَعَتْكُنَّ",
+     "en": "Go, for I have accepted your pledge.",
+     "by": "The Prophet ﷺ, to the two women, as it is told (Ibn Hisham 1/466)"
     }
    ],
-   "kid": "One night during the Hajj season, seventy-three men from Madinah crept quietly out of their camp at Mina to meet the Prophet ﷺ at a place called al-Aqabah, and promised to protect him if he came to Madinah. Ka'b ibn Malik said: {q} Umm Ammarah was one of only two women there, and she kept her promise all her life.",
-   "adult": "At the second pledge of al-Aqabah, the Muslims of Yathrib slipped out of their camp by night to meet the Prophet ﷺ in the valley by al-Aqabah. Ka'b ibn Malik said: we were seventy-three men, {q} Nusaybah came with her husband Zayd ibn Asim and her sons, and pledged herself to the cause.",
+   "kid": "One night near Makkah, people from Madinah crept out quietly to meet the Prophet ﷺ. They promised to protect him. One of them said: {q} The Prophet ﷺ did not shake women's hands. It is told that he said to them: {q}",
+   "adult": "At al-Aqabah the men of Madinah slipped out by night to pledge to protect the Prophet ﷺ. Ka'b ibn Malik counts about seventy of them, and says: {q} The other woman was Asma bint Amr. The Prophet ﷺ did not shake hands with women; when they agreed, it is told that he said: {q}",
    "word": [
-    "Bay'ah",
-    "A pledge: a solemn promise."
+    "Pledge",
+    "A serious promise."
    ],
-   "think": "Umm Ammarah kept her promise to the Prophet ﷺ all her life. Why is keeping promises so important?"
+   "think": "What promise is important to you?"
   },
   {
    "from": "abbas-am",
@@ -3143,6 +3131,63 @@
    "think": "The Prophet ﷺ let the girls sing, but corrected what was untrue. Why is it important that our songs say only what is true?"
   },
   {
+   "from": "umm-hisham",
+   "fi": 2,
+   "fname": "Umm Hisham bint Harithah",
+   "v": 1,
+   "when": "Madinah",
+   "art": "si_dough",
+   "parts": null,
+   "title": "One oven for two homes",
+   "pg": "",
+   "ssrc": "Sahih Muslim 873",
+   "quotes": [
+    {
+     "ar": "لَقَدْ كَانَ تَنُّورُنَا وَتَنُّورُ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ وَاحِدًا. سَنَتَيْنِ أَوْ سَنَةً وَبَعْضَ سَنَةٍ",
+     "en": "Our oven and the oven of the Messenger of Allah ﷺ were one, for two years, or a year and part of a year.",
+     "by": "Umm Hisham (Sahih Muslim 873)"
+    }
+   ],
+   "kid": "An oven is where bread is baked. Umm Hisham's family and the Prophet's ﷺ family shared one! She said: {q}",
+   "adult": "The two homes were so close in daily life that they shared a single oven. Umm Hisham remembered: {q} She was not sure of the exact length, and she said so.",
+   "word": [
+    "Neighbour",
+    "Someone who lives near you."
+   ],
+   "think": "What is one kind thing you can do for a neighbour?"
+  },
+  {
+   "from": "asma-yazid",
+   "fi": 0,
+   "fname": "Asma bint Yazid ibn as-Sakan",
+   "v": 1,
+   "when": "In Madinah, early on",
+   "art": "ad_mosque",
+   "parts": null,
+   "title": "The women make a promise",
+   "pg": "",
+   "ssrc": "Musnad Ahmad 27572; Jami' al-Tirmidhi 3307; al-Tabaqat of Ibn Sa'd 8/9",
+   "quotes": [
+    {
+     "ar": "إِنِّي لَسْتُ أُصَافِحُ النِّسَاءَ وَلَكِنْ آخُذُ عَلَيْهِنَّ",
+     "en": "I do not shake hands with women, but I take their promise.",
+     "by": "The Prophet ﷺ, to Asma (Musnad Ahmad 27572; these words are supported by other reports)"
+    },
+    {
+     "ar": "لَا تَنُحْنَ",
+     "en": "Do not wail for the dead.",
+     "by": "The Prophet ﷺ (al-Tirmidhi 3307, graded good)"
+    }
+   ],
+   "kid": "The women of Madinah gathered to make a promise to obey Allah and His Messenger ﷺ. Asma asked him to hold out his hand. He said: {q} One woman asked what good thing they must not refuse him. One of his answers was: {q} That means not crying out loudly and wildly when someone dies.",
+   "adult": "When the Prophet ﷺ gathered the Muslim women for the pledge, Asma asked him to stretch out his hand to them. He answered: {q} A woman asked what the good was in which they must not disobey him, and he said: {q} It is reported that Asma's family were among the very first women to pledge.",
+   "word": [
+    "Pledge",
+    "A serious promise."
+   ],
+   "think": "What good promise would you like to keep?"
+  },
+  {
    "from": "jahsh",
    "fi": 4,
    "fname": "Abdullah ibn Jahsh",
@@ -3378,6 +3423,32 @@
     "Someone who dies for the sake of Allah."
    ],
    "think": "How do you help someone younger than you?"
+  },
+  {
+   "from": "umm-hisham",
+   "fi": 3,
+   "fname": "Umm Hisham bint Harithah",
+   "v": 2,
+   "when": "Madinah, on Fridays",
+   "art": "um_minaret",
+   "parts": null,
+   "title": "A surah learned by listening",
+   "pg": "",
+   "ssrc": "Sahih Muslim 872 and 873; al-Mustadrak 1/421",
+   "quotes": [
+    {
+     "ar": "مَا حَفِظْتُ ق إِلَّا مِنْ فِي رَسُولِ اللَّهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ يَقْرَأُ بِهَا فِي كُلِّ يَوْمِ جُمُعَةٍ",
+     "en": "I learned Surah Qaf by heart only from the mouth of the Messenger of Allah ﷺ, who recited it every Friday.",
+     "by": "Umm Hisham (al-Mustadrak 1/421; also in Sahih Muslim 873)"
+    }
+   ],
+   "kid": "On Fridays the Prophet ﷺ spoke to the people from the minbar, and he recited Surah Qaf. Umm Hisham listened again and again. She said: {q}",
+   "adult": "The Prophet ﷺ used to recite Surah Qaf on the minbar when he addressed the people on Friday. By listening week after week, Umm Hisham came to know it by heart. She said: {q}",
+   "word": [
+    "Minbar",
+    "The steps in a mosque where the speaker stands."
+   ],
+   "think": "Which surah would you like to learn by listening?"
   },
   {
    "from": "anas-nadr",
@@ -4366,28 +4437,70 @@
   },
   {
    "from": "umm-ammarah",
-   "fi": 1,
+   "fi": 2,
    "fname": "Umm Ammarah, Nusaybah bint Ka'b",
    "v": 3,
-   "when": "About 3 AH (worked out: the Battle of Uhud)",
-   "art": "ar_uhud",
-   "parts": null,
-   "title": "A shield at Uhud",
-   "pg": "",
-   "quotes": [
+   "when": "Uhud, the hard hour",
+   "art": "tl_shield",
+   "parts": [
     {
-     "ar": "مَا الْتَفَتُّ يَمِينًا وَلَا شِمَالًا إِلَّا وَأَنَا أَرَاهَا تُقَاتِلُ دُونِي",
-     "en": "I did not turn right or left without seeing her fighting to protect me.",
-     "by": "The Prophet ﷺ, on the day of Uhud (a report in Ibn Sa'd, al-Tabaqat al-Kubra) · a weak report"
+     "v": 3,
+     "when": "Uhud, the hard hour",
+     "title": "A shield for the Prophet ﷺ",
+     "art": "tl_shield",
+     "ssrc": "al-Maghazi of al-Waqidi 1/270",
+     "quotes": [
+      {
+       "ar": "وَأَنَا وَابْنَايَ وَزَوْجِي بَيْنَ يَدَيْهِ نَذُبّ عَنْهُ",
+       "en": "My two sons, my husband and I were in front of him, defending him.",
+       "by": "Umm Ammarah, al-Waqidi, a weak source, as it is told"
+      },
+      {
+       "ar": "أَلْقِ تُرْسَك إلَى مَنْ يُقَاتِلُ",
+       "en": "Throw your shield to someone who is fighting!",
+       "by": "The Prophet ﷺ, al-Waqidi, a weak source, as it is told"
+      }
+     ],
+     "kid": "Then the battle went badly, and only a few stayed near the Prophet ﷺ. It is told that she said: {q} She had no shield. The Prophet ﷺ saw a man leaving with one, and called: {q} She picked it up and used it to guard the Prophet ﷺ.",
+     "adult": "When the Muslims were driven back and fewer than ten were left around the Prophet ﷺ, she reports: {q} He saw that she had no shield, and called to a man who was leaving: {q} She took it up and shielded the Prophet ﷺ with it.",
+     "word": [
+      "Shield",
+      "Something held in front to keep a person safe."
+     ],
+     "think": "Who would you stand by when things are hard?",
+     "pg": "",
+     "from": "umm-ammarah",
+     "fi": 2,
+     "fname": "Umm Ammarah, Nusaybah bint Ka'b"
+    },
+    {
+     "v": 3,
+     "when": "Uhud, in the battle",
+     "title": "Bandages for her son",
+     "art": "ms2_banner",
+     "ssrc": "al-Maghazi of al-Waqidi 1/270–271",
+     "quotes": [
+      {
+       "ar": "وَمَنْ يُطِيقُ مَا تُطِيقِينَ يَا أُمّ عُمَارَةَ",
+       "en": "And who can bear what you bear, Umm Ammarah?",
+       "by": "The Prophet ﷺ, al-Waqidi, a weak source, as it is told"
+      }
+     ],
+     "kid": "Her son Abd Allah was hurt. Umm Ammarah had cloths ready. She tied up his wound and told him to get up and carry on. The Prophet ﷺ was watching. It is told that he said: {q}",
+     "adult": "Her son Abd Allah was wounded and the bleeding would not stop. She came with bandages she had prepared, bound the wound while the Prophet ﷺ stood watching, and told her son to get up and go on. It is told that the Prophet ﷺ said: {q}",
+     "word": [
+      "Bear",
+      "To carry something heavy or hard without giving up."
+     ],
+     "think": "Who looks after you when you are hurt?",
+     "pg": "",
+     "from": "umm-ammarah",
+     "fi": 3,
+     "fname": "Umm Ammarah, Nusaybah bint Ka'b"
     }
    ],
-   "kid": "At the Battle of Uhud, Umm Ammarah came to bring water to the thirsty fighters and to look after the wounded. But when the Muslims were in trouble and enemies came close to the Prophet ﷺ, she stood near him with her husband and sons and helped to protect him, and she was wounded many times. It is reported that the Prophet ﷺ said: {q}",
-   "adult": "Umm Ammarah went out to Uhud to give water to the fighters and tend the wounded. When the archers left their post and the Muslims were routed, and the enemy pressed towards the Prophet ﷺ, she joined the few who stood around him, with her husband and her sons, and was wounded many times, one deep wound in her shoulder taking a year to heal. Umar is reported to have heard the Prophet ﷺ say: {q} (Reports in the books of history.)",
-   "word": [
-    "Shaja'ah",
-    "Courage: being brave for what is right."
-   ],
-   "think": "Umm Ammarah protected the Prophet ﷺ when it was most dangerous. Who do you think needs your help and protection?"
+   "title": "A shield for the Prophet ﷺ · Bandages for her son",
+   "pg": ""
   },
   {
    "from": "abdurrahman",
@@ -4907,36 +5020,6 @@
     "The tenth day of Muharram, a day of fasting."
    ],
    "think": "The mothers gave their children toys to help them fast. What helps you when you fast?"
-  },
-  {
-   "from": "umm-hisham",
-   "fi": 1,
-   "fname": "Umm Hisham bint Harithah",
-   "v": 3,
-   "when": "About 1 AH to 3 AH (worked out: her early years as his neighbour)",
-   "art": "ad_house",
-   "parts": null,
-   "title": "One oven, one surah",
-   "pg": "",
-   "quotes": [
-    {
-     "ar": "وَكَانَ تَنُّورُنَا وَتَنُّورُ رَسُولِ اللَّهِ ﷺ وَاحِدًا",
-     "en": "Our oven and the oven of the Messenger of Allah ﷺ were one and the same.",
-     "by": "Umm Hisham (Sahih Muslim 873)"
-    },
-    {
-     "ar": "مَا حَفِظْتُ ق، إِلَّا مِنْ فِي رَسُولِ اللَّهِ ﷺ، يَخْطُبُ بِهَا كُلَّ جُمُعَةٍ",
-     "en": "I learned Surah Qaf by heart only from the mouth of the Messenger of Allah ﷺ, who used it in his sermon every Friday.",
-     "by": "Umm Hisham bint Harithah (Sahih Muslim 873)"
-    }
-   ],
-   "kid": "Umm Hisham's family and the Prophet's ﷺ family were such close neighbours that they baked their bread in the same oven! She said: {q} Every Friday, the Prophet ﷺ gave a talk in the mosque, and he often recited Surah Qaf. Umm Hisham listened carefully, week after week, until she knew it by heart. She said: {q}",
-   "adult": "For a year or two, she said, her family and the Prophet ﷺ shared a single oven: {q} And she learned Surah Qaf from his own recitation in the Friday sermon: {q} The surah, with its reminders of death, resurrection and the Day of Judgement, was one he often recited from the minbar.",
-   "word": [
-    "Jumu'ah",
-    "Friday, and the Friday prayer with its sermon."
-   ],
-   "think": "Umm Hisham learned a whole surah just by listening carefully. What could you learn by really listening at Jumu'ah?"
   },
   {
    "from": "rumaysa",
@@ -7060,6 +7143,73 @@
    "think": "What helps you when someone says something about you that is not true?"
   },
   {
+   "from": "umm-haram",
+   "fi": 4,
+   "fname": "Umm Haram bint Milhan",
+   "v": 5,
+   "when": "In Madinah (the year is not known)",
+   "art": "am2_ship",
+   "parts": [
+    {
+     "v": 5,
+     "when": "In Madinah (the year is not known)",
+     "title": "Like kings on thrones",
+     "art": "am2_ship",
+     "ssrc": "Sahih al-Bukhari 2788; Sahih Muslim 1912",
+     "quotes": [
+      {
+       "ar": "نَاسٌ مِنْ أُمَّتِي عُرِضُوا عَلَيَّ غُزَاةً فِي سَبِيلِ اللهِ يَرْكَبُونَ ثَبَجَ هَذَا الْبَحْرِ مُلُوكًا عَلَى الْأَسِرَّةِ",
+       "en": "Some people of my Ummah were shown to me, going out to strive in the way of Allah, riding over this sea like kings on thrones.",
+       "by": "The Prophet ﷺ (Sahih al-Bukhari 2788)"
+      },
+      {
+       "ar": "ادْعُ اللهَ أَنْ يَجْعَلَنِي مِنْهُمْ",
+       "en": "Pray to Allah to make me one of them.",
+       "by": "Umm Haram (Sahih al-Bukhari 2788)"
+      }
+     ],
+     "kid": "One day Umm Haram gave the Prophet ﷺ some food, and he fell asleep. He woke up laughing! She asked him why. He said: {q} Umm Haram said: {q} So he prayed for her.",
+     "adult": "The Prophet ﷺ ate at her home and slept, then woke laughing. She asked what made him laugh, and he said: {q} The narrator was not sure if he said 'kings on thrones' or 'like kings on thrones'. She said: {q} And the Prophet ﷺ prayed for her.",
+     "word": [
+      "Ummah",
+      "All the people who follow the Prophet ﷺ."
+     ],
+     "think": "What good thing would you like to be part of?",
+     "pg": "",
+     "from": "umm-haram",
+     "fi": 4,
+     "fname": "Umm Haram bint Milhan"
+    },
+    {
+     "v": 5,
+     "when": "The same day",
+     "title": "Among the first",
+     "art": "ae_cover",
+     "ssrc": "Sahih al-Bukhari 2788 and 2877",
+     "quotes": [
+      {
+       "ar": "أَنْتِ مِنَ الْأَوَّلِينَ وَلَسْتِ مِنَ الْآخِرِينَ",
+       "en": "You are among the first, and you are not among the later ones.",
+       "by": "The Prophet ﷺ, to Umm Haram (Sahih al-Bukhari 2877)"
+      }
+     ],
+     "kid": "The Prophet ﷺ slept again, and again he woke up laughing. He had seen more people of his Ummah going out for Allah. Umm Haram asked to be with them too. He told her: {q} She would go with the first group.",
+     "adult": "He lay down again and woke laughing, and spoke of people of his Ummah in the same way. Once more she asked him to pray that she be among them. He answered: {q}",
+     "word": [
+      "Good news",
+      "News that makes the heart happy."
+     ],
+     "think": "Why do you think she asked a second time?",
+     "pg": "",
+     "from": "umm-haram",
+     "fi": 5,
+     "fname": "Umm Haram bint Milhan"
+    }
+   ],
+   "title": "Like kings on thrones · Among the first",
+   "pg": ""
+  },
+  {
    "from": "ibn-hudhafa",
    "fi": 1,
    "fname": "Abdullah ibn Hudhafah as-Sahmi",
@@ -7993,47 +8143,66 @@
    "think": "The Prophet ﷺ cared about names. What does your name mean?"
   },
   {
-   "from": "asma-yazid",
-   "fi": 1,
-   "fname": "Asma bint Yazid ibn as-Sakan",
-   "v": 6,
-   "when": "About 2 AH to 11 AH (worked out: in the Prophet's ﷺ lifetime; the book gives no year)",
-   "art": "ms_books",
-   "parts": null,
-   "title": "Speaking for the women",
-   "pg": "",
-   "kid": "Asma was clever and spoke beautifully. The women of Madinah would ask her to go to the Prophet ﷺ with their questions, so people called her the spokeswoman of the women. She cared that the women learned their religion just as well as the men. The book also says she was one of those who made the pledge under the tree at al-Hudaybiyyah.",
-   "adult": "Asma's speech was well considered and eloquent, and the women would send her to the Prophet ﷺ with their questions, so that the books of history call her khatibat an-nisa', the spokeswoman of the women. She narrated a large number of hadith, many through her student Shahr ibn Hawshab, on manners, worship and the family. The English book also counts her among those who pledged under the tree.",
-   "word": [
-    "Su'al",
-    "Asking questions: the key to knowledge."
-   ],
-   "think": "Asma asked questions so that others could learn too. What question about Islam would you like to ask?"
-  },
-  {
    "from": "umm-mundhir",
-   "fi": 2,
+   "fi": 6,
    "fname": "Umm al-Mundhir, Salma bint Qays",
    "v": 6,
-   "when": "About 2 AH to 10 AH (worked out: in the Prophet's ﷺ lifetime; the book gives no year)",
+   "when": "In Madinah (the books give no year)",
    "art": "sl_dates",
-   "parts": null,
-   "title": "Dates and barley",
-   "pg": "",
-   "quotes": [
+   "parts": [
     {
-     "ar": "مَهْ، إِنَّكَ نَاقِهٌ",
-     "en": "Stop! You are still getting better.",
-     "by": "The Prophet ﷺ, to Ali (Musnad Ahmad 27051) · scholars differ on whether this report is sound"
+     "v": 6,
+     "when": "In Madinah (the books give no year)",
+     "title": "The hanging dates",
+     "art": "sl_dates",
+     "ssrc": "Musnad Ahmad 27051; Sunan Abi Dawud 3856",
+     "quotes": [
+      {
+       "ar": "مَهْ، إِنَّكَ نَاقِهٌ",
+       "en": "Stop! You are still getting better.",
+       "by": "The Prophet ﷺ, to Ali (Musnad Ahmad 27051; scholars differ on its strength)"
+      }
+     ],
+     "kid": "One day the Prophet ﷺ visited her with Ali, who had been ill. Bunches of dates were hanging in the house. Both began to eat. The Prophet ﷺ told Ali: {q} So Ali stopped.",
+     "adult": "She told how the Prophet ﷺ came to her with Ali, who was recovering from an illness, while bunches of dates hung there. As they ate, the Prophet ﷺ kept saying to Ali: {q} until he stopped.",
+     "word": [
+      "Recovering",
+      "Getting better after being ill."
+     ],
+     "think": "What do you do to get well after being ill?",
+     "pg": "",
+     "from": "umm-mundhir",
+     "fi": 6,
+     "fname": "Umm al-Mundhir, Salma bint Qays"
+    },
+    {
+     "v": 6,
+     "when": "The same visit",
+     "title": "Barley and chard",
+     "art": "ar_food",
+     "ssrc": "Musnad Ahmad 27051; Jami' al-Tirmidhi 2037",
+     "quotes": [
+      {
+       "ar": "مِنْ هَذَا أَصِبْ، فَهُوَ أَنْفَعُ لَكَ",
+       "en": "Eat some of this, for it is better for you.",
+       "by": "The Prophet ﷺ, to Ali (Musnad Ahmad 27051; scholars differ on its strength)"
+      }
+     ],
+     "kid": "Umm al-Mundhir cooked barley with chard, a green leaf. She brought it to her guests. The Prophet ﷺ said to Ali: {q}",
+     "adult": "She prepared barley and chard and brought it. The Prophet ﷺ said to Ali: {q} al-Tirmidhi graded the report good.",
+     "word": [
+      "Chard",
+      "A plant with large green leaves that we can cook."
+     ],
+     "think": "Which foods help you stay healthy?",
+     "pg": "",
+     "from": "umm-mundhir",
+     "fi": 7,
+     "fname": "Umm al-Mundhir, Salma bint Qays"
     }
    ],
-   "kid": "One day the Prophet ﷺ came to visit Umm al-Mundhir with Ali, who had just been ill. Bunches of dates were hanging up in her house, and the Prophet ﷺ began to eat some. Ali started to eat too, but the Prophet ﷺ said: {q} Ali stopped. Then Umm al-Mundhir cooked some barley with beet leaves, and the Prophet ﷺ told Ali to eat that instead, because it was better for him. He cared about Ali's health!",
-   "adult": "Umm al-Mundhir related that the Prophet ﷺ came to her with Ali, who was convalescing from an illness, and there were bunches of dates hanging up. The Prophet ﷺ began to eat from them, and Ali too, but the Prophet ﷺ kept saying to Ali: {q} until he stopped. She prepared barley and chard and brought it, and the Prophet ﷺ told Ali to eat of that, for it was better for him. (Musnad Ahmad 27051; also in Sunan Abi Dawud and Sunan at-Tirmidhi.)",
-   "word": [
-    "Sihhah",
-    "Good health: a blessing to look after."
-   ],
-   "think": "The Prophet ﷺ told Ali to eat what was best for his health. How can you take care of your body?"
+   "title": "The hanging dates · Barley and chard",
+   "pg": ""
   },
   {
    "from": "ubadah",
@@ -9112,6 +9281,108 @@
     "Putting your forehead on the ground for Allah in the prayer."
    ],
    "think": "How can we be kind to little children in the mosque?"
+  },
+  {
+   "from": "furayah",
+   "fi": 3,
+   "fname": "Furay'ah bint Malik",
+   "v": 7,
+   "when": "After the news",
+   "art": "ib_doorstep",
+   "parts": [
+    {
+     "v": 7,
+     "when": "After the news",
+     "title": "A question for the Prophet ﷺ",
+     "art": "ib_doorstep",
+     "ssrc": "Musnad Ahmad 27087",
+     "quotes": [
+      {
+       "ar": "وَلَمْ يَدَعْ لِي نَفَقَةً",
+       "en": "He did not leave me money to live on.",
+       "by": "Furay'ah (Musnad Ahmad 27087, graded good)"
+      },
+      {
+       "ar": "وَلَيْسَ الْمَسْكَنُ لَهُ",
+       "en": "And the home was not his own.",
+       "by": "Furay'ah (Musnad Ahmad 27087, graded good)"
+      }
+     ],
+     "kid": "Furay'ah went to the Prophet ﷺ. She told him her trouble. {q} {q} She asked if she could move to her own family. At first he said yes.",
+     "adult": "She went to the Prophet ﷺ and explained her need. {q} {q} Moving to her brothers and family, she said, would be easier for her. At first he agreed.",
+     "word": [
+      "Question",
+      "Something you ask to learn the answer."
+     ],
+     "think": "Why is it good to ask when you do not know what to do?",
+     "pg": "",
+     "from": "furayah",
+     "fi": 3,
+     "fname": "Furay'ah bint Malik"
+    },
+    {
+     "v": 7,
+     "when": "The same visit",
+     "title": "Called back",
+     "art": "rb_door",
+     "ssrc": "Sunan Ibn Majah 2031; the Muwatta 2/591",
+     "quotes": [
+      {
+       "ar": "فَخَرَجْتُ قَرِيرَةً عَيْنِي لِمَا قَضَى اللَّهُ لِي عَلَى لِسَانِ رَسُولِه",
+       "en": "So I went out happy with what Allah had decided for me on the tongue of His Messenger.",
+       "by": "Furay'ah (Sunan Ibn Majah 2031)"
+      },
+      {
+       "ar": "كَيْفَ قُلْتِ",
+       "en": "What did you say?",
+       "by": "The Prophet ﷺ (the Muwatta 2/591, graded sound)"
+      }
+     ],
+     "kid": "Furay'ah started to leave. {q} But before she had gone far, the Prophet ﷺ had her called back. He asked: {q} So she told him her story again.",
+     "adult": "She turned to go, content. In her words: {q} But she had only reached the room or the mosque when he called her, or had her called. He asked: {q} and she told him the whole matter again.",
+     "word": [
+      "Again",
+      "One more time."
+     ],
+     "think": "Why is it good to listen carefully before you answer?",
+     "pg": "",
+     "from": "furayah",
+     "fi": 4,
+     "fname": "Furay'ah bint Malik"
+    },
+    {
+     "v": 7,
+     "when": "In her home",
+     "title": "Stay in your house",
+     "art": "jf_home",
+     "ssrc": "The Muwatta 2/591; Sunan Abi Dawud 2300; al-Tirmidhi 1204",
+     "quotes": [
+      {
+       "ar": "امْكُثِي فِي بَيْتِكِ حَتَّى يَبْلُغَ الْكِتَابُ أَجَلَهُ",
+       "en": "Stay in your house until the time that has been written reaches its end.",
+       "by": "The Prophet ﷺ (the Muwatta 2/591; al-Tirmidhi 1204, graded good and sound)"
+      },
+      {
+       "ar": "فَاعْتَدَدْتُ فِيهِ أَرْبَعَةَ أَشْهُرٍ وَعَشْرًا",
+       "en": "So I kept my waiting time there, four months and ten days.",
+       "by": "Furay'ah (the Muwatta 2/591, graded sound)"
+      }
+     ],
+     "kid": "This time the Prophet ﷺ told her: {q} Furay'ah did as he said. {q}",
+     "adult": "Having heard her again, he said: {q} She obeyed, although she had wished to move. {q}",
+     "word": [
+      "Waiting time",
+      "The time a woman waits after her husband dies before she can marry again."
+     ],
+     "think": "When have you done the right thing although you wished for something else?",
+     "pg": "",
+     "from": "furayah",
+     "fi": 5,
+     "fname": "Furay'ah bint Malik"
+    }
+   ],
+   "title": "A question for the Prophet ﷺ · Called back · Stay in your house",
+   "pg": ""
   },
   {
    "from": "usama",
@@ -10600,59 +10871,24 @@
    "think": "The Prophet ﷺ turned an unkind remark into a reason to be proud. How can you cheer up someone who has been teased?"
   },
   {
-   "from": "umm-haram",
-   "fi": 2,
-   "fname": "Umm Haram bint Milhan",
+   "from": "asma-yazid",
+   "fi": 7,
+   "fname": "Asma bint Yazid ibn as-Sakan",
    "v": 8,
-   "when": "About 2 AH to 10 AH (worked out: in the Prophet's ﷺ lifetime; the book gives no year)",
-   "art": "am2_ship",
+   "when": "In Madinah (the year is not known)",
+   "art": "ms_books",
    "parts": null,
-   "title": "Like kings on thrones",
+   "title": "Speaking for the women",
    "pg": "",
-   "quotes": [
-    {
-     "ar": "نَاسٌ مِنْ أُمَّتِي عُرِضُوا عَلَيَّ غُزَاةً فِي سَبِيلِ اللَّهِ، يَرْكَبُونَ ثَبَجَ هَذَا البَحْرِ مُلُوكًا عَلَى الأَسِرَّةِ",
-     "en": "Some people of my Ummah were shown to me, going out in the way of Allah, riding the middle of this sea like kings on thrones.",
-     "by": "The Prophet ﷺ (Sahih al-Bukhari 2788)"
-    },
-    {
-     "ar": "أَنْتِ مِنَ الأَوَّلِينَ",
-     "en": "You are among the first of them.",
-     "by": "The Prophet ﷺ, to Umm Haram (Sahih al-Bukhari 2788)"
-    }
-   ],
-   "kid": "One day the Prophet ﷺ visited Umm Haram, and she gave him some food. He rested and fell asleep, and woke up smiling. She asked: What makes you smile, O Messenger of Allah? He said: {q} Umm Haram said: Pray to Allah to make me one of them! He prayed for her, then slept again and woke up smiling with the same news. She asked again, and he said: {q}",
-   "adult": "Anas related that the Prophet ﷺ visited Umm Haram, who fed him; he slept, then woke laughing. She asked what made him laugh, and he said: {q} She asked him to pray that she be among them, and he prayed for her. He slept again and woke laughing, saying the same of another group, and when she asked again, he said: {q}",
+   "ssrc": "al-Isti'ab 4/1787–1788; al-Isabah 8/21",
+   "quotes": [],
+   "kid": "The books call Asma the spokeswoman of the women. It is told that she went to the Prophet ﷺ for them. Men went to Friday prayer and to battle, and women cared for homes and children. Would women share the reward? He was pleased with her question and gave her good news to take back.",
+   "adult": "Asma is called in the books the spokeswoman of the women. It is told that she came to the Prophet ﷺ for the women behind her, and asked whether they shared the reward for what men did, such as Friday prayer and striving in battle, while women looked after homes and children. He praised her question to his companions, and gave her good news to take back to the women. This report has a weak chain.",
    "word": [
-    "Bisharah",
-    "Good news."
+    "Reward",
+    "The good that Allah gives for good deeds."
    ],
-   "think": "Umm Haram asked to be part of something good. What good thing would you ask Allah to let you be part of?"
-  },
-  {
-   "from": "furayah",
-   "fi": 2,
-   "fname": "Furay'ah bint Malik",
-   "v": 8,
-   "when": "About 6 AH to 11 AH (in the Prophet's ﷺ lifetime; the book gives no year)",
-   "art": "ib_doorstep",
-   "parts": null,
-   "title": "Stay in your home",
-   "pg": "",
-   "quotes": [
-    {
-     "ar": "امْكُثِي فِي بَيْتِكِ حَتَّى يَبْلُغَ الكِتَابُ أَجَلَهُ",
-     "en": "Stay in your house until the time that has been written is complete.",
-     "by": "The Prophet ﷺ, to Furay'ah (Musnad Ahmad 27087, Sunan al-Darimi 2333)"
-    }
-   ],
-   "kid": "Furay'ah's husband went out looking for some servants who had run away, and they killed him. Furay'ah was alone in a house far from her family, and her husband had left no money and did not own the house. She asked the Prophet ﷺ if she could go back to her own family. At first he said yes, but then called her back and said: {q} In Islam a widow waits at home for four months and ten days. Years later, when the caliph Uthman had to decide the same question, he asked Furay'ah what the Prophet ﷺ had told her, and he followed it.",
-   "adult": "Furay'ah's husband went after some of his slaves who had run off, and they killed him near al-Qadum. She came to the Prophet ﷺ: the news had reached her in a house far from her family, he had left her no maintenance, and the house was not his; might she move to her own family? He said yes, but as she was leaving he called her back and said: {q} So she completed her waiting period of four months and ten days there. Later, when Uthman was caliph, he sent to ask her about it, and followed it in his judgement. (Musnad Ahmad 27087; it is also in the Muwatta of Malik.)",
-   "word": [
-    "Iddah",
-    "The waiting time a woman keeps after her husband dies or after a divorce."
-   ],
-   "think": "Even the caliph asked Furay'ah what the Prophet ﷺ said. Why is it important to remember and pass on what we learn?"
+   "think": "Which everyday good deeds can earn a reward?"
   },
   {
    "from": "miqdad",
