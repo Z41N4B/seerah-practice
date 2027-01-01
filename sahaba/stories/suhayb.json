@@ -6,140 +6,119 @@
  "died": 38,
  "noAge": true,
  "rad": "رضي الله عنه",
- "pages": "195–202",
+ "src": "From Sahih al-Bukhari, Sahih Muslim, Musnad Ahmad, al-Mustadrak of al-Hakim, Sunan Ibn Majah and Ibn Hisham's Sirah",
+ "tnote": "Written from the classical books, in simple words: Sahih al-Bukhari (1287, 2219 and 3700), Sahih Muslim (2504 and 2999), Musnad Ahmad (3832, 23924 and 23926), al-Mustadrak of al-Hakim (volume 3, pages 449–454), Sunan Ibn Majah (3443), the Sirah of Ibn Hisham (volume 1, pages 261 and 477), Siyar A'lam al-Nubala (volume 2, pages 17–26), Fath al-Bari (volume 4, page 413), the Tafsir of Ibn Kathir (volume 1, pages 564–565) and al-Tabaqat of Ibn Sa'd (volume 3, pages 170–173 and 280). The books do not say in which year he was born, and differ about his age when he died. Some reports here are weak or disputed, and they are marked where they are told.",
  "cover": {
   "art": "su_cover",
-  "kid": "Meet Suhayb ar-Rumi! Ar-Rumi means 'the Roman', but Suhayb was not really Roman. He was an Arab who was stolen as a little boy and grew up as a slave in the land of the Romans. When he grew up, he ran away to Makkah, became rich, and then gave up all his money to follow the Prophet ﷺ. The Prophet ﷺ said about him: {q} Come and follow his story, one scene at a time.",
-  "adult": "Suhayb ar-Rumi... Which of us Muslims does not know Suhayb ar-Rumi, or has not come across some of his story?! But what many of us do not know is that Suhayb was not Roman at all: he was a pure Arab, his father of Banu Numayr and his mother of Banu Tamim. How Suhayb came to be linked to the Romans is a story that the memory of history still keeps and its books still tell. At the head of the chapter are the Prophet's ﷺ words: {q} The book gives no year for his birth or his death, so this story does not show his age.",
+  "quotes": [],
+  "kid": "Meet Suhayb! He was taken from his family as a little boy and grew up far away. Later he gave away all his money to be with the Prophet ﷺ. Come and follow his story.",
+  "adult": "Suhayb ibn Sinan was an Arab who was carried off as a child and grew up among the Romans, so people called him ar-Rumi. He was one of the early Muslims of Makkah, gave up his wealth to make the Hijra, and led the prayer in Madinah after Umar was wounded.",
   "facts": [
-   "An Arab, called the Roman",
-   "Grew up a slave among the Romans",
-   "Gave up all his wealth for the Hijra",
-   "Book pages 195–202"
-  ],
-  "quotes": [
-   {
-    "ar": "ربح البيع يا أبا يحيى... ربح البيع",
-    "en": "The trade has profited, Abu Yahya... the trade has profited.",
-    "by": "The Prophet ﷺ"
-   }
+   "Carried off as a child",
+   "One of the early Muslims",
+   "Gave up his wealth for the Hijra",
+   "Led the prayer after Umar was wounded"
   ]
  },
  "scenes": [
   {
    "v": -29,
-   "when": "About 32 BH to 27 BH (worked out: before he was five; the book gives no year)",
-   "pg": "195–196",
-   "title": "Taken by the Romans",
+   "when": "When he was a small boy",
+   "title": "Carried off from home",
    "art": "su_river",
-   "kid": "About twenty years before the Prophet ﷺ was sent, Suhayb's father, Sinan, ruled the town of al-Ubullah in Iraq for Kisra, the king of Persia. Suhayb was his favourite child, a little boy of under five, with a bright face, red hair and clever, lively eyes. He made his father so happy that he forgot his worries. One day Suhayb's mother took him and some servants to a village by the river to rest. Roman soldiers attacked the village, killed the guards, took everything and carried off the children. Little Suhayb was one of them.",
-   "adult": "Some two decades before the Mission, al-Ubullah (an old city that became part of Basra) was governed for Kisra, king of the Persians, by Sinan ibn Malik al-Numayri. The dearest of his children to him was a boy not yet past five, called Suhayb. Suhayb was bright-faced and red-haired, overflowing with energy, with two eyes that blazed with cleverness and intelligence; besides that he was playful and of sweet spirit, bringing joy to his father's heart and pulling the cares of rule out of him. Suhayb's mother went with her little son and some of her household and servants to the village of al-Thani in the land of Iraq, seeking rest and relaxation. A raiding party of the Roman army attacked the village, killed its guards, plundered its wealth and took its children captive; and Suhayb was among those they took.",
-   "word": [
-    "Asir",
-    "A captive: someone taken by force and not allowed to go free."
+   "ssrc": "Sahih al-Bukhari 2219; al-Mustadrak 3/449",
+   "quotes": [
+    {
+     "ar": "وَلَكِنِّي سُرِقْتُ وَأَنَا صَبِيٌّ",
+     "en": "But I was stolen when I was a child.",
+     "by": "Suhayb (Sahih al-Bukhari 2219)"
+    }
    ],
-   "think": "Suhayb lost his family when he was very small. How might that have felt?"
+   "kid": "Suhayb was an Arab boy who lived with his family near the River Euphrates. One day Roman soldiers attacked, and they carried him away. Many years later he told a friend: {q}",
+   "adult": "Suhayb belonged to the Arab tribe of al-Nimr ibn Qasit; his people lived near the Euphrates, towards Mosul. The Romans raided that country and took him captive as a small boy. Long afterwards, when Abd al-Rahman ibn Awf warned him to claim only his true father, he answered: {q}",
+   "word": [
+    "Captive",
+    "Someone who has been taken away and held."
+   ],
+   "think": "Who would you miss if you were far from home?",
+   "pg": ""
   },
   {
    "v": -20,
-   "when": "About 25 BH to 15 BH (the book gives no year)",
-   "pg": "196–197",
-   "title": "Running to Makkah",
+   "when": "As he grew up",
+   "title": "From Rome to Makkah",
    "art": "su_road",
-   "quotes": [
-    {
-     "ar": "لقد أظل زمان يخرج فيه من مكة في جزيرة العرب نبي يصدق رسالة عيسى بن مريم، ويخرج الناس من الظلمات إلى النور",
-     "en": "A time has come near in which a prophet will come out of Makkah, in the Arabian Peninsula, who will confirm the message of Isa son of Maryam, and bring people out of the darkness into the light.",
-     "by": "A Christian priest, to his master"
-    }
-   ],
-   "kid": "Suhayb was sold in the slave markets of the Roman lands, passing from one master to another, like thousands of other slaves. Living in the palaces, he saw and heard many wrong and shameful things, and he hated them. Even though he grew up among the Romans and almost forgot Arabic, he never forgot that he was an Arab, and he longed for the day he would be free. Once he heard a Christian priest say to one of his masters: {q} At last Suhayb got the chance to escape. He ran straight to Makkah, where the Arabs met and where the promised prophet would come. People called him Suhayb the Roman because of his accent and his red hair. He became a partner of Abdullah ibn Jud'an, a leader of Makkah, worked in trade, and grew rich.",
-   "adult": "Suhayb was sold in the slave markets of the land of the Romans, and hands passed him around, so that he moved from serving one master to serving another, like the tens of thousands of slaves who filled the palaces of the Romans. That allowed Suhayb to go deep into Roman society and see it from inside: he saw with his own eyes the vices and shameful deeds nesting in its palaces, and heard with his own ears the injustices and sins committed in them. He hated that society and despised it, and used to say to himself: a society like this is not purified except by a flood. Although Suhayb grew up in the land of the Romans and came of age on its soil and among its people, and although he had almost forgotten Arabic, it never slipped his mind that he was an Arab, a son of the desert; and his longing never faded for a moment for the day he would be freed from slavery and rejoin the sons of his people. What increased his longing for the land of the Arabs was that he heard a priest of the Christians say to one of his masters: {q} Then the chance came, and Suhayb escaped from the bondage of his masters and headed for Makkah, the mother of towns, the meeting place of the Arabs and the place where the awaited Prophet would be sent. When he settled there, people called him Suhayb the Roman, for the heaviness of his speech and the redness of his hair. Suhayb made an alliance with one of the masters of Makkah, Abdullah ibn Jud'an, and began working in trade, and abundant good and great wealth flowed to him.",
+   "ssrc": "Siyar 2/20; al-Tabaqat of Ibn Sa'd 3/170",
+   "quotes": [],
+   "kid": "He grew up among the Romans, so he spoke Arabic in a different way. Later he came to Makkah. It is said that he was sold there to a man who set him free. His family said that he escaped.",
+   "adult": "He grew up among the Romans, and his Arabic kept a foreign sound, so he was called ar-Rumi, the Roman. The books tell two things about how he reached Makkah: that men of Kalb bought him and sold him to Abd Allah ibn Jud'an, who freed him; or, as his own family said, that he escaped from the Romans and came there himself.",
    "word": [
-    "Tijara",
-    "Trade: buying and selling to earn a living."
+    "Escape",
+    "To get away from being held."
    ],
-   "think": "Suhayb never forgot who he was, even after many years far away. Why is it important to remember where you come from?"
+   "think": "How would you welcome someone who speaks differently?",
+   "pg": ""
   },
   {
-   "v": -10,
-   "when": "About 13 BH to 8 BH (worked out: the house of al-Arqam; the book gives no year)",
-   "pg": "197–199",
-   "title": "At the door of al-Arqam",
+   "v": -9,
+   "when": "In Makkah, in the early days",
+   "title": "Two friends at a door",
    "art": "ub_house",
+   "ssrc": "al-Mustadrak 3/449",
    "quotes": [
     {
-     "ar": "أردت أن أدخل على هذا الرجل، فأسمع منه ما يقول",
-     "en": "I want to go in to this man and hear from him what he says.",
-     "by": "Suhayb, to Ammar ibn Yasir"
+     "ar": "فَدَخَلْنَا عَلَيْهِ فَعَرَضَ عَلَيْنَا الْإِسْلَامَ فَأَسْلَمْنَا",
+     "en": "So we went in to him, and he explained Islam to us, and we became Muslims.",
+     "by": "Ammar ibn Yasir (al-Mustadrak 3/449 · a report that is not sound)"
     }
    ],
-   "kid": "But Suhayb never forgot what the priest had said. He kept asking himself: When will it happen? One day he came back to Makkah from a trading trip and was told that Muhammad ibn Abdullah had been sent, and was calling people to believe in Allah alone, to be just and kind, and to stay away from shameful deeds. He asked: Is he not the one they call al-Amin, the trustworthy? Yes. Where is he? In the house of al-Arqam, near al-Safa. But be careful that no one from Quraysh sees you! You are a stranger with no tribe to protect you. Suhayb went carefully to the house of al-Arqam. At the door he found Ammar ibn Yasir, whom he already knew. He asked: What do you want, Ammar? Ammar said: What do you want? Suhayb said: {q} Ammar said: I want that too. So they went in together. They listened to the Prophet ﷺ, and the light of faith filled their hearts. They both said the shahada and stayed with him all day, learning from him. When night came, they slipped out in the dark, each carrying in his heart enough light to light up the whole world.",
-   "adult": "But Suhayb did not forget, amid his trade and his earnings, the words of the Christian priest. Whenever they crossed his mind he asked himself eagerly: when will that be?! It was not long before the answer came. One day Suhayb returned to Makkah from one of his journeys and was told that Muhammad ibn Abdullah had been sent and had risen to call people to believe in Allah alone, urging them to justice and good, and forbidding them shameful and wrong deeds. He said: is he not the one they call al-Amin?! He was told: yes. He said: and where is he? He was told: in the house of al-Arqam ibn Abi al-Arqam near al-Safa. But beware of anyone from Quraysh seeing you; if they see you they will do and do to you, and you are a stranger with no clan to protect you and no tribe to help you. Suhayb went to the house of al-Arqam, wary and looking about him. When he reached it he found Ammar ibn Yasir at the door, whom he had known before. He hesitated a moment, then went up to him and said: what do you want, Ammar? Ammar said: rather, what do you want? Suhayb said: {q} Ammar said: I want that too. Suhayb said: then let us go in together, with the blessing of Allah. Suhayb ibn Sinan ar-Rumi and Ammar ibn Yasir went in to the Messenger of Allah ﷺ and listened to what he said; the light of faith shone in their chests, they raced each other to stretch out their hands to him, bore witness that there is no god but Allah and that Muhammad is His servant and Messenger, and spent the whole day with him, drinking from his guidance and enjoying his company. When night came and the movement had calmed, they left him under the wing of darkness, each carrying in his chest enough light to light up the whole world.",
+   "kid": "It is told that Ammar met Suhayb at the door of the house of al-Arqam, where the Prophet ﷺ was. Both of them wanted to hear his words. Ammar said: {q}",
+   "adult": "It is told that Ammar ibn Yasir found Suhayb at the door of the house of al-Arqam, and each asked the other what he wanted. Both had come to hear the words of Muhammad ﷺ. Ammar said: {q} They stayed until evening and left keeping it hidden.",
    "word": [
-    "Dar al-Arqam",
-    "The house of al-Arqam in Makkah, where the first Muslims met the Prophet ﷺ in secret."
+    "Hidden",
+    "Kept where others cannot see or know."
    ],
-   "think": "Suhayb and Ammar went to hear the Prophet ﷺ for themselves, even though it was dangerous. What did they find?"
+   "think": "Who would you like to learn good things with?",
+   "pg": ""
+  },
+  {
+   "v": -8,
+   "when": "In Makkah",
+   "title": "Hurt for his faith",
+   "art": "hd_lock",
+   "ssrc": "Musnad Ahmad 3832",
+   "quotes": [
+    {
+     "ar": "أَوَّلُ مَنْ أَظْهَرَ إِسْلَامَهُ سَبْعَةٌ: رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ، وَأَبُو بَكْرٍ، وَعَمَّارٌ، وَأُمُّهُ سُمَيَّةُ، وَصُهَيْبٌ، وَبِلَالٌ، وَالْمِقْدَادُ",
+     "en": "The first to show their Islam were seven: the Messenger of Allah ﷺ, Abu Bakr, Ammar, his mother Sumayyah, Suhayb, Bilal and al-Miqdad.",
+     "by": "Abd Allah ibn Mas'ud (Musnad Ahmad 3832; some scholars say these are the words of Mujahid)"
+    }
+   ],
+   "kid": "It was not safe to be a Muslim in Makkah. An old report says: {q} Suhayb had no family there to protect him, so he was badly treated. He was left out in the hot sun.",
+   "adult": "An old report says: {q} The same report says that those who had no clan to defend them were seized and made to suffer in the burning sun. Suhayb was one of the weak who were hurt for their faith.",
+   "word": [
+    "Protect",
+    "To keep someone safe."
+   ],
+   "think": "How can you stand by someone who is treated badly?",
+   "pg": ""
   },
   {
    "v": 0,
-   "when": "About 1 BH to the Hijra (worked out: the Hijra)",
-   "pg": "199–200",
-   "title": "Slipping away at night",
-   "art": "hd_night",
-   "quotes": [
-    {
-     "ar": "طيبوا نفساً، فإن اللات والعزى شغلاه ببطنه",
-     "en": "Rest easy: al-Lat and al-Uzza have kept him busy with his stomach.",
-     "by": "One of the guards of Quraysh"
-    }
-   ],
-   "kid": "Suhayb had his share of the cruelty of Quraysh, with Bilal, Ammar, Sumayyah, Khabbab and other believers. He faced it all calmly and patiently, because he knew the path to Paradise is surrounded by hardships. When the Prophet ﷺ allowed his companions to move to Madinah, Suhayb wanted to go with the Prophet ﷺ and Abu Bakr. But Quraysh found out and stopped him, and set guards to watch him so he could not escape with his wealth. After the Prophet ﷺ and Abu Bakr had gone, Suhayb kept waiting for his chance. One cold night he kept going outside, again and again, as if he were going to the toilet, and coming back each time. One guard said to the others: {q} So they went to bed and fell asleep. Then Suhayb slipped away and headed for Madinah.",
-   "adult": "Suhayb bore his share of the harm of Quraysh, along with Bilal, Ammar, Sumayyah, Khabbab and dozens of other believers, and suffered from the torment of Quraysh what would have shattered a mountain had it come down on it. He met all that with a calm and patient soul, because he knew that the path to Paradise is surrounded by hardships. When the Messenger gave his companions permission to emigrate to Madinah, Suhayb resolved to go in the company of the Messenger and Abu Bakr; but Quraysh sensed his intention to emigrate and stopped him from his goal, and set watchers over him so that he would not slip from their hands and take with him the wealth he had earned from trade, of silver and gold. Suhayb kept, after the Hijra of the Messenger and his companion, waiting for the chances to catch up with them, but did not succeed, for the eyes of the watchers were awake and alert to him; and he found no way but a trick. On a cold night Suhayb went out to relieve himself again and again, so that he hardly came back from one before going out again. One of his watchers said to the others: {q} Then they went to their beds and gave their eyes to sleep. Suhayb slipped out from among them and headed towards Madinah.",
-   "word": [
-    "Sabr",
-    "Patience: staying calm and strong when things are hard."
-   ],
-   "think": "Suhayb used his brains to escape. How can we be clever in doing what is right?"
-  },
-  {
-   "v": 0,
-   "when": "About the Hijra",
-   "pg": "200–201",
-   "title": "Take my money",
+   "when": "The Hijra",
+   "title": "The price of the road",
    "art": "ah_gold",
+   "ssrc": "Ibn Hisham 1/477; al-Mustadrak 3/450",
    "quotes": [
     {
-     "ar": "يا معشر قريش، لقد علمتم ــ والله ــ أني من أرمى الناس وأحكمهم إصابة... ووالله لا تصلون إلي حتى أقتل بكل سهم معي رجلاً منكم، ثم أضربكم بسيفي ما بقي في يدي شيء منه",
-     "en": "People of Quraysh, by Allah, you know that I am one of the best archers there is, and the surest at hitting the mark... And by Allah, you will not reach me until I have killed one of you with every arrow I have, and then I will strike you with my sword as long as any of it is left in my hand.",
-     "by": "Suhayb"
-    }
-   ],
-   "kid": "Soon the guards woke up and found he had gone. They jumped on their fastest horses and raced after him until they caught up with him. When Suhayb saw them, he climbed onto a high place, took the arrows out of his quiver, strung his bow and said: {q} One of them said: By Allah, we will not let you get away from us with yourself and your money. You came to Makkah poor and weak, and you grew rich here. Suhayb asked: If I leave you my money, will you let me go? They said: Yes. So he told them where his money was hidden in his house in Makkah. They went and took it, and let him go. Suhayb rode on to Madinah, running for his religion to Allah, not sad at all about the money he had spent his whole youth earning.",
-   "adult": "Not long after Suhayb's departure, his watchers realised, woke from their sleep alarmed, mounted their racing horses and gave them free rein after him until they caught him. When he sensed them, he stood on a high place, took his arrows out of his quiver, strung his bow and said: {q} One of them said: by Allah, we will not let you get away from us with yourself and your money. You came to Makkah a pauper, and you grew rich and reached what you reached. He said: what do you think, if I leave you my money, will you clear my way? They said: yes. He showed them the place of his money in his house in Makkah; they went and took it, then let him go free. Suhayb set off at speed towards Madinah, fleeing to Allah with his religion, not grieving over the money on which he had spent the bloom of his life. Whenever weariness overtook him and fatigue struck him, longing for the Messenger of Allah ﷺ roused him, his energy returned and he carried on.",
-   "word": [
-    "Hijra",
-    "Leaving your home for the sake of Allah, like the Muslims who moved from Makkah to Madinah."
-   ],
-   "think": "Suhayb gave up everything he owned to be with the Prophet ﷺ. Was it a good trade?"
-  },
-  {
-   "v": 1,
-   "when": "About 1 AH",
-   "pg": "201–202",
-   "title": "The trade has profited",
-   "art": "su_quba",
-   "quotes": [
-    {
-     "ar": "ربح البيع يا أبا يحيى، ربح البيع",
-     "en": "The trade has profited, Abu Yahya; the trade has profited.",
-     "by": "The Prophet ﷺ"
+     "ar": "أَرَأَيْتُمْ إنْ جَعَلْتُ لَكُمْ مَالِي أَتُخْلُونَ سَبِيلِي؟ قَالُوا: نَعَمْ",
+     "en": "\"If I give you my money, will you let me go?\" They said, \"Yes.\"",
+     "by": "Suhayb and the men of Quraysh (Ibn Hisham 1/477 · a report with a broken chain)"
     },
     {
-     "ar": "والله ما سبقني إليك أحد يا رسول الله، وما أخبرك به إلا جبريل",
-     "en": "By Allah, no one got to you before me, O Messenger of Allah. No one told you this but Jibril.",
-     "by": "Suhayb"
+     "ar": "أَبَا يَحْيَى رَبِحَ الْبَيْعُ",
+     "en": "Abu Yahya, the sale has made a profit!",
+     "by": "The Prophet ﷺ (al-Mustadrak 3/450; al-Hakim and al-Dhahabi call it sound)"
     },
     {
      "ar": "وَمِنَ النَّاسِ مَنْ يَشْرِي نَفْسَهُ ابْتِغَاءَ مَرْضَاةِ اللَّهِ وَاللَّهُ رَءُوفٌ بِالْعِبَادِ",
@@ -147,121 +126,253 @@
      "by": "Allah, in the Qur'an: Surat al-Baqara 2:207 (English: Sahih International)"
     }
    ],
-   "kid": "When Suhayb reached Quba, near Madinah, the Prophet ﷺ saw him coming. He smiled happily and welcomed him, saying three times: {q} Suhayb's face filled with joy, and he said: {q} He had truly made a great trade. And the revelation from the sky said so too, and Jibril was a witness to it. Allah sent down about Suhayb: {q} So, good news for Suhayb ibn Sinan ar-Rumi, and the best ending.",
-   "adult": "When he reached Quba (a village two miles from Madinah), the Messenger ﷺ saw him coming, was delighted with him, smiled and said: {q} repeating it three times. Joy filled Suhayb's face and he said: {q} Truly the trade had profited, and the revelation of the sky confirmed it, and Jibril bore witness to it, for there came down about Suhayb the words of Allah, Majestic and Mighty: {q} So glad tidings to Suhayb ibn Sinan ar-Rumi, and a good place of return.",
+   "kid": "When Suhayb set out to join the Prophet ﷺ, men of Quraysh stopped him. He asked: {q} He gave them everything and went on with empty pockets. When the Prophet ﷺ saw him, he said: {q} Allah says in the Qur'an: {q}",
+   "adult": "Men of Quraysh would not let him leave with the wealth he had gained in Makkah. He asked: {q} So he left it all behind. When he reached the Messenger of Allah ﷺ, he was greeted with the words: {q} Many early scholars said that this verse came down about him, though most take it to praise everyone who gives himself for Allah: {q}",
    "word": [
-    "Bay'",
-    "A trade or a sale. Suhayb sold his money and got Allah's pleasure in return."
+    "Profit",
+    "What you gain from buying and selling."
    ],
-   "think": "The Prophet ﷺ called it a winning trade. What did Suhayb lose, and what did he win?"
+   "think": "What would you give up to do what is right?",
+   "pg": ""
+  },
+  {
+   "v": 1,
+   "when": "At Quba",
+   "title": "Dates and a sore eye",
+   "art": "su_quba",
+   "ssrc": "Sunan Ibn Majah 3443; al-Mustadrak 3/451",
+   "quotes": [
+    {
+     "ar": "تَأْكُلُ تَمْرًا وَبِكَ رَمَدٌ؟ قَالَ: قُلْتُ: إِنِّي أَمْضُغُ مِنْ نَاحِيَةٍ أُخْرَى",
+     "en": "\"Are you eating dates when your eye is sore?\" I said, \"I am chewing on the other side.\"",
+     "by": "Suhayb (Sunan Ibn Majah 3443; some scholars call it sound and others weak)"
+    }
+   ],
+   "kid": "It is told that Suhayb arrived tired and hungry, with a sore eye. There were dates, and he began to eat. The Prophet ﷺ asked him about it. Suhayb told it like this: {q} And the Prophet ﷺ smiled.",
+   "adult": "It is told that Suhayb came to the Messenger of Allah ﷺ with an eye that was sore and found bread and dates in front of him. He told it like this: {q} At this the Messenger of Allah ﷺ smiled.",
+   "word": [
+    "Smile",
+    "What your face does when you are pleased."
+   ],
+   "think": "When has a smile made you feel welcome?",
+   "pg": ""
+  },
+  {
+   "v": 6,
+   "when": "In Madinah",
+   "title": "\"Did I upset you?\"",
+   "art": "zk_tent",
+   "ssrc": "Sahih Muslim 2504",
+   "quotes": [
+    {
+     "ar": "يَا أَبَا بَكْرٍ لَعَلَّكَ أَغْضَبْتَهُم، لَئِنْ كُنْتَ أَغْضَبْتَهُمْ لَقَدْ أَغْضَبْتَ رَبَّكَ",
+     "en": "Abu Bakr, perhaps you have upset them. If you have upset them, you have upset your Lord.",
+     "by": "The Prophet ﷺ (Sahih Muslim 2504)"
+    }
+   ],
+   "kid": "Abu Sufyan, who was not yet a Muslim, passed by Salman, Suhayb and Bilal. They spoke sharply about him, and Abu Bakr told them off. The Prophet ﷺ said: {q} Abu Bakr went back and asked if he had upset them. They said: no, may Allah forgive you, brother.",
+   "adult": "Abu Sufyan, before he became Muslim, passed Salman, Suhayb and Bilal, who said hard words about him. Abu Bakr asked whether they spoke so to the chief of Quraysh. When Abu Bakr told the Prophet ﷺ, he heard: {q} Abu Bakr hurried back to ask them, and they prayed that Allah forgive him.",
+   "word": [
+    "Upset",
+    "To make someone sad or angry."
+   ],
+   "think": "How do you say sorry when you have upset a friend?",
+   "pg": ""
+  },
+  {
+   "v": 8,
+   "when": "In Madinah",
+   "title": "Good in everything",
+   "art": "sa_cover",
+   "ssrc": "Musnad Ahmad 23924; Sahih Muslim 2999",
+   "quotes": [
+    {
+     "ar": "عَجِبْتُ مِنْ قَضَاءِ اللهِ لِلْمُؤْمِنِ، إِنَّ أَمْرَ الْمُؤْمِنِ كُلَّهُ خَيْرٌ، وَلَيْسَ ذَلِكَ إِلَّا لِلْمُؤْمِنِ إِنْ أَصَابَتْهُ سَرَّاءُ فَشَكَرَ، كَانَ خَيْرًا لَهُ، وَإِنْ أَصَابَتْهُ ضَرَّاءُ فَصَبَرَ، كَانَ خَيْرًا لَهُ",
+     "en": "I wonder at what Allah decides for the believer. All of the believer's affair is good, and that is for nobody but the believer: if something happy comes to him, he gives thanks, and it is good for him; and if something hard comes to him, he is patient, and it is good for him.",
+     "by": "The Prophet ﷺ, told by Suhayb (Musnad Ahmad 23924; Sahih Muslim 2999 has nearly the same words)"
+    }
+   ],
+   "kid": "Suhayb passed on these beautiful words of the Prophet ﷺ: {q}",
+   "adult": "Among the sayings that Suhayb passed on is one that many Muslims know: {q} Suhayb, who had lost his home as a child and his wealth at the Hijra, was a fitting man to pass it on.",
+   "word": [
+    "Patient",
+    "Staying calm and not giving up when things are hard."
+   ],
+   "think": "What can you say thank you for today?",
+   "pg": ""
+  },
+  {
+   "v": 15,
+   "when": "In Umar's time",
+   "title": "A table for many",
+   "art": "ar_food",
+   "ssrc": "Musnad Ahmad 23926; Fath al-Bari 4/413",
+   "quotes": [
+    {
+     "ar": "خِيَارُكُمْ مَنْ أَطْعَمَ الطَّعَامَ وَرَدَّ السَّلَامَ",
+     "en": "The best of you are those who give food and return the greeting of peace.",
+     "by": "The Prophet ﷺ (Musnad Ahmad 23926 · this chain is weak; Ibn Hajar says the reports support one another)"
+    }
+   ],
+   "kid": "Suhayb loved to feed people. It is told that Umar asked him why he gave away so much food. Suhayb said that the Prophet ﷺ had told them: {q}",
+   "adult": "Suhayb was known for his generosity. It is told that Umar asked him whether giving so much food was not wasteful, and he answered with what he had heard from the Messenger of Allah ﷺ: {q}",
+   "word": [
+    "Generous",
+    "Happy to give and share."
+   ],
+   "think": "Who could you share your food with?",
+   "pg": ""
+  },
+  {
+   "v": 23,
+   "when": "When Umar was dying, 23 AH",
+   "title": "Leading the prayer",
+   "art": "pr_cover",
+   "ssrc": "Sahih al-Bukhari 1287; al-Mustadrak 3/454",
+   "quotes": [
+    {
+     "ar": "وَا أَخَاهُ، وَا صَاحِبَاهُ",
+     "en": "O my brother! O my friend!",
+     "by": "Suhayb, coming to Umar (Sahih al-Bukhari 1287)"
+    },
+    {
+     "ar": "أَمَرَ صُهَيْبًا مَوْلَى بَنِي جُدْعَانَ أَنْ يُصَلِّيَ بِالنَّاسِ",
+     "en": "He told Suhayb, the freed man of the family of Jud'an, to lead the people in prayer.",
+     "by": "Al-Miswar ibn Makhramah, about Umar (al-Mustadrak 3/454)"
+    }
+   ],
+   "kid": "When Umar was badly hurt, Suhayb came to him crying: {q} Umar trusted him. Al-Miswar said: {q} He led them until the next leader was chosen.",
+   "adult": "When Umar was wounded, Suhayb went in to him weeping: {q} Umar put him in charge of the prayers while the council of six chose the next leader. Al-Miswar ibn Makhramah said of Umar: {q}",
+   "word": [
+    "Trust",
+    "To believe that someone will do the right thing."
+   ],
+   "think": "What job has someone trusted you with?",
+   "pg": ""
+  },
+  {
+   "v": 38,
+   "when": "In Madinah, 38 AH",
+   "title": "At rest in Madinah",
+   "art": "jh_grave",
+   "ssrc": "al-Mustadrak 3/449–450",
+   "quotes": [],
+   "kid": "Suhayb died in Madinah as an old man, and he was buried at al-Baqi, near many other friends of the Prophet ﷺ.",
+   "adult": "Suhayb stayed away from the fighting that troubled the Muslims in his last years. He died in Madinah in Shawwal, 38 AH (some say 39), and was buried at al-Baqi'. The books give his age as seventy, seventy-three or eighty-four.",
+   "word": [
+    "Rest",
+    "To be at peace."
+   ],
+   "think": "What good things would you like people to remember about you?",
+   "pg": ""
   }
  ],
  "lessons": [
   {
-   "t": "Remember who you are",
-   "d": "Suhayb never forgot he was an Arab, and longed for freedom."
+   "t": "Allah comes before money",
+   "d": "He gave up his wealth for the Hijra."
   },
   {
-   "t": "Go and find out for yourself",
-   "d": "He went to hear the Prophet ﷺ, even though it was dangerous."
+   "t": "Give thanks and be patient",
+   "d": "The believer finds good in both."
   },
   {
-   "t": "Be patient in hardship",
-   "d": "He knew the path to Paradise is surrounded by hard things."
+   "t": "Feed others",
+   "d": "He loved to give food."
   },
   {
-   "t": "Allah is worth more than money",
-   "d": "He gave all his wealth to go to the Prophet ﷺ."
+   "t": "Care about feelings",
+   "d": "Abu Bakr went back to ask."
   },
   {
-   "t": "Allah sees what we give up",
-   "d": "Allah sent down a verse about Suhayb."
+   "t": "Be worthy of trust",
+   "d": "Umar trusted him with the prayer."
   }
  ],
  "quiz": [
   {
-   "q": "Why was Suhayb called 'the Roman'?",
+   "q": "Why was Suhayb called ar-Rumi, the Roman?",
    "o": [
+    "He grew up among the Romans",
     "He was born in Rome",
-    "He grew up among the Romans and had red hair",
-    "He was a Roman king",
-    "He spoke Persian"
+    "He traded with Rome",
+    "His mother was a queen"
+   ],
+   "a": 0,
+   "why": "He was carried off as a child."
+  },
+  {
+   "q": "What did Suhayb give up so that he could make the Hijra?",
+   "o": [
+    "His name",
+    "His money",
+    "His camel's milk",
+    "His books"
    ],
    "a": 1,
-   "why": "He grew up a slave among the Romans, spoke with an accent and had red hair."
+   "why": "He gave it to the men who stopped him."
   },
   {
-   "q": "Who did Suhayb meet at the door of al-Arqam?",
+   "q": "What did the Prophet ﷺ say when he saw him?",
    "o": [
-    "Ammar ibn Yasir",
-    "Abu Bakr",
-    "Bilal",
-    "Umar"
-   ],
-   "a": 0,
-   "why": "He and Ammar went in to the Prophet ﷺ together."
-  },
-  {
-   "q": "How did Suhayb trick the guards?",
-   "o": [
-    "He hid in a box",
-    "He dressed as a woman",
-    "He kept going outside until they stopped watching",
-    "He paid them"
+    "Go back",
+    "Rest first",
+    "The sale has made a profit",
+    "You are late"
    ],
    "a": 2,
-   "why": "He kept going out, and they thought he was ill and went to sleep."
+   "why": "He had gained something far better."
   },
   {
-   "q": "What did Suhayb give Quraysh so they would let him go?",
+   "q": "What was Suhayb known for giving?",
    "o": [
-    "His horse",
-    "His bow",
-    "His house",
-    "All his money"
+    "Horses",
+    "Houses",
+    "Swords",
+    "Food"
    ],
    "a": 3,
-   "why": "He told them where his money was hidden."
+   "why": "He fed many people."
   },
   {
-   "q": "What did the Prophet ﷺ say when Suhayb arrived?",
+   "q": "Who led the prayer after Umar was wounded, while the next leader was chosen?",
    "o": [
-    "The trade has profited",
-    "Go back",
-    "Welcome to Makkah",
-    "Where is your money?"
+    "Bilal",
+    "Suhayb",
+    "Salman",
+    "Salim"
    ],
-   "a": 0,
-   "why": "He said three times: The trade has profited, Abu Yahya."
+   "a": 1,
+   "why": "Umar chose him."
   }
  ],
  "order": [
   {
-   "t": "Taken by the Romans",
-   "y": "As a little boy"
+   "t": "Carried off from home",
+   "y": "As a child"
   },
   {
-   "t": "Running to Makkah",
-   "y": "As a young man"
+   "t": "Two friends at a door",
+   "y": "Before the Hijra"
   },
   {
-   "t": "At the door of al-Arqam",
-   "y": "In Makkah"
-  },
-  {
-   "t": "Take my money",
+   "t": "The price of the road",
    "y": "The Hijra"
   },
   {
-   "t": "The trade has profited",
-   "y": "About 1 AH"
+   "t": "Leading the prayer",
+   "y": "23 AH"
+  },
+  {
+   "t": "At rest in Madinah",
+   "y": "38 AH"
   }
  ],
  "orderShow": [
   2,
   4,
+  1,
   0,
-  3,
-  1
+  3
  ]
 }

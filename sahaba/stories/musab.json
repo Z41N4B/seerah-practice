@@ -6,233 +6,368 @@
  "died": 3,
  "noAge": true,
  "rad": "رضي الله عنه",
+ "src": "From Sahih al-Bukhari, Sahih Muslim, al-Mustadrak of al-Hakim and Ibn Hisham's Sirah",
+ "tnote": "Written from the classical books, in simple words: Sahih al-Bukhari (3925, 4045, 4047 and 6448), Sahih Muslim (940), al-Mustadrak of al-Hakim (4904), the Sirah of Ibn Hisham (volume 1, pages 322, 364–365, 434–438, 612 and 645–646, and volume 2, pages 66 and 73), al-Tabaqat of Ibn Sa'd (volume 3, pages 86–90), al-Isti'ab (volume 4, pages 1473–1475) and Siyar A'lam al-Nubala (volume 1, pages 145–150). The books do not say when he was born. Some reports here are weak or come only from the books of Seerah, and they are marked where they are told.",
  "cover": {
   "art": "ms2_cover",
-  "kid": "Meet Mus'ab ibn Umayr! He was the best-dressed, most spoiled young man in Makkah, until he heard the Qur'an and became Muslim. He gave up all his riches for Allah. The Prophet ﷺ chose him as the first teacher of Islam for the people of Madinah, and thanks to his gentle way, almost every home there heard about Islam. He carried the banner at Uhud. Come and follow his story, one scene at a time.",
-  "adult": "Mus'ab ibn Umayr was born and grew up in luxury. His rich parents lavished care on him; he wore the finest clothes and the best Yemeni shoes, and was admired by Quraysh for his looks, style and keen mind. He gave it all up for Islam, became the first teacher the Prophet ﷺ sent to Madinah, and was martyred carrying the banner at Uhud. His exact age is not known, so this story does not show it.",
+  "quotes": [],
+  "kid": "Meet Mus'ab! He had fine clothes and an easy life, and he gave them up for Allah. He went to Madinah to teach the Qur'an, and many people there became Muslims. Come and follow his story.",
+  "adult": "Mus'ab ibn Umayr of Banu Abd al-Dar was known in Makkah as a young man of comfort. He became Muslim early, emigrated to Abyssinia, was sent to teach the people of Madinah, and was killed at Uhud carrying the banner.",
   "facts": [
-   "Of Banu Abd al-Dar, of Quraysh",
-   "The first teacher sent to Madinah",
-   "Carried the banner at Uhud",
-   "Martyred at Uhud, 3 AH"
-  ],
-  "quotes": []
+   "Emigrated to Abyssinia",
+   "Taught the Qur'an in Madinah",
+   "Carried the banner at Badr and Uhud",
+   "Killed at Uhud, 3 AH"
+  ]
  },
  "scenes": [
   {
    "v": -10,
-   "when": "About 13 BH to 8 BH (worked out: the early years in Makkah; the book gives no year)",
-   "title": "At the house of al-Arqam",
-   "art": "ms2_cover",
-   "kid": "Mus'ab was rich, handsome and clever, and the leaders of Makkah let him join their meetings, even though he was young. When the Prophet ﷺ began calling people to Islam, Mus'ab heard that he and the Muslims met secretly in the house of al-Arqam, near the hill of as-Safa. Curious, Mus'ab went there. He heard the Qur'an, saw the Muslims praying, and his heart was filled with peace. At that very first meeting, he became Muslim.",
-   "adult": "As a youth he was admired by Quraysh for his looks, style and intelligence, and though young he could attend the gatherings of the Makkan nobility. When Muhammad ﷺ, known as al-Amin, began calling people to Allah, Mus'ab learnt that he and the believers gathered in the house of al-Arqam near as-Safa to avoid harassment. Undeterred, he went there, and found the Prophet ﷺ teaching his small band of companions, reciting the Qur'an and praying with them. The words of the Qur'an made a deep and immediate impression on him, and at that first meeting he declared his Islam.",
-   "word": [
-    "Dar al-Arqam",
-    "The house of al-Arqam, where the first Muslims met in secret to learn."
+   "when": "In Makkah, as a young man",
+   "title": "The young man of Makkah",
+   "art": "su_cover",
+   "ssrc": "al-Mustadrak 4904; al-Tabaqat of Ibn Sa'd 3/86",
+   "quotes": [
+    {
+     "ar": "مَا رَأَيْتُ بِمَكَّةَ أَحْسَنَ لِمَّةً، وَلَا أَرَقَّ حُلَّةً، وَلَا أَنْعَمَ نِعْمَةً مِنْ مُصْعَبِ بْنِ عُمَيْرٍ",
+     "en": "I never saw in Makkah anyone with finer hair, finer clothes or an easier life than Mus'ab ibn Umayr.",
+     "by": "Reported of the Prophet ﷺ (al-Mustadrak 4904 · a report that is not sound)"
+    }
    ],
-   "think": "Mus'ab went to find out the truth for himself. Why is it good to listen carefully before deciding?",
+   "kid": "The history books say that Mus'ab was a handsome young man. His parents loved him, and his mother gave him the finest clothes and sweet perfume. It is told that the Prophet ﷺ said: {q}",
+   "adult": "The books of history describe Mus'ab as the most comfortable youth of Makkah: his parents loved him, his mother was wealthy and dressed him in the finest clothes, and no one wore better perfume. It is reported that the Prophet ﷺ used to remember him and say: {q}",
+   "word": [
+    "Comfort",
+    "An easy life with nice things."
+   ],
+   "think": "Which of your nice things are you thankful for?",
+   "pg": ""
+  },
+  {
+   "v": -9,
+   "when": "In the early days of Islam",
+   "title": "A secret in his heart",
+   "art": "ah_door",
+   "ssrc": "al-Tabaqat of Ibn Sa'd 3/86",
+   "quotes": [],
+   "kid": "It is told that Mus'ab heard about the Prophet ﷺ teaching in the house of al-Arqam. He went there and believed. At first he kept it secret, because he was afraid of what his mother and his people would do. When they found out, they locked him up.",
+   "adult": "It is told that Mus'ab heard that the Messenger of Allah ﷺ was calling to Islam in the house of al-Arqam, went in, and believed. He hid his faith for fear of his mother and his people, until he was seen praying; then they shut him away.",
+   "word": [
+    "Secret",
+    "Something you do not tell others."
+   ],
+   "think": "Who can you talk to when you are worried?",
    "pg": ""
   },
   {
    "v": -8,
-   "when": "About 10 BH to 5 BH (worked out: before and after Abyssinia; the book gives no year)",
-   "title": "Leaving everything behind",
+   "when": "About 8 BH",
+   "title": "Leaving for Abyssinia",
    "art": "am2_ship",
+   "ssrc": "Ibn Hisham 1/322 and 364–365",
    "quotes": [
     {
-     "ar": "يا أمه، إني لك ناصح، عليك شفيق، فاشهدي أنه لا إله إلا الله، وأن محمدا عبده ورسوله",
-     "en": "Mother, I give you sincere advice, and I am worried for you. Bear witness that there is no god but Allah, and that Muhammad is His servant and His Messenger.",
-     "by": "Mus'ab, to his mother (a report in Ibn Sa'd, al-Tabaqat al-Kubra)"
+     "ar": "فَخَرَجَ عِنْدَ ذَلِكَ الْمُسْلِمُونَ مِنْ أَصْحَابِ رَسُولِ اللَّهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ إلَى أَرْضِ الْحَبَشَةِ، مَخَافَةَ الْفِتْنَةِ، وَفِرَارًا إلَى اللَّهِ بِدِينِهِمْ",
+     "en": "So the Muslims among the companions of the Messenger of Allah ﷺ set out for the land of Abyssinia, for fear of being turned from their faith, fleeing to Allah with their religion.",
+     "by": "Ibn Ishaq (Ibn Hisham 1/322)"
     }
    ],
-   "kid": "Mus'ab's mother, Khunnas bint Malik, was a powerful woman, and at first Mus'ab kept his Islam secret. But someone saw him going to al-Arqam's house and praying like the Muslims, and the news spread. His mother was furious, and she had him tied up in a corner of the house and guarded, so he could not see the Prophet ﷺ. Mus'ab did not give up his faith. When he got the chance, he slipped away and sailed with the Muslims to Abyssinia. When he came back, his mother sent him away from home, and stopped giving him anything. Before he left, he said to her: {q} But she refused. From then on, the young man who had worn the finest clothes wore rough, patched ones.",
-   "adult": "Mus'ab's one great concern was his mother, Khunnas bint Malik, a woman of dominant personality. He kept his Islam secret, but Uthman ibn Talhah saw him entering the house of al-Arqam and later praying as Muhammad ﷺ prayed, and the news reached his mother. Before her, his clan and the nobles of Quraysh, he calmly acknowledged his Islam and recited the Qur'an to them. His mother had him bound and confined in a corner of the house under guard for a long time, but he did not waver. At the first chance he slipped away and joined the Muslims sailing to Abyssinia. Later, back in Makkah, his mother tried once more to confine him and finally threw him out, cutting him off from all the comforts she had lavished on him, saying she would no longer be a mother to him. He came close to her and said: {q} She swore she would never enter his religion. The elegant youth would from then on be seen only in the coarsest clothes. (A report in the books of history.)",
+   "kid": "Muslims in Makkah were being hurt. Mus'ab left home and crossed the sea with the first who went. The old book says: {q} Later he came back to Makkah.",
+   "adult": "Mus'ab was among the first party that emigrated: {q} News later came that the people of Makkah had become Muslims. It was false, and Mus'ab was one of those who came back.",
    "word": [
-    "Hijrah",
-    "Leaving a place for the sake of Allah. Mus'ab made hijrah to Abyssinia."
+    "Emigrate",
+    "To leave your home to live somewhere else."
    ],
-   "think": "Mus'ab gave up riches and comfort for his faith, but still cared about his mother. How can we be kind to family even when we disagree?",
+   "think": "What would be hard about leaving home?",
    "pg": ""
   },
   {
    "v": -2,
-   "when": "About 2 BH to 1 BH (worked out: after the first pledge of al-Aqabah)",
-   "title": "The first teacher of Madinah",
-   "art": "aqaba",
+   "when": "In Madinah, before the Hijra",
+   "title": "Teacher of Madinah",
+   "art": "am2_cover",
+   "ssrc": "Ibn Hisham 1/434; Sahih al-Bukhari 3925",
    "quotes": [
     {
-     "ar": "أَوَّلُ مَنْ قَدِمَ عَلَيْنَا مُصْعَبُ بْنُ عُمَيْرٍ وَابْنُ أُمِّ مَكْتُومٍ، وَكَانَا يُقْرِئَانِ النَّاسَ",
-     "en": "The first to come to us were Mus'ab ibn Umayr and Ibn Umm Maktum, and they used to teach people the Qur'an.",
-     "by": "Al-Bara ibn Azib, of the Ansar (Sahih al-Bukhari 3925)"
+     "ar": "وَأَمَرَهُ أَنْ يُقْرِئَهُمْ الْقُرْآنَ، وَيُعَلِّمَهُمْ الْإِسْلَامَ، وَيُفَقِّهَهُمْ فِي الدِّينِ",
+     "en": "And he told him to teach them to read the Qur'an, to teach them Islam, and to help them understand the religion.",
+     "by": "Ibn Ishaq (Ibn Hisham 1/434)"
+    },
+    {
+     "ar": "أَوَّلُ مَنْ قَدِمَ عَلَيْنَا مُصْعَبُ بْنُ عُمَيْرٍ وَابْنُ أُمِّ مَكْتُومٍ، وَكَانَا يُقْرِئَانِ النَّاسَ",
+     "en": "The first to come to us were Mus'ab ibn Umayr and Ibn Umm Maktum, and they used to teach the people to read the Qur'an.",
+     "by": "Al-Bara' ibn Azib (Sahih al-Bukhari 3925)"
     }
    ],
-   "kid": "After about ten years, most people in Makkah still would not listen, and the people of Ta'if had driven the Prophet ﷺ away. But a small group from Yathrib (Madinah) had become Muslim, and the Prophet ﷺ chose Mus'ab to go with them and teach them. He chose him because of his good manners, his sharp mind and his beautiful Qur'an recitation. Mus'ab stayed with As'ad ibn Zurarah, and they went to people's homes and gatherings, telling them about Islam and reading the Qur'an, and many became Muslim. One of the Ansar said later: {q}",
-   "adult": "After about ten years of calling people to Islam, most of Makkah remained hostile, and the Prophet ﷺ had been driven out of Ta'if. Just after this, he chose Mus'ab to be his envoy to Yathrib, to teach the small group of believers who had pledged themselves to Islam, and to prepare the city for the Hijrah. Mus'ab was chosen over Companions older or more closely related to the Prophet ﷺ, for his noble character, fine manners, sharp intellect and his beautiful, moving recitation of the Qur'an. He stayed as the guest of As'ad ibn Zurarah of the Khazraj, and together they went to people in their homes and gatherings, explaining Islam and reciting the Qur'an, and many accepted Islam. Al-Bara ibn Azib of the Ansar said: {q}",
+   "kid": "Some people from Madinah became Muslims. They needed a teacher, so the Prophet ﷺ sent Mus'ab with them. {q} People called him \"the reader of the Qur'an\". A man of Madinah later said: {q}",
+   "adult": "After the first pledge of al-Aqabah the Messenger of Allah ﷺ sent Mus'ab back with the people of Madinah. {q} He stayed with As'ad ibn Zurarah, led the prayer, and was known as the teacher of the Qur'an. Al-Bara' ibn Azib remembered: {q}",
    "word": [
-    "Mu'allim",
-    "A teacher. Mus'ab was the first teacher of Islam in Madinah."
+    "Teach",
+    "To help someone learn."
    ],
-   "think": "The Prophet ﷺ chose Mus'ab because of his manners and his Qur'an. Why do good manners matter so much when we teach others?",
+   "think": "What could you teach to a friend?",
    "pg": ""
   },
   {
    "v": -1,
-   "when": "About 2 BH to 1 BH (worked out: before the second pledge of al-Aqabah)",
-   "title": "\"Will you not sit and listen?\"",
+   "when": "In a garden in Madinah",
+   "title": "\"Will you sit and listen?\"",
    "art": "sa_garden",
+   "ssrc": "Ibn Hisham 1/435–436",
    "quotes": [
     {
-     "ar": "أوتجلس فتسمع، فإن رضيت أمرا قبلته، وإن كرهته كف عنك ما تكره؟",
-     "en": "Will you not sit and listen? If you like what you hear, accept it; and if you dislike it, what you dislike will be kept away from you.",
-     "by": "Mus'ab, to Usayd ibn Hudayr (a report in Sirat Ibn Hisham)"
+     "ar": "أَوَتَجْلِسُ فَتَسْمَعَ، فَإِنْ رَضِيتَ أَمْرًا قَبِلْتَهُ، وَإِنْ كَرِهْتَهُ كُفَّ عَنْكَ مَا تَكْرَهُ",
+     "en": "Will you sit and listen? If you are pleased with something, accept it, and if you dislike it, what you dislike will be kept away from you.",
+     "by": "Mus'ab to Usayd ibn Hudayr (Ibn Hisham 1/436 · from the books of Seerah)"
+    },
+    {
+     "ar": "مَا أَحْسَنَ هَذَا الْكَلَامَ وَأَجْمَلَهُ",
+     "en": "How good and how beautiful these words are!",
+     "by": "Usayd ibn Hudayr (Ibn Hisham 1/436 · from the books of Seerah)"
     }
    ],
-   "kid": "One day Mus'ab and As'ad were sitting near a well in a garden, with some new Muslims and others who wanted to learn. Suddenly Usayd ibn Hudayr, a powerful chief, came up waving a spear and shouting angrily. Mus'ab smiled a warm, friendly smile and said: {q} Usayd said: That is fair, and stuck his spear in the ground and sat down. Mus'ab told him about Islam and read him the Qur'an, and Usayd's face lit up. He became Muslim, and then he sent Sa'd ibn Mu'adh, another great chief, who also became Muslim. After that, so many people in Yathrib became Muslim that Islam was in almost every home. A year later, Mus'ab came back to Makkah with seventy-five Muslims from Yathrib, who made the second pledge of al-Aqabah to the Prophet ﷺ.",
-   "adult": "Once Mus'ab and As'ad ibn Zurarah were sitting near a well in a garden of Banu Zafar, with new Muslims and others interested in Islam. Usayd ibn Hudayr, a chief of his people, came up brandishing a spear, livid with rage, and demanded why they had come to corrupt the weak among them. As'ad said: this is the chief of his people; may Allah put the truth in his heart. Mus'ab smiled warmly and said: {q} Usayd said: that is fair; and stuck his spear in the ground and sat. Mus'ab told him about Islam and recited the Qur'an, and before Usayd spoke, faith could be seen in his face. He asked what one does to enter this religion, bathed and purified himself, bore witness and prayed two rak'ahs, and then sent Sa'd ibn Mu'adh, whose people followed him into Islam. (A report in the books of seerah.) Less than a year after he arrived, Mus'ab returned to Makkah in the pilgrimage season with seventy-five Muslims of Yathrib, who made the second pledge of al-Aqabah to defend the Prophet ﷺ.",
+   "kid": "One day a leader called Usayd came with his spear. He was angry and wanted Mus'ab to leave. Mus'ab spoke gently: {q} Usayd sat down. Mus'ab read him the Qur'an, and Usayd said: {q} He became a Muslim.",
+   "adult": "Usayd ibn Hudayr, one of the two leaders of his clan, came with a spear to stop Mus'ab and As'ad. Mus'ab answered him calmly: {q} Usayd thought this fair, planted his spear and sat. When he had heard the Qur'an he said: {q} He washed, bore witness and prayed.",
    "word": [
-    "Hikmah",
-    "Wisdom in how we speak, so that hearts can listen."
+    "Gently",
+    "In a soft and kind way."
    ],
-   "think": "Mus'ab answered anger with a smile and a fair offer. How can you stay calm and kind when someone is angry with you?",
+   "think": "How does a gentle answer help when someone is angry?",
+   "pg": ""
+  },
+  {
+   "v": -1,
+   "when": "The same day",
+   "title": "A whole clan believes",
+   "art": "su_quba",
+   "ssrc": "Ibn Hisham 1/436–437",
+   "quotes": [
+    {
+     "ar": "مَا أَمْسَى فِي دَارِ بَنِي عَبْدِ الْأَشْهَلِ رَجُلٌ وَلَا امْرَأَةٌ إلَّا مُسْلِمًا وَمُسْلِمَةً",
+     "en": "By evening there was not a man or a woman among the houses of Banu Abd al-Ashhal who had not become Muslim.",
+     "by": "Ibn Ishaq (Ibn Hisham 1/437 · from the books of Seerah)"
+    }
+   ],
+   "kid": "Then another great leader came, Sa'd ibn Mu'adh. Mus'ab asked him to sit and listen too. Sa'd listened and became a Muslim. He went back and spoke to his people. {q}",
+   "adult": "Usayd sent Sa'd ibn Mu'adh to them. Sa'd came angry; Mus'ab offered him the same fair choice; and Sa'd listened and accepted Islam. He went to the meeting place of his people and asked them to believe. {q}",
+   "word": [
+    "Leader",
+    "Someone whom others follow."
+   ],
+   "think": "How can one good person help many others?",
+   "pg": ""
+  },
+  {
+   "v": -1,
+   "when": "Back in Makkah",
+   "title": "Good news for the Prophet ﷺ",
+   "art": "aqaba",
+   "ssrc": "Ibn Hisham 1/438; al-Tabaqat of Ibn Sa'd 3/88",
+   "quotes": [],
+   "kid": "Mus'ab went back to Makkah. Many Muslims from Madinah came too, and they met the Prophet ﷺ at al-Aqabah. It is told that Mus'ab also went to see his mother. She did not accept Islam, but he spoke to her kindly.",
+   "adult": "Mus'ab returned to Makkah, and at the time of the pilgrimage the Muslims of Madinah came and met the Messenger of Allah ﷺ at al-Aqabah. It is told that Mus'ab went first to the Prophet ﷺ with the good news, and then to his mother. He called her to Islam with tender words; she refused, and left him to his faith.",
+   "word": [
+    "Pledge",
+    "A serious promise."
+   ],
+   "think": "How can you be kind to someone who does not agree with you?",
    "pg": ""
   },
   {
    "v": 2,
-   "when": "About 2 AH (worked out: after Badr)",
-   "title": "\"He is my brother, not you\"",
+   "when": "At Badr, 2 AH",
+   "title": "Be good to the prisoners",
    "art": "ub_badr",
-   "kid": "After the Battle of Badr, some men of Quraysh were taken prisoner, and the Prophet ﷺ told the Muslims to treat them well. One prisoner was Mus'ab's own brother, Abu Aziz. He said later that the Ansar holding him gave him bread and dates when they ate, as the Prophet ﷺ had told them. Mus'ab passed by and told the man guarding him to hold him firmly, because his mother was rich and would pay a ransom. Abu Aziz said: Brother, is this how you treat me? Mus'ab pointed to the Muslim and said: He is my brother, not you. For Mus'ab, the bond of faith was stronger than any other. (A report in the books of seerah.)",
-   "adult": "After Badr, the prisoners of Quraysh were given into the custody of individual Muslims, with the Prophet's ﷺ instruction to treat them well. Among them was Abu Aziz ibn Umayr, Mus'ab's brother, who later related that the Ansar holding him would give him bread and dates whenever they ate, obeying the Prophet's ﷺ command. Mus'ab passed by and said to his Ansari captor: tie him firmly; his mother is a woman of great wealth, and perhaps she will ransom him from you. Abu Aziz said in astonishment: brother, is this your instruction about me? Mus'ab said: he is my brother, not you. (A report in the books of seerah.)",
-   "word": [
-    "Ukhuwwah",
-    "Brotherhood in faith."
+   "ssrc": "Ibn Hisham 1/612 and 645",
+   "quotes": [
+    {
+     "ar": "اسْتَوْصُوا بِالْأُسَارَى خَيْرًا",
+     "en": "Treat the prisoners well.",
+     "by": "The Prophet ﷺ (Ibn Hisham 1/645 · from the books of Seerah)"
+    }
    ],
-   "think": "Even the prisoners at Badr were given bread and dates. What does that teach us about how Islam treats people?",
+   "kid": "At the battle of Badr the Prophet ﷺ gave Mus'ab the banner to carry. Mus'ab's own brother, Abu Aziz, was on the other side and was taken prisoner. The Prophet ﷺ told the Muslims: {q} The brother later said they gave him their bread and ate only dates.",
+   "adult": "At Badr the banner was given to Mus'ab. His full brother Abu Aziz fought on the other side and was taken captive. The Messenger of Allah ﷺ shared out the captives and said: {q} Abu Aziz told afterwards that the Ansar who held him gave him their bread and kept the dates for themselves, until he was shy to take it.",
+   "word": [
+    "Prisoner",
+    "Someone who has been caught and held."
+   ],
+   "think": "Why is it good to be kind even to someone who was against you?",
    "pg": ""
   },
   {
    "v": 3,
-   "when": "About 3 AH (worked out: the Battle of Uhud)",
+   "when": "At Uhud, 3 AH",
    "title": "The banner at Uhud",
    "art": "ms2_banner",
-   "kid": "At the Battle of Uhud, the Prophet ﷺ gave the Muslim banner to Mus'ab. When things turned against the Muslims and the enemy rushed towards the Prophet ﷺ, Mus'ab held the banner high, said Allahu akbar, and fought bravely to protect him, until he was martyred. After the battle, the Companions found that Mus'ab, who once wore the finest clothes in Makkah, had left only one small cloak. It was so short that if they covered his head, his feet showed, and if they covered his feet, his head showed. So the Prophet ﷺ told them to cover his head with it and put some sweet-smelling idhkhir grass over his feet. (Sahih al-Bukhari 1276)",
-   "adult": "At Uhud, the Prophet ﷺ gave the banner to Mus'ab. When the archers left their positions and the idolaters counter-attacked, cutting through towards the Prophet ﷺ, Mus'ab raised the banner high, called out the takbir and plunged into the enemy, sword in one hand and banner in the other, until he was struck down. (A report in the books of history says he kept repeating 'Muhammad is no more than a messenger; messengers have passed away before him', words found in the Qur'an, Al Imran 3:144.) Khabbab related that he left nothing but a single short cloak: when they covered his head with it, his feet showed, and when they covered his feet, his head showed, and the Prophet ﷺ told them to cover his head and put idhkhir grass over his feet (Sahih al-Bukhari 1276).",
-   "word": [
-    "Liwa'",
-    "The banner of an army, carried at the front."
+   "ssrc": "Ibn Hisham 2/66 and 73",
+   "quotes": [
+    {
+     "ar": "وَقَاتَلَ مُصْعَبُ بْنُ عُمَيْرٍ دُونَ رَسُولِ اللَّهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ حَتَّى قُتِلَ",
+     "en": "Mus'ab ibn Umayr fought in front of the Messenger of Allah ﷺ until he was killed.",
+     "by": "Ibn Ishaq (Ibn Hisham 2/73)"
+    }
    ],
-   "think": "Mus'ab once had the best clothes in Makkah, but left this world with one small cloak. What did he gain that was worth more than riches?",
+   "kid": "At Uhud the Prophet ﷺ gave Mus'ab the banner again. {q} Then the Prophet ﷺ gave the banner to Ali.",
+   "adult": "At Uhud the Messenger of Allah ﷺ again gave the banner to Mus'ab. {q} His killer thought that he had killed the Prophet ﷺ and said so to Quraysh. The banner was then given to Ali ibn Abi Talib.",
+   "word": [
+    "Banner",
+    "A flag that soldiers gather around."
+   ],
+   "think": "What does it mean to stand firm?",
+   "pg": ""
+  },
+  {
+   "v": 3,
+   "when": "After the battle",
+   "title": "A short cloak",
+   "art": "jh_grave",
+   "ssrc": "Sahih al-Bukhari 4047; Sahih Muslim 940",
+   "quotes": [
+    {
+     "ar": "غَطُّوا بِهَا رَأْسَهُ، وَاجْعَلُوا عَلَى رِجْلِهِ الْإِذْخِرَ",
+     "en": "Cover his head with it, and put sweet grass over his feet.",
+     "by": "The Prophet ﷺ (Sahih al-Bukhari 4047)"
+    }
+   ],
+   "kid": "Mus'ab, who once had the finest clothes, had only one short cloak left. If it covered his head, his feet showed. If it covered his feet, his head showed. The Prophet ﷺ said: {q}",
+   "adult": "Khabbab ibn al-Aratt said that Mus'ab left nothing but a striped cloak: when his head was covered with it his feet showed, and when his feet were covered his head showed. The Prophet ﷺ said: {q} Khabbab named him as one who passed away without having taken any of his reward in this world.",
+   "word": [
+    "Shroud",
+    "The cloth a person is wrapped in when buried."
+   ],
+   "think": "What is more important than fine clothes?",
+   "pg": ""
+  },
+  {
+   "v": 15,
+   "when": "Years later",
+   "title": "Remembered with tears",
+   "art": "ar_food",
+   "ssrc": "Sahih al-Bukhari 4045",
+   "quotes": [
+    {
+     "ar": "قُتِلَ مُصْعَبُ بْنُ عُمَيْرٍ وَهْوَ خَيْرٌ مِنِّي",
+     "en": "Mus'ab ibn Umayr was killed, and he was better than me.",
+     "by": "Abd al-Rahman ibn Awf (Sahih al-Bukhari 4045)"
+    }
+   ],
+   "kid": "Years later, food was brought to Abd al-Rahman ibn Awf after his fast. He remembered his friend and said: {q} He cried so much that he left the food.",
+   "adult": "Abd al-Rahman ibn Awf was brought food when he had been fasting. He said: {q} He spoke of the single cloak in which Mus'ab was shrouded, and of the plenty that had come to them since, fearing that their reward had been given early; and he wept until he left the food.",
+   "word": [
+    "Remember",
+    "To keep someone in your mind."
+   ],
+   "think": "Who do you remember for the good they did?",
    "pg": ""
   }
  ],
  "lessons": [
   {
-   "t": "Search for the truth",
-   "d": "Mus'ab went to hear the Prophet ﷺ for himself."
+   "t": "Faith is worth more than comfort",
+   "d": "He gave up an easy life."
   },
   {
-   "t": "Faith is worth more than riches",
-   "d": "He gave up his wealth and fine clothes."
+   "t": "Speak gently",
+   "d": "A calm answer opened Usayd's heart."
   },
   {
-   "t": "Teach with good manners",
-   "d": "His gentle way opened hearts in Madinah."
+   "t": "Share what you learn",
+   "d": "He taught the Qur'an in Madinah."
   },
   {
-   "t": "Answer anger with kindness",
-   "d": "He smiled at Usayd and invited him to listen."
+   "t": "Be kind even to an opponent",
+   "d": "The Prophet ﷺ told them to treat prisoners well."
   },
   {
-   "t": "Be brave",
-   "d": "He held the banner at Uhud until he was martyred."
+   "t": "Stand firm",
+   "d": "He held the banner at Uhud."
   }
  ],
  "quiz": [
   {
-   "q": "Where did Mus'ab first meet the Prophet ﷺ?",
+   "q": "Where did Mus'ab go with the first Muslims who left Makkah?",
    "o": [
-    "At the Ka'bah",
-    "In the house of al-Arqam",
-    "In Madinah",
-    "In Abyssinia"
+    "Abyssinia",
+    "Persia",
+    "Egypt",
+    "Yemen"
+   ],
+   "a": 0,
+   "why": "They crossed the sea."
+  },
+  {
+   "q": "What did the Prophet ﷺ send him to Madinah to do?",
+   "o": [
+    "To buy and sell",
+    "To teach the Qur'an and Islam",
+    "To build houses",
+    "To dig wells"
    ],
    "a": 1,
-   "why": "The first Muslims met there in secret."
+   "why": "He was known as the teacher of the Qur'an."
   },
   {
-   "q": "What did Mus'ab's mother do when she found out he was Muslim?",
+   "q": "What did Mus'ab ask Usayd to do?",
    "o": [
-    "She became Muslim",
-    "She gave him gifts",
-    "She tied him up and kept him at home",
-    "She sent him to Madinah"
+    "To go away",
+    "To pay money",
+    "To sit and listen",
+    "To bring food"
    ],
    "a": 2,
-   "why": "He escaped and went to Abyssinia."
+   "why": "Then Usayd heard the Qur'an."
   },
   {
-   "q": "Why did the Prophet ﷺ send Mus'ab to Madinah?",
+   "q": "What did he carry at Badr and Uhud?",
    "o": [
-    "To teach Islam and the Qur'an",
-    "To trade",
-    "To fight",
-    "To visit family"
-   ],
-   "a": 0,
-   "why": "He was the first teacher of Islam there."
-  },
-  {
-   "q": "What did Usayd do after listening to Mus'ab?",
-   "o": [
-    "He threw his spear",
-    "He ran away",
-    "He laughed",
-    "He became Muslim"
+    "The water",
+    "The food",
+    "A drum",
+    "The banner"
    ],
    "a": 3,
-   "why": "Then Sa'd ibn Mu'adh became Muslim too."
+   "why": "The Prophet ﷺ gave it to him."
   },
   {
-   "q": "What did Mus'ab carry at the Battle of Uhud?",
+   "q": "Who wept when he remembered Mus'ab?",
    "o": [
-    "The banner of the Muslims",
-    "A drum",
-    "The water",
-    "A shield for the Prophet ﷺ"
+    "Abu Aziz",
+    "Abd al-Rahman ibn Awf",
+    "Usayd",
+    "An-Najashi"
    ],
-   "a": 0,
-   "why": "He held it high until he was martyred."
+   "a": 1,
+   "why": "Al-Bukhari tells it."
   }
  ],
  "order": [
   {
-   "t": "At the house of al-Arqam",
-   "y": "In Makkah"
+   "t": "Leaving for Abyssinia",
+   "y": "About 8 BH"
   },
   {
-   "t": "Leaving everything behind",
-   "y": "Later"
+   "t": "Teacher of Madinah",
+   "y": "Before 1 AH"
   },
   {
-   "t": "The first teacher of Madinah",
-   "y": "About 2 BH"
-  },
-  {
-   "t": "\"Will you not sit and listen?\"",
-   "y": "In Yathrib"
+   "t": "Be good to the prisoners",
+   "y": "2 AH"
   },
   {
    "t": "The banner at Uhud",
    "y": "3 AH"
+  },
+  {
+   "t": "Remembered with tears",
+   "y": "Years later"
   }
  ],
  "orderShow": [
-  3,
+  2,
   0,
   4,
-  2,
-  1
- ],
- "src": "Hamid's book",
- "tnote": "Retold in simple words from Abdul Wahid Hamid's English book Companions of the Prophet. Where the Arabic words were found in the books of hadith and seerah, they are shown too."
+  1,
+  3
+ ]
 }
