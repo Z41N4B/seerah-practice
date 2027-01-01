@@ -6,342 +6,416 @@
  "died": 36,
  "noAge": true,
  "rad": "رضي الله عنهما",
- "pages": "293–300",
+ "src": "From Sahih al-Bukhari, Sahih Muslim, the Musnad of Ahmad, the Sira of Ibn Hisham, al-Isti'ab and Siyar A'lam al-Nubala",
+ "tnote": "Written from the classical books, in simple words: Sahih al-Bukhari (3606, 3607, 3742, 4065, 4987 and 5426, and also 525), Sahih Muslim (144, 772, 1787 and 1788), the Musnad of Ahmad (23329 and 23792, both graded sound or strong by the editor), the Sira of Ibn Hisham (volume 2, pages 87–88), al-Isti'ab (volume 1, pages 334–335) and Siyar A'lam al-Nubala (volume 2, pages 361–369). The reports of how he lived as governor of al-Mada'in and of his last words have broken chains, so they are told as reports. The battle of Nihawand comes from al-Isti'ab, which gives no chain. The hadith in al-Bukhari do not say what the Prophet's ﷺ secret was; scholars understand it to be about the hypocrites. The books do not say when he was born.",
  "cover": {
   "art": "hd_cover",
-  "kid": "Meet Hudhayfah ibn al-Yaman! He was clever, quick-thinking and very good at keeping secrets, so the Prophet ﷺ trusted him with secrets no one else knew. People called him the keeper of the Prophet's ﷺ secret. On the coldest, darkest night, he crept into the enemy's camp for the Prophet ﷺ. A hadith says: {q} Come and follow his story, one scene at a time.",
-  "adult": "His father al-Yaman was a Makkan of Banu Abs who had killed a man among his people and had to leave Makkah for Yathrib, where he made an alliance with Banu Abd al-Ashhal, married among them, and had his son Hudhayfah there. When Islam spread through the Arabian Peninsula, al-Yaman was one of ten men of Banu Abs who came to the Messenger and declared their Islam before he emigrated to Madinah. So Hudhayfah was Makkan in origin and Madinan in upbringing. At the head of the chapter is a hadith: {q} The book gives no year for his birth, so this story does not show his age.",
+  "quotes": [],
+  "kid": "Meet Hudhayfah ibn al-Yaman! He was called the keeper of the Prophet's ﷺ secret. On a bitterly cold night, he went into the enemy's camp for the Prophet ﷺ. Come and follow his story, one scene at a time.",
+  "adult": "Hudhayfah ibn al-Yaman was from the tribe of Abs and an ally of a clan of the Ansar in Madinah. His mother was from that clan. He is known as the keeper of the Prophet's ﷺ secret, and he later governed al-Mada'in. The books do not give the year of his birth, so this story does not show his age.",
   "facts": [
    "Son of al-Yaman",
-   "Of Banu Abs, raised in Madinah",
+   "From the tribe of Abs, friends of the Ansar",
    "Keeper of the Prophet's ﷺ secret",
-   "Book pages 293–300"
-  ],
-  "quotes": [
-   {
-    "ar": "ما حدثكم حذيفة فصدقوه، وما أقرأكم عبد الله بن مسعود فاقرؤوه",
-    "en": "Whatever Hudhayfah tells you, believe it; and whatever Abdullah ibn Mas'ud teaches you to recite, recite it.",
-    "by": "A hadith, at the head of the chapter"
-   }
+   "Died at al-Mada'in"
   ]
  },
  "scenes": [
   {
-   "v": -2,
-   "when": "About 13 BH to 1 BH (worked out: before the Hijra)",
-   "pg": "293–294",
-   "title": "Muhajir or Ansari?",
-   "art": "zh_kaaba",
-   "quotes": [
-    {
-     "ar": "إن شئت كنت من المهاجرين، وإن شئت كنت من الأنصار، فاختر أحب الأمرين إلى نفسك",
-     "en": "If you wish, you are one of the Muhajirun, and if you wish, you are one of the Ansar. So choose whichever of the two you love more.",
-     "by": "The Prophet ﷺ"
-    },
-    {
-     "ar": "بل أنا أنصاري يا رسول الله",
-     "en": "Rather, I am an Ansari, O Messenger of Allah.",
-     "by": "Hudhayfah"
-    }
-   ],
-   "kid": "Hudhayfah grew up in a Muslim home in Madinah. His parents were among the first to believe, and he became Muslim before he had ever seen the Prophet ﷺ. He longed so much to meet him that he kept asking everyone what the Prophet ﷺ was like, and it only made him love him more. So he travelled to Makkah to meet him. When he saw the Prophet ﷺ, he asked: Am I a Muhajir or an Ansari, O Messenger of Allah? His father was from Makkah, but he had grown up in Madinah. The Prophet ﷺ said: {q} He said: {q}",
-   "adult": "Hudhayfah ibn al-Yaman grew up in a Muslim home and was raised in the care of two parents who were among those first into the religion of Allah, and he became Muslim before his eyes had been delighted with the sight of the Messenger of Allah ﷺ. Longing to meet the Messenger filled him; from the time he became Muslim he kept following his news and pressing people with questions about what he was like, which only increased his attachment and yearning for him. So he travelled to Makkah to meet him, and as soon as he saw the Prophet he asked him whether he was a Muhajir or an Ansari, O Messenger of Allah. He said: {q} He said: {q}",
-   "word": [
-    "Ansar",
-    "The helpers: the Muslims of Madinah who welcomed the Prophet ﷺ and the Muhajirun."
-   ],
-   "think": "Hudhayfah loved the Prophet ﷺ before he ever met him. How can we love him too, even though we have not met him?"
-  },
-  {
    "v": 2,
-   "when": "About 2 AH",
-   "pg": "294–295",
-   "title": "Keeping a promise at Badr",
+   "when": "Before the battle of Badr, 2 AH",
+   "title": "A promise kept",
    "art": "hd_road",
+   "ssrc": "Sahih Muslim 1787",
    "quotes": [
     {
-     "ar": "نفي بعهدهم ونستعين عليهم بالله",
-     "en": "We will keep our promise to them, and ask Allah to help us against them.",
-     "by": "The Prophet ﷺ"
+     "ar": "انصرفا. نفي بِعَهْدِهِمْ، وَنَسْتَعِينُ اللَّهَ عَلَيْهِمْ",
+     "en": "Go, both of you. We will keep our promise to them, and ask Allah for help against them.",
+     "by": "The Prophet ﷺ (Sahih Muslim 1787)"
     }
    ],
-   "kid": "When the Prophet ﷺ moved to Madinah, Hudhayfah stayed close to him and went with him to every battle except Badr. He explained why: he and his father were outside Madinah when the Quraysh army caught them. They asked where they were going, and said: You want to join Muhammad! The two said they only wanted Madinah. The Quraysh would not let them go until they promised not to help Muhammad or fight with him. When they reached the Prophet ﷺ and told him about their promise, and asked what to do, he said: {q}",
-   "adult": "When the Messenger ﷺ emigrated to Madinah, Hudhayfah stayed with him as the eye stays with its sister, and was present with him at every battle except Badr. He told the story of missing Badr himself: what kept him from Badr was that he and his father were outside Madinah, and the disbelievers of Quraysh seized them and asked where they were heading. They said: Madinah. They said: you want Muhammad. They said they only wanted Madinah. They refused to let them go until they had taken a promise from them that they would not help Muhammad against them nor fight with him, and then they released them. When they came to the Messenger of Allah ﷺ they told him of the promise they had given Quraysh, and asked him what they should do. He said: {q}",
+   "kid": "Hudhayfah and his father were on the road when men of Quraysh caught them. The men let them go only after they promised by Allah to go to Madinah and not fight beside the Prophet ﷺ. They told the Prophet ﷺ. He said: {q} So they did not fight at Badr.",
+   "adult": "Hudhayfah explained why he missed Badr. He set out with his father, and the disbelievers of Quraysh seized them, thinking they wanted to join Muhammad ﷺ. They answered that they only wanted Madinah, and were made to promise by Allah that they would go there and not fight with him. When they told the Prophet ﷺ, he said: {q} A promise was kept, even one made to an enemy.",
    "word": [
-    "Ahd",
-    "A promise or agreement."
+    "Promise",
+    "Your word that you will do something."
    ],
-   "think": "The Prophet ﷺ kept a promise even to his enemies. Why is keeping promises so important?"
+   "think": "Why should we keep a promise even when it is hard?",
+   "pg": ""
   },
   {
    "v": 3,
-   "when": "About 3 AH",
-   "pg": "295–296",
-   "title": "My father!",
+   "when": "Uhud, 3 AH",
+   "title": "May Allah forgive you",
    "art": "ar_uhud",
+   "ssrc": "The Sira of Ibn Hisham 2/87–88; Sahih al-Bukhari 4065",
    "quotes": [
     {
-     "ar": "لا أبا لك، ما ننتظر؟! فوالله ما بقي لواحد منا من عمره إلا بمقدار ما يظمأ الحمار، إنما نحن هامة اليوم أو غد، أفلا نأخذ سيفينا ونلحق برسول الله ﷺ، لعل الله يرزقنا الشهادة مع نبيه",
-     "en": "Shame on you, what are we waiting for?! By Allah, there is no more left of life for either of us than the time it takes a donkey to grow thirsty. We are men who will die today or tomorrow. Shall we not take our swords and join the Messenger of Allah ﷺ? Perhaps Allah will grant us martyrdom with His Prophet.",
-     "by": "Al-Yaman, Hudhayfah's father, to Thabit ibn Waqsh"
+     "ar": "يَغْفِرُ اللَّهُ لَكُمْ وَهُوَ أَرْحَمُ الرَّاحِمِينَ",
+     "en": "May Allah forgive you, and He is the Most Merciful of all who show mercy.",
+     "by": "Hudhayfah, as it is told (Ibn Hisham 2/88)"
     }
    ],
-   "kid": "At Uhud, Hudhayfah fought bravely and came out safe. But his father was killed, and not by the enemy. On the day of Uhud, the Prophet ﷺ put al-Yaman and Thabit ibn Waqsh in the forts with the women and children, because they were both old. When the fighting became fierce, al-Yaman said to his friend: {q} They took their swords and joined the battle. Thabit was martyred by the enemy. But Hudhayfah's father was struck by the Muslims' own swords, because they did not recognise him. Hudhayfah shouted: My father! My father! But no one heard him, and his father fell. Hudhayfah did not get angry. He only said to them: May Allah forgive you, and He is the most merciful of all.",
-   "adult": "When Uhud came, Hudhayfah fought in it with his father al-Yaman. Hudhayfah fought there with great courage and came out safe; but his father was martyred in it, and his martyrdom was by the swords of the Muslims, not the swords of the idolaters. On the day of Uhud the Messenger of Allah ﷺ had put al-Yaman and Thabit ibn Waqsh in the forts with the women and children, because they were two old men advanced in years. When the battle grew fierce, al-Yaman said to his companion: {q} ('The time it takes a donkey to grow thirsty' means a very short time, because the donkey has little patience with thirst; and 'we will die today or tomorrow' means we will die soon.) Then they took their swords and went into the people and plunged into the battle. As for Thabit ibn Waqsh, Allah honoured him with martyrdom at the hands of the idolaters. As for al-Yaman, Hudhayfah's father, the swords of the Muslims took turns at him, not knowing who he was, and Hudhayfah began calling: my father... my father... but no one heard him, and the old man fell at the swords of his companions. Hudhayfah added nothing beyond saying to them: may Allah forgive you, and He is the most merciful of the merciful.",
+   "kid": "Hudhayfah's father was very old, but he went out to join the Prophet ﷺ at Uhud. In the confusion, some Muslims did not know him, and he was killed by mistake. Hudhayfah was very sad. Yet he said to them: {q} The Prophet ﷺ wished to pay for the loss, but Hudhayfah gave that money to the Muslims as charity.",
+   "adult": "Al-Yaman and another old man, Thabit ibn Waqsh, had been left in the forts with the women and children, but they took their swords and went, hoping to die as martyrs. In the confusion of Uhud some Muslims, not knowing al-Yaman, killed him while Hudhayfah cried out that this was his father. Hudhayfah said: {q} The Prophet ﷺ wished to pay the blood money, and Hudhayfah gave it as charity to the Muslims, which raised him even higher with the Prophet ﷺ.",
    "word": [
-    "Afw",
-    "Forgiving: letting go of anger when someone has wronged you."
+    "Forgive",
+    "To stop being angry with someone who hurt you."
    ],
-   "think": "Hudhayfah forgave the Muslims who killed his father by mistake. How could he be so forgiving?"
-  },
-  {
-   "v": 3,
-   "when": "About 3 AH (worked out: after Uhud)",
-   "pg": "296",
-   "title": "A gift to the Muslims",
-   "art": "ar_purses",
-   "quotes": [
-    {
-     "ar": "إنما هو طالب شهادة وقد نالها، اللهم اشهد أني تصدقت بديته على المسلمين",
-     "en": "He was only seeking martyrdom, and he has reached it. O Allah, bear witness that I have given his blood money as charity to the Muslims.",
-     "by": "Hudhayfah"
-    }
-   ],
-   "kid": "Then the Prophet ﷺ wanted to give Hudhayfah the blood money for his father, the payment made when someone is killed by mistake. Hudhayfah said: {q} That made the Prophet ﷺ think even more highly of him.",
-   "adult": "Then the Messenger ﷺ wanted to give the son the blood money for his father, and Hudhayfah said: {q} By that his standing with the Messenger of Allah ﷺ grew greater still.",
-   "word": [
-    "Diya",
-    "Blood money: a payment given to a family when someone is killed by mistake."
-   ],
-   "think": "Hudhayfah gave away money that was rightly his. What does that tell us about him?"
+   "think": "Is there someone you can forgive?",
+   "pg": ""
   },
   {
    "v": 4,
-   "when": "About 1 AH to 10 AH (the book gives no date)",
-   "pg": "296",
-   "title": "Keeper of the secret",
-   "art": "hd_lock",
-   "kid": "The Prophet ﷺ looked closely at Hudhayfah and saw three special things in him: a clever mind that could solve hard problems, a quick wit that came whenever he needed it, and the ability to keep a secret that no one could get out of him. The Prophet ﷺ was good at finding what each companion was best at, and putting the right person in the right place. The biggest problem facing the Muslims in Madinah was the munafiqun, the hypocrites, who pretended to be Muslims while they plotted against them. The Prophet ﷺ told Hudhayfah their names, and told no other companion, and asked him to watch what they did, to protect Islam. From that day Hudhayfah was called the keeper of the Prophet's ﷺ secret.",
-   "adult": "The Messenger ﷺ looked into Hudhayfah ibn al-Yaman's depths, and three qualities showed in him: an outstanding intelligence that helped him solve hard problems, a quick wit that answered him whenever he called on it, and a secrecy that no one could get to the bottom of. The policy of the Messenger was to discover the merits of his companions and benefit from the abilities hidden in them, putting the right man in the right place. The biggest problem facing the Muslims in Madinah was the existence of the hypocrites among the Jews and their supporters, and the plots and schemes they wove against the Prophet and his companions. So the Prophet confided to Hudhayfah the names of the hypocrites, a secret he told none of his other companions, and charged him with watching their movements, following their activities and warding off their danger from Islam and the Muslims. From that day Hudhayfah ibn al-Yaman was called the keeper of the secret of the Messenger of Allah ﷺ.",
-   "word": [
-    "Munafiq",
-    "A hypocrite: someone who pretends to be a Muslim but is not."
+   "when": "In Madinah (the year is not told)",
+   "title": "A prayer for him and his mother",
+   "art": "ms_lamp",
+   "ssrc": "Musnad Ahmad 23329",
+   "quotes": [
+    {
+     "ar": "غَفَرَ اللهُ لَكَ وَلِأُمِّكَ",
+     "en": "May Allah forgive you and your mother.",
+     "by": "The Prophet ﷺ (Musnad Ahmad 23329, graded sound by the editor)"
+    }
    ],
-   "think": "Why is keeping a secret a sign of trustworthiness?"
+   "kid": "One day Hudhayfah's mother was cross with him because he had not seen the Prophet ﷺ for some time. He went and prayed with the Prophet ﷺ, and then followed him. The Prophet ﷺ heard him, and Hudhayfah told him what had happened. The Prophet ﷺ said: {q}",
+   "adult": "His mother asked when he had last been with the Prophet ﷺ, and was cross that it had been a while. Hudhayfah asked her to let him go: he would pray Maghrib with the Prophet ﷺ and not leave him until he asked forgiveness for them both. After the night prayer he followed him, and the Prophet ﷺ heard him, asked who it was, and listened. Then he said: {q}",
+   "word": [
+    "Forgiveness",
+    "Allah covering and pardoning our mistakes."
+   ],
+   "think": "Whom do you ask Allah to forgive when you pray?",
+   "pg": ""
+  },
+  {
+   "v": 4,
+   "when": "At night (the year is not told)",
+   "title": "Praying slowly at night",
+   "art": "ib_mat",
+   "ssrc": "Sahih Muslim 772",
+   "quotes": [
+    {
+     "ar": "يَقْرَأُ مُتَرَسِّلًا. إِذَا مَرَّ بِآيَةٍ فِيهَا تَسْبِيحٌ سَبَّحَ. وَإِذَا مَرَّ بِسُؤَالٍ سَأَلَ. وَإِذَا مَرَّ بِتَعَوُّذٍ تَعَوَّذَ",
+     "en": "He recited slowly. When he passed a verse that spoke of glorifying Allah, he glorified Him. When he passed a verse about asking, he asked. When he passed a verse about seeking safety with Allah, he sought it.",
+     "by": "Hudhayfah (Sahih Muslim 772)"
+    }
+   ],
+   "kid": "One night Hudhayfah prayed beside the Prophet ﷺ. The Prophet ﷺ read a very long part of the Qur'an. Hudhayfah said: {q}",
+   "adult": "Hudhayfah prayed behind him one night. He thought the Prophet ﷺ would bow after a hundred verses, but he finished al-Baqarah, then read al-Nisa' and Al Imran. {q} His bowing was nearly as long as his standing.",
+   "word": [
+    "Recite",
+    "To read the Qur'an aloud."
+   ],
+   "think": "What can you think about while you read the Qur'an?",
+   "pg": ""
   },
   {
    "v": 5,
-   "when": "About 5 AH (the battle of the Trench)",
-   "pg": "297–298",
-   "title": "The coldest night",
+   "when": "The battle of the Trench, 5 AH",
+   "title": "Get up, Hudhayfah",
    "art": "hd_night",
+   "ssrc": "Sahih Muslim 1788",
    "quotes": [
     {
-     "ar": "من هذا؟",
-     "en": "Who is this?",
-     "by": "The Prophet ﷺ · from a longer telling; the heart of the story is in Sahih Muslim 1788"
+     "ar": "ألا برجل يَأْتِينَا بِخَبَرِ الْقَوْمِ، جَعَلَهُ اللَّهُ مَعِي يَوْمَ الْقِيَامَةِ",
+     "en": "Is there no man who will bring us news of the enemy? Allah will place him with me on the Day of Rising.",
+     "by": "The Prophet ﷺ (Sahih Muslim 1788)"
     },
     {
-     "ar": "حذيفة؟",
-     "en": "Hudhayfah?",
-     "by": "The Prophet ﷺ · from a longer telling; the heart of the story is in Sahih Muslim 1788"
-    },
-    {
-     "ar": "إنه كائن في القوم خبر فتسلل إلى عسكرهم وأتني بخبرهم...",
-     "en": "Something is happening among those people. Slip into their camp, and bring me news of them...",
-     "by": "The Prophet ﷺ · from a longer telling; the heart of the story is in Sahih Muslim 1788"
+     "ar": "قُمْ. يَا حُذَيْفَةُ! فَأْتِنَا بِخَبَرِ الْقَوْمِ",
+     "en": "Get up, Hudhayfah, and bring us news of the enemy.",
+     "by": "The Prophet ﷺ (Sahih Muslim 1788)"
     }
    ],
-   "kid": "At the battle of the Trench, the enemies of the Muslims surrounded Madinah. The siege went on for a long time, and the Muslims were exhausted. But Allah sent a freezing, howling wind against the enemy, which turned over their tents, tipped over their cooking pots and put out their fires. The Prophet ﷺ wanted to know what the enemy was planning. Hudhayfah told the story. It was a night darker than any they had known, and colder too. The Prophet ﷺ walked past the Muslims one by one until he reached Hudhayfah, who had nothing to protect him from the cold except his wife's thin cloth, which did not even reach his knees. Hudhayfah was sitting on the ground. The Prophet ﷺ asked: {q} He said: Hudhayfah. The Prophet ﷺ said: {q} Hudhayfah shrank down, not wanting to get up because he was so hungry and cold, but he said: Yes, O Messenger of Allah. The Prophet ﷺ said: {q} Hudhayfah set out, more scared and colder than anyone. The Prophet ﷺ made dua for him. And by Allah, as soon as the dua was finished, all the fear went out of Hudhayfah's heart and all the cold left his body!",
-   "adult": "The Messenger ﷺ called on Hudhayfah's gifts in one of the most dangerous situations, which most needed sharp intelligence, quick wit and obedience: at the height of the battle of the Trench, when the enemy surrounded the Muslims from above and below, the siege dragged on, the trial grew severe, the strain and hardship reached their limit, until eyes rolled and hearts reached the throats. Quraysh and its idolater allies were in no better state, for Allah poured on them His wrath and sent a roaring, freezing wind that overturned their tents, upset their cooking pots, put out their fires and threw gravel in their faces. In these decisive moments, the losing side is the one that groans first, and the winner the one who holds himself together a moment longer; and here the Messenger ﷺ needed Hudhayfah's abilities and resolved to send him into the heart of the enemy's army under cover of darkness, to bring him their news before they decided anything. The book lets Hudhayfah tell it. They were sitting in rows that night, Abu Sufyan and the idolaters of Makkah with him above them, and Banu Qurayza of the Jews below them, whom they feared for their women and children; and no night ever came on them darker or with fiercer wind, with sounds like thunderbolts, and so dark that none of them could see his finger. The hypocrites began asking the Messenger ﷺ for permission, saying their houses were exposed to the enemy, though they were not; whoever asked, he permitted, and they slipped away until about three hundred were left. Then the Prophet ﷺ rose and passed them one by one until he came to Hudhayfah, who had nothing against the cold but a wrap of his wife's that did not go past his knees. He came near him while he was kneeling on the ground and said: {q} He said: Hudhayfah. He said: {q} He shrank to the ground, not wanting to stand because of the hunger and cold, and said: yes, O Messenger of Allah. He said: {q} He went out, the most frightened of people and the coldest, and the Messenger of Allah ﷺ made dua for him. By Allah, the Prophet's dua was hardly finished before Allah took out of his chest all the fear He had placed there, and removed from his body all the cold that had struck it.",
+   "kid": "It was the night of the Trench, with a strong wind and bitter cold. The Prophet ﷺ asked: {q} He asked three times, and everyone stayed quiet. Then he said: {q} Hudhayfah got up at once when he heard his name.",
+   "adult": "Years later a man said that if he had lived with the Prophet ﷺ he would have fought hard beside him. Hudhayfah asked if he really would, and told him of the night of the Trench, in strong wind and bitter cold. Three times the Prophet ﷺ asked: {q} No one answered. Then he said: {q} Hudhayfah had no choice but to rise, since he had been called by name.",
    "word": [
-    "Khandaq",
-    "The Trench: a ditch the Muslims dug to protect Madinah."
+    "Courage",
+    "Doing what is right even when you feel afraid or cold."
    ],
-   "think": "The Prophet's ﷺ dua took away Hudhayfah's fear and cold. When could you ask Allah to help you be brave?"
+   "think": "When did you do something even though it was hard?",
+   "pg": ""
   },
   {
    "v": 5,
-   "when": "About 5 AH (the battle of the Trench)",
-   "pg": "298–299",
-   "title": "Inside the enemy camp",
+   "when": "The same night",
+   "title": "Into the enemy camp",
    "art": "hd_tents",
+   "ssrc": "Sahih Muslim 1788",
    "quotes": [
     {
-     "ar": "يا حذيفة لا تحدثن في القوم شيئاً حتى تأتيني",
-     "en": "Hudhayfah, do not do anything among those people until you come back to me.",
-     "by": "The Prophet ﷺ · from a longer telling; the heart of the story is in Sahih Muslim 1788"
-    },
-    {
-     "ar": "يا معشر قريش، إنكم والله ما أصبحتم بدار قرار، لقد هلكت رواحلنا، وتخلت عنا بنو قريظة، ولقينا من شدة الريح ما ترون، فارتحلوا فإني مرتحل",
-     "en": "People of Quraysh, by Allah, you are not in a place where you can stay. Our riding camels are dying, Banu Qurayza have abandoned us, and you see what we have suffered from this fierce wind. So leave, for I am leaving.",
-     "by": "Abu Sufyan, to his army"
+     "ar": "اذْهَبْ. فَأْتِنِي بِخَبَرِ الْقَوْمِ. وَلَا تَذْعَرْهُمْ عَلَيَّ",
+     "en": "Go and bring me news of them, and do not stir them up against me.",
+     "by": "The Prophet ﷺ (Sahih Muslim 1788)"
     }
    ],
-   "kid": "As Hudhayfah turned to go, the Prophet ﷺ called him back and said: {q} Hudhayfah said yes, and crept through the dark until he was inside the enemy's camp, sitting among them as if he were one of them. Soon Abu Sufyan stood up and said that he had something to say, but each man should first check who was sitting next to him, in case Muhammad had sent a spy. Quick as a flash, Hudhayfah grabbed the hand of the man beside him and asked: Who are you? The man told him his name! Then Abu Sufyan said: {q} He jumped on his camel to leave. Hudhayfah could have shot him with an arrow, but the Prophet ﷺ had told him not to do anything, so he did not. He went back and found the Prophet ﷺ praying. When he told him the news, the Prophet ﷺ was very happy and praised Allah.",
-   "adult": "When he turned away, the Prophet ﷺ called to him: {q} He said yes, and went on, slipping through the depths of the darkness, until he entered the army of the idolaters and became as if he were one of them. Before long Abu Sufyan rose among them to speak and said that he had something to say to them, but feared it would reach Muhammad, so let each man look at who was sitting beside him. Hudhayfah at once took the hand of the man beside him and asked: who are you? He said: so-and-so, son of so-and-so. Then Abu Sufyan said: {q} Then he went to his camel, untied its hobble, sat on it, struck it, and it leapt to its feet. Hudhayfah said that had the Messenger of Allah ﷺ not ordered him not to do anything until he came back, he would have killed him with an arrow. Then he went back to the Prophet ﷺ and found him standing in prayer in a wrap belonging to one of his wives. When he saw him, he brought him close to his feet and threw the end of the wrap over him; he told him the news, and he was delighted, and praised Allah and thanked Him.",
+   "kid": "The Prophet ﷺ said: {q} As Hudhayfah walked, he felt warm, as if he were in a warm bath. He saw Abu Sufyan, the enemy leader, warming his back by a fire. Hudhayfah could have shot an arrow, but he remembered what he was told. He came back with the news, and then he felt the cold. The Prophet ﷺ covered him with part of his cloak, and he slept. In the morning the Prophet ﷺ woke him kindly and called him a sleepyhead.",
+   "adult": "The order was: {q} He went as if walking in a warm bath. He saw Abu Sufyan warming his back at the fire and fitted an arrow to his bow, but remembered the order and did not shoot. He returned still warm, and only after giving the news did he feel the cold. The Prophet ﷺ covered him with the spare part of the cloak he was praying in, and Hudhayfah slept until morning, when the Prophet ﷺ woke him, calling him a sleepyhead.",
    "word": [
-    "Ta'a",
-    "Obedience: doing what you are asked by someone with the right to ask."
+    "Obey",
+    "To do what you have been rightly asked."
    ],
-   "think": "Hudhayfah had the chance to strike Abu Sufyan, but he obeyed the Prophet ﷺ. Why was obeying the better choice?"
+   "think": "Why was it wise to follow the instruction exactly?",
+   "pg": ""
   },
   {
-   "v": 18,
-   "when": "About 13 AH to 23 AH (worked out: Umar was caliph)",
-   "pg": "299",
-   "title": "Umar's question",
-   "art": "hd_lock",
+   "v": 7,
+   "when": "In Madinah (the year is not told)",
+   "title": "Asking about the bad",
+   "art": "tl_shield",
+   "ssrc": "Sahih al-Bukhari 3606 and 3607",
    "quotes": [
     {
-     "ar": "لكن عمر ما لبث أن عزله كأنما هدي إليه",
-     "en": "But it was not long before Umar dismissed him, as if he had been guided to him.",
-     "by": "Hudhayfah"
+     "ar": "كَانَ النَّاسُ يَسْأَلُونَ رَسُولَ اللهِ ﷺ عَنِ الْخَيْرِ وَكُنْتُ أَسْأَلُهُ عَنِ الشَّرِّ مَخَافَةَ أَنْ يُدْرِكَنِي",
+     "en": "People used to ask the Messenger of Allah ﷺ about good things, but I used to ask him about bad things, for fear that they would reach me.",
+     "by": "Hudhayfah (Sahih al-Bukhari 3606)"
+    },
+    {
+     "ar": "تَعَلَّمَ أَصْحَابِي الْخَيْرَ وَتَعَلَّمْتُ الشَّرَّ",
+     "en": "My friends learned what is good, and I learned what is bad.",
+     "by": "Hudhayfah (Sahih al-Bukhari 3607)"
     }
    ],
-   "kid": "Hudhayfah kept the secrets about the hypocrites safe all his life, and the leaders of the Muslims came to him for help. When a Muslim died, Umar ibn al-Khattab would ask: Is Hudhayfah coming to pray over him? If they said yes, Umar prayed too. If they said no, Umar was careful and did not pray. Once Umar asked him: Is any of my governors a hypocrite? Hudhayfah said: One. Umar said: Tell me who. Hudhayfah said: I will not. Later, Hudhayfah said: {q}",
-   "adult": "Hudhayfah ibn al-Yaman remained trusted with the secrets of the hypocrites as long as his life lasted, and the caliphs kept turning to him about them. When one of the Muslims died, Umar ibn al-Khattab would ask: has Hudhayfah come to pray over him? If they said yes, he prayed over him; if they said no, he had doubts about him and held back from praying. Once he asked him whether any of his governors was a hypocrite. He said: one. He said: point him out to me. He said: I will not. Hudhayfah said: {q}",
+   "kid": "Hudhayfah had a special question. He said: {q} He wanted to know what is wrong so that he could stay away from it. He said: {q}",
+   "adult": "He had his own way of learning: {q} He said that before Islam they had lived in ignorance and wrong, and asked if wrong would come again after the good Allah had brought; the answer was yes. He said: {q} Knowing what is wrong helps a person stay clear of it.",
    "word": [
-    "Amana",
-    "A trust: something you are trusted to keep safe."
+    "Evil",
+    "Things that are bad and wrong."
    ],
-   "think": "Hudhayfah did not tell, even when Umar asked. Why?"
+   "think": "How can knowing about a danger keep you safe?",
+   "pg": ""
+  },
+  {
+   "v": 9,
+   "when": "Coming back from Tabuk, 9 AH",
+   "title": "Leading the camel",
+   "art": "bs_pass",
+   "ssrc": "Musnad Ahmad 23792",
+   "quotes": [],
+   "kid": "On the way home from Tabuk, the Prophet ﷺ took a narrow mountain path. Hudhayfah led his camel, and Ammar drove it from behind. Some men with covered faces tried to harm the Prophet ﷺ, but Ammar drove them back, and Allah kept the Prophet ﷺ safe.",
+   "adult": "Returning from Tabuk, the Prophet ﷺ had it announced that he was taking the mountain path. Hudhayfah led his camel and Ammar ibn Yasir drove it. Riders with covered faces crowded around them, and Ammar turned their mounts back. The Prophet ﷺ came down safely from the pass.",
+   "word": [
+    "Loyal",
+    "Staying true to someone and helping them."
+   ],
+   "think": "How can you be a good helper to your family?",
+   "pg": ""
+  },
+  {
+   "v": 10,
+   "when": "In Madinah",
+   "title": "The keeper of the secret",
+   "art": "hd_lock",
+   "ssrc": "Sahih al-Bukhari 3742 and 525; Sahih Muslim 144; Siyar 2/361–363",
+   "quotes": [
+    {
+     "ar": "صَاحِبُ سِرِّ النَّبِيِّ ﷺ الَّذِي لَا يَعْلَمُ أَحَدٌ غَيْرُهُ",
+     "en": "The keeper of the Prophet's ﷺ secret, which no one else knew.",
+     "by": "Abu al-Darda' (Sahih al-Bukhari 3742)"
+    }
+   ],
+   "kid": "Hudhayfah could be trusted with a secret. Years later, a Companion called Abu al-Darda' spoke of him as {q} Scholars say it was about the hypocrites, people who only pretended to believe. Hudhayfah also remembered well what he learned. He told Umar that prayer, fasting and giving charity wipe away our small slips with family and neighbours.",
+   "adult": "Abu al-Darda' asked a visitor from Kufah whether they did not have among them {q} The hadith does not say what it was; scholars understand it to concern the hypocrites, who showed Islam but hid disbelief. He also remembered the Prophet's ﷺ words well. When Umar asked who remembered what was said about trials, Hudhayfah answered that a person's failings with family, money, self, children and neighbour are wiped away by fasting, prayer, charity, and telling others to do good and avoid wrong.",
+   "word": [
+    "Secret",
+    "Something you are trusted not to tell."
+   ],
+   "think": "Why is it important to keep a secret you are trusted with?",
+   "pg": ""
+  },
+  {
+   "v": 20,
+   "when": "Under Umar (the year is not told)",
+   "title": "A simple governor",
+   "art": "sl_palms",
+   "ssrc": "Siyar 2/363 and 2/366",
+   "quotes": [
+    {
+     "ar": "طَعَاماً آكُلُهُ، وَعَلَفَ حِمَارِي هَذَا - مَا دُمْتُ فِيْكُمْ - مِنْ تِبْنٍ",
+     "en": "Food for me to eat, and straw for this donkey of mine, as long as I am among you.",
+     "by": "Hudhayfah, as it is reported (Siyar 2/366)"
+    },
+    {
+     "ar": "أَنْتَ أَخِي، وَأَنَا أَخُوْكَ",
+     "en": "You are my brother, and I am your brother.",
+     "by": "Umar, as it is reported (Siyar 2/366)"
+    }
+   ],
+   "kid": "Umar made Hudhayfah governor of al-Mada'in, a great city. It is told that he arrived riding a donkey. The people said: ask for what you want. He said: {q} Later Umar called him home and saw that he came back just as simple as he left. Umar hugged him and said: {q}",
+   "adult": "Umar appointed him over al-Mada'in and wrote that the people should listen to him, obey him and give him what he asked. It is reported that he set out on a donkey with his food under him. When they told him to ask for whatever he wished, he said: {q} When Umar later called him back, he waited by the road, saw him return just as he had gone, and embraced him: {q}",
+   "word": [
+    "Governor",
+    "A person who looks after a city or land."
+   ],
+   "think": "What makes a good leader?",
+   "pg": ""
+  },
+  {
+   "v": 21,
+   "when": "At al-Mada'in (the year is not told)",
+   "title": "He would not use silver",
+   "art": "ib_jug",
+   "ssrc": "Sahih al-Bukhari 5426",
+   "quotes": [
+    {
+     "ar": "وَلَا تَشْرَبُوا فِي آنِيَةِ الذَّهَبِ وَالْفِضَّةِ، وَلَا تَأْكُلُوا فِي صِحَافِهَا؛ فَإِنَّهَا لَهُمْ فِي الدُّنْيَا وَلَنَا فِي الْآخِرَةِ",
+     "en": "Do not drink from cups of gold and silver, and do not eat from plates made of them, for they are for others in this world and for us in the Hereafter.",
+     "by": "The Prophet ﷺ (Sahih al-Bukhari 5426)"
+    }
+   ],
+   "kid": "Once Hudhayfah asked for water, and a man brought it in a silver cup. Hudhayfah would not drink from it. He had told the man before. He said the Prophet ﷺ had said: {q}",
+   "adult": "When he asked for water and was served in a silver vessel, he refused it, explaining that he had forbidden the man more than once. He had heard the Prophet ﷺ forbid men's silk and brocade, and say: {q}",
+   "word": [
+    "Hereafter",
+    "The life after this one."
+   ],
+   "think": "What do you think Paradise is worth giving up something for?",
+   "pg": ""
   },
   {
    "v": 25,
-   "when": "About 21 AH to 35 AH (the book gives no date)",
-   "pg": "300",
-   "title": "Conquests, and one Qur'an",
+   "when": "Under Uthman",
+   "title": "One Qur'an for everyone",
    "art": "ms_books",
-   "kid": "Not many people know that Hudhayfah led the Muslims when they opened the cities of Nahawand, Dinawar, Hamadan and Rayy, great cities in Persia. And he was the reason the Muslims came together on one written copy of the Qur'an, when they had nearly started to disagree about the Book of Allah.",
-   "adult": "Perhaps few people know that Hudhayfah ibn al-Yaman conquered for the Muslims Nahawand, al-Dinawar, Hamadhan and al-Rayy (great cities in the land of Persia), and that he was the reason the Muslims were gathered on one mushaf, after they had almost divided over the Book of Allah.",
+   "ssrc": "Sahih al-Bukhari 4987; al-Isti'ab 1/335",
+   "quotes": [
+    {
+     "ar": "يَا أَمِيرَ الْمُؤْمِنِينَ، أَدْرِكْ هَذِهِ الْأُمَّةَ قَبْلَ أَنْ يَخْتَلِفُوا فِي الْكِتَابِ",
+     "en": "Commander of the Believers, save this community before they disagree about the Book.",
+     "by": "Hudhayfah, to Uthman (Sahih al-Bukhari 4987)"
+    }
+   ],
+   "kid": "Hudhayfah was away with the army in far lands. He heard Muslims reciting the Qur'an in different ways and was worried. He went to the leader, Uthman, and said: {q} Uthman had copies made from the pages kept by Hafsah, so that people would stay together.",
+   "adult": "It is told that in 22 AH, at Nihawand, he took up the banner after the commander was killed. Later, while fighting in Armenia and Azerbaijan with people of Iraq and al-Sham, he was alarmed at their differences in recitation. He came to Uthman and said: {q} Uthman borrowed the pages from Hafsah and had Zayd ibn Thabit and three men of Quraysh copy them into written volumes.",
    "word": [
     "Mushaf",
     "A written copy of the Qur'an."
    ],
-   "think": "Why was it important for the Muslims to have the same copy of the Qur'an?"
+   "think": "Why is it good that Muslims share one Qur'an?",
+   "pg": ""
   },
   {
    "v": 36,
-   "when": "About 36 AH (the timeline's date; the book gives no year)",
-   "pg": "300",
-   "title": "A beloved has come",
-   "art": "hd_dawn",
+   "when": "At al-Mada'in, 36 AH",
+   "title": "A loved one has come",
+   "art": "ms_dusk",
+   "ssrc": "Siyar 2/366 and 2/368; al-Isti'ab 1/335",
    "quotes": [
     {
-     "ar": "اللهم إنك تعلم أني كنت أحب الفقر على الغنى، وأحب الذلة على العز، وأحب الموت على الحياة",
-     "en": "O Allah, You know that I loved being poor more than being rich, being humble more than being mighty, and death more than life.",
-     "by": "Hudhayfah"
+     "ar": "حَبِيْبٌ جَاءَ عَلَى فَاقَةٍ",
+     "en": "A loved one has come at a time of need.",
+     "by": "Hudhayfah, as it is told (Siyar 2/368)"
     }
    ],
-   "kid": "Even with all this, Hudhayfah was very much afraid of Allah. When he was very ill at the end of his life, some companions came to him in the middle of the night. He asked: What time is it? They said: It is nearly dawn. He said: I seek refuge with Allah from a morning that takes me to the Fire. Then he asked: Have you brought a shroud? They said yes. He said: Don't spend a lot on shrouds; if Allah has good for me, it will be replaced with something better, and if not, it will be taken from me. Then he said: {q} As his soul was leaving him, he said: A beloved has come at a time of longing; whoever regrets will not succeed. May Allah have mercy on Hudhayfah ibn al-Yaman: there was no one else like him.",
-   "adult": "In spite of all that, Hudhayfah ibn al-Yaman was intensely afraid for himself before Allah, and in great awe of His punishment. When his final illness grew heavy on him, some of the Companions came to him in the depth of the night. He asked what hour it was. They said: it is nearly dawn. He said: I seek refuge with Allah from a morning that leads me to the Fire; I seek refuge with Allah from a morning that leads me to the Fire. Then he asked: have you brought a shroud? They said yes. He said: do not be extravagant with shrouds; if there is good for me with Allah, I will be given better in exchange, and if it is the other, it will be stripped from me. Then he began to say: {q} Then, as his soul was departing, he said: a beloved has come at a time of longing; whoever regrets will not succeed. May Allah have mercy on Hudhayfah ibn al-Yaman, for he was one of a kind.",
+   "kid": "Hudhayfah grew old in al-Mada'in. When he was about to die, it is told that he said: {q} He was ready to meet Allah. He died about forty nights after Uthman.",
+   "adult": "He died at al-Mada'in in 36 AH, having grown old, about forty nights after Uthman was killed. It is told that as death came he said: {q} He had asked for his shroud to be two plain white cloths rather than a costly robe.",
    "word": [
-    "Khashya",
-    "Awe and fear of Allah that comes from knowing Him."
+    "Ready",
+    "Prepared for what is coming."
    ],
-   "think": "Hudhayfah was afraid of Allah but also longed to meet Him. How can both be true at once?"
+   "think": "What good deeds would you like to be remembered for?",
+   "pg": ""
   }
  ],
  "lessons": [
   {
-   "t": "Keep secrets and promises",
-   "d": "Hudhayfah kept the Prophet's ﷺ secret all his life, and the Prophet ﷺ kept his promise even to the enemy."
+   "t": "Keep your promise",
+   "d": "He and his father kept their word."
   },
   {
-   "t": "Forgive",
-   "d": "When Muslims killed his father by mistake, he said: may Allah forgive you."
+   "t": "Forgive others",
+   "d": "He forgave those who made a terrible mistake."
   },
   {
-   "t": "Obey, even when you could do more",
-   "d": "He did not strike Abu Sufyan, because the Prophet ﷺ had told him not to."
+   "t": "Say yes to good work",
+   "d": "He got up on the coldest night."
   },
   {
-   "t": "Dua makes us brave",
-   "d": "The Prophet's ﷺ dua took away all his fear and cold."
+   "t": "Be trustworthy",
+   "d": "He was the keeper of the secret."
   },
   {
-   "t": "Fear Allah and long for Him",
-   "d": "At the end he was afraid of the Fire and still said: a beloved has come."
+   "t": "Live simply",
+   "d": "He asked only for food and straw."
   }
  ],
  "quiz": [
   {
-   "q": "Did Hudhayfah choose to be a Muhajir or an Ansari?",
+   "q": "Why did Hudhayfah miss the battle of Badr?",
    "o": [
-    "An Ansari",
-    "A Muhajir",
-    "Neither",
-    "Both"
-   ],
-   "a": 0,
-   "why": "The Prophet ﷺ let him choose, and he said: I am an Ansari."
-  },
-  {
-   "q": "What did Hudhayfah say when Muslims killed his father by mistake?",
-   "o": [
-    "I want revenge",
-    "May Allah forgive you",
-    "I will leave Madinah",
-    "Nothing"
-   ],
-   "a": 1,
-   "why": "He said: may Allah forgive you, and He is the most merciful of all."
-  },
-  {
-   "q": "What secret did the Prophet ﷺ tell Hudhayfah?",
-   "o": [
-    "Where treasure was buried",
-    "The date of the next battle",
-    "The names of the hypocrites",
-    "A new prayer"
+    "He was ill",
+    "He was travelling for trade",
+    "He had promised not to fight, and kept his word",
+    "He did not know about it"
    ],
    "a": 2,
-   "why": "He told him the names of the hypocrites, and no one else."
+   "why": "The Prophet ﷺ told them to keep the promise."
   },
   {
-   "q": "What happened after the Prophet ﷺ made dua for Hudhayfah on that cold night?",
+   "q": "What did Hudhayfah say to those who killed his father by mistake?",
    "o": [
-    "He fell asleep",
-    "It started to rain",
-    "He got lost",
-    "His fear and cold went away"
-   ],
-   "a": 3,
-   "why": "All the fear left his heart and all the cold left his body."
-  },
-  {
-   "q": "What clever thing did Hudhayfah do in the enemy camp?",
-   "o": [
-    "He asked the man next to him who he was, first",
-    "He hid in a tent",
-    "He took Abu Sufyan's camel",
-    "He lit a fire"
+    "May Allah forgive you",
+    "Leave Madinah",
+    "Pay me at once",
+    "Nothing"
    ],
    "a": 0,
-   "why": "When Abu Sufyan told everyone to check their neighbour, Hudhayfah asked first."
+   "why": "He forgave them."
+  },
+  {
+   "q": "What did the Prophet ﷺ call Hudhayfah in the morning after the cold night?",
+   "o": [
+    "Brave one",
+    "Sleepyhead",
+    "Little one",
+    "Keeper"
+   ],
+   "a": 1,
+   "why": "He said: get up, sleepyhead!"
+  },
+  {
+   "q": "What did Hudhayfah ask the Prophet ﷺ about, when others asked about good?",
+   "o": [
+    "Trade",
+    "Horses",
+    "Poetry",
+    "Bad things, to stay away from them"
+   ],
+   "a": 3,
+   "why": "Al-Bukhari tells it."
+  },
+  {
+   "q": "What did he ask Uthman to protect the Muslims from?",
+   "o": [
+    "Hunger",
+    "Disagreeing about the Book",
+    "The cold",
+    "Losing their money"
+   ],
+   "a": 1,
+   "why": "Uthman had copies of the Qur'an made."
   }
  ],
  "order": [
   {
-   "t": "Muhajir or Ansari?",
-   "y": "Before the Hijra"
+   "t": "A promise kept",
+   "y": "2 AH"
   },
   {
-   "t": "Keeping a promise at Badr",
-   "y": "About 2 AH"
+   "t": "May Allah forgive you",
+   "y": "Uhud"
   },
   {
-   "t": "My father!",
-   "y": "About 3 AH"
+   "t": "Get up, Hudhayfah",
+   "y": "The Trench"
   },
   {
-   "t": "The coldest night",
-   "y": "About 5 AH"
+   "t": "Leading the camel",
+   "y": "9 AH"
   },
   {
-   "t": "A beloved has come",
-   "y": "About 36 AH"
+   "t": "A loved one has come",
+   "y": "36 AH"
   }
  ],
  "orderShow": [

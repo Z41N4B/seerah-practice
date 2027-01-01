@@ -6,113 +6,93 @@
  "died": 12,
  "noAge": true,
  "rad": "رضي الله عنه",
- "pages": "456–462",
+ "src": "From Sahih al-Bukhari, Sahih Muslim, Jami' al-Tirmidhi, al-Mustadrak, Musnad Ahmad, the Sira of Ibn Hisham and Siyar A'lam al-Nubala",
+ "tnote": "Written from the classical books, in simple words: Sahih al-Bukhari (2845, 4373, 4378 and 4846), Sahih Muslim (119), Jami' al-Tirmidhi (3795), Musnad Ahmad (12399), al-Mustadrak (volume 3, pages 259–261), the Sira of Ibn Hisham (volume 2, pages 561–567) and Siyar A'lam al-Nubala (volume 1, pages 309–311). The contest with Banu Tamim comes from Ibn Ishaq, who gives no chain for it. Scholars differ about the strength of the report 'live praised, die a martyr'. The longer story of the dream, with the debt and the freed servant, has a narrator who is not known, so it is told only as it is told. The books differ about the date of the verse about voices and about who went to ask after Thabit. The books do not say when he was born or how he became Muslim.",
  "cover": {
   "art": "tq_pot",
-  "kid": "Meet Thabit ibn Qays al-Ansari! He was a leader of the Khazraj in Madinah, clever, quick with words and with a very loud voice. He became the Prophet's ﷺ speaker, who answered for the Muslims when visitors came to show off their speeches. After he died, something happened that had never happened before. The book says: {q} Come and follow his story, one scene at a time.",
-  "adult": "Thabit ibn Qays al-Ansari was one of the respected masters of the Khazraj, and one of the notable men of Yathrib. He was besides that sharp of mind, quick-witted, a fine speaker and loud of voice: when he spoke he outdid other speakers, and when he gave a speech he captivated those who heard. At the head of the chapter: {q} The book gives no year for his birth or his death, so this story does not show his age.",
+  "quotes": [],
+  "kid": "Meet Thabit ibn Qays! He had a big, loud voice, and he used it to speak up for the Prophet ﷺ. He also had a soft heart that was careful to please Allah. Come and follow his story.",
+  "adult": "Thabit ibn Qays of al-Khazraj was the orator of the Ansar, known for his strong voice and fine speech. The Prophet ﷺ gave him the good news of Paradise, and he died a martyr at al-Yamamah.",
   "facts": [
-   "A leader of the Khazraj",
-   "The Prophet's ﷺ speaker",
-   "Martyred at al-Yamamah",
-   "Book pages 456–462"
-  ],
-  "quotes": [
-   {
-    "ar": "ما أجيزت وصية امرئ أوصى بها بعد موته سوى وصية ثابت بن قيس",
-    "en": "No one's will, made after his death, was ever carried out, except the will of Thabit ibn Qays.",
-    "by": "The heading of the chapter"
-   }
+   "Of the Ansar of Madinah",
+   "The speaker of the Ansar",
+   "Had a loud, strong voice",
+   "Died a martyr at al-Yamamah"
   ]
  },
  "scenes": [
   {
-   "v": -2,
-   "when": "About 2 BH (worked out: Mus'ab ibn Umayr was in Madinah)",
-   "pg": "456",
-   "title": "Captured by the Qur'an",
-   "art": "sa_garden",
-   "kid": "Thabit was one of the first people in Madinah to become Muslim. He had hardly listened to the verses of the Qur'an, recited by Mus'ab ibn Umayr, the young teacher from Makkah, in his beautiful voice and sweet way of reciting, when the Qur'an captured his heart. Its sweetness held his ears, its beautiful words filled his heart, and its guidance and teaching amazed him. Allah opened his heart to faith, and he raised his name high by joining the banner of the Prophet of Islam ﷺ.",
-   "adult": "He was one of the first to Islam in Yathrib. He had hardly heard the verses of the Wise Reminder, which the young Makkan preacher Mus'ab ibn Umayr recited in his moving voice and his tender tone, before the Qur'an captured his hearing with the sweetness of its sound, took hold of his heart with the beauty of its wording, and charmed his mind with the guidance and law it was full of. So Allah opened his chest to faith, and raised his standing and lifted his name by his coming under the banner of the Prophet of Islam.",
-   "word": [
-    "Tilawa",
-    "Reciting the Qur'an."
-   ],
-   "think": "Thabit loved the Qur'an the moment he heard it. What do you love about listening to the Qur'an?"
-  },
-  {
    "v": 1,
-   "when": "About 1 AH (the Hijra)",
-   "pg": "456–457",
-   "title": "Paradise!",
+   "when": "Madinah, 1 AH",
+   "title": "A welcome and a promise",
    "art": "su_quba",
+   "ssrc": "al-Mustadrak 3/260; Siyar 1/309",
    "quotes": [
     {
-     "ar": "وإنا نعاهدك يا رسول الله على أن نمنعك مما نمنع منه أنفسنا وأولادنا ونساءنا... فما لنا لقاء ذلك؟",
-     "en": "And we promise you, O Messenger of Allah, to protect you from everything we protect ourselves, our children and our women from... So what will we have in return for that?",
-     "by": "Thabit ibn Qays"
-    },
-    {
-     "ar": "الجنة...",
-     "en": "Paradise...",
-     "by": "The Prophet ﷺ"
+     "ar": "نَمْنَعُكَ مِمَّا نَمْنَعُ مِنْهُ أَنْفُسَنَا وَأَوْلَادَنَا، فَمَا لَنَا",
+     "en": "We will protect you as we protect ourselves and our children. So what will we have?",
+     "by": "Thabit (al-Mustadrak 3/260, graded sound)"
     }
    ],
-   "kid": "When the Prophet ﷺ arrived in Madinah, Thabit met him with a large group of horsemen from his people. He welcomed him and his friend Abu Bakr as warmly as anyone could, and gave a beautiful speech in front of him. He began by praising Allah and sending blessings on His Prophet ﷺ, and ended with: {q} The Prophet ﷺ said: {q} As soon as the word 'Paradise' reached their ears, their faces lit up with joy, and they said: We are pleased, O Messenger of Allah! We are pleased! From that day the Prophet ﷺ made Thabit his speaker, just as Hassan ibn Thabit was his poet. When Arab visitors came to show off their speakers and poets, Thabit stood up to answer their speakers, and Hassan answered their poets.",
-   "adult": "When the Messenger ﷺ came to Madinah as an emigrant, Thabit ibn Qays met him in a great troop of the horsemen of his people, received him with the most generous reception, welcomed him and his companion al-Siddiq with the finest welcome, and gave an eloquent speech before him. He opened it with praise of Allah, Majestic and Mighty, and thanks to Him, and blessings and peace on His Prophet, and he ended it by saying: {q} He said: {q} As soon as the word Paradise touched the ears of the people, their faces shone with joy and their features beamed with delight, and they said: we are pleased, O Messenger of Allah... we are pleased, O Messenger of Allah. From that day the Messenger made Thabit ibn Qays his speaker, as Hassan ibn Thabit was his poet. When delegations of the Arabs came to him to boast before him or compete with him with the tongues of their eloquent, skilled speakers and poets, he put forward Thabit ibn Qays to contend with the speakers, and Hassan ibn Thabit to compete with the poets.",
+   "kid": "The Prophet ﷺ came to live in Madinah. Thabit stood up to speak. He said: {q} The Prophet ﷺ answered with one word: Paradise. The people said they were happy with that!",
+   "adult": "When the Prophet ﷺ arrived in Madinah, Thabit gave a speech. He said: {q} The Prophet ﷺ answered: Paradise. And they said that they were content.",
    "word": [
-    "Khatib",
-    "A speaker: someone who gives speeches."
+    "Promise",
+    "Something you say you will surely do."
    ],
-   "think": "The Ansar promised to protect the Prophet ﷺ, and he promised them Paradise. Why was that the best reward?"
+   "think": "What promise have you kept?",
+   "pg": ""
   },
   {
-   "v": 5,
-   "when": "About 1 AH to 10 AH (the book gives no date)",
-   "pg": "457–458",
-   "title": "Afraid he was ruined",
-   "art": "ms_lamp",
+   "v": 2,
+   "when": "In Madinah",
+   "title": "The speaker of the Ansar",
+   "art": "bl_cover",
+   "ssrc": "Sahih Muslim 119; Siyar 1/309",
    "quotes": [
     {
-     "ar": "ما بك يا أبا محمد؟!",
-     "en": "What is wrong, Abu Muhammad?!",
-     "by": "The Prophet ﷺ · scholars differ on whether this report is sound"
-    },
-    {
-     "ar": "ولم؟!",
-     "en": "And why?!",
-     "by": "The Prophet ﷺ · scholars differ on whether this report is sound"
-    },
-    {
-     "ar": "لقد نهانا الله جل وعز عن أن نحب أن نحمد بما لم نفعل، وأجدني أحب الحمد... ونهانا عن الخيلاء، وأجدني أحب الزهو",
-     "en": "Allah, Majestic and Mighty, has forbidden us from loving to be praised for what we have not done, and I find that I love praise... And He has forbidden us from showing off, and I find that I love to look fine.",
-     "by": "Thabit ibn Qays"
-    },
-    {
-     "ar": "يا ثابت، ألا ترضى أن تعيش حميداً... وتقتل شهيداً... وتدخل الجنة...؟",
-     "en": "Thabit, would you not be pleased to live praised... and be killed a martyr... and enter Paradise...?",
-     "by": "The Prophet ﷺ · scholars differ on whether this report is sound"
-    },
-    {
-     "ar": "إن لك ذلك",
-     "en": "That is yours.",
-     "by": "The Prophet ﷺ · scholars differ on whether this report is sound"
+     "ar": "وَكَانَ جَهِيْرَ الصَّوْتِ، خَطِيْباً بَلِيْغاً",
+     "en": "He had a loud voice, and he was an eloquent speaker.",
+     "by": "al-Dhahabi (Siyar 1/309)"
     }
    ],
-   "kid": "Thabit had deep faith and real taqwa. He was very much in awe of his Lord, and very careful to avoid anything that would make Allah angry. One day the Prophet ﷺ saw him looking frightened and upset, his shoulders shaking with fear. He asked: {q} Thabit said: I am afraid I am ruined, O Messenger of Allah. He asked: {q} Thabit said: {q} The Prophet ﷺ kept calming him down, until he said: {q} Thabit's face lit up at this good news, and he said: Yes, O Messenger of Allah! Yes, O Messenger of Allah! The Prophet ﷺ said: {q}",
-   "adult": "Thabit ibn Qays was a believer of deep faith, God-fearing with true taqwa, intensely in awe of his Lord, and greatly wary of everything that angers Allah, Majestic and Mighty. The Messenger of Allah ﷺ saw him one day anxious and alarmed, his shoulders trembling with fear and awe, and said: {q} He said: I fear that I have been ruined, O Messenger of Allah. He said: {q} He said: {q} The Messenger ﷺ kept calming his fear until he said: {q} Thabit's face shone with this good news, and he said: yes, O Messenger of Allah... yes, O Messenger of Allah. He said: {q}",
+   "kid": "The Muslims of Madinah are called the Ansar, the Helpers. Thabit was their speaker. A book says about him: {q}",
+   "adult": "Sahih Muslim calls him the orator of the Ansar, and he was also called the orator of the Messenger of Allah ﷺ. al-Dhahabi says: {q}",
    "word": [
-    "Khawf",
-    "Fear of Allah, which keeps us careful and good."
+    "Eloquent",
+    "Able to speak clearly and beautifully."
    ],
-   "think": "Thabit worried that he loved praise too much. Why is it good to check our hearts like this?"
+   "think": "How can you use your voice for good?",
+   "pg": ""
   },
   {
-   "v": 9,
-   "when": "About 9 AH (worked out: when Surat al-Hujurat came down; the book gives no year)",
-   "pg": "458–459",
-   "title": "A loud voice",
+   "v": 3,
+   "when": "From Uhud onwards",
+   "title": "Beside the Prophet ﷺ",
+   "art": "ar_uhud",
+   "ssrc": "Siyar 1/309",
+   "quotes": [
+    {
+     "ar": "وَلَمْ يَشْهَدْ بَدْراً، شَهِدَ أُحُداً، وَبَيْعَةَ الرُّضْوَانِ",
+     "en": "He was not at Badr. He was at Uhud, and at the pledge of al-Ridwan.",
+     "by": "al-Dhahabi (Siyar 1/309)"
+    }
+   ],
+   "kid": "Thabit was with the Prophet ﷺ at Mount Uhud and after it. A book says: {q} A pledge is a serious promise.",
+   "adult": "al-Dhahabi writes: {q} Other books say that he was present at Uhud and in all that came after it.",
+   "word": [
+    "Pledge",
+    "A serious promise."
+   ],
+   "think": "What does it mean to stand by a friend?",
+   "pg": ""
+  },
+  {
+   "v": 7,
+   "when": "In Madinah",
+   "title": "Thabit stays at home",
    "art": "ah_door",
+   "ssrc": "Sahih al-Bukhari 4846; Sahih Muslim 119; Qur'an 49:2",
    "quotes": [
     {
      "ar": "يَا أَيُّهَا الَّذِينَ آمَنُوا لَا تَرْفَعُوا أَصْوَاتَكُمْ فَوْقَ صَوْتِ النَّبِيِّ وَلَا تَجْهَرُوا لَهُ بِالْقَوْلِ كَجَهْرِ بَعْضِكُمْ لِبَعْضٍ أَنْ تَحْبَطَ أَعْمَالُكُمْ وَأَنْتُمْ لَا تَشْعُرُونَ",
@@ -120,171 +100,343 @@
      "by": "Allah, in the Qur'an: Surat al-Hujurat 49:2 (English: Sahih International)"
     },
     {
-     "ar": "من يأتيني بخبره؟",
-     "en": "Who will bring me news of him?",
-     "by": "The Prophet ﷺ"
-    },
-    {
-     "ar": "إنك تعرف أني رجل جهير الصوت، وأن صوتي كثيراً ما يعلو على صوت رسول الله ﷺ، وقد نزل من القرآن ما تعلم، وما أحسبني إلا قد حبط عملي، وأنني من أهل النار",
-     "en": "You know that I am a man with a loud voice, and that my voice is often louder than the voice of the Messenger of Allah ﷺ. And you know what has come down in the Qur'an. I think my deeds must have become worthless, and that I am one of the people of the Fire.",
-     "by": "Thabit ibn Qays"
-    },
-    {
-     "ar": "اذهب إليه، وقل له: لست من أهل النار، ولكنك من أهل الجنة",
-     "en": "Go to him and tell him: you are not one of the people of the Fire; you are one of the people of Paradise.",
-     "by": "The Prophet ﷺ"
+     "ar": "مَا شَأْنُ ثَابِتٍ؟ اشْتَكَى",
+     "en": "How is Thabit? Is he ill?",
+     "by": "The Prophet ﷺ (Sahih Muslim 119)"
     }
    ],
-   "kid": "When Allah sent down: {q} Thabit stopped going to the gatherings of the Prophet ﷺ, even though he loved him so much. He stayed at home, and hardly left it except to pray in congregation. The Prophet ﷺ missed him and asked: {q} A man of the Ansar said: I will, O Messenger of Allah. He went and found Thabit at home, sad, with his head hanging down. He asked: What is wrong, Abu Muhammad? Thabit said: Something bad. The man asked: What is it? Thabit said: {q} The man went back to the Prophet ﷺ and told him what he had seen and heard. The Prophet ﷺ said: {q} This was such wonderful news for Thabit that he hoped for its good for the rest of his life.",
-   "adult": "When His words came down: {q} Thabit ibn Qays avoided the gatherings of the Messenger of Allah ﷺ, despite his great love for him and his strong attachment to him, and kept to his house, hardly leaving it except to perform the prescribed prayer. The Prophet ﷺ missed him and said: {q} A man of the Ansar said: I, O Messenger of Allah. He went to him and found him in his house, sad, his head bowed, and said: what is the matter with you, Abu Muhammad? He said: something bad. He said: and what is that?! He said: {q} The man went back to the Messenger of Allah ﷺ and told him what he had seen and heard. He said: {q} This was a great piece of good news for Thabit, whose good he kept hoping for all his life.",
+   "kid": "Allah sent a verse: {q} Thabit had a loud voice. He was afraid that Allah was not pleased with him, so he sat sadly at home. The Prophet ﷺ missed him and asked: {q}",
+   "adult": "When this verse came down: {q} Thabit, whose voice was loud, feared that his good deeds were lost, and sat at home with his head bowed. The Prophet ﷺ missed him and asked: {q} One of the Companions went to find out.",
    "word": [
-    "Adab",
-    "Good manners and respect, especially with the Prophet ﷺ."
+    "Humble",
+    "Not thinking you are better than others; careful about your own faults."
    ],
-   "think": "Thabit was so worried about upsetting Allah that he stayed home. How did the Prophet ﷺ make him feel better?"
+   "think": "How do you speak to your parents and teachers?",
+   "pg": ""
+  },
+  {
+   "v": 7,
+   "when": "In Madinah",
+   "title": "Great good news",
+   "art": "ae_cover",
+   "ssrc": "Sahih al-Bukhari 4846; Musnad Ahmad 12399",
+   "quotes": [
+    {
+     "ar": "إِنَّكَ لَسْتَ مِنْ أَهْلِ النَّارِ، وَلَكِنَّكَ مِنْ أَهْلِ الْجَنَّةِ",
+     "en": "You are not of the people of the Fire. You are of the people of Paradise.",
+     "by": "The Prophet ﷺ, in a message to Thabit (Sahih al-Bukhari 4846)"
+    },
+    {
+     "ar": "وَكُنَّا نَرَاهُ يَمْشِي بَيْنَ أَظْهُرِنَا، وَنَحْنُ نَعْلَمُ أَنَّهُ مِنْ أَهْلِ الْجَنَّةِ",
+     "en": "We used to see him walking among us, knowing that he was of the people of Paradise.",
+     "by": "Anas (Musnad Ahmad 12399, graded sound)"
+    }
+   ],
+   "kid": "The Prophet ﷺ sent Thabit some wonderful news: {q} How happy that news was! Anas said: {q}",
+   "adult": "The man returned to Thabit with great good news from the Prophet ﷺ: {q} Anas later said: {q}",
+   "word": [
+    "Good news",
+    "News that makes you happy."
+   ],
+   "think": "What good news would you love to share?",
+   "pg": ""
+  },
+  {
+   "v": 7,
+   "when": "In Madinah",
+   "title": "A careful heart",
+   "art": "ms_lamp",
+   "ssrc": "al-Mustadrak 3/260; Siyar 1/310",
+   "quotes": [
+    {
+     "ar": "يَا ثَابِتُ، أَلَا تَرْضَى أَنْ تَعِيشَ حَمِيدًا، وَتُقْتَلَ شَهِيدًا، وَتَدْخُلَ الْجَنَّةَ",
+     "en": "Thabit, would you not be pleased to live praised, to be killed as a martyr, and to enter Paradise?",
+     "by": "The Prophet ﷺ, as it is reported (al-Mustadrak 3/260; scholars differ on its strength)"
+    }
+   ],
+   "kid": "It is also told that Thabit was worried. He liked being praised, he liked nice things, and his voice was loud. The Prophet ﷺ comforted him: {q}",
+   "adult": "It is reported that Thabit told the Prophet ﷺ he feared he was ruined: he found that he loved praise and loved beauty, and his voice was loud. The Prophet ﷺ reassured him: {q}",
+   "word": [
+    "Martyr",
+    "Someone who dies for the sake of Allah."
+   ],
+   "think": "Why is it good to check your own heart?",
+   "pg": ""
+  },
+  {
+   "v": 8,
+   "when": "In Madinah",
+   "title": "What a good man",
+   "art": "sa_garden",
+   "ssrc": "Jami' al-Tirmidhi 3795",
+   "quotes": [
+    {
+     "ar": "نِعْمَ الرَّجُلُ ثَابِتُ بْنُ قَيْسِ بْنِ شَمَّاسٍ",
+     "en": "What a good man Thabit ibn Qays ibn Shammas is!",
+     "by": "The Prophet ﷺ (al-Tirmidhi 3795, graded good)"
+    }
+   ],
+   "kid": "The Prophet ﷺ praised some of his friends by name. About Thabit he said: {q}",
+   "adult": "In a hadith that praises several Companions by name, the Prophet ﷺ said: {q}",
+   "word": [
+    "Praise",
+    "Saying good things about someone."
+   ],
+   "think": "What good thing can you say about a friend today?",
+   "pg": ""
+  },
+  {
+   "v": 9,
+   "when": "In the mosque, 9 AH",
+   "title": "Visitors who came to boast",
+   "art": "pr_cover",
+   "ssrc": "The Sira of Ibn Hisham 2/561–562",
+   "quotes": [
+    {
+     "ar": "قُمْ، فَأَجِبْ الرَّجُلَ فِي خُطْبَتِهِ",
+     "en": "Stand up, and answer the man's speech.",
+     "by": "The Prophet ﷺ to Thabit, as it is told (Ibn Hisham 2/562)"
+    }
+   ],
+   "kid": "Some visitors from the tribe of Banu Tamim came. They wanted to show that they were the best. Their speaker boasted. Then the Prophet ﷺ said to Thabit: {q}",
+   "adult": "A delegation of Banu Tamim came to compete in boasting, bringing their own orator and poet. After their orator had spoken, the Prophet ﷺ told Thabit: {q}",
+   "word": [
+    "Boast",
+    "To talk proudly about yourself."
+   ],
+   "think": "Why is boasting not a good thing?",
+   "pg": ""
+  },
+  {
+   "v": 9,
+   "when": "The same day",
+   "title": "Thabit answers",
+   "art": "ib_council",
+   "ssrc": "The Sira of Ibn Hisham 2/562–567",
+   "quotes": [
+    {
+     "ar": "الْحَمْدُ للَّه الَّذِي السَّمَوَاتُ وَالْأَرْضُ خَلْقُهُ",
+     "en": "Praise be to Allah, Who created the heavens and the earth.",
+     "by": "Thabit, as it is told (Ibn Hisham 2/562)"
+    },
+    {
+     "ar": "لَخَطِيبُهُ أَخْطَبُ مِنْ خَطِيبِنَا، وَلَشَاعِرُهُ أَشْعَرُ مِنْ شَاعِرِنَا",
+     "en": "His speaker is better than our speaker, and his poet is better than our poet.",
+     "by": "al-Aqra ibn Habis of Banu Tamim, as it is told (Ibn Hisham 2/567)"
+    }
+   ],
+   "kid": "Thabit stood up. He did not boast about himself. He began like this: {q} After the speeches and poems, one of the visitors said: {q} Then they became Muslims, and the Prophet ﷺ gave them fine gifts.",
+   "adult": "Thabit began by praising Allah: {q} He spoke of the Messenger and the Book sent to him, and of the Emigrants and the Helpers. After the poets too had spoken, al-Aqra ibn Habis admitted: {q} The visitors then became Muslims, and the Prophet ﷺ gave them generous gifts.",
+   "word": [
+    "Delegation",
+    "A group sent to speak for their people."
+   ],
+   "think": "How would you begin an important speech?",
+   "pg": ""
+  },
+  {
+   "v": 9,
+   "when": "In Madinah",
+   "title": "He will answer for me",
+   "art": "th_pillar",
+   "ssrc": "Sahih al-Bukhari 4373 and 4378",
+   "quotes": [
+    {
+     "ar": "لَوْ سَأَلْتَنِي هَذِهِ الْقِطْعَةَ مَا أَعْطَيْتُكَهَا",
+     "en": "If you asked me for this piece of palm stalk, I would not give it to you.",
+     "by": "The Prophet ﷺ to Musaylimah (Sahih al-Bukhari 4373)"
+    },
+    {
+     "ar": "وَهَذَا ثَابِتٌ يُجِيبُكَ عَنِّي",
+     "en": "And this is Thabit, who will answer you for me.",
+     "by": "The Prophet ﷺ (Sahih al-Bukhari 4373)"
+    }
+   ],
+   "kid": "A man called Musaylimah came. He said he would follow the Prophet ﷺ only if he could rule after him. The Prophet ﷺ had a small piece of palm stalk in his hand. He said: {q} Then he said: {q}",
+   "adult": "Musaylimah, later known as the Liar, came to Madinah saying that he would follow if he were given the rule after the Prophet ﷺ. The Prophet ﷺ came to him with Thabit and said: {q} He added: {q} Then he left.",
+   "word": [
+    "Trust",
+    "Believing that someone will do a job well."
+   ],
+   "think": "What job have you been trusted with?",
+   "pg": ""
   },
   {
    "v": 12,
-   "when": "About 11 AH to 12 AH (worked out: al-Yamamah)",
-   "pg": "459–461",
+   "when": "Al-Yamamah, 12 AH",
    "title": "Ready to meet Allah",
    "art": "tq_shroud",
+   "ssrc": "Sahih al-Bukhari 2845; al-Mustadrak 3/259; Siyar 1/311",
    "quotes": [
     {
-     "ar": "يا معشر المسلمين، ما هكذا كنا نقاتل مع رسول الله ﷺ... بئس ما عودتم أعداءكم من الجرأة عليكم... وبئس ما عودتم أنفسكم من الانخذال لهم... اللهم إني أبرأ إليك مما جاء به هؤلاء من الشرك... وأبرأ إليك مما يصنع هؤلاء",
-     "en": "People of the Muslims, this is not how we used to fight alongside the Messenger of Allah ﷺ... What a bad habit you have taught your enemies, to be so bold against you... and what a bad habit you have taught yourselves, to give way before them... O Allah, I am free before You of the shirk these people have brought... and I am free before You of what these people are doing.",
-     "by": "Thabit ibn Qays, at al-Yamamah"
+     "ar": "الْآنَ يَا ابْنَ أَخِي",
+     "en": "I am coming now, my nephew.",
+     "by": "Thabit, to Anas (Sahih al-Bukhari 2845)"
+    },
+    {
+     "ar": "وَلَبِسَ ثَوْبَيْنِ أَبْيَضَيْنِ، فَكُفِّنَ فِيْهِمَا",
+     "en": "He wore two white cloths, and he was later wrapped in them.",
+     "by": "Anas (Siyar 1/311)"
     }
    ],
-   "kid": "Thabit was with the Prophet ﷺ in every battle except Badr, always rushing to the front, hoping for the martyrdom the Prophet ﷺ had promised him. Many times it came very close, but did not happen. Then, when Abu Bakr was the leader, came the war with Musaylimah the Liar. Thabit was the leader of the Ansar, Salim the freed slave of Abu Hudhayfah was the leader of the Muhajirun, and Khalid ibn al-Walid led the whole army. At first Musaylimah's men were winning, and they even burst into Khalid's tent. Thabit saw the Muslims losing heart, and was filled with sadness. He also heard the townspeople and the desert Arabs blaming each other. So he put on the perfume used for the dead and wrapped himself in a burial shroud, stood up in front of everyone and said: {q} By 'these people' he meant Musaylimah and his followers first, and then the Muslims who were giving way. Then he charged forward like a lion, side by side with brave fighters like al-Bara ibn Malik and Zayd ibn al-Khattab, the brother of Umar. He fought until he was badly wounded and fell as a martyr, happy with the martyrdom the Prophet ﷺ had promised him, and with the victory Allah gave the Muslims.",
-   "adult": "Thabit ibn Qays was present with the Messenger of Allah ﷺ at all the battles except Badr, and he threw himself into the thick of battles seeking the martyrdom the Prophet had given him good news of; each time it nearly snatched him, it was only two bow-lengths away, or nearer, until the wars of the Ridda broke out between the Muslims and Musaylimah the Liar in the time of al-Siddiq. Thabit ibn Qays was then commander of the army of the Ansar, Salim the freed slave of Abu Hudhayfah commander of the army of the Muhajirun, and Khalid ibn al-Walid commander of the whole army, Ansar, Muhajirun and the desert Arabs within it. In most of the battles the advantage went to Musaylimah and his men over the armies of the Muslims, until it reached the point that they burst into the great tent of Khalid ibn al-Walid, were about to kill his wife Umm Tamim, and cut the ropes of the tent and tore it to shreds. When Thabit ibn Qays saw what had come over the Muslims of weakness, his heart was filled with grief and sorrow; and he heard the people blaming one another, which filled his chest with worry and distress. The townspeople accused the desert Arabs of cowardice, and the desert Arabs said the townspeople did not know how to fight and did not know what war is. At that Thabit put on the perfume of the dead, wrapped himself in a shroud, stood in front of everyone and said: {q} Then he charged like a ferocious lion, shoulder to shoulder with the blessed heroes al-Bara ibn Malik al-Ansari, Zayd ibn al-Khattab the brother of the Commander of the Believers Umar ibn al-Khattab, Salim the freed slave of Abu Hudhayfah, and others of the believers who were first. He did a great deed that filled the hearts of the Muslims with zeal and resolve, and filled the hearts of the idolaters with weakness and terror. He kept fighting in every direction and striking with every weapon until his wounds overcame him, and he fell on the battlefield, happy with what Allah had written for him of the martyrdom his beloved the Messenger of Allah ﷺ had promised him, and glad of what Allah had given the Muslims of victory.",
+   "kid": "Musaylimah now led an army against the Muslims. Abu Bakr was the leader of the Muslims. Anas asked Thabit why he had not come yet. He said: {q} He was getting ready to meet Allah. Anas tells us: {q}",
+   "adult": "In the time of Abu Bakr came the war of al-Yamamah against Musaylimah. Ibn Ishaq says Abu Bakr put Thabit over the Ansar. Anas found him putting on the scent used for the dead and asked what was keeping him. He replied: {q} Anas also said: {q}",
    "word": [
-    "Kafan",
-    "A shroud: the white cloth wrapped around someone who has died."
+    "Brave",
+    "Doing what is right even when it is hard."
    ],
-   "think": "Thabit wore a shroud into battle, ready to meet Allah. What does that show about him?"
+   "think": "What helps you to be brave?",
+   "pg": ""
   },
   {
    "v": 12,
-   "when": "About 11 AH to 12 AH",
-   "pg": "461–462",
-   "title": "A will from a dream",
-   "art": "tq_pot",
+   "when": "The same day",
+   "title": "Standing firm",
+   "art": "th_cover",
+   "ssrc": "Sahih al-Bukhari 2845; Musnad Ahmad 12399",
    "quotes": [
     {
-     "ar": "إني لما قتلت بالأمس، مر بي رجل من المسلمين صفته كذا وكذا، فأخذ درعي، ومضى بها نحو خبائه في أقصى المعسكر من الجهة الفلانية، ووضعها تحت قدر له، ووضع فوق القدر رحلاً... فأت خالد بن الوليد وقل له: أن يبعث إلى الرجل من يأخذ الدرع منه، فهي ما تزال في مكانها... وأوصيك بأخرى، فإياك أن تقول: هذا حلم نائم فتضيعها... قل لخالد: إذا قدمت على خليفة رسول الله ﷺ في المدينة، فقل له: إن على ثابت بن قيس من الدين كذا وكذا... وإن فلاناً وفلاناً من رقيقه عتيقان... فليقض ديني، وليحرر غلامي",
-     "en": "When I was killed yesterday, a Muslim man who looks like this and this passed by me. He took my armour, went off with it to his tent at the far end of the camp, on such-and-such a side, and put it under his cooking pot, and put a saddle on top of the pot... So go to Khalid ibn al-Walid and tell him to send someone to take the armour from the man, for it is still there... And I have another instruction for you, so beware of saying 'this is just a dream' and losing it... Tell Khalid: when you go to the caliph of the Messenger of Allah ﷺ in Madinah, tell him: Thabit ibn Qays owes such-and-such a debt... and such-and-such of his slaves are free... So let him pay my debt, and let him free my servants.",
-     "by": "Thabit ibn Qays, in a dream"
+     "ar": "مَا هَكَذَا كُنَّا نَفْعَلُ مَعَ رَسُولِ اللهِ",
+     "en": "This is not how we used to do when we were with the Messenger of Allah ﷺ.",
+     "by": "Thabit (Sahih al-Bukhari 2845)"
     }
    ],
-   "kid": "Thabit had a fine coat of armour, and a Muslim man passed by after he was martyred and took it for himself. The next night another Muslim saw Thabit in a dream. Thabit said: I am Thabit ibn Qays. Do you know me? He said: Yes. Thabit said: I am giving you a will, so do not say it is just a dream and lose it. {q} The man woke up and went to Khalid ibn al-Walid and told him everything he had heard and seen. Khalid sent someone to bring the armour, and they found it exactly where Thabit had said, and brought it as it was. When Khalid came back to Madinah, he told Abu Bakr about Thabit and his will, and Abu Bakr carried it out. No one before him or after him is known to have had a will carried out that he gave after his death. May Allah be pleased with Thabit ibn Qays and please him, and give him the highest place in Paradise.",
-   "adult": "Thabit had on him a precious coat of armour. A man of the Muslims passed by him and took it off him and took it for himself. On the night after he was martyred, a man of the Muslims saw him in his sleep, and he said to the man: I am Thabit ibn Qays; do you know me? He said: yes. He said: I am giving you an instruction, so beware of saying this is a sleeper's dream and losing it: {q} The man woke and came to Khalid ibn al-Walid and told him what he had heard and seen. Khalid sent someone to bring the armour from the one who had taken it, and found it in its place, and it was brought as it was. When Khalid returned to Madinah, he told Abu Bakr, may Allah be pleased with him, the news of Thabit ibn Qays and his will, and al-Siddiq carried out his will. No one is known, before him or after him, whose will was carried out after his death except him. May Allah be pleased with Thabit ibn Qays and please him, and make the highest of the high places his home.",
+   "kid": "Some of the Muslims began to move back. Thabit came to the front and said: {q} He stood firm until he died as a martyr.",
+   "adult": "When part of the army fell back, Thabit called for the way to be cleared so that he could face the enemy, and said: {q} He fought until he was killed, may Allah be pleased with him.",
    "word": [
-    "Wasiyya",
-    "A will: instructions about what should happen after someone dies."
+    "Firm",
+    "Not giving up or running away."
    ],
-   "think": "Thabit cared about paying his debts and freeing his servants, even after he died. What does that teach us about being honest?"
+   "think": "When is it important not to give up?",
+   "pg": ""
+  },
+  {
+   "v": 12,
+   "when": "After the battle",
+   "title": "A message in a dream",
+   "art": "tq_pot",
+   "ssrc": "al-Mustadrak 3/260–261",
+   "quotes": [
+    {
+     "ar": "إِنَّ دِرْعِي فِي قِدْرٍ تَحْتَ إِكَافٍ",
+     "en": "My coat of armour is in a cooking pot, under a saddle.",
+     "by": "Thabit, in a man's dream (al-Mustadrak 3/260, graded sound)"
+    },
+    {
+     "ar": "وَإِيَّاكَ أَنْ تَقُولَ هَذَا حُلْمٌ فَتُضَيِّعَهُ",
+     "en": "Do not say, \"This is only a dream,\" and so lose it.",
+     "by": "Thabit, in the dream, as it is told (al-Mustadrak 3/261)"
+    }
+   ],
+   "kid": "Thabit's armour was missing. A man saw Thabit in a dream. Thabit told him: {q} They looked, and there it was! It is also told that Thabit said: {q} He asked for his debt to be paid and a servant to be set free. Abu Bakr did what he asked.",
+   "adult": "This is a special story. Thabit's coat of mail had been taken, and a man saw him in a dream, saying: {q} It was found where he said, and his last wishes were carried out. A longer telling adds that he said: {q} and that Abu Bakr paid his debt and freed his servant, as he had asked.",
+   "word": [
+    "Will",
+    "What a person asks to be done after they die."
+   ],
+   "think": "Why should we pay back what we owe?",
+   "pg": ""
   }
  ],
  "lessons": [
   {
-   "t": "The Qur'an opens hearts",
-   "d": "Thabit loved it from the first time he heard it."
+   "t": "Use your gift for good",
+   "d": "His strong voice spoke for Islam."
   },
   {
-   "t": "Keep checking your heart",
-   "d": "He worried that he loved praise too much."
+   "t": "Check your own heart",
+   "d": "He worried that he had done wrong."
   },
   {
    "t": "Respect the Prophet ﷺ",
-   "d": "Do not raise your voice above his."
+   "d": "We speak of him and his words with care."
   },
   {
-   "t": "Be brave for Allah",
-   "d": "He wore a shroud into battle at al-Yamamah."
+   "t": "Praise Allah first",
+   "d": "He began his speech by praising Allah."
   },
   {
-   "t": "Pay what you owe",
-   "d": "Even after he died, he wanted his debts paid."
+   "t": "Stand firm",
+   "d": "He did not run away at al-Yamamah."
   }
  ],
  "quiz": [
   {
-   "q": "What was Thabit's job for the Prophet ﷺ?",
+   "q": "What was Thabit known as?",
    "o": [
-    "His poet",
-    "His speaker",
-    "His writer",
-    "His guard"
+    "The poet of the Ansar",
+    "The speaker of the Ansar",
+    "The judge of the Ansar",
+    "The writer of the Ansar"
    ],
    "a": 1,
-   "why": "Hassan ibn Thabit was his poet, and Thabit his speaker."
+   "why": "He had a loud voice and spoke well."
   },
   {
-   "q": "What did the Prophet ﷺ promise the Ansar for protecting him?",
+   "q": "What did the Prophet ﷺ promise when Thabit asked what they would have?",
    "o": [
-    "Paradise",
     "Gold",
     "Land",
-    "A kingdom"
-   ],
-   "a": 0,
-   "why": "They said: we are pleased, O Messenger of Allah!"
-  },
-  {
-   "q": "Why did Thabit stay at home after a verse came down?",
-   "o": [
-    "He was ill",
-    "He was busy",
-    "He had a loud voice and feared his deeds were lost",
-    "He was travelling"
+    "Paradise",
+    "Camels"
    ],
    "a": 2,
-   "why": "The Prophet ﷺ sent word that he was one of the people of Paradise."
+   "why": "They were content with it."
   },
   {
-   "q": "What did Thabit wear into battle at al-Yamamah?",
+   "q": "Why did Thabit sit sadly at home?",
    "o": [
-    "A crown",
-    "Gold armour",
-    "Nothing special",
-    "A burial shroud"
-   ],
-   "a": 3,
-   "why": "He was ready to meet Allah."
-  },
-  {
-   "q": "Where was Thabit's armour found?",
-   "o": [
-    "Under a cooking pot, with a saddle on top",
-    "In a well",
-    "In Madinah",
-    "In the sea"
+    "He had a loud voice and was afraid",
+    "He was tired",
+    "He lost his camel",
+    "He had no food"
    ],
    "a": 0,
-   "why": "Exactly where he said in the dream."
+   "why": "A verse told people not to raise their voices above the Prophet's ﷺ voice."
+  },
+  {
+   "q": "Who said he used to walk among them and they knew he was of Paradise?",
+   "o": [
+    "Bilal",
+    "Umar",
+    "Hassan",
+    "Anas"
+   ],
+   "a": 3,
+   "why": "Musnad Ahmad tells it from Anas."
+  },
+  {
+   "q": "Where did Thabit die as a martyr?",
+   "o": [
+    "Badr",
+    "Uhud",
+    "Al-Yamamah",
+    "Makkah"
+   ],
+   "a": 2,
+   "why": "It was in the time of Abu Bakr."
   }
  ],
  "order": [
   {
-   "t": "Captured by the Qur'an",
-   "y": "About 2 BH"
+   "t": "A welcome and a promise",
+   "y": "1 AH"
   },
   {
-   "t": "Paradise!",
-   "y": "About 1 AH"
+   "t": "Beside the Prophet ﷺ",
+   "y": "Uhud"
   },
   {
-   "t": "A loud voice",
-   "y": "About 9 AH"
+   "t": "Great good news",
+   "y": "In Madinah"
   },
   {
-   "t": "Ready to meet Allah",
-   "y": "About 12 AH"
+   "t": "Thabit answers",
+   "y": "9 AH"
   },
   {
-   "t": "A will from a dream",
-   "y": "About 12 AH"
+   "t": "Standing firm",
+   "y": "12 AH"
   }
  ],
  "orderShow": [

@@ -6,143 +6,338 @@
  "died": 6,
  "noAge": true,
  "rad": "رضي الله عنها",
+ "src": "From Sahih al-Bukhari, Musnad Ahmad, al-Mustadrak of al-Hakim, the Sira of Ibn Hisham, al-Maghazi of al-Waqidi, al-Tabaqat of Ibn Sa'd and Siyar A'lam al-Nubala",
+ "tnote": "Written from the classical books, in simple words: Sahih al-Bukhari (3803), Musnad Ahmad (27581), al-Mustadrak (volume 3, page 228, number 4925), the Sira of Ibn Hisham (volume 1, page 437 and volume 2, pages 226–227 and 252), al-Maghazi of al-Waqidi (volume 1, pages 315–316 and volume 2, page 529), al-Tabaqat of Ibn Sa'd (volume 3, page 321 and volume 8, pages 9 and 274–275) and Siyar A'lam al-Nubala (volume 1, page 287). Only a little is told about her. The hadith that the Throne shook is sound. The words said to her about her tears are disputed: some scholars call the chain weak and others sound. The report of her weeping for Sa'd is graded fair by the editor of the Siyar. What she said at Uhud and at the grave comes from al-Waqidi, and the report of her pledge comes through him too, so these are weak. The Trench story comes from Ibn Ishaq through someone who did not see it. The books do not say when she was born or when she died, only that she died after her son Sa'd.",
  "cover": {
   "art": "kb_cover",
-  "kid": "Meet Kabshah, the mother of the great leader Sa'd ibn Mu'adh! She became Muslim with her whole tribe in Madinah, and she gave two sons for the sake of Allah. When Sa'd passed away, the Prophet ﷺ said: {q} Come and follow her story, one scene at a time.",
-  "adult": "Kabshah bint Rafi', Umm Sa'd, of the Khazraj, was the mother of Sa'd ibn Mu'adh, chief of Banu Abd al-Ashhal, and of Amr ibn Mu'adh. Ibn Sa'd counts her among the women who gave the pledge. She lost Amr at Uhud and Sa'd after the Trench, and bore both losses with patience. Of Sa'd the Prophet ﷺ said: {q}",
+  "quotes": [],
+  "kid": "Meet Kabshah, called Umm Sa'd, the mother of Sa'd ibn Mu'adh! She lived in Madinah, loved the Prophet ﷺ and was patient when very sad things happened. Come and follow her story.",
+  "adult": "Kabshah bint Rafi', Umm Sa'd, was a woman of the Ansar from al-Khazraj, and the mother of Sa'd ibn Mu'adh, a great leader of al-Aws. She gave her pledge to the Prophet ﷺ, and lost two sons who stood with him.",
   "facts": [
    "Mother of Sa'd ibn Mu'adh",
-   "Gave the pledge to the Prophet ﷺ",
-   "Her son Amr was martyred at Uhud",
-   "A mother of great patience"
-  ],
-  "quotes": [
-   {
-    "ar": "اهْتَزَّ العَرْشُ لِمَوْتِ سَعْدِ بْنِ مُعَاذٍ",
-    "en": "The Throne shook at the death of Sa'd ibn Mu'adh.",
-    "by": "The Prophet ﷺ (Sahih al-Bukhari 3803)"
-   }
+   "A woman of the Ansar",
+   "Gave her pledge to the Prophet ﷺ",
+   "Her son Amr died at Uhud"
   ]
  },
  "scenes": [
   {
    "v": -2,
-   "when": "About 2 BH to 1 BH (worked out: Mus'ab ibn Umayr in Madinah)",
-   "title": "A whole tribe becomes Muslim",
+   "when": "In Madinah, before the Hijra",
+   "title": "Islam fills the homes",
    "art": "sa_garden",
-   "kid": "When Mus'ab ibn Umayr came to Madinah to teach Islam, Kabshah's son Sa'd ibn Mu'adh, the chief of their tribe, went to him angrily. But Mus'ab asked him kindly to sit and listen, and when Sa'd heard the Qur'an, he became Muslim. He went back to his people and said he would not speak to any of them until they believed in Allah and His Messenger ﷺ. By the evening, the whole tribe of Banu Abd al-Ashhal had become Muslim, and Kabshah was among them!",
-   "adult": "After Usayd ibn Hudayr accepted Islam through Mus'ab ibn Umayr, he sent Sa'd ibn Mu'adh to him, and Sa'd too was won over by Mus'ab's courtesy and the recitation of the Qur'an. Returning to his clan, Sa'd told them that he would not speak to man or woman among them until they believed in Allah and His Messenger, and by evening every man and woman of Banu Abd al-Ashhal had accepted Islam. (A report in the books of seerah.) Kabshah, his mother, became one of the women who pledged allegiance.",
-   "word": [
-    "Qa'id",
-    "A leader: someone people follow."
+   "ssrc": "The Sira of Ibn Hisham 1/437; al-Tabaqat of Ibn Sa'd 3/321 and 8/275",
+   "quotes": [
+    {
+     "ar": "مَا أَمْسَى فِي دَارِ بَنِي عَبْدِ الْأَشْهَلِ رَجُلٌ وَلَا امْرَأَةٌ إلَّا مُسْلِمًا وَمُسْلِمَةً",
+     "en": "By the evening, there was no man or woman in the homes of Banu Abd al-Ashhal who was not a Muslim.",
+     "by": "As it is told (Ibn Hisham 1/437)"
+    }
    ],
-   "think": "Sa'd's people followed him into Islam. How can we lead others to good by our example?",
+   "kid": "Kabshah's son Sa'd became a Muslim. He was a leader, and he called all his people to believe. {q} Kabshah became a Muslim too.",
+   "adult": "When her son Sa'd accepted Islam through Mus'ab ibn Umayr, he went back and called his whole clan, Banu Abd al-Ashhal, to believe. Ibn Ishaq reports: {q} The books do not tell how Kabshah herself accepted Islam, only that she did.",
+   "word": [
+    "Ansar",
+    "The helpers: the people of Madinah who helped the Prophet ﷺ."
+   ],
+   "think": "Who in your family helps you to learn about Islam?",
+   "pg": ""
+  },
+  {
+   "v": 1,
+   "when": "In Madinah (the date is not told)",
+   "title": "Her promise",
+   "art": "ms_lamp",
+   "ssrc": "al-Tabaqat of Ibn Sa'd 8/9 and 8/275",
+   "quotes": [],
+   "kid": "Kabshah gave her promise to the Prophet ﷺ. It is told that she was one of the very first women to do so.",
+   "adult": "She gave her pledge to the Prophet ﷺ. It is reported that she was among the first women to do so, together with Umm Amir and Hawwa', two daughters of Yazid ibn al-Sakan. The books do not say on which day.",
+   "word": [
+    "Pledge",
+    "A serious promise."
+   ],
+   "think": "What good promise would you like to keep?",
    "pg": ""
   },
   {
    "v": 3,
-   "when": "About 3 AH (worked out: the Battle of Uhud)",
-   "title": "Patient at Uhud",
+   "when": "After Uhud, 3 AH",
+   "title": "Now that I see you safe",
    "art": "ar_uhud",
-   "kid": "At the Battle of Uhud, Kabshah's son Amr ibn Mu'adh was martyred. When the army came back to Madinah, Kabshah ran out to see if the Prophet ﷺ was safe. Seeing that he was alive, she found the strength to be patient about her own son. She knew that Amr was a martyr, in Paradise.",
-   "adult": "At Uhud, Kabshah's son Amr ibn Mu'adh was martyred. When the Prophet ﷺ returned to Madinah, she came out hurrying to see him, and on finding him safe is reported to have said that, having seen him safe, her own loss was made light; he comforted her over the martyrs of her family. (A report in the books of history.)",
-   "word": [
-    "Ihtisab",
-    "Being patient and hoping for reward from Allah."
+   "ssrc": "al-Maghazi of al-Waqidi 1/315–316",
+   "quotes": [
+    {
+     "ar": "مَرْحَبًا بِهَا",
+     "en": "Welcome to her!",
+     "by": "The Prophet ﷺ, as it is told (al-Waqidi 1/315)"
+    },
+    {
+     "ar": "إذْ رَأَيْتُك سَالِمًا",
+     "en": "Now that I see you safe...",
+     "by": "Kabshah, as it is told (al-Waqidi 1/316)"
+    }
    ],
-   "think": "Kabshah cared about the Prophet ﷺ even when she had lost her son. What helped her to be patient?",
+   "kid": "The Muslims came back from the battle of Uhud. Kabshah ran to see the Prophet ﷺ. Her son Sa'd said, \"My mother!\" The Prophet ﷺ said: {q} She looked at him and said: {q} Her sadness felt lighter.",
+   "adult": "As the Muslims returned from Uhud, she hurried towards the Prophet ﷺ, who sat on his horse while Sa'd held its rein. When Sa'd told him it was his mother, he said: {q} She came near, looked at him and said: {q} and that the blow now felt light. He then comforted her for her son Amr, who had died that day.",
+   "word": [
+    "Safe",
+    "Not hurt."
+   ],
+   "think": "Whom are you always happy to see safe?",
+   "pg": ""
+  },
+  {
+   "v": 3,
+   "when": "After Uhud, 3 AH",
+   "title": "She thought of others",
+   "art": "jh_garden",
+   "ssrc": "al-Maghazi of al-Waqidi 1/316",
+   "quotes": [
+    {
+     "ar": "يَا أُمّ سَعْدٍ، أَبْشِرِي وَبَشّرِي أَهْلِيهِمْ أَنّ قَتَلَاهُمْ قَدْ تَرَافَقُوا فِي الْجَنّةِ جَمِيعًا",
+     "en": "Umm Sa'd, be glad, and give their families the good news that those of them who were killed are all together in Paradise.",
+     "by": "The Prophet ﷺ, as it is told (al-Waqidi 1/316)"
+    },
+    {
+     "ar": "رَضِينَا يَا رَسُولَ اللهِ، وَمَنْ يَبْكِي عَلَيْهِمْ بَعْدَ هَذَا",
+     "en": "We are content, Messenger of Allah. Who would weep for them after this?",
+     "by": "Kabshah, as it is told (al-Waqidi 1/316)"
+    },
+    {
+     "ar": "اللهُمّ أَذْهِبْ حُزْنَ قُلُوبِهِمْ",
+     "en": "O Allah, take away the sadness of their hearts.",
+     "by": "The Prophet ﷺ, as it is told (al-Waqidi 1/316)"
+    }
+   ],
+   "kid": "The Prophet ﷺ had good news for her. {q} She said: {q} Then she asked him to pray for the families left at home. He prayed: {q}",
+   "adult": "The Prophet ﷺ then gave her news to carry to the families of the twelve men of her people who had died: {q} She replied: {q} She then asked him to pray for those they had left behind, and he began: {q} He also asked Allah to make good their loss and to care well for those left behind.",
+   "word": [
+    "Content",
+    "Happy to accept what Allah has chosen."
+   ],
+   "think": "When someone is sad, what can you pray for them?",
    "pg": ""
   },
   {
    "v": 5,
-   "when": "About 5 AH (worked out: after the Trench and Banu Qurayzah)",
-   "title": "The Throne shook",
-   "art": "ms_night",
+   "when": "The battle of the Trench, 5 AH",
+   "title": "Catch up, my son",
+   "art": "sf_fort",
+   "ssrc": "The Sira of Ibn Hisham 2/226–227; Siyar 1/287",
    "quotes": [
     {
-     "ar": "اهْتَزَّ العَرْشُ لِمَوْتِ سَعْدِ بْنِ مُعَاذٍ",
+     "ar": "الحقّ: أَي ابْني، فَقَدْ وَاَللَّهِ أَخَّرْتُ",
+     "en": "Catch up, my son; by Allah, you are late!",
+     "by": "Kabshah, as it is told (Ibn Hisham 2/227)"
+    },
+    {
+     "ar": "يَا أُمَّ سَعْدٍ، وَاَللَّهِ لَوَدِدْتُ أَنَّ دِرْعَ سَعْدٍ كَانَتْ أَسْبَغَ",
+     "en": "Umm Sa'd, by Allah, I wish Sa'd's coat of armour covered more of him.",
+     "by": "Aishah, as it is told (Ibn Hisham 2/227)"
+    },
+    {
+     "ar": "حَوَّلُوْهُ عِنْدَ امْرَأَةٍ يُقَالُ لَهَا: رُفَيْدَةُ، تُدَاوِي الجَرْحَى",
+     "en": "They moved him to a woman called Rufaydah, who used to treat the wounded.",
+     "by": "Mahmud ibn Labid (Siyar 1/287, graded fair)"
+    }
+   ],
+   "kid": "Enemies came to Madinah. Kabshah was in a strong fort with Aishah when Sa'd passed by. She told him: {q} Aishah was worried and said: {q} Later an arrow hit Sa'd's arm. {q}",
+   "adult": "During the siege of the Trench, she was with Aishah in the fort of Banu Harithah. Sa'd passed by in a short coat of armour with his spear in his hand, and his mother urged him: {q} Aishah said: {q} Sa'd was then hit in the arm by an arrow. When his wound grew serious, {q}",
+   "word": [
+    "Fort",
+    "A strong building that keeps people safe."
+   ],
+   "think": "How does your family take care of one another in hard times?",
+   "pg": ""
+  },
+  {
+   "v": 5,
+   "when": "In Madinah, 5 AH",
+   "title": "A mother weeps",
+   "art": "rb_door",
+   "ssrc": "Siyar 1/287",
+   "quotes": [
+    {
+     "ar": "وَيْلَ امِّ سَعْدٍ سَعْدَا ... حزَامَةً وَجِدَّا",
+     "en": "What a loss to Umm Sa'd is Sa'd: so firm and so earnest!",
+     "by": "Kabshah, in a poem (Siyar 1/287, graded fair)"
+    },
+    {
+     "ar": "كُلُّ بَاكِيَةٍ تَكْذِبُ، إِلاَّ أُمَّ سَعْدٍ",
+     "en": "Every weeping woman says things that are not true, except Umm Sa'd.",
+     "by": "The Prophet ﷺ (Siyar 1/287, graded fair)"
+    }
+   ],
+   "kid": "Sa'd died. The Prophet ﷺ hurried to his home. Kabshah was crying for her son and saying: {q} The Prophet ﷺ said: {q} He meant that her good words about Sa'd were true.",
+   "adult": "When Sa'd died, the Prophet ﷺ walked to the house so fast that his companions found it hard to keep up. Sa'd was being washed, and his mother was weeping and saying: {q} The Prophet ﷺ said: {q}",
+   "word": [
+    "Weep",
+    "To cry."
+   ],
+   "think": "What kind words can you say about someone you love?",
+   "pg": ""
+  },
+  {
+   "v": 5,
+   "when": "In Madinah, 5 AH",
+   "title": "The Throne shook",
+   "art": "sd_moon",
+   "ssrc": "al-Mustadrak 3/228; Musnad Ahmad 27581; Sahih al-Bukhari 3803",
+   "quotes": [
+    {
+     "ar": "أَلَا يَرْقَأُ دَمْعُكِ، وَيَذْهَبُ حُزْنُكِ، فَإِنَّ ابْنَكِ أَوَّلُ مَنْ ضَحِكَ اللهُ لَهُ، وَاهْتَزَّ لَهُ الْعَرْشُ",
+     "en": "Will your tears not stop and your sadness not go? For your son is the first for whom Allah laughed, and the Throne shook for him.",
+     "by": "The Prophet ﷺ, as it is reported (Musnad Ahmad 27581; its strength is disputed)"
+    },
+    {
+     "ar": "اهْتَزَّ الْعَرْشُ لِمَوْتِ سَعْدِ بْنِ مُعَاذٍ",
      "en": "The Throne shook at the death of Sa'd ibn Mu'adh.",
      "by": "The Prophet ﷺ (Sahih al-Bukhari 3803)"
     }
    ],
-   "kid": "At the Battle of the Trench, Sa'd ibn Mu'adh was hit by an arrow in his arm. He was looked after in a tent in the Prophet's ﷺ mosque, but soon afterwards he passed away. Kabshah wept for her son. The Prophet ﷺ told everyone how great Sa'd was in Allah's sight: {q} Imagine: the Throne of Allah shook with joy for Sa'd's soul!",
-   "adult": "Sa'd ibn Mu'adh was struck by an arrow in the arm at the Trench, and after the judgement on Banu Qurayzah his wound reopened and he died. His mother mourned him, and the Prophet ﷺ spoke of his rank with Allah: {q} When a fine silk garment was later admired by the Companions, he told them that Sa'd's handkerchiefs in Paradise were better (Sahih al-Bukhari 3802). The year of Kabshah's own death is not known.",
+   "kid": "It is told that when Kabshah cried out, the Prophet ﷺ comforted her: {q} We also know for sure that he said: {q}",
+   "adult": "It is reported that when she cried out at her son's death, the Prophet ﷺ consoled her: {q} And it is soundly reported from him: {q}",
    "word": [
-    "Arsh",
-    "The Throne of Allah."
+    "Throne",
+    "Here: the great Throne of Allah."
    ],
-   "think": "Sa'd was so loved by Allah that the Throne shook. What good deeds do you think made him so special?",
+   "think": "How can you comfort someone who has lost a person they love?",
+   "pg": ""
+  },
+  {
+   "v": 5,
+   "when": "At the grave, 5 AH",
+   "title": "Goodbye to her son",
+   "art": "ib_dusk",
+   "ssrc": "al-Maghazi of al-Waqidi 2/529",
+   "quotes": [
+    {
+     "ar": "دَعُوْهَا",
+     "en": "Let her come.",
+     "by": "The Prophet ﷺ, as it is told (al-Waqidi 2/529)"
+    },
+    {
+     "ar": "أَحْتَسِبُك عِنْدَ اللهِ",
+     "en": "I hope for a reward from Allah for being patient over losing you.",
+     "by": "Kabshah, as it is told (al-Waqidi 2/529)"
+    }
+   ],
+   "kid": "Kabshah came to see Sa'd one last time. People held her back, but the Prophet ﷺ said: {q} She looked at her son and said: {q} The Prophet ﷺ comforted her.",
+   "adult": "She came to look at Sa'd in his grave, and people turned her back, but the Prophet ﷺ said: {q} She looked at her son and said: {q} The Prophet ﷺ consoled her there at the grave.",
+   "word": [
+    "Reward",
+    "Something good that Allah gives for good deeds."
+   ],
+   "think": "What helps you to be patient when you are sad?",
    "pg": ""
   }
  ],
  "lessons": [
   {
-   "t": "Lead by example",
-   "d": "Her son brought a whole tribe to Islam."
+   "t": "Love the Prophet ﷺ",
+   "d": "She ran to see that he was safe."
   },
   {
-   "t": "Be patient in loss",
-   "d": "She bore the loss of two sons."
+   "t": "Think of others",
+   "d": "She asked for a prayer for the families left behind."
   },
   {
-   "t": "Allah honours the righteous",
-   "d": "The Throne shook for Sa'd."
+   "t": "Be patient for Allah",
+   "d": "She hoped for His reward."
+  },
+  {
+   "t": "Crying is not wrong",
+   "d": "A mother may weep, and say only what is true."
+  },
+  {
+   "t": "Comfort the sad",
+   "d": "The Prophet ﷺ gave her kind words and good news."
   }
  ],
  "quiz": [
   {
    "q": "Who was Kabshah's famous son?",
    "o": [
-    "Abu Bakr",
     "Sa'd ibn Mu'adh",
-    "Mus'ab",
+    "Anas ibn Malik",
+    "Mus'ab ibn Umayr",
     "Bilal"
    ],
-   "a": 1,
-   "why": "He was the chief of Banu Abd al-Ashhal."
-  },
-  {
-   "q": "Who taught Islam to Sa'd in Madinah?",
-   "o": [
-    "Mus'ab ibn Umayr",
-    "Umar",
-    "Ali",
-    "Abu Hurayrah"
-   ],
    "a": 0,
-   "why": "Mus'ab asked him kindly to sit and listen."
+   "why": "That is why she is called Umm Sa'd."
   },
   {
-   "q": "What did the Prophet ﷺ say when Sa'd died?",
+   "q": "What did she want to see after Uhud?",
    "o": [
-    "The sun stopped",
-    "It rained",
-    "The Throne shook",
-    "The mountains moved"
+    "The spoils",
+    "Her new house",
+    "That the Prophet ﷺ was safe",
+    "The mountain"
    ],
    "a": 2,
-   "why": "It shows how much Allah honoured him."
+   "why": "It is told that she hurried to him."
+  },
+  {
+   "q": "What did she ask the Prophet ﷺ to pray for?",
+   "o": [
+    "A bigger house",
+    "The families left behind",
+    "Rain",
+    "A safe journey"
+   ],
+   "a": 1,
+   "why": "She thought of others."
+  },
+  {
+   "q": "Who was with her in the fort during the Trench?",
+   "o": [
+    "Khadijah",
+    "Fatimah",
+    "Hafsah",
+    "Aishah"
+   ],
+   "a": 3,
+   "why": "Ibn Ishaq tells it."
+  },
+  {
+   "q": "What shook at the death of Sa'd?",
+   "o": [
+    "The mosque",
+    "The Throne",
+    "The fort",
+    "Mount Uhud"
+   ],
+   "a": 1,
+   "why": "Al-Bukhari reports it."
   }
  ],
  "order": [
   {
-   "t": "A whole tribe becomes Muslim",
-   "y": "Before the Hijrah"
+   "t": "Islam fills the homes",
+   "y": "Before the Hijra"
   },
   {
-   "t": "Patient at Uhud",
-   "y": "About 3 AH"
+   "t": "Now that I see you safe",
+   "y": "3 AH"
   },
   {
-   "t": "The Throne shook",
-   "y": "About 5 AH"
+   "t": "Catch up, my son",
+   "y": "5 AH"
+  },
+  {
+   "t": "A mother weeps",
+   "y": "5 AH"
+  },
+  {
+   "t": "Goodbye to her son",
+   "y": "At the grave"
   }
  ],
  "orderShow": [
-  1,
   2,
-  0
- ],
- "src": "Great Women of Islam",
- "tnote": "Retold in simple words from Mahmood Ahmad Ghadanfar's English book Great Women of Islam. Where the Arabic words were found in the books of hadith and seerah, they are shown too."
+  4,
+  0,
+  3,
+  1
+ ]
 }

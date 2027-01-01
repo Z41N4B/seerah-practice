@@ -6,173 +6,258 @@
  "died": 55,
  "noAge": true,
  "rad": "رضي الله عنه",
+ "src": "From the Sira of Ibn Hisham, the Musnad of Ahmad, al-Tabaqat of Ibn Sa'd, al-Isti'ab and Usd al-Ghabah",
+ "tnote": "Written from the classical books, in simple words: the Sira of Ibn Hisham (volume 1, page 703), al-Tabaqat of Ibn Sa'd (volume 3, page 375), the Musnad of Ahmad (26687), Sunan Ibn Majah (3719), al-Isti'ab (volume 4, page 1529) and Usd al-Ghabah (volume 5, page 332). Very little about him is firmly proven. His place at Badr is the surest part. The joke stories are weak, so they are told as \"it is told\". In the Busra story, Ibn Majah says it was Suwaybit who played the trick on Nu'ayman. The words \"say only good about him\" come from Ibn Sirin, who did not meet the Prophet ﷺ. The books disagree about whether he was at al-Aqabah. Sound reports that al-Nu'ayman, or his son, was punished for a wrong are not told here. The books do not say when he was born.",
  "cover": {
   "art": "nn_cover",
-  "kid": "Meet an-Nu'ayman ibn Amr! He was one of the Ansar of Madinah, who pledged to protect the Prophet ﷺ and fought at Badr. He was famous for being funny: he loved to make people laugh, and the Companions enjoyed his jokes. He also made mistakes, as people do, but the Prophet ﷺ taught the Companions to be gentle with a Muslim who loves Allah and His Messenger. Come and follow his story, one scene at a time.",
-  "adult": "An-Nu'ayman ibn Amr, of Banu an-Najjar in Madinah, was among the early Muslims of the city. He pledged allegiance at the second pledge of al-Aqabah and fought at Badr, Uhud, the Trench and other battles, yet remained light-hearted, quick-witted and fond of practical jokes. He also fell into a serious sin and was punished for it, and his story shows how the Prophet ﷺ dealt with a believer who did wrong. The book gives no year for his birth or death, so this story does not show his age.",
+  "quotes": [],
+  "kid": "Meet an-Nu'ayman ibn Amr! He was one of the Ansar, the Muslims of Madinah who helped the Prophet ﷺ. He fought at Badr. He also loved to make people laugh. Come and follow his story, and think about which jokes are kind.",
+  "adult": "An-Nu'ayman ibn Amr, also called Nu'ayman, was of Banu al-Najjar in Madinah. He fought at Badr and was well known for joking. Most of the stories about his jokes are weakly reported, so they are told here with care.",
   "facts": [
-   "Of Banu an-Najjar, of the Ansar",
-   "At the second pledge of al-Aqabah",
+   "Of Banu al-Najjar, of the Ansar",
    "Fought at Badr",
-   "Known for his jokes"
-  ],
-  "quotes": []
+   "Known for his jokes",
+   "Lived until the time of Mu'awiyah"
+  ]
  },
  "scenes": [
   {
    "v": -1,
-   "when": "About 1 BH to 2 AH (worked out: al-Aqabah and Badr)",
-   "title": "A man of al-Aqabah and Badr",
-   "art": "aqaba",
-   "kid": "An-Nu'ayman was one of the first people of Madinah to become Muslim. He was among those who met the Prophet ﷺ secretly at al-Aqabah, near Makkah, and promised to protect him if he came to Madinah. When the Prophet ﷺ came, an-Nu'ayman fought with him at Badr, Uhud, the Trench and other battles. Being one of the people of Badr is a very great honour.",
-   "adult": "He belonged to Banu an-Najjar of Madinah and was among the early Muslims of the city. He was one of those who pledged allegiance to the Prophet ﷺ at the second pledge of al-Aqabah. He fought at Badr, Uhud, the Trench and the other major battles. He was linked by marriage to Quraysh, marrying the sister of Abd al-Rahman ibn Awf.",
+   "when": "In Madinah",
+   "title": "A man of the Ansar",
+   "art": "sl_palms",
+   "ssrc": "al-Tabaqat of Ibn Sa'd 3/375; Usd al-Ghabah 5/332",
+   "quotes": [],
+   "kid": "His name was an-Nu'man, but people called him Nu'ayman, which means \"little Nu'man\". He came from Banu al-Najjar, a family group in Madinah. He became a Muslim and was one of the Ansar, the helpers.",
+   "adult": "He was an-Nu'man ibn Amr ibn Rifa'ah of Banu al-Najjar, of al-Khazraj; Nu'ayman is the small form of his name. His mother was Fatimah bint Amr. Some books say he was at the pledge of al-Aqabah before the Hijra, but Ibn Hisham's list of the men of Banu al-Najjar there does not name him.",
    "word": [
-    "Bay'ah",
-    "A pledge: a solemn promise of loyalty."
+    "Ansar",
+    "The Muslims of Madinah who helped the Prophet ﷺ."
    ],
-   "think": "An-Nu'ayman promised to protect the Prophet ﷺ before he even came to Madinah. What promises have you made, and how do you keep them?",
+   "think": "What name do people who love you call you?",
    "pg": ""
   },
   {
-   "v": 4,
-   "when": "About 1 AH to 11 AH (in the Prophet's ﷺ lifetime)",
-   "title": "Laughter in Madinah",
+   "v": 2,
+   "when": "Badr, 2 AH",
+   "title": "At Badr",
+   "art": "ub_badr",
+   "ssrc": "The Sira of Ibn Hisham 1/703; al-Tabaqat of Ibn Sa'd 3/375",
+   "quotes": [
+    {
+     "ar": "وَالنُّعْمَانُ بْنُ عَمْرِو بْنِ رِفَاعَةَ بْنِ سَوَادٍ، وَيُقَالُ: نُعَيْمَانُ",
+     "en": "And al-Nu'man ibn Amr ibn Rifa'ah ibn Sawad, also called Nu'ayman.",
+     "by": "the list of those at Badr, as it is told (Ibn Hisham 1/703)"
+    }
+   ],
+   "kid": "Nu'ayman was at the great battle of Badr. The old list of the people of Badr has his name: {q} Being one of them is a very great honour.",
+   "adult": "His name is in Ibn Ishaq's list of those who fought at Badr: {q} Ibn Sa'd adds that he was also at Uhud, the Trench and all the other battles with the Prophet ﷺ.",
+   "word": [
+    "Honour",
+    "Something special that brings respect."
+   ],
+   "think": "What good thing would you like to be remembered for?",
+   "pg": ""
+  },
+  {
+   "v": 3,
+   "when": "In Madinah",
+   "title": "He loved to make people laugh",
    "art": "ah_sun",
+   "ssrc": "Musnad Ahmad 26687; Usd al-Ghabah 5/332",
    "quotes": [
     {
-     "ar": "إِنِّي لاَ أَقُولُ إِلاَّ حَقًّا",
-     "en": "I only ever say what is true.",
-     "by": "The Prophet ﷺ, when the Companions said: You joke with us! (Sunan al-Tirmidhi 1990, graded hasan)"
+     "ar": "وَكَانَ نُعَيْمَانُ رَجُلًا مِضْحَاكًا مَزَّاحًا",
+     "en": "Nu'ayman was a man who made much laughter and joked a lot.",
+     "by": "as it is told (Musnad Ahmad 26687, graded weak)"
     }
    ],
-   "kid": "An-Nu'ayman was quick and funny, and he loved playing jokes. The Companions enjoyed his jokes and laughed with him, and he made the Prophet ﷺ smile too. Islam does not ask us to be gloomy all the time; a good sense of humour can be a blessing. But the Prophet ﷺ showed how to joke in the right way. When the Companions said to him: You joke with us!, he said: {q} So a Muslim's jokes should never be lies, and should never hurt anyone.",
-   "adult": "An-Nu'ayman was light-hearted and quick at repartee, and the Companions enjoyed his pleasantries and his infectious laughter. Islam does not require people to disdain seemly laughter and stay perpetually gloomy; a fitting sense of humour can be a saving grace. The Prophet ﷺ himself joked, but within limits. When the Companions said to him: you joke with us!, he said: {q}",
+   "kid": "Nu'ayman was a cheerful man. It is told: {q} It is also told that his joking made the Prophet ﷺ laugh.",
+   "adult": "The books remember him as a joker. One report says: {q} Ibn al-Athir writes that the Prophet ﷺ would laugh at his joking. Ibn Abd al-Barr judged that he was a righteous man, for all his jokes.",
    "word": [
-    "Mizah",
-    "Joking. In Islam a joke must be true and must not hurt anyone."
+    "Cheerful",
+    "Happy and bright."
    ],
-   "think": "The Prophet ﷺ joked, but only ever said what was true. How can you make people laugh without lying or hurting anyone?",
+   "think": "What makes your family laugh in a kind way?",
    "pg": ""
   },
   {
-   "v": 6,
-   "when": "About 1 AH to 11 AH (in the Prophet's ﷺ lifetime; the book gives no year)",
-   "title": "\"He loves Allah and His Messenger\"",
+   "v": 5,
+   "when": "In Madinah",
+   "title": "A present for the Prophet ﷺ",
+   "art": "jf_gifts",
+   "ssrc": "al-Isti'ab 4/1529",
+   "quotes": [],
+   "kid": "It is told that when something new came to Madinah, Nu'ayman took some to the Prophet ﷺ as a present. But he had no money for it! So he brought the seller to the Prophet ﷺ to be paid. He said he wanted the Prophet ﷺ to taste it. The Prophet ﷺ laughed and had the man paid.",
+   "adult": "It is told that whenever something fresh or unusual reached Madinah, he bought some and brought it to the Prophet ﷺ as a present. When the seller wanted his money, Nu'ayman took him to the Prophet ﷺ and asked for him to be paid. The Prophet ﷺ asked whether it had not been a present. Nu'ayman answered that he did not have the price, yet wanted him to eat it. The Prophet ﷺ laughed and ordered that the man be paid. This report is weak.",
+   "word": [
+    "Present",
+    "A gift that you give to someone."
+   ],
+   "think": "What present can you give that costs no money?",
+   "pg": ""
+  },
+  {
+   "v": 10,
+   "when": "On a trading trip to Busra",
+   "title": "A joke that went too far",
+   "art": "tl_busra",
+   "ssrc": "Musnad Ahmad 26687; Sunan Ibn Majah 3719",
+   "quotes": [
+    {
+     "ar": "هُوَ كَاذِبٌ، أَنَا رَجُلٌ حُرٌّ",
+     "en": "He is lying! I am a free man.",
+     "by": "Suwaybit, as it is told (Musnad Ahmad 26687, graded weak)"
+    }
+   ],
+   "kid": "It is told that Nu'ayman asked a man called Suwaybit for food, and Suwaybit said to wait. So Nu'ayman played a trick: he \"sold\" Suwaybit to some traders as a servant! Suwaybit cried: {q} Abu Bakr gave the traders their camels back and brought him home. This was not a good joke. We must never trick or frighten people like this.",
+   "adult": "It is told that he went to Busra to trade with Abu Bakr and Suwaybit. Suwaybit, who was in charge of the food, would not give him any until Abu Bakr came. Nu'ayman then \"sold\" him to some traders for ten young camels, warning them that he would say he was free. They put a rope on him, though he said: {q} Abu Bakr returned the camels and brought him back. When the Prophet ﷺ was told, he and his Companions laughed about it for a year. The report is weak, and another telling swaps the two men. It is no example to copy: a free person may never be sold, and frightening someone is not a kind joke.",
+   "word": [
+    "Trick",
+    "Something done to make a person believe what is not true."
+   ],
+   "think": "How can you tell if a joke is hurting someone?",
+   "pg": ""
+  },
+  {
+   "v": 10,
+   "when": "In Madinah",
+   "title": "Say only good about him",
    "art": "ms_lamp",
-   "quotes": [
-    {
-     "ar": "لاَ تَلْعَنُوهُ، فَوَاللَّهِ مَا عَلِمْتُ إِنَّهُ يُحِبُّ اللَّهَ وَرَسُولَهُ",
-     "en": "Do not curse him. By Allah, I know nothing about him except that he loves Allah and His Messenger.",
-     "by": "The Prophet ﷺ (Sahih al-Bukhari 6780)"
-    }
-   ],
-   "kid": "An-Nu'ayman was a good man, but for a time he made a big mistake, and he was punished for it more than once. Once, when a man who had done wrong was being punished, someone said: May Allah curse him! The Prophet ﷺ said: {q} The Prophet ﷺ was firm about wrongdoing, but he did not let people give up on a believer. An-Nu'ayman turned back to Allah and asked His forgiveness.",
-   "adult": "For a time an-Nu'ayman fell into drinking alcohol. In Sahih al-Bukhari (6774), Uqbah ibn al-Harith relates that an-Nu'ayman, or his son, was brought to the Prophet ﷺ drunk, and the Prophet ﷺ ordered those in the house to beat him, and they beat him with palm branches and shoes. Sahih al-Bukhari (6780) also tells of a man called Abdullah, who used to make the Prophet ﷺ laugh and had been punished for drinking; when he was brought again and punished, a man said: O Allah, curse him; how often he is brought! The Prophet ﷺ said: {q} The English book tells this as part of an-Nu'ayman's story, and some scholars think the two may be the same man. While being firm, the Prophet ﷺ still held out hope for the wrongdoer, especially one with the past of a veteran of Badr; and an-Nu'ayman, who never hid what he did, acknowledged his sin, repented and sought Allah's forgiveness.",
+   "ssrc": "al-Tabaqat of Ibn Sa'd 3/375",
+   "quotes": [],
+   "kid": "It is told that the Prophet ﷺ asked people to say only good things about Nu'ayman, because he loved Allah and His Messenger.",
+   "adult": "Nu'ayman was not free of mistakes. Yet it is reported from Muhammad ibn Sirin that the Prophet ﷺ told people to say nothing but good about him, for he loved Allah and His Messenger. Ibn Sirin did not meet the Prophet ﷺ, so this report has a gap in it.",
    "word": [
-    "Tawbah",
-    "Turning back to Allah and asking His forgiveness after doing wrong."
+    "Mistake",
+    "Something done wrong."
    ],
-   "think": "The Prophet ﷺ stopped people from cursing a Muslim who had done wrong. How should we treat someone who has made a mistake and is sorry?",
+   "think": "What good thing can you say about someone today?",
    "pg": ""
   },
   {
-   "v": 45,
-   "when": "About 11 AH to 60 AH (worked out: after the Prophet ﷺ, until Mu'awiyah's time)",
-   "title": "When the laughter stopped",
+   "v": 55,
+   "when": "In the time of Mu'awiyah",
+   "title": "A long life",
    "art": "ar_dusk",
-   "kid": "An-Nu'ayman lived on after the Prophet ﷺ, and the Muslims still loved him. He lived until the time of Mu'awiyah. When troubles and fighting came among the Muslims, it made him very sad. It is said that he stopped laughing then, and laughed no more.",
-   "adult": "An-Nu'ayman lived on after the Prophet ﷺ and kept the affection of the Muslims. He lived until the time of Mu'awiyah, when the fitnah saddened him and the discord among the Muslims filled him with anguish. He lost his light-heartedness, and laughed no more.",
+   "ssrc": "al-Tabaqat of Ibn Sa'd 3/375",
+   "quotes": [],
+   "kid": "Nu'ayman lived for many years after the Prophet ﷺ. It is told that he died when Mu'awiyah was the leader of the Muslims.",
+   "adult": "Al-Waqidi reports that he lived on until he died in the caliphate of Mu'awiyah. The exact year and the place of his grave are not recorded in the books used here.",
    "word": [
-    "Ukhuwwah",
-    "Brotherhood: the bond between Muslims."
+    "Caliph",
+    "A leader of the Muslims after the Prophet ﷺ."
    ],
-   "think": "Fighting between Muslims made an-Nu'ayman so sad that he stopped laughing. Why is it so important for Muslims to stay united?",
+   "think": "What would you like people to remember about you?",
    "pg": ""
   }
  ],
  "lessons": [
   {
-   "t": "Keep your promises",
-   "d": "He pledged at al-Aqabah and fought at Badr."
+   "t": "Stand for what is good",
+   "d": "He was one of the people of Badr."
   },
   {
-   "t": "Joke the right way",
-   "d": "Jokes must be true and must not hurt anyone."
+   "t": "Joke kindly",
+   "d": "A joke should not trick or frighten anyone."
   },
   {
-   "t": "Do not curse a Muslim",
-   "d": "The Prophet ﷺ said: he loves Allah and His Messenger."
+   "t": "Share good things",
+   "d": "He wanted the Prophet ﷺ to taste what was new."
   },
   {
-   "t": "Turn back to Allah",
-   "d": "He repented after his mistakes."
+   "t": "Pay for what you take",
+   "d": "The seller had to get his money."
+  },
+  {
+   "t": "Speak well of others",
+   "d": "People have good in them, even when they make mistakes."
   }
  ],
  "quiz": [
   {
-   "q": "What was an-Nu'ayman famous for?",
+   "q": "What did people also call an-Nu'man?",
    "o": [
-    "His wealth",
-    "His jokes",
-    "His poetry",
-    "His travels"
+    "Suwaybit",
+    "Nu'ayman",
+    "Usayd",
+    "Abbad"
    ],
    "a": 1,
-   "why": "The Companions enjoyed his jokes."
+   "why": "It means little Nu'man."
   },
   {
-   "q": "Which great battle was he at?",
+   "q": "Which battle has his name in its list?",
    "o": [
     "Badr",
     "Yarmuk",
     "Qadisiyyah",
-    "None"
+    "Yamamah"
    ],
    "a": 0,
-   "why": "Being one of the people of Badr is a great honour."
+   "why": "Ibn Hisham names him there."
   },
   {
-   "q": "What did the Prophet ﷺ say about his own jokes?",
+   "q": "In the story of the presents, who needed to be paid?",
    "o": [
-    "He never joked",
-    "He joked to win",
-    "He only ever said what is true",
-    "He joked only at home"
+    "A poet",
+    "A guard",
+    "The seller",
+    "A teacher"
    ],
    "a": 2,
-   "why": "A joke must not be a lie."
+   "why": "Nu'ayman did not have the price."
   },
   {
-   "q": "What did the Prophet ﷺ say when someone cursed a Muslim who did wrong?",
+   "q": "Who brought Suwaybit back from the traders?",
    "o": [
-    "Punish him more",
-    "Send him away",
-    "Ignore him",
-    "Do not curse him; he loves Allah and His Messenger"
+    "Uthman",
+    "Bilal",
+    "Anas",
+    "Abu Bakr"
    ],
    "a": 3,
-   "why": "He did not let people give up on a believer."
+   "why": "He gave the camels back."
+  },
+  {
+   "q": "Which joke is a kind joke?",
+   "o": [
+    "One that frightens a friend",
+    "One that hurts nobody",
+    "One that takes what is not yours",
+    "One that makes someone cry"
+   ],
+   "a": 1,
+   "why": "Everyone should feel safe."
   }
  ],
  "order": [
   {
-   "t": "A man of al-Aqabah and Badr",
-   "y": "About 1 BH"
-  },
-  {
-   "t": "Laughter in Madinah",
+   "t": "A man of the Ansar",
    "y": "In Madinah"
   },
   {
-   "t": "When the laughter stopped",
-   "y": "In Mu'awiyah's time"
+   "t": "At Badr",
+   "y": "2 AH"
+  },
+  {
+   "t": "A present for the Prophet ﷺ",
+   "y": "In Madinah"
+  },
+  {
+   "t": "A joke that went too far",
+   "y": "On a trip to Busra"
+  },
+  {
+   "t": "A long life",
+   "y": "Mu'awiyah's time"
   }
  ],
  "orderShow": [
   2,
+  4,
   0,
+  3,
   1
- ],
- "src": "Hamid's book",
- "tnote": "Retold in simple words from Abdul Wahid Hamid's English book Companions of the Prophet. Where the Arabic words were found in the books of hadith and seerah, they are shown too."
+ ]
 }

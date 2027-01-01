@@ -5,212 +5,437 @@
  "born": -34,
  "died": 43,
  "rad": "رضي الله عنه",
+ "src": "From Sahih al-Bukhari, Sahih Muslim, Musnad Ahmad, the Muwatta, Siyar A'lam al-Nubala and the classical books of lives",
+ "tnote": "Written from the classical books, in simple words: Sahih al-Bukhari (6908), Sahih Muslim (1689), the Muwatta of Malik (volume 2, page 513), Sunan Abi Dawud (2894 and 4663), Musnad Ahmad (390 and 17979), Siyar A'lam al-Nubala (volume 2, pages 369–373), the Sira of Ibn Hisham (volume 2, page 519), al-Tabaqat of Ibn Sa'd (volume 2, page 44 and volume 3, pages 338–340) and al-Maghazi of al-Waqidi. The chains of several reports, among them the grandmother's share, the sword and his talk with Umar, have a gap, so they are told as reports. The books differ about the year he died.",
  "cover": {
   "art": "mm_cover",
-  "kid": "Meet Muhammad ibn Maslamah! He was tall, strong and brave, one of the first people of Madinah to become Muslim, and he was called the Knight of the Prophet ﷺ. Whatever job he was given, he did it exactly as he was asked. Later, Umar trusted him with the hardest tasks. And when Muslims fought each other, he broke his sword and would not take part. Come and follow his story, one scene at a time.",
-  "adult": "Dark, tall and sturdy, Muhammad ibn Maslamah towered over his contemporaries, a giant among the Companions in body and in deeds. He was an ally (halif) of the Aws in Madinah, and among the first in the city to accept Islam. He fought in every campaign of the Prophet ﷺ except Tabuk, was known as the Knight of the Prophet ﷺ, and carried out every task exactly as ordered, neither more nor less. He died in Madinah in Safar 43 AH, aged seventy-seven.",
+  "quotes": [],
+  "kid": "Meet Muhammad ibn Maslamah! He was one of the people of Madinah. He guarded, he told the truth, and leaders trusted him. Come and follow his story.",
+  "adult": "Muhammad ibn Maslamah was one of the Ansar of Madinah, called Muhammad even before Islam came. He was a guard, a witness people relied on, and the man Umar sent to find out the truth.",
   "facts": [
-   "An ally of the Aws in Madinah",
-   "Became Muslim through Mus'ab ibn Umayr",
-   "Called the Knight of the Prophet ﷺ",
-   "Lived about 77 years"
-  ],
-  "quotes": []
+   "One of the Ansar",
+   "Kept watch over the camp",
+   "Umar's man for the truth",
+   "Stayed out of the fighting among Muslims"
+  ]
  },
  "scenes": [
   {
    "v": -2,
-   "when": "About 2 BH to 1 BH (worked out: Mus'ab ibn Umayr in Madinah)",
-   "title": "An early Muslim of Madinah",
+   "when": "In Madinah, before the Hijra",
+   "title": "Muhammad of Madinah",
    "art": "aqaba",
-   "kid": "Muhammad ibn Maslamah was already called Muhammad before he became Muslim, which was a very unusual name in those days. He became Muslim through Mus'ab ibn Umayr, the first teacher the Prophet ﷺ sent from Makkah to Madinah, even before important men of the city like Usayd ibn Hudayr and Sa'd ibn Mu'adh.",
-   "adult": "Notably, he was called Muhammad even before he became a Muslim, a name then practically unknown. He was an ally of the Aws in Madinah, which suggests he was not himself of Arab descent. He became Muslim at the hands of Mus'ab ibn Umayr, the first teacher sent by the Prophet ﷺ from Makkah to Madinah, before such influential men as Usayd ibn Hudayr and Sa'd ibn Mu'adh.",
+   "ssrc": "al-Tabaqat of Ibn Sa'd 3/338; al-Isabah 6/28",
+   "quotes": [],
+   "kid": "In Madinah there was a man who had been named Muhammad even before Islam came. When the teacher Mus'ab ibn Umayr arrived, Muhammad ibn Maslamah became a Muslim.",
+   "adult": "He belonged to al-Aws and bore the name Muhammad before Islam, which was then rare. He became Muslim in Madinah at the hands of Mus'ab ibn Umayr, before the leaders of the neighbouring clan.",
    "word": [
-    "Da'wah",
-    "Inviting people to Islam, as Mus'ab did in Madinah."
+    "Name",
+    "What someone is called."
    ],
-   "think": "Muhammad ibn Maslamah became Muslim through a teacher sent by the Prophet ﷺ. How can one good teacher change many lives?",
+   "think": "What does your name mean?",
    "pg": ""
   },
   {
    "v": 1,
-   "when": "About 1 AH (worked out: after the Hijrah)",
-   "title": "Brothers with Abu Ubaydah",
+   "when": "After the Hijra",
+   "title": "A new brother",
    "art": "ub_house",
-   "kid": "When the Prophet ﷺ came to Madinah, he made each Muslim from Makkah a brother of a Muslim from Madinah. He chose brothers who were alike. Muhammad ibn Maslamah became the brother of Abu Ubaydah ibn al-Jarrah. Both were quiet and thoughtful, very trustworthy, and very brave.",
-   "adult": "When the Prophet ﷺ came to Madinah, he paired each Muhajir with one of the Ansar, which met the Muhajirin's need for shelter and food and bound the believers into one community. A keen observer of character, he joined in brotherhood people of similar temperament: Muhammad ibn Maslamah and Abu Ubaydah ibn al-Jarrah. Like Abu Ubaydah, Muhammad ibn Maslamah was quiet and thoughtful, deeply trustworthy and devoted, brave and resolute in action, and a fine horseman.",
+   "ssrc": "al-Tabaqat of Ibn Sa'd 3/338",
+   "quotes": [],
+   "kid": "The Prophet ﷺ gave him a brother from Makkah: Abu Ubaydah. They helped each other.",
+   "adult": "After the Hijra the Prophet ﷺ made him and Abu Ubaydah ibn al-Jarrah brothers.",
    "word": [
-    "Mu'akhah",
-    "The brotherhood the Prophet ﷺ made between the Muhajirin and the Ansar."
+    "Brother",
+    "Someone who stands by you like family."
    ],
-   "think": "The Prophet ﷺ paired people who were alike. Who is a good friend who helps you be your best?",
+   "think": "Who is like a brother or sister to you?",
    "pg": ""
   },
   {
    "v": 3,
-   "when": "About 3 AH (worked out: the Battle of Uhud)",
-   "title": "Guarding the camp at Uhud",
+   "when": "Uhud, 3 AH",
+   "title": "Awake while others slept",
    "art": "ar_uhud",
-   "kid": "The night before the Battle of Uhud, the Muslim army camped in the open. The Prophet ﷺ gave Muhammad ibn Maslamah fifty men and asked him to guard the camp all night long. The next day, when many Muslims were scattered in the battle, he was one of the small group who stayed close to the Prophet ﷺ and defended him. He fought in every battle with the Prophet ﷺ except Tabuk, when he was left in charge of guarding Madinah.",
-   "adult": "Before the Battle of Uhud, the Prophet ﷺ and the Muslim force of some seven hundred spent a night in an open camp. He put fifty men under Muhammad ibn Maslamah and entrusted him with patrolling the camp all night. In the battle, after the rout in which about seventy Muslims were killed and many fled, a small band bravely defended the Prophet ﷺ until the tide turned, and Muhammad ibn Maslamah was among them. He took part in all the campaigns of the Prophet ﷺ except Tabuk; the English book says he was left in charge of the force protecting Madinah. In later life he would tell his ten children about these battles.",
+   "ssrc": "al-Tabaqat of Ibn Sa'd 2/30, 3/338",
+   "quotes": [],
+   "kid": "The night before the battle of Uhud, Muhammad and fifty men walked round the camp to keep everyone safe. In the battle he stayed close to the Prophet ﷺ.",
+   "adult": "It is told that on the night before Uhud the Prophet ﷺ put him over the guard, with fifty men who went round the camp. In the battle he was among those who stood firm when others fell back.",
    "word": [
-    "Hirasah",
-    "Guarding: keeping people safe while they rest."
+    "Guard",
+    "To keep watch so others are safe."
    ],
-   "think": "Muhammad ibn Maslamah stayed awake all night so others could rest. How can you help keep others safe?",
-   "pg": ""
-  },
-  {
-   "v": 3,
-   "when": "About 3 AH (the book says: Rabi' al-Awwal of the third year)",
-   "title": "A dangerous enemy",
-   "art": "night",
-   "quotes": [
-    {
-     "ar": "مَنْ لِكَعْبِ بْنِ الأَشْرَفِ، فَإِنَّهُ قَدْ آذَى اللَّهَ وَرَسُولَهُ",
-     "en": "Who will deal with Ka'b ibn al-Ashraf? He has harmed Allah and His Messenger.",
-     "by": "The Prophet ﷺ (Sahih al-Bukhari 4037, Sahih Muslim 1801)"
-    }
-   ],
-   "kid": "In Madinah there was a rich and powerful poet called Ka'b ibn al-Ashraf. He mocked the Prophet ﷺ and the Muslim women in his poems, went to Makkah to stir up Quraysh to attack the Muslims again after Badr, and tried to turn the tribes against Madinah. Even after warnings, he would not stop, and he had become a real danger to everyone in Madinah. The Prophet ﷺ said: {q} Muhammad ibn Maslamah said: I will, O Messenger of Allah. With a few companions, and with the Prophet's ﷺ permission, he carried out the task, and the danger to Madinah was ended.",
-   "adult": "Ka'b ibn al-Ashraf, a rich poet allied to Banu an-Nadir who lived in a fortress outside Madinah, was openly hostile to Islam. He lampooned the Prophet ﷺ, slandered Muslim women in verse, and after Badr travelled to Makkah to mourn the dead of Quraysh and urge them to take revenge, going from tribe to tribe inciting war. Returning to Madinah, he refused to stop despite warnings, and had become a declared enemy and a danger to the city. The Prophet ﷺ said: {q} Muhammad ibn Maslamah said: I will deal with him for you, O Messenger of Allah. With Abu Na'ilah, Ka'b's foster brother, Abbad ibn Bishr and others, and with the Prophet's ﷺ permission to use a ruse, since war involves deception, they drew Ka'b out of his fortress at night on the pretext of asking for a loan, and killed him (Sahih al-Bukhari 4037). This struck fear into those plotting against the Prophet ﷺ in Madinah.",
-   "word": [
-    "Amn",
-    "Safety. A city needs protection from those who want to harm it."
-   ],
-   "think": "Muhammad ibn Maslamah took on a frightening task to protect Madinah. Why does keeping people safe sometimes need great courage?",
+   "think": "What job do people do while you sleep?",
    "pg": ""
   },
   {
    "v": 4,
-   "when": "About 4 AH (the book says: the beginning of the fourth year)",
-   "title": "The Prophet's ﷺ messenger",
+   "when": "Banu al-Nadir, 4 AH",
+   "title": "A message to Banu al-Nadir",
    "art": "th_letter",
-   "kid": "In the fourth year after the Hijrah, the Prophet ﷺ went to the Jewish tribe of Banu an-Nadir to ask for their help, and discovered that some of them were planning to kill him. He went straight back, and sent Muhammad ibn Maslamah to tell them that, because of their treachery, they had to leave Madinah within ten days. The Prophet ﷺ chose him because he was loyal, brave and firm. Later, Banu an-Nadir left Madinah, most of them for Khaybar.",
-   "adult": "At the beginning of the fourth year, the Prophet ﷺ went to Banu an-Nadir on the outskirts of Madinah to seek their help on a matter, and found that they were planning to kill him there and then. He went straight back to the centre of the city, summoned Muhammad ibn Maslamah, and sent him to tell Banu an-Nadir that, because of their treachery, they must leave Madinah within ten days. His tall stature and loud, clear voice left them in no doubt that the Prophet ﷺ meant every word. That he was chosen for the task is a tribute to his loyalty, courage and firmness. After a siege, Banu an-Nadir surrendered and left, mostly for Khaybar; two of them became Muslim.",
+   "ssrc": "al-Tabaqat of Ibn Sa'd 2/44",
+   "quotes": [],
+   "kid": "Some people near Madinah, called Banu al-Nadir, planned to hurt the Prophet ﷺ. Allah told him. He sent Muhammad with a message: they had to leave. After some days they left with their camels.",
+   "adult": "It is told that Banu al-Nadir plotted to kill the Prophet ﷺ while he was visiting them, and that Allah let him know. He sent Muhammad ibn Maslamah to tell them to leave Madinah, giving them ten days. They refused at first, were besieged, and then left with what their camels could carry.",
    "word": [
-    "Rasul",
-    "A messenger: someone sent to carry a message."
+    "Message",
+    "Words sent from one person to another."
    ],
-   "think": "Muhammad ibn Maslamah delivered a hard message clearly and bravely. Why is it important to deliver messages honestly?",
+   "think": "What message would you carry carefully?",
    "pg": ""
   },
   {
-   "v": 20,
-   "when": "About 13 AH to 23 AH (worked out: Umar's caliphate)",
-   "title": "Umar's trusted inspector",
-   "art": "si_dough",
-   "kid": "Muhammad ibn Maslamah always did a job exactly as he was asked, no more and no less. So Umar trusted him with the hardest tasks, like checking on governors. When he was sent to Egypt, he sat at the table of its governor, Amr ibn al-As, but did not eat the fancy food. He took out a flat loaf of bread and ate it with salt, to show how simply a Muslim leader should live. When Umar heard that Sa'd ibn Abi Waqqas, the governor of Kufa, had built a grand palace with a gate that kept people out, he sent Muhammad ibn Maslamah, who burned the gate, so that people could always reach their governor. Sa'd did not say a word.",
-   "adult": "Both in the Prophet's ﷺ time and after, Muhammad ibn Maslamah was known for carrying out any task exactly as ordered, neither more nor less, which made Umar choose him as a trusted man and inspector of his governors. When Amr ibn al-As asked for reinforcements in Egypt, Umar sent four detachments, one led by Muhammad ibn Maslamah. At Fustat he sat at Amr's table but did not touch the food; he put a flat loaf of bread on the table and ate it with salt. At the other end of the state, Umar heard that Sa'd ibn Abi Waqqas had built himself a palace at Kufa, and sent Muhammad ibn Maslamah to deal with it. (The English book says he burned the palace down; the books of history say he burned its gate, which kept people from their governor.) Sa'd did not say a word. It was all part of the self-correction that kept the state founded on justice and piety.",
-   "word": [
-    "Adl",
-    "Justice: making sure leaders serve the people fairly."
+   "v": 6,
+   "when": "Hudaybiyah, 6 AH",
+   "title": "Taking turns on watch",
+   "art": "night",
+   "ssrc": "al-Waqidi 2/602",
+   "quotes": [
+    {
+     "ar": "فَكَانَ ثَلَاثَةٌ مِنْ أَصْحَابِهِ يَتَنَاوَبُونَ الْحِرَاسَةَ: أَوْسُ بْنُ خَوْلِيّ، وَعَبّادُ بْنُ بِشْرٍ، وَمُحَمّدُ بْنُ مَسْلَمَةَ",
+     "en": "Three of his companions took turns on guard: Aws ibn Khawli, Abbad ibn Bishr and Muhammad ibn Maslamah.",
+     "by": "As it is told (al-Waqidi 2/602)"
+    }
    ],
-   "think": "Umar sent Muhammad ibn Maslamah to make sure governors lived simply and stayed close to people. Why do leaders need someone to check on them?",
+   "kid": "At Hudaybiyah the guards did not all stay up at once. {q}",
+   "adult": "It is told that at Hudaybiyah the Muslims kept watch by night, and that {q}",
+   "word": [
+    "Turn",
+    "Your time to do something."
+   ],
+   "think": "Why is it good to take turns?",
    "pg": ""
   },
   {
-   "v": 40,
-   "when": "About 35 AH to 43 AH (worked out: after Uthman's death)",
+   "v": 9,
+   "when": "Tabuk, 9 AH",
+   "title": "Left in charge of Madinah",
+   "art": "uz_cover",
+   "ssrc": "The Sira of Ibn Hisham 2/519",
+   "quotes": [
+    {
+     "ar": "وَاسْتَعْمَلَ عَلَى الْمَدِينَةِ مُحَمَّدَ بْنَ مَسْلَمَةَ الْأَنْصَارِيَّ",
+     "en": "He put Muhammad ibn Maslamah al-Ansari in charge of Madinah.",
+     "by": "Ibn Hisham, on the Prophet ﷺ (2/519)"
+    }
+   ],
+   "kid": "When the Prophet ﷺ went far away to Tabuk, someone had to look after Madinah. {q}",
+   "adult": "Ibn Hisham reports that when the Prophet ﷺ set out for Tabuk: {q} Other books name someone else for this task.",
+   "word": [
+    "Trust",
+    "Believing someone will do what is right."
+   ],
+   "think": "What have you been trusted to look after?",
+   "pg": ""
+  },
+  {
+   "v": 11,
+   "when": "Under Abu Bakr",
+   "title": "The grandmother's share",
+   "art": "ib_council",
+   "ssrc": "The Muwatta 2/513; Sunan Abi Dawud 2894",
+   "quotes": [
+    {
+     "ar": "هَلْ مَعَكَ غَيْرُكَ",
+     "en": "Is there anyone else with you?",
+     "by": "Abu Bakr, as reported (the Muwatta 2/513)"
+    },
+    {
+     "ar": "فَقَامَ مُحَمَّدُ بْنُ مَسْلَمَةَ الْأَنْصَارِيُّ فَقَالَ: مِثْلَ مَا قَالَ الْمُغِيرَةُ",
+     "en": "Then Muhammad ibn Maslamah al-Ansari stood up and said the same as al-Mughirah had said.",
+     "by": "As reported (the Muwatta 2/513)"
+    }
+   ],
+   "kid": "A grandmother asked what she should get from the family's money. A man said he had seen the Prophet ﷺ give a grandmother a sixth. Abu Bakr wanted to be sure. He asked: {q} {q} So she got her share.",
+   "adult": "A grandmother came to Abu Bakr asking for her share of an inheritance. He knew of none for her, and asked the people. al-Mughirah said that the Prophet ﷺ had given a sixth. Abu Bakr asked for a second witness: {q} {q} Abu Bakr then gave her the sixth.",
+   "word": [
+    "Witness",
+    "Someone who saw or heard and tells the truth about it."
+   ],
+   "think": "Why is it good to check before deciding?",
+   "pg": ""
+  },
+  {
+   "v": 15,
+   "when": "Under Umar",
+   "title": "I bear witness",
+   "art": "zt_tablet",
+   "ssrc": "Sahih al-Bukhari 6908; Sahih Muslim 1689",
+   "quotes": [
+    {
+     "ar": "أَنَا أَشْهَدُ عَلَى النَّبِيِّ ﷺ بِمِثْلِ هَذَا",
+     "en": "I bear witness that the Prophet ﷺ said the like of this.",
+     "by": "Muhammad ibn Maslamah (Sahih al-Bukhari 6908)"
+    }
+   ],
+   "kid": "Years later Umar had a hard question about the law. Again someone had to be a second witness. Muhammad said: {q}",
+   "adult": "Umar consulted the people on a question of law. When al-Mughirah reported a ruling, Umar asked for someone to testify with him, and Muhammad ibn Maslamah said: {q}",
+   "word": [
+    "Truth",
+    "What really happened."
+   ],
+   "think": "When is it brave to speak the truth?",
+   "pg": ""
+  },
+  {
+   "v": 16,
+   "when": "Under Umar",
+   "title": "The man who finds out",
+   "art": "zt_scrolls",
+   "ssrc": "Siyar 2/370",
+   "quotes": [
+    {
+     "ar": "وَقَدْ كَانَ عُمَرُ إِذَا شُكِيَ إِلَيْهِ عَامِلٌ، نَفَّذَ مُحَمَّداً إِلَيْهِم، لِيَكْشِفَ أَمْرَهُ",
+     "en": "Whenever a governor was complained about to Umar, he sent Muhammad to them to find out the truth about him.",
+     "by": "al-Dhahabi (Siyar 2/370)"
+    }
+   ],
+   "kid": "Umar was the leader of all the Muslims. If people complained about a governor, what did he do? {q}",
+   "adult": "He was a tall, calm man, and Umar trusted him with delicate work. al-Dhahabi writes: {q}",
+   "word": [
+    "Fair",
+    "Listening to both sides."
+   ],
+   "think": "Why should we hear both sides of a story?",
+   "pg": ""
+  },
+  {
+   "v": 17,
+   "when": "In Kufah",
+   "title": "A leader's door",
+   "art": "jh_door",
+   "ssrc": "Musnad Ahmad 390",
+   "quotes": [
+    {
+     "ar": "لَا يَشْبَعُ الرَّجُلُ دُونَ جَارِهِ",
+     "en": "A man should not eat his fill while his neighbour goes without.",
+     "by": "The Prophet ﷺ, as Umar reported (Musnad Ahmad 390)"
+    }
+   ],
+   "kid": "Umar heard that the governor of Kufah had shut out the noise of the people with a door. Muhammad went and took the door away by fire. The governor said he had not said what people claimed. On his return, Umar reminded him of the Prophet's ﷺ words: {q}",
+   "adult": "It is reported that Umar heard that Sa'd ibn Abi Waqqas, governor of Kufah, had built himself a house with a door that kept the noise out. Muhammad went and burnt the door. Sa'd swore that he had not said the words people claimed. Muhammad declined Sa'd's offer of food for the road. Back in Madinah, Umar explained why he had not sent him with provisions, quoting: {q}",
+   "word": [
+    "Neighbour",
+    "Someone who lives near you."
+   ],
+   "think": "How can you look after a neighbour?",
+   "pg": ""
+  },
+  {
+   "v": 19,
+   "when": "Under Umar",
+   "title": "If you lean, we will straighten you",
+   "art": "ar_coins",
+   "ssrc": "Siyar 2/372",
+   "quotes": [
+    {
+     "ar": "وَلَوْ مِلْتَ عَدَّلْنَاكَ، كَمَا يُعَدَّلُ السَّهْمُ فِي الثِّقَافِ",
+     "en": "And if you leaned to one side, we would set you straight, as an arrow is set straight.",
+     "by": "Muhammad ibn Maslamah, as it is told (Siyar 2/372)"
+    },
+    {
+     "ar": "الحَمْدُ للهِ الَّذِي جَعَلَنِي فِي قَوْمٍ إِذَا مِلْتُ عَدَّلُوْنِي",
+     "en": "Praise be to Allah, who placed me among people who set me straight when I lean.",
+     "by": "Umar, as it is told (Siyar 2/372)"
+    }
+   ],
+   "kid": "Umar asked him: How do you see me? Muhammad said Umar was doing well. He added: {q} Umar was not angry. He was glad! He said: {q}",
+   "adult": "It is told that Umar asked him how he saw his leadership. He praised Umar's fairness, and then added: {q} Umar's answer was: {q}",
+   "word": [
+    "Advice",
+    "Helpful words about what to do."
+   ],
+   "think": "How do you feel when a friend corrects you?",
+   "pg": ""
+  },
+  {
+   "v": 35,
+   "when": "When Muslims quarrelled",
+   "title": "A sword and a promise",
+   "art": "zt_sword",
+   "ssrc": "Musnad Ahmad 17979",
+   "quotes": [
+    {
+     "ar": "قَاتِلْ بِهِ مَا قُوتِلَ الْعَدُوُّ",
+     "en": "Fight with it as long as the enemy is being fought.",
+     "by": "The Prophet ﷺ, as reported (Musnad Ahmad 17979)"
+    },
+    {
+     "ar": "الْزَمْ بَيْتَكَ حَتَّى تَأْتِيَكَ مَنِيَّةٌ قَاضِيَةٌ، أَوْ يَدٌ خَاطِئَةٌ",
+     "en": "Then stay in your house until a death that is decreed comes to you, or a wrongful hand.",
+     "by": "The Prophet ﷺ, as reported (Musnad Ahmad 17979)"
+    }
+   ],
+   "kid": "The Prophet ﷺ had once given him a sword. He had told him: {q} But if Muslims ever fought one another, he was to break it on a rock. {q}",
+   "adult": "When Ali asked why he had stayed back, he told of a sword the Prophet ﷺ had given him, with the words: {q} If people fell to killing one another he was to strike it on a rock, and: {q} Ali told the others to let him be.",
+   "word": [
+    "Peace",
+    "Living without fighting."
+   ],
+   "think": "How can you stay out of a quarrel?",
+   "pg": ""
+  },
+  {
+   "v": 36,
+   "when": "When Muslims quarrelled",
    "title": "The wooden sword",
    "art": "mm_cover",
-   "kid": "Muhammad ibn Maslamah served the caliph Uthman faithfully. But when Uthman was killed and fighting broke out between Muslims, he would not take part. He broke the sword that the Prophet ﷺ himself had given him, so that he would never use it against a Muslim. Then he made a sword out of wood, put it in a scabbard, and hung it up in his house. When people asked about it, he said: I just hang it there to frighten people! He passed away in Madinah in 43 AH.",
-   "adult": "Muhammad ibn Maslamah served Uthman faithfully. When Uthman was killed and civil war broke out among the Muslims, he took no part. He deliberately broke the sword the Prophet ﷺ had given him, and so kept his name as the Knight of the Prophet ﷺ who never raised his sword against Muslims. (Sunan Ibn Majah 3962 reports that the Prophet ﷺ had told him that if fighting broke out among Muslims, he should break his sword and sit in his house.) He then made a sword of wood, fashioned it well, put it in a scabbard and hung it in his house; asked about it, he said he only hung it there to frighten people. He died in Madinah in Safar, 43 AH, aged seventy-seven (some say 46 AH).",
-   "word": [
-    "Silm",
-    "Peace. He chose peace when Muslims fought each other."
+   "ssrc": "Siyar 2/369",
+   "quotes": [
+    {
+     "ar": "بَلِ اتَّخَذَ سَيْفاً مِنْ خَشَبٍ",
+     "en": "Rather, he made himself a sword of wood.",
+     "by": "al-Dhahabi (Siyar 2/369)"
+    }
    ],
-   "think": "Muhammad ibn Maslamah broke his sword rather than fight other Muslims. How can we choose peace when people around us are arguing?",
+   "kid": "Muhammad did not join either side. {q} A wooden sword cannot hurt anyone!",
+   "adult": "He stayed away from the strife and took part in neither of its great battles. al-Dhahabi writes: {q}",
+   "word": [
+    "Promise",
+    "Something you keep even when it is hard."
+   ],
+   "think": "What promise have you kept?",
+   "pg": ""
+  },
+  {
+   "v": 36,
+   "when": "At al-Rabadhah",
+   "title": "A tent in the wind",
+   "art": "tf_tents",
+   "ssrc": "Siyar 2/372; Sunan Abi Dawud 4663–4664",
+   "quotes": [
+    {
+     "ar": "مَا مِنْ أَحَدٍ إِلاَّ وَأَنَا أَخَافُ عَلَيْهِ الفِتْنَةَ إِلاَّ مَا كَانَ مِنْ مُحَمَّدِ بنِ مَسْلَمَةَ",
+     "en": "There is no one but I fear the trouble for him, except Muhammad ibn Maslamah.",
+     "by": "Hudhayfah (Siyar 2/372; Abu Dawud 4663)"
+    },
+    {
+     "ar": "لاَ تَضُرُّهُ الفِتْنَةُ",
+     "en": "The trouble will not harm him.",
+     "by": "The Prophet ﷺ, as Hudhayfah reported (Abu Dawud 4663, graded good)"
+    }
+   ],
+   "kid": "Hudhayfah had once said: {q} He had heard the Prophet ﷺ say: {q} Some people later found a tent by itself, and there was Muhammad, waiting for the trouble to pass.",
+   "adult": "Hudhayfah ibn al-Yaman said: {q} The reason was what he had heard from the Prophet ﷺ: {q} Men later came upon a tent pitched apart, and found him in it. He said that he did not want any of the towns to hold him until the trouble had cleared.",
+   "word": [
+    "Calm",
+    "Not rushing into trouble."
+   ],
+   "think": "Where do you go to be calm?",
+   "pg": ""
+  },
+  {
+   "v": 43,
+   "when": "In Madinah, 43 or 46 AH",
+   "title": "A long life",
+   "art": "ar_dusk",
+   "ssrc": "al-Isti'ab 3/1377",
+   "quotes": [],
+   "kid": "Muhammad ibn Maslamah lived to be an old man of more than seventy. He died in Madinah.",
+   "adult": "He died in Madinah, most say in 43 AH and some say 46, at the age of seventy-seven.",
+   "word": [
+    "Life",
+    "The time we are given to live and do good."
+   ],
+   "think": "What good would you like to do in your life?",
    "pg": ""
   }
  ],
  "lessons": [
   {
-   "t": "Be trustworthy",
-   "d": "He did every job exactly as he was asked."
+   "t": "Keep watch for others",
+   "d": "He guarded the camp."
   },
   {
-   "t": "Protect others",
-   "d": "He guarded the camp all night at Uhud."
+   "t": "Tell what you know",
+   "d": "He spoke up as a witness."
   },
   {
-   "t": "Leaders should live simply",
-   "d": "He ate bread and salt at the governor's table."
+   "t": "Hear both sides",
+   "d": "Umar sent him to find out the truth."
   },
   {
-   "t": "Choose peace among Muslims",
-   "d": "He broke his sword rather than fight Muslims."
+   "t": "Give kind advice",
+   "d": "Good friends set each other straight."
+  },
+  {
+   "t": "Do not harm your brother",
+   "d": "He would not join the fighting among Muslims."
   }
  ],
  "quiz": [
   {
-   "q": "Through whom did Muhammad ibn Maslamah become Muslim?",
+   "q": "What was he called even before Islam?",
    "o": [
-    "Abu Bakr",
-    "Mus'ab ibn Umayr",
-    "Umar",
-    "Bilal"
+    "Ahmad",
+    "Muhammad",
+    "Abdullah",
+    "Mahmud"
    ],
    "a": 1,
-   "why": "Mus'ab was the first teacher sent to Madinah."
+   "why": "It was a rare name then."
   },
   {
-   "q": "Who was his brother in Islam?",
+   "q": "What did the grandmother receive?",
    "o": [
-    "Abu Bakr",
-    "Ali",
-    "Abu Ubaydah ibn al-Jarrah",
-    "Khalid"
+    "Nothing",
+    "A half",
+    "A sixth",
+    "All of it"
    ],
    "a": 2,
-   "why": "Both were quiet, trustworthy and brave."
+   "why": "Two men told what the Prophet ﷺ had given."
   },
   {
-   "q": "What did he do the night before Uhud?",
+   "q": "Who did Umar send when a governor was complained about?",
    "o": [
-    "Guarded the camp with fifty men",
-    "Slept",
-    "Went home",
-    "Rode to Makkah"
+    "Muhammad ibn Maslamah",
+    "Anas",
+    "Bilal",
+    "Hassan"
    ],
    "a": 0,
-   "why": "The Prophet ﷺ trusted him to keep the army safe."
+   "why": "He found out the truth."
   },
   {
-   "q": "What did he eat at the governor's table in Egypt?",
+   "q": "What did he make when Muslims quarrelled?",
    "o": [
-    "A feast",
-    "Meat",
-    "Sweets",
-    "Plain bread with salt"
+    "A new shield",
+    "A bow",
+    "A spear",
+    "A sword of wood"
    ],
    "a": 3,
-   "why": "He showed how simply leaders should live."
+   "why": "al-Dhahabi tells it."
   },
   {
-   "q": "Why did he break his sword?",
+   "q": "Who said that the trouble would not harm him, as Hudhayfah heard?",
    "o": [
-    "So he would never use it against a Muslim",
-    "It was old",
-    "He sold it",
-    "He lost a battle"
+    "Abu Bakr",
+    "The Prophet ﷺ",
+    "Umar",
+    "Ali"
    ],
-   "a": 0,
-   "why": "He made a wooden sword instead."
+   "a": 1,
+   "why": "Abu Dawud records it."
   }
  ],
  "order": [
   {
-   "t": "An early Muslim of Madinah",
-   "y": "Before the Hijrah"
-  },
-  {
-   "t": "Guarding the camp at Uhud",
+   "t": "Awake while others slept",
    "y": "3 AH"
   },
   {
-   "t": "Umar's trusted inspector",
-   "y": "In Umar's time"
+   "t": "Left in charge of Madinah",
+   "y": "9 AH"
+  },
+  {
+   "t": "The grandmother's share",
+   "y": "Under Abu Bakr"
+  },
+  {
+   "t": "The man who finds out",
+   "y": "Under Umar"
   },
   {
    "t": "The wooden sword",
@@ -218,11 +443,10 @@
   }
  ],
  "orderShow": [
-  2,
-  0,
   3,
-  1
- ],
- "src": "Hamid's book",
- "tnote": "Retold in simple words from Abdul Wahid Hamid's English book Companions of the Prophet. Where the Arabic words were found in the books of hadith and seerah, they are shown too."
+  1,
+  4,
+  0,
+  2
+ ]
 }

@@ -6,233 +6,454 @@
  "died": 30,
  "noAge": true,
  "rad": "رضي الله عنها",
+ "src": "From Sahih al-Bukhari, Sahih Muslim, al-Sunan al-Kubra of al-Nasa'i, Siyar A'lam al-Nubala, al-Tabaqat of Ibn Sa'd and al-Isti'ab",
+ "tnote": "Written from the classical books, in simple words: Sahih al-Bukhari (874, 1301, 1306, 1982, 2768, 2844, 3679, 4064, 5166, 5381, 6203 and 6334), Sahih Muslim (936, 1809, 1810, 2040, 2144, 2455, 2456, 2481 and 2482), al-Sunan al-Kubra of al-Nasa'i (volume 5, page 215), Siyar A'lam al-Nubala (volume 2, pages 304–311), al-Tabaqat of Ibn Sa'd (volume 8) and al-Isti'ab (volume 4, page 1940). The books differ about her own first name, and about what happened to her first husband. The years of several events are worked out or only roughly known. The sahih books do not name the little son who died; it is said he was Abu Umayr. She died when Uthman was caliph. The books read do not give her birth year or the year of her death, so the years shown are only estimates.",
  "cover": {
   "art": "us2_cover",
-  "kid": "Meet Umm Sulaym! She was one of the first women of Madinah to become Muslim, and the mother of Anas ibn Malik, who served the Prophet ﷺ. She was wise, brave and strong in faith: she asked for nothing but Islam as her mahr, and she was patient through great sadness. The Prophet ﷺ said: {q} Come and follow her story, one scene at a time.",
-  "adult": "Even before Islam reached Yathrib, Rumaysa was known for her fine character, strong intellect and independent mind. She was known by several names, including Rumaysa and Ghumaysa; one historian says her real name was Sahlah; but she is best known as Umm Sulaym. She was among the first women of Yathrib to accept Islam, the mother of Anas ibn Malik and the wife of Abu Talhah. The Prophet ﷺ said: {q} The book gives no years for her birth or death, so this story does not show her age.",
+  "quotes": [],
+  "kid": "Meet Umm Sulaym! She was one of the first women of Madinah to become Muslim. Her son Anas served the Prophet ﷺ. She was wise, brave and very patient. Come and follow her story.",
+  "adult": "Umm Sulaym bint Milhan, also called al-Rumaysa' and al-Ghumaysa', was of Banu al-Najjar of al-Khazraj in Madinah. She was among the first of the Ansar to become Muslim, the mother of Anas ibn Malik and the wife of Abu Talhah.",
   "facts": [
-   "Of Banu an-Najjar, of the Ansar",
+   "Of Banu al-Najjar, of the Ansar",
    "Mother of Anas ibn Malik",
    "Wife of Abu Talhah",
-   "Promised Paradise"
-  ],
-  "quotes": [
-   {
-    "ar": "رَأَيْتُنِي دَخَلْتُ الْجَنَّةَ، فَإِذَا أَنَا بِالرُّمَيْصَاءِ امْرَأَةِ أَبِي طَلْحَةَ",
-    "en": "I saw myself entering Paradise, and there I saw ar-Rumaysa, the wife of Abu Talhah.",
-    "by": "The Prophet ﷺ (Sahih al-Bukhari 3679, Sahih Muslim 2456)"
-   }
+   "The Prophet ﷺ saw her in Paradise"
   ]
  },
  "scenes": [
   {
    "v": -2,
-   "when": "About 2 BH to 1 BH (worked out: Mus'ab ibn Umayr in Madinah)",
-   "title": "\"I believe in this man\"",
+   "when": "In Madinah, before the Hijra",
+   "title": "I have believed",
    "art": "sa_garden",
-   "kid": "Umm Sulaym became Muslim when Mus'ab ibn Umayr came to teach Islam in Yathrib. Her husband, Malik ibn an-Nadr, was away at the time. When he came back, he noticed something had changed and asked her about it. She said: I believe in this man, meaning the Prophet ﷺ. She taught her little son Anas to say la ilaha illallah and to bear witness that Muhammad is the Messenger of Allah. Her husband was angry, and soon after he left and died. Umm Sulaym said she would only marry again if Anas agreed. (A report in the books of history.)",
-   "adult": "Umm Sulaym was first married to Malik ibn an-Nadr, and their son was Anas ibn Malik. She accepted Islam through Mus'ab ibn Umayr, after the first pledge of al-Aqabah, without the knowledge of her husband, who was away. On his return he sensed a change and asked her; she said: I now believe in this man. Malik was displeased, especially when she declared her Islam openly and taught Anas to say la ilaha illallah and to bear witness that Muhammad is the Messenger of Allah. He shouted at her not to corrupt his son, and she said firmly that she was not corrupting him. He then left, and it is reported he was killed by an enemy. Umm Sulaym devoted herself to Anas's upbringing, and is reported to have said she would not remarry unless Anas approved. (A report in the books of history.)",
-   "word": [
-    "Tarbiyah",
-    "Raising children well, teaching them about Allah."
+   "ssrc": "Siyar 2/305; al-Isti'ab 4/1940",
+   "quotes": [
+    {
+     "ar": "مَا صَبَوْتُ، وَلَكِنِّي آمَنْتُ",
+     "en": "I have not gone astray. I have believed!",
+     "by": "Umm Sulaym, as it is told (Siyar 2/305)"
+    },
+    {
+     "ar": "لاَ تُفْسِدِي عَلَيَّ ابْنِي",
+     "en": "Do not spoil my son.",
+     "by": "Malik, as it is told (Siyar 2/305)"
+    },
+    {
+     "ar": "إِنِّي لاَ أُفْسِدُهُ",
+     "en": "I am not spoiling him.",
+     "by": "Umm Sulaym, as it is told (Siyar 2/305)"
+    }
    ],
-   "think": "Umm Sulaym taught her son the shahadah when he was little. What has your family taught you about Allah?",
+   "kid": "Umm Sulaym believed in the Prophet ﷺ. Her husband Malik came home and asked if she had left her old religion. She said: {q} She taught her little son Anas to say that there is no god but Allah, and that Muhammad is His Messenger. Malik said: {q} She said: {q}",
+   "adult": "She accepted Islam early, while her husband Malik ibn al-Nadr was away. When he asked whether she had changed her religion, she answered: {q} She began teaching their son Anas the two testimonies of faith. His father said: {q} She replied: {q} Malik later died. Some books say an enemy killed him; others say he went angry to Syria and died there.",
+   "word": [
+    "Believe",
+    "To be sure that something is true."
+   ],
+   "think": "Who first taught you about Allah?",
    "pg": ""
   },
   {
    "v": -1,
-   "when": "About 1 BH (worked out: before the second pledge of al-Aqabah)",
-   "title": "A mahr more precious than gold",
+   "when": "In Madinah",
+   "title": "A gift better than gold",
    "art": "ai_white",
-   "kid": "Abu Talhah, a rich and strong man of her own clan, came to ask to marry Umm Sulaym. She said: A man like you is not easily turned away, but I will never marry you while you worship idols. He thought she wanted more gold and silver! She said: If you become Muslim, I will marry you without any gold or silver. Your Islam will be my mahr. She asked him: Don't you know that the idol you worship grew out of the ground, from a tree? Abu Talhah thought deeply, came back and said the shahadah. They were married, and people said they had never heard of a more precious mahr than Umm Sulaym's: Islam. (You can read more in Abu Talhah's story.)",
-   "adult": "When she was widowed, Zayd ibn Sahl, known as Abu Talhah, a rich man, a fine horseman and archer of her own clan of Banu an-Najjar, came to propose. She said: a man like you, Abu Talhah, is not turned away; but I shall never marry you while you are a disbeliever. Thinking she wanted more gold and silver, he asked if that was the reason; she said that if he accepted Islam she would marry him without gold or silver, and take his Islam as her mahr. She reminded him that the idol he worshipped had grown from the earth, part of a tree whose rest was used as firewood. He reflected deeply, returned and declared his faith, and they were married. (Sunan an-Nasa'i 3341 reports from Anas that the mahr between them was Islam.) Abu Talhah was among those who pledged at the second pledge of al-Aqabah, and one report says Umm Sulaym was there too.",
+   "ssrc": "al-Nasa'i, al-Sunan al-Kubra 5/215; Siyar 2/306",
+   "quotes": [
+    {
+     "ar": "وَاللهِ مَا مِثْلُكَ يَا أَبَا طَلْحَةَ يُرَدُّ، وَلَكِنَّكَ رَجُلٌ كَافِرٌ، وَأَنَا امْرَأَةٌ مَسْلَمَةٌ، وَلَا يَحِلُّ لِي أَنْ أَتَزَوَّجَكَ، فَإِنْ تَسْلَمْ فَذَاكَ مَهْرِي، وَمَا أَسْأَلُكَ غَيْرَهُ",
+     "en": "By Allah, a man like you, Abu Talhah, is not turned away. But you are a man who does not believe, and I am a Muslim woman, and it is not allowed for me to marry you. If you become Muslim, that is my marriage gift, and I ask you for nothing else.",
+     "by": "Umm Sulaym, as it is told (al-Nasa'i, al-Sunan al-Kubra 5/215)"
+    }
+   ],
+   "kid": "Abu Talhah asked to marry Umm Sulaym. He did not yet believe. She said: {q} She also helped him think: his idols were carved by a man, and they could burn. Abu Talhah thought about it, came back and became a Muslim.",
+   "adult": "When Abu Talhah proposed, she answered: {q} She reasoned with him that his gods were carved by a servant of a certain family and would burn if set alight. The words stayed in his heart, and he returned and accepted Islam. Thabit, who told the story, said he had never heard of a woman with a nobler marriage gift.",
    "word": [
     "Mahr",
-    "The marriage gift. Umm Sulaym's mahr was Islam."
+    "The gift a husband gives his wife when they marry."
    ],
-   "think": "Umm Sulaym cared more about Abu Talhah's faith than his money. What matters most in a good friend or partner?",
+   "think": "What is more precious to you than gold?",
    "pg": ""
   },
   {
    "v": 1,
-   "when": "About 1 AH (worked out: after the Hijrah)",
-   "title": "\"Your little servant, Anas\"",
+   "when": "In Madinah, after the Hijra",
+   "title": "Anas serves the Prophet ﷺ",
    "art": "ib_books",
+   "ssrc": "Sahih Muslim 2481; Sahih al-Bukhari 2768, 5166 and 6334",
    "quotes": [
     {
-     "ar": "اللَّهُمَّ أَكْثِرْ مَالَهُ وَوَلَدَهُ، وَبَارِكْ لَهُ فِيمَا أَعْطَيْتَهُ",
-     "en": "O Allah, give him much wealth and many children, and bless him in what You give him.",
-     "by": "The Prophet ﷺ, for Anas (Sahih al-Bukhari 6334, Sahih Muslim 2480)"
+     "ar": "هَذَا أُنَيْسٌ، ابْنِي. أَتَيْتُكَ بِهِ يَخْدُمُكَ. فَادْعُ اللَّهَ لَهُ",
+     "en": "This is little Anas, my son. I have brought him to you to serve you, so pray to Allah for him.",
+     "by": "Umm Sulaym (Sahih Muslim 2481)"
+    },
+    {
+     "ar": "اللَّهُمَّ أَكْثِرْ مَالَهُ وَوَلَدَهُ، وَبَارِكْ لَهُ فِيمَا أَعْطَيْتَهُ",
+     "en": "O Allah, increase his wealth and his children, and bless him in what You give him.",
+     "by": "The Prophet ﷺ (Sahih al-Bukhari 6334)"
     }
    ],
-   "kid": "When the Prophet ﷺ came to Madinah, Umm Sulaym brought her son Anas to serve him, so that he could learn from him every day. She said: O Messenger of Allah, here is your little servant Anas, make dua for him. The Prophet ﷺ said: {q} Anas served the Prophet ﷺ for ten years, and Allah answered the dua: Anas lived a long life and had many children and much blessing.",
-   "adult": "Umm Sulaym dedicated her son Anas to the service of the Prophet ﷺ. She said: O Messenger of Allah, your little servant Anas; make dua for him. He said: {q} Anas served him for about ten years, became one of the great narrators of hadith, and lived long, with much wealth and many children.",
+   "kid": "Anas was ten years old. His mother took him to the Prophet ﷺ and said: {q} The Prophet ﷺ prayed: {q} Anas served him for ten years. He grew to have a very big family.",
+   "adult": "Anas was ten when the Prophet ﷺ came to Madinah. Umm Sulaym said: {q} The Prophet ﷺ prayed: {q} Anas served him for ten years and later said that his children and grandchildren came to about a hundred. Another sahih report tells how Abu Talhah took Anas by the hand to the Prophet ﷺ.",
    "word": [
-    "Khidmah",
-    "Service: helping others."
+    "Serve",
+    "To help someone and do jobs for them."
    ],
-   "think": "Umm Sulaym wanted the best for her son: to be close to the Prophet ﷺ. What do your parents hope for you?",
+   "think": "How do you help people at home?",
+   "pg": ""
+  },
+  {
+   "v": 1,
+   "when": "In Madinah",
+   "title": "A secret kept safe",
+   "art": "rb_door",
+   "ssrc": "Sahih Muslim 2482",
+   "quotes": [
+    {
+     "ar": "لَا تُحَدِّثَنَّ بِسِرِّ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ أَحَدًا",
+     "en": "Never tell anyone the secret of the Messenger of Allah ﷺ.",
+     "by": "Umm Sulaym, to Anas (Sahih Muslim 2482)"
+    }
+   ],
+   "kid": "One day Anas came home late. His mother asked why. He said the Prophet ﷺ had sent him to do something, and it was a secret. She did not ask him to tell it. She said: {q}",
+   "adult": "The Prophet ﷺ greeted Anas while he was playing with other boys and sent him on an errand, so he came home late. When his mother asked about it, he said it was a secret. She told him: {q} Anas never told it.",
+   "word": [
+    "Secret",
+    "Something you are trusted not to tell."
+   ],
+   "think": "Why is it good to keep a trust?",
+   "pg": ""
+  },
+  {
+   "v": 1,
+   "when": "With the women of Madinah",
+   "title": "A promise she kept",
+   "art": "um_dawn",
+   "ssrc": "Sahih Muslim 936; Sahih al-Bukhari 1306",
+   "quotes": [
+    {
+     "ar": "أَخَذَ عَلَيْنَا رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ مَعَ الْبَيْعَةِ، أَلَّا نَنُوحَ",
+     "en": "When we gave our pledge, the Messenger of Allah ﷺ had us promise not to wail.",
+     "by": "Umm Atiyyah (Sahih Muslim 936)"
+    }
+   ],
+   "kid": "Women came to promise to follow the Prophet ﷺ. One of them said: {q} To wail is to cry out loudly and complain. Umm Sulaym was one of the few in that group who fully kept this promise.",
+   "adult": "Umm Atiyyah, a woman of the Ansar, said: {q} Of the women who pledged with her, she said only five kept it fully, and she named Umm Sulaym first.",
+   "word": [
+    "Pledge",
+    "A serious promise."
+   ],
+   "think": "What helps you keep a promise?",
+   "pg": ""
+  },
+  {
+   "v": 2,
+   "when": "At home in Madinah",
+   "title": "The little bird",
+   "art": "at_bird",
+   "ssrc": "Sahih al-Bukhari 6203, 874 and 1982",
+   "quotes": [
+    {
+     "ar": "يَا أَبَا عُمَيْرٍ، مَا فَعَلَ النُّغَيْرُ",
+     "en": "Abu Umayr, what did the little bird do?",
+     "by": "The Prophet ﷺ (Sahih al-Bukhari 6203)"
+    }
+   ],
+   "kid": "The Prophet ﷺ used to visit Umm Sulaym's home. Her little boy Abu Umayr had a small bird to play with. The Prophet ﷺ would ask him kindly: {q} Sometimes the Prophet ﷺ prayed there, and the family prayed behind him.",
+   "adult": "Anas said the Prophet ﷺ had the best character of all people. He would ask Anas's little brother about the small bird he played with: {q} When the time for prayer came, he would pray in their home. Once Umm Sulaym offered him dates and butter while he was fasting; he prayed there and asked Allah for good for her and her family.",
+   "word": [
+    "Kind",
+    "Gentle and caring to others."
+   ],
+   "think": "How can you be kind to a small child?",
+   "pg": ""
+  },
+  {
+   "v": 3,
+   "when": "At Uhud and other journeys",
+   "title": "Water for the thirsty",
+   "art": "ar_uhud",
+   "ssrc": "Sahih al-Bukhari 4064; Sahih Muslim 1810; al-Tabaqat of Ibn Sa'd 8/312",
+   "quotes": [
+    {
+     "ar": "فَيَسْقِينَ الْمَاءَ وَيُدَاوِينَ الْجَرْحَى",
+     "en": "They would give water to drink and care for the wounded.",
+     "by": "Anas, about Umm Sulaym and women of the Ansar (Sahih Muslim 1810)"
+    }
+   ],
+   "kid": "Umm Sulaym was brave. At Uhud, Anas saw her and Aishah carrying water on their backs for thirsty people. She went on other journeys too, with other women. {q}",
+   "adult": "At Uhud Anas saw Aishah and Umm Sulaym carrying water-skins on their backs, pouring water for the people and going back to fill them again. The Prophet ﷺ used to take her and some women of the Ansar on expeditions: {q}",
+   "word": [
+    "Wounded",
+    "Hurt, for example in a battle."
+   ],
+   "think": "Who can you help when they are tired or hurt?",
    "pg": ""
   },
   {
    "v": 4,
-   "when": "About 1 AH to 11 AH (in the Prophet's ﷺ lifetime)",
-   "title": "A family the Prophet ﷺ visited",
+   "when": "In Madinah",
+   "title": "Why he visited her",
    "art": "ae_lamp",
+   "ssrc": "Sahih Muslim 2455; Sahih al-Bukhari 2844",
    "quotes": [
     {
-     "ar": "إِنِّي أَرْحَمُهَا، قُتِلَ أَخُوهَا مَعِي",
-     "en": "I feel tender care for her. Her brother was killed with me.",
-     "by": "The Prophet ﷺ (Sahih al-Bukhari 2844, Sahih Muslim 2455)"
-    },
-    {
-     "ar": "هَذَا عَرَقُكَ نَجْعَلُهُ فِي طِيبِنَا، وَهُوَ مِنْ أَطْيَبِ الطِّيبِ",
-     "en": "This is your sweat. We put it in our perfume, and it is the best of perfumes.",
-     "by": "Umm Sulaym, to the Prophet ﷺ (Sahih Muslim 2331)"
+     "ar": "إِنِّي أَرْحَمُهَا. قُتِلَ أَخُوهَا مَعِي",
+     "en": "I feel for her. Her brother was killed while serving with me.",
+     "by": "The Prophet ﷺ (Sahih Muslim 2455)"
     }
    ],
-   "kid": "The Prophet ﷺ often visited Umm Sulaym's family, and sometimes prayed on a mat she laid out for him. People asked why he visited her so often, and he said: {q} Her brother Haram ibn Milhan had been martyred for Islam. Umm Sulaym was a relative of the Prophet ﷺ through nursing. Once he rested in her house in the heat and was sweating as he slept. She collected the drops of his sweat in a little bottle. When he woke up and asked what she was doing, she said: {q}",
-   "adult": "The Prophet ﷺ visited the home of Umm Sulaym and Abu Talhah, sometimes praying on a mat she provided. Apart from his wives, he would visit no house in Madinah but hers, and when asked about it he said: {q} Her brother Haram ibn Milhan had been martyred at Bi'r Ma'unah. Scholars explain that she was related to the Prophet ﷺ through fosterage, so it was permissible for him to rest in her house. Once he took a midday rest there and perspired, and she collected his sweat in a bottle. He woke and asked: Umm Sulaym, what is this you are doing? She said: {q} Her sister Umm Haram, wife of Ubadah ibn as-Samit, later died on a sea campaign and was buried in Cyprus.",
+   "kid": "Umm Sulaym's brother Haram died while doing work for the Prophet ﷺ. The Prophet ﷺ cared for her and visited her. When people asked why, he said: {q}",
+   "adult": "Her brother Haram ibn Milhan was killed at Bi'r Ma'unah. The Prophet ﷺ was asked about his visits to her home, and he said: {q}",
    "word": [
-    "Rahmah",
-    "Mercy and care, like the Prophet's ﷺ care for families who lost loved ones."
+    "Care",
+    "To think about someone and look after them."
    ],
-   "think": "The Prophet ﷺ visited Umm Sulaym because her brother had died. How can we care for people who have lost someone?",
+   "think": "How can we comfort a family that has lost someone?",
    "pg": ""
   },
   {
-   "v": 7,
-   "when": "About 3 AH to 8 AH (worked out: Uhud to Hunayn)",
-   "title": "Brave Umm Sulaym",
-   "art": "ar_uhud",
-   "kid": "Umm Sulaym was very brave. At the Battle of Uhud she carried water for the thirsty and looked after the wounded. On the day of Hunayn she carried a dagger. When the Prophet ﷺ asked her about it, she said it was to defend herself if any of the enemy came near her, and the Prophet ﷺ smiled.",
-   "adult": "Umm Sulaym was known for great courage. At Uhud she gave water to the thirsty and tended the wounded. On the day of Hunayn she carried a dagger, and when the Prophet ﷺ asked her about it, she said she had taken it so that if any of the idolaters came near her she could strike him; and the Prophet ﷺ laughed (Sahih Muslim 1809). (The English book places the dagger at the Trench.)",
-   "word": [
-    "Shaja'ah",
-    "Courage."
+   "v": 5,
+   "when": "In Madinah (the year is not known)",
+   "title": "Bread for eighty people",
+   "art": "ar_food",
+   "ssrc": "Sahih al-Bukhari 5381; Sahih Muslim 2040",
+   "quotes": [
+    {
+     "ar": "اللهُ وَرَسُولُهُ أَعْلَمُ",
+     "en": "Allah and His Messenger know best.",
+     "by": "Umm Sulaym (Sahih al-Bukhari 5381)"
+    },
+    {
+     "ar": "فَأَكَلَ الْقَوْمُ كُلُّهُمْ وَشَبِعُوا، وَالْقَوْمُ ثَمَانُونَ رَجُلًا",
+     "en": "All the people ate until they were full, and they were eighty men.",
+     "by": "Anas (Sahih al-Bukhari 5381)"
+    }
    ],
-   "think": "Umm Sulaym helped the wounded and was ready to defend herself. How can girls and boys both be brave in good ways?",
+   "kid": "The Prophet ﷺ was hungry. Umm Sulaym sent him a little barley bread with Anas. The Prophet ﷺ came to their house with many people! Abu Talhah was worried, but she said: {q} The Prophet ﷺ said over the bread what Allah wished, and people came in ten at a time. {q}",
+   "adult": "Abu Talhah heard hunger in the Prophet's ﷺ voice, so she wrapped some barley loaves in her head cover and sent them with Anas. The Prophet ﷺ rose and brought those who were with him. When Abu Talhah said they did not have enough to feed them, she answered: {q} The bread was broken up, she squeezed butter over it, and the Prophet ﷺ said over it what Allah willed. They came in ten by ten. {q}",
+   "word": [
+    "Barley",
+    "A grain used to make simple bread."
+   ],
+   "think": "What can you share, even if it is small?",
+   "pg": ""
+  },
+  {
+   "v": 8,
+   "when": "At home in Madinah",
+   "title": "A loan from Allah",
+   "art": "sd_moon",
+   "ssrc": "Sahih Muslim 2144; Sahih al-Bukhari 1301",
+   "quotes": [
+    {
+     "ar": "أَرَأَيْتَ لَوْ أَنَّ قَوْمًا أَعَارُوا عَارِيَتَهُمْ أَهْلَ بَيْتٍ، فَطَلَبُوا عَارِيَتَهُمْ، أَلَهُمْ أَنْ يَمْنَعُوهُمْ",
+     "en": "If some people lent something to a family, and then asked for it back, may the family refuse to give it?",
+     "by": "Umm Sulaym, to Abu Talhah (Sahih Muslim 2144)"
+    },
+    {
+     "ar": "فَاحْتَسِبْ ابْنَكَ",
+     "en": "Then hope for Allah's reward for your son.",
+     "by": "Umm Sulaym (Sahih Muslim 2144)"
+    },
+    {
+     "ar": "لَعَلَّ اللهَ أَنْ يُبَارِكَ لَكُمَا فِي لَيْلَتِكُمَا",
+     "en": "May Allah bless you both in your night.",
+     "by": "The Prophet ﷺ (Sahih al-Bukhari 1301)"
+    }
+   ],
+   "kid": "A very sad thing happened. Umm Sulaym's little son died while his father was out. Later she told him gently. She asked: {q} He said no. She said: {q} The Prophet ﷺ prayed for them: {q}",
+   "adult": "Her little son by Abu Talhah died while his father was away; it is said the boy was Abu Umayr. She looked after Abu Talhah first and broke the news later. She asked: {q} He said no, and she said: {q} He was upset that she had not told him sooner, and went to the Prophet ﷺ, who said: {q}",
+   "word": [
+    "Patience",
+    "Staying strong and trusting Allah when something is hard."
+   ],
+   "think": "What can help when you feel very sad?",
+   "pg": ""
+  },
+  {
+   "v": 8,
+   "when": "At Hunayn",
+   "title": "Ready to defend herself",
+   "art": "zk_tent",
+   "ssrc": "Sahih Muslim 1809; al-Tabaqat of Ibn Sa'd 8/312",
+   "quotes": [
+    {
+     "ar": "يَا رَسُولَ اللَّهِ! هَذِهِ أُمُّ سُلَيْمٍ مَعَهَا خِنْجَرٌ",
+     "en": "Messenger of Allah, here is Umm Sulaym, and she has a dagger!",
+     "by": "Abu Talhah (Sahih Muslim 1809)"
+    },
+    {
+     "ar": "مَا هَذَا الْخِنْجَرُ",
+     "en": "What is this dagger?",
+     "by": "The Prophet ﷺ (Sahih Muslim 1809)"
+    }
+   ],
+   "kid": "At the battle of Hunayn, Umm Sulaym kept a small knife called a dagger. Abu Talhah said: {q} The Prophet ﷺ asked: {q} She said it was to keep herself safe if an enemy came near. The Prophet ﷺ laughed.",
+   "adult": "Ibn Sa'd says she was at Hunayn while she was expecting a child. Abu Talhah saw her dagger and said: {q} The Prophet ﷺ asked: {q} She explained that it was to defend herself if one of the enemy came close, and he began to laugh.",
+   "word": [
+    "Defend",
+    "To keep safe from harm."
+   ],
+   "think": "What does it mean to be brave?",
+   "pg": ""
+  },
+  {
+   "v": 8,
+   "when": "Back in Madinah",
+   "title": "A new baby and sweet dates",
+   "art": "ae_milk",
+   "ssrc": "Sahih Muslim 2144; Sahih al-Bukhari 1301",
+   "quotes": [
+    {
+     "ar": "لَا يُرْضِعُهُ أَحَدٌ حَتَّى تَغْدُوَ بِهِ عَلَى رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ",
+     "en": "Nobody should feed him until you take him in the morning to the Messenger of Allah ﷺ.",
+     "by": "Umm Sulaym, to Anas (Sahih Muslim 2144)"
+    },
+    {
+     "ar": "فَرَأَيْتُ لَهُمَا تِسْعَةَ أَوْلَادٍ، كُلُّهُمْ قَدْ قَرَأَ الْقُرْآنَ",
+     "en": "I saw nine children of theirs, and every one of them had learned to read the Qur'an.",
+     "by": "a man of the Ansar (Sahih al-Bukhari 1301)"
+    }
+   ],
+   "kid": "Then Allah gave them a baby boy. Umm Sulaym told Anas: {q} The Prophet ﷺ softened a date and put a little in the baby's mouth. The baby licked it! The Prophet ﷺ named him Abdullah. Many years later, a man said: {q}",
+   "adult": "When the new child was born, she told Anas: {q} The Prophet ﷺ chewed a date soft, put it in the baby's mouth, remarked on how the Ansar love dates, and named him Abdullah. Of this family a man later said: {q}",
+   "word": [
+    "Bless",
+    "When Allah puts good in something."
+   ],
+   "think": "What good things has Allah given your family?",
    "pg": ""
   },
   {
    "v": 9,
-   "when": "About 5 AH to 10 AH (in the Prophet's ﷺ lifetime; the book gives no year)",
-   "title": "Patience, and a blessed baby",
-   "art": "ae_milk",
-   "kid": "One day, Umm Sulaym's little son fell ill and passed away while her husband Abu Talhah was out. She washed him and wrapped him, and asked everyone to let her tell Abu Talhah herself. When he came home, she gave him his dinner and comforted him, and then gently told him that their son had returned to Allah. The Prophet ﷺ made dua for them, and Allah gave them another son, Abdullah. When he was born, Umm Sulaym sent baby Abdullah with Anas and some dates to the Prophet ﷺ. The Prophet ﷺ softened a date and put a little in the baby's mouth, and smiled when the baby licked it: the Ansar love dates! Years later, a man saw nine of their children and grandchildren, and all of them had learned the Qur'an.",
-   "adult": "Once one of her young sons fell ill and died while Abu Talhah was away at his orchards. She washed and shrouded the child and asked her household to let her tell Abu Talhah herself. When he returned she served him his supper and comforted him, and only then told him, gently, that their son had been returned to Allah. The Prophet ﷺ prayed for blessing on that night (Sahih al-Bukhari 1301, Sahih Muslim 2144), and she gave birth to another son, Abdullah. She sent the baby with Anas and some dates to the Prophet ﷺ, who chewed a date and put it in the baby's mouth, and as the baby licked it he said the Ansar love dates. A man of the Ansar said he later saw nine of their children, all of whom had read the Qur'an (Sahih al-Bukhari 1301; the English book says seven).",
-   "word": [
-    "Sabr",
-    "Patience when something very sad happens."
+   "when": "In the Prophet's ﷺ lifetime",
+   "title": "Footsteps in Paradise",
+   "art": "sd_river",
+   "ssrc": "Sahih Muslim 2456; Sahih al-Bukhari 3679",
+   "quotes": [
+    {
+     "ar": "دَخَلْتُ الْجَنَّةَ فَسَمِعْتُ خَشْفَةً. فَقُلْتُ: مَنْ هَذَا؟ قَالُوا: هَذِهِ الْغُمَيْصَاءُ بِنْتُ ملحان، أم أنس بن مالك",
+     "en": "I entered Paradise and heard footsteps. I said: Who is this? They said: This is al-Ghumaysa' bint Milhan, the mother of Anas.",
+     "by": "The Prophet ﷺ (Sahih Muslim 2456)"
+    }
    ],
-   "think": "Umm Sulaym was patient when her son died, and Allah gave her a blessed family. How does patience bring good things?",
+   "kid": "The Prophet ﷺ told of something wonderful. He said: {q} Al-Ghumaysa' is a name of Umm Sulaym!",
+   "adult": "The Prophet ﷺ said: {q} Al-Ghumaysa' and al-Rumaysa' are names by which Umm Sulaym is known. She lived on after him and died when Uthman was caliph.",
+   "word": [
+    "Paradise",
+    "The beautiful home Allah has prepared for those who believe and do good."
+   ],
+   "think": "What good deed would you like to do today?",
    "pg": ""
   }
  ],
  "lessons": [
   {
-   "t": "Faith first",
-   "d": "She chose Islam as her mahr instead of gold."
+   "t": "Faith comes first",
+   "d": "She asked Abu Talhah for Islam as her marriage gift."
   },
   {
-   "t": "Teach your children",
-   "d": "She taught Anas the shahadah and sent him to the Prophet ﷺ."
+   "t": "Teach the little ones",
+   "d": "She taught Anas the words of faith."
   },
   {
-   "t": "Be brave",
-   "d": "She helped at Uhud and carried a dagger at Hunayn."
+   "t": "Keep what you are trusted with",
+   "d": "She told Anas to keep the secret."
+  },
+  {
+   "t": "Help others",
+   "d": "She carried water and cared for the wounded."
   },
   {
    "t": "Be patient",
-   "d": "She was calm and strong when her son died."
+   "d": "She trusted Allah when her little son died."
   }
  ],
  "quiz": [
   {
-   "q": "Who was Umm Sulaym's son?",
-   "o": [
-    "Usamah",
-    "Anas ibn Malik",
-    "Zayd",
-    "Bilal"
-   ],
-   "a": 1,
-   "why": "He served the Prophet ﷺ for ten years."
-  },
-  {
-   "q": "What was Umm Sulaym's mahr when she married Abu Talhah?",
+   "q": "What marriage gift did Umm Sulaym ask of Abu Talhah?",
    "o": [
     "Gold",
     "A garden",
-    "His Islam",
-    "A horse"
+    "That he become Muslim",
+    "A camel"
    ],
    "a": 2,
-   "why": "She would not marry him while he worshipped idols."
+   "why": "She asked for nothing else."
   },
   {
-   "q": "What did the Prophet ﷺ pray for Anas?",
+   "q": "Who did she bring to serve the Prophet ﷺ?",
    "o": [
-    "Much wealth, many children and blessing",
-    "Strength",
-    "A long beard",
-    "To be a king"
+    "Anas",
+    "Bilal",
+    "Zayd",
+    "Usamah"
    ],
    "a": 0,
-   "why": "Allah answered his dua."
+   "why": "Anas was her son."
   },
   {
-   "q": "Why did the Prophet ﷺ visit Umm Sulaym's house so often?",
+   "q": "What did Abu Umayr play with?",
    "o": [
-    "She was rich",
-    "She cooked well",
-    "She lived nearby",
-    "Her brother had been killed with him"
+    "A kitten",
+    "A wooden horse",
+    "A ball",
+    "A little bird"
    ],
    "a": 3,
-   "why": "He felt tender care for her family."
+   "why": "The Prophet ﷺ asked him about it."
   },
   {
-   "q": "Who did the Prophet ﷺ see in Paradise?",
+   "q": "What did she carry for thirsty people at Uhud?",
    "o": [
-    "Ar-Rumaysa, the wife of Abu Talhah",
-    "Abu Jahl",
-    "No one",
-    "Abu Lahab"
+    "Milk",
+    "Water",
+    "Dates",
+    "Honey"
+   ],
+   "a": 1,
+   "why": "Anas saw her with water on her back."
+  },
+  {
+   "q": "What did the Prophet ﷺ name her new baby?",
+   "o": [
+    "Abdullah",
+    "Umar",
+    "Hasan",
+    "Ibrahim"
    ],
    "a": 0,
-   "why": "Ar-Rumaysa is Umm Sulaym."
+   "why": "He gave him a date and named him."
   }
  ],
  "order": [
   {
-   "t": "\"I believe in this man\"",
-   "y": "About 2 BH"
+   "t": "I have believed",
+   "y": "Before the Hijra"
   },
   {
-   "t": "A mahr more precious than gold",
-   "y": "About 1 BH"
+   "t": "Anas serves the Prophet ﷺ",
+   "y": "After the Hijra"
   },
   {
-   "t": "\"Your little servant, Anas\"",
-   "y": "1 AH"
+   "t": "Water for the thirsty",
+   "y": "Uhud"
   },
   {
-   "t": "Brave Umm Sulaym",
-   "y": "Uhud to Hunayn"
+   "t": "Ready to defend herself",
+   "y": "Hunayn"
   },
   {
-   "t": "Patience, and a blessed baby",
-   "y": "Later"
+   "t": "A new baby and sweet dates",
+   "y": "After that"
   }
  ],
  "orderShow": [
-  3,
-  0,
-  4,
   2,
+  4,
+  0,
+  3,
   1
- ],
- "src": "Hamid's book",
- "tnote": "Retold in simple words from Abdul Wahid Hamid's English book Companions of the Prophet. Where the Arabic words were found in the books of hadith and seerah, they are shown too."
+ ]
 }

@@ -6,190 +6,427 @@
  "died": 22,
  "noAge": true,
  "rad": "رضي الله عنه",
+ "src": "From Sahih al-Bukhari, Sahih Muslim, Jami' al-Tirmidhi, Sunan Abi Dawud, Siyar A'lam al-Nubala, al-Tabaqat of Ibn Sa'd and al-Isti'ab",
+ "tnote": "Written from the classical books, in simple words: Sahih al-Bukhari (2010, 2426, 3806, 4960 and 5003), Sahih Muslim (799, 810 and 2207), Jami' al-Tirmidhi (2457, graded good, though one of its narrators is weak when alone), Sunan Abi Dawud (1583, graded good by its modern editor), Siyar A'lam al-Nubala (volume 1, pages 390–400), al-Tabaqat of Ibn Sa'd (volume 3, pages 378–380) and al-Isti'ab of Ibn Abd al-Barr (volume 1, page 68). The talk about this world, where Umar calls him the master of the Muslims, and the advice to a man are told as they are reported, not as sound hadith. The books do not say when he was born. They also differ about when he died: some say in the time of Umar (19, 20 or 22 AH), others in the time of Uthman (30 or 32 AH).",
  "cover": {
   "art": "ub2_cover",
-  "kid": "Meet Ubayy ibn Ka'b! He was one of the Ansar of Madinah, one of the very first there to become Muslim, and one of the greatest masters of the Qur'an. He wrote down the revelation for the Prophet ﷺ, and Allah Himself told the Prophet ﷺ to recite the Qur'an to him by name. When Ubayy knew which verse of the Qur'an is the greatest, the Prophet ﷺ said: {q} Come and follow his story, one scene at a time.",
-  "adult": "Ubayy ibn Ka'b, known as Abu al-Mundhir, was one of the Ansar, of the Khazraj, among the first in Yathrib to accept Islam. He pledged at al-Aqabah, fought at Badr and after, was one of the few who wrote down the revelation and had his own mushaf, wrote letters for the Prophet ﷺ, and knew the whole Qur'an by heart. Umar called him the sayyid of the Muslims. The Prophet ﷺ said to him: {q} The book gives no year for his birth, so this story does not show his age.",
+  "quotes": [],
+  "kid": "Meet Ubayy ibn Ka'b! He was a man of Madinah who loved the Qur'an. One day he heard that Allah had named him to the Prophet ﷺ, and he cried. Come and follow his story.",
+  "adult": "Ubayy ibn Ka'b, called Abu al-Mundhir, was one of the Ansar, of al-Khazraj. He wrote down the revelation for the Prophet ﷺ, learnt the whole Qur'an in his lifetime, and was one of the four from whom the Prophet ﷺ said the Qur'an should be learnt.",
   "facts": [
-   "Of the Khazraj, of the Ansar",
-   "A scribe of the revelation",
-   "One of the four to learn the Qur'an from",
-   "Called the sayyid of the Muslims"
-  ],
-  "quotes": [
-   {
-    "ar": "وَاللَّهِ لِيَهْنِكَ الْعِلْمُ أَبَا الْمُنْذِرِ",
-    "en": "By Allah, may knowledge bring you joy, Abu al-Mundhir!",
-    "by": "The Prophet ﷺ (Sahih Muslim 810)"
-   }
+   "One of the Ansar of Madinah",
+   "Wrote down the revelation",
+   "One of four to learn the Qur'an from",
+   "Led the Ramadan night prayer under Umar"
   ]
  },
  "scenes": [
   {
    "v": -1,
-   "when": "About 1 BH to 2 AH (worked out: al-Aqabah and Badr)",
-   "title": "A scribe of the revelation",
-   "art": "zt_scrolls",
-   "kid": "Ubayy was one of the first people of Yathrib to become Muslim, and he made the pledge to the Prophet ﷺ at al-Aqabah before the Hijrah. He fought at Badr and in later battles. Ubayy could write, which was rare in those days, so he wrote down the verses of the Qur'an as they came, and wrote letters for the Prophet ﷺ. By the time the Prophet ﷺ passed away, Ubayy knew the whole Qur'an by heart.",
-   "adult": "Ubayy was one of the Ansar, of the Khazraj, and among the first in Yathrib to accept Islam. He pledged allegiance to the Prophet ﷺ at al-Aqabah before the Hijrah and fought at Badr and later battles. He was one of the select few who wrote down the revelation and had his own mushaf, and he acted as a scribe, writing letters for the Prophet ﷺ. When the Prophet ﷺ died, Ubayy was among those who knew the Qur'an completely by heart, and the Prophet ﷺ had named him among the four from whom the Qur'an should be learnt (Sahih al-Bukhari 3758).",
-   "word": [
-    "Katib al-wahy",
-    "A scribe of the revelation: someone who wrote down the Qur'an for the Prophet ﷺ."
+   "when": "Al-Aqabah, before the Hijra",
+   "title": "A man who could write",
+   "art": "aqaba",
+   "ssrc": "al-Tabaqat of Ibn Sa'd 3/378; Siyar 1/390",
+   "quotes": [
+    {
+     "ar": "شَهِدَ العَقَبَةَ، وَبَدْراً، وَجَمَعَ القُرْآنَ فِي حَيَاةِ النَّبِيِّ",
+     "en": "He was at al-Aqabah and at Badr, and learnt the whole Qur'an in the life of the Prophet.",
+     "by": "al-Dhahabi (Siyar 1/390)"
+    }
    ],
-   "think": "Ubayy used his writing to preserve the Qur'an. How can you use your skills to serve Allah's Book?",
+   "kid": "Ubayy could write, even before Islam. Few Arabs could do that then. He became Muslim in Madinah, and went with the people of Madinah to meet the Prophet ﷺ at al-Aqabah. al-Dhahabi says: {q}",
+   "adult": "Ubayy, of Banu al-Najjar, could write before Islam, when writing was rare among the Arabs. He was among the seventy of the Ansar at the second pledge of al-Aqabah. al-Dhahabi sums up his life: {q}",
+   "word": [
+    "Pledge",
+    "A serious promise."
+   ],
+   "think": "What skill do you have that could help others?",
+   "pg": ""
+  },
+  {
+   "v": 1,
+   "when": "Madinah, after the Hijra",
+   "title": "Writing down the revelation",
+   "art": "zt_pen",
+   "ssrc": "al-Tabaqat of Ibn Sa'd 3/378; al-Isti'ab 1/68",
+   "quotes": [],
+   "kid": "When parts of the Qur'an came down to the Prophet ﷺ, Ubayy was one of those who wrote them down. He also wrote many letters for the Prophet ﷺ.",
+   "adult": "In Madinah Ubayy wrote down the revelation for the Messenger of Allah ﷺ, both before Zayd ibn Thabit and alongside him, and he wrote many letters too. It is said that he was the first to write the revelation for him in Madinah.",
+   "word": [
+    "Revelation",
+    "The words Allah sent down to His Prophet."
+   ],
+   "think": "Why is it important to write carefully?",
+   "pg": ""
+  },
+  {
+   "v": 3,
+   "when": "In Madinah, in the time of the Prophet ﷺ",
+   "title": "\"Did Allah name me?\"",
+   "art": "ub2_cover",
+   "ssrc": "Sahih al-Bukhari 4960; Sahih Muslim 799",
+   "quotes": [
+    {
+     "ar": "إِنَّ اللهَ أَمَرَنِي أَنْ أَقْرَأَ عَلَيْكَ الْقُرْآنَ",
+     "en": "Allah has ordered me to recite the Qur'an to you.",
+     "by": "The Prophet ﷺ (Sahih al-Bukhari 4960)"
+    },
+    {
+     "ar": "آللهُ سَمَّانِي لَكَ",
+     "en": "Did Allah name me to you?",
+     "by": "Ubayy (Sahih al-Bukhari 4960)"
+    },
+    {
+     "ar": "اللهُ سَمَّاكَ لِي",
+     "en": "Allah named you to me.",
+     "by": "The Prophet ﷺ (Sahih al-Bukhari 4960)"
+    }
+   ],
+   "kid": "One day the Prophet ﷺ said to Ubayy: {q} Ubayy asked: {q} The Prophet ﷺ said: {q} Then Ubayy began to cry, because Allah had named him!",
+   "adult": "The Prophet ﷺ said to Ubayy: {q} Ubayy asked: {q} He answered: {q} At that Ubayy began to weep. In another wording, the surah to be recited was al-Bayyinah.",
+   "word": [
+    "Recite",
+    "To read the Qur'an aloud."
+   ],
+   "think": "What makes you so happy that you could cry?",
    "pg": ""
   },
   {
    "v": 4,
-   "when": "About 1 AH to 11 AH (in the Prophet's ﷺ lifetime)",
+   "when": "In Madinah, in the time of the Prophet ﷺ",
    "title": "The greatest verse",
    "art": "ms_books",
+   "ssrc": "Sahih Muslim 810",
    "quotes": [
     {
-     "ar": "وَاللَّهِ لِيَهْنِكَ الْعِلْمُ أَبَا الْمُنْذِرِ",
-     "en": "By Allah, may knowledge bring you joy, Abu al-Mundhir!",
+     "ar": "أَتَدْرِي أَيُّ آيَةٍ مِنْ كِتَابِ اللَّهِ مَعَكَ أَعْظَمُ",
+     "en": "Do you know which verse of the Book of Allah that you have with you is the greatest?",
      "by": "The Prophet ﷺ (Sahih Muslim 810)"
     }
    ],
-   "kid": "One day the Prophet ﷺ asked Ubayy: Abu al-Mundhir, do you know which verse of the Book of Allah that you know is the greatest? Ubayy said: Allah and His Messenger know best. The Prophet ﷺ asked again, and Ubayy said: Allahu la ilaha illa huwa al-Hayy al-Qayyum, Ayat al-Kursi! The Prophet ﷺ struck his chest happily and said: {q}",
-   "adult": "The Prophet ﷺ asked: Abu al-Mundhir, do you know which verse of the Book of Allah that you have is the greatest? He said: Allah and His Messenger know best. He asked again, and Ubayy said: Allahu la ilaha illa huwa al-Hayy al-Qayyum (Ayat al-Kursi, al-Baqarah 2:255). The Prophet ﷺ struck him on the chest and said: {q} (Sahih Muslim 810.)",
+   "kid": "The Prophet ﷺ asked Ubayy: {q} Ubayy said: Allah and His Messenger know best. Asked again, he said it was Ayat al-Kursi. The Prophet ﷺ patted his chest, happy, and wished him joy in his knowledge.",
+   "adult": "The Prophet ﷺ asked him: {q} He said: Allah and His Messenger know best. When asked again, he named Ayat al-Kursi (al-Baqarah 2:255). The Prophet ﷺ struck him on the chest and said, by Allah, may knowledge be a joy to you, Abu al-Mundhir.",
    "word": [
     "Ayat al-Kursi",
-    "The Verse of the Throne (2:255), the greatest verse of the Qur'an."
+    "The Verse of the Throne, al-Baqarah 2:255."
    ],
-   "think": "Do you know Ayat al-Kursi by heart? When can you read it every day?",
+   "think": "Do you know Ayat al-Kursi by heart?",
+   "pg": ""
+  },
+  {
+   "v": 4,
+   "when": "In Madinah, in the time of the Prophet ﷺ",
+   "title": "Learn from these four",
+   "art": "halaqa",
+   "ssrc": "Sahih al-Bukhari 3806 and 5003",
+   "quotes": [
+    {
+     "ar": "اسْتَقْرِئُوا الْقُرْآنَ مِنْ أَرْبَعَةٍ: مِنِ ابْنِ مَسْعُودٍ، وَسَالِمٍ مَوْلَى أَبِي حُذَيْفَةَ، وَأُبَيٍّ، وَمُعَاذِ بْنِ جَبَلٍ",
+     "en": "Ask to be taught the Qur'an by four: Ibn Mas'ud, Salim the freed slave of Abu Hudhayfah, Ubayy, and Mu'adh ibn Jabal.",
+     "by": "The Prophet ﷺ (Sahih al-Bukhari 3806)"
+    }
+   ],
+   "kid": "The Prophet ﷺ told people who their Qur'an teachers could be. He said: {q} Ubayy was one of them!",
+   "adult": "The Prophet ﷺ said: {q} Anas also named Ubayy among four men of the Ansar who had learnt the whole Qur'an in the Prophet's ﷺ time.",
+   "word": [
+    "Teacher",
+    "Someone who helps you learn."
+   ],
+   "think": "Who teaches you the Qur'an?",
+   "pg": ""
+  },
+  {
+   "v": 5,
+   "when": "The Battle of the Trench, 5 AH",
+   "title": "Hurt at the Trench",
+   "art": "nu_trench",
+   "ssrc": "Sahih Muslim 2207",
+   "quotes": [
+    {
+     "ar": "بَعَثَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ إِلَى أُبَيِّ بْنِ كَعْبٍ طَبِيبًا",
+     "en": "The Messenger of Allah ﷺ sent a doctor to Ubayy ibn Ka'b.",
+     "by": "Jabir (Sahih Muslim 2207)"
+    }
+   ],
+   "kid": "Ubayy was at Badr, Uhud and the Trench. At the Trench an arrow hurt his arm. The Prophet ﷺ cared for him. {q} The doctor treated his arm.",
+   "adult": "Ubayy was present at Badr, Uhud, the Trench and the other battles. On the day of the Confederates he was struck by an arrow in the arm, and the Prophet ﷺ saw that he was treated. Jabir says: {q}",
+   "word": [
+    "Care",
+    "To look after someone."
+   ],
+   "think": "How can you look after someone who is hurt?",
    "pg": ""
   },
   {
    "v": 6,
-   "when": "About 1 AH to 11 AH (in the Prophet's ﷺ lifetime)",
-   "title": "\"Did Allah name me?\"",
-   "art": "ub2_cover",
+   "when": "In Madinah, in the time of the Prophet ﷺ",
+   "title": "Blessings on the Prophet ﷺ",
+   "art": "ms_dusk",
+   "ssrc": "Jami' al-Tirmidhi 2457",
    "quotes": [
     {
-     "ar": "إِنَّ اللَّهَ أَمَرَنِي أَنْ أَقْرَأَ عَلَيْكَ: لَمْ يَكُنِ الَّذِينَ كَفَرُوا",
-     "en": "Allah has commanded me to recite to you: Lam yakunil-ladhina kafaru (Surat al-Bayyinah).",
-     "by": "The Prophet ﷺ (Sahih al-Bukhari 4959, Sahih Muslim 799)"
+     "ar": "إِذًا تُكْفَى هَمَّكَ وَيُغْفَرَ لَكَ ذَنْبُكَ",
+     "en": "Then your worries will be taken care of, and your sin forgiven.",
+     "by": "The Prophet ﷺ (al-Tirmidhi 2457, graded good)"
     }
    ],
-   "kid": "One day the Prophet ﷺ said to Ubayy: {q} Ubayy could hardly believe it, and asked: Did Allah name me? The Prophet ﷺ said: Yes. And Ubayy began to cry with happiness. Imagine Allah mentioning you by name!",
-   "adult": "Anas related that the Prophet ﷺ said to Ubayy: {q} Ubayy asked: and did He name me? He said: yes. And Ubayy wept. (Sahih al-Bukhari 4959.) Anyone whose name was conveyed to the Prophet ﷺ in this way was surely of high standing.",
+   "kid": "Ubayy asked how much of his du'a should be asking Allah to bless the Prophet ﷺ. A quarter? Half? The Prophet ﷺ said: as you wish, and more is better. Ubayy said: all of it! The Prophet ﷺ said: {q}",
+   "adult": "Ubayy said that he often asked Allah to bless the Prophet ﷺ, and asked how much of his supplication to give to this: a quarter, a half, two thirds? Each time he was told: as you wish, and if you add more it is better for you. When he said he would give all of it, the Prophet ﷺ said: {q}",
    "word": [
-    "Bukā'",
-    "Crying. Ubayy cried from joy and awe that Allah had named him."
+    "Du'a",
+    "Asking Allah for something."
    ],
-   "think": "Ubayy cried because Allah had mentioned him. How do you think it feels to be remembered by Allah?",
+   "think": "When can you send blessings on the Prophet ﷺ?",
    "pg": ""
   },
   {
-   "v": 20,
-   "when": "About 11 AH to 22 AH (worked out: after the Prophet ﷺ)",
-   "title": "The sayyid of the Muslims",
-   "art": "ib_council",
+   "v": 8,
+   "when": "In Madinah, in the time of the Prophet ﷺ",
+   "title": "A purse of gold coins",
+   "art": "ar_purses",
+   "ssrc": "Sahih al-Bukhari 2426",
    "quotes": [
     {
-     "en": "The believer has four qualities: if a hardship strikes him, he is patient; if he is given something, he is grateful; if he speaks, he speaks the truth; and if he judges, he is just.",
-     "by": "Ubayy ibn Ka'b (from the English book)"
+     "ar": "عَرِّفْهَا حَوْلًا",
+     "en": "Tell people about it for a year.",
+     "by": "The Prophet ﷺ (Sahih al-Bukhari 2426)"
+    },
+    {
+     "ar": "احْفَظْ وِعَاءَهَا، وَعَدَدَهَا، وَوِكَاءَهَا، فَإِنْ جَاءَ صَاحِبُهَا، وَإِلَّا فَاسْتَمْتِعْ بِهَا",
+     "en": "Remember its bag, how many there are and its string. If its owner comes, give it back. If not, you may use it.",
+     "by": "The Prophet ﷺ (Sahih al-Bukhari 2426)"
     }
    ],
-   "kid": "After the Prophet ﷺ, Ubayy stayed close to the Qur'an and the Sunnah. He was often in the mosque at night, praying or teaching. Umar told the people: Whoever wants to ask about the Qur'an, go to Ubayy! Umar called him the sayyid, the leader, of the Muslims, and Abu Bakr and Umar both asked his advice. People came to him for advice, and he would say: {q} Ubayy lived simply and was always honest with people in charge, fearing only Allah. He passed away in about 22 AH, in the time of Umar.",
-   "adult": "After the Prophet ﷺ died, Ubayy remained firmly attached to the Qur'an and the Sunnah, often found in the mosque at night after Isha, in worship or teaching. Umar told the people that whoever wanted to ask about the Qur'an should go to Ubayy, about inheritance to Zayd ibn Thabit, and about fiqh to Mu'adh ibn Jabal. Umar called him the sayyid of the Muslims, and he was one of the council of men of judgement and knowledge whom Abu Bakr and then Umar consulted. To one who asked for advice he said: take the Book of Allah as your imam, and be content with it as judge. To another he said: {q} He lived simply, was frank with those in authority, and was critical of flattery towards governors, which he felt ruined rulers and ruled alike. He feared a day of strife among the Muslims, and would weep at the verse of Surat al-An'am (6:65) about people being split into factions. He died in about 22 AH, in the caliphate of Umar, as most historians say (others say 30 AH, in the caliphate of Uthman).",
+   "kid": "Ubayy found a purse with a hundred gold coins. He did not just keep it. The Prophet ﷺ told him: {q} He did, but nobody knew it. He came back more than once, and at last the Prophet ﷺ said: {q}",
+   "adult": "Ubayy found a purse holding a hundred dinars and took it to the Prophet ﷺ, who said: {q} He announced it and found no owner, and came back more than once. Then the Prophet ﷺ said: {q} Only after that did Ubayy use it.",
    "word": [
-    "Shukr",
-    "Gratitude: thanking Allah for what He gives."
+    "Honest",
+    "Telling the truth and not taking what belongs to others."
    ],
-   "think": "Ubayy said a believer is patient, grateful, truthful and fair. Which of these four do you want to work on?",
+   "think": "What would you do if you found something?",
+   "pg": ""
+  },
+  {
+   "v": 9,
+   "when": "Collecting zakah",
+   "title": "The big young camel",
+   "art": "us_camel",
+   "ssrc": "Sunan Abi Dawud 1583",
+   "quotes": [],
+   "kid": "The Prophet ﷺ sent Ubayy to collect zakah. One man only had to give a small young camel, but he offered a big, fine one. Ubayy said he could not take more than he was told to. So they went to the Prophet ﷺ, who accepted the gift and prayed for blessing on the man.",
+   "adult": "Sent to collect zakah, Ubayy found that a man owed only a she-camel in its second year. The man offered a large, fat young one instead. Ubayy said he would not take what he had not been ordered to take, and that the man could offer it to the Prophet ﷺ himself. The Prophet ﷺ told him what he owed, said that Allah would reward him if he gave more freely, accepted it and prayed for blessing on his wealth.",
+   "word": [
+    "Zakah",
+    "The share of wealth that Muslims give each year to those who need it."
+   ],
+   "think": "Why is it good to be fair when you are trusted with a job?",
+   "pg": ""
+  },
+  {
+   "v": 14,
+   "when": "Ramadan, in the time of Umar",
+   "title": "One reader for everyone",
+   "art": "ms_lamp",
+   "ssrc": "Sahih al-Bukhari 2010",
+   "quotes": [
+    {
+     "ar": "إِنِّي أَرَى لَوْ جَمَعْتُ هَؤُلَاءِ عَلَى قَارِئٍ وَاحِدٍ لَكَانَ أَمْثَلَ",
+     "en": "I think it would be better if I gathered these people behind one reciter.",
+     "by": "Umar (Sahih al-Bukhari 2010)"
+    }
+   ],
+   "kid": "One Ramadan night, people in the mosque were praying alone or in small groups. Umar said: {q} He chose Ubayy to lead them all.",
+   "adult": "Umar went to the mosque one night in Ramadan and found the people scattered, some praying alone and some in small groups. He said: {q} Then he gathered them behind Ubayy ibn Ka'b, and was pleased to see them praying together.",
+   "word": [
+    "Imam",
+    "The one who leads the prayer."
+   ],
+   "think": "What do you enjoy about praying together?",
+   "pg": ""
+  },
+  {
+   "v": 15,
+   "when": "In the mosque of Madinah",
+   "title": "My dear son",
+   "art": "th_pillar",
+   "ssrc": "Siyar 1/396",
+   "quotes": [
+    {
+     "ar": "يَا بُنَيَّ! لاَ يَسُوْؤُكَ اللهُ",
+     "en": "My dear son, may Allah never let you be upset!",
+     "by": "Ubayy (Siyar 1/396)"
+    },
+    {
+     "ar": "كُوْنُوا فِي الصَّفِّ الَّذِي يَلِيْنِي",
+     "en": "Be in the row that is near me.",
+     "by": "The Prophet ﷺ, as Ubayy told it (Siyar 1/396, its chain graded sound by the modern editor)"
+    }
+   ],
+   "kid": "A young man, Qays, had come to Madinah hoping to meet Ubayy. At prayer a man moved him from the front row and stood there. After the prayer the man said kindly: {q} He explained that the Prophet ﷺ had told them: {q} That man was Ubayy!",
+   "adult": "Qays ibn Ubad came to Madinah longing to meet Ubayy. When the prayer began, a man looked along the front row, knew everyone but him, moved him aside and took his place. Afterwards the man said gently: {q} He had not done it out of ignorance: the Prophet ﷺ had told them: {q} Qays found that the man was Ubayy himself.",
+   "word": [
+    "Row",
+    "A line of people standing side by side."
+   ],
+   "think": "How can you explain something kindly?",
+   "pg": ""
+  },
+  {
+   "v": 18,
+   "when": "In the time of Umar",
+   "title": "The master of the Muslims",
+   "art": "ib_council",
+   "ssrc": "Siyar 1/392 and 1/399",
+   "quotes": [
+    {
+     "ar": "هَذَا سَيِّدُ المُسْلِمِيْنَ؛ أُبَيُّ بنُ كَعْبٍ",
+     "en": "This is the master of the Muslims, Ubayy ibn Ka'b.",
+     "by": "Umar, as it is told (Siyar 1/399)"
+    },
+    {
+     "ar": "اتَّخِذْ كِتَابَ اللهِ إِمَاماً، وَارْضَ بِهِ قَاضِياً وَحَكَماً",
+     "en": "Take the Book of Allah as your guide, and be happy for it to judge and decide.",
+     "by": "Ubayy, as it is told (Siyar 1/392)"
+    }
+   ],
+   "kid": "A man told Umar that this world was worth nothing. A man with white hair said that in this world we do the good deeds Allah rewards. The visitor asked who that was. Umar said: {q} Another man asked Ubayy for advice, and he said: {q}",
+   "adult": "A man spoke to Umar, running down this world. A man with white hair, beard and clothes replied that in it is our provision for the Hereafter, and in it are the deeds we are rewarded for. Asked who he was, Umar said: {q} To a man who wanted advice, Ubayy said: {q}",
+   "word": [
+    "Advice",
+    "Helpful words about what to do."
+   ],
+   "think": "What good deed can you do today?",
+   "pg": ""
+  },
+  {
+   "v": 22,
+   "when": "Madinah, about 22 AH (some say later)",
+   "title": "A sad, windy day",
+   "art": "ib_dusk",
+   "ssrc": "al-Tabaqat of Ibn Sa'd 3/380; Siyar 1/398",
+   "quotes": [
+    {
+     "ar": "قَدْ مَاتَ اليَوْمَ سَيِّدُ المُسْلِمِيْنَ؛ أُبَيُّ بنُ كَعْبٍ",
+     "en": "Today the master of the Muslims has died, Ubayy ibn Ka'b.",
+     "by": "The people of Madinah, as a visitor told it (Siyar 1/398)"
+    }
+   ],
+   "kid": "One windy, dusty day, a visitor saw the streets of Madinah full of people. He asked what had happened. They said: {q}",
+   "adult": "A man called Utayy came to Madinah on a day of wind and dust and saw the people surging through the lanes. When he asked why, he was told: {q} The books differ about the year. al-Dhahabi leaned to 22 AH, in the time of Umar.",
+   "word": [
+    "Remember",
+    "To keep someone in your heart and mind."
+   ],
+   "think": "What would you like people to remember about you?",
    "pg": ""
   }
  ],
  "lessons": [
   {
    "t": "Love the Qur'an",
-   "d": "Ubayy wrote it, memorised it and taught it."
+   "d": "Ubayy wrote it, learnt it and taught it."
   },
   {
-   "t": "Know the greatest verse",
-   "d": "Ayat al-Kursi is the greatest verse of the Qur'an."
+   "t": "Send blessings on the Prophet ﷺ",
+   "d": "It brings great good."
   },
   {
-   "t": "Be honest with leaders",
-   "d": "He feared only Allah."
+   "t": "Be honest with what you find",
+   "d": "He looked for the owner of the purse."
   },
   {
-   "t": "Four qualities of a believer",
-   "d": "Patience, gratitude, truthfulness and fairness."
+   "t": "Be fair with what you are trusted with",
+   "d": "He would not take more than was due."
+  },
+  {
+   "t": "Speak kindly",
+   "d": "He explained gently to the young man."
   }
  ],
  "quiz": [
   {
-   "q": "Which group was Ubayy from?",
+   "q": "What made Ubayy cry?",
    "o": [
-    "The Muhajirun",
-    "The Ansar of Madinah",
-    "Quraysh",
-    "The people of Yemen"
+    "He lost a purse",
+    "Allah had named him to the Prophet ﷺ",
+    "He could not write",
+    "He missed a journey"
    ],
    "a": 1,
-   "why": "He was from the Khazraj tribe."
+   "why": "The Prophet ﷺ was told to recite the Qur'an to him."
   },
   {
-   "q": "Which is the greatest verse of the Qur'an, as Ubayy said?",
+   "q": "Which verse did Ubayy say was the greatest?",
    "o": [
-    "The first verse",
-    "The last verse",
     "Ayat al-Kursi",
-    "The verse of light"
-   ],
-   "a": 2,
-   "why": "The Prophet ﷺ said: may knowledge bring you joy!"
-  },
-  {
-   "q": "Why did Ubayy cry with joy?",
-   "o": [
-    "Allah had named him to the Prophet ﷺ",
-    "He found treasure",
-    "He won a battle",
-    "He became a governor"
+    "The first verse of al-Fatihah",
+    "The last verse of al-Baqarah",
+    "The verse of fasting"
    ],
    "a": 0,
-   "why": "Allah told the Prophet ﷺ to recite to him."
+   "why": "The Prophet ﷺ was happy with his answer."
   },
   {
-   "q": "What did Umar call Ubayy?",
+   "q": "How many gold coins were in the purse he found?",
    "o": [
-    "The sword of Allah",
-    "The trustworthy one",
-    "The truthful one",
-    "The sayyid of the Muslims"
+    "Ten",
+    "Fifty",
+    "A hundred",
+    "A thousand"
+   ],
+   "a": 2,
+   "why": "Al-Bukhari tells it."
+  },
+  {
+   "q": "Who gathered the people behind Ubayy to pray in Ramadan?",
+   "o": [
+    "Abu Bakr",
+    "Uthman",
+    "Ali",
+    "Umar"
    ],
    "a": 3,
-   "why": "He was the leader in knowledge of the Qur'an."
+   "why": "They had been praying in small groups."
+  },
+  {
+   "q": "What did Ubayy do when a man offered a bigger camel for zakah?",
+   "o": [
+    "Took it at once",
+    "Took him to the Prophet ﷺ",
+    "Sent him away",
+    "Kept it for himself"
+   ],
+   "a": 1,
+   "why": "He would not take more than he was told to."
   }
  ],
  "order": [
   {
-   "t": "A scribe of the revelation",
-   "y": "From the Hijrah"
+   "t": "A man who could write",
+   "y": "Before the Hijra"
   },
   {
-   "t": "The greatest verse",
-   "y": "In Madinah"
+   "t": "Hurt at the Trench",
+   "y": "5 AH"
   },
   {
-   "t": "\"Did Allah name me?\"",
-   "y": "In Madinah"
+   "t": "The big young camel",
+   "y": "In the Prophet's ﷺ time"
   },
   {
-   "t": "The sayyid of the Muslims",
-   "y": "After the Prophet ﷺ"
+   "t": "One reader for everyone",
+   "y": "Umar's time"
+  },
+  {
+   "t": "A sad, windy day",
+   "y": "About 22 AH"
   }
  ],
  "orderShow": [
   2,
+  4,
   0,
   3,
   1
- ],
- "src": "Hamid's book",
- "tnote": "Retold in simple words from Abdul Wahid Hamid's English book Companions of the Prophet. Where the Arabic words were found in the books of hadith and seerah, they are shown too."
+ ]
 }
