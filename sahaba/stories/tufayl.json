@@ -6,239 +6,276 @@
  "died": 12,
  "noAge": true,
  "rad": "رضي الله عنه",
- "pages": "15–23",
+ "src": "From Sahih al-Bukhari, Sahih Muslim, the Sira of Ibn Hisham and the classical books of lives",
+ "tnote": "Written from the classical books, in simple words: Sahih al-Bukhari (2937 and 4393), Sahih Muslim (116), the Sira of Ibn Hisham (volume 1, pages 382–385), Siyar A'lam al-Nubala (volume 1, pages 344–346) and al-Tabaqat of Ibn Sa'd. Only the reports in al-Bukhari and Muslim have a sound chain. The rest of his story comes from the early books of history, so it is told as it has been passed down. The books do not say when he was born.",
  "cover": {
   "art": "tf_cover",
-  "kid": "Meet al-Tufayl ibn Amr! He was the chief of the tribe of Daws, a generous man who fed the hungry and kept the frightened safe. He was also a clever poet who knew how much words can do. The Prophet ﷺ made a dua for him: {q} Come and follow his story, one scene at a time.",
-  "adult": "Al-Tufayl ibn Amr ad-Dawsi was the chief of the tribe of Daws in the Jahiliyyah, one of the nobles of the Arabs and one of those counted as men of honour. His cooking pot was never taken down from the fire, and his door was never shut to a night visitor. He fed the hungry, gave safety to the frightened and protected whoever sought his protection. On top of that he was a sharp-minded man of letters and a sensitive poet, who knew the sweet and the bitter of speech, where a word works like magic. At the head of the chapter is the Prophet's ﷺ dua for him: {q} The book gives no year for his birth, so this story does not show his age.",
+  "quotes": [],
+  "kid": "Meet al-Tufayl! He was told not to listen to the Prophet ﷺ, so he put cotton in his ears. Then he decided to listen and think for himself. Come and follow his story.",
+  "adult": "al-Tufayl ibn Amr was a chief and a poet of the tribe of Daws, in the south of Arabia. He became Muslim in Makkah before the Hijra, and called his people to Islam for many years.",
   "facts": [
-   "Chief of the tribe of Daws",
-   "A poet",
-   "Brought his whole tribe to Islam",
-   "Book pages 15–23"
-  ],
-  "quotes": [
-   {
-    "ar": "اللهم اجعل له آية تعينه على ما ينوي من الخير",
-    "en": "O Allah, make for him a sign that helps him with the good he intends.",
-    "by": "The Prophet ﷺ"
-   }
+   "A chief and a poet",
+   "Became Muslim in Makkah",
+   "Called his tribe, Daws",
+   "Died at al-Yamamah"
   ]
  },
  "scenes": [
   {
    "v": -10,
-   "when": "About 10 BH (worked out: in Makkah; the book gives no year)",
-   "pg": "15–16",
+   "when": "In Makkah, before the Hijra",
    "title": "Cotton in his ears",
    "art": "tf_cotton",
-   "kid": "Al-Tufayl left his people's land near the Red Sea and went to Makkah. At that time the Prophet ﷺ was calling people to Allah, and the leaders of Quraysh were trying everything to keep people away from him. When they saw al-Tufayl, a chief and a poet, they welcomed him and gave him the best place to stay. Then they warned him: This man Muhammad has split our people apart. His words are like magic; they come between a father and his son, and a husband and his wife. Do not talk to him or listen to him! They kept telling him strange stories until he made up his mind not to go near the Prophet ﷺ. When he went to the Ka'bah in the morning, he stuffed cotton in his ears so he would not hear a word.",
-   "adult": "Al-Tufayl left the homes of his people in Tihamah (the coastal plain along the Red Sea), heading for Makkah, while the struggle between the noble Messenger ﷺ and the disbelievers of Quraysh was raging: each wanted to win supporters and draw helpers to his side. The Messenger called to his Lord with the weapon of faith and truth, and the disbelievers of Quraysh fought his call with every weapon and kept people away from him by every means. Al-Tufayl found himself entering this battle unprepared and plunging into it without meaning to; he had not come to Makkah for this, and the matter of Muhammad and Quraysh had never crossed his mind. He told it himself: he came to Makkah, and as soon as the leaders of Quraysh saw him they came to him, welcomed him most warmly and gave him the finest lodging. Then their leaders and elders gathered to him and said: Tufayl, you have come to our land, and this man who claims to be a prophet has spoiled our affair, torn our unity and scattered our community. We fear he will do to you and your leadership among your people what he has done to us. So do not speak to the man and do not hear anything from him, for he has words like magic: they separate a son from his father, a brother from his brother, and a wife from her husband. By Allah, they kept telling him his strange news and frightening him about himself and his people with his amazing deeds, until he resolved not to go near him, speak to him or hear anything from him. When he set out in the morning to the Mosque to circle the Ka'bah and seek blessing from its idols, which they used to make pilgrimage to and honour, he stuffed his ears with cotton, fearing that something of Muhammad's words would touch his hearing.",
-   "word": [
-    "Quraysh",
-    "The tribe that led Makkah. Most of its leaders fought against Islam at first."
-   ],
-   "think": "The leaders of Quraysh told al-Tufayl not to listen. Why is it good to hear something for yourself before you judge it?"
-  },
-  {
-   "v": -10,
-   "when": "About 10 BH (worked out: in Makkah; the book gives no year)",
-   "pg": "16–17",
-   "title": "The best words he had ever heard",
-   "art": "zh_kaaba",
+   "ssrc": "The Sira of Ibn Hisham 1/382; Siyar 1/345",
    "quotes": [
     {
-     "ar": "فوالله ما سمعت قولاً أحسن من قوله، ولا رأيت أمراً أعدل من أمره",
-     "en": "By Allah, I had never heard speech more beautiful than his, nor seen a matter more just than his.",
-     "by": "Al-Tufayl"
+     "ar": "وَاللهِ لاَ أَدْخُلُ المَسْجِدَ إِلاَّ وَأَنَا سَادٌّ أُذُنَيَّ",
+     "en": "By Allah, I will not go into the Mosque unless my ears are stopped.",
+     "by": "al-Tufayl, as it is told (Siyar 1/345)"
     }
    ],
-   "kid": "At the Ka'bah, al-Tufayl saw the Prophet ﷺ standing and praying, in a way that was not like their prayer. He found himself moving closer and closer. Even with the cotton, Allah let some of the words reach his ears, and they were beautiful. He said to himself: I am a clever man and a poet. I can tell good words from bad. Why should I not listen? If it is good, I will take it; if it is bad, I will leave it. So he followed the Prophet ﷺ home and told him everything. The Prophet ﷺ told him about Islam and recited Surat al-Ikhlas and Surat al-Falaq to him. Al-Tufayl said: {q} Then he gave the Prophet ﷺ his hand, said the shahada, and became Muslim.",
-   "adult": "But as soon as he entered the Mosque, he found the Prophet ﷺ standing in prayer at the Ka'bah, a prayer unlike theirs and a worship unlike theirs. The sight held him and the worship moved him, and he found himself drawing nearer to him, little by little, without meaning to, until he was close. Allah willed that some of what he said should reach his hearing, and he heard beautiful words. He said to himself: may your mother lose you, Tufayl (an old Arab saying, may your mother lose you to death)! You are a sharp-minded man and a poet; the good is not hidden from you, nor the ugly. What stops you hearing what the man says? If what he brings is good, you will accept it; if it is ugly, you will leave it. He stayed until the Messenger of Allah ﷺ left for his house, followed him, and when he entered he went in after him and said: Muhammad, your people said this and that to me about you. By Allah, they kept frightening me about your matter until I stopped my ears with cotton so as not to hear your words; then Allah refused anything but that I hear some of it, and I found it good. So present your matter to me. He presented his matter to him, and recited to him Surat al-Ikhlas and al-Falaq. Al-Tufayl said: {q} At that he stretched out his hand to him, testified that there is no god but Allah and that Muhammad is the Messenger of Allah, and entered Islam.",
+   "kid": "al-Tufayl came to Makkah. Some men of Quraysh told him not to listen to the Prophet ﷺ. They said it so many times that he said: {q} So he put cotton in his ears!",
+   "adult": "al-Tufayl was a respected chief and a poet. When he came to Makkah, men of Quraysh warned him that the words of the Prophet ﷺ were like magic that split families. They kept on until he said: {q} He stuffed his ears with cotton before he went.",
    "word": [
-    "Shahada",
-    "The words a person says to become Muslim: there is no god but Allah, and Muhammad is the Messenger of Allah."
+    "Warned",
+    "Told to be careful of something."
    ],
-   "think": "Al-Tufayl decided to listen and think for himself. What helped him find the truth?"
+   "think": "Has anyone told you what to think before you found out for yourself?",
+   "pg": ""
   },
   {
    "v": -10,
-   "when": "About 10 BH (worked out: in Makkah; the book gives no year)",
-   "pg": "17–18",
-   "title": "A light on his whip",
-   "art": "tf_whip",
+   "when": "In Makkah",
+   "title": "The finest words he had heard",
+   "art": "zh_kaaba",
+   "ssrc": "The Sira of Ibn Hisham 1/383; Siyar 1/345",
    "quotes": [
     {
-     "ar": "اللهم اجعل له آية",
-     "en": "O Allah, make for him a sign.",
-     "by": "The Prophet ﷺ · from the books of Seerah; no sound hadith found"
+     "ar": "فَإِنْ كَانَ أَمْرُهُ رُشْداً أَخَذْتُ مِنْهُ، وَإِلاَّ اجْتَنَبْتُهُ",
+     "en": "If what he says is right, I will take it. If not, I will leave it.",
+     "by": "al-Tufayl, as it is told (Siyar 1/345)"
     },
     {
-     "ar": "اللهم اجعله في غير وجهي، فإني أخشى أن يظنوا أنها عقوبة وقعت في وجهي لمفارقة دينهم",
-     "en": "O Allah, put it somewhere other than my face, for I fear they will think it is a punishment that has fallen on my face for leaving their religion.",
-     "by": "Al-Tufayl"
+     "ar": "فَنَزَعْتُ الكُرْسُفَةَ، فَلَمْ أَسْمَعْ قَطُّ كَلاَماً أَحْسَنَ مِنْ كَلاَمٍ يَتَكَلَّمُ بِهِ",
+     "en": "So I took out the cotton, and I had never heard words finer than his.",
+     "by": "al-Tufayl, as it is told (Siyar 1/345)"
     }
    ],
-   "kid": "Al-Tufayl stayed in Makkah for a while, learning about Islam and memorising some of the Qur'an. When he decided to go home, he said: O Messenger of Allah, my people listen to me, and I am going back to call them to Islam. Ask Allah to give me a sign to help me. The Prophet ﷺ said: {q} When al-Tufayl reached a high place near his people's homes, a light like a lamp shone between his eyes. He said: {q} So the light moved to the end of his whip. People watched it shining like a hanging lamp as he came down the hill towards them.",
-   "adult": "Al-Tufayl said: then I stayed in Makkah for a time, learning the affairs of Islam and memorising what I could of the Qur'an. When I resolved to return to my people I said: O Messenger of Allah, I am a man obeyed among my clan, and I am going back to them to call them to Islam; so ask Allah to make for me a sign that will be a help to me in what I call them to. He said: {q} He went out to his people, and when he was at a place overlooking their homes, a light like a lamp fell between his eyes. He said: {q} The light moved and fell on the head of his whip, and people began to see that light on his whip like a hanging lamp, while he came down to them from the hill pass.",
+   "kid": "He saw the Prophet ﷺ praying by the Ka'bah, and some words reached him. Then he thought: I am not silly! I know good from bad. He said to himself: {q} {q} He followed the Prophet ﷺ home and became Muslim.",
+   "adult": "He found the Prophet ﷺ praying by the Ka'bah and, in spite of the cotton, heard some of what he said. He reasoned that a man of sense could judge words for himself: {q} {q} He followed the Prophet ﷺ to his house, heard the Qur'an and about Islam, and became Muslim.",
    "word": [
-    "Aya",
-    "A sign from Allah. Each verse of the Qur'an is also called an aya."
+    "Listen",
+    "To hear and think about what is said."
    ],
-   "think": "Al-Tufayl did not want the light on his face, in case people thought it was a punishment. Why did he care how they would see it?"
+   "think": "Why is it good to listen before you decide?",
+   "pg": ""
   },
   {
    "v": -10,
-   "when": "About 10 BH (worked out: when he came home; the book gives no year)",
-   "pg": "18–19",
-   "title": "His family believes",
-   "art": "tf_spring",
+   "when": "On the way home",
+   "title": "A light on his whip",
+   "art": "tf_whip",
+   "ssrc": "The Sira of Ibn Hisham 1/383; Siyar 1/346",
    "quotes": [
     {
-     "ar": "بأبي أنت وأمي، أتخشى على الصبية شيئاً من ذي الشرى؟!",
-     "en": "May my father and mother be your ransom! Do you fear anything for the children from Dhu al-Shara?!",
-     "by": "Al-Tufayl's wife"
+     "ar": "اللَّهمّ اجْعَلْ لَهُ آيَةً",
+     "en": "O Allah, give him a sign.",
+     "by": "The Prophet ﷺ, as it is told (Ibn Hisham 1/383)"
+    },
+    {
+     "ar": "فَتَحَوَّلَ فَوَقَعَ فِي رَأْسِ سَوْطِي",
+     "en": "Then it moved, and came to rest on the tip of my whip.",
+     "by": "al-Tufayl, as it is told (Siyar 1/346)"
     }
    ],
-   "kid": "When he got home, his old father came to him. Al-Tufayl told him he had become Muslim. His father said: My son, my religion is your religion! So al-Tufayl taught him, and he became Muslim. Then his wife came, and she said the same. He told her to go and wash in the water near Dhu al-Shara, an idol of their tribe. She was worried: {q} Al-Tufayl said that the idol was only a deaf stone that could not do anything. She washed, and he taught her Islam, and she became Muslim. Then he called the people of Daws, but they were slow, except for Abu Hurayrah, who was the quickest of all to become Muslim.",
-   "adult": "When he came down, his father, an old man, came to him. He said: keep away from me, father, for I am not of you and you are not of me. He said: why, my son? He said: I have become Muslim and followed the religion of Muhammad ﷺ. He said: my son, my religion is your religion. He said: go and wash and purify your clothes, then come so I can teach you what I have been taught. He went and washed and purified his clothes, then came, and he presented Islam to him and he became Muslim. Then his wife came, and he said the same to her: keep away from me, for I am not of you and you are not of me. She said: why, may my father and mother be your ransom? He said: Islam has separated me from you; I have become Muslim and followed the religion of Muhammad ﷺ. She said: then my religion is your religion. He said: then go and purify yourself from the water of Dhu al-Shara (Dhu al-Shara was an idol of Daws, with water around it coming down from the mountain). She said: {q} He said: woe to you and to Dhu al-Shara; I told you to go and wash there away from people, and I guarantee you this deaf stone will do nothing. She went and washed, then came, and he presented Islam to her and she became Muslim. Then he called Daws, but they were slow with him, except Abu Hurayrah, who was the quickest of people to become Muslim.",
+   "kid": "al-Tufayl asked for a sign to help him tell his people. The Prophet ﷺ prayed: {q} It is told that a light like a lamp came between his eyes. He asked for it to be somewhere else. {q} It shone like a hanging lamp!",
+   "adult": "He asked the Prophet ﷺ to pray for a sign that would help him with his people, and it is told that the Prophet ﷺ said: {q} As he came near his home a light like a lamp appeared between his eyes. He feared they would think it a punishment and asked for it elsewhere. {q} He became known as Dhu al-Nur, the man of the light.",
    "word": [
-    "Sanam",
-    "An idol: a statue that people wrongly worshipped."
+    "Sign",
+    "Something that shows a thing is true."
    ],
-   "think": "Al-Tufayl started with his own family. Why is it good to share good things with our family first?"
+   "think": "What helps people trust what you say?",
+   "pg": ""
+  },
+  {
+   "v": -10,
+   "when": "At home with Daws",
+   "title": "His family believes",
+   "art": "tf_spring",
+   "ssrc": "The Sira of Ibn Hisham 1/383–384",
+   "quotes": [
+    {
+     "ar": "أَيْ بُنَيَّ، فَدِينِي دِينُكَ",
+     "en": "My son, your religion is my religion.",
+     "by": "His father, as it is told (Ibn Hisham 1/383)"
+    }
+   ],
+   "kid": "First al-Tufayl told his old father about Islam. His father said: {q} He washed and became Muslim. Then al-Tufayl's wife washed and became Muslim too.",
+   "adult": "He began with his own home. His aged father heard him and answered: {q} He washed, cleaned his clothes, was taught and became Muslim. His wife did the same after him.",
+   "word": [
+    "Family",
+    "The people closest to you."
+   ],
+   "think": "What good thing could you share with your family first?",
+   "pg": ""
   },
   {
    "v": -5,
-   "when": "About 10 BH to 1 BH (worked out: before the Hijra; the book gives no year)",
-   "pg": "19",
+   "when": "When Daws would not listen",
    "title": "O Allah, guide Daws",
-   "art": "zh_kaaba",
+   "art": "hd_dawn",
+   "ssrc": "Sahih al-Bukhari 2937; Sahih Muslim 2524",
    "quotes": [
     {
-     "ar": "ما وراءك يا طفيل؟",
-     "en": "What news do you bring, Tufayl?",
-     "by": "The Prophet ﷺ · from the books of Seerah; no sound hadith found"
+     "ar": "اللَّهُمَّ اهْدِ دَوْسًا وَأْتِ بِهِمْ",
+     "en": "O Allah, guide Daws and bring them.",
+     "by": "The Prophet ﷺ (Sahih al-Bukhari 2937)"
     },
     {
-     "ar": "ارجع إلى قومك وارفق بهم وادعهم إلى الإسلام",
-     "en": "Go back to your people, be gentle with them, and call them to Islam.",
-     "by": "The Prophet ﷺ · from the books of Seerah; no sound hadith found"
+     "ar": "ارْجِعْ إلَى قَوْمِكَ فَادْعُهُمْ وَارْفُقْ بِهِمْ",
+     "en": "Go back to your people, call them, and be gentle with them.",
+     "by": "The Prophet ﷺ, as it is told (Ibn Hisham 1/384)"
     }
    ],
-   "kid": "Al-Tufayl went back to the Prophet ﷺ in Makkah, and Abu Hurayrah was with him. The Prophet ﷺ asked: {q} He said: Their hearts are covered, and they are stubborn in their disbelief. Daws are full of wrongdoing. The Prophet ﷺ stood up, made wudu, prayed, and raised his hands to the sky. Abu Hurayrah said that when he saw this, he was afraid the Prophet ﷺ would pray against his people and they would be destroyed. But the Prophet ﷺ asked Allah to guide Daws and bring them to Islam. Then he turned to al-Tufayl and said: {q}",
-   "adult": "Al-Tufayl said: I came to the Messenger of Allah ﷺ in Makkah, and Abu Hurayrah was with me. The Prophet ﷺ said to me: {q} I said: hearts with coverings on them and strong disbelief; wickedness and disobedience have overcome Daws. The Messenger of Allah ﷺ stood, made wudu, prayed and raised his hands to the sky. Abu Hurayrah said: when I saw that, I feared he would pray against my people and they would be destroyed, and I said: oh, my people! But the Messenger ﷺ asked Allah to guide Daws and bring them (Sahih al-Bukhari 4392). Then he turned to al-Tufayl and said: {q}",
+   "kid": "The people of Daws did not want to listen. al-Tufayl asked the Prophet ﷺ to pray against them. People thought Daws was in trouble! But the Prophet ﷺ prayed: {q} It is told that he also said: {q}",
+   "adult": "Daws were slow to answer. al-Tufayl and his companions came to the Prophet ﷺ saying that Daws had refused, and asked him to pray against them. People said that Daws was ruined, but he prayed for them instead: {q} In the Sira it is also told that he said: {q}",
    "word": [
-    "Rifq",
-    "Gentleness: being kind and soft when you deal with people."
+    "Guide",
+    "To show someone the right way."
    ],
-   "think": "The Prophet ﷺ prayed for Daws to be guided, not destroyed. What does this teach us about how to treat people who are stubborn?"
+   "think": "Who could you make a kind prayer for?",
+   "pg": ""
+  },
+  {
+   "v": -4,
+   "when": "Before the Hijra",
+   "title": "A fortress is offered",
+   "art": "sf_fort",
+   "ssrc": "Sahih Muslim 116",
+   "quotes": [
+    {
+     "ar": "هَلْ لَكَ فِي حِصْنٍ حَصِينٍ وَمَنْعَةٍ",
+     "en": "Would you have a strong fortress and people to protect you?",
+     "by": "al-Tufayl (Sahih Muslim 116)"
+    }
+   ],
+   "kid": "al-Tufayl wanted to keep the Prophet ﷺ safe. Daws had a strong fort. He asked: {q} The Prophet ﷺ did not take it, because Allah had saved that honour for the people of Madinah, the Ansar.",
+   "adult": "He offered the Prophet ﷺ the safety of a fort that belonged to Daws: {q} The Prophet ﷺ did not accept it, because of the honour that Allah had kept for the Ansar.",
+   "word": [
+    "Protect",
+    "To keep someone safe."
+   ],
+   "think": "How can you look after someone?",
+   "pg": ""
   },
   {
    "v": 7,
-   "when": "About 7 AH (worked out: Khaybar)",
-   "pg": "20",
+   "when": "Khaybar, 7 AH",
    "title": "Eighty families",
    "art": "tf_tents",
+   "ssrc": "The Sira of Ibn Hisham 1/385; Sahih al-Bukhari 4393",
    "quotes": [
     {
-     "ar": "يا رسول الله: اجعلنا ميمنتك في كل غزوة تغزوها واجعل شعارنا: مبرور",
-     "en": "O Messenger of Allah, make us your right wing in every battle you fight, and make our call 'Mabrur'.",
-     "by": "Al-Tufayl"
+     "ar": "بِسَبْعِينَ أَوْ ثَمَانِينَ بَيْتًا مِنْ دَوْسٍ",
+     "en": "With seventy or eighty households of Daws.",
+     "by": "al-Tufayl, as it is told (Ibn Hisham 1/385)"
+    },
+    {
+     "ar": "يَا لَيْلَةً مِنْ طُولِهَا وَعَنَائِهَا … عَلَى أَنَّهَا مِنْ دَارَةِ الْكُفْرِ نَجَّتِ",
+     "en": "What a long and weary night! Yet it brought me out of the land of unbelief.",
+     "by": "Abu Hurayrah of Daws, on the road (Sahih al-Bukhari 4393)"
     }
    ],
-   "kid": "Al-Tufayl kept calling his people to Islam, patiently and gently. Meanwhile the Prophet ﷺ moved to Madinah, and the battles of Badr, Uhud and the Trench took place. Then al-Tufayl came to the Prophet ﷺ with eighty families from Daws who had become Muslim, and they were very good Muslims. The Prophet ﷺ was happy with them and gave them a share of what the Muslims won at Khaybar. They said: {q} Mabrur means 'blessed and accepted'.",
-   "adult": "Al-Tufayl said: I stayed in the land of Daws calling them to Islam until the Messenger of Allah ﷺ emigrated to Madinah, and Badr, Uhud and the Trench had passed. Then I came to the Prophet with eighty households of Daws who had become Muslim and whose Islam was good. The Messenger of Allah ﷺ was pleased with us and gave us a share with the Muslims of the spoils of Khaybar (Khaybar was an oasis in the Hijaz where Jews lived). We said: {q}",
+   "kid": "al-Tufayl did not give up. Years later he came to the Prophet ﷺ {q} One man of Daws was Abu Hurayrah. On the road he said: {q}",
+   "adult": "He went on calling his people while Badr, Uhud and the Trench went by. At last he came to Madinah {q} They joined the Prophet ﷺ at Khaybar. Abu Hurayrah, also of Daws, said on his own journey: {q}",
    "word": [
-    "Maymana",
-    "The right side of an army."
+    "Patient",
+    "Carrying on without giving up."
    ],
-   "think": "It took years, but eighty families came with al-Tufayl. Why do you think patience and gentleness worked?"
+   "think": "What good thing is worth waiting years for?",
+   "pg": ""
   },
   {
    "v": 8,
-   "when": "About 8 AH (worked out: after Makkah was opened)",
-   "pg": "20–21",
+   "when": "After the opening of Makkah, 8 AH",
    "title": "The idol with two hands",
    "art": "tf_fire",
+   "ssrc": "The Sira of Ibn Hisham 1/385; al-Tabaqat of Ibn Sa'd 2/119",
    "quotes": [
     {
-     "ar": "يا ذا الكفين لست من عبادكا ... ميلادنا أقدم من ميلادكا ... إني حشوت النار في فؤادكا",
-     "en": "O Dhu al-Kaffayn, I am not one of your worshippers... Our birth is older than yours... I have stuffed the fire into your heart.",
-     "by": "Al-Tufayl, a short poem he chanted"
+     "ar": "يَا ذَا الْكَفَّيْنِ لَسْتُ مِنْ عُبَّادِكَا",
+     "en": "O Dhu al-Kaffayn, I am not one of your worshippers!",
+     "by": "al-Tufayl, as it is told (Ibn Hisham 1/385)"
     }
    ],
-   "kid": "Al-Tufayl stayed with the Prophet ﷺ until Allah opened Makkah for the Muslims. Then he asked: O Messenger of Allah, send me to Dhu al-Kaffayn, the idol of Amr ibn Humama, so I can burn it. The Prophet ﷺ gave him permission, and he went with a group of his people. When the idol's worshippers heard he was going to burn it, men, women and children gathered around, waiting for something bad to happen to him. But al-Tufayl walked up to the idol in front of everyone, lit a fire in it, and chanted: {q} As the fire ate up the idol, it also burned away whatever was left of idol worship in Daws. The whole tribe became Muslim, and good Muslims too.",
-   "adult": "Al-Tufayl said: then I stayed with the Messenger of Allah ﷺ until Allah opened Makkah for him. I said: O Messenger of Allah, send me to Dhu al-Kaffayn, the idol of Amr ibn Humama, so I can burn it. The Prophet gave him permission, and he went to the idol with a group of his people. When he arrived and was about to burn it, women, men and children gathered around him, waiting for harm to strike him, and expecting a thunderbolt to strike him if he did any harm to Dhu al-Kaffayn. But al-Tufayl went up to the idol in full view of its worshippers, began to light the fire in its heart, and chanted: {q} When the fire consumed the idol, it consumed with it what was left of idolatry in Daws; the whole tribe became Muslim, and their Islam was good.",
+   "kid": "Daws used to have an idol called Dhu al-Kaffayn, which means the one with two hands. al-Tufayl asked to go and burn it. As it burned he said: {q} An idol cannot help anyone.",
+   "adult": "After Makkah was opened he asked to be sent against Dhu al-Kaffayn, an idol of his people, which was made of wood. He set fire to it, saying: {q} It is told that those who still held to it saw that it was nothing, and became Muslim.",
    "word": [
-    "Shirk",
-    "Worshipping anything other than Allah, or along with Him."
+    "Idol",
+    "A thing people wrongly worship instead of Allah."
    ],
-   "think": "The people thought the idol would hurt al-Tufayl, but nothing happened. What did that show them?"
+   "think": "Who alone do Muslims pray to?",
+   "pg": ""
   },
   {
    "v": 12,
-   "when": "About 11 AH to 12 AH (worked out: the battle of al-Yamamah)",
-   "pg": "21–22",
-   "title": "The dream on the way",
+   "when": "Al-Yamamah, 12 AH",
+   "title": "The last journey",
    "art": "tf_bird",
+   "ssrc": "The Sira of Ibn Hisham 1/385; Siyar 1/346",
    "quotes": [
     {
-     "ar": "أما حلق رأسي فذلك أنه يقطع، وأما الطائر الذي خرج من فمي فهو روحي، وأما المرأة التي أدخلتني في بطنها فهي الأرض تحفر لي فأدفن في جوفها، وإني لأرجو أن أقتل شهيداً",
-     "en": "As for my head being shaved, that means it will be cut off. As for the bird that came out of my mouth, it is my soul. As for the woman who took me into her belly, she is the earth: it will be dug for me and I will be buried inside it. And I hope to be killed as a martyr.",
-     "by": "Al-Tufayl"
+     "ar": "فَقُتِلَ رَحِمَهُ اللَّهُ شَهِيدًا بِالْيَمَامَةِ",
+     "en": "He was killed as a martyr at al-Yamamah, may Allah have mercy on him.",
+     "by": "Reported by Ibn Hisham (1/385)"
     }
    ],
-   "kid": "Al-Tufayl stayed close to the Prophet ﷺ until the Prophet ﷺ passed away. Then he served Abu Bakr, the new leader, with his own life, his sword and his son. When some tribes left Islam, he went out with the Muslim army to fight the false prophet Musaylimah at al-Yamamah, and his son Amr went too. On the way he had a dream, and asked his friends what it meant. He saw his head shaved, a bird flying out of his mouth, and a woman taking him into her belly, and his son trying hard to reach him but something was in the way. They said: Good. He said: By Allah, I have already worked it out: {q} And his son trying to reach him meant that his son was also seeking martyrdom, and would reach it later.",
-   "adult": "Al-Tufayl ibn Amr ad-Dawsi stayed close to the Messenger of Allah ﷺ after that until the Prophet was taken to the nearness of his Lord. When the caliphate passed after him to his companion al-Siddiq, al-Tufayl put himself, his sword and his son at the obedience of the caliph of the Messenger of Allah. When the wars of the Ridda broke out, al-Tufayl went out in the vanguard of the Muslim army to fight Musaylimah the Liar, with his son Amr. On his way to al-Yamamah he saw a dream and said to his companions: I have seen a dream, so interpret it for me. They said: what did you see? He said: I saw that my head was shaved, that a bird came out of my mouth, that a woman took me into her belly, and that my son Amr kept seeking me eagerly, but a barrier was put between me and him (a barrier was set between us so he could not come in with me). They said: good. He said: as for me, by Allah, I have interpreted it: {q} As for my son seeking me, he means that he is seeking the martyrdom I will be honoured with, if Allah permits; but he will reach it later.",
+   "kid": "After the Prophet ﷺ passed away, al-Tufayl went out with the Muslims. On the way he had a dream, and he understood that he would die as a martyr. {q}",
+   "adult": "He stayed with the Prophet ﷺ until he passed away, then went out with the Muslim army, with his son Amr. It is told that a dream on the way made him expect martyrdom. {q} Some books say that he fell at another battle.",
    "word": [
-    "Ridda",
-    "Leaving Islam. After the Prophet ﷺ died, some tribes turned away, and Abu Bakr fought them."
+    "Martyr",
+    "Someone who dies for the sake of Allah."
    ],
-   "think": "Al-Tufayl hoped to die as a martyr. What did he care about more than this life?"
+   "think": "What would you like to be remembered for?",
+   "pg": ""
   },
   {
    "v": 15,
-   "when": "About 12 AH to 15 AH (worked out: al-Yamamah, then Umar was caliph, then Yarmuk)",
-   "pg": "22–23",
-   "title": "A hand in Paradise",
+   "when": "Under Umar",
+   "title": "A son with one hand",
    "art": "ar_food",
-   "quotes": [
-    {
-     "ar": "والله لا أذوق هذا الطعام حتى تخلطه بيدك المقطوعة... والله ما في القوم أحد بعضه في الجنة إلا أنت",
-     "en": "By Allah, I will not taste this food until you mix it with your cut-off hand... By Allah, there is no one among these people a part of whom is in Paradise except you.",
-     "by": "Umar ibn al-Khattab, to Amr"
-    }
-   ],
-   "kid": "At the battle of al-Yamamah, al-Tufayl fought with all his might until he fell as a martyr. His son Amr kept fighting until he was badly wounded and his right hand was cut off. He went back to Madinah, leaving his father and his hand behind at al-Yamamah. Later, when Umar was the leader, Amr came to him while food was being served. Amr moved away from the food, shy because of his hand. Umar asked: Are you shy because of your hand? He said: Yes. Umar said: {q} He meant his hand. Amr kept dreaming of martyrdom, and at the great battle of Yarmuk he was one of the first to rush forward. He fought until he became a martyr, as his father had hoped for him. May Allah have mercy on al-Tufayl: a martyr, and the father of a martyr.",
-   "adult": "In the battle of al-Yamamah the great Companion al-Tufayl ibn Amr ad-Dawsi did his very utmost, until he fell to the ground a martyr on the battlefield. As for his son Amr, he kept fighting until the wounds weakened him and his right hand was cut off. He returned to Madinah, leaving behind on the land of al-Yamamah his father and his hand. In the caliphate of Umar ibn al-Khattab, Amr ibn al-Tufayl came in to him. Food was brought to al-Faruq while people sat with him, and he invited them to his food, but Amr moved away from it. Al-Faruq said: what is wrong with you? Perhaps you are holding back from the food out of shyness about your hand. He said: yes, O Commander of the Believers. He said: {q} meaning his hand. The dream of martyrdom kept appearing to Amr from the time he lost his father; and when the battle of Yarmuk came (one of the decisive battles of history, in the year 15 AH, in which the Muslims won a great victory over the Romans), Amr rushed to it among the first, and kept fighting until he attained the martyrdom his father had wished for him. May Allah have mercy on al-Tufayl ibn Amr ad-Dawsi: the martyr, and the father of the martyr.",
+   "ssrc": "al-Tabaqat of Ibn Sa'd 4/181",
+   "quotes": [],
+   "kid": "al-Tufayl's son Amr had lost a hand in battle. At a meal he moved away from the food. Umar asked him to come back and stir it with that arm, to honour him.",
+   "adult": "His son Amr was badly hurt at al-Yamamah and lost a hand. It is told that he once drew back from a shared meal because of it, and Umar would not eat until Amr had stirred the food with that arm, saying that no one else there had part of himself already in Paradise. Amr later died as a martyr at al-Yarmuk.",
    "word": [
-    "Shahid",
-    "A martyr: someone who dies fighting for Allah's sake."
+    "Honour",
+    "To show someone great respect."
    ],
-   "think": "Umar made Amr feel honoured, not ashamed, about his hand. How can we make someone feel better when they feel shy about something?"
+   "think": "How can you help someone feel welcome at the table?",
+   "pg": ""
   }
  ],
  "lessons": [
   {
-   "t": "Listen and think for yourself",
-   "d": "Al-Tufayl took the cotton out and judged the words himself."
+   "t": "Listen before you judge",
+   "d": "He took out the cotton and thought for himself."
   },
   {
-   "t": "Start with your family",
-   "d": "His father and his wife were the first he taught."
+   "t": "Start at home",
+   "d": "He told his father and his wife first."
   },
   {
-   "t": "Be gentle and patient",
-   "d": "The Prophet ﷺ prayed for Daws to be guided, and told al-Tufayl to be gentle with them."
+   "t": "Pray for people",
+   "d": "The Prophet ﷺ prayed for Daws, not against them."
   },
   {
-   "t": "Idols cannot help or harm",
-   "d": "He burned Dhu al-Kaffayn, and nothing happened to him."
+   "t": "Do not give up",
+   "d": "He called his people for years."
   },
   {
-   "t": "Make people feel honoured",
-   "d": "Umar turned Amr's cut-off hand into an honour."
+   "t": "Be gentle",
+   "d": "Kind words open hearts."
   }
  ],
  "quiz": [
@@ -251,80 +288,80 @@
     "The Ka'bah was noisy"
    ],
    "a": 1,
-   "why": "Quraysh frightened him into not hearing the Prophet ﷺ."
+   "why": "Quraysh kept warning him."
   },
   {
-   "q": "Which suras did the Prophet ﷺ recite to al-Tufayl?",
+   "q": "What did the Prophet ﷺ pray for Daws?",
    "o": [
-    "Al-Ikhlas and al-Falaq",
-    "Al-Fatihah and al-Nas",
-    "Yasin",
-    "Al-Baqara"
-   ],
-   "a": 0,
-   "why": "He recited Surat al-Ikhlas and al-Falaq."
-  },
-  {
-   "q": "Where did the light finally shine?",
-   "o": [
-    "On his face",
-    "On the Ka'bah",
-    "On the end of his whip",
-    "In his tent"
+    "That they be punished",
+    "That they move away",
+    "That Allah guide them and bring them",
+    "That they become rich"
    ],
    "a": 2,
-   "why": "He asked Allah to move it from his face, and it moved to his whip."
+   "why": "Al-Bukhari and Muslim tell it."
   },
   {
-   "q": "What did the Prophet ﷺ say when al-Tufayl said Daws were stubborn?",
+   "q": "Where is it told that the light came to rest?",
    "o": [
-    "Leave them",
-    "Fight them",
-    "Bring them to Makkah",
-    "O Allah, guide Daws"
+    "On his whip",
+    "On his sword",
+    "On his camel",
+    "On his door"
+   ],
+   "a": 0,
+   "why": "It shone like a hanging lamp."
+  },
+  {
+   "q": "Who of Daws came to the Prophet ﷺ and is very famous for passing on hadith?",
+   "o": [
+    "Bilal",
+    "Anas",
+    "Salman",
+    "Abu Hurayrah"
    ],
    "a": 3,
-   "why": "He prayed: O Allah, guide Daws."
+   "why": "He was from Daws."
   },
   {
-   "q": "How many families came with al-Tufayl to Madinah?",
+   "q": "What did al-Tufayl do to the idol Dhu al-Kaffayn?",
    "o": [
-    "Ten",
-    "Eighty",
-    "Three",
-    "Two hundred"
+    "He sold it",
+    "He burned it",
+    "He hid it",
+    "He painted it"
    ],
    "a": 1,
-   "why": "He came with eighty families of Daws who had become Muslim."
+   "why": "It was made of wood."
   }
  ],
  "order": [
   {
    "t": "Cotton in his ears",
-   "y": "About 10 BH"
+   "y": "In Makkah"
   },
   {
-   "t": "O Allah, guide Daws",
-   "y": "Before the Hijra"
+   "t": "A light on his whip",
+   "y": "Going home"
+  },
+  {
+   "t": "His family believes",
+   "y": "With Daws"
   },
   {
    "t": "Eighty families",
-   "y": "About 7 AH"
+   "y": "7 AH"
   },
   {
-   "t": "The idol with two hands",
-   "y": "About 8 AH"
-  },
-  {
-   "t": "A hand in Paradise",
-   "y": "About 15 AH"
+   "t": "The last journey",
+   "y": "12 AH"
   }
  ],
  "orderShow": [
   3,
-  1,
-  4,
   0,
+  4,
+  1,
   2
  ]
 }

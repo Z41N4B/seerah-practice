@@ -6,178 +6,343 @@
  "died": 45,
  "noAge": true,
  "rad": "رضي الله عنها",
+ "src": "From Sahih al-Bukhari, Sahih Muslim, al-Mustadrak of al-Hakim and the classical books of lives",
+ "tnote": "Written from the classical books, in simple words: Sahih al-Bukhari (1121–1122, 4005, 4679, 4987 and 7015–7016), Sahih Muslim (733 and 2496), Sunan Abi Dawud (2879 and 3887), al-Mustadrak of al-Hakim (volume 4, pages 16–17 and 63), al-Tabaqat of Ibn Sa'd (volume 8, pages 65–69), Siyar A'lam al-Nubala (volume 2, pages 227–231), al-Isti'ab (volume 4, page 1811), al-Isabah (volume 8, pages 86–87) and Fath al-Bari (volume 9, page 16). The books differ about the year she died: 41 or 45 AH.",
  "cover": {
   "art": "hf2_cover",
-  "kid": "Meet Hafsah, the daughter of Umar ibn al-Khattab and a Mother of the Believers! She loved to pray and fast, she could read and write, and she learned the Qur'an carefully. After the Prophet ﷺ, the very first written collection of the whole Qur'an was kept safe in her home. Come and follow her story, one scene at a time.",
-  "adult": "Hafsah, daughter of Umar ibn al-Khattab, grew up in a family that embraced Islam early. She was devoted to prayer and fasting, could read and write, and gave special care to memorising the verses of the Qur'an as they were revealed and reflecting on their meaning. After she was widowed, the Prophet ﷺ married her; and after him, it was in her keeping that the sheets on which the Qur'an had first been gathered were placed, until Uthman had copies made from them for the whole Ummah.",
+  "quotes": [],
+  "kid": "Meet Hafsah, a Mother of the Believers! She learnt to write, she asked good questions, and the pages of the Qur'an were kept safe in her care. Come and follow her story.",
+  "adult": "Hafsah, the daughter of Umar ibn al-Khattab, was an emigrant to Madinah, and after the death of her husband Khunays she married the Prophet ﷺ. The pages on which the Qur'an had been gathered stayed with her after her father.",
   "facts": [
    "Daughter of Umar ibn al-Khattab",
    "A Mother of the Believers",
-   "She kept the first written collection of the Qur'an",
-   "Passed away in about 45 AH"
-  ],
-  "quotes": []
+   "Learnt to write",
+   "Kept the pages of the Qur'an"
+  ]
  },
  "scenes": [
   {
    "v": -18,
-   "when": "About 18 BH (worked out: when the Ka'bah was rebuilt)",
+   "when": "About 18 BH",
    "title": "Born in the house of Umar",
    "art": "zh_kaaba",
-   "kid": "Hafsah was born in Makkah about five years before the Prophet ﷺ received the first revelation, in the year the Ka'bah was rebuilt. Her father was Umar ibn al-Khattab, a strong and famous man. When Hafsah was still young, her father became Muslim, and so did her family. She grew up loving Allah and His Messenger ﷺ, and when she was old enough she married a good Muslim man called Khunays ibn Hudhafah.",
-   "adult": "Hafsah was born about five years before the mission, in the year Quraysh rebuilt the Ka'bah. Her father was Umar ibn al-Khattab, famed for his strength; when he and her family accepted Islam she was still young, and she was raised in a wholly Muslim home. Her uncle Zayd ibn al-Khattab and her brother Abdullah ibn Umar were among the noted Companions. She married Khunays ibn Hudhafah as-Sahmi, who had become Muslim through Abu Bakr and had made the hijrah to Abyssinia; with him she later made the hijrah to Madinah.",
+   "ssrc": "al-Tabaqat of Ibn Sa'd 8/65; Siyar 2/227",
+   "quotes": [],
+   "kid": "Hafsah was born in Makkah. It is told that this was when Quraysh were building the Ka'bah again, five years before the Prophet ﷺ received the first revelation. Her father was Umar ibn al-Khattab.",
+   "adult": "Hafsah was the daughter of Umar ibn al-Khattab and Zaynab bint Maz'un, and the sister of Abd Allah ibn Umar, who was younger than her. It is reported that she was born when Quraysh were rebuilding the Ka'bah, five years before the Prophet ﷺ was sent.",
    "word": [
-    "Usrah",
-    "Family: Hafsah's whole family became Muslim."
+    "Rebuild",
+    "To build something again."
    ],
-   "think": "Hafsah grew up in a home full of faith. What can your family do together to grow closer to Allah?",
+   "think": "What do you know about the time when you were born?",
+   "pg": ""
+  },
+  {
+   "v": 1,
+   "when": "To Madinah",
+   "title": "A new home",
+   "art": "sd_road",
+   "ssrc": "al-Tabaqat of Ibn Sa'd 8/65; al-Isti'ab 4/1811",
+   "quotes": [],
+   "kid": "Hafsah married a good Muslim called Khunays ibn Hudhafah. She left Makkah with the Muslims and made her new home in Madinah.",
+   "adult": "She was married to Khunays ibn Hudhafah al-Sahmi, one of the early Muslims, and she is counted among the women who emigrated. The books say that she made the Hijra to Madinah with him.",
+   "word": [
+    "Emigrate",
+    "To leave your home to live somewhere else."
+   ],
+   "think": "How would you make a new neighbour feel welcome?",
    "pg": ""
   },
   {
    "v": 2,
-   "when": "About 1 AH to 3 AH (worked out: from the Hijrah to after Badr)",
-   "title": "Widowed after Badr",
-   "art": "sd_bows",
-   "kid": "In Madinah, Hafsah worked hard to learn the verses of the Qur'an as they came down, and to understand them. Her husband Khunays fought bravely at the Battle of Badr, but he was badly hurt. Hafsah looked after him lovingly, but he passed away, and Hafsah was left a widow while she was still young.",
-   "adult": "In Madinah, Hafsah made a point of memorising each verse of the Qur'an as it was revealed and reflecting on its meaning. Seven men of her family fought at Badr, among them her father, her uncle Zayd and her husband Khunays, who fought fiercely and was seriously wounded. She nursed him devotedly, but he died of his wounds in Madinah, leaving her a young widow.",
+   "when": "After Badr",
+   "title": "A young widow",
+   "art": "ub_badr",
+   "ssrc": "Sahih al-Bukhari 4005",
+   "quotes": [],
+   "kid": "Khunays was with the Prophet ﷺ at the battle of Badr. Later he died in Madinah. Hafsah was still young, and now she was alone.",
+   "adult": "Khunays fought at Badr and afterwards died in Madinah, leaving Hafsah a widow while she was still young. The books differ on whether he died soon after Badr or later.",
    "word": [
-    "Hifz",
-    "Learning the Qur'an by heart."
+    "Widow",
+    "A woman whose husband has died."
    ],
-   "think": "Hafsah learned each verse as it came down. How can you learn a little of the Qur'an each day?",
+   "think": "How can you help someone who is sad and alone?",
    "pg": ""
   },
   {
    "v": 3,
-   "when": "About 3 AH (worked out: after Badr)",
-   "title": "A secret kept",
+   "when": "3 AH",
+   "title": "A father's care",
    "art": "jh_door",
+   "ssrc": "Sahih al-Bukhari 4005",
    "quotes": [
     {
      "ar": "إِنْ شِئْتَ أَنْكَحْتُكَ حَفْصَةَ بِنْتَ عُمَرَ",
-     "en": "If you wish, I will marry you to Hafsah bint Umar.",
+     "en": "If you wish, I will marry Hafsah, the daughter of Umar, to you.",
      "by": "Umar, to Uthman and then to Abu Bakr (Sahih al-Bukhari 4005)"
     },
     {
-     "ar": "فَإِنَّهُ لَمْ يَمْنَعْنِي أَنْ أَرْجِعَ إِلَيْكَ فِيمَا عَرَضْتَ، إِلَّا أَنِّي قَدْ عَلِمْتُ أَنَّ رَسُولَ اللَّهِ ﷺ قَدْ ذَكَرَهَا، فَلَمْ أَكُنْ لِأُفْشِيَ سِرَّ رَسُولِ اللَّهِ ﷺ",
-     "en": "Nothing stopped me from answering you, except that I knew the Messenger of Allah ﷺ had spoken of her, and I would not give away the secret of the Messenger of Allah ﷺ.",
+     "ar": "لَمْ أَكُنْ لِأُفْشِيَ سِرَّ رَسُولِ اللهِ ﷺ، وَلَوْ تَرَكَهَا لَقَبِلْتُهَا",
+     "en": "I was not going to give away the secret of the Messenger of Allah ﷺ. If he had left her, I would have accepted her.",
      "by": "Abu Bakr, to Umar (Sahih al-Bukhari 4005)"
     }
    ],
-   "kid": "Umar wanted a good husband for his daughter. He went to Uthman and said: {q} Uthman said he did not want to marry just then. Umar asked Abu Bakr the same, but Abu Bakr stayed quiet, and Umar was upset with him. A few days later, the Prophet ﷺ himself asked to marry Hafsah! Then Abu Bakr told Umar: {q} Abu Bakr was a true friend who kept a secret.",
-   "adult": "When Hafsah was widowed, Umar went to Uthman and offered her in marriage: {q} After some nights Uthman said he had decided not to marry for now. Umar went to Abu Bakr with the same offer, but Abu Bakr was silent, and Umar felt more hurt by him than by Uthman. After a few nights the Prophet ﷺ asked for her hand, and Umar married her to him. Then Abu Bakr met Umar and said: perhaps you were hurt when I did not answer you? Umar said yes. Abu Bakr said: {q} And had he not married her, Abu Bakr added, he would have accepted.",
+   "kid": "Umar wanted a good husband for his daughter. He went to Uthman and said: {q} Uthman said not now. Abu Bakr stayed quiet, and Umar was hurt. Later Abu Bakr explained that he knew the Prophet ﷺ had spoken of her: {q}",
+   "adult": "Umar offered his daughter in marriage to Uthman, and then to Abu Bakr: {q} Uthman declined for the time, and Abu Bakr gave no answer, which hurt Umar more. After the Prophet ﷺ had asked for her, Abu Bakr told Umar why he had been silent: {q}",
    "word": [
-    "Sirr",
-    "A secret: something you are trusted to keep."
+    "Secret",
+    "Something you have been trusted not to tell."
    ],
-   "think": "Abu Bakr would not tell a secret, even to his friend Umar. Why is keeping a secret a sign of trust?",
+   "think": "Why is it good to keep a secret you were trusted with?",
+   "pg": ""
+  },
+  {
+   "v": 3,
+   "when": "3 AH",
+   "title": "Mother of the Believers",
+   "art": "zh_door",
+   "ssrc": "Sahih al-Bukhari 4005",
+   "quotes": [
+    {
+     "ar": "ثُمَّ خَطَبَهَا رَسُولُ اللهِ ﷺ فَأَنْكَحْتُهَا إِيَّاهُ",
+     "en": "Then the Messenger of Allah ﷺ asked for her, and I married her to him.",
+     "by": "Umar (Sahih al-Bukhari 4005)"
+    }
+   ],
+   "kid": "Then came wonderful news. Umar said: {q} Hafsah was now the wife of the Prophet ﷺ and a Mother of the Believers.",
+   "adult": "The matter was settled in a way Umar had not expected: {q} Hafsah joined the household of the Prophet ﷺ as one of the Mothers of the Believers.",
+   "word": [
+    "Marry",
+    "To become husband and wife."
+   ],
+   "think": "When has something turned out better than you hoped?",
+   "pg": ""
+  },
+  {
+   "v": 4,
+   "when": "In Madinah",
+   "title": "Learning to write",
+   "art": "zt_tablet",
+   "ssrc": "Sunan Abi Dawud 3887; al-Mustadrak 4/63",
+   "quotes": [],
+   "kid": "A clever woman called al-Shifa taught Hafsah to write. It is told that the Prophet ﷺ asked al-Shifa to teach her a prayer for healing too, just as she had taught her writing.",
+   "adult": "Al-Shifa bint Abd Allah had taught Hafsah to write. It is related that the Prophet ﷺ asked al-Shifa to teach her also a healing prayer, as she had taught her writing. Scholars differ about whether the chain of this report is complete.",
+   "word": [
+    "Write",
+    "To put words down so they can be read."
+   ],
+   "think": "What would you like to learn to write?",
+   "pg": ""
+  },
+  {
+   "v": 6,
+   "when": "After al-Hudaybiyyah",
+   "title": "A good question",
+   "art": "sa_garden",
+   "ssrc": "Sahih Muslim 2496",
+   "quotes": [
+    {
+     "ar": "لَا يَدْخُلُ النَّارَ، إِنْ شَاءَ اللَّهُ، مِنْ أَصْحَابِ الشَّجَرَةِ، أَحَدٌ",
+     "en": "None of those who gave their pledge under the tree will enter the Fire, if Allah wills.",
+     "by": "The Prophet ﷺ (Sahih Muslim 2496)"
+    }
+   ],
+   "kid": "One day at Hafsah's home the Prophet ﷺ spoke about the people who had promised to stand by him under a tree. He said: {q} Hafsah asked him about a verse of the Qur'an, and he answered her with the verse that comes after it.",
+   "adult": "The Prophet ﷺ said in Hafsah's presence: {q} She asked how that fitted with the words of Surat Maryam 19:71, and he answered with the verse that follows it, 19:72. She knew the Qur'an, and she asked when she wished to understand.",
+   "word": [
+    "Understand",
+    "To know what something means."
+   ],
+   "think": "What question would you like to ask about the Qur'an?",
+   "pg": ""
+  },
+  {
+   "v": 7,
+   "when": "In Madinah",
+   "title": "Her brother's dream",
+   "art": "ms_lamp",
+   "ssrc": "Sahih al-Bukhari 1121–1122 and 7015–7016",
+   "quotes": [
+    {
+     "ar": "إِنَّ أَخَاكِ رَجُلٌ صَالِحٌ",
+     "en": "Your brother is a righteous man.",
+     "by": "The Prophet ﷺ, to Hafsah (Sahih al-Bukhari 7016)"
+    },
+    {
+     "ar": "نِعْمَ الرَّجُلُ عَبْدُ اللهِ لَوْ كَانَ يُصَلِّي مِنَ اللَّيْلِ",
+     "en": "What a good man Abd Allah is, if only he would pray at night!",
+     "by": "The Prophet ﷺ (Sahih al-Bukhari 1122)"
+    }
+   ],
+   "kid": "Hafsah's young brother Abdullah had dreams, and he told them to her. She told them to the Prophet ﷺ, who said: {q} After another dream he said: {q} From then on, Abdullah prayed at night.",
+   "adult": "Abd Allah ibn Umar was too shy to bring his dreams to the Prophet ﷺ himself, so he told his sister. To one dream the answer was: {q} To another: {q} After that Abd Allah slept only a little at night.",
+   "word": [
+    "Righteous",
+    "Good and obedient to Allah."
+   ],
+   "think": "How can a sister or brother help you to be better?",
+   "pg": ""
+  },
+  {
+   "v": 10,
+   "when": "In the last year of the Prophet ﷺ",
+   "title": "What she saw",
+   "art": "ah_night",
+   "ssrc": "Sahih Muslim 733",
+   "quotes": [
+    {
+     "ar": "مَا رَأَيْتُ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ صَلَّى فِي سُبْحَتِهِ قَاعِدًا. حَتَّى كَانَ قَبْلَ وَفَاتِهِ بِعَامٍ",
+     "en": "I never saw the Messenger of Allah ﷺ pray his extra prayer sitting down, until a year before he passed away.",
+     "by": "Hafsah (Sahih Muslim 733)"
+    }
+   ],
+   "kid": "Hafsah watched how the Prophet ﷺ prayed, and she told others. She said: {q} He used to recite slowly and clearly.",
+   "adult": "Because she lived in his home, Hafsah could tell the Muslims how the Prophet ﷺ worshipped when others did not see him. She said: {q} She added that he recited a surah slowly and clearly, so that it became longer than one longer than it.",
+   "word": [
+    "Recite",
+    "To read aloud with care."
+   ],
+   "think": "What have you learnt by watching a good person?",
    "pg": ""
   },
   {
    "v": 12,
-   "when": "About 12 AH to 23 AH (worked out: after al-Yamamah, in the time of Abu Bakr and Umar)",
-   "title": "Keeper of the Qur'an",
+   "when": "In Madinah, from 12 AH",
+   "title": "The pages of the Qur'an",
    "art": "zt_scrolls",
+   "ssrc": "Sahih al-Bukhari 4679; Fath al-Bari 9/16",
    "quotes": [
     {
-     "ar": "وَكَانَتِ الصُّحُفُ الَّتِي جُمِعَ فِيهَا القُرْآنُ عِنْدَ أَبِي بَكْرٍ حَتَّى تَوَفَّاهُ اللَّهُ، ثُمَّ عِنْدَ عُمَرَ حَتَّى تَوَفَّاهُ اللَّهُ، ثُمَّ عِنْدَ حَفْصَةَ بِنْتِ عُمَرَ",
-     "en": "The sheets on which the Qur'an had been gathered stayed with Abu Bakr until Allah took him, then with Umar until Allah took him, then with Hafsah bint Umar.",
+     "ar": "وَكَانَتِ الصُّحُفُ الَّتِي جُمِعَ فِيهَا الْقُرْآنُ عِنْدَ أَبِي بَكْرٍ حَتَّى تَوَفَّاهُ اللهُ، ثُمَّ عِنْدَ عُمَرَ حَتَّى تَوَفَّاهُ اللهُ، ثُمَّ عِنْدَ حَفْصَةَ بِنْتِ عُمَرَ",
+     "en": "The pages on which the Qur'an had been gathered stayed with Abu Bakr until Allah took him, then with Umar until Allah took him, then with Hafsah, the daughter of Umar.",
      "by": "Zayd ibn Thabit (Sahih al-Bukhari 4679)"
     }
    ],
-   "kid": "After the Prophet ﷺ passed away, many people who knew the Qur'an by heart were martyred. So Abu Bakr asked Zayd ibn Thabit to collect the whole Qur'an and write it down on sheets. {q} Hafsah kept these precious pages safe in her home.",
-   "adult": "After many who knew the Qur'an by heart fell at al-Yamamah, Abu Bakr had Zayd ibn Thabit gather the whole Qur'an into written sheets. Zayd said: {q} So the Mother of the Believers became the guardian of this first complete written collection.",
+   "kid": "Abu Bakr had the whole Qur'an gathered on pages. {q} She kept them safe.",
+   "adult": "After al-Yamamah, Abu Bakr had Zayd ibn Thabit gather the Qur'an. {q} Ibn Hajar explains that they remained with her because she was the one Umar had entrusted with his affairs.",
    "word": [
-    "Mushaf",
-    "A written copy of the Qur'an."
+    "Gather",
+    "To bring things together."
    ],
-   "think": "Hafsah was trusted to keep the Qur'an safe. How can we take good care of our copy of the Qur'an?",
+   "think": "How do you take care of your copy of the Qur'an?",
    "pg": ""
   },
   {
    "v": 25,
-   "when": "About 25 AH (worked out: in Uthman's caliphate)",
-   "title": "Copies for the whole Ummah",
+   "when": "In Uthman's time",
+   "title": "Lent and returned",
    "art": "zt_pen",
+   "ssrc": "Sahih al-Bukhari 4987",
    "quotes": [
     {
-     "ar": "أَنْ أَرْسِلِي إِلَيْنَا بِالصُّحُفِ نَنْسَخُهَا فِي المَصَاحِفِ، ثُمَّ نَرُدُّهَا إِلَيْكِ",
-     "en": "Send us the sheets, so that we can copy them into books, and then we will return them to you.",
+     "ar": "أَنْ أَرْسِلِي إِلَيْنَا بِالصُّحُفِ نَنْسَخُهَا فِي الْمَصَاحِفِ ثُمَّ نَرُدُّهَا إِلَيْكِ",
+     "en": "Send us the pages so that we can copy them into books, then we will give them back to you.",
      "by": "Uthman, to Hafsah (Sahih al-Bukhari 4987)"
     }
    ],
-   "kid": "Years later, Islam had spread to many lands, and people were reading the Qur'an in different ways. The caliph Uthman wanted everyone to have the same copy. He sent a message to Hafsah: {q} Hafsah sent the pages, and Zayd ibn Thabit and others copied them carefully. Copies were sent to cities all over the Muslim world. Hafsah lived on in Madinah, praying and fasting, and passed away there in about 45 AH.",
-   "adult": "When Hudhayfah ibn al-Yaman saw people in the armies differing over how they read the Qur'an, he urged Uthman to act before the Ummah divided over its Book. Uthman sent to Hafsah: {q} She sent them, and Zayd ibn Thabit, Abdullah ibn az-Zubayr, Sa'id ibn al-As and Abd al-Rahman ibn al-Harith copied them into books, which Uthman sent to every region. Hafsah lived on in Madinah, devoted to prayer and fasting, and died there in about 41 or 45 AH (sources differ).",
+   "kid": "Later, Uthman wanted everyone to have the same copy of the Qur'an. He sent her a message: {q} Hafsah sent the pages. When the copies were made, they were given back to her.",
+   "adult": "When Uthman resolved to have copies of the Qur'an made for the lands of Islam, he wrote to her: {q} She sent them, and when the copying was done he returned the pages to her.",
    "word": [
-    "Ummah",
-    "The whole Muslim community, all over the world."
+    "Lend",
+    "To let someone use something and give it back."
    ],
-   "think": "Because Hafsah kept the pages safe, Muslims everywhere read the same Qur'an. How does it feel to know your Qur'an came down to you so carefully?",
+   "think": "What should you do when you borrow something?",
+   "pg": ""
+  },
+  {
+   "v": 45,
+   "when": "In Madinah, 41 or 45 AH",
+   "title": "Fasting to the end",
+   "art": "jh_grave",
+   "ssrc": "al-Isabah 8/86; Siyar 2/229–230",
+   "quotes": [],
+   "kid": "Hafsah loved to fast and to pray, and she went on fasting till the end of her life. She was buried at al-Baqi in Madinah.",
+   "adult": "Nafi' said that Hafsah did not die until she was fasting without a break, and it is related that Jibril described her as one who fasted much and stood much in prayer. She died in Madinah, in 41 or 45 AH, and was buried at al-Baqi'.",
+   "word": [
+    "Fast",
+    "To stop eating and drinking for a time, for Allah."
+   ],
+   "think": "What good habit would you like to keep all your life?",
    "pg": ""
   }
  ],
  "lessons": [
   {
-   "t": "Learn the Qur'an",
-   "d": "Hafsah learned each verse as it came down."
+   "t": "Keep learning",
+   "d": "She learnt to write."
   },
   {
    "t": "Keep secrets",
-   "d": "Abu Bakr would not tell the Prophet's ﷺ secret."
+   "d": "Abu Bakr would not give one away."
+  },
+  {
+   "t": "Ask to understand",
+   "d": "She asked about a verse."
   },
   {
    "t": "Look after what is trusted to you",
-   "d": "Hafsah kept the Qur'an safe."
+   "d": "The pages stayed safe with her."
   },
   {
-   "t": "Work together",
-   "d": "Many hands copied the Qur'an for everyone."
+   "t": "Keep up good deeds",
+   "d": "She fasted to the end of her life."
   }
  ],
  "quiz": [
   {
    "q": "Who was Hafsah's father?",
    "o": [
-    "Abu Bakr",
     "Umar ibn al-Khattab",
+    "Abu Bakr",
     "Uthman",
     "Ali"
    ],
-   "a": 1,
+   "a": 0,
    "why": "Her brother was Abdullah ibn Umar."
   },
   {
-   "q": "Why did Abu Bakr not answer Umar?",
+   "q": "Who taught her to write?",
    "o": [
-    "He was keeping the Prophet's ﷺ secret",
+    "Zaynab",
+    "Al-Shifa",
+    "Barakah",
+    "Asma"
+   ],
+   "a": 1,
+   "why": "Abu Dawud tells it."
+  },
+  {
+   "q": "Why did Abu Bakr stay silent when Umar offered her to him?",
+   "o": [
     "He was angry",
     "He was travelling",
-    "He was ill"
-   ],
-   "a": 0,
-   "why": "He knew the Prophet ﷺ had spoken of her."
-  },
-  {
-   "q": "What did Hafsah keep safe in her home?",
-   "o": [
-    "A sword",
-    "A golden box",
-    "The first written collection of the Qur'an",
-    "The key of the Ka'bah"
+    "He knew the Prophet ﷺ had spoken of her",
+    "He did not hear"
    ],
    "a": 2,
-   "why": "Abu Bakr had Zayd ibn Thabit gather it."
+   "why": "He would not give away the secret."
   },
   {
-   "q": "Who made copies of the Qur'an from Hafsah's pages?",
+   "q": "What stayed with Hafsah after Umar?",
    "o": [
-    "Abu Bakr",
-    "Mu'awiyah",
-    "Khalid",
-    "Uthman"
+    "His sword",
+    "His house",
+    "His camel",
+    "The pages of the Qur'an"
    ],
    "a": 3,
-   "why": "He sent copies to every region."
+   "why": "Al-Bukhari tells it."
+  },
+  {
+   "q": "Who asked to borrow the pages?",
+   "o": [
+    "Mu'awiyah",
+    "Uthman",
+    "Zayd ibn Harithah",
+    "Bilal"
+   ],
+   "a": 1,
+   "why": "He had copies made and gave them back."
   }
  ],
  "order": [
@@ -186,19 +351,19 @@
    "y": "About 18 BH"
   },
   {
-   "t": "Widowed after Badr",
-   "y": "About 2 AH"
+   "t": "A father's care",
+   "y": "3 AH"
   },
   {
-   "t": "A secret kept",
-   "y": "About 3 AH"
+   "t": "A good question",
+   "y": "After 6 AH"
   },
   {
-   "t": "Keeper of the Qur'an",
-   "y": "After al-Yamamah"
+   "t": "The pages of the Qur'an",
+   "y": "From 12 AH"
   },
   {
-   "t": "Copies for the whole Ummah",
+   "t": "Lent and returned",
    "y": "Uthman's time"
   }
  ],
@@ -208,7 +373,5 @@
   4,
   0,
   2
- ],
- "src": "Great Women of Islam",
- "tnote": "Retold in simple words from Mahmood Ahmad Ghadanfar's English book Great Women of Islam. Where the Arabic words were found in the books of hadith and seerah, they are shown too."
+ ]
 }

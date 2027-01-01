@@ -4,183 +4,388 @@
  "ar": "أسامة بن زيد",
  "born": -7,
  "died": 54,
+ "noAge": true,
  "rad": "رضي الله عنهما",
- "pages": "222–228",
+ "src": "From Sahih al-Bukhari, Sahih Muslim, Siyar A'lam al-Nubala and the classical books of lives",
+ "tnote": "Written from the classical books, in simple words: Sahih al-Bukhari (1669, 3475, 3735, 3737, 4400, 4469 and 6770), Sahih Muslim (96 and 1298), Siyar A'lam al-Nubala (volume 2, pages 496–507), the Sira of Ibn Hisham (volume 2, page 66) and al-Tabaqat of Ibn Sa'd (volume 4, pages 45–54). The books differ about his age, and about the year he died; 54 AH is the view Ibn Abd al-Barr chose. Reports that are not from al-Bukhari or Muslim are told as reports.",
  "cover": {
   "art": "uz_cover",
-  "kid": "Meet Usamah ibn Zayd! He was the son of Zayd ibn Harithah and Umm Ayman, two people very dear to the Prophet ﷺ. The Prophet ﷺ loved little Usamah so much that the Muslims called him 'the beloved, son of the beloved'. When he was not even twenty, the Prophet ﷺ made him the commander of a great army. Years later, Umar ibn al-Khattab said to his own son: {q} Come and follow his story, one scene at a time.",
-  "adult": "At the head of the chapter are words of al-Faruq, Umar ibn al-Khattab, to his son Abdullah: {q} Usamah was the son of Zayd ibn Harithah, the Prophet's ﷺ adopted son before Islam and his beloved, and of Umm Ayman, who had cared for the Prophet ﷺ from his birth.",
+  "quotes": [],
+  "kid": "Meet Usamah! His father was Zayd and his mother was Umm Ayman. The Prophet ﷺ loved him very much, and one day made him leader of an army. Come and follow his story.",
+  "adult": "Usamah ibn Zayd was born in Makkah to two people very close to the Prophet ﷺ: Zayd ibn Harithah and Umm Ayman. He grew up near the Prophet ﷺ and was called the loved one, the son of the loved one.",
   "facts": [
-   "Son of Zayd ibn Harithah",
-   "His mother was Umm Ayman",
-   "The beloved, son of the beloved",
-   "Book pages 222–228"
-  ],
-  "quotes": [
-   {
-    "ar": "إن أبا أسامة كان أحب إلى رسول الله من أبيك، وكان هو أحب إلى رسول الله منك",
-    "en": "Usamah's father was more beloved to the Messenger of Allah than your father, and he was more beloved to the Messenger of Allah than you.",
-    "by": "Umar ibn al-Khattab, to his son Abdullah"
-   }
+   "Born a Muslim in Makkah",
+   "Son of Zayd and Umm Ayman",
+   "Led an army while young",
+   "Loved by the Prophet ﷺ"
   ]
  },
  "scenes": [
   {
    "v": -7,
-   "when": "About 7 BH (the book says: the seventh year before the Hijra)",
-   "pg": "222–223",
+   "when": "In Makkah, before the Hijra",
    "title": "The beloved, son of the beloved",
    "art": "ib_cradle",
-   "quotes": [],
-   "kid": "Seven years before the Hijra, life in Makkah was very hard for the Prophet ﷺ. Quraysh were hurting him and his companions, and he carried the worries of calling people to Allah. Then, one day, a flash of happiness lit up his life: someone came with the good news that Umm Ayman had had a baby boy. The Prophet's ﷺ face shone with joy. Who was this lucky baby? It was Usamah ibn Zayd. His mother, Umm Ayman, had looked after the Prophet ﷺ since he was born, and stayed with him after his mother Aminah died. The Prophet ﷺ loved her deeply. His father was Zayd ibn Harithah, whom the Prophet ﷺ loved most of all people after Islam. The Muslims were so happy at Usamah's birth that they called him: the beloved, son of the beloved.",
-   "adult": "We are now in the seventh year before the Hijra, in Makkah. The Messenger of Allah ﷺ was suffering from the harm of Quraysh to him and his companions whatever he suffered, and carrying of the worries and burdens of the call what turned his life into an unbroken chain of sorrows and calamities. While he was so, a flash of joy shone in his life: the bringer of good news came to tell him that Umm Ayman had given birth to a boy. The features of the Messenger lit up with joy, and his noble face shone with delight. Who was this happy boy who brought all this joy to the Messenger of Allah ﷺ?! He was Usamah ibn Zayd. None of the Companions of the Messenger of Allah ﷺ found his delight at the newborn strange, because of the place of its parents with him. The boy's mother was Baraka the Abyssinian, known by the kunya Umm Ayman. She had been a slave of Aminah bint Wahb, the Messenger's mother; she brought him up in his mother's life and cared for him after her death. He had opened his eyes on the world and knew no mother but her, and he loved her with the deepest, truest love. This was the mother of the fortunate boy. As for his father, he was the beloved (hibb) of the Messenger of Allah ﷺ, Zayd ibn Harithah, his adopted son before Islam, his companion and the keeper of his secret, one of his household and the dearest of people to him after Islam. The Muslims rejoiced at the birth of Usamah ibn Zayd as they had rejoiced at no other baby, because everything that pleased the Prophet pleased them, and everything that brought joy to his heart brought joy to them. So they gave the fortunate boy the title: the beloved, son of the beloved.",
-   "word": [
-    "Hibb",
-    "A beloved: someone loved very much."
+   "ssrc": "Sahih al-Bukhari 3737; al-Tabaqat of Ibn Sa'd 4/45",
+   "quotes": [
+    {
+     "ar": "وَكَانَتْ حَاضِنَةَ النَّبِيِّ",
+     "en": "She had looked after the Prophet ﷺ as a child.",
+     "by": "About Umm Ayman (Sahih al-Bukhari 3737)"
+    }
    ],
-   "think": "Umm Ayman looked after the Prophet ﷺ when he was little. How can we thank the people who look after us?"
+   "kid": "Usamah's mother was Umm Ayman. {q} His father was Zayd. Usamah was born a Muslim in Makkah.",
+   "adult": "His mother Umm Ayman had cared for the Prophet ﷺ from his childhood. {q} His father Zayd was one of the first Muslims. Usamah was born in Islam and never knew any other way.",
+   "word": [
+    "Beloved",
+    "Someone who is loved very much."
+   ],
+   "think": "Who has looked after you since you were small?",
+   "pg": ""
   },
   {
    "v": 4,
-   "when": "About 3 AH to 10 AH (worked out: after al-Hasan was born; the book gives no year)",
-   "pg": "223–224",
+   "when": "In Madinah",
+   "title": "Like father, like son",
+   "art": "sl_road",
+   "ssrc": "Sahih al-Bukhari 6770; Siyar 2/498",
+   "quotes": [
+    {
+     "ar": "إِنَّ هَذِهِ الْأَقْدَامَ بَعْضُهَا مِنْ بَعْضٍ",
+     "en": "These feet belong to one another.",
+     "by": "A man skilled at telling family likeness (Sahih al-Bukhari 6770)"
+    }
+   ],
+   "kid": "Usamah was dark and his father was fair. Some people said unkind things about that. One day a man saw only their feet under a cover, and said: {q} The Prophet ﷺ was so happy that his face shone!",
+   "adult": "Usamah was very dark and Zayd very fair, and some people spoke against his descent. A man known for seeing family likeness saw only the two pairs of feet showing and said: {q} The Messenger of Allah ﷺ came to Aishah delighted, his face shining.",
+   "word": [
+    "Kind",
+    "Gentle and caring in what you say."
+   ],
+   "think": "Why is it wrong to judge people by their colour?",
+   "pg": ""
+  },
+  {
+   "v": 4,
+   "when": "In Madinah",
    "title": "O Allah, I love them both",
    "art": "ib_doorstep",
-   "quotes": [],
-   "kid": "The Muslims were right to call little Usamah 'the beloved'. The Prophet ﷺ loved him so much the whole world could have envied him. Usamah was about the same age as al-Hasan, the son of Fatimah, the Prophet's ﷺ daughter. Al-Hasan had fair skin and looked very like his grandfather ﷺ. Usamah had dark skin and a flat nose, and looked very like his Abyssinian mother. But the Prophet ﷺ never treated them differently. He would sit Usamah on one knee and al-Hasan on the other, hug them both and ask Allah to be merciful to them, because he was merciful to them. Once Usamah tripped on a doorstep and cut his forehead, and it bled. The Prophet ﷺ asked Aishah to wipe away the blood, but she did not feel up to it. So the Prophet ﷺ got up and cleaned the blood from the cut himself, with his own mouth, saying gentle, kind words to make him feel better. Once, Hakim ibn Hizam gave the Prophet ﷺ a fine robe that had belonged to a king of Yemen. The Prophet ﷺ did not accept it as a gift, because Hakim was not yet Muslim; he paid for it. He wore it once, on a Friday, and then gave it to Usamah, who wore it among the young Muhajirun and Ansar.",
-   "adult": "The Muslims were not exaggerating when they gave little Usamah this title, for the Messenger ﷺ loved him with a love the whole world might envy. Usamah was close in age to his grandson al-Hasan, son of Fatimah al-Zahra. Al-Hasan was fair, radiant and wonderfully handsome, closely resembling his grandfather the Messenger of Allah; Usamah was dark-skinned and flat-nosed, closely resembling his Abyssinian mother. But the Messenger ﷺ did not separate them in love: he would take Usamah and put him on one of his thighs, take al-Hasan and put him on his other thigh, then hold them together and ask Allah to have mercy on them, for he had mercy on them (Sahih al-Bukhari 6003). His love for Usamah reached the point that Usamah once tripped on the threshold of the door, his forehead was cut and blood flowed from his wound. The Prophet ﷺ signalled to Aishah to wipe the blood from him, but she could not bring herself to it. So he rose to him and began sucking his wound and spitting out the blood, while soothing him with words overflowing with sweetness and tenderness. (Scholars differ on whether the story of the cut is sound, and the part about Usamah wearing the garment below is from a weak report.) As the Messenger loved Usamah in his childhood, he loved him in his youth. Hakim ibn Hizam, one of the nobles of Quraysh, gave the Messenger of Allah ﷺ a garment he had bought in Yemen for fifty gold dinars, which had belonged to Dhu Yazan, one of their kings. The Messenger of Allah ﷺ refused to accept his gift because he was then an idolater, and took it from him for its price. The noble Prophet wore it once, on a Friday, then took it off and put it on Usamah ibn Zayd, who went about in it among his friends of the young Muhajirun and Ansar.",
-   "word": [
-    "Mahabba",
-    "Love. The Prophet ﷺ loved both boys the same, whatever their colour."
+   "ssrc": "Sahih al-Bukhari 3735; Siyar 2/501",
+   "quotes": [
+    {
+     "ar": "اللَّهُمَّ أَحِبَّهُمَا، فَإِنِّي أُحِبُّهُمَا",
+     "en": "O Allah, love them both, for I love them.",
+     "by": "The Prophet ﷺ (Sahih al-Bukhari 3735)"
+    },
+    {
+     "ar": "يَا عَائِشَةُ، أَحِبِّيْهِ، فَإِنِّي أُحِبُّهُ",
+     "en": "Aishah, love him, for I love him.",
+     "by": "The Prophet ﷺ (Siyar 2/501, graded hasan)"
+    }
    ],
-   "think": "The Prophet ﷺ loved Usamah and al-Hasan the same, though they looked so different. What does that teach us?"
+   "kid": "The Prophet ﷺ would take Usamah and al-Hasan and say: {q} Once he wanted to wipe Usamah's runny nose, and Aishah offered to do it. He said: {q}",
+   "adult": "He would take Usamah together with his grandson al-Hasan and pray: {q} Aishah tells that he was about to wipe the boy's nose when she asked to do it for him, and he said: {q}",
+   "word": [
+    "Love",
+    "Caring very much for someone."
+   ],
+   "think": "How do you show love to people in your family?",
+   "pg": ""
   },
   {
    "v": 5,
-   "when": "About 3 AH to 5 AH (Uhud, then the Trench)",
-   "pg": "224–225",
-   "title": "Standing on tiptoe",
+   "when": "Uhud and the Trench",
+   "title": "Too young to go",
    "art": "zt_sword",
-   "kid": "As Usamah grew up, he showed fine qualities that made him worthy of the Prophet's ﷺ love. He was very clever and very brave, wise, gentle, humble, well-liked, and full of taqwa. On the day of Uhud, Usamah came with some other boys who wanted to fight for Allah. The Prophet ﷺ took some of them and sent back the ones who were too young. Usamah was sent back. He walked away with tears pouring from his eyes, sad that he could not fight under the Prophet's ﷺ banner. At the battle of the Trench, Usamah came again with some boys, and this time he stood up on his tiptoes to look taller, so the Prophet ﷺ would let him join. The Prophet ﷺ felt sorry for him and let him. He carried a sword for Allah when he was fifteen.",
-   "adult": "When Usamah ibn Zayd reached manhood, there appeared in him noble qualities and great traits that made him worthy of the love of the Messenger of Allah ﷺ. He was clever and sharp-witted, extraordinarily brave, wise, putting things in their places, chaste, above low things, friendly and loved by people, God-fearing and scrupulous, loved by Allah. On the day of Uhud, Usamah ibn Zayd came with a group of the Companions' boys wanting to fight in the way of Allah. The Messenger took those of them he took and turned back those he turned back for their young age; Usamah was among those turned back, and he went away with his little eyes overflowing with tears, sad that he could not fight under the banner of the Messenger of Allah. In the battle of the Trench, Usamah came again with a group of the young Companions, and began stretching up on his toes to look taller so the Messenger of Allah would let him. The Prophet felt for him and permitted him, and he carried a sword in jihad in the way of Allah at the age of fifteen.",
-   "word": [
-    "Shaja'a",
-    "Courage: being brave, even when you are afraid."
+   "ssrc": "The Sira of Ibn Hisham 2/66",
+   "quotes": [
+    {
+     "ar": "وَرَدَّ رَسُولُ اللَّهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ: أُسَامَةَ بْنَ زَيْدٍ",
+     "en": "The Messenger of Allah ﷺ sent back Usamah ibn Zayd.",
+     "by": "Reported by Ibn Hisham (2/66)"
+    }
    ],
-   "think": "Usamah cried because he was too young to help. What good things can you do now, at your age?"
+   "kid": "Usamah wanted to help at the battle of Uhud. But he was too young. {q} He had to wait. At the battle of the Trench he was allowed.",
+   "adult": "At Uhud several boys came forward and were judged too young. {q} He sent home Abdullah ibn Umar and others with him, and let them take part at the Trench.",
+   "word": [
+    "Wait",
+    "To be patient until the right time."
+   ],
+   "think": "What are you waiting to be old enough to do?",
+   "pg": ""
   },
   {
    "v": 8,
-   "when": "About 8 AH (worked out: Mu'ta)",
-   "pg": "225–226",
-   "title": "Mu'ta",
+   "when": "Mu'ta, 8 AH",
+   "title": "His father does not come home",
    "art": "zh_mutah",
-   "kid": "At the battle of Mu'ta, Usamah fought under the banner of his father, Zayd ibn Harithah. He was not yet eighteen. With his own eyes he saw his father fall as a martyr. But he did not weaken or give up. He kept fighting under the banner of Ja'far ibn Abi Talib until Ja'far was martyred too, in front of him. Then under the banner of Abdullah ibn Rawaha until he joined his two companions. Then under the banner of Khalid ibn al-Walid, until Khalid saved the small Muslim army from the claws of the Romans. Then Usamah went back to Madinah, hoping for Allah's reward for his father, leaving his pure body in the land of Sham, and riding the very horse his father had been martyred on.",
-   "adult": "On the day of Mu'ta, Usamah fought under the banner of his father Zayd ibn Harithah, while he was under eighteen. He saw with his own eyes where his father fell, and did not weaken or give way, but kept fighting under the banner of Ja'far ibn Abi Talib until he fell in front of him, then under the banner of Abdullah ibn Rawaha until he joined his two companions, then under the banner of Khalid ibn al-Walid, until he rescued the small army from the claws of the Romans. Then Usamah returned to Madinah, counting his father's loss as something to be rewarded for by Allah, leaving his pure body on the borders of Sham, and riding the horse on which he had been martyred.",
+   "ssrc": "al-Tabaqat of Ibn Sa'd 4/46",
+   "quotes": [],
+   "kid": "Usamah's father Zayd died at Mu'ta. It is told that Usamah stood before the Prophet ﷺ, and the Prophet's ﷺ eyes filled with tears.",
+   "adult": "Zayd fell at Mu'ta while leading the army. It is told that when Usamah came to stand before the Prophet ﷺ afterwards, the Prophet's ﷺ eyes filled with tears, and the same happened the next day.",
    "word": [
-    "Liwa'",
-    "A banner or flag carried by the leader of an army."
+    "Comfort",
+    "Helping someone who is sad feel better."
    ],
-   "think": "Usamah lost his father but kept going. Where do you think his strength came from?"
+   "think": "How can you comfort a friend who is sad?",
+   "pg": ""
   },
   {
    "v": 8,
-   "when": "About 8 AH (worked out: Hunayn)",
-   "pg": "225",
-   "title": "Standing firm at Hunayn",
-   "art": "us_valley",
-   "kid": "At the battle of Hunayn, many Muslims ran away in panic at first. But Usamah stood firm next to the Prophet ﷺ, together with al-Abbas, the Prophet's ﷺ uncle, Abu Sufyan ibn al-Harith, his cousin, and six other noble companions. With this small, brave group of believers, the Prophet ﷺ was able to turn his companions' defeat into victory, and protect the Muslims who were running away from the idolaters.",
-   "adult": "On the day of Hunayn, when the Muslims were routed, Usamah ibn Zayd stood firm with al-Abbas, the uncle of the Messenger, Abu Sufyan ibn al-Harith, his cousin, and six others of the noble Companions. With this small, brave, believing band the Messenger ﷺ was able to turn his companions' defeat into victory, and to protect the fleeing Muslims from being caught by the idolaters.",
-   "word": [
-    "Thabat",
-    "Standing firm and not running away."
+   "when": "On an expedition",
+   "title": "Did you open his heart?",
+   "art": "hd_dawn",
+   "ssrc": "Sahih al-Bukhari 4269; Sahih Muslim 96",
+   "quotes": [
+    {
+     "ar": "أَقَالَ: لَا إِلَهَ إِلَّا اللَّهُ وَقَتَلْتَهُ",
+     "en": "Did he say \"There is no god but Allah\", and you killed him?",
+     "by": "The Prophet ﷺ (Sahih Muslim 96)"
+    },
+    {
+     "ar": "أَفَلَا شَقَقْتَ عَنْ قَلْبِهِ حَتَّى تَعْلَمَ أَقَالَهَا أَمْ لَا",
+     "en": "Did you open his heart, to know whether he meant it or not?",
+     "by": "The Prophet ﷺ (Sahih Muslim 96)"
+    }
    ],
-   "think": "Most people ran, but Usamah stayed. Why is it hard to stand firm when others are running?"
+   "kid": "In a battle, Usamah killed an enemy who had just said there is no god but Allah. He thought the man was only afraid. The Prophet ﷺ was very upset: {q} {q} Usamah was very sorry.",
+   "adult": "On an expedition Usamah struck down a man who had said the words of faith as he was overtaken. The Prophet ﷺ asked him: {q} He answered that the man said it out of fear of the weapon. {q} He repeated the matter until Usamah wished that he had only become Muslim that day.",
+   "word": [
+    "Heart",
+    "What a person truly believes inside. Only Allah knows it."
+   ],
+   "think": "Why should we not guess what is in someone's heart?",
+   "pg": ""
+  },
+  {
+   "v": 8,
+   "when": "The opening of Makkah, 8 AH",
+   "title": "Into the Ka'bah",
+   "art": "zh_kaaba",
+   "ssrc": "Sahih al-Bukhari 4400",
+   "quotes": [
+    {
+     "ar": "أَقْبَلَ النَّبِيُّ ﷺ عَامَ الْفَتْحِ وَهُوَ مُرْدِفٌ أُسَامَةَ عَلَى الْقَصْوَاءِ",
+     "en": "The Prophet ﷺ came in the year of the Opening with Usamah riding behind him on al-Qaswa.",
+     "by": "Abdullah ibn Umar (Sahih al-Bukhari 4400)"
+    }
+   ],
+   "kid": "When the Muslims came back to Makkah, who rode behind the Prophet ﷺ? {q} Then Usamah, Bilal and Uthman ibn Talhah went inside the Ka'bah with him.",
+   "adult": "He entered Makkah with the Prophet ﷺ on his camel: {q} The door of the Ka'bah was opened, and the Prophet ﷺ went in with Usamah, Bilal and Uthman ibn Talhah.",
+   "word": [
+    "Honour",
+    "To show someone great respect."
+   ],
+   "think": "How would you feel to be chosen to go with him?",
+   "pg": ""
+  },
+  {
+   "v": 8,
+   "when": "In Makkah",
+   "title": "The same rule for everyone",
+   "art": "ib_council",
+   "ssrc": "Sahih al-Bukhari 3475; Sahih Muslim 1688",
+   "quotes": [
+    {
+     "ar": "أَتَشْفَعُ فِي حَدٍّ مِنْ حُدُودِ اللهِ",
+     "en": "Are you asking me to set aside one of the limits set by Allah?",
+     "by": "The Prophet ﷺ (Sahih al-Bukhari 3475)"
+    },
+    {
+     "ar": "إِنَّمَا أَهْلَكَ الَّذِينَ قَبْلَكُمْ أَنَّهُمْ كَانُوا إِذَا سَرَقَ فِيهِمُ الشَّرِيفُ تَرَكُوهُ وَإِذَا سَرَقَ فِيهِمُ الضَّعِيفُ أَقَامُوا عَلَيْهِ الْحَدَّ",
+     "en": "Those before you were ruined because when a noble person stole they let him go, and when a weak person stole they punished him.",
+     "by": "The Prophet ﷺ (Sahih al-Bukhari 3475)"
+    }
+   ],
+   "kid": "A woman from an important family had stolen. People asked Usamah to plead for her, because the Prophet ﷺ loved him. The Prophet ﷺ said: {q} Then he told everyone: {q}",
+   "adult": "A woman of Makhzum had stolen, and Quraysh sent Usamah, whom the Prophet ﷺ loved, to speak for her. He answered: {q} Then he stood and addressed the people: {q} He made clear that his own family would be treated no differently.",
+   "word": [
+    "Fair",
+    "Treating everyone by the same rule."
+   ],
+   "think": "Is it fair to let off someone just because you like them?",
+   "pg": ""
+  },
+  {
+   "v": 10,
+   "when": "The Farewell Hajj, 10 AH",
+   "title": "Riding from Arafah",
+   "art": "ms_arafa",
+   "ssrc": "Sahih al-Bukhari 1669; Sahih Muslim 1298",
+   "quotes": [
+    {
+     "ar": "الصَّلَاةُ أَمَامَكَ",
+     "en": "The prayer is ahead of you.",
+     "by": "The Prophet ﷺ (Sahih al-Bukhari 1669)"
+    }
+   ],
+   "kid": "At Hajj, Usamah rode behind the Prophet ﷺ again. On the way he asked about the prayer. The Prophet ﷺ said: {q} On another day, someone saw Usamah and Bilal beside him, one of them shading him from the sun.",
+   "adult": "At the Farewell Hajj he rode behind the Prophet ﷺ from Arafah. He poured water for his wudu and asked about the prayer, and was told: {q} A woman of the pilgrims also saw Usamah and Bilal with him, one holding the camel's rein and the other raising a cloth to shade him.",
+   "word": [
+    "Hajj",
+    "The journey to Makkah to worship Allah."
+   ],
+   "think": "What would you like to help with at Hajj?",
+   "pg": ""
   },
   {
    "v": 11,
-   "when": "About 11 AH",
-   "pg": "226",
-   "title": "The last army",
+   "when": "11 AH",
+   "title": "A young man leads the army",
    "art": "uz_cover",
+   "ssrc": "Sahih al-Bukhari 4469; al-Tabaqat of Ibn Sa'd 4/49",
    "quotes": [
     {
-     "ar": "لما ثقل على نبي الله المرض أقبلت عليه وأقبل الناس معي، فدخلت عليه فوجدته قد صمت فما يتكلم من وطأة الداء، فجعل يرفع يده إلى السماء ثم يضعها علي، فعرفت أنه يدعو لي",
-     "en": "When the illness of the Prophet of Allah grew heavy, I came to him, and the people came with me. I went in to him and found him silent, not speaking because of how heavy the illness was. He began to raise his hand to the sky and then place it on me, and I knew that he was making dua for me.",
-     "by": "Usamah"
+     "ar": "إِنْ تَطْعَُنُوا فِي إِمَارَتِهِ فَقَدْ كُنْتُمْ تَطْعَنُونَ فِي إِمَارَةِ أَبِيهِ مِنْ قَبْلُ",
+     "en": "If you find fault with his leading, you found fault with his father's leading before.",
+     "by": "The Prophet ﷺ (Sahih al-Bukhari 4469)"
+    },
+    {
+     "ar": "وَإِنَّ هَذَا لَمِنْ أَحَبِّ النَّاسِ إِلَيَّ بَعْدَهُ",
+     "en": "And this one is among the dearest people to me after him.",
+     "by": "The Prophet ﷺ (Sahih al-Bukhari 4469)"
     }
    ],
-   "kid": "In the eleventh year after the Hijra, the Prophet ﷺ ordered an army to be prepared to go against the Romans. He put great companions in it, like Abu Bakr, Umar, Sa'd ibn Abi Waqqas and Abu Ubaydah ibn al-Jarrah, and he made Usamah ibn Zayd its commander, though he was not yet twenty. He told him to lead the horses to the edge of al-Balqa and the fort of al-Darum, near Gaza, in the lands of the Romans. While the army was getting ready, the Prophet ﷺ fell ill. When his illness became very bad, the army waited, to know how the Prophet ﷺ was. Usamah said: {q}",
-   "adult": "In the eleventh year of the Hijra, the noble Messenger ordered an army to be prepared to campaign against the Romans. He put in it Abu Bakr, Umar, Sa'd ibn Abi Waqqas, Abu Ubaydah ibn al-Jarrah and others of the senior Companions, and made Usamah ibn Zayd commander of the army, while he was not yet past twenty. He ordered him to tread with the horses the borders of al-Balqa' and the fort of al-Darum, near Gaza, in the lands of the Romans. While the army was preparing, the Messenger of Allah ﷺ fell ill; and when the illness grew severe, the army held back from marching, waiting to see how things would go with the Messenger of Allah ﷺ. Usamah said: {q}",
+   "kid": "The Prophet ﷺ made Usamah the leader of an army. He was still young, and some people did not like it. The Prophet ﷺ said: {q} He said that Zayd had been fit to lead, and: {q}",
+   "adult": "The Prophet ﷺ put him in command of an army in which there were older men. When some found fault, he stood and said: {q} He declared that Zayd had indeed been fit to command and dear to him, and added: {q}",
    "word": [
-    "Amir",
-    "A commander or leader."
+    "Leader",
+    "Someone who guides others."
    ],
-   "think": "Even when he was very ill and could not speak, the Prophet ﷺ made dua for Usamah. What does that show about his love?"
+   "think": "What makes a good leader?",
+   "pg": ""
   },
   {
    "v": 11,
-   "when": "About 11 AH (worked out: after the Prophet ﷺ passed away)",
-   "pg": "226–228",
-   "title": "Abu Bakr walks beside him",
-   "art": "su_road",
+   "when": "The Prophet's ﷺ last illness",
+   "title": "A prayer without words",
+   "art": "ib_mat",
+   "ssrc": "Siyar 2/503; Musnad Ahmad 5/201",
    "quotes": [
     {
-     "ar": "والله لا تنزل، ووالله لا أركب... وما علي أن أغبر قدمي في سبيل الله ساعة؟!",
-     "en": "By Allah, you will not get down, and by Allah, I will not ride... What harm is there in my getting my feet dusty in the way of Allah for an hour?!",
-     "by": "Abu Bakr, to Usamah"
+     "ar": "فَجَعَلَ يَضَعُ يَدَيْهِ عَلَيَّ، ثُمَّ يَرْفَعُهُمَا؛ فَأَعْرِفُ أَنَّهُ يَدْعُو لِي",
+     "en": "He began to put his hands on me and then raise them, and I knew that he was praying for me.",
+     "by": "Usamah (Siyar 2/503)"
     }
    ],
-   "kid": "Soon after, the Prophet ﷺ passed away, and Abu Bakr became the leader of the Muslims. He ordered Usamah's army to set out, just as the Prophet ﷺ had wanted. Some of the Ansar wanted to wait, and asked Umar to talk to Abu Bakr, and to ask for an older man to lead instead of Usamah. Abu Bakr jumped up, very upset, and said: The Messenger of Allah ﷺ made him commander, and you tell me to remove him? By Allah, that will not happen! When the army marched out, led by young Usamah, Abu Bakr walked beside him to see him off, while Usamah was riding. Usamah said: O caliph of the Messenger of Allah, either you ride or I will get down. Abu Bakr said: {q} Then he said: I trust your religion, your amana and the end of your deeds to Allah. Then he leaned towards him and asked: If you think it right to help me by letting Umar stay with me, then let him. And Usamah let Umar stay. Usamah led the army and did everything the Prophet ﷺ had told him. He came back safely on his father's horse with a lot of spoils, and people said: Never has an army been seen that came back safer, with more spoils, than the army of Usamah ibn Zayd.",
-   "adult": "Before long the Messenger left life, the pledge was completed for Abu Bakr, and he ordered Usamah's mission to go ahead. But a group of the Ansar thought the mission should be delayed, and asked Umar ibn al-Khattab to speak to Abu Bakr about that, and said to him: if he refuses anything but going ahead, then tell him from us to put in charge of us a man older than Usamah. As soon as al-Siddiq heard the Ansar's message from Umar, he leapt up, having been sitting, took hold of al-Faruq's beard and said angrily: may your mother lose you and be bereaved of you, Ibn al-Khattab! The Messenger of Allah ﷺ appointed him, and you tell me to remove him?! By Allah, that shall not be. When Umar went back to the people, they asked what he had done. He said: go on, may your mothers lose you; what I met for your sake from the caliph of the Messenger of Allah! When the army set off under its young commander, the caliph of the Messenger of Allah saw it off walking, while Usamah rode. Usamah said: O caliph of the Messenger of Allah, by Allah, either you ride or I will get down. Abu Bakr said: {q} Then he said to Usamah: I entrust to Allah your religion, your trust and the endings of your deeds, and I instruct you to carry out what the Messenger of Allah ordered you. Then he leaned towards him and said: if you see fit to help me with Umar, then permit him to stay with me. Usamah permitted Umar to stay. Usamah ibn Zayd went ahead with the army and carried out all the Messenger of Allah had ordered him: he led the horses of the Muslims over the borders of al-Balqa' and the fort of al-Darum in the land of Palestine, took away the awe of the Romans from the hearts of the Muslims, and paved the way before them to open the lands of Sham and Egypt, and all of North Africa up to the Sea of Darkness. Then Usamah returned, riding the very horse on which his father had been martyred, carrying spoils greater than anyone had estimated, until it was said: never was an army seen that came back safer, or with more spoils, than the army of Usamah ibn Zayd.",
+   "kid": "The army waited because the Prophet ﷺ was very ill. Usamah went to see him. The Prophet ﷺ could not speak. Usamah said: {q}",
+   "adult": "The army was camped outside Madinah when the Prophet's ﷺ illness grew severe, and Usamah came back to him. He could no longer speak. Usamah tells: {q}",
    "word": [
-    "Khalifa",
-    "The caliph: the leader of the Muslims after the Prophet ﷺ."
+    "Dua",
+    "Asking Allah for something."
    ],
-   "think": "Abu Bakr, the leader of all the Muslims, walked while young Usamah rode. What does that teach about respect and humility?"
+   "think": "Who do you pray for?",
+   "pg": ""
+  },
+  {
+   "v": 11,
+   "when": "Under Abu Bakr",
+   "title": "Abu Bakr sends the army",
+   "art": "su_road",
+   "ssrc": "Siyar 2/503; al-Tabari 3/226",
+   "quotes": [
+    {
+     "ar": "لأَنْ تَخْطَفَنِي الطَّيْرُ أَحَبُّ إِلَيَّ مِنْ أَنْ أَبْدَأَ بِشَيْءٍ قَبْلَ أَمْرِ رَسُوْلِ اللهِ -صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ",
+     "en": "By Allah, I would rather be snatched by birds than begin with anything before the command of the Messenger of Allah ﷺ.",
+     "by": "Abu Bakr, reported by Urwah (Siyar 2/503)"
+    }
+   ],
+   "kid": "After the Prophet ﷺ passed away, Abu Bakr became the leader. He sent Usamah's army just as the Prophet ﷺ wanted. {q} It is told that Abu Bakr even walked beside Usamah to see him off.",
+   "adult": "Some thought the army should stay. Abu Bakr would not hold back what the Prophet ﷺ had ordered: {q} He asked Usamah's leave to keep Umar with him. It is also told, through a weak chain, that he walked beside the young commander as he set out.",
+   "word": [
+    "Promise",
+    "Something you keep even when it is hard."
+   ],
+   "think": "Why did Abu Bakr still send the army?",
+   "pg": ""
   },
   {
    "v": 20,
-   "when": "About 13 AH to 23 AH (worked out: Umar was caliph)",
-   "pg": "228",
-   "title": "Welcome, my commander",
+   "when": "Under Umar",
+   "title": "Peace be upon you, commander",
    "art": "ar_coins",
+   "ssrc": "Siyar 2/501",
    "quotes": [
     {
-     "ar": "مرحباً بأميري... لقد أمره علي رسول الله ﷺ",
-     "en": "Welcome, my commander!... The Messenger of Allah ﷺ made him my commander.",
-     "by": "Umar ibn al-Khattab"
+     "ar": "السَّلاَمُ عَلَيْكَ أَيُّهَا الأَمِيْرُ وَرَحْمَةُ اللهِ! تُوُفِّيَ رَسُوْلُ اللهِ -صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ- وَأَنْتَ عَلَيَّ أَمِيْرٌ",
+     "en": "Peace be upon you, commander, and the mercy of Allah! The Messenger of Allah ﷺ passed away while you were my commander.",
+     "by": "Umar, reported in Siyar 2/501"
     }
    ],
-   "kid": "All his life, Usamah was honoured and loved by the Muslims, because they were loyal to the Prophet ﷺ and respected whatever he had honoured. When Umar was the leader, he gave Usamah a bigger allowance from the treasury than he gave his own son Abdullah. Abdullah said: Father, you gave Usamah four thousand and me three thousand, but his father was no better than you, and he is no better than me. Umar said: Far from it! His father was dearer to the Messenger of Allah than your father, and he was dearer to the Messenger of Allah than you. And Abdullah was happy with what he was given. Whenever Umar met Usamah, he would say: {q} If anyone looked surprised, Umar explained that the Prophet ﷺ himself had put Usamah in command over him. May Allah have mercy on these great people. History has not known greater or nobler people than the companions of the Messenger of Allah ﷺ.",
-   "adult": "Usamah ibn Zayd remained, as long as life lasted for him, a man held in great respect and love by the Muslims, out of loyalty to the Messenger of Allah and respect for his person. Al-Faruq set for him a stipend greater than what he set for his own son Abdullah ibn Umar. Abdullah said to his father: father, you set for Usamah four thousand and for me three thousand; his father had no more merit than you, and he has no more merit than me. Al-Faruq said: far from it! His father was dearer to the Messenger of Allah than your father, and he was dearer to the Messenger of Allah than you. And Abdullah ibn Umar was content with the stipend set for him. Whenever Umar ibn al-Khattab met Usamah ibn Zayd, he said: {q} May Allah have mercy on these great souls; history has not known greater, more perfect or nobler than the companions of the Messenger of Allah.",
+   "kid": "Years later, Umar was the leader of all the Muslims. Whenever he met Usamah he said: {q}",
+   "adult": "Umar did not forget. It is reported that whenever he met Usamah he greeted him: {q} He also gave him a larger share than his own son, for the love the Prophet ﷺ had for him.",
    "word": [
-    "Wafa'",
-    "Loyalty: staying true to someone, even after they are gone."
+    "Respect",
+    "Treating someone as important."
    ],
-   "think": "Umar kept honouring Usamah because the Prophet ﷺ had honoured him. How can we stay loyal to the people we love?"
+   "think": "How do you greet people you respect?",
+   "pg": ""
+  },
+  {
+   "v": 37,
+   "when": "When Muslims quarrelled",
+   "title": "He stayed at home",
+   "art": "sa_garden",
+   "ssrc": "Siyar 2/500–501; Sahih Muslim 96",
+   "quotes": [
+    {
+     "ar": "فَكَفَّ يَدَهُ، وَلَزِمَ مَنْزِلَهُ، فَأَحْسَنَ",
+     "en": "He held back his hand and stayed at home, and he did well.",
+     "by": "al-Dhahabi (Siyar 2/501)"
+    }
+   ],
+   "kid": "Later there was a sad time when Muslims quarrelled. Usamah remembered what the Prophet ﷺ had taught him. {q}",
+   "adult": "When fighting broke out among the Muslims, he remembered the man he had killed and what the Prophet ﷺ said to him, and would not take up arms. al-Dhahabi writes: {q}",
+   "word": [
+    "Peace",
+    "Living without fighting."
+   ],
+   "think": "How can you help when friends quarrel?",
+   "pg": ""
+  },
+  {
+   "v": 54,
+   "when": "In Madinah, about 54 AH",
+   "title": "Fasting to old age",
+   "art": "ms_night",
+   "ssrc": "Siyar 2/506; al-Tabaqat of Ibn Sa'd 4/52, 54",
+   "quotes": [
+    {
+     "ar": "كَانَ يَصُوْمُ الاثنِيْنَ وَالخَمِيْسَ",
+     "en": "He used to fast on Mondays and Thursdays.",
+     "by": "Usamah (Siyar 2/506)"
+    }
+   ],
+   "kid": "Even when he was old, Usamah fasted on Mondays and Thursdays. Someone asked why. He said: {q} It is also told that he cut open a costly palm tree because his mother asked for its soft heart.",
+   "adult": "Old and weak, he still fasted on the road to his land. Asked why, he said: {q} It is told too that when palm trees had grown very dear, he cut into one to give his mother its heart, because she never asked him for a thing he could do without his doing it. He died at al-Jurf and was carried to Madinah.",
+   "word": [
+    "Fast",
+    "To go without food and drink from dawn to sunset for Allah."
+   ],
+   "think": "What good habit would you like to keep all your life?",
+   "pg": ""
   }
  ],
  "lessons": [
   {
-   "t": "Love does not look at colour",
-   "d": "The Prophet ﷺ loved Usamah and al-Hasan the same."
+   "t": "Do not judge by looks",
+   "d": "Usamah and Zayd were father and son."
   },
   {
-   "t": "Thank those who care for you",
-   "d": "Umm Ayman cared for the Prophet ﷺ, and he loved her deeply."
+   "t": "Do not guess hearts",
+   "d": "Only Allah knows what is inside."
   },
   {
-   "t": "Keep trying",
-   "d": "Turned back at Uhud, Usamah stood on tiptoe at the Trench."
+   "t": "Be fair to all",
+   "d": "The same rule is for the strong and the weak."
   },
   {
    "t": "Young people can lead",
-   "d": "The Prophet ﷺ made him commander before he was twenty."
+   "d": "The Prophet ﷺ trusted him."
   },
   {
-   "t": "Be humble",
-   "d": "Abu Bakr walked beside the young commander, and Umar called him \"my commander\"."
+   "t": "Keep good habits",
+   "d": "He fasted even when old."
   }
  ],
  "quiz": [
@@ -193,73 +398,73 @@
     "Aishah"
    ],
    "a": 1,
-   "why": "Umm Ayman looked after the Prophet ﷺ since he was born."
+   "why": "She looked after the Prophet ﷺ as a child."
   },
   {
-   "q": "Who sat on the Prophet's ﷺ other knee with Usamah?",
+   "q": "Who did the Prophet ﷺ hold with Usamah and pray for?",
    "o": [
-    "Al-Hasan",
-    "Ali",
+    "al-Hasan",
     "Anas",
-    "Abdullah ibn Abbas"
+    "Ibn Umar",
+    "Ibn Abbas"
    ],
    "a": 0,
-   "why": "He said: O Allah, I love them both, so love them."
+   "why": "He asked Allah to love them both."
   },
   {
-   "q": "What did Usamah do at the Trench so he could join?",
+   "q": "Who rode behind the Prophet ﷺ into Makkah?",
    "o": [
-    "He hid in the army",
-    "He brought a bigger sword",
-    "He stood on his tiptoes",
-    "He asked his father"
+    "Bilal",
+    "Ali",
+    "Usamah",
+    "Abu Bakr"
    ],
    "a": 2,
-   "why": "He stretched up to look taller, and the Prophet ﷺ let him join."
+   "why": "Al-Bukhari tells it."
   },
   {
-   "q": "How old was Usamah when he led the army?",
+   "q": "What did Abu Bakr do with the army?",
    "o": [
-    "Forty",
-    "Thirty",
-    "Ten",
-    "Not yet twenty"
+    "Kept it in Madinah",
+    "Gave it to another leader",
+    "Sent it home",
+    "Sent it as the Prophet ﷺ had ordered"
    ],
    "a": 3,
-   "why": "The Prophet ﷺ made him commander when he was not yet twenty."
+   "why": "He would not change the order."
   },
   {
-   "q": "What did Umar say when he met Usamah?",
+   "q": "On which days did Usamah fast?",
    "o": [
-    "Welcome, my commander!",
-    "Go away",
-    "How old are you?",
-    "Where is my son?"
+    "Saturdays and Sundays",
+    "Mondays and Thursdays",
+    "Only Fridays",
+    "Tuesdays and Wednesdays"
    ],
-   "a": 0,
-   "why": "The Prophet ﷺ had made Usamah his commander."
+   "a": 1,
+   "why": "The Prophet ﷺ used to."
   }
  ],
  "order": [
   {
-   "t": "The beloved, son of the beloved",
-   "y": "About 7 BH"
+   "t": "Like father, like son",
+   "y": "In Madinah"
   },
   {
-   "t": "Standing on tiptoe",
-   "y": "About 5 AH"
+   "t": "Into the Ka'bah",
+   "y": "8 AH"
   },
   {
-   "t": "Mu'ta",
-   "y": "About 8 AH"
+   "t": "Riding from Arafah",
+   "y": "10 AH"
   },
   {
-   "t": "The last army",
-   "y": "About 11 AH"
+   "t": "Abu Bakr sends the army",
+   "y": "11 AH"
   },
   {
-   "t": "Welcome, my commander",
-   "y": "In Umar's time"
+   "t": "Fasting to old age",
+   "y": "About 54 AH"
   }
  ],
  "orderShow": [
