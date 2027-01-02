@@ -1,133 +1,363 @@
 {
  "short": "Ibn Awn",
+ "name": "Abdullah ibn Awn",
+ "ar": "عبد الله بن عون",
+ "born": 66,
+ "died": 151,
+ "noAge": true,
+ "rad": "رحمه الله",
+ "src": "From Sahih al-Bukhari, al-Tabaqat of Ibn Sa'd, al-Ma'rifah of al-Fasawi, Hilyat al-Awliya and Siyar A'lam al-Nubala",
+ "tnote": "Written from the classical books, in simple words: Sahih al-Bukhari (5435, 1131, and a chapter heading before 7275), al-Amwal of Ibn Zanjawayh (2135), al-Tabaqat of Ibn Sa'd (volume 7, pages 87 and 193–199), al-Ma'rifah of al-Fasawi (volume 2, pages 248–250), al-Samt of Ibn Abi al-Dunya (741), Akhbar al-Shuyukh of al-Marrudhi (363), al-Thiqat of al-Ijli (page 270), Hilyat al-Awliya (volume 3, pages 37–42), Tahdhib al-Kamal (volume 15, pages 394–401) and Siyar A'lam al-Nubala (volume 6, pages 364–375). He did not meet the Prophet ﷺ. He saw Anas ibn Malik, a Companion, but al-Dhahabi and others found no proof that he heard a hadith from him. So the books differ about which generation he belongs to. The hadith here are in al-Bukhari. The reports about his life are in the books of history. Much about his home life comes from Bakkar ibn Muhammad, a nephew of his wife, who knew him well but is weak in hadith. What comes only from him is told here as \"it is told\": giving in secret, never swearing an oath, his fasting, his dream and his last illness. The report about his mother is weak too, because the men who told it are not named. The report about his shops and the one about his grandfather are also told as \"it is told\", because someone in the chain is not well known. So are his words about the two lines in his record, because no grading was found, and the story about his son, because it has no chain. The saying that the angels never wrote a sin for him comes only from a very weak narrator, so it is left out. Most say he died in 151 AH; some say 150 or 152. Most scenes have no year in the books, so their order here is only a guess.",
  "cover": {
   "art": "tb_ia",
-  "quotes": [
-   {
-    "ar": "صَحِبْتُ ابْنَ عَوْنٍ أَرْبَعًا وَعِشْرِينَ سَنَةً، فَمَا أَعْلَمُ أَنَّ المَلَائِكَةَ كَتَبَتْ عَلَيْهِ خَطِيئَةً",
-    "en": "I was with Ibn Awn for twenty-four years, and I do not know of a single sin the angels wrote against him.",
-    "by": "Kharijah ibn Mus'ab (a report in al-Dhahabi's Siyar A'lam al-Nubala)"
-   }
-  ],
-  "kid": "Meet Abdullah ibn Awn of Basra! He learnt from al-Hasan, Ibn Sirin, al-Sha'bi and many more. He was so good that his friend said: {q} That means he never saw him do anything wrong or speak badly about anyone.",
-  "adult": "Abdullah ibn Awn ibn Artaban al-Muzani of Basra, born in 66 AH, narrated from al-Sha'bi, al-Hasan, Ibn Sirin, al-Qasim, Mujahid and others. Al-Dhahabi said he had no equal in his time in asceticism and righteousness, and Ibn Mahdi said no one in Iraq knew the Sunnah better. Kharijah ibn Mus'ab said: {q}",
+  "quotes": [],
+  "kid": "Meet Abdullah ibn Awn of Basra! When someone upset him, he did not shout. He said, \"May Allah bless you.\" He was brave, but he did not want anyone to know. Come and follow his story.",
+  "adult": "Abdullah ibn Awn was a scholar of Basra who was born in 66 AH. He saw Anas ibn Malik, and he learned from the great teachers who came after the Companions: al-Hasan, Ibn Sirin, al-Qasim, Ibrahim, al-Sha'bi, Mujahid and others. People loved him for his careful teaching, and most of all for how he guarded his tongue.",
   "facts": [
-   "Student of Ibn Sirin and al-Hasan",
-   "Never heard backbiting anyone",
-   "A hidden hero in battle",
-   "Died about 151 AH"
+   "Saw Anas ibn Malik in Basra",
+   "Learned from al-Hasan and Ibn Sirin",
+   "Known for guarding his tongue",
+   "Lived to be eighty-five"
   ]
  },
  "scenes": [
   {
-   "v": 100,
-   "when": "About 90 AH to 151 AH (the book gives no single date)",
-   "title": "The hidden hero",
-   "art": "ib_tents",
-   "kid": "Ibn Awn went to fight in the land of the Romans. A Roman soldier came out and called for someone to fight him one to one. A Muslim rider went out and beat him, then quietly went back into the crowd with his helmet on, so no one would know who he was. A man followed him, and when the rider took off his helmet to wipe his face, it was Ibn Awn! He did not want any praise.",
-   "adult": "Mufaddal ibn Lahiq said: we were in the land of the Romans, and a Roman came out calling for single combat. A man went out and killed him, then went back among the people. I kept close to him to find out who he was, with his helmet on; then he took off the helmet to wipe his face, and it was Ibn Awn.",
-   "word": [
-    "Ikhlas",
-    "Doing good only for Allah."
+   "v": 20,
+   "when": "In the time of Umar, before Ibn Awn was born",
+   "title": "A dua for the children to come",
+   "art": "ar_purses",
+   "ssrc": "al-Amwal of Ibn Zanjawayh 2135; al-Tabaqat of Ibn Sa'd 7/87; Siyar 6/374",
+   "quotes": [
+    {
+     "ar": "بَارَكَ اللَّهُ فِي مَالِكَ وَوَلَدِكَ",
+     "en": "May Allah bless you in your money and your children.",
+     "by": "Umar ibn al-Khattab, to Ibn Awn's grandfather, as it is told (al-Amwal 2135)"
+    }
    ],
+   "kid": "Ibn Awn's grandfather was called Artaban. He had been a slave, and then he was set free. He worked and earned some money. It is told that he took his zakah to Umar, the leader of the Muslims. Umar made dua for him: {q} Artaban had no children yet! Later he had a son called Awn, and Awn had a son called Abdullah. That is our Ibn Awn.",
+   "adult": "Ibn Awn passed on this story from his father, from his grandfather Artaban. When Artaban was set free he earned some money, and he brought its zakah to Umar ibn al-Khattab. Ibn Sa'd tells that Artaban asked him to make dua for his children too. Umar asked if he had any. He said: there will be. Umar said: {q} His grandson became one of the great scholars of Basra.",
+   "word": [
+    "Zakah",
+    "The part of our money that we give to people in need."
+   ],
+   "think": "What dua would you make for your family?",
    "pg": ""
   },
   {
-   "v": 120,
-   "when": "About 90 AH to 151 AH (the book gives no single date)",
-   "title": "He would not speak badly",
-   "art": "ib_council",
-   "kid": "A governor called Bilal had been very unfair to Ibn Awn. Everyone was talking about how bad Bilal was, but Ibn Awn would not join in. He said that a person who keeps talking about how he was wronged can end up being the one in the wrong! He would rather leave it to Allah.",
-   "adult": "People spoke much about Bilal ibn Abi Burdah and his injustice, but Ibn Awn refused to join in, though Bilal had treated him badly; he said a man may be wronged and keep speaking about it until he becomes the wrongdoer. Qurrah ibn Khalid said: we used to marvel at the scrupulousness of Ibn Sirin, until Ibn Awn made us forget it.",
-   "word": [
-    "Hifz al-lisan",
-    "Guarding your tongue."
+   "v": 85,
+   "when": "In Basra; Anas died about 93 AH",
+   "title": "The bowl of pumpkin",
+   "art": "ar_food",
+   "ssrc": "Sahih al-Bukhari 5435; Hilyat al-Awliya 3/41–42",
+   "quotes": [
+    {
+     "ar": "لَا أَزَالُ أُحِبُّ الدُّبَّاءَ بَعْدَمَا رَأَيْتُ رَسُولَ اللهِ ﷺ صَنَعَ مَا صَنَعَ",
+     "en": "I have never stopped loving pumpkin since I saw the Messenger of Allah ﷺ do what he did.",
+     "by": "Anas ibn Malik (Sahih al-Bukhari 5435)"
+    }
    ],
+   "kid": "Ibn Awn lived in Basra. Anas lived there too, and Ibn Awn saw him! When Anas was a boy, he had served the Prophet ﷺ. Ibn Awn learned this story from Anas's grandson. One day a tailor gave the Prophet ﷺ a bowl of food with pumpkin. Anas saw him looking for the pieces of pumpkin, so he put them in front of him. Anas said: {q}",
+   "adult": "Ibn Awn saw Anas ibn Malik in Basra, wearing a turban. But he learned the hadith of Anas from others, such as his grandson Thumamah. Anas said: I was a boy walking with the Messenger of Allah ﷺ. He visited a tailor who served him, and the tailor brought a bowl of food with pumpkin on it. The Prophet ﷺ began to look for the pumpkin, so I gathered it in front of him. {q} Ibn Awn passed this on, and so it reached al-Bukhari, and us.",
+   "word": [
+    "Sunnah",
+    "What the Prophet ﷺ said and did."
+   ],
+   "think": "What do you love because the Prophet ﷺ loved it?",
+   "pg": ""
+  },
+  {
+   "v": 95,
+   "when": "With al-Hasan and Ibn Sirin, before 110 AH",
+   "title": "A teacher with a fan",
+   "art": "jf_home",
+   "ssrc": "Siyar 6/365–366; al-Ma'rifah 2/248; al-Tabaqat of Ibn Sa'd 7/196",
+   "quotes": [
+    {
+     "ar": "أَتَيْتُ مَنْزِلَه فِي يَوْمٍ حَارٍّ، وَلَيْسَ هُوَ فِي مَنْزِلِهِ، فَنِمتُ عَلَى سَرِيْرِه، فَلَقَدِ انْتبَهْتُ وَإِنَّهُ لَيُرَوِّحُنِي",
+     "en": "I went to his house on a hot day, when he was not at home. I slept on his bed. Then I woke up, and there he was, fanning me!",
+     "by": "Ibn Awn, about al-Hasan (Siyar 6/366)"
+    }
+   ],
+   "kid": "Ibn Awn travelled far to learn. But two of his dearest teachers were in Basra: al-Hasan and Ibn Sirin. One very hot day he went to see al-Hasan. {q} The great teacher was keeping his student cool! When Ibn Awn came to rest, al-Hasan dusted the bed for him with his own hand.",
+   "adult": "He learned in Basra, Kufa, Makkah, Madinah and al-Sham. He was very close to al-Hasan al-Basri. He said: {q} He also said that when he came to rest at midday, al-Hasan and Ibn Sirin both kept standing until a bed was ready for him. Once he dreamed that he was walking behind Ibn Sirin in a garden, doing what he did. Ibn Sirin said it meant a man who follows another man and learns good from him.",
+   "word": [
+    "Student",
+    "Someone who learns from a teacher."
+   ],
+   "think": "How can you be kind to a guest?",
+   "pg": ""
+  },
+  {
+   "v": 105,
+   "when": "In the land of the Romans; the year is not told",
+   "title": "The rider with the covered face",
+   "art": "ib_tents",
+   "ssrc": "Siyar 6/368; al-Tabaqat of Ibn Sa'd 7/196",
+   "quotes": [
+    {
+     "ar": "فَوَضَعَ المِغْفَرَ يَمْسَحُ وَجْهَه، فَإِذَا ابْنُ عَوْنٍ",
+     "en": "Then he put down his helmet to wipe his face, and it was Ibn Awn!",
+     "by": "Mufaddal ibn Lahiq, who was there (Siyar 6/368)"
+    }
+   ],
+   "kid": "Once Ibn Awn was with the Muslim army. A strong fighter from the other side came out and called for someone to fight him. A Muslim went out and won. Then he quickly went back into the crowd with his face covered. Who was he? A man called Mufaddal stayed close to find out. {q} He had not told anyone. Allah knew, and that was enough.",
+   "adult": "Mufaddal ibn Lahiq said that they were in the land of the Romans when a Roman fighter came out and called for single combat. One man went out and beat him, then went back in among the people with his helmet on. Mufaddal kept close to him to find out who he was. {q} It is told that he was like this in other things too: when he gave a gift, he gave it secretly, and he did not like people to find out about his good deeds.",
+   "word": [
+    "Sincere",
+    "Doing something good only to please Allah."
+   ],
+   "think": "What good thing could you do without telling anyone?",
+   "pg": ""
+  },
+  {
+   "v": 110,
+   "when": "In Basra; the year is not told",
+   "title": "When his mother called",
+   "art": "ah_door",
+   "ssrc": "Siyar 6/366; Hilyat al-Awliya 3/39",
+   "quotes": [
+    {
+     "ar": "أَنَّ أُمَّهُ نَادَتْهُ، فَأَجَابَهَا، فَعَلاَ صَوْتُهُ صَوْتَهَا، فَأَعتقَ رَقَبَتَيْنِ",
+     "en": "His mother called him and he answered her, and his voice was louder than hers. So he set two slaves free.",
+     "by": "A report about Ibn Awn, as it is told (Siyar 6/366)"
+    }
+   ],
+   "kid": "It is told that one day Ibn Awn's mother called him. He answered, but his voice came out louder than hers. He wanted to make up for it, so he did something very good: {q} Two people were free because he wanted to be gentle with his mother!",
+   "adult": "Allah tells us to speak to our parents with kind and respectful words. It is told that Ibn Awn was very careful about this: {q} We do not have to do what he did. But when we have spoken too loudly to our parents, we can say sorry, and do something good after it.",
+   "word": [
+    "Respect for parents",
+    "Speaking to them gently and helping them."
+   ],
+   "think": "How do you answer when your mother or father calls you?",
+   "pg": ""
+  },
+  {
+   "v": 115,
+   "when": "In Basra; the year is not told",
+   "title": "May Allah bless you",
+   "art": "us_camel",
+   "ssrc": "Siyar 6/366 and 6/370–371; Hilyat al-Awliya 3/39; al-Thiqat of al-Ijli, page 270",
+   "quotes": [
+    {
+     "ar": "كَانَ ابْنُ عَوْنٍ لاَ يَغضَبُ، فَإِذَا أَغضبَهُ رَجُلٌ، قَالَ: بَارَكَ اللهُ فِيْكَ",
+     "en": "Ibn Awn did not get angry. If a man made him angry, he said: \"May Allah bless you.\"",
+     "by": "al-Qa'nabi (Siyar 6/366)"
+    }
+   ],
+   "kid": "What do you say when someone upsets you? {q} He had a camel that he loved. One day a servant hit it and hurt it badly. Everyone thought that now he would be angry! But he said, \"May Allah bless you,\" and he set the servant free. It is told that once he said \"May Allah bless you\" to his own son. His son knew what it meant: his father was very upset!",
+   "adult": "{q} A servant who looked after his camel hit it in the face and badly hurt its eye. He loved that camel, and people thought that if he was ever going to be angry, it would be that day. He said: Subhan Allah, could you not keep away from the face? May Allah bless you. And he set him free. It is told that he once said \"May Allah bless you\" to his son, and someone said: he only said something good to you! The son said: he does not say this to me until he can take no more.",
+   "word": [
+    "Patience",
+    "Staying calm when something is hard."
+   ],
+   "think": "What good words could you say when you feel angry?",
+   "pg": ""
+  },
+  {
+   "v": 121,
+   "when": "In Basra; the year is not told",
+   "title": "Two lines in his book",
+   "art": "ib_council",
+   "ssrc": "al-Samt of Ibn Abi al-Dunya 741; Siyar 6/366 and 6/368–370",
+   "quotes": [
+    {
+     "ar": "فَلَأَنْ يَخْرُجَ مِنْ صَحِيفَتِي لَا إِلَهَ إِلَّا اللَّهُ أَحَبُّ إِلَيَّ مِنْ أَنْ يَخْرُجَ لَعَنَهُ اللَّهُ",
+     "en": "I would love to find \"There is no god but Allah\" in my record, more than to find \"May Allah curse him\".",
+     "by": "Ibn Awn, as it is told (al-Samt 741)"
+    },
+    {
+     "ar": "ذِكْرُ النَّاسِ دَاءٌ، وَذِكْرُ اللهِ دَوَاءٌ",
+     "en": "Talking about people is an illness, and remembering Allah is a cure.",
+     "by": "Ibn Awn (Siyar 6/369)"
+    }
+   ],
+   "kid": "A governor had been very unfair to Ibn Awn. One day people were saying bad things about that governor. Ibn Awn was quiet. They asked him: will you not say something too? He thought about the Day when we will all see the book of our deeds. He said: {q} He also said: {q}",
+   "adult": "The governor Bilal ibn Abi Burdah had treated him unjustly. People began to curse the governor in front of him, and asked why he did not join in. He said that only two sayings would come out of his record on the Day of Resurrection: \"There is no god but Allah\", or a curse on someone. {q} He used to say: {q} A friend of Yunus ibn Ubayd heard him say that he knew a man who had wished for twenty years to have one day as safe as the days of Ibn Awn. It is told that he never swore an oath, and never insulted anyone, not even a sheep or a chicken.",
+   "word": [
+    "Backbiting",
+    "Saying something about a person that they would not like."
+   ],
+   "think": "What can you do when your friends speak badly about someone?",
+   "pg": ""
+  },
+  {
+   "v": 130,
+   "when": "In Basra; the year is not told",
+   "title": "The day the rent is due",
+   "art": "aj_house",
+   "ssrc": "Akhbar al-Shuyukh 363; al-Tabaqat of Ibn Sa'd 7/195; Sifat al-Safwah 2/184",
+   "quotes": [
+    {
+     "ar": "وَأَنَا أَكْرَهُ أَنْ أُرَوِّعَ الْمُسْلِمَ",
+     "en": "And I do not like to frighten a Muslim.",
+     "by": "Ibn Awn, as it is told (Akhbar al-Shuyukh 363)"
+    }
+   ],
+   "kid": "Ibn Awn owned some shops and houses, and people paid him rent. He knew that the start of the month can be a hard day. What if someone does not have the money? They may be afraid to see the owner! He did not want his Muslim brothers to be afraid of him. He said: {q} So it is told that he rented his shops to people of other faiths. Christians and Muslims both lived in the house where he lived.",
+   "adult": "It is told that he rented out shops, but not to Muslims. People asked him why. He said that when the start of the month comes, it worries the one who has to pay. {q} Ahmad ibn Hanbal told this about him too. Ibn Sa'd tells that Christians and Muslims lived in the same house as he did. This was his own careful choice, not a rule for everyone. Islam teaches us to be fair and kind to every neighbour, whatever their faith.",
+   "word": [
+    "Rent",
+    "Money you pay to use a house or a shop that belongs to someone else."
+   ],
+   "think": "How can you make things easier for someone who is worried about money?",
+   "pg": ""
+  },
+  {
+   "v": 140,
+   "when": "Teaching in Basra",
+   "title": "Three things he loved",
+   "art": "ib_books",
+   "ssrc": "Sahih al-Bukhari, before 7275, and 1131; al-Ma'rifah 2/248–250; Siyar 6/366",
+   "quotes": [
+    {
+     "ar": "ثَلَاثٌ أُحِبُّهُنَّ لِنَفْسِي وَلِإِخْوَانِي هَذِهِ السُّنَّةُ أَنْ يَتَعَلَّمُوهَا وَيَسْأَلُوا عَنْهَا وَالْقُرْآنُ أَنْ يَتَفَهَّمُوهُ وَيَسْأَلُوا عَنْهُ وَيَدَعُوا النَّاسَ إِلَّا مِنْ خَيْرٍ",
+     "en": "Three things I love for myself and for my brothers: that they learn this Sunnah and ask about it, that they understand the Qur'an and ask about it, and that they leave people alone, except for good.",
+     "by": "Ibn Awn (Sahih al-Bukhari, chapter heading before 7275)"
+    },
+    {
+     "ar": "إِنِّي خَشِيتُ أَنْ لَا أَكُونَ حَدَّثْتُكَ كَمَا هُوَ عِنْدِي",
+     "en": "I was afraid that I had not told it to you as I have it.",
+     "by": "Ibn Awn, to his student Bishr (al-Ma'rifah 2/250)"
+    }
+   ],
+   "kid": "Now Ibn Awn was a teacher. What did he wish for? {q} He was very careful with hadith. Once he went all the way to a student's home to check that he had told him a hadith correctly. He said: {q} A man once brought his little boy to see Ibn Awn. The boy asked his father who that man was. He said he was like one of the angels!",
+   "adult": "He used to say: {q} He was careful with every word of a hadith. He once came to the home of his student Bishr to hear how Bishr had learned a hadith from him. {q} Hammad ibn Zayd took his little son to sit with him, hoping for his dua, and the child said that he was like one of the angels, or something like that. It is told that he fasted every other day. The Prophet ﷺ said that this was the fasting of the Prophet Dawud, and the fasting that Allah loves most.",
+   "word": [
+    "Hadith",
+    "A report of what the Prophet ﷺ said or did."
+   ],
+   "think": "Which three good things do you wish for yourself and your friends?",
    "pg": ""
   },
   {
    "v": 151,
-   "when": "About 151 AH",
-   "title": "A happy dream",
+   "when": "In Basra, Rajab 151 AH",
+   "title": "The dream he had waited for",
    "art": "ad_dusk",
-   "kid": "Ibn Awn always wished to see the Prophet ﷺ in a dream. He did not see him until a little before he died, and he was so, so happy! He passed away in Basra in about 151 AH.",
-   "adult": "Bakkar ibn Muhammad said: I accompanied him for a long time and never heard him swear an oath, true or false; he smelled good and wore soft clothes, and he longed to see the Prophet ﷺ in a dream, and did not see him until shortly before his death, and was overjoyed. He died in 151 AH.",
-   "word": [
-    "Shawq",
-    "Longing for someone you love."
+   "ssrc": "Siyar 6/368 and 6/371–372; al-Tabaqat of Ibn Sa'd 7/198–199",
+   "quotes": [
+    {
+     "ar": "فَلَمْ يَرَهُ إِلاَّ قَبْلَ مَوْتِه بِيَسِيْرٍ، فَسُرَّ بِذَلِكَ سُرُوْراً شَدِيْداً",
+     "en": "He did not see him until shortly before he died, and that made him very, very happy.",
+     "by": "Bakkar ibn Muhammad, as it is told (Siyar 6/368)"
+    }
    ],
+   "kid": "Ibn Awn loved the Prophet ﷺ, but he was born too late to meet him. It is told that he longed to see him in a dream. He waited and waited, until he was an old man. {q} Then he fell and hurt his leg. He was ill, but he did not complain. He died in Basra in the year 151 AH, remembering Allah. May Allah have mercy on him.",
+   "adult": "Bakkar, a nephew of his wife, told about his last days. Ibn Awn had always longed to see the Prophet ﷺ in a dream. {q} After that he fell on his way down to the little mosque in his house, and his leg was hurt. Bakkar said that he never saw him complain. He left no coins, only two houses, and he had debts. In his will, his debts came first, and then a gift for his relatives in need. He died before dawn, remembering Allah, when he was eighty-five. May Allah have mercy on him.",
+   "word": [
+    "Longing",
+    "Wanting something very much for a long time."
+   ],
+   "think": "How can we show that we love the Prophet ﷺ?",
    "pg": ""
   }
  ],
  "lessons": [
   {
-   "t": "Hide your good deeds",
-   "d": "He hid his face after the fight."
+   "t": "Say something good when you are upset",
+   "d": "He said, \"May Allah bless you.\""
   },
   {
-   "t": "Don't speak badly about people",
-   "d": "Even those who wronged you."
+   "t": "Do good in secret",
+   "d": "He covered his face, so that no one would know him."
+  },
+  {
+   "t": "Guard your tongue",
+   "d": "He did not curse the man who had been unfair to him."
+  },
+  {
+   "t": "Be gentle with your parents",
+   "d": "He did not like his voice to be louder than his mother's."
   },
   {
    "t": "Love the Prophet ﷺ",
-   "d": "He longed to see him."
+   "d": "He longed to see him, and he learned his Sunnah."
   }
  ],
  "quiz": [
   {
-   "q": "Why did Ibn Awn keep his helmet on after the fight?",
+   "q": "What did Ibn Awn say when someone made him angry?",
    "o": [
-    "So no one would praise him",
-    "It was cold",
-    "He forgot",
-    "To look strong"
-   ],
-   "a": 0,
-   "why": "He wanted reward only from Allah."
-  },
-  {
-   "q": "What would Ibn Awn not do?",
-   "o": [
-    "Pray",
-    "Speak badly about people",
-    "Read",
-    "Help others"
-   ],
-   "a": 1,
-   "why": "He guarded his tongue."
-  },
-  {
-   "q": "Who did Ibn Awn wish to see in a dream?",
-   "o": [
-    "A king",
-    "His teacher",
-    "The Prophet ﷺ",
-    "A friend"
+    "Go away",
+    "I will tell the governor",
+    "May Allah bless you",
+    "Nothing is fair"
    ],
    "a": 2,
-   "why": "And he did, before he died."
+   "why": "He chose good words, even when he was upset."
+  },
+  {
+   "q": "What was al-Hasan doing when Ibn Awn woke up?",
+   "o": [
+    "Fanning him",
+    "Reading a letter",
+    "Cooking pumpkin",
+    "Riding a horse"
+   ],
+   "a": 0,
+   "why": "It was a hot day, and the teacher was kind to his student."
+  },
+  {
+   "q": "How did Mufaddal find out who the brave rider was?",
+   "o": [
+    "The rider told everyone",
+    "He saw his horse",
+    "A friend told him",
+    "The rider put down his helmet to wipe his face"
+   ],
+   "a": 3,
+   "why": "Ibn Awn had not wanted anyone to know."
+  },
+  {
+   "q": "What food did Anas love because of the Prophet ﷺ?",
+   "o": [
+    "Bread",
+    "Pumpkin",
+    "Honey",
+    "Grapes"
+   ],
+   "a": 1,
+   "why": "He saw the Prophet ﷺ looking for it in the bowl."
+  },
+  {
+   "q": "What did Ibn Awn long for?",
+   "o": [
+    "A new house",
+    "To be the governor",
+    "To see the Prophet ﷺ in a dream",
+    "A faster camel"
+   ],
+   "a": 2,
+   "why": "It is told that he saw him shortly before he died."
   }
  ],
  "order": [
   {
-   "t": "The hidden hero",
-   "y": "In the land of the Romans"
+   "t": "A dua for the children to come",
+   "y": "In the time of Umar"
   },
   {
-   "t": "A happy dream",
-   "y": "About 151 AH"
+   "t": "A teacher with a fan",
+   "y": "Before 110 AH"
+  },
+  {
+   "t": "Two lines in his book",
+   "y": "After a governor was unfair to him"
+  },
+  {
+   "t": "Three things he loved",
+   "y": "When he was a teacher"
+  },
+  {
+   "t": "The dream he had waited for",
+   "y": "151 AH"
   }
  ],
  "orderShow": [
-  1,
-  0
- ],
- "src": "Hayat al-Tabi'in",
- "tnote": "Retold in simple words from the book حياة التابعين (Hayat al-Tabi'in), Yasir al-Hamadani's selection from Imam al-Dhahabi's سير أعلام النبلاء (Siyar A'lam al-Nubala). These are reports in the books of history, and the Arabic is as the book gives it. All dates are approximate.",
- "born": 66,
- "died": 151,
- "noAge": true,
- "rad": "رحمه الله",
- "name": "Abdullah ibn Awn",
- "ar": "عبد الله بن عون"
+  2,
+  4,
+  0,
+  3,
+  1
+ ]
 }

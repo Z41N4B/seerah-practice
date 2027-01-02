@@ -1,133 +1,398 @@
 {
  "short": "Qatadah",
+ "name": "Qatadah ibn Di'amah",
+ "ar": "قتادة بن دعامة السدوسي",
+ "born": 60,
+ "died": 117,
+ "noAge": true,
+ "rad": "رحمه الله",
+ "src": "From Sahih al-Bukhari, Sahih Muslim, al-Tabaqat of Ibn Sa'd, al-Ma'rifah wa al-Tarikh of al-Fasawi, Hilyat al-Awliya, Tahdhib al-Kamal, Wafayat al-A'yan and Siyar A'lam al-Nubala",
+ "tnote": "Written from the classical books, in simple words: Sahih al-Bukhari (13, 2320, 5045, 6263 and the chapter heading on the stars before 3199), Sahih Muslim (45 and 1553), Siyar A'lam al-Nubala (volume 5, pages 269–283), al-Tabaqat of Ibn Sa'd (volume 7, pages 171–173), al-Ma'rifah wa al-Tarikh of al-Fasawi (volume 2, page 279), Hilyat al-Awliya (volume 2, pages 334–340), Tahdhib al-Kamal (volume 23, pages 498–517) and Wafayat al-A'yan (volume 4, page 85). That he was born blind is in the later books and nobody disagrees. That he went round Basra with no guide has no chain, and another report mentions a man who led him, so it is given as it is told. The story of the man who struck his son was found only in Hilyat al-Awliya. His saying about carving on stone is his own, not a hadith. Scholars trusted his truthfulness and his memory. They also noted that he sometimes did not name the person he heard a report from, and that he held a view about the divine decree (qadar) which they did not accept; al-Dhahabi says that we do not follow him in it, and that his good is not forgotten. The books say he was born in 60 or 61 AH and died in 117 or 118 AH, at about fifty-seven. Most scenes have no date in the books, so the years shown are only a guide.",
  "cover": {
   "art": "tb_qt",
   "quotes": [
    {
-    "ar": "مَا سَمِعَتْ أُذُنَايَ شَيْئًا قَطُّ إِلَّا وَعَاهُ قَلْبِي",
+    "ar": "مَا سَمِعَتْ أُذُنَايَ شَيْئاً قَطُّ إِلاَّ وَعَاهُ قَلْبِي",
     "en": "My ears never heard anything without my heart keeping it.",
-    "by": "Qatadah (a report in al-Dhahabi's Siyar A'lam al-Nubala)"
+    "by": "Qatadah (Siyar 5/276)"
    }
   ],
-  "kid": "Meet Qatadah! He lived in Basra and had an amazing memory. He learnt from the Companion Anas ibn Malik and from great tabi'een like Sa'id ibn al-Musayyib and al-Hasan al-Basri. He said: {q}",
-  "adult": "Qatadah ibn Di'amah al-Sadusi of Basra, born in 60 AH, narrated from Anas ibn Malik, Abdullah ibn Sarjis, Sa'id ibn al-Musayyib, al-Hasan, Ibn Sirin and many others, and became proverbial for the strength and speed of his memory. Imam Ahmad called him the best memoriser of the people of Basra. He said: {q}",
+  "kid": "Meet Qatadah of Basra! He was born blind, and he had one of the best memories of all. He listened, and he remembered. He said: {q}",
+  "adult": "Qatadah ibn Di'amah was a scholar of Basra in the generation after the Companions. He never met the Prophet ﷺ, but he learnt from Anas ibn Malik, who had served him. He was born blind, and people used his memory as an example of how strong a memory can be. He said: {q}",
   "facts": [
-   "Famous for his memory",
+   "A scholar of Basra, born blind",
    "Learnt from Anas ibn Malik",
-   "A great explainer of the Qur'an",
+   "Known for his memory and for explaining the Qur'an",
    "Died about 117 AH"
   ]
  },
  "scenes": [
   {
-   "v": 85,
-   "when": "About 80 AH to 94 AH (worked out: before Sa'id ibn al-Musayyib died)",
-   "title": "A memory like no other",
-   "art": "ms_books",
-   "kid": "Qatadah once heard a whole book of hadith read to him just one time, and he remembered all of it! The great scholar Sa'id ibn al-Musayyib was so amazed by him that he said: I did not think Allah had made anyone like you! Qatadah used to say: Learning when you are young is like carving on a stone. So learn now while you are young!",
-   "adult": "Imam Ahmad said the scroll of Jabir was read to him once and he memorised it. Sa'id ibn al-Musayyib said to him: I did not think Allah had created anyone like you, and: I have seen no one I would rather ask about matters of disagreement than you. Among his sayings: memorising when young is like carving in stone.",
-   "word": [
-    "Hifz",
-    "Learning something by heart."
+   "v": 70,
+   "when": "In Basra, when he was young",
+   "title": "Like carving on stone",
+   "art": "zt_tablet",
+   "ssrc": "Siyar 5/269–270 and 5/275; al-Tabaqat of Ibn Sa'd 7/171",
+   "quotes": [
+    {
+     "ar": "الحِفظُ فِي الصِّغَرِ كَالنَّقشِ فِي الحَجَرِ",
+     "en": "Memorising when you are small is like carving on stone.",
+     "by": "Qatadah, as it is told (Siyar 5/275)"
+    }
    ],
+   "kid": "Qatadah was born in about 60 AH. He could not see. So he learnt by listening! He said: {q} A mark carved on stone stays for a very long time. What you learn now can stay with you too.",
+   "adult": "Qatadah belonged to Sadus, an Arab clan of the tribe of Bakr ibn Wa'il, and he lived in Basra, in Iraq. The books say that he was born blind, in 60 or 61 AH. What he learnt came to him through his ears. His student Abu Hilal heard him say: {q} He meant that what a child learns by heart stays.",
+   "word": [
+    "Memorise",
+    "To learn by heart."
+   ],
+   "think": "What would you like to learn by heart while you are young?",
    "pg": ""
   },
   {
-   "v": 95,
-   "when": "About 80 AH to 117 AH (the book gives no single date)",
-   "title": "I don't know",
-   "art": "ib_council",
-   "kid": "Someone asked Qatadah a question, and he said: I don't know. The man said: Then just tell us what you think! Qatadah said: I have not answered from my own opinion for forty years. He was careful never to say something about the religion without knowledge.",
-   "adult": "Abu Hilal al-Rasibi asked him a question and he said: I do not know. He said: then give your opinion. Qatadah said: I have not spoken by my own opinion for forty years. Matar al-Warraq said he never stopped learning until he died.",
-   "word": [
-    "Amanah",
-    "Speaking about Islam is a trust."
+   "v": 86,
+   "when": "With Sa'id ibn al-Musayyib, before about 94 AH",
+   "title": "Eight days of questions",
+   "art": "sl_palms",
+   "ssrc": "al-Tabaqat of Ibn Sa'd 7/172; Siyar 5/271 and 5/276",
+   "quotes": [
+    {
+     "ar": "مَا كُنْتُ أَظُنُّ أَنَّ اللهَ خَلَقَ مِثْلَك",
+     "en": "I did not think that Allah had created anyone like you.",
+     "by": "Sa'id ibn al-Musayyib, to Qatadah (Siyar 5/276)"
+    },
+    {
+     "ar": "فَقَدْ أَنْزَفْتَنِي",
+     "en": "You have drained me!",
+     "by": "Sa'id ibn al-Musayyib, to Qatadah (Siyar 5/271)"
+    }
    ],
+   "kid": "Qatadah went to Sa'id ibn al-Musayyib, the great scholar of Madinah. He asked him questions for days. Sa'id asked: do you remember everything I told you? Yes! Qatadah told him question after question, and answer after answer. Sa'id said: {q} After eight days, Sa'id felt like a well with no water left. He said: {q}",
+   "adult": "Qatadah stayed with Sa'id ibn al-Musayyib for eight days and did not stop asking. Sa'id wanted to know whether he remembered it all. Qatadah went through it: I asked you this and you said this, I asked you that and you said that, and al-Hasan said this about it. Sa'id said: {q} In the end he told him to travel on: {q} It is what people say of a well when all its water has been taken out.",
+   "word": [
+    "Drain",
+    "To take out all the water."
+   ],
+   "think": "What question would you ask a great teacher?",
    "pg": ""
   },
   {
-   "v": 105,
-   "when": "About 80 AH to 117 AH (the book gives no single date)",
-   "title": "\"Your sandal is on your foot!\"",
+   "v": 88,
+   "when": "In Basra",
+   "title": "The sheet he heard once",
+   "art": "zt_scrolls",
+   "ssrc": "Siyar 5/272–277; al-Fasawi 2/279; Hilyat al-Awliya 2/334",
+   "quotes": [
+    {
+     "ar": "قُرِئَ عَلَيْهِ صَحِيْفَةُ جَابِرٍ مَرَّةً وَاحِدَةً، فَحَفِظَهَا",
+     "en": "The sheet of Jabir was read to him once, and he memorised it.",
+     "by": "Ahmad ibn Hanbal (Siyar 5/277)"
+    },
+    {
+     "ar": "ذَاكَ قَتَادَةُ، مَا رَأَيْتُ أَحْفَظَ مِنْهُ",
+     "en": "That is Qatadah. I have seen no one with a better memory than his.",
+     "by": "Ibn Sirin (Siyar 5/276)"
+    }
+   ],
+   "kid": "The Companion Jabir taught many hadith, and a student wrote them on a sheet. Someone read it to Qatadah. Imam Ahmad said: {q} Then a man told Ibn Sirin about a dream. A dove picked up a pearl and gave it back just the same. Ibn Sirin said: {q} He gave back each hadith just as he heard it!",
+   "adult": "Sulayman al-Yashkuri had written down hadith from the Companion Jabir ibn Abd Allah. It is told that after he died his mother would not lend the sheet, but she let people come and read it. Imam Ahmad said of Qatadah: {q} Qatadah once recited the whole of Surat al-Baqarah to his student Sa'id ibn Abi Arubah without one mistake, and then said that he knew Jabir's sheet even better. A man told Ibn Sirin that he had dreamed of a dove that picked up a pearl and put it out again just the same. He said: {q}",
+   "word": [
+    "Hadith",
+    "A report of what the Prophet ﷺ said or did."
+   ],
+   "think": "Why is it important to repeat words exactly?",
+   "pg": ""
+  },
+  {
+   "v": 90,
+   "when": "With Anas ibn Malik, before about 93 AH",
+   "title": "Questions for Anas",
+   "art": "jh_garden",
+   "ssrc": "Sahih al-Bukhari 6263, 5045, 13 and 2320; Sahih Muslim 45 and 1553",
+   "quotes": [
+    {
+     "ar": "قُلْتُ لِأَنَسٍ: أَكَانَتِ الْمُصَافَحَةُ فِي أَصْحَابِ النَّبِيِّ ﷺ؟ قَالَ: نَعَمْ",
+     "en": "I said to Anas: Did the Companions of the Prophet ﷺ shake hands? He said: Yes.",
+     "by": "Qatadah (Sahih al-Bukhari 6263)"
+    },
+    {
+     "ar": "لَا يُؤْمِنُ أَحَدُكُمْ حَتَّى يُحِبَّ لِأَخِيهِ مَا يُحِبُّ لِنَفْسِهِ",
+     "en": "None of you truly believes until he loves for his brother what he loves for himself.",
+     "by": "The Prophet ﷺ, passed on by Qatadah from Anas (Sahih al-Bukhari 13)"
+    },
+    {
+     "ar": "مَا مِنْ مُسْلِمٍ يَغْرِسُ غَرْسًا أَوْ يَزْرَعُ زَرْعًا، فَيَأْكُلُ مِنْهُ طَيْرٌ، أَوْ إِنْسَانٌ، أَوْ بَهِيمَةٌ، إِلَّا كَانَ لَهُ بِهِ صَدَقَةٌ",
+     "en": "No Muslim plants a tree or sows a crop, and a bird or a person or an animal eats from it, but it is a charity for him.",
+     "by": "The Prophet ﷺ, passed on by Qatadah from Anas (Sahih al-Bukhari 2320)"
+    }
+   ],
+   "kid": "Anas had served the Prophet ﷺ for years. Qatadah asked him many questions. He said: {q} Anas also taught him what the Prophet ﷺ had said. One hadith is about loving others: {q} And one is about planting: {q}",
+   "adult": "Anas ibn Malik lived in Basra in his old age, and Qatadah learnt many hadith from him. He asked about small things too. He told his students: {q} He also asked how the Prophet ﷺ recited the Qur'an, and Anas said that he used to draw out the long sounds. Two of the hadith that came to us through Qatadah from Anas are in both al-Bukhari and Muslim. The Prophet ﷺ said: {q} And he ﷺ said: {q}",
+   "word": [
+    "Charity",
+    "A good deed that helps others for the sake of Allah."
+   ],
+   "think": "What could you plant that a bird might eat from?",
+   "pg": ""
+  },
+  {
+   "v": 98,
+   "when": "In Basra, before al-Hasan died in 110 AH",
+   "title": "Twelve years with al-Hasan",
    "art": "ib_mat",
-   "kid": "Qatadah's memory was so good that he once said: I have never forgotten anything! Then he said to his servant: Pass me my sandal. The servant said: Your sandal is on your foot! Even great scholars are only human.",
-   "adult": "Khalid ibn Qays reported that Qatadah said: I have never forgotten anything. Then he said: boy, hand me my sandal. The boy said: your sandal is on your foot. Two men of Banu Umayyah who disagreed over a line of poetry would send a courier all the way to Iraq to ask Qatadah. He died at Wasit in about 117 AH.",
-   "word": [
-    "Bashar",
-    "Human: no one is perfect except as Allah wills."
+   "ssrc": "Siyar 5/283; al-Tabaqat of Ibn Sa'd 7/171; Tahdhib al-Kamal 23/516",
+   "quotes": [
+    {
+     "ar": "جَالَسْتُ الحَسَنَ ثِنْتَيْ عَشْرَةَ سَنَةً أُصَلِّي مَعَهُ الصُّبْحَ ثَلاَثَ سِنِيْنَ، وَمِثْلِي أَخَذَ عَنْ مِثْلِهِ",
+     "en": "I sat with al-Hasan for twelve years. I prayed the dawn prayer with him for three years. Someone like me learnt from someone like him.",
+     "by": "Qatadah (Siyar 5/283)"
+    }
    ],
+   "kid": "Did Qatadah stop after a few lessons? No! He kept going back to his teacher, al-Hasan al-Basri. He said: {q} A good memory is a gift. But he also worked hard, year after year.",
+   "adult": "Al-Hasan al-Basri was the best-known teacher in Basra. Qatadah said: {q} Abu Hatim, a later scholar of hadith, called Qatadah the greatest of al-Hasan's students.",
+   "word": [
+    "Dawn prayer",
+    "Fajr, the prayer before the sun rises."
+   ],
+   "think": "What have you kept learning for a long time?",
+   "pg": ""
+  },
+  {
+   "v": 104,
+   "when": "In Basra, explaining the Qur'an",
+   "title": "Why are there stars?",
+   "art": "ms_night",
+   "ssrc": "Siyar 5/271; Sahih al-Bukhari, chapter on the stars, before 3199",
+   "quotes": [
+    {
+     "ar": "مَا فِي القُرْآنِ آيَةٌ إِلاَّ وَقَدْ سَمِعْتُ فِيْهَا شَيْئاً",
+     "en": "There is no verse in the Qur'an about which I have not heard something.",
+     "by": "Qatadah (Siyar 5/271)"
+    },
+    {
+     "ar": "خَلَقَ هَذِهِ النُّجُومَ لِثَلَاثٍ جَعَلَهَا زِينَةً لِلسَّمَاءِ وَرُجُومًا لِلشَّيَاطِينِ وَعَلَامَاتٍ يُهْتَدَى بِهَا",
+     "en": "He created these stars for three things: He made them an adornment for the sky, missiles for the devils, and signs by which people find their way.",
+     "by": "Qatadah (Sahih al-Bukhari, chapter on the stars)"
+    }
+   ],
+   "kid": "Qatadah loved to learn what the Qur'an means. He said: {q} The Qur'an speaks about the stars. Qatadah explained: {q} Travellers in the desert looked up at night and found their way! Stars cannot tell you your future. Only Allah knows that.",
+   "adult": "Imam Ahmad praised Qatadah for his knowledge of what the Qur'an means. Qatadah said: {q} When he explained the verse about the lamps in the lowest heaven (67:5), he said: {q} He added that whoever claims anything else for them is mistaken, and speaks without knowledge. In another copy of his words he speaks against people who used the stars to tell fortunes. Al-Bukhari put this explanation at the head of a chapter.",
+   "word": [
+    "Tafsir",
+    "Explaining what the Qur'an means."
+   ],
+   "think": "What do you think of when you look at the stars?",
+   "pg": ""
+  },
+  {
+   "v": 110,
+   "when": "When he was about fifty",
+   "title": "I do not know",
+   "art": "ib_council",
+   "ssrc": "Siyar 5/273",
+   "quotes": [
+    {
+     "ar": "سَأَلْتُ قَتَادَةَ عَنْ مَسْأَلَةٍ، فَقَالَ: لاَ أَدْرِي",
+     "en": "I asked Qatadah about a matter, and he said: I do not know.",
+     "by": "Abu Hilal, his student (Siyar 5/273)"
+    },
+    {
+     "ar": "مَا قُلْتُ بِرَأْيٍ مُنْذُ أَرْبَعِيْنَ سَنَةً",
+     "en": "I have not spoken from my own opinion for forty years.",
+     "by": "Qatadah, as Abu Hilal told it (Siyar 5/273)"
+    }
+   ],
+   "kid": "Qatadah knew so much. Did he have an answer for everything? No! His student said: {q} The student said: then tell us what you think. Qatadah said: {q} He did not want to guess about the religion.",
+   "adult": "Abu Hilal told this about his teacher: {q} Abu Hilal asked him to give his own opinion then. He answered: {q} Abu Hilal said that he was about fifty at the time. Another student, Abu Awanah, heard him say thirty years. He passed on what he had learnt, and when he had learnt nothing about a matter, he said so.",
+   "word": [
+    "Opinion",
+    "What a person thinks."
+   ],
+   "think": "When did you last say \"I do not know\"?",
+   "pg": ""
+  },
+  {
+   "v": 111,
+   "when": "In Basra, when Bilal ibn Abi Burdah was in charge",
+   "title": "He caught his hand",
+   "art": "ae_cover",
+   "ssrc": "Hilyat al-Awliya 2/340",
+   "quotes": [],
+   "kid": "A man hit Qatadah's son. Qatadah asked for justice, and at last the ruler said the boy could hit the man back. The boy lifted his hands. Then Qatadah caught his hand and stopped him! He said that they had forgiven the man for the sake of Allah. He could have paid him back, but he chose to forgive.",
+   "adult": "Ma'mar, his student, told this story. A man struck one of Qatadah's sons. Qatadah complained to Bilal ibn Abi Burdah, who was in charge in Basra, but Bilal took no notice. So he complained to the governor of Iraq, who wrote to Bilal that he had not been fair. Now Bilal told the boy to strike the man as he had been struck. Qatadah told his son to bare his arms, raise his hands and be strong. The boy raised them, and Qatadah caught his hand. He said that they had given it up for Allah, because people used to say that there is no pardon until you have the power to pay back.",
+   "word": [
+    "Pardon",
+    "To forgive someone and let them go."
+   ],
+   "think": "Is it easy to forgive when you could pay someone back?",
+   "pg": ""
+  },
+  {
+   "v": 113,
+   "when": "In Basra",
+   "title": "Where is my sandal?",
+   "art": "ms_sandals",
+   "ssrc": "Wafayat al-A'yan 4/85; Siyar 5/278–279",
+   "quotes": [
+    {
+     "ar": "يَا غُلاَمُ، نَاولْنِي نَعْلِي",
+     "en": "Boy, hand me my sandal.",
+     "by": "Qatadah (Siyar 5/279)"
+    },
+    {
+     "ar": "نَعْلُكَ فِي رِجْلِكَ",
+     "en": "Your sandal is on your foot.",
+     "by": "The boy (Siyar 5/279)"
+    }
+   ],
+   "kid": "It is told that Qatadah could walk all round Basra with no one to lead him. And people sent riders from far away to ask him about old poems! One day he said that he had never forgotten anything. Then he said: {q} The boy said: {q} Even the best memory can slip!",
+   "adult": "It is told that Qatadah went round Basra, its upper part and its lower part, with no one leading him, though another report speaks of a man who used to guide him. He knew the old poems and the family lines of the Arabs, and it is told that men of the ruling family sent riders to Iraq to ask him about a line of poetry. Khalid ibn Qays heard him say that he had not forgotten anything. Then he said: {q} The answer came: {q} Al-Dhahabi tells the story and adds that such claims bring no good.",
+   "word": [
+    "Humble",
+    "Not thinking you are better than others."
+   ],
+   "think": "When did you forget something that was right in front of you?",
+   "pg": ""
+  },
+  {
+   "v": 117,
+   "when": "To the end of his life, about 117 AH",
+   "title": "Still learning",
+   "art": "ms_dusk",
+   "ssrc": "Siyar 5/275–276 and 5/282; Hilyat al-Awliya 2/338–339; Tahdhib al-Kamal 23/517",
+   "quotes": [
+    {
+     "ar": "كَانَ قَتَادَةُ يَخْتِمُ القُرْآنَ فِي سَبْعٍ، وَإِذَا جَاءَ رَمَضَانُ، خَتمَ فِي كُلِّ ثَلاَثٍ، فَإِذَا جَاءَ العَشرُ، خَتَمَ كُلَّ لَيْلَةٍ",
+     "en": "Qatadah used to finish the Qur'an every seven days. When Ramadan came he finished it every three, and when the last ten came, every night.",
+     "by": "Sallam ibn Abi Muti' (Siyar 5/276)"
+    },
+    {
+     "ar": "تَوَاضَعُوا للهِ، لَعَلَّ اللهَ يَرْفَعُكُم",
+     "en": "Be humble for Allah, so that He may raise you.",
+     "by": "Qatadah (Siyar 5/276)"
+    },
+    {
+     "ar": "مَا زَالَ قَتَادَةُ مُتَعَلِّماً حَتَّى مَاتَ",
+     "en": "Qatadah never stopped learning until he died.",
+     "by": "Matar al-Warraq, his student (Siyar 5/275)"
+    }
+   ],
+   "kid": "Qatadah kept the Qur'an close all his life. His student said: {q} He told people: {q} He died in about 117 AH, in the city of Wasit, when he was about fifty-seven. His student Matar said: {q}",
+   "adult": "Sallam ibn Abi Muti', who learnt from him, said: {q} Qatadah warned people against going too far and being pleased with themselves, and said: {q} He died at Wasit in Iraq, in 117 or 118 AH, in a time of plague, at about fifty-seven. Matar al-Warraq, to whom he left his will, said: {q}",
+   "word": [
+    "Wasit",
+    "A city in Iraq, between Basra and Kufa."
+   ],
+   "think": "What do you want to go on learning all your life?",
    "pg": ""
   }
  ],
  "lessons": [
   {
    "t": "Learn while you are young",
-   "d": "It is like carving in stone."
+   "d": "He said it is like carving on stone."
   },
   {
-   "t": "Say \"I don't know\"",
-   "d": "Don't guess about the religion."
+   "t": "Listen with care",
+   "d": "He could not see, so he learnt by listening."
   },
   {
-   "t": "Keep learning",
-   "d": "He learnt until he died."
+   "t": "Say \"I do not know\"",
+   "d": "He did not guess about the religion."
+  },
+  {
+   "t": "Forgive when you could pay back",
+   "d": "He caught his son's hand and let the man go."
+  },
+  {
+   "t": "Never stop learning",
+   "d": "His student said he learnt until he died."
   }
  ],
  "quiz": [
   {
-   "q": "What was Qatadah famous for?",
+   "q": "What did Qatadah say memorising when small is like?",
    "o": [
-    "His strength",
-    "His memory",
-    "His riches",
-    "His horses"
-   ],
-   "a": 1,
-   "why": "He remembered what he heard."
-  },
-  {
-   "q": "What is learning when you are young like?",
-   "o": [
-    "Carving on a stone",
-    "Writing on water",
-    "Drawing in sand",
-    "Talking to the wind"
-   ],
-   "a": 0,
-   "why": "It stays."
-  },
-  {
-   "q": "Where was Qatadah's sandal?",
-   "o": [
-    "Lost",
-    "At the mosque",
-    "On his foot",
-    "In the market"
+    "Writing on sand",
+    "Drawing on water",
+    "Carving on stone",
+    "Planting a seed"
    ],
    "a": 2,
-   "why": "A funny moment."
+   "why": "A mark carved on stone stays."
+  },
+  {
+   "q": "How long did he stay with Sa'id ibn al-Musayyib?",
+   "o": [
+    "Eight days",
+    "One day",
+    "A month",
+    "Ten years"
+   ],
+   "a": 0,
+   "why": "Sa'id said that he had drained him."
+  },
+  {
+   "q": "In the dream, what did the dove give back just the same?",
+   "o": [
+    "A ring",
+    "A leaf",
+    "A key",
+    "A pearl"
+   ],
+   "a": 3,
+   "why": "Ibn Sirin said that the dove was Qatadah."
+  },
+  {
+   "q": "What did he do when his son could hit the man back?",
+   "o": [
+    "He walked away",
+    "He caught his hand and forgave the man",
+    "He called the guards",
+    "He asked for money"
+   ],
+   "a": 1,
+   "why": "He gave it up for the sake of Allah."
+  },
+  {
+   "q": "Where was his sandal?",
+   "o": [
+    "On his foot",
+    "At the mosque",
+    "In the market",
+    "Under a tree"
+   ],
+   "a": 0,
+   "why": "He had just said that he never forgot anything!"
   }
  ],
  "order": [
   {
-   "t": "A memory like no other",
-   "y": "Young"
+   "t": "Like carving on stone",
+   "y": "When he was young"
   },
   {
-   "t": "\"Your sandal is on your foot!\"",
-   "y": "Later"
+   "t": "Eight days of questions",
+   "y": "Before Sa'id died, about 94 AH"
+  },
+  {
+   "t": "Twelve years with al-Hasan",
+   "y": "Before 110 AH"
+  },
+  {
+   "t": "I do not know",
+   "y": "When he was about fifty"
+  },
+  {
+   "t": "Still learning",
+   "y": "About 117 AH"
   }
  ],
  "orderShow": [
-  1,
-  0
- ],
- "src": "Hayat al-Tabi'in",
- "tnote": "Retold in simple words from the book حياة التابعين (Hayat al-Tabi'in), Yasir al-Hamadani's selection from Imam al-Dhahabi's سير أعلام النبلاء (Siyar A'lam al-Nubala). These are reports in the books of history, and the Arabic is as the book gives it. All dates are approximate.",
- "born": 60,
- "died": 117,
- "noAge": true,
- "rad": "رحمه الله",
- "name": "Qatadah ibn Di'amah",
- "ar": "قتادة بن دعامة السدوسي"
+  2,
+  4,
+  0,
+  3,
+  1
+ ]
 }

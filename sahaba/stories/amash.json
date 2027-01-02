@@ -1,133 +1,383 @@
 {
  "short": "al-A'mash",
+ "name": "al-A'mash",
+ "ar": "سليمان بن مهران الأعمش",
+ "born": 61,
+ "died": 148,
+ "noAge": true,
+ "rad": "رحمه الله",
+ "src": "From Sahih Muslim, Musnad Ahmad, Musnad Ibn al-Ja'd, al-Tabaqat of Ibn Sa'd, al-Muhaddith al-Fasil, Tarikh Baghdad and Siyar A'lam al-Nubala",
+ "tnote": "Written from the classical books, in simple words: Sahih Muslim (2699), Musnad Ahmad (7427), Musnad Ibn al-Ja'd (753, 754, 755, 770, 786, 800, 805, 806 and 813), al-Tabaqat of Ibn Sa'd (volume 6, pages 331–333), al-Jarh wa al-Ta'dil (volume 7, page 247), al-Muhaddith al-Fasil (page 193), Sharaf Ashab al-Hadith (page 64), Hilyat al-Awliya (volume 5, pages 47–51), Tarikh Baghdad (volume 10, pages 5–17), Tahdhib al-Kamal (volume 12, page 83) and Siyar A'lam al-Nubala (volume 6, pages 226–248). He did not meet the Prophet ﷺ. The hadith about helping others is in Sahih Muslim, and its Arabic is copied here from Musnad Ahmad, which prints all the vowels. The reports about his life are in the books of history. Some are told here as \"it is told\", because no full chain was found or someone in the chain is not strong or not known: how he was brought to Kufa and set free, his silence in his teacher's class, the people checking him with their mushafs, his answer about the ram, the ruler's page, and his wish for a quiet burial. The books agree that he saw Anas, but most scholars say he did not hear hadith from him. They do not agree about his birth: some say 61 AH, some say 60, and one report says two years before al-Husayn was killed. Most say he died in 148 AH, and some say 147. So he was about eighty-seven or eighty-eight. Most scenes have no year in the books, so their order here is only a guess.",
  "cover": {
   "art": "tb_am",
-  "quotes": [
-   {
-    "ar": "كَانَ أَقْرَأَهُمْ لِلْقُرْآنِ، وَأَحْفَظَهُمْ لِلْحَدِيثِ، وَأَعْلَمَهُمْ بِالفَرَائِضِ",
-    "en": "He was the best of them at reciting the Qur'an, the best at remembering hadith, and the most knowledgeable about inheritance.",
-    "by": "Sufyan ibn Uyaynah (a report in al-Dhahabi's Siyar A'lam al-Nubala)"
-   }
-  ],
-  "kid": "Meet al-A'mash! His real name was Sulayman. He was born far away in Tabaristan and grew up in Kufa. As a boy he saw the Companion Anas ibn Malik. He became a great teacher of the Qur'an and hadith, and he was very funny too! A scholar said: {q}",
-  "adult": "Sulayman ibn Mihran al-A'mash, born in Tabaristan in 61 AH, saw Anas ibn Malik and narrated from Abdullah ibn Abi Awfa, Ibrahim al-Nakha'i, Sa'id ibn Jubayr, Mujahid and others. He read the Qur'an with Yahya ibn Waththab, and Hamzah al-Zayyat, one of the seven readers, read with him. Yahya al-Qattan called him the scholar of Islam. Sufyan ibn Uyaynah said: {q}",
+  "quotes": [],
+  "kid": "Meet al-A'mash of Kufa! His real name was Sulayman. He knew the Qur'an so well that people checked their own copies by him. He was poor, he was funny, and he was not afraid of rulers. Come and follow his story.",
+  "adult": "Sulayman ibn Mihran, known as al-A'mash, was a great teacher of the Qur'an and hadith in Kufa, in the generation after the Companions. His narrations are in all six of the famous hadith books. He lived with very little, and rich people and rulers did not impress him.",
   "facts": [
-   "Saw Anas ibn Malik as a boy",
-   "A great teacher of the Qur'an in Kufa",
-   "Never missed the first takbir for seventy years",
-   "Died about 148 AH"
+   "His real name was Sulayman",
+   "Saw Anas ibn Malik praying in Makkah",
+   "Kept to the first row of the prayer",
+   "Died in Kufa in 148 AH"
   ]
  },
  "scenes": [
   {
-   "v": 110,
-   "when": "About 90 AH to 148 AH (the book gives no single date)",
-   "title": "Not one mistake",
-   "art": "zt_scrolls",
-   "kid": "When al-A'mash recited the Qur'an, people sat around him holding mushafs to check, and he did not make a single mistake! He also never missed the first Allahu akbar of the prayer in the mosque for nearly seventy years.",
-   "adult": "Abu Bakr ibn Ayyash said: al-A'mash would recite the Qur'an while they held the mushafs over him, and he did not err in a single letter. Waki' said for nearly seventy years he never missed the opening takbir; al-Qattan said he kept to the prayer in congregation and the first row.",
-   "word": [
-    "Takbirat al-ihram",
-    "The first Allahu akbar that starts the prayer."
+   "v": 61,
+   "when": "About 61 AH, near al-Rayy, and then Kufa",
+   "title": "A little boy from far away",
+   "art": "tb_sh",
+   "ssrc": "Siyar 6/227; Tarikh Baghdad 10/7–8; al-Tabaqat of Ibn Sa'd 6/331",
+   "quotes": [
+    {
+     "ar": "وَقَدِمُوا بِهِ إِلَى الكُوْفَةِ طِفْلاً",
+     "en": "They brought him to Kufa when he was a small child.",
+     "by": "al-Dhahabi, as it is told (Siyar 6/227)"
+    }
    ],
+   "kid": "Sulayman's family came from the mountains near al-Rayy, far from Kufa. {q} It is told that a man of Kufa bought him, and then set him free. His eyes were weak and often full of tears, so people called him al-A'mash, which means just that. Scholars say this name with respect. He could not see well, but he learned more than almost anyone!",
+   "adult": "His father Mihran was one of the captives of al-Daylam, and the family came from the mountains near al-Rayy. {q} It is told that a man of Banu Kahil bought him and set him free, so he belonged to that clan as a freed man. The word al-A'mash means someone whose eyes are weak and run with tears. Scholars used such names so that everyone knew who was meant, not to laugh at anyone.",
+   "word": [
+    "al-A'mash",
+    "Someone whose eyes are weak and often full of tears."
+   ],
+   "think": "Why should we never tease someone about their eyes or their body?",
    "pg": ""
   },
   {
-   "v": 125,
-   "when": "About 90 AH to 148 AH (the book gives no single date)",
-   "title": "Advice for the sheep",
-   "art": "nm_sheep",
-   "kid": "Al-A'mash was very funny. One cold day he wore a sheepskin coat inside out, with the wool on the outside. Someone said: It would be warmer with the wool on the inside! He laughed and said: You should have told that to the sheep! Another time, his son asked how long to buy a washing line. He said: Ten arms long. The son asked: And how wide? He said: As wide as my worry about you!",
-   "adult": "He once wore a fur inside out; told it would be warmer with the wool inward, he said: you should have given that advice to the ram. He told a dim-witted son to buy a washing line; the son asked: how long? Ten cubits. And how wide? As wide as my trouble with you. When guests ate his two loaves, he brought out fodder and said: you have eaten my family's food; this is my sheep's.",
-   "word": [
-    "Mizah",
-    "Joking kindly."
+   "v": 88,
+   "when": "In Makkah, before about 93 AH",
+   "title": "He watched Anas pray",
+   "art": "tb_ad",
+   "ssrc": "Siyar 6/239; Tahdhib al-Kamal 12/83",
+   "quotes": [
+    {
+     "ar": "رَأَيْتُ أَنَسَ بنَ مَالِكٍ يُصَلِّي فِي المَسْجِدِ الحَرَامِ، إِذَا رَفَعَ رَأْسَه مِنَ الرُّكُوْعِ، رَفَعَ صُلبَه حَتَّى يَسْتَوِيَ بَطْنُه",
+     "en": "I saw Anas ibn Malik praying in the Sacred Mosque. When he raised his head from ruku', he raised his back until he was standing straight.",
+     "by": "al-A'mash (Siyar 6/239, its chain graded sound by al-Dhahabi)"
+    }
    ],
+   "kid": "Anas ibn Malik had served the Prophet ﷺ when he was a boy. Now he was very old. Al-A'mash saw him in Makkah and watched how he prayed. {q} Anas did not rush. He stood up straight before he went down again. Al-A'mash remembered this and told others.",
+   "adult": "Anas ibn Malik was one of the last Companions still alive. Al-A'mash, then a young man, saw him in Makkah and noticed a small thing with care. {q} Most scholars say he did not hear hadith from Anas himself, but he saw him, and he passed on what he saw.",
+   "word": [
+    "Ruku'",
+    "Bowing down in the prayer."
+   ],
+   "think": "Do you stand up straight and still after ruku'?",
+   "pg": ""
+  },
+  {
+   "v": 95,
+   "when": "In Kufa, and with Mujahid",
+   "title": "A thousand hadith",
+   "art": "ib_school",
+   "ssrc": "Musnad Ibn al-Ja'd 770, 805 and 813",
+   "quotes": [
+    {
+     "ar": "كَتَبْتُ عَنْ أَبِي صَالِحٍ، أَلْفَ حَدِيثٍ",
+     "en": "I wrote a thousand hadith from Abu Salih.",
+     "by": "al-A'mash (Musnad Ibn al-Ja'd 770)"
+    },
+    {
+     "ar": "لَوْ كُنْتُ أُطِيقُ الْمَشْيَ لَجِئْتُكَ",
+     "en": "If I were able to walk, I would come to you.",
+     "by": "Mujahid to al-A'mash (Musnad Ibn al-Ja'd 805)"
+    }
+   ],
+   "kid": "Al-A'mash loved to learn. He went to many teachers. One of them was Abu Salih. {q} Another was Mujahid, who knew so much about the Qur'an. Mujahid was old and could not walk to him. But he was so pleased with his student that he said: {q}",
+   "adult": "He learned from Ibrahim al-Nakha'i, Abu Wa'il, Abu Salih, Mujahid and many others. He said: {q} When he visited Mujahid, the old teacher honoured him with these words: {q} A great scholar was ready to go to his own student, if only his legs could carry him.",
+   "word": [
+    "Hadith",
+    "A report of what the Prophet ﷺ said or did."
+   ],
+   "think": "Which teacher would you like to thank?",
+   "pg": ""
+  },
+  {
+   "v": 103,
+   "when": "After Yahya ibn Waththab died, about 103 AH",
+   "title": "The quiet student",
+   "art": "tb_aa",
+   "ssrc": "Musnad Ibn al-Ja'd 754; Tarikh Baghdad 10/9; Siyar 6/235; al-Tabaqat of Ibn Sa'd 6/331",
+   "quotes": [
+    {
+     "ar": "كَانُوا يَقْرَأُونَ عَلَى يَحْيَى بْنِ وَثَّابٍ، فَلَمَّا مَاتَ أَحْدَقُوا بِي",
+     "en": "They used to read to Yahya ibn Waththab. When he died, they gathered around me.",
+     "by": "al-A'mash (Musnad Ibn al-Ja'd 754)"
+    },
+    {
+     "ar": "كَانَ الأَعْمَشُ يَعرِضُ القُرْآنَ، فَيُمسِكُوْنَ عَلَيْهِ المَصَاحِفَ، فَلاَ يُخطِئُ فِي حَرفٍ",
+     "en": "Al-A'mash used to recite the Qur'an while they held the mushafs to check him, and he did not make a mistake in one letter.",
+     "by": "Abu Bakr ibn Ayyash, as it is told (Siyar 6/235)"
+    }
+   ],
+   "kid": "In the Qur'an class of Yahya ibn Waththab, it is told that one student sat quietly and did not read. It was al-A'mash. When their teacher died, the students looked for the best reader. It was the quiet one! {q} {q} When he was old, people brought their own copies and corrected them by his reading.",
+   "adult": "A friend told that they used to read to Yahya ibn Waththab while al-A'mash sat silent, and that after Yahya died they found he was the best reader of them all. Al-A'mash said: {q} About his care it is told: {q} Ibn Sa'd writes that when he was old and weak, he still read to the people every Sha'ban, and they brought their mushafs and corrected them by his reading.",
+   "word": [
+    "Mushaf",
+    "A written copy of the Qur'an."
+   ],
+   "think": "Who listens to you when you practise the Qur'an?",
+   "pg": ""
+  },
+  {
+   "v": 120,
+   "when": "In Kufa; for many years",
+   "title": "Always there for the first takbir",
+   "art": "ib_mat",
+   "ssrc": "Musnad Ibn al-Ja'd 755 and 786",
+   "quotes": [
+    {
+     "ar": "كَانَ الْأَعْمَشُ قَرِيبًا مِنْ سَبْعِينَ سَنَةً، لَمْ تَفُتْهُ التَّكْبِيرَةُ الْأُولَى",
+     "en": "For nearly seventy years, al-A'mash did not miss the first takbir.",
+     "by": "Waki', his student (Musnad Ibn al-Ja'd 755)"
+    }
+   ],
+   "kid": "The prayer with others begins when the imam says Allahu akbar. Al-A'mash wanted to be there from the very start. {q} His student Waki' went to him for about two years. He never once saw him come late and have to make up a part of the prayer.",
+   "adult": "Waki' said: {q} He added that he went to him for about two years and never saw him make up a rak'ah he had missed. Yahya al-Qattan said that al-A'mash was one of the worshippers, and that he kept to the prayer in congregation and to the first row.",
+   "word": [
+    "First takbir",
+    "The first Allahu akbar, which begins the prayer."
+   ],
+   "think": "What helps you to be ready when it is time to pray?",
+   "pg": ""
+  },
+  {
+   "v": 130,
+   "when": "In Kufa; the year is not told",
+   "title": "The ram's coat",
+   "art": "nm_sheep",
+   "ssrc": "Musnad Ibn al-Ja'd 753; Siyar 6/244",
+   "quotes": [
+    {
+     "ar": "لَوْ لَبِستَهَا وَصُوْفَهَا إِلَى دَاخِلٍ، كَانَ أَدْفَأَ لَكَ",
+     "en": "If you wore it with its wool on the inside, it would be warmer for you!",
+     "by": "A man, as it is told (Siyar 6/244)"
+    },
+    {
+     "ar": "لَوْلَا أَنِّي تَعَلَّمْتُ الْعِلْمَ، مَنْ كَانَ يَأْتِينِي",
+     "en": "If I had not learned knowledge, who would come to me?",
+     "by": "al-A'mash (Musnad Ibn al-Ja'd 753)"
+    }
+   ],
+   "kid": "Al-A'mash had an old fur coat, and he wore it inside out, with the wool on the outside! It is told that a man said to him: {q} Al-A'mash said that he should have told that to the ram! Rams wear their wool on the outside too. His clothes were poor, and threads hung down from them. But people still came to him. He said: {q}",
+   "adult": "His student Sufyan ibn Uyaynah saw him in a fur coat turned inside out and a rough cloak with its threads hanging down. It is told that a man said: {q} Al-A'mash answered that he should have given that advice to the ram. He also said, more seriously: {q} He knew that people did not come for his clothes. They came for what he had learned.",
+   "word": [
+    "Knowledge",
+    "What you learn and understand."
+   ],
+   "think": "What matters more than the clothes a person wears?",
+   "pg": ""
+  },
+  {
+   "v": 135,
+   "when": "In Kufa; the year is not told",
+   "title": "What are these children doing here?",
+   "art": "zt_tablet",
+   "ssrc": "al-Muhaddith al-Fasil, page 193; Sharaf Ashab al-Hadith, page 64",
+   "quotes": [
+    {
+     "ar": "يَا أَبَا مُحَمَّدٍ مَا هَؤُلَاءِ الصِّبْيَانُ حَوْلَكَ",
+     "en": "Abu Muhammad, what are these children around you?",
+     "by": "A man passing by (al-Muhaddith al-Fasil, page 193)"
+    },
+    {
+     "ar": "هَؤُلَاءِ الَّذِينَ يَحْفَظُونَ عَلَيْكَ دِينَكَ",
+     "en": "These are the ones who keep your religion for you.",
+     "by": "al-A'mash (al-Muhaddith al-Fasil, page 193)"
+    }
+   ],
+   "kid": "Young students sat around al-A'mash and wrote down hadith. A man walked past. He asked: {q} Al-A'mash, who was also called Abu Muhammad, told him: {q} The children were learning, so that one day they could teach others.",
+   "adult": "His student Abu Bakr ibn Ayyash said that they were sitting around al-A'mash, writing hadith, when a man passed and asked: {q} He answered: {q} The young learn from the old and then teach those who come after them, and that is how hadith reached us.",
+   "word": [
+    "Keep",
+    "To look after something so that it is not lost."
+   ],
+   "think": "What have you learned that you could teach to someone younger?",
+   "pg": ""
+  },
+  {
+   "v": 138,
+   "when": "In Kufa; the year is not told",
+   "title": "A hand for his blind student",
+   "art": "sl_road",
+   "ssrc": "Sahih Muslim 2699; Musnad Ahmad 7427; Musnad Ibn al-Ja'd 806; al-Jarh wa al-Ta'dil 7/247",
+   "quotes": [
+    {
+     "ar": "وَاللهُ فِي عَوْنِ الْعَبْدِ مَا كَانَ الْعَبْدُ فِي عَوْنِ أَخِيهِ",
+     "en": "Allah helps His servant for as long as the servant helps his brother.",
+     "by": "The Prophet ﷺ, passed on by al-A'mash (Musnad Ahmad 7427; also Sahih Muslim 2699)"
+    },
+    {
+     "ar": "مَا رَأَيْتُ أَحَدًا قَطُّ أَحْسَنَ قِيَادًا لِأَعْمَى مِنَ الْأَعْمَشِ لِأَبِي مُعَاوِيَةَ",
+     "en": "I never saw anyone better at leading a blind man than al-A'mash leading Abu Mu'awiyah.",
+     "by": "Hafs ibn Ghiyath, his student (Musnad Ibn al-Ja'd 806)"
+    }
+   ],
+   "kid": "Al-A'mash taught people these words of the Prophet ﷺ: {q} He did this himself too. One of his students, Abu Mu'awiyah, was blind. Al-A'mash, whose own eyes were weak, used to lead him along. Another student said: {q}",
+   "adult": "Al-A'mash passed on from Abu Salih, from Abu Hurayrah, a hadith about easing the troubles of others. In it the Prophet ﷺ said: {q} In Sahih Muslim, the one who passes this hadith on from him is Abu Mu'awiyah, his blind student. And Hafs ibn Ghiyath said: {q}",
+   "word": [
+    "Brother",
+    "Here it means another Muslim."
+   ],
+   "think": "Who could you help today?",
+   "pg": ""
+  },
+  {
+   "v": 140,
+   "when": "When Isa ibn Musa was governor of Kufa",
+   "title": "The ruler's page",
+   "art": "ub_letter",
+   "ssrc": "Siyar 6/235–237; Hilyat al-Awliya 5/49; Tarikh Baghdad 10/11",
+   "quotes": [
+    {
+     "ar": "أَظَنَنتَ أَنِّي أَبِيْعُ الحَدِيْثَ",
+     "en": "Did you think that I sell hadith?",
+     "by": "al-A'mash, as it is told (Siyar 6/237)"
+    },
+    {
+     "ar": "وَمَا رَأَيْتُ الأَغْنِيَاءَ عِنْدَ أَحَدٍ أَحقَرَ مِنْهُم عِنْدَه مَعَ فَقرِه وَحَاجَتِه",
+     "en": "I never saw rich people count for less with anyone than with him, though he was poor and in need.",
+     "by": "Isa ibn Yunus, his student (Siyar 6/235)"
+    }
+   ],
+   "kid": "It is told that the ruler of the city sent al-A'mash a thousand silver coins and an empty page. He wanted hadith written on it. Al-A'mash wrote Bismillah and Surat al-Ikhlas, and sent the page back! The ruler was angry. Al-A'mash asked him: {q} His student said: {q}",
+   "adult": "It is told that the governor, Isa ibn Musa, sent him a thousand dirhams and a page to fill with hadith. He wrote only Bismillah and Surat al-Ikhlas on it and sent it back. When the governor was angry, he replied: {q} One telling says that he kept the money, but still wrote no hadith for him. The student who told this also said: {q}",
+   "word": [
+    "Governor",
+    "A person who rules a city or a land for the leader."
+   ],
+   "think": "What are some good things that money cannot buy?",
    "pg": ""
   },
   {
    "v": 148,
-   "when": "About 148 AH",
-   "title": "Rich in the heart",
-   "art": "ad_dusk",
-   "kid": "Al-A'mash was poor, but he did not care about rich people at all, and he was not impressed by their money. He passed away in Kufa in about 148 AH, at nearly ninety years old.",
-   "adult": "Isa ibn Yunus said: we never saw anyone like al-A'mash, and never saw the rich more lowly before anyone than before him, despite his poverty and need. He died in Kufa in 148 AH.",
-   "word": [
-    "Izzah",
-    "Dignity."
+   "when": "Rabi' al-Awwal 148 AH, in Kufa",
+   "title": "Where are they now?",
+   "art": "ib_dusk",
+   "ssrc": "Siyar 6/245 and 6/248; Hilyat al-Awliya 5/51; Tarikh Baghdad 10/11; Musnad Ibn al-Ja'd 800",
+   "quotes": [
+    {
+     "ar": "أَيْنَ غَطَارِيفُ الْعَرَبِ الَّذِينَ كَانُوا يَأْتُونَ هَذَا الْمَسْجِدَ",
+     "en": "Where are the noble Arabs who used to come to this mosque?",
+     "by": "Abu Khalid al-Ahmar, his student (Musnad Ibn al-Ja'd 800)"
+    }
    ],
+   "kid": "Al-A'mash died in Kufa when he was more than eighty-five years old. It is told that he wanted a quiet burial, with no big news about it. Later, a student came to his house. It was so quiet now! He said: {q} But what al-A'mash taught did not stop. We still read the hadith he passed on.",
+   "adult": "He died in Kufa in Rabi' al-Awwal 148 AH, aged about eighty-seven. It is told that in his last illness he asked a student not to announce his death, but simply to lay him in his grave. Al-Khuraybi said that he left no one behind him who worshipped more. A student came to his house afterwards and called out: {q} The gatherings had ended, but his hadith are still read in al-Bukhari and Muslim today.",
+   "word": [
+    "Noble",
+    "Respected and honoured by people."
+   ],
+   "think": "What good thing would you like to leave for others?",
    "pg": ""
   }
  ],
  "lessons": [
   {
-   "t": "Learn the Qur'an carefully",
-   "d": "He did not make one mistake."
+   "t": "Learn from many teachers",
+   "d": "He wrote a thousand hadith from one teacher alone."
   },
   {
-   "t": "Be on time for prayer",
-   "d": "Seventy years at the first takbir."
+   "t": "Be early for the prayer",
+   "d": "He did not want to miss the first takbir."
   },
   {
-   "t": "A good joke is fine",
-   "d": "Kind fun makes people smile."
+   "t": "Help others",
+   "d": "He led his blind student along."
+  },
+  {
+   "t": "Clothes are not what matters",
+   "d": "People came for what he knew."
+  },
+  {
+   "t": "Some things are not for sale",
+   "d": "He would not sell hadith, even to a ruler."
   }
  ],
  "quiz": [
   {
-   "q": "Which Companion did al-A'mash see as a boy?",
+   "q": "What does the name al-A'mash tell us about?",
    "o": [
-    "Anas ibn Malik",
-    "Abu Bakr",
-    "Umar",
-    "Bilal"
-   ],
-   "a": 0,
-   "why": "He saw him and told about him."
-  },
-  {
-   "q": "Why did people hold mushafs while he recited?",
-   "o": [
-    "To read along for fun",
-    "To check his recitation",
-    "To sell them",
-    "To clean them"
+    "His house",
+    "His weak eyes",
+    "His tall height",
+    "His horse"
    ],
    "a": 1,
-   "why": "He made no mistakes."
+   "why": "It means someone whose eyes are weak and full of tears."
   },
   {
-   "q": "Who did al-A'mash say should have been given advice about the coat?",
+   "q": "Who did al-A'mash see praying in the Sacred Mosque?",
    "o": [
-    "The tailor",
-    "His son",
-    "The sheep",
-    "The king"
+    "Anas ibn Malik",
+    "Bilal",
+    "Abu Bakr",
+    "Umar"
+   ],
+   "a": 0,
+   "why": "Anas stood up straight after ruku'."
+  },
+  {
+   "q": "What did al-A'mash not miss for nearly seventy years?",
+   "o": [
+    "The market",
+    "His lunch",
+    "A journey",
+    "The first takbir of the prayer"
+   ],
+   "a": 3,
+   "why": "His student Waki' told us this."
+  },
+  {
+   "q": "Who did al-A'mash lead by the way?",
+   "o": [
+    "A lost camel",
+    "A ruler",
+    "His blind student",
+    "A soldier"
    ],
    "a": 2,
-   "why": "A joke!"
+   "why": "His student was called Abu Mu'awiyah."
+  },
+  {
+   "q": "What did he write on the ruler's page?",
+   "o": [
+    "A thousand hadith",
+    "Bismillah and Surat al-Ikhlas",
+    "A poem",
+    "His own name"
+   ],
+   "a": 1,
+   "why": "He would not sell hadith."
   }
  ],
  "order": [
   {
-   "t": "Not one mistake",
-   "y": "In Kufa"
+   "t": "A little boy from far away",
+   "y": "About 61 AH"
   },
   {
-   "t": "Rich in the heart",
-   "y": "About 148 AH"
+   "t": "He watched Anas pray",
+   "y": "In Makkah"
+  },
+  {
+   "t": "The quiet student",
+   "y": "About 103 AH"
+  },
+  {
+   "t": "The ruler's page",
+   "y": "When he was old"
+  },
+  {
+   "t": "Where are they now?",
+   "y": "148 AH"
   }
  ],
  "orderShow": [
-  1,
-  0
- ],
- "src": "Hayat al-Tabi'in",
- "tnote": "Retold in simple words from the book حياة التابعين (Hayat al-Tabi'in), Yasir al-Hamadani's selection from Imam al-Dhahabi's سير أعلام النبلاء (Siyar A'lam al-Nubala). These are reports in the books of history, and the Arabic is as the book gives it. All dates are approximate.",
- "born": 61,
- "died": 148,
- "noAge": true,
- "rad": "رحمه الله",
- "name": "al-A'mash",
- "ar": "سليمان بن مهران الأعمش"
+  2,
+  4,
+  0,
+  3,
+  1
+ ]
 }

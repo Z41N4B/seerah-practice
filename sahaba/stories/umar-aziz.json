@@ -6,24 +6,18 @@
  "died": 101,
  "noAge": true,
  "rad": "رحمه الله",
- "src": "Sirat Umar ibn Abd al-Aziz",
- "tnote": "Retold in simple words from two books: سيرة عمر بن عبد العزيز (Sirat Umar ibn Abd al-Aziz) by Abdullah ibn Abd al-Hakam, who reported it from Imam Malik and his companions, and حياة التابعين (Hayat al-Tabi'in), Yasir al-Hamadani's selection from al-Dhahabi's Siyar A'lam al-Nubala. These are reports in the books of history. All dates are approximate.",
+ "src": "From Sahih al-Bukhari, Musnad Ahmad, Sirat Umar ibn Abd al-Aziz by Ibn Abd al-Hakam, Siyar A'lam al-Nubala, al-Tabaqat of Ibn Sa'd and al-Bidayah wa al-Nihayah",
+ "tnote": "Written from the classical books, in simple words: Sahih al-Bukhari (5637, and the chapter heading before hadith 100), Musnad Ahmad (13672), Siyar A'lam al-Nubala (volume 5, pages 114–148), Sirat Umar ibn Abd al-Aziz by Ibn Abd al-Hakam (pages 23–24, 38, 58, 65 and 137–138), Akhbar Abi Hafs Umar ibn Abd al-Aziz by al-Ajurri (pages 48–49 and 58), al-Tabaqat of Ibn Sa'd (volume 5, pages 254–257 and 296), al-Ma'rifah wa al-Tarikh of al-Fasawi (volume 1, pages 568 and 577–579), Fath al-Bari (volume 1, pages 194–195) and al-Bidayah wa al-Nihayah (volume 12, pages 676–720). He did not meet the Prophet ﷺ. The books differ about the year he was born: 61 or 63 AH, and some say 59. Most say he was 39 when he died. The stories of the girl and the milk, the scar, the jewels, the long story of the candle, the man of Hims and the zakah that no one needed have no full chain, or a weak one, so they are told here as \"it is told\". The report of the ten scholars comes through al-Waqidi, who is weak in hadith. Some books say that he died of an illness, and some say that he was given poison. Stories of wonders at his grave are left out, because al-Dhahabi and Ibn Kathir did not trust them.",
  "cover": {
   "art": "uaz_cover",
-  "kid": "Meet Umar ibn Abd al-Aziz! He was not a Companion, but a tabi'i, one of the next generation who learned from the Companions. He was the great-grandson of Umar ibn al-Khattab, and he became caliph. Even though he ruled a huge land, he lived very simply and was so fair that people called him the fifth rightly guided caliph. He once said: {q} Come and follow his story, one scene at a time.",
-  "adult": "Umar ibn Abd al-Aziz of Banu Umayyah, great-grandson of Umar ibn al-Khattab through his mother, was raised in luxury, governed Madinah, and became caliph in 99 AH. In barely two and a half years he turned away from the trappings of power, returned wrongly taken property, and ruled with such justice and care that he is often counted the fifth of the rightly guided caliphs. Imam al-Shafi'i counted him among the five rightly guided caliphs. His biographer Ibn Abd al-Hakam records his words: {q}",
+  "quotes": [],
+  "kid": "Meet Umar ibn Abd al-Aziz! He became the leader of a huge land, but he did not want to be rich or grand. He gave things back, filled his own lamp, and cried for the poor. Come and follow his story.",
+  "adult": "Umar ibn Abd al-Aziz was a great-grandson of Umar ibn al-Khattab. He was a scholar, then governor of Madinah, and then caliph for about two and a half years. Many scholars counted him with the rightly guided caliphs because of his justice.",
   "facts": [
-   "A tabi'i, of the generation after the Companions",
-   "Great-grandson of Umar ibn al-Khattab",
-   "Caliph from 99 AH to 101 AH",
-   "Called the fifth rightly guided caliph"
-  ],
-  "quotes": [
-   {
-    "ar": "إِنَّ الشَّمْعَةَ الَّتِي رَأَيْتَنِي أَطْفَأْتُهَا مِنْ مَالِ اللَّهِ وَمَالِ المُسْلِمِينَ",
-    "en": "The candle you saw me put out belongs to Allah and to the Muslims.",
-    "by": "Umar ibn Abd al-Aziz (a report in Ibn Abd al-Hakam, Sirat Umar ibn Abd al-Aziz)"
-   }
+   "His mother was a granddaughter of Umar ibn al-Khattab",
+   "Governor of Madinah",
+   "Caliph for about two and a half years",
+   "Ordered the hadith to be written down"
   ]
  },
  "scenes": [
@@ -32,408 +26,482 @@
    "when": "Before he was born, when Umar ibn al-Khattab was caliph",
    "title": "The girl who would not cheat",
    "art": "ah_milk",
-   "quotes": [
-    {
-     "ar": "إِنْ كَانَ عُمَرُ لَا يَعْلَمُ فَإِلَهُ عُمَرَ يَعْلَمُ",
-     "en": "Even if Umar does not know, the Lord of Umar knows.",
-     "by": "A girl of Banu Hilal (a report in Ibn Abd al-Hakam, Sirat Umar ibn Abd al-Aziz)"
-    }
-   ],
-   "kid": "Long before Umar ibn Abd al-Aziz was born, the caliph Umar ibn al-Khattab was walking at night in Madinah. He heard a mother tell her daughter to mix water into their milk to sell more. The girl said the caliph had forbidden it. Her mother said: Umar can't see us! The girl answered: {q} Umar was so impressed that he married her to his son Asim. Their granddaughter was the mother of Umar ibn Abd al-Aziz!",
-   "adult": "Ibn Abd al-Hakam opens his book with this story. Umar ibn al-Khattab, who had forbidden mixing milk with water, heard a woman at night tell her daughter to water down their milk, since the caliph would not know. The girl replied: {q} Umar sent his son Asim to marry her, saying she might give birth to a knight who would lead the Arabs. Their daughter Umm Asim married Abd al-Aziz ibn Marwan, and bore him Umar.",
+   "ssrc": "Sirat Umar ibn Abd al-Aziz by Ibn Abd al-Hakam, pages 23–24; al-Ajurri, pages 48–49",
+   "quotes": [],
+   "kid": "It is told that Umar ibn al-Khattab walked through Madinah one night. He heard a mother tell her daughter to mix water into the milk. That was cheating, and Umar had said no one may do it. The mother said that Umar would never know. The girl said that if Umar did not know, the Lord of Umar knew! Umar was so pleased that he asked his son Asim to marry her. Their daughter became the mother of Umar ibn Abd al-Aziz.",
+   "adult": "It is told that the caliph Umar ibn al-Khattab had forbidden people to mix water into the milk they sold. Walking at night at the edge of Madinah, he heard a woman tell her daughter to do it, since the caliph would not know. The girl answered that if Umar did not know, the Lord of Umar knew, and that she would not do it. In the morning he sent his son Asim to find her, and told him to marry her. They had a daughter, Umm Asim, and she was the mother of Umar ibn Abd al-Aziz. The story has no strong chain, but the old books love to tell it.",
    "word": [
-    "Muraqabah",
-    "Knowing that Allah always sees you."
+    "Honest",
+    "Telling the truth and not cheating, even when no one can see."
    ],
+   "think": "What good thing do you do when no one is looking?",
    "pg": ""
   },
   {
    "v": 66,
-   "when": "About 61 AH to 70 AH (worked out: when he was a little boy)",
+   "when": "When he was a boy; the year is not told",
    "title": "The mark on his forehead",
    "art": "as_horse",
-   "ssrc": "Hayat al-Tabi'in",
+   "ssrc": "Siyar 5/115–116 and 122; al-Tabaqat of Ibn Sa'd 5/254",
    "quotes": [
     {
-     "ar": "إِنْ كُنْتَ أَشَجَّ بَنِي أُمَيَّةَ إِنَّكَ إِذًا لَسَعِيدٌ",
-     "en": "If you are the one of Banu Umayyah with the scar on his face, then you are a lucky one indeed!",
-     "by": "His father Abd al-Aziz (a report in al-Dhahabi's Siyar A'lam al-Nubala, from the book Hayat al-Tabi'in)"
+     "ar": "إِنْ كُنْتَ أَشَجَّ بَنِي أُمَيَّةَ، إِنَّكَ إِذاً لَسَعِيْدٌ",
+     "en": "If you are the one of Banu Umayyah with the scar, then you are a happy one indeed!",
+     "by": "His father, as it is told (Siyar 5/116)"
     }
    ],
-   "kid": "When Umar was a little boy, he went into his father's stable, and a horse kicked him and cut his forehead. His father wiped away the blood and said: {q} Why? Because people remembered that Umar ibn al-Khattab used to say that one of his grandchildren would have a mark on his face and would fill the earth with justice. Umar had that mark for the rest of his life.",
-   "adult": "As a boy Umar went into his father's stable and was kicked by a horse, which cut his forehead. His father wiped away the blood, saying: {q} for it was reported that Umar ibn al-Khattab had said that one of his descendants, with a mark on his face, would fill the earth with justice. Nafi' said he could only think it meant Umar ibn Abd al-Aziz. (Reports in the books of history.)",
+   "kid": "Little Umar went into his father's stable, and a horse kicked him! It left a mark on his forehead. His father cleaned it and said: {q} It is told that people were waiting for a fair leader from the family of Umar ibn al-Khattab, a man with a mark on his face.",
+   "adult": "As a boy he went into his father's stable, where a horse kicked him and cut his forehead. His father wiped it clean and said: {q} Banu Umayyah was the name of their family. It is told that Umar ibn al-Khattab had said that one of his descendants would have a mark on his face and would fill the earth with justice. The chain of that report is broken, but Nafi, the student of Ibn Umar, said he thought it could only be Umar ibn Abd al-Aziz. The scar stayed, and people called him al-Ashajj, the one with the scar.",
    "word": [
-    "Ashajj",
-    "Someone with a scar on the head or face."
-   ]
+    "Scar",
+    "A mark that stays on the skin after a cut has healed."
+   ],
+   "think": "Who looks after you when you are hurt?",
+   "pg": ""
   },
   {
-   "v": 72,
-   "when": "About 70 AH to 75 AH (worked out: when he was a boy)",
+   "v": 70,
+   "when": "When he was a boy; the year is not told",
    "title": "Why the boy cried",
    "art": "ib_books",
-   "ssrc": "Hayat al-Tabi'in",
+   "ssrc": "Siyar 5/116 and 117",
    "quotes": [
     {
      "ar": "ذَكَرْتُ المَوْتَ",
      "en": "I remembered death.",
-     "by": "Umar, as a boy (a report in al-Dhahabi's Siyar A'lam al-Nubala, from the book Hayat al-Tabi'in)"
+     "by": "Umar, as a small boy (Siyar 5/116)"
+    },
+    {
+     "ar": "تُرَحِّلُنِي إِلَى المَدِيْنَةِ، فَأَقْعُدَ إِلَى فُقَهَاءِ أَهْلِهَا، وَأَتَأَدَّبَ بِآدَابِهِم",
+     "en": "Send me to Madinah, so that I can sit with its scholars and learn their good manners.",
+     "by": "Umar, to his father (Siyar 5/117)"
     }
    ],
-   "kid": "Umar learnt the whole Qur'an by heart when he was still a young boy. One day he was crying, and his mother sent someone to ask him why. He said: {q} When his mother heard this, she cried too. Even as a child, Umar was thinking about meeting Allah.",
-   "adult": "Abu Qabil reported that Umar wept while still a small boy, having already memorised the Qur'an. His mother sent to ask what made him cry, and he said: {q} When this reached her, she wept as well.",
+   "kid": "Umar learned the whole Qur'an when he was still small. One day he was crying. His mother asked why. He said: {q} He knew that one day we all go back to Allah, and he wanted to be ready. When his father became governor of Egypt, Umar asked for something better than a palace: {q}",
+   "adult": "He had learned the whole Qur'an by heart while he was still a small boy. One day he wept, and his mother sent to ask him why. He said: {q} When she heard this, she wept too. His father was made governor of Egypt and wanted to take him there. It is told that the boy asked for something else, which might be more useful for both of them: {q} So his father sent him, and he became known in Madinah for his learning and good sense while he was still young.",
    "word": [
-    "Hafiz",
-    "Someone who knows the whole Qur'an by heart."
-   ]
+    "Scholar",
+    "Someone who has studied a lot and knows a lot."
+   ],
+   "think": "If you could learn from anyone, who would it be?",
+   "pg": ""
+  },
+  {
+   "v": 75,
+   "when": "In Madinah; the year is not told",
+   "title": "Late for the prayer",
+   "art": "ib_school",
+   "ssrc": "Siyar 5/116; al-Ma'rifah wa al-Tarikh 1/568; al-Bidayah 12/678",
+   "quotes": [
+    {
+     "ar": "بَلَغَ مِنْ تَسْكِيْنِ شَعْرِكَ أَنْ تُؤْثِرَهُ عَلَى الصَّلاَةِ",
+     "en": "Do you care so much about smoothing your hair that you put it before the prayer?",
+     "by": "Salih ibn Kaysan, his teacher (Siyar 5/116)"
+    },
+    {
+     "ar": "مَا خَبَرْتُ أَحَدًا اللَّهُ أَعْظَمُ فِي صَدْرِهِ مِنْ هَذَا الْغُلَامِ",
+     "en": "I have known no one in whose heart Allah is greater than in this boy.",
+     "by": "Salih, as it is told (al-Bidayah 12/678)"
+    }
+   ],
+   "kid": "In Madinah his teacher was Salih ibn Kaysan. One day Umar came late for the prayer. Why? His hair was being combed! His teacher said: {q} He wrote to Umar's father. His father sent a man all the way from Egypt, and Umar's hair was shaved off! Umar learned what comes first. Later his teacher said about him: {q}",
+   "adult": "His father asked Salih ibn Kaysan to look after him in Madinah, and Salih made sure that he kept the prayers. One day he came late, and said that the woman who combed his hair had been smoothing it. Salih said: {q} He wrote to the boy's father in Egypt, who sent a messenger, and the messenger did not speak to Umar until his hair had been shaved off. Umar learned the lesson. It is told that when his father came for Hajj and asked about him, Salih said: {q}",
+   "word": [
+    "Delay",
+    "To do something later than you should."
+   ],
+   "think": "What sometimes makes you late for prayer?",
+   "pg": ""
   },
   {
    "v": 87,
-   "when": "About 87 AH to 93 AH (worked out: governor of Madinah)",
-   "title": "Governor of Madinah",
-   "art": "ad_mosque",
-   "kid": "Umar grew up rich and liked fine clothes and perfume. When he was young, he was made governor of Madinah. He did not decide things alone: he gathered ten of the great scholars of Madinah and asked them to tell him whenever they saw anything unfair. He loved and respected the scholars, like Sa'id ibn al-Musayyib.",
-   "adult": "Raised in wealth, Umar was known in his youth for fine clothes, perfume and a distinctive gait. Appointed governor of Madinah by al-Walid, he governed with the counsel of its scholars, among them Sa'id ibn al-Musayyib, whom he treated with great respect; the book tells how he once apologised to Sa'id and made way for him in the mosque. (Reports in the books of history.)",
-   "word": [
-    "Shura",
-    "Asking for advice before deciding."
+   "when": "About 87 AH, as governor of Madinah",
+   "title": "Ten wise helpers",
+   "art": "ib_council",
+   "ssrc": "Siyar 5/117–118; al-Tabaqat of Ibn Sa'd 5/257",
+   "quotes": [
+    {
+     "ar": "مَا أُرِيْدُ أَنْ أَقْطَعَ أَمراً إِلاَّ بِرَأْيِكُم، أَوْ بِرَأْيِ مَنْ حَضَرَ مِنْكُم",
+     "en": "I do not want to decide anything without your advice, or the advice of those of you who are here.",
+     "by": "Umar, to the scholars, as it is told (Siyar 5/118)"
+    }
    ],
+   "kid": "Umar grew up and became the governor of Madinah. He was still a young man. When he arrived, he prayed, and then he invited ten great scholars. He said: {q} He asked them to tell him if anyone was treated unfairly. They thanked him and prayed for good things for him.",
+   "adult": "The caliph al-Walid made him governor of Madinah, from 86 to 93 AH. It is told that when he arrived, he prayed Zuhr and called ten of the scholars of the city. Among them were Urwah ibn al-Zubayr, al-Qasim ibn Muhammad and Salim ibn Abdullah. He told them that he had called them for something that Allah would reward: to help one another to do what is right. He said: {q} And if they saw anyone do wrong, or heard that one of his officials was unfair, he asked them by Allah to tell him.",
+   "word": [
+    "Advice",
+    "What someone wise tells you to help you choose."
+   ],
+   "think": "Who do you ask when you have to choose?",
    "pg": ""
   },
   {
    "v": 88,
-   "when": "About 86 AH to 93 AH (governor of Madinah)",
-   "title": "A prayer like the Prophet's ﷺ",
+   "when": "In Madinah, as governor",
+   "title": "Close to the Prophet's ﷺ way",
    "art": "ab_mosque",
-   "ssrc": "Hayat al-Tabi'in",
+   "ssrc": "Siyar 5/119; Musnad Ahmad 13672; Sahih al-Bukhari 5637",
    "quotes": [
     {
-     "ar": "مَا رَأَيْتُ أَحَدًا أَشْبَهَ صَلَاةً بِصَلَاةِ رَسُولِ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ مِنْ هَذَا الفَتَى",
+     "ar": "مَا رَأَيْتُ أَحَداً أَشْبَهَ صَلاَةً بِرَسُوْلِ اللهِ -صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ- مِنْ هَذَا الفَتَى",
      "en": "I have not seen anyone whose prayer was more like the prayer of the Messenger of Allah ﷺ than this young man.",
-     "by": "Anas ibn Malik, the Companion (Musnad Ahmad 13672; hasan, as al-Arna'ut graded it)"
-    }
-   ],
-   "kid": "When Umar was the governor of Madinah, he led the people in prayer. The Companion Anas ibn Malik, who had served the Prophet ﷺ for ten years, prayed behind him and said: {q} Umar kept the prayer short and light, but did every part of it properly.",
-   "adult": "While Umar was governor of Madinah, the Companion Anas ibn Malik, who served the Prophet ﷺ for ten years, prayed behind him and said: {q} Zayd ibn Aslam explained that Umar completed the bowing and prostration and kept the standing and sitting light.",
-   "word": [
-    "Khushu'",
-    "Praying calmly, with your heart present."
-   ]
-  },
-  {
-   "v": 97,
-   "when": "About 97 AH (worked out: the Hajj of the caliph Sulayman)",
-   "title": "Your people today",
-   "art": "ms_arafa",
-   "ssrc": "Hayat al-Tabi'in",
-   "quotes": [
+     "by": "Anas ibn Malik (Siyar 5/114; graded good in Musnad Ahmad 13672)"
+    },
     {
-     "ar": "هَؤُلَاءِ اليَوْمَ رَعِيَّتُكَ، وَهُمْ غَدًا خُصَمَاؤُكَ",
-     "en": "These people are your subjects today, and tomorrow they will be the ones bringing their complaints against you.",
-     "by": "Umar, to the caliph Sulayman (a report in al-Dhahabi's Siyar A'lam al-Nubala, from the book Hayat al-Tabi'in)"
+     "ar": "ثُمَّ اسْتَوْهَبَهُ عُمَرُ بْنُ عَبْدِ الْعَزِيزِ بَعْدَ ذَلِكَ فَوَهَبَهُ لَهُ",
+     "en": "Later Umar ibn Abd al-Aziz asked him for it as a gift, and he gave it to him.",
+     "by": "Abu Hazim, about the cup (Sahih al-Bukhari 5637)"
     }
    ],
-   "kid": "Umar went on Hajj with his cousin, the caliph Sulayman. At Arafah, Sulayman looked at the huge crowd and said: Look at all these people! Only Allah can count them. Umar said: {q} He meant: on the Day of Judgement, they will ask Allah for their rights from you. Sulayman cried and cried.",
-   "adult": "It is reported that when Sulayman ibn Abd al-Malik went on Hajj and saw the multitudes at the standing of Arafah, he said to Umar: do you see these people whom no one can count but Allah? Umar replied: {q} and Sulayman wept bitterly. Sulayman relied on Umar's advice: during his caliphate, al-Hajjaj's governors were removed and the prayers were again prayed on time.",
+   "kid": "Anas had served the Prophet ﷺ for years, and he knew just how he prayed. Anas was old now. He prayed behind Umar and said: {q} Another old Companion, Sahl, had a very special cup. The Prophet ﷺ had drunk from it! {q}",
+   "adult": "Some Companions were still alive, and Umar learned from them. Anas ibn Malik, who had served the Prophet ﷺ, prayed behind him and said: {q} Zayd ibn Aslam explained that Umar bowed and put his head down in prayer fully, without hurry, and did not stand or sit for too long. Another Companion, Sahl ibn Sa'd, still had a cup from which the Prophet ﷺ had drunk. He let his visitors drink from it. {q}",
    "word": [
-    "Ra'iyyah",
-    "The people a leader looks after."
-   ]
+    "Companion",
+    "A Muslim who met the Prophet ﷺ."
+   ],
+   "think": "What helps you to pray calmly?",
+   "pg": ""
   },
   {
    "v": 99,
-   "when": "About 99 AH",
-   "title": "A caliph who did not want to be one",
-   "art": "ib_council",
-   "kid": "The caliph Sulayman fell very ill. His sons were too young to rule, so, with the advice of a wise scholar called Raja ibn Haywah, he secretly wrote that Umar ibn Abd al-Aziz would be the next caliph. When the letter was read out, Umar was shocked and did not want the job, because he was so afraid of being unfair to anyone. But the people gave him their pledge. Straight away, he gave up the fancy horses and grand life of a king.",
-   "adult": "As Sulayman ibn Abd al-Malik lay dying, with only young sons, he consulted Raja ibn Haywah and secretly named Umar ibn Abd al-Aziz in a sealed letter, which was read out after his death. Umar was dismayed and disliked it, but the pledge was given. The book records that he at once turned away from the trappings of the caliphate, refused the royal mounts, forbade people to stand for him, and began with the Book and the Sunnah.",
-   "word": [
-    "Amanah",
-    "A trust: being leader is a heavy trust."
+   "when": "At Dabiq in Syria, 99 AH",
+   "title": "A name in a sealed letter",
+   "art": "ub_letter",
+   "ssrc": "Siyar 5/123–126",
+   "quotes": [
+    {
+     "ar": "وَاللهِ إِنَّ هَذَا لأَمْرٌ مَا سَأَلْتُهُ اللهَ قَطُّ",
+     "en": "By Allah, this is something that I never asked Allah for.",
+     "by": "Umar (Siyar 5/123)"
+    },
+    {
+     "ar": "وَلَسْتُ بِمُبْتَدِعٍ، وَلَكِنِّي مُتَّبِعٌ",
+     "en": "I am not starting something new. I am only following.",
+     "by": "Umar, in his first speech (Siyar 5/126)"
+    }
    ],
+   "kid": "The caliph Sulayman was very ill. Who should lead after him? His wise helper Raja said: Umar! Sulayman wrote the name in a letter and sealed it, so no one knew. Umar was worried. He begged Raja not to choose him! When the letter was opened, it was his name. He said: {q} He was so shaken that people had to help him stand. Then he said: {q}",
+   "adult": "When the caliph Sulayman was dying, he asked his adviser Raja ibn Haywah who should come after him. Raja named Umar. The name was written down and sealed, and the people promised to follow the one in the letter. Umar had begged Raja not to suggest him, saying that he was not strong enough for it. When the letter was opened, he was so shaken that he could not get up until others took him by the arms. He said: {q} He sat on the pulpit for a long time without a word. Then he told the people that he did not make the law, he only carried it out: {q}",
+   "word": [
+    "Caliph",
+    "The leader of the Muslims after the Prophet ﷺ."
+   ],
+   "think": "How would you feel if you were asked to do something very big?",
+   "pg": ""
+  },
+  {
+   "v": 99.1,
+   "when": "His first days as caliph, 99 AH",
+   "title": "My own mule is enough",
+   "art": "af_mule",
+   "ssrc": "Siyar 5/125–126; Ibn Abd al-Hakam, pages 38 and 58; al-Bidayah 12/711",
+   "quotes": [
+    {
+     "ar": "تَكْفِيْنِي بَغْلَتِي هَذِهِ الشَّهْبَاءُ",
+     "en": "This grey mule of mine is enough for me.",
+     "by": "Umar (Siyar 5/126)"
+    },
+    {
+     "ar": "دَابَّتِي أَرْفَقُ لِي",
+     "en": "My own animal suits me better.",
+     "by": "Umar, as it is told (Siyar 5/125)"
+    }
+   ],
+   "kid": "They brought Umar the fine horses of the caliph. He had them sold, and the money was kept for all the people. He said: {q} It is told that he also said: {q} Then he gave back what had been taken unfairly. It is told that his wife Fatimah had beautiful jewels from her father. She agreed to give them up too, and she never took them back.",
+   "adult": "The keepers of the royal horses came to ask for food for them and pay for their servants. Umar told them to sell the horses and put the money in the public treasury. He said: {q} It is told that he also said, when the horses were first brought to him: {q} He gave back what had been taken from people without right, even the stone of a ring. His wife Fatimah was the daughter of a caliph, and it is told that she agreed to put her famous jewels in the treasury. After Umar died, her brother offered them back to her. She said no: she would not leave them and then take them again.",
+   "word": [
+    "Treasury",
+    "The place where the money of all the people is kept."
+   ],
+   "think": "What could you live without?",
    "pg": ""
   },
   {
    "v": 99.2,
-   "when": "About 99 AH to 101 AH (his caliphate)",
+   "when": "At home, when he was caliph",
    "title": "Tears on the prayer mat",
    "art": "as_night",
-   "ssrc": "Hayat al-Tabi'in",
+   "ssrc": "Siyar 5/127 and 131–132",
    "quotes": [
     {
-     "ar": "يَا فَاطِمَةُ، إِنِّي تَقَلَّدْتُ أَمْرَ أُمَّةِ مُحَمَّدٍ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ، فَتَفَكَّرْتُ فِي الفَقِيرِ الجَائِعِ، وَالمَرِيضِ الضَّائِعِ، وَالعَارِي المَجْهُودِ، وَالمَظْلُومِ المَقْهُورِ، وَالغَرِيبِ المَأْسُورِ، وَالكَبِيرِ وَذِي العِيَالِ فِي أَقْطَارِ الأَرْضِ، فَعَلِمْتُ أَنَّ رَبِّي سَيَسْأَلُنِي عَنْهُمْ",
-     "en": "Fatimah, I have been made responsible for the Ummah of Muhammad ﷺ. I thought about the hungry poor person, the sick person with no one to care for them, the person with no clothes who is struggling, the one who has been wronged and crushed, the stranger who is a prisoner, and the old person, and the one with a big family, in every corner of the earth. And I knew that my Lord will ask me about them.",
-     "by": "Umar, to his wife Fatimah (a report in al-Dhahabi's Siyar A'lam al-Nubala, from the book Hayat al-Tabi'in)"
+     "ar": "فَعَلِمْتُ أَنَّ رَبِّي سَيَسْأَلُنِي عَنْهُم",
+     "en": "So I knew that my Lord will ask me about them.",
+     "by": "Umar, to his wife Fatimah (Siyar 5/132)"
     }
    ],
-   "kid": "One day his wife Fatimah found Umar sitting on his prayer mat with his hand on his cheek and tears running down his face. She asked: Has something happened? He said: {q} He was afraid he would not have a good answer for Allah, and so he cried. Umar cared about every single person, even people far away whom he would never meet.",
-   "adult": "Ata ibn Abi Rabah reported from Fatimah, Umar's wife, that she came in and found him in his place of prayer, his hand on his cheek and his tears flowing. She asked whether something had happened. He said: {q} and that the one who would argue their case against him would be Muhammad ﷺ, and he feared he would have no proof to stand on; so he pitied himself and wept. His servant said he looked grieved after Sulayman's funeral, and he answered that there was no one in the Ummah whose right he did not want to bring to them, even if they never wrote to him or asked.",
+   "kid": "One day Fatimah found Umar where he prayed. His hand was on his cheek, and tears were running down. She asked what had happened. He said that he was thinking about the hungry, the sick, people with no clothes, the old, and parents with many children, in every land. {q} He cared about people he had never met!",
+   "adult": "His wife Fatimah told this after he died. She came in and found him in his place of prayer, with his hand on his cheek and his tears flowing. She asked if something had happened. He said that he had been given charge of the people of Muhammad ﷺ. He had been thinking of the poor and hungry, the sick and forgotten, those without clothes, those who were wronged, the captive far from home, the old, and those with many children, in all the lands. {q} He was afraid that he would have no good answer, and so he wept.",
    "word": [
-    "Mas'uliyyah",
-    "Responsibility: being the one who must look after something."
-   ]
+    "Responsible",
+    "Having to look after something or someone."
+   ],
+   "think": "Who needs your care?",
+   "pg": ""
   },
   {
    "v": 99.3,
-   "when": "About 99 AH (the start of his caliphate)",
-   "title": "The great river",
-   "art": "su_river",
-   "ssrc": "Hayat al-Tabi'in",
+   "when": "At night, when he was caliph",
+   "title": "Two stories of a lamp",
+   "art": "us_lamp",
+   "ssrc": "Siyar 5/136; al-Ma'rifah wa al-Tarikh 1/577–579; Ibn Abd al-Hakam, pages 137–138",
    "quotes": [
     {
-     "ar": "إِنَّ اللهَ بَعَثَ مُحَمَّدًا صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ رَحْمَةً وَلَمْ يَبْعَثْهُ عَذَابًا",
-     "en": "Allah sent Muhammad ﷺ as a mercy, and He did not send him as a punishment.",
-     "by": "Umar, to his aunt Fatimah bint Marwan (a report in al-Dhahabi's Siyar A'lam al-Nubala, from the book Hayat al-Tabi'in)"
+     "ar": "كَانَ تُسْرَجُ عَلَيْهِ الشَّمْعَةُ مَا كَانَ فِي حَوَائِجِ المُسْلِمِيْنَ، فَإِذَا فَرَغَ، أَطْفَأَهَا، وَأَسْرَجَ عَلَيْهِ سِرَاجَهُ",
+     "en": "A candle was lit for him while he worked on the needs of the Muslims. When he finished, he put it out and lit his own lamp.",
+     "by": "The head of his guard, Amr ibn Muhajir (Siyar 5/136)"
+    },
+    {
+     "ar": "قُمْتُ وَأَنَا عُمَرُ بنُ عَبْدِ العَزِيْزِ، وَرَجَعْتُ وَأَنَا عُمَرُ بنُ عَبْدِ العَزِيْزِ",
+     "en": "I got up as Umar ibn Abd al-Aziz, and I came back as Umar ibn Abd al-Aziz.",
+     "by": "Umar, to Raja (Siyar 5/136)"
     }
    ],
-   "kid": "Umar started giving back things his own family, the rulers of Banu Umayyah, had taken unfairly. They were upset, so they sent his aunt to talk to him at night. Umar helped her down from her animal and let her sit, then explained: {q} He said the Prophet ﷺ left the people a river they all drank from equally. Abu Bakr and Umar kept it that way. But later rulers dug little streams off it for themselves, until the great river dried up. It must flow for everyone again. His aunt said: That's enough, I won't argue with you. And she went back and told them what he said.",
-   "adult": "Al-Layth ibn Sa'd said Umar began with his own household, taking what was in their hands and calling it wrongly taken property. Banu Umayyah turned to his aunt, Fatimah bint Marwan, who came to him by night. He helped her down and said: {q} He left them a river from which all drank equally; Abu Bakr left it as it was, and Umar did as his companion had done; then Yazid, Marwan, Abd al-Malik, al-Walid and Sulayman kept cutting channels from it, until it came to me and the great river (the public treasury) had dried up, and its people will not have their fill until it returns to how it was. She said: enough, I will say nothing more to you, and went back and told them his words. When his relatives asked him for governorships, he said that they and the farthest Muslim were equal to him in this matter.",
+   "kid": "The candle belonged to all the people, so Umar was very careful. {q} Another night, his friend Raja was visiting. The lamp was going out. A servant was asleep beside it. Raja wanted to wake him, but Umar said to let him sleep. Raja wanted to do it himself, but Umar said that a guest should not have to work! So the caliph got up and filled the lamp. He said: {q}",
+   "adult": "He would not use what belonged to the people for himself. {q} It is also told that a messenger once came at night with news of his land. When the man began to ask about Umar's own health and family, Umar blew out the candle and called for a small lamp, because now they were speaking of his own affairs. Another night the lamp grew dim while Raja ibn Haywah was with him. Umar would not let him wake the sleeping servant, and said that it is not good manners to put a guest to work. He poured in the oil himself, and said: {q}",
    "word": [
-    "Mazalim",
-    "Things taken unfairly from people."
-   ]
+    "Humble",
+    "Not thinking that you are too important to do small jobs."
+   ],
+   "think": "Which small job could you do for someone today?",
+   "pg": ""
+  },
+  {
+   "v": 99.4,
+   "when": "When he was caliph",
+   "title": "Write it down!",
+   "art": "zt_pen",
+   "ssrc": "Sahih al-Bukhari, before hadith 100; Fath al-Bari 1/194–195",
+   "quotes": [
+    {
+     "ar": "انْظُرْ مَا كَانَ مِنْ حَدِيثِ رَسُولِ اللهِ ﷺ فَاكْتُبْهُ؛ فَإِنِّي خِفْتُ دُرُوسَ الْعِلْمِ وَذَهَابَ الْعُلَمَاءِ",
+     "en": "Look for what there is of the hadith of the Messenger of Allah ﷺ and write it down, for I fear that knowledge will fade and the scholars will pass away.",
+     "by": "Umar, in a letter to Abu Bakr ibn Hazm (Sahih al-Bukhari, before hadith 100)"
+    }
+   ],
+   "kid": "Many people knew the words of the Prophet ﷺ by heart. But the old teachers were dying. What if the words were lost? Umar sent a letter to Madinah: {q} So when you read a hadith in a book today, remember Umar's letter!",
+   "adult": "In those days most people kept the hadith in their memory, though some had written notes of their own. Umar was worried, because the scholars were passing away. He wrote to Abu Bakr ibn Hazm in Madinah: {q} Al-Bukhari put this letter in his book. Ibn Hajar, who explained that book, said that we learn from it how the writing down of the hadith began, around the end of the first hundred years.",
+   "word": [
+    "Hadith",
+    "A report of what the Prophet ﷺ said or did."
+   ],
+   "think": "What would you like to write down, so that it is not forgotten?",
+   "pg": ""
   },
   {
    "v": 99.5,
-   "when": "About 99 AH to 101 AH (his caliphate)",
-   "title": "Two lamps",
-   "art": "ae_lamp",
+   "when": "In his letters to the lands",
+   "title": "A caller, not a tax collector",
+   "art": "sl_church",
+   "ssrc": "Siyar 5/147; al-Tabaqat of Ibn Sa'd 5/296; al-Ajurri, page 58",
    "quotes": [
     {
-     "ar": "إِنَّ الشَّمْعَةَ الَّتِي رَأَيْتَنِي أَطْفَأْتُهَا مِنْ مَالِ اللَّهِ وَمَالِ المُسْلِمِينَ",
-     "en": "The candle you saw me put out belongs to Allah and to the Muslims.",
-     "by": "Umar ibn Abd al-Aziz (a report in Ibn Abd al-Hakam, Sirat Umar ibn Abd al-Aziz)"
+     "ar": "إِنَّ اللهَ بَعَثَ مُحَمَّداً -صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ- دَاعِياً، وَلَمْ يَبْعَثْهُ جَابِياً",
+     "en": "Allah sent Muhammad ﷺ to call people, and did not send him to collect taxes.",
+     "by": "Umar, in a letter to his governor in Egypt (Siyar 5/147)"
     }
    ],
-   "kid": "One night a messenger came to Umar with news from a faraway land. Umar lit a big candle and asked him lots of questions about the people there: were they treated fairly, were the poor looked after? Then the messenger asked Umar how he and his family were. Umar blew out the big candle and asked for a tiny lamp instead! The messenger was surprised, and Umar explained: {q} He would not use the Muslims' candle to talk about his own family.",
-   "adult": "A courier arrived at night. Umar called for a large candle and questioned him closely about the people of his region, the conduct of the governor, prices, the poor and travellers. When the courier then asked after Umar's own health and family, Umar blew out the candle and called for a dim lamp. Asked why, he said: {q} I was asking you about their needs, so it burned for them; when the talk turned to me and my family, I put out the Muslims' fire.",
+   "kid": "In Egypt many people were becoming Muslim. The governor was worried, because they did not have to pay the old tax any more! Umar wrote: {q} He was fair to people of other faiths too. He told his governor in Basra to be gentle with them, and to give money to those who were old and poor.",
+   "adult": "People who were not Muslim paid a tax called jizyah, and those who became Muslim did not. The governor of Egypt wrote that so many were becoming Muslim that the tax was falling. Umar answered: {q} He also wrote to Basra that people of other faiths should be treated gently, and that an old person among them who had no money should be helped. It is told that an old man of Hims, who was not a Muslim, said that a prince had taken his land. The prince had a paper from his father, the caliph before. Umar said that the book of Allah comes before that paper, and the man got his land back.",
    "word": [
-    "Wara'",
-    "Being very careful about what is not yours."
+    "Fair",
+    "Giving everyone what is right for them."
    ],
+   "think": "How can you be fair to someone who is different from you?",
    "pg": ""
   },
   {
    "v": 99.6,
-   "when": "About 99 AH to 101 AH (his caliphate)",
-   "title": "A caller, not a tax collector",
-   "art": "ub_letter",
-   "ssrc": "Hayat al-Tabi'in",
+   "when": "At home, when he was caliph",
+   "title": "Grapes and apples",
+   "art": "zh_market",
+   "ssrc": "Siyar 5/133–134 and 140; Ibn Abd al-Hakam, page 138",
    "quotes": [
     {
-     "ar": "إِنَّ اللهَ بَعَثَ مُحَمَّدًا صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ دَاعِيًا وَلَمْ يَبْعَثْهُ جَابِيًا",
-     "en": "Allah sent Muhammad ﷺ to call people to Islam. He did not send him to collect taxes.",
-     "by": "Umar, in a letter to his governor in Egypt (a report in al-Dhahabi's Siyar A'lam al-Nubala, from the book Hayat al-Tabi'in)"
-    }
-   ],
-   "kid": "In Egypt, so many Christians were becoming Muslim that the tax paid by non-Muslims was going down. The man in charge wrote to Umar to complain. Umar wrote back: {q} He was happy people were becoming Muslim, even if it meant less money.",
-   "adult": "Hayyan ibn Shurayh, in charge of the jizyah of the Copts of Egypt, wrote to Umar that the people of the dhimmah had entered Islam in large numbers and the jizyah had fallen. Umar wrote back: {q} He understood what the rulings were for, and would not let money stand between people and Islam.",
-   "word": [
-    "Da'i",
-    "Someone who calls people to Islam."
-   ]
-  },
-  {
-   "v": 99.7,
-   "when": "About 99 AH to 101 AH (his caliphate)",
-   "title": "Still Umar",
-   "art": "us_lamp",
-   "ssrc": "Hayat al-Tabi'in",
-   "quotes": [
+     "ar": "إِنَّ الهَدِيَّةَ كَانَتْ لَهُ هَدِيَّةً، وَهِيَ اليَوْمَ لَنَا رَشْوَةٌ",
+     "en": "For him a gift was a gift, but for us today it is a bribe.",
+     "by": "Umar (Siyar 5/140)"
+    },
     {
-     "ar": "قُمْتُ وَأَنَا عُمَرُ بْنُ عَبْدِ العَزِيزِ، وَرَجَعْتُ وَأَنَا عُمَرُ بْنُ عَبْدِ العَزِيزِ",
-     "en": "When I got up I was Umar ibn Abd al-Aziz, and when I came back I was still Umar ibn Abd al-Aziz.",
-     "by": "Umar, to his guest Raja ibn Haywah (a report in al-Dhahabi's Siyar A'lam al-Nubala, from the book Hayat al-Tabi'in)"
+     "ar": "أَفْضَلُ القَصْدِ عِنْدَ الجِدَةِ",
+     "en": "The best time to live simply is when you have plenty.",
+     "by": "Umar (Siyar 5/134)"
     }
    ],
-   "kid": "One night the scholar Raja ibn Haywah was visiting Umar. The lamp started to go out, and a young servant was asleep nearby. Raja said: Shall I wake him? Umar said: No, let him sleep. Raja said: Then I'll fix it. Umar said: No, a good host does not make his guest work. So the caliph got up himself, poured oil into the lamp, came back and said: {q} Doing a small job did not make him any less!",
-   "adult": "Raja ibn Haywah told Umar's son: how complete your father's manners were. I sat up talking with him one night and the lamp grew dim. A young servant was asleep beside him. I said: shall I wake him? He said: no, leave him. I said: then I will get up. He said: no, it is not good manners for a man to make his guest serve him. He went to the oil flask himself and mended the lamp, then came back and said: {q} When a man told him that the caliphate had been an adornment for those before him but he was an adornment to the caliphate, Umar turned away from him.",
+   "kid": "Umar wanted some grapes. He asked his wife for a coin, but she did not have even one! Another day he wished for an apple, and a relative sent him some. They smelled so good! But he sent them back with kind words. Someone said: the Prophet ﷺ used to accept gifts. Umar said: {q} He wore a shirt with patches. A man asked why he did not dress better. He said: {q}",
+   "adult": "The ruler of a great land once asked his wife for a dirham to buy grapes, and there was none in the house. When he wished for apples, a man of his family sent him some. He praised their lovely smell, and sent them back with his greetings and thanks. He was reminded that the Prophet ﷺ used to accept gifts. He said: {q} He knew that people may give things to a ruler so that he will favour them. He led the Friday prayer in a patched shirt, and when a man asked him to dress better, he said: {q}",
    "word": [
-    "Tawadu'",
-    "Humility: not thinking you are too big for anything."
-   ]
-  },
-  {
-   "v": 99.8,
-   "when": "About 99 AH to 101 AH (his caliphate)",
-   "title": "The apples",
-   "art": "jf_gifts",
-   "ssrc": "Hayat al-Tabi'in",
-   "quotes": [
-    {
-     "ar": "إِنَّ الهَدِيَّةَ كَانَتْ لَهُ هَدِيَّةً، وَهِيَ اليَوْمَ لَنَا رِشْوَةٌ",
-     "en": "For him ﷺ a gift was a gift, but for us today it is a bribe.",
-     "by": "Umar, about a gift of apples (a report in al-Dhahabi's Siyar A'lam al-Nubala, from the book Hayat al-Tabi'in)"
-    }
+    "Bribe",
+    "Something given to a person so that they will do you an unfair favour."
    ],
-   "kid": "Umar really wanted some apples. A man from his family sent him some. Umar smelled them and said how lovely they were, then told the servant to take them back and thank the man. Someone said: But the Prophet ﷺ accepted gifts! Umar said: {q} He was afraid people would give the caliph gifts to get favours. Umar lived so simply that his brother-in-law once found him in a dirty shirt, and when he asked them to wash it, his wife said: By Allah, he has no other shirt!",
-   "adult": "Amr ibn Muhajir said Umar longed for apples, and a man of his household sent him some. He said how sweet their scent was, then told the servant to return them with his greetings and thanks. Amr said: Commander of the Believers, he is your cousin, and the Messenger of Allah ﷺ used to accept gifts. He said: {q} His brother-in-law Maslamah found him in a soiled shirt and told his sister to wash it; returning later and finding it unchanged, he asked again, and she said: by Allah, he has no shirt but this. He also wrote to his governor Abu Bakr ibn Hazm to sharpen his pen and write his lines closer together, because he disliked spending the Muslims' money on what did not benefit them.",
-   "word": [
-    "Rishwah",
-    "A bribe: a gift given to get something unfair."
-   ]
+   "think": "When is it right to say no to a gift?",
+   "pg": ""
   },
   {
    "v": 100,
-   "when": "About 99 AH to 101 AH (his caliphate)",
+   "when": "Near the end of his rule",
    "title": "No one poor enough",
    "art": "ab_sacks",
+   "ssrc": "Siyar 5/131; Ibn Abd al-Hakam, page 65",
    "quotes": [
     {
-     "ar": "فَلَمْ نَجِدْ بِهَا فَقِيرًا، وَلَمْ نَجِدْ مَنْ يَأْخُذُهَا مِنِّي، قَدْ أَغْنَى عُمَرُ بْنُ عَبْدِ العَزِيزِ النَّاسَ",
-     "en": "We could not find a single poor person there, and no one would take it from me. Umar ibn Abd al-Aziz had made the people rich.",
-     "by": "Yahya ibn Sa'id, sent to collect zakah in North Africa (a report in Ibn Abd al-Hakam, Sirat Umar ibn Abd al-Aziz)"
+     "ar": "اجْعَلُوا هَذَا حَيْثُ تَرَوْنَ",
+     "en": "Put this where you think best.",
+     "by": "People who brought money for the poor, as it is told (Siyar 5/131)"
+    },
+    {
+     "ar": "قَدْ أَغْنَى عُمَرُ النَّاسَ",
+     "en": "Umar had given the people enough.",
+     "by": "A man of the family of Zayd ibn al-Khattab, as it is told (Siyar 5/131)"
     }
    ],
-   "kid": "Umar gave back land and money that rulers before him had taken unfairly. He even asked his wife Fatimah if her jewels could go to the Muslims' treasury, and she agreed. Umar was so fair that people everywhere had enough. When he sent a man to North Africa to give out the zakah, the man said: {q} So he used the money to set slaves free instead!",
-   "adult": "Umar returned estates and wealth taken unjustly, beginning with his own family; his wife Fatimah bint Abd al-Malik agreed to his putting her jewels in the public treasury. Yahya ibn Sa'id said that when Umar sent him to collect the zakah of Ifriqiyah, he sought the poor to give it to: {q} so he bought slaves with it and freed them.",
+   "kid": "It is told that a man would bring a lot of money for the poor and say: {q} But soon he had to take it all home again! No one there needed it. {q} In North Africa it was the same. So the money was used to buy slaves and set them free!",
+   "adult": "Umar was caliph for only about two and a half years. It is told that before he died, a man would bring a large amount of money and say: {q} He would soon go back with all of it. {q} It is also told that Yahya ibn Sa'id was sent to North Africa to collect the zakah and give it out. He looked for poor people to give it to and found none, so he used it to buy slaves and set them free. These reports have weak or missing chains, and they speak of some places, but they show how people remembered his time.",
    "word": [
-    "Adl",
-    "Justice."
+    "Zakah",
+    "Money that Muslims give each year to help the poor and others in need."
    ],
+   "think": "How could you help so that no one near you is in need?",
    "pg": ""
   },
   {
    "v": 101,
-   "when": "About 101 AH",
-   "title": "An early return to Allah",
+   "when": "At Dayr Sam'an in Syria, Rajab 101 AH",
+   "title": "A good end",
    "art": "ad_dusk",
-   "kid": "Umar was caliph for only about two and a half years. Then he became very ill, and he knew a servant had put poison in his drink for a thousand dinars. Umar called him and took the money, and put it in the Muslims' treasury. Then he forgave him and said: {q} Before he died, someone worried that he was leaving his children with no money. Umar said he would not give them what was not theirs, and: {q} He passed away in 101 AH, at about forty. When the great scholar al-Hasan al-Basri heard, he said: The best of people has died.",
-   "adult": "After about two years and five months as caliph, Umar fell ill at Dayr Sim'an near Homs. Mujahid reported that he told him he was not bewitched, then called a servant and asked what made him give him poison. The servant said: a thousand dinars I was given, and the promise of my freedom. Umar took the money, put it in the treasury, and said: {q} When told he was leaving his young sons without wealth, he said he would not give them what was not theirs, nor take from them what was theirs: {q} and they would be one of two men, righteous or not. He bought his grave plot from the people of the monastery for a few dinars. He died there in Rajab 101 AH, at about forty, and al-Hasan al-Basri said on hearing the news: the best of people has died. (Reports in the books of history.)",
-   "word": [
-    "Khalifah",
-    "A caliph: leader of the Muslims."
-   ],
-   "pg": "",
+   "ssrc": "Siyar 5/140–145; al-Bidayah 12/714–720",
    "quotes": [
     {
-     "ar": "اذْهَبْ حَيْثُ لَا يَرَاكَ أَحَدٌ",
-     "en": "Go somewhere no one will see you.",
-     "by": "Umar, to the servant who poisoned him (a report in al-Dhahabi's Siyar A'lam al-Nubala, from the book Hayat al-Tabi'in)"
+     "ar": "اذْهَبْ حَيْثُ لاَ يَرَاكَ أَحَدٌ",
+     "en": "Go where no one will see you.",
+     "by": "Umar, to the servant, as it is told (Siyar 5/140)"
     },
     {
-     "ar": "وَإِنَّ وَلِيِّيَ اللهُ فِيهِمْ، الَّذِي يَتَوَلَّى الصَّالِحِينَ",
-     "en": "Allah is the One who will look after them for me, the One who looks after the righteous.",
-     "by": "Umar, about his children, before he died (a report in al-Dhahabi's Siyar A'lam al-Nubala, from the book Hayat al-Tabi'in)"
+     "ar": "مَا كُنْتُ لأُعْطِيَهُم مَا لَيْسَ لَهُم، وَمَا كُنْتُ لآخُذَ مِنْهُم حَقّاً هُوَ لَهُم",
+     "en": "I would not give them what is not theirs, and I would not keep from them what is theirs.",
+     "by": "Umar, about his children (Siyar 5/140)"
+    },
+    {
+     "ar": "مَاتَ خَيْرُ النَّاسِ",
+     "en": "The best of people has died.",
+     "by": "Al-Hasan al-Basri, when he heard the news (Siyar 5/142)"
     }
    ],
-   "ssrc": "Sirat Umar ibn Abd al-Aziz and Hayat al-Tabi'in"
+   "kid": "Umar became very ill. It is told that a servant had been paid to put something harmful in his drink. Umar did not punish him. He put the money in the treasury and said: {q} Someone said: you leave your children no money! He said: {q} He trusted Allah to look after them. In his last hour he was reading the Qur'an. He was only about 39 years old. In Basra, the great teacher al-Hasan said: {q}",
+   "adult": "Some books say that he died of an illness, and others that he was poisoned. It is told that he called the servant who had done it and asked him why. The man said that he had been given a thousand dinars and promised his freedom. Umar put the money in the public treasury, did not punish him, and said: {q} When he was told that he was leaving his children without money, he said: {q} He said that Allah would look after them. At the end his wife heard him reciting again and again a verse of Surat al-Qasas (28:83), about the home of the Hereafter. Then it was quiet, and they found him facing the qiblah. He died in Rajab 101 AH, at about 39. When the news came to al-Hasan al-Basri, he said: {q}",
+   "word": [
+    "Hereafter",
+    "The life after this one, which does not end."
+   ],
+   "think": "What would you like people to remember about you?",
+   "pg": ""
   }
  ],
  "lessons": [
   {
    "t": "Allah always sees",
-   "d": "The girl would not cheat even when no one saw."
+   "d": "The girl would not cheat, even at night."
+  },
+  {
+   "t": "Put the prayer first",
+   "d": "He learned it as a boy, and never forgot."
   },
   {
    "t": "Ask for advice",
-   "d": "He governed with the scholars."
+   "d": "He called ten scholars to help him."
   },
   {
    "t": "Be careful with what is not yours",
-   "d": "He blew out the Muslims' candle."
+   "d": "He put out the candle when his work was done."
   },
   {
-   "t": "Justice brings blessing",
-   "d": "No one was poor enough to take zakah."
-  },
-  {
-   "t": "Care for everyone",
-   "d": "He cried thinking of the poor and sick in every land."
-  },
-  {
-   "t": "No job is too small",
-   "d": "The caliph fixed the lamp himself."
-  },
-  {
-   "t": "Forgive",
-   "d": "He forgave the servant who poisoned him."
+   "t": "Do small jobs yourself",
+   "d": "The caliph filled his own lamp."
   }
  ],
  "quiz": [
   {
-   "q": "What did the girl say about the milk?",
+   "q": "What did the girl refuse to mix into the milk?",
    "o": [
-    "No one will know",
-    "Even if Umar does not know, the Lord of Umar knows",
-    "Add more water",
-    "Sell it quickly"
+    "Honey",
+    "Water",
+    "Salt",
+    "Dates"
    ],
    "a": 1,
-   "why": "She would not cheat."
+   "why": "She knew that Allah sees everything."
   },
   {
-   "q": "Why did Umar blow out the big candle?",
+   "q": "Why was young Umar late for the prayer?",
    "o": [
-    "It belonged to the Muslims, and he was talking about his own family",
-    "It was too bright",
-    "It was late",
-    "It was broken"
+    "He was asleep",
+    "He was eating",
+    "He was riding a horse",
+    "His hair was being combed"
+   ],
+   "a": 3,
+   "why": "His teacher told him that the prayer comes first."
+  },
+  {
+   "q": "What did Umar ride instead of the fine horses?",
+   "o": [
+    "His own grey mule",
+    "A white camel",
+    "A donkey from Egypt",
+    "Nothing, he walked"
    ],
    "a": 0,
-   "why": "He used a small lamp instead."
+   "why": "He said that it was enough for him."
   },
   {
-   "q": "What did Umar do when the lamp went out?",
+   "q": "What did he do when the lamp grew dim?",
    "o": [
-    "Woke the servant",
-    "Asked his guest to fix it",
-    "Fixed it himself",
-    "Sat in the dark"
+    "He woke the servant",
+    "He asked his guest",
+    "He filled it himself",
+    "He went to sleep"
    ],
    "a": 2,
-   "why": "He said he was still Umar ibn Abd al-Aziz."
+   "why": "He let the servant sleep and let his guest rest."
   },
   {
-   "q": "Why did Umar send the apples back?",
+   "q": "What did he ask Abu Bakr ibn Hazm to write down?",
    "o": [
-    "He did not like apples",
-    "For a ruler, a gift could be a bribe",
-    "They were bad",
-    "He was fasting"
+    "Poems",
+    "The hadith of the Prophet ﷺ",
+    "The names of the rich",
+    "A list of horses"
    ],
    "a": 1,
-   "why": "He said for the Prophet ﷺ a gift was a gift, but for us today it is a bribe."
-  },
-  {
-   "q": "What happened to the zakah in North Africa?",
-   "o": [
-    "It was lost",
-    "It was stolen",
-    "No one was poor enough to take it",
-    "It was sent back"
-   ],
-   "a": 2,
-   "why": "So slaves were freed with it."
+   "why": "He feared that the knowledge would be lost."
   }
  ],
  "order": [
   {
    "t": "The mark on his forehead",
-   "y": "A little boy"
+   "y": "When he was a boy"
   },
   {
-   "t": "Governor of Madinah",
+   "t": "Late for the prayer",
+   "y": "In Madinah"
+  },
+  {
+   "t": "Ten wise helpers",
    "y": "About 87 AH"
   },
   {
-   "t": "Your people today",
-   "y": "About 97 AH"
+   "t": "A name in a sealed letter",
+   "y": "99 AH"
   },
   {
-   "t": "A caliph who did not want to be one",
-   "y": "About 99 AH"
-  },
-  {
-   "t": "An early return to Allah",
-   "y": "About 101 AH"
+   "t": "A good end",
+   "y": "101 AH"
   }
  ],
  "orderShow": [
   3,
-  0,
+  1,
   4,
-  2,
-  1
+  0,
+  2
  ]
 }

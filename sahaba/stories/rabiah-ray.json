@@ -1,140 +1,378 @@
 {
  "short": "Rabi'ah",
+ "name": "Rabi'ah al-Ra'y",
+ "ar": "ربيعة الرأي",
+ "born": 65,
+ "died": 136,
+ "noAge": true,
+ "rad": "رحمه الله",
+ "src": "From Sahih al-Bukhari, the Muwatta of Malik, al-Ma'rifah of al-Fasawi, al-Tabaqat of Ibn Sa'd, Siyar A'lam al-Nubala and other classical books",
+ "tnote": "Written from the classical books, in simple words: Sahih al-Bukhari (3547, and the heading before hadith 80), the Muwatta of Malik (volume 2, page 860), al-Ma'rifah wa al-Tarikh of al-Fasawi (volume 1, pages 668–673), al-Tabaqat of Ibn Sa'd (volume 5, pages 415–417), Jami' Bayan al-Ilm (2410) and al-Tamhid (volume 2, page 395) of Ibn Abd al-Barr, Tarikh Baghdad (volume 9, pages 414–422), al-Ma'arif of Ibn Qutaybah (page 496), Fath al-Bari (volume 1, page 178) and Siyar A'lam al-Nubala (volume 6, pages 89–96). A well-known tale says that his father Farrukh came home after 27 years and found that all his money had been spent on his son's learning. We left it out, because al-Dhahabi calls it false: Rabi'ah had no circle of his own at that age, Malik was a baby or not yet born, and the chain is broken. Some reports here are weaker and are told as \"it is told\": the words of Malik's mother, the forty thousand dinars, the food for his visitors and the joke of the bedouin. The man who saw him weeping is not named. The books do not say when he was born, and they differ on whether he died in Madinah or in al-Anbar in Iraq. Most of the years shown are guesses, to keep the scenes in order.",
  "cover": {
   "art": "tb_rr",
-  "quotes": [
-   {
-    "ar": "العِلْمُ وَسِيلَةٌ إِلَى كُلِّ فَضِيلَةٍ",
-    "en": "Knowledge is the way to every good quality.",
-    "by": "Rabi'ah (a report in al-Dhahabi's Siyar A'lam al-Nubala)"
-   }
-  ],
-  "kid": "Meet Rabi'ah! He was a great scholar in Madinah, and one of the teachers of Imam Malik. He was so good at understanding hard questions that people called him Rabi'ah al-Ra'y, Rabi'ah of good thinking. He said: {q}",
-  "adult": "Rabi'ah ibn Abi Abd al-Rahman Farrukh al-Taymi, the mufti of Madinah, narrated from Anas ibn Malik, Sa'id ibn al-Musayyib, al-Qasim, Salim and others, and was a teacher of Imam Malik. When al-Qasim was asked about something not in the Book or the Sunnah, he would say: ask Rabi'ah or Salim. He said: {q}",
+  "quotes": [],
+  "kid": "Meet Rabi'ah! He was a great scholar of Madinah. He loved hard questions, he loved to give, and he loved to talk! A boy named Malik came to learn from him, and that boy became a famous imam. Come and follow his story.",
+  "adult": "Rabi'ah ibn Abi Abd al-Rahman was a mufti of Madinah in the generation after the Companions. His father, Farrukh, was a freed man of the family of al-Munkadir. He learned from Anas ibn Malik, Sa'id ibn al-Musayyib and al-Qasim ibn Muhammad, and Imam Malik learned from him.",
   "facts": [
-   "The mufti of Madinah",
+   "A scholar of Madinah",
+   "Heard hadith from Anas",
    "A teacher of Imam Malik",
-   "Spent a fortune on his friends",
-   "Died about 136 AH"
+   "Died in 136 AH"
   ]
  },
  "scenes": [
   {
-   "v": 105,
-   "when": "About 100 AH to 124 AH (worked out: when al-Zuhri visited Madinah)",
-   "title": "From morning till Asr",
-   "art": "ib_council",
-   "kid": "Once the great scholar al-Zuhri came to Madinah. He took Rabi'ah by the hand, and they went into a room together to talk about knowledge. They did not come out until the Asr prayer! Al-Zuhri said: I did not think there was anyone like you in Madinah! And Rabi'ah said: I did not think anyone had as much knowledge as al-Zuhri!",
-   "adult": "Malik said: Ibn Shihab came to Madinah, took Rabi'ah by the hand and went into the house of the diwan, and they did not come out until Asr. Ibn Shihab came out saying: I did not think there was anyone like you in Madinah; and Rabi'ah came out saying: I did not think anyone had reached the knowledge Ibn Shihab has.",
-   "word": [
-    "Mudhakarah",
-    "Studying together and testing each other."
+   "v": 85,
+   "when": "When he was young, before about 93 AH",
+   "title": "What did the Prophet ﷺ look like?",
+   "art": "uh_perfume",
+   "ssrc": "Sahih al-Bukhari 3547",
+   "quotes": [
+    {
+     "ar": "كَانَ رَبْعَةً مِنَ الْقَوْمِ لَيْسَ بِالطَّوِيلِ وَلَا بِالْقَصِيرِ أَزْهَرَ اللَّوْنِ",
+     "en": "He was of middle height among the people, not tall and not short, with a bright colour.",
+     "by": "Anas, describing the Prophet ﷺ (Sahih al-Bukhari 3547)"
+    },
+    {
+     "ar": "فَرَأَيْتُ شَعَرًا مِنْ شَعَرِهِ فَإِذَا هُوَ أَحْمَرُ فَسَأَلْتُ فَقِيلَ احْمَرَّ مِنَ الطِّيبِ",
+     "en": "I saw one of his hairs, and it was red. I asked about it, and was told: It turned red from perfume.",
+     "by": "Rabi'ah (Sahih al-Bukhari 3547)"
+    }
    ],
+   "kid": "Rabi'ah never met the Prophet ﷺ. But he met Anas, who had lived close to him! Anas told him: {q} Rabi'ah even saw a hair of the Prophet ﷺ. He said: {q}",
+   "adult": "Rabi'ah was born too late to see the Prophet ﷺ, but he heard Anas ibn Malik describe him: {q} Rabi'ah then added something he had seen himself: {q} This hadith reached us through him, in both al-Bukhari and Muslim.",
+   "word": [
+    "Tabi'i",
+    "A Muslim who met a Companion, but did not meet the Prophet ﷺ."
+   ],
+   "think": "What would you like to ask someone who had seen the Prophet ﷺ?",
    "pg": ""
   },
   {
-   "v": 120,
-   "when": "About 100 AH to 136 AH (the book gives no single date)",
-   "title": "Forty thousand dinars",
-   "art": "ar_coins",
-   "kid": "Rabi'ah was so generous that he spent forty thousand gold dinars on his friends! When his money ran out, he kept asking his friends to help other friends. Once the caliph offered him a gift, but he did not take it.",
-   "adult": "Ibn Wahb said Rabi'ah spent forty thousand dinars on his brothers, and then went on asking his brothers on behalf of his brothers. Abd al-Rahman ibn Zayd said no one in Madinah was more generous with what he had to a friend or a friend's son. Malik said that when he came to the caliph and was given a slave girl and then five thousand to buy one, he refused both.",
-   "word": [
-    "Ithar",
-    "Putting others before yourself."
+   "v": 88,
+   "when": "With Sa'id ibn al-Musayyib, before about 94 AH",
+   "title": "I am here to learn",
+   "art": "ah_door",
+   "ssrc": "Muwatta Malik 2/860",
+   "quotes": [
+    {
+     "ar": "بَلْ عَالِمٌ مُتَثَبِّتٌ، أَوْ جَاهِلٌ مُتَعَلِّمٌ",
+     "en": "No! I am someone who knows and wants to be sure, or someone who does not know and is learning.",
+     "by": "Rabi'ah (Muwatta Malik 2/860)"
+    },
+    {
+     "ar": "هِيَ السُّنَّةُ يَا ابْنَ أَخِي",
+     "en": "It is the Sunnah, son of my brother.",
+     "by": "Sa'id ibn al-Musayyib (Muwatta Malik 2/860)"
+    }
    ],
+   "kid": "Rabi'ah asked the great teacher Sa'id a hard question. Then he asked another, and another! One answer puzzled him, so he asked about that too. Sa'id asked: Are you from Iraq? Rabi'ah said: {q} Sa'id told him: {q}",
+   "adult": "He questioned Sa'id ibn al-Musayyib closely on a hard point of law, and one answer puzzled him. Sa'id asked if he was from Iraq, where scholars were known for such reasoning. He replied: {q} Sa'id answered: {q}",
+   "word": [
+    "Sunnah",
+    "The way of the Prophet ﷺ."
+   ],
+   "think": "How can you ask a question politely?",
+   "pg": ""
+  },
+  {
+   "v": 98,
+   "when": "In Madinah; the year is not told",
+   "title": "Ask Rabi'ah",
+   "art": "ib_mat",
+   "ssrc": "al-Ma'rifah of al-Fasawi 1/669; Fath al-Bari 1/178; Siyar 6/92",
+   "quotes": [
+    {
+     "ar": "فَجَالَسَ الْقَاسِمَ فَنَطَقَ بِلُبٍّ وَعَقْلٍ",
+     "en": "He sat with al-Qasim, and spoke with sense and understanding.",
+     "by": "Abd al-Rahman ibn Zayd, as it is told (al-Ma'rifah of al-Fasawi 1/669)"
+    },
+    {
+     "ar": "وَاللهِ مَا رَأَيْتُ أَحَداً أَحْفَظَ لِسُنَّةٍ مِنْهُ",
+     "en": "By Allah, I never saw anyone who kept the Sunnah better than he did.",
+     "by": "Abd al-Aziz ibn Abi Salamah, his student (Siyar 6/92)"
+    }
+   ],
+   "kid": "For a long time Rabi'ah prayed by night and by day. Then he began to sit with the scholars too. {q} When a question was very hard, al-Qasim would say: Ask Rabi'ah! People called him Rabi'ah al-Ra'y, Rabi'ah of careful thinking. But he loved the Sunnah. His student said: {q}",
+   "adult": "It is told that he spent years in worship before he joined the scholars. {q} When neither the Qur'an nor the Sunnah gave a clear answer, al-Qasim would send people to Rabi'ah or Salim. Ibn Hajar says he was called al-Ra'y because he was so busy working out such answers. Some scholars of hadith were uneasy about how much he used his own reasoning, but he was trusted in hadith. When people in Iraq spoke of \"Rabi'ah of opinion\", his student said: {q}",
+   "word": [
+    "Ra'y",
+    "A view reached by careful thinking."
+   ],
+   "think": "Who do you ask when a question is very hard?",
+   "pg": ""
+  },
+  {
+   "v": 106,
+   "when": "In the mosque of the Prophet ﷺ; the year is not told",
+   "title": "A boy in a turban",
+   "art": "halaqa",
+   "ssrc": "Siyar 6/96; al-Tamhid 2/395; al-Ma'rifah of al-Fasawi 1/670–671",
+   "quotes": [
+    {
+     "ar": "اعْتَمَمْتُ وَمَا فِي وَجْهِي شَعرَةٌ، وَلَقَدْ رَأَيْتُ فِي مَجْلِسِ رَبِيْعَةَ بِضْعَةً وَثَلاَثِيْنَ مُعْتَمّاً",
+     "en": "I wore a turban when there was not a hair on my face, and I saw in Rabi'ah's circle more than thirty men wearing turbans.",
+     "by": "Imam Malik (Siyar 6/96)"
+    }
+   ],
+   "kid": "It is told that a mother in Madinah dressed her little boy and put a turban on his head. She told him to go to Rabi'ah, and to learn his good manners before his knowledge. The boy was Malik! He said: {q}",
+   "adult": "It is told that Malik's mother used to dress him, tie his turban and send him to Rabi'ah's circle, telling him to learn from his bearing and manners before his hadith and fiqh. Malik remembered: {q} He also said that Rabi'ah would call a younger man of merit to come near, and was not content until he sat him by his side.",
+   "word": [
+    "Manners",
+    "Good and polite ways of behaving."
+   ],
+   "think": "What good manners have you learned from a teacher?",
+   "pg": ""
+  },
+  {
+   "v": 112,
+   "when": "In Madinah; the year is not told",
+   "title": "Until the Asr prayer",
+   "art": "ib_council",
+   "ssrc": "Siyar 6/91–92 and 6/95",
+   "quotes": [
+    {
+     "ar": "مَا ظَنَنْتُ أَنَّ بِالمَدِيْنَةِ مِثْلَ رَبِيْعَةَ",
+     "en": "I did not think there was anyone like Rabi'ah in Madinah.",
+     "by": "al-Zuhri, as Malik told it (Siyar 6/95)"
+    },
+    {
+     "ar": "مَا رَأَيْتُ أَحَداً أَفطنَ مِنْ رَبِيْعَةَ بنِ أَبِي عَبْدِ الرَّحْمَنِ",
+     "en": "I never saw anyone with a sharper mind than Rabi'ah ibn Abi Abd al-Rahman.",
+     "by": "Yahya ibn Sa'id (Siyar 6/91)"
+    }
+   ],
+   "kid": "The great scholar al-Zuhri came to Madinah. He took Rabi'ah by the hand, they went into a house, and they did not come out until Asr! Al-Zuhri said: {q} Rabi'ah said much the same about him. Another scholar, Yahya, stopped teaching when Rabi'ah came in, to honour him. He said: {q}",
+   "adult": "Malik told how al-Zuhri came, took Rabi'ah by the hand and went indoors with him, and they did not come out until Asr. Al-Zuhri said: {q} Rabi'ah said much the same of him. Yahya ibn Sa'id taught beautifully, but would fall silent when Rabi'ah arrived, though Rabi'ah was no older than he was. He said: {q}",
+   "word": [
+    "Respect",
+    "Showing that you think well of someone."
+   ],
+   "think": "What good thing can you say about a friend?",
+   "pg": ""
+  },
+  {
+   "v": 118,
+   "when": "In Madinah; the year is not told",
+   "title": "Eat, eat!",
+   "art": "ar_purses",
+   "ssrc": "Siyar 6/90–92; al-Tabaqat of Ibn Sa'd 5/416; Tarikh Baghdad 9/419",
+   "quotes": [
+    {
+     "ar": "وَمَا كَانَ بِالمَدِيْنَةِ رَجُلٌ أَسْخَى بِمَا فِي يَدَيْهِ لِصَدِيْقٍ",
+     "en": "There was no man in Madinah more generous to a friend with what he had.",
+     "by": "Abd al-Rahman ibn Zayd, as it is told (Siyar 6/92)"
+    }
+   ],
+   "kid": "Rabi'ah loved to give. {q} It is told that he gave his friends forty thousand gold coins! And when he was ill, he kept food on the table for his visitors. He told them all: Eat, eat!",
+   "adult": "{q} It is told that he spent forty thousand dinars on his brothers in faith, and then went on asking some of them to help the others. It is also told that when he was ill at home, he kept a table laid for those who came to visit, and urged each new group to eat.",
+   "word": [
+    "Generous",
+    "Happy to give and share."
+   ],
+   "think": "What can you share with a visitor?",
+   "pg": ""
+  },
+  {
+   "v": 122,
+   "when": "In Madinah; the year is not told",
+   "title": "The bedouin's joke",
+   "art": "ut_tent",
+   "ssrc": "al-Ma'arif of Ibn Qutaybah, page 496; Siyar 6/96",
+   "quotes": [
+    {
+     "ar": "كَانَ رَبِيْعَةُ أَعجلَ شَيْءٍ جَوَاباً",
+     "en": "Rabi'ah was the quickest of people to answer.",
+     "by": "Imam Malik (Siyar 6/96)"
+    }
+   ],
+   "kid": "Rabi'ah was clever, and he talked a lot! Malik said: {q} It is told that one day he talked and talked while a man from the desert listened. Then he asked the man: What is bad speaking? The man said: What you have been doing all day!",
+   "adult": "Malik said: {q} He was also known for talking at length. It is told that he once spoke for a long time with a bedouin sitting by, and then asked him what it means to be poor at speaking. The bedouin answered: What you have been doing all day. Even a great scholar can be gently reminded to keep it short.",
+   "word": [
+    "Bedouin",
+    "A person who lives in the desert."
+   ],
+   "think": "When is it better to listen than to talk?",
+   "pg": ""
+  },
+  {
+   "v": 128,
+   "when": "In Madinah; the year is not told",
+   "title": "Do not waste what you know",
+   "art": "ib_books",
+   "ssrc": "Sahih al-Bukhari, the heading before hadith 80; Jami' Bayan al-Ilm 2410",
+   "quotes": [
+    {
+     "ar": "لَا يَنْبَغِي لِأَحَدٍ عِنْدَهُ شَيْءٌ مِنَ الْعِلْمِ أَنْ يُضَيِّعَ نَفْسَهُ",
+     "en": "No one who has some knowledge should waste himself.",
+     "by": "Rabi'ah (Sahih al-Bukhari, the heading before hadith 80)"
+    },
+    {
+     "ar": "اسْتُفْتِيَ مَنْ لَا عِلْمَ لَهُ",
+     "en": "People have asked for answers from someone who has no knowledge.",
+     "by": "Rabi'ah, as Malik was told (Jami' Bayan al-Ilm 2410)"
+    }
+   ],
+   "kid": "Rabi'ah said: {q} So if you know something good, use it and share it! One day a man found him crying, and asked if something bad had happened. He said no, and told him why: {q}",
+   "adult": "Al-Bukhari put these words of Rabi'ah at the head of a chapter about knowledge being lost: {q} Ibn Hajar says they may mean that an able person should not give up learning, or that a scholar should spread what he knows. Malik was told that a man found Rabi'ah weeping and feared some disaster. He said no, but: {q}",
+   "word": [
+    "Knowledge",
+    "What we learn and understand."
+   ],
+   "think": "What do you know that you could teach someone?",
+   "pg": ""
+  },
+  {
+   "v": 135,
+   "when": "With the caliph in Iraq, between 132 and 136 AH",
+   "title": "No, thank you",
+   "art": "sd_road",
+   "ssrc": "Siyar 6/92–93; al-Ma'rifah of al-Fasawi 1/669–670; Tarikh Baghdad 9/414",
+   "quotes": [
+    {
+     "ar": "أَمَرَ لَهُ بِجَائِزَةٍ فَأَبَى أَنْ يَقْبَلَهَا",
+     "en": "He ordered a gift for him, but he refused to accept it.",
+     "by": "Imam Malik (al-Ma'rifah of al-Fasawi 1/669)"
+    }
+   ],
+   "kid": "The caliph called Rabi'ah to Iraq. Malik said: {q} Then the caliph offered him five thousand silver coins. He said no again!",
+   "adult": "The caliph Abu al-Abbas brought him to Iraq, it is said to make him a judge. Malik said: {q} He was then offered five thousand dirhams, and refused that too. Before he left, he had told Malik that he would not teach hadith or give rulings there, and he kept his word: he stayed in his house.",
+   "word": [
+    "Caliph",
+    "The leader of the Muslims."
+   ],
+   "think": "When is it right to say no to a gift?",
    "pg": ""
   },
   {
    "v": 136,
-   "when": "About 136 AH",
+   "when": "136 AH",
    "title": "The sweetness of fiqh",
-   "art": "ad_dusk",
+   "art": "ib_dusk",
+   "ssrc": "Siyar 6/93; al-Tabaqat of Ibn Sa'd 5/416–417",
    "quotes": [
     {
-     "ar": "ذَهَبَتْ حَلَاوَةُ الفِقْهِ مُنْذُ مَاتَ رَبِيعَةُ",
+     "ar": "ذَهَبتْ حَلاَوَةُ الفِقْهِ مُنْذُ مَاتَ رَبِيْعَةُ",
      "en": "The sweetness of fiqh has gone since Rabi'ah died.",
-     "by": "Imam Malik (a report in al-Dhahabi's Siyar A'lam al-Nubala)"
+     "by": "Imam Malik (Siyar 6/93)"
     }
    ],
-   "kid": "Rabi'ah passed away in Madinah in about 136 AH. His student Imam Malik missed him very much and said: {q}",
-   "adult": "He died in 136 AH. Imam Malik said: {q} Abd al-Aziz ibn Abi Salamah said: you call him Rabi'ah of opinion, but by Allah I never saw anyone who knew the Sunnah better.",
+   "kid": "Rabi'ah died in 136 AH. The boy in the turban was now a great teacher himself. Malik said: {q}",
+   "adult": "He died in 136 AH. Some books say in Madinah, and others say in al-Anbar in Iraq. Malik, by then a leading scholar himself, said: {q}",
    "word": [
     "Fiqh",
     "Understanding the rules of Islam."
    ],
+   "think": "Which teacher will you always remember?",
    "pg": ""
   }
  ],
  "lessons": [
   {
-   "t": "Knowledge leads to good",
-   "d": "It is the way to every virtue."
+   "t": "Ask so that you can learn",
+   "d": "He told Sa'id that he was there to learn."
   },
   {
-   "t": "Respect other scholars",
-   "d": "Al-Zuhri and Rabi'ah praised each other."
+   "t": "Learn good manners first",
+   "d": "It is told that Malik's mother sent him for this."
   },
   {
-   "t": "Be generous to friends",
-   "d": "He spent a fortune on them."
+   "t": "Speak well of others",
+   "d": "He and al-Zuhri praised each other."
+  },
+  {
+   "t": "Be generous",
+   "d": "It is told that he fed his visitors even when he was ill."
+  },
+  {
+   "t": "Use what you know",
+   "d": "He said no one should waste their knowledge."
   }
  ],
  "quiz": [
   {
-   "q": "Which famous imam was Rabi'ah's student?",
+   "q": "Who told Rabi'ah what the Prophet ﷺ looked like?",
    "o": [
-    "Imam Malik",
-    "Imam al-Bukhari",
-    "Imam Muslim",
-    "Imam Ahmad"
-   ],
-   "a": 0,
-   "why": "In Madinah."
-  },
-  {
-   "q": "Until which prayer did al-Zuhri and Rabi'ah talk?",
-   "o": [
-    "Fajr",
-    "Asr",
-    "Isha",
-    "Maghrib"
-   ],
-   "a": 1,
-   "why": "They loved knowledge."
-  },
-  {
-   "q": "What did Malik say went when Rabi'ah died?",
-   "o": [
-    "The rain",
-    "The gold",
-    "The sweetness of fiqh",
-    "The books"
+    "Malik",
+    "Al-Zuhri",
+    "Anas",
+    "Al-Qasim"
    ],
    "a": 2,
-   "why": "He missed him."
+   "why": "Anas had lived close to the Prophet ﷺ."
+  },
+  {
+   "q": "Which boy came to learn from Rabi'ah?",
+   "o": [
+    "Malik",
+    "Al-Bukhari",
+    "Yahya",
+    "Sa'id"
+   ],
+   "a": 0,
+   "why": "He became Imam Malik."
+  },
+  {
+   "q": "How long did al-Zuhri and Rabi'ah stay in the house?",
+   "o": [
+    "Until Fajr",
+    "Until Maghrib",
+    "Until Isha",
+    "Until Asr"
+   ],
+   "a": 3,
+   "why": "They were two great scholars together."
+  },
+  {
+   "q": "What did Rabi'ah do with the caliph's gift?",
+   "o": [
+    "He gave it to Malik",
+    "He said no to it",
+    "He bought a house",
+    "He hid it"
+   ],
+   "a": 1,
+   "why": "He refused the money too."
+  },
+  {
+   "q": "What did Malik say had gone when Rabi'ah died?",
+   "o": [
+    "The rain",
+    "The books",
+    "The sweetness of fiqh",
+    "The turbans"
+   ],
+   "a": 2,
+   "why": "His teacher had died."
   }
  ],
  "order": [
   {
-   "t": "From morning till Asr",
-   "y": "With al-Zuhri"
+   "t": "What did the Prophet ﷺ look like?",
+   "y": "When he was young"
+  },
+  {
+   "t": "Ask Rabi'ah",
+   "y": "With al-Qasim"
+  },
+  {
+   "t": "A boy in a turban",
+   "y": "In the mosque"
+  },
+  {
+   "t": "No, thank you",
+   "y": "In Iraq"
   },
   {
    "t": "The sweetness of fiqh",
-   "y": "About 136 AH"
+   "y": "136 AH"
   }
  ],
  "orderShow": [
-  1,
-  0
- ],
- "src": "Hayat al-Tabi'in",
- "tnote": "Retold in simple words from the book حياة التابعين (Hayat al-Tabi'in), Yasir al-Hamadani's selection from Imam al-Dhahabi's سير أعلام النبلاء (Siyar A'lam al-Nubala). These are reports in the books of history, and the Arabic is as the book gives it. All dates are approximate.",
- "born": 65,
- "died": 136,
- "noAge": true,
- "rad": "رحمه الله",
- "name": "Rabi'ah al-Ra'y",
- "ar": "ربيعة الرأي"
+  2,
+  4,
+  0,
+  3,
+  1
+ ]
 }
