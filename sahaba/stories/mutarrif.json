@@ -1,169 +1,393 @@
 {
  "short": "Mutarrif",
+ "name": "Mutarrif ibn Abdullah",
+ "ar": "مطرف بن عبد الله بن الشخير",
+ "born": 2,
+ "died": 95,
+ "noAge": true,
+ "rad": "رحمه الله",
+ "src": "From Sahih al-Bukhari, Sahih Muslim, Musnad Ahmad, al-Zuhd of Ahmad, al-Zuhd of Hannad, al-Tabaqat of Ibn Sa'd, Siyar A'lam al-Nubala and Tarikh al-Islam",
+ "tnote": "Written from the classical books, in simple words: Sahih al-Bukhari (786 and 1303), Sahih Muslim (1226 and 2958), Musnad Ahmad (16326 and 16327), al-Zuhd of Ahmad (1322, 1334, 1344, 1353, 1357, 1371 and 1372), al-Zuhd of Hannad (volume 2, page 619), al-Tabaqat of Ibn Sa'd (volume 7, pages 24–25, 103–106 and 181), Siyar A'lam al-Nubala (volume 4, pages 187–195) and Tarikh al-Islam (volume 6, pages 479–482). Most of the sayings are Mutarrif's own words, not hadith. The light on his whip is told by several people, including his brother, but it is a report in the books of history, not a hadith. His words about sleeping and waking up sorry come by weak roads. The year of his birth is only worked out by al-Dhahabi. The books do not agree on the year he died: 86 AH, after 87 AH, or 95 AH, which al-Dhahabi thought closer. The years of most of the scenes are a guess.",
  "cover": {
   "art": "tb_mt",
-  "quotes": [
-   {
-    "ar": "إِنَّ هَذَا المَوْتَ قَدْ أَفْسَدَ عَلَى أَهْلِ النَّعِيمِ نَعِيمَهُمْ، فَاطْلُبُوا نَعِيمًا لَا مَوْتَ فِيهِ",
-    "en": "Death has spoilt the pleasures of the people who enjoy this world, so look for a joy that has no death in it.",
-    "by": "Mutarrif (a report in al-Dhahabi's Siyar A'lam al-Nubala)"
-   }
-  ],
-  "kid": "Meet Mutarrif! His father was a Companion, and he was born around the time of the Battle of Badr. He lived in Basra, and was wise and calm when people were fighting. He said: {q} He meant Paradise.",
-  "adult": "Mutarrif ibn Abdullah ibn al-Shikhkhir al-Harashi of Basra was, by al-Dhahabi's reckoning, born around the year of Badr or Uhud, and may have heard from Umar and Ubayy. He narrated from his father, Ali, Ammar, Abu Dharr, Uthman, Aishah and others. Sulayman ibn Harb said his supplication was answered. He said: {q}",
+  "quotes": [],
+  "kid": "Meet Mutarrif! His father was a Companion of the Prophet ﷺ. Mutarrif never met the Prophet ﷺ himself, but he learned from people who had. He was thankful, gentle and humble. Come and follow his story.",
+  "adult": "Mutarrif ibn Abdullah ibn al-Shikhkhir of al-Basrah was the son of a Companion and a student of Imran ibn Husayn. He did not meet the Prophet ﷺ. Ibn Sa'd calls him trustworthy, with merit, care, good sense and good manners.",
   "facts": [
-   "Son of a Companion",
-   "Kept away from the fighting between Muslims",
-   "Kind about other people's feelings",
-   "Died about 95 AH"
+   "The son of a Companion",
+   "A student of Imran ibn Husayn",
+   "Kept out of the fighting between Muslims",
+   "Lived in al-Basrah"
   ]
  },
  "scenes": [
   {
-   "v": 20,
-   "when": "About 15 AH to 25 AH (worked out: when he was a boy)",
-   "title": "The boy who would not sign",
-   "art": "ub_letter",
-   "kid": "When Mutarrif was a boy, some men wrote a paper saying: Whoever is with us, we will help, and whoever is against us, we will fight. Each man was asked to agree. When they came to Mutarrif, he said: No. Allah has already taken a promise from me in His Book, and I will not make any other promise. In the end, all thirty men changed their minds and none of them signed!",
-   "adult": "He said they used to visit Zayd ibn Suhan, and one day a group wrote a document: Allah is our Lord, Muhammad our Prophet, the Qur'an our leader; whoever is with us, we are with him, and whoever opposes us, our hand is against him. It was put to each man in turn; when they came to me, a boy, I said no: Allah has taken a covenant from me in His Book, and I will not make any covenant besides it. Every one of them, about thirty, withdrew. He meant the verse of the covenant: And when your Lord took from the children of Adam (al-A'raf 7:172).",
-   "word": [
-    "Ahd",
-    "A promise."
+   "v": 15,
+   "when": "Long ago (the books do not say when)",
+   "title": "What his father told him",
+   "art": "jf_home",
+   "ssrc": "Musnad Ahmad 16326 and 16327; Sahih Muslim 2958; Siyar 4/188",
+   "quotes": [
+    {
+     "ar": "وَلِصَدْرِهِ أَزِيْزٌ كَأَزِيْزِ المِرْجَلِ مِنَ البُكَاءِ",
+     "en": "His chest had a sound like the sound of a boiling pot, from weeping.",
+     "by": "Mutarrif's father, about the Prophet ﷺ in prayer (Siyar 4/188; Musnad Ahmad 16326, graded sound)"
+    },
+    {
+     "ar": "يَقُولُ ابْنُ آدَمَ: مَالِي مَالِي، وَهَلْ لَكَ يَا ابْنَ آدَمَ مِنْ مَالِكَ إِلَّا مَا أَكَلْتَ فَأَفْنَيْتَ، أَوْ لَبِسْتَ فَأَبْلَيْتَ، أَوْ تَصَدَّقْتَ فَأَمْضَيْتَ",
+     "en": "The son of Adam says: My wealth, my wealth! But do you have any of your wealth, son of Adam, except what you ate and used up, or wore and wore out, or gave in charity and sent ahead?",
+     "by": "The Prophet ﷺ (Musnad Ahmad 16327; also in Sahih Muslim 2958)"
+    }
    ],
+   "kid": "Mutarrif's father had met the Prophet ﷺ. He told Mutarrif what he saw. Once the Prophet ﷺ was praying, and he was crying: {q} Another time he heard the Prophet ﷺ say: {q} So what we give away is what we really keep!",
+   "adult": "His father, Abdullah ibn al-Shikhkhir, came to the Prophet ﷺ with the people of Banu Amir, and later lived in al-Basrah. Mutarrif passed on what his father told him. His father once found the Prophet ﷺ praying: {q} Another time he came while the Prophet ﷺ was reciting Surat al-Takathur, and heard him say: {q}",
+   "word": [
+    "Charity",
+    "Giving to people in need, for Allah."
+   ],
+   "think": "What could you give away today?",
+   "pg": ""
+  },
+  {
+   "v": 30,
+   "when": "When he was young (the year is not known)",
+   "title": "The paper",
+   "art": "ub_letter",
+   "ssrc": "Siyar 4/192",
+   "quotes": [
+    {
+     "ar": "إِنَّ اللهَ قَدْ أَخَذَ عَلَيَّ عَهْداً فِي كِتَابِهِ، فَلَنْ أُحْدِثَ عَهْداً سِوَى العَهْدِ الَّذِي أَخَذَهُ عَلَيَّ",
+     "en": "Allah has taken a promise from me in His Book, and I will not make any new promise besides the promise He took from me.",
+     "by": "Mutarrif (Siyar 4/192)"
+    }
+   ],
+   "kid": "Some men wrote a paper. It said they would be against anyone who was not with them. They asked each man: Do you agree? When they came to young Mutarrif, he said no. One man said: Do not rush him, let him speak. Mutarrif said: {q} Then all the others changed their minds too! They were about thirty.",
+   "adult": "Mutarrif and others used to visit Zayd ibn Suhan. One day a paper had been written there. It began with good words about Allah, the Prophet ﷺ and the Qur'an, but it ended by saying that their hand would be against anyone who opposed them. Each man was asked to agree. The young Mutarrif said no. Zayd told them not to rush him, and asked what he had to say. He answered: {q} Then all of them, about thirty people, went back on it.",
+   "word": [
+    "Promise",
+    "Words that you must keep."
+   ],
+   "think": "When is it right to say no?",
+   "pg": ""
+  },
+  {
+   "v": 36,
+   "when": "In al-Basrah, 36 AH to 52 AH",
+   "title": "A teacher who held his hand",
+   "art": "ib_school",
+   "ssrc": "Sahih al-Bukhari 786; Sahih Muslim 1226",
+   "quotes": [
+    {
+     "ar": "فَكَانَ إِذَا سَجَدَ كَبَّرَ، وَإِذَا رَفَعَ رَأْسَهُ كَبَّرَ، وَإِذَا نَهَضَ مِنَ الرَّكْعَتَيْنِ كَبَّرَ",
+     "en": "When he went down to sajdah he said Allahu akbar, when he raised his head he said Allahu akbar, and when he stood up after two rak'ahs he said Allahu akbar.",
+     "by": "Mutarrif, about the prayer of Ali (Sahih al-Bukhari 786)"
+    },
+    {
+     "ar": "إِنِّي كُنْتُ مُحَدِّثَكَ بِأَحَادِيثَ. لَعَلَّ اللَّهَ أَنْ يَنْفَعَكَ بِهَا بَعْدِي",
+     "en": "I used to tell you hadiths. Perhaps Allah will benefit you by them after me.",
+     "by": "Imran ibn Husayn, to Mutarrif (Sahih Muslim 1226)"
+    }
+   ],
+   "kid": "Mutarrif's teacher was Imran, a Companion. One day they prayed together behind Ali. {q} After the prayer, Imran took Mutarrif's hand and said it was like the prayer of the Prophet ﷺ. Years later Imran was very ill. He sent for Mutarrif and said: {q}",
+   "adult": "He was a student of the Companion Imran ibn Husayn. In al-Basrah the two of them prayed behind Ali ibn Abi Talib. Mutarrif said: {q} When the prayer was over, Imran took his hand and told him that it had reminded him of the prayer of the Prophet ﷺ. In his last illness Imran sent for him and said: {q} Mutarrif went on teaching what he had learned from him.",
+   "word": [
+    "Hadith",
+    "Words about what the Prophet ﷺ said or did."
+   ],
+   "think": "What has a teacher taught you that you want to keep?",
    "pg": ""
   },
   {
    "v": 70,
-   "when": "About 60 AH to 95 AH (the book gives no single date)",
-   "title": "Only one soul",
-   "art": "ib_tents",
+   "when": "In years of trouble",
+   "title": "He stayed at home",
+   "art": "ad_house",
+   "ssrc": "Siyar 4/191 and 4/195; al-Tabaqat of Ibn Sa'd 7/103–104",
    "quotes": [
     {
-     "ar": "لَوْ كَانَ لِي نَفْسَانِ بَايَعْتُكُمْ بِإِحْدَاهُمَا وَأَمْسَكْتُ الأُخْرَى... وَلَكِنْ هِيَ نَفْسٌ وَاحِدَةٌ لَا أُغَرِّرُ بِهَا",
-     "en": "If I had two souls, I would follow you with one of them and keep the other... But I have only one soul, and I will not gamble with it.",
-     "by": "Mutarrif, to the Kharijites (a report in al-Dhahabi's Siyar A'lam al-Nubala)"
+     "ar": "يَلْزَمُ قَعْرَ بَيْتِهِ",
+     "en": "He stayed in the innermost part of his house.",
+     "by": "Yazid, his brother (Siyar 4/191)"
+    },
+    {
+     "ar": "وَلَكِنْ هِيَ نَفْسٌ وَاحِدَةٌ",
+     "en": "But it is only one soul.",
+     "by": "Mutarrif (Siyar 4/195)"
     }
    ],
-   "kid": "Some people called the Khawarij, who fought other Muslims, came to Mutarrif and asked him to join them. He said: {q} When there was fighting and trouble between Muslims, he stayed at home until it was over. He was one of the very few in Basra who kept out of a big rebellion.",
-   "adult": "When the Haruriyyah came to call him to their view, he said: {q} if what you say is guidance, I would send the other after it, and if it is misguidance, one soul would perish and I would still have one. When people were stirred up he kept to his house until it cleared; al-Ijli said only he and Ibn Sirin in Basra escaped the fitnah of Ibn al-Ash'ath.",
+   "kid": "Sometimes Muslims fought each other, and this was very sad. Mutarrif did not join in. His brother said: {q} Some people asked him to follow them. He said that if he had two souls, he could risk one of them. {q} He would not risk it.",
+   "adult": "More than once in his life, Muslims fought one another. His brother Yazid was asked what Mutarrif did at such times, and said: {q} Once a group called the Haruriyyah came to win him over to their view. He told them that if he had two souls he could follow them with one and hold the other back, in case they were wrong. {q} He would not gamble with it. In one long time of trouble, he said, he neither gave news of it nor asked for any.",
    "word": [
-    "Fitnah",
-    "A time of trouble and fighting."
+    "Soul",
+    "The part of you that lives on after death."
    ],
+   "think": "What can you do when people around you fight?",
+   "pg": ""
+  },
+  {
+   "v": 74,
+   "when": "One day (the year is not known)",
+   "title": "Go back to your chicks",
+   "art": "tf_bird",
+   "ssrc": "al-Zuhd of Hannad 2/619; al-Zuhd of Waki' 497",
+   "quotes": [
+    {
+     "ar": "أَتَصَدَّقُ بِكِ الْيَوْمَ عَلَى فِرَاخِكِ",
+     "en": "Today I give you as charity to your chicks.",
+     "by": "Mutarrif, to a bird (al-Zuhd of Hannad 2/619)"
+    },
+    {
+     "ar": "إِنَّ اللَّهَ لَيَرْحَمُ بِرَحْمَةِ الْعُصْفُورِ",
+     "en": "Allah surely shows mercy for the mercy shown to a sparrow.",
+     "by": "Mutarrif (al-Zuhd of Hannad 2/619)"
+    }
+   ],
+   "kid": "Mutarrif once caught a little bird. Then he let her go! He said to her: {q} He also said: {q}",
+   "adult": "His brother Yazid told how Mutarrif once caught a small bird, a kind of sparrow, and set her free with the words: {q} It was Mutarrif who said: {q}",
+   "word": [
+    "Mercy",
+    "Being kind and gentle to those who need it."
+   ],
+   "think": "How can you be kind to an animal?",
+   "pg": ""
+  },
+  {
+   "v": 76,
+   "when": "Teaching in al-Basrah",
+   "title": "Do not be proud",
+   "art": "zt_pen",
+   "ssrc": "Siyar 4/189–190; al-Zuhd of Ahmad 1357",
+   "quotes": [
+    {
+     "ar": "فَضْلُ العِلْمِ أَحَبُّ إِلَيَّ مِنْ فَضْلِ العِبَادَةِ، وَخَيْرُ دِيْنِكُمُ الوَرَعُ",
+     "en": "Extra knowledge is dearer to me than extra worship, and the best of your religion is to keep away from what may be wrong.",
+     "by": "Mutarrif (Siyar 4/189)"
+    },
+    {
+     "ar": "لأَنْ أَبِيْتَ نَائِماً وَأُصْبِحَ نَادِماً، أَحَبُّ إِلَيَّ مِنْ أَنْ أَبِيْتَ قَائِماً وَأُصْبِحَ مُعْجَباً",
+     "en": "To spend the night asleep and wake up sorry is dearer to me than to spend the night in prayer and wake up pleased with myself.",
+     "by": "Mutarrif, as it is told (Siyar 4/190)"
+    }
+   ],
+   "kid": "Mutarrif knew that learning is very important. He said: {q} He also warned people not to be proud of the good things they do. It is told that he said: {q} Praying at night is a very good thing. But do not think you are better than others!",
+   "adult": "He put learning before extra acts of worship: {q} He also knew how pride can spoil a good deed. It is told that he said: {q} He was not telling people to leave the night prayer. He was warning them not to admire themselves for it.",
+   "word": [
+    "Humble",
+    "Not thinking you are better than others."
+   ],
+   "think": "How do you feel when someone praises you?",
+   "pg": ""
+  },
+  {
+   "v": 78,
+   "when": "Sitting with his friends",
+   "title": "Ask Allah",
+   "art": "ab_mosque",
+   "ssrc": "al-Zuhd of Ahmad 1344, 1353 and 1372",
+   "quotes": [
+    {
+     "ar": "لَأَنْ أُعَافَى فَأَشْكُرَ أَحَبُّ إِلَيَّ مِنْ أَنْ أُبْتَلَى فَأَصْبِرَ",
+     "en": "To be kept safe and give thanks is dearer to me than to be tested and be patient.",
+     "by": "Mutarrif (al-Zuhd of Ahmad 1353)"
+    },
+    {
+     "ar": "فَإِذَا جِمَاعُ الْخَيْرِ الدُّعَاءُ",
+     "en": "So what gathers all good is dua.",
+     "by": "Mutarrif (al-Zuhd of Ahmad 1344)"
+    },
+    {
+     "ar": "اللَّهُمَّ إِنْ لَمْ تَرْضَ عَنَّا فَاعْفُ عَنَّا",
+     "en": "O Allah, if You are not pleased with us, then pardon us.",
+     "by": "Mutarrif (al-Zuhd of Ahmad 1372)"
+    }
+   ],
+   "kid": "Mutarrif liked to thank Allah. He said: {q} He thought about all the good things there are. They are all in Allah's hand, so we must ask Him! {q} One day, sitting with friends, he made this dua: {q} His friends cried.",
+   "adult": "He would rather be well and thankful than tested: {q} He once asked himself what gathers all good together. Good things are many, like fasting and prayer, but all of them are in the hand of Allah, and no one reaches them except by asking Him. {q} In a circle with al-Hasan al-Basri and others, a man asked Allah to be pleased with them. Mutarrif said: {q} And he made them weep.",
+   "word": [
+    "Dua",
+    "Talking to Allah and asking Him."
+   ],
+   "think": "What will you thank Allah for, and what will you ask Him for?",
    "pg": ""
   },
   {
    "v": 80,
-   "when": "About 60 AH to 95 AH (the book gives no single date)",
-   "title": "Write it on a paper",
-   "art": "zt_pen",
+   "when": "On the road, before dawn",
+   "title": "A light on his whip",
+   "art": "tf_whip",
+   "ssrc": "Tarikh al-Islam 6/481; Siyar 4/193; al-Tabaqat of Ibn Sa'd 7/105",
    "quotes": [
     {
-     "ar": "إِذَا كَانَتْ لَكَ حَاجَةٌ فَلَا تُكَلِّمْنِي وَاكْتُبْهَا فِي رُقْعَةٍ، فَإِنِّي أَكْرَهُ أَنْ أَرَى فِي وَجْهِكَ ذُلَّ السُّؤَالِ",
-     "en": "If you need something, don't tell me: write it on a piece of paper, because I don't want to see in your face the embarrassment of asking.",
-     "by": "Mutarrif, to a friend (a report in al-Dhahabi's Siyar A'lam al-Nubala)"
+     "ar": "سَطَعَ مِنْ رَأْسِ سَوْطِهِ نُورٌ لَهُ شُعْبَتَانِ",
+     "en": "A light with two branches shone from the top of his whip.",
+     "by": "Yazid, his brother, as it is told (Tarikh al-Islam 6/481)"
     }
    ],
-   "kid": "Mutarrif cared about how people felt. He said to a friend: {q} He did not want his friend to feel shy or ashamed when he needed help.",
-   "adult": "He said to one of his brothers: {q} He used to pray: O Allah, be pleased with us, and if You are not pleased with us, then pardon us, for a master may pardon his servant even when he is not pleased with him.",
+   "kid": "Mutarrif often stayed out in the country. He rode to the city at night to be there for the Friday prayer. It is told that once, in the dark, {q} He asked his son: If I tell people, will they believe me?",
+   "adult": "He often lived out in the country, and rode in through the night so as not to miss the Friday prayer. His brother Yazid told that on one of these rides, towards dawn, {q} Mutarrif asked his son Abdullah, riding behind him, whether people would believe it if he told them. Others told of a light like this too. It is a report in the books of history, and Allah knows best.",
    "word": [
-    "Haya'",
-    "Shyness and modesty."
+    "Friday prayer",
+    "The special prayer that Muslims pray together on Friday."
    ],
+   "think": "How do you get ready for Friday?",
+   "pg": ""
+  },
+  {
+   "v": 87,
+   "when": "In al-Basrah, perhaps 87 AH",
+   "title": "When his son died",
+   "art": "ab_dusk",
+   "ssrc": "al-Zuhd of Ahmad 1334 and 1371; al-Tabaqat of Ibn Sa'd 7/181; Sahih al-Bukhari 1303",
+   "quotes": [
+    {
+     "ar": "إِنَّ أَحَبَّ عِبَادِ اللَّهِ إِلَى اللَّهِ الشَّكُورُ الصَّابِرُ الَّذِي إِذَا ابْتُلِيَ صَبَرَ وَإِذَا أُعْطِيَ شَكَرَ",
+     "en": "The most beloved of Allah's servants to Allah is the thankful and patient one: when he is tested he is patient, and when he is given something he is thankful.",
+     "by": "Mutarrif (al-Zuhd of Ahmad 1334)"
+    },
+    {
+     "ar": "وَعَدَنِي رَبِّي تَبَارَكَ وَتَعَالَى عَلَيْهَا ثَلَاثَ خِصَالٍ كُلُّ خَصْلَةٍ مِنْهَا أَحَبُّ إِلَيَّ مِنَ الدُّنْيَا كُلِّهَا",
+     "en": "My Lord, the Blessed and Most High, has promised me three things for it, each of them dearer to me than the whole world.",
+     "by": "Mutarrif (al-Zuhd of Ahmad 1371)"
+    }
+   ],
+   "kid": "Mutarrif used to say: {q} Then his grown-up son Abdullah died. Mutarrif came out in good clothes, with his hair neat. Some people were cross with him. But he was being patient, and trusting Allah. He said: {q} The three things are blessings from Allah, His mercy, and being guided by Him.",
+   "adult": "He used to say: {q} Then he was tested himself: his son Abdullah died. Mutarrif came out to his people in good clothes, with his hair oiled, and they were angry. He asked whether he should give in to his loss, when: {q} He recited the verses about those who say, when trouble comes, that they belong to Allah and return to Him (al-Baqarah 2:156–157). They are promised blessings from their Lord, mercy, and guidance. People grieve in different ways, and the Prophet ﷺ himself wept when his son Ibrahim was dying (Sahih al-Bukhari 1303).",
+   "word": [
+    "Patient",
+    "Staying strong and trusting Allah when things are hard."
+   ],
+   "think": "What helps you when you are sad?",
    "pg": ""
   },
   {
    "v": 95,
-   "when": "About 95 AH",
-   "title": "Be careful, and trust Allah",
-   "art": "ad_dusk",
-   "kid": "Mutarrif said: No one should jump off a mountain and say: Allah decided it for me! Instead you should be careful and do your best, and then if something happens, know that it was what Allah wrote for you. He passed away in Basra in about 95 AH.",
-   "adult": "He said: no one should climb up and throw himself from a peak and say: my Lord decreed it for me; rather he should be careful, strive and take precautions, and if something befalls him, know that nothing would befall him except what Allah had written for him. He died in about 95 AH.",
-   "word": [
-    "Tawakkul",
-    "Doing your best and trusting Allah."
+   "when": "In al-Basrah, about 95 AH",
+   "title": "A joy that does not end",
+   "art": "ib_dusk",
+   "ssrc": "al-Zuhd of Ahmad 1322; Siyar 4/190 and 4/194–195; al-Tabaqat of Ibn Sa'd 7/106",
+   "quotes": [
+    {
+     "ar": "فَاطْلُبُوا نَعِيمًا لَا مَوْتَ فِيهِ",
+     "en": "So look for a joy that has no death in it.",
+     "by": "Mutarrif (al-Zuhd of Ahmad 1322)"
+    }
    ],
+   "kid": "Mutarrif knew that the nice things of this world come to an end. He said: {q} He meant that we should hope for Paradise. He asked his brother not to tell people about his funeral. He died in al-Basrah.",
+   "adult": "He said that death spoils the pleasures of those who live for pleasure. {q} His brother Yazid said that he left word that no one should be told of his funeral. He died in al-Basrah. The books do not agree on the year: some say 86 AH, some say after the plague of 87 AH, and others say 95 AH, which al-Dhahabi thought closer.",
+   "word": [
+    "Paradise",
+    "The beautiful home Allah has made ready for those who believe and do good."
+   ],
+   "think": "What good thing can you do that will last?",
    "pg": ""
   }
  ],
  "lessons": [
   {
-   "t": "Keep only Allah's promise",
-   "d": "He would not join a group against others."
+   "t": "What you give, you keep",
+   "d": "Charity is sent ahead for you."
   },
   {
-   "t": "Protect your soul",
-   "d": "Stay out of fighting between Muslims."
+   "t": "You can say no, politely",
+   "d": "He would not agree to the paper."
   },
   {
-   "t": "Care about feelings",
-   "d": "Write your need on a paper."
+   "t": "Keep away from fighting",
+   "d": "He stayed at home until it was over."
   },
   {
-   "t": "Be careful and trust Allah",
-   "d": "Do your best, then trust."
+   "t": "Be kind to animals",
+   "d": "He let the bird go back to her chicks."
+  },
+  {
+   "t": "Be thankful, be patient, and ask",
+   "d": "All good is in the hand of Allah."
   }
  ],
  "quiz": [
   {
-   "q": "What did Mutarrif say to the paper as a boy?",
+   "q": "What did Mutarrif's father hear when the Prophet ﷺ was praying?",
    "o": [
-    "Yes",
-    "No, I have Allah's promise already",
-    "Maybe",
-    "Let me think"
+    "A loud drum",
+    "A sound like a boiling pot, from weeping",
+    "Birds singing",
+    "Nothing at all"
    ],
    "a": 1,
-   "why": "And everyone else changed their minds."
+   "why": "The Prophet ﷺ was crying in his prayer."
   },
   {
-   "q": "Why did Mutarrif ask his friend to write his need on a paper?",
+   "q": "What did the men do after young Mutarrif said no to the paper?",
    "o": [
-    "So he would not feel embarrassed",
-    "He could not hear",
-    "To keep a list",
-    "He liked paper"
+    "They changed their minds too",
+    "They sent him away",
+    "They wrote a longer paper",
+    "They went to sleep"
    ],
    "a": 0,
-   "why": "He cared about feelings."
+   "why": "There were about thirty of them."
   },
   {
-   "q": "What did he say about jumping off a mountain?",
+   "q": "Which Companion was his teacher, and took his hand after the prayer?",
    "o": [
-    "It is fun",
-    "Allah wants it",
-    "Be careful, do your best, then trust Allah",
-    "Try it"
+    "Anas ibn Malik",
+    "Bilal",
+    "Khalid ibn al-Walid",
+    "Imran ibn Husayn"
+   ],
+   "a": 3,
+   "why": "They had prayed together behind Ali."
+  },
+  {
+   "q": "What did he do with the little bird?",
+   "o": [
+    "He kept her in a cage",
+    "He sold her",
+    "He let her go back to her chicks",
+    "He gave her to his son"
    ],
    "a": 2,
-   "why": "Tawakkul is not being careless."
+   "why": "He called it charity to her chicks."
+  },
+  {
+   "q": "What did he say gathers all good together?",
+   "o": [
+    "Money",
+    "Dua",
+    "Strength",
+    "Sleep"
+   ],
+   "a": 1,
+   "why": "All good is in the hand of Allah, so we ask Him."
   }
  ],
  "order": [
   {
-   "t": "The boy who would not sign",
-   "y": "A boy"
+   "t": "The paper",
+   "y": "When he was young"
   },
   {
-   "t": "Only one soul",
-   "y": "Later"
+   "t": "A teacher who held his hand",
+   "y": "36 AH to 52 AH"
   },
   {
-   "t": "Be careful, and trust Allah",
+   "t": "He stayed at home",
+   "y": "In years of trouble"
+  },
+  {
+   "t": "When his son died",
+   "y": "Perhaps 87 AH"
+  },
+  {
+   "t": "A joy that does not end",
    "y": "About 95 AH"
   }
  ],
  "orderShow": [
-  2,
+  3,
   0,
+  4,
+  2,
   1
- ],
- "src": "Hayat al-Tabi'in",
- "tnote": "Retold in simple words from the book حياة التابعين (Hayat al-Tabi'in), Yasir al-Hamadani's selection from Imam al-Dhahabi's سير أعلام النبلاء (Siyar A'lam al-Nubala). These are reports in the books of history, and the Arabic is as the book gives it. All dates are approximate.",
- "born": 2,
- "died": 95,
- "noAge": true,
- "rad": "رحمه الله",
- "name": "Mutarrif ibn Abdullah",
- "ar": "مطرف بن عبد الله بن الشخير"
+ ]
 }

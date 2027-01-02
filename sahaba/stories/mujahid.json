@@ -1,158 +1,362 @@
 {
  "short": "Mujahid",
+ "name": "Mujahid ibn Jabr",
+ "ar": "مجاهد بن جبر",
+ "born": 21,
+ "died": 104,
+ "noAge": true,
+ "rad": "رحمه الله",
+ "src": "From Sahih al-Bukhari, al-Adab al-Mufrad, Sunan al-Darimi, Tafsir al-Tabari, al-Tabaqat of Ibn Sa'd and Siyar A'lam al-Nubala",
+ "tnote": "Written from the classical books, in simple words: Sahih al-Bukhari (4807, 6416, the heading before 130, and the explanation of Surat al-Muzzammil), al-Adab al-Mufrad of al-Bukhari (128), Jami' al-Tirmidhi (1943), Sunan al-Darimi (371, 1160 and 3525), al-Zuhd of Ahmad (1059), the introduction to Tafsir al-Tabari (volume 1, page 85), al-Tabaqat of Ibn Sa'd (volume 6, pages 19–20), Hilyat al-Awliya (volume 3, page 285), Tahdhib al-Kamal (volume 27, pages 228–235) and Siyar A'lam al-Nubala (volume 4, pages 449–457). He did not meet the Prophet ﷺ. That he read the Qur'an to Ibn Abbas three times is a strong report; the report of thirty times is weaker. The reports about his blind master, the words about pearls and his death in sujud do not have strong chains, so we say \"it is told\". The year he died is given as 100 to 104 AH or later. A strange tale about his travels is weak, so it is left out.",
  "cover": {
   "art": "tb_mj",
-  "quotes": [
-   {
-    "ar": "عَرَضْتُ القُرْآنَ عَلَى ابْنِ عَبَّاسٍ ثَلَاثَ عَرْضَاتٍ، أُوقِفُهُ عَلَى كُلِّ آيَةٍ أَسْأَلُهُ فِيمَ نَزَلَتْ وَكَيْفَ",
-    "en": "I went through the whole Qur'an with Ibn Abbas three times, stopping him at every verse to ask him what it was revealed about, and how.",
-    "by": "Mujahid (al-Hakim, al-Mustadrak 3105; al-Dhahabi said it is sahih) (a report in al-Dhahabi's Siyar A'lam al-Nubala)"
-   }
-  ],
-  "kid": "Meet Mujahid! He lived in Makkah and was the student of Ibn Abbas, the Companion who knew the meaning of the Qur'an best. Mujahid wanted to understand every single verse. He said: {q} Qatadah said that Mujahid knew the Qur'an better than anyone left alive.",
-  "adult": "Mujahid ibn Jabr of Makkah took the Qur'an, its tafsir and fiqh from Ibn Abbas, and narrated from Abu Hurayrah, Aishah, Sa'd, Ibn Umar and others. The reading of Ibn Kathir, one of the seven readings, goes back through him to Ibn Abbas. He said: {q} and in another report that he read it to him thirty times. Qatadah said: the most learned in tafsir of those who remain is Mujahid.",
+  "quotes": [],
+  "kid": "Meet Mujahid! He read the whole Qur'an to his teacher, Ibn Abbas, and stopped at every verse to ask what it meant. Come and follow his story.",
+  "adult": "Mujahid ibn Jabr of Makkah was a freed slave who became one of the great explainers of the Qur'an. He learned from Ibn Abbas, travelled with Ibn Umar, and taught many of the scholars who came after him.",
   "facts": [
+   "A freed slave in Makkah",
    "Student of Ibn Abbas",
    "A great explainer of the Qur'an",
-   "Ibn Umar used to serve him",
-   "Died in sujud, about 104 AH"
+   "Did not meet the Prophet ﷺ"
   ]
  },
  "scenes": [
   {
-   "v": 45,
-   "when": "About 40 AH to 68 AH (worked out: before Ibn Abbas died)",
-   "title": "Every verse, three times",
-   "art": "ib_books",
-   "kid": "Mujahid sat with Ibn Abbas and read him the whole Qur'an, stopping at every verse to ask: What was this about? How did it come down? He did this three times! Some reports say thirty times. That is why he understood the Qur'an so well. He said at first he did not have a big intention in learning, and then Allah gave him the right intention.",
-   "adult": "He read the Qur'an to Ibn Abbas, stopping at each verse to ask about the occasion and manner of its revelation. He said: we sought this knowledge without much intention, and then Allah granted the intention afterwards. Qatadah said: the most learned in halal and haram is al-Zuhri, and in the Qur'an, Mujahid.",
+   "v": 40,
+   "when": "In Makkah (the books give no date)",
+   "title": "Leading his blind master",
+   "art": "zh_sun",
+   "ssrc": "al-Tabaqat of Ibn Sa'd 6/19; Tahdhib al-Kamal 27/228",
+   "quotes": [],
+   "kid": "Mujahid belonged to a family in Makkah, and later he was free. It is told that his master was blind, so Mujahid led him by the way. His master would ask if the sun had passed its highest point. When Mujahid said yes, he stood up and prayed Zuhr.",
+   "adult": "Mujahid was a freed slave of a family of Makhzum, a clan of Quraysh. The books do not agree which of them freed him. It is told that he used to lead his blind master, who would ask him whether the sun had passed its highest point. When Mujahid said yes, he stood and prayed Zuhr.",
    "word": [
-    "Tafsir",
-    "Explaining the meaning of the Qur'an."
+    "Zuhr",
+    "The prayer just after the middle of the day."
    ],
+   "think": "How could you help someone who cannot see?",
+   "pg": ""
+  },
+  {
+   "v": 50,
+   "when": "In the time of Ibn Abbas, before 68 AH",
+   "title": "Stopping at every verse",
+   "art": "ib_books",
+   "ssrc": "Sunan al-Darimi 1160",
+   "quotes": [
+    {
+     "ar": "لَقَدْ عَرَضْتُ الْقُرْآنَ عَلَى ابْنِ عَبَّاسٍ رَضِيَ اللَّهُ عَنْهُمَا، ثَلَاثَ عَرَضَاتٍ أَقِفُ عِنْدَ كُلِّ آيَةٍ أَسْأَلُهُ فِيمَ أُنْزِلَتْ، وَفِيمَ كَانَتْ",
+     "en": "I read the Qur'an to Ibn Abbas, may Allah be pleased with them both, three times. I stopped at every verse and asked him what it was sent down about, and what it was for.",
+     "by": "Mujahid (al-Darimi 1160, graded sound)"
+    }
+   ],
+   "kid": "Ibn Abbas was a cousin of the Prophet ﷺ and knew the Qur'an very well. Mujahid read all of it to him, not once, but three times! He said: {q}",
+   "adult": "Ibn Abbas, the cousin of the Prophet ﷺ, was the great teacher of the Qur'an in Makkah. Mujahid said: {q} Another report says thirty times, but three is the stronger one.",
+   "word": [
+    "Verse",
+    "One small part of a surah. In Arabic it is called an ayah."
+   ],
+   "think": "Which verse would you like to ask about?",
+   "pg": ""
+  },
+  {
+   "v": 55,
+   "when": "In the time of Ibn Abbas, before 68 AH",
+   "title": "Ask, and write it down",
+   "art": "zt_tablet",
+   "ssrc": "Tafsir al-Tabari 1/85; Sahih al-Bukhari 4807",
+   "quotes": [
+    {
+     "ar": "سَأَلْتُ ابْنَ عَبَّاسٍ: مِنْ أَيْنَ سَجَدْتَ",
+     "en": "I asked Ibn Abbas: From where did you take your sajdah?",
+     "by": "Mujahid (Sahih al-Bukhari 4807)"
+    }
+   ],
+   "kid": "Mujahid brought his writing boards with him. He asked, and Ibn Abbas told him to write. Once he asked about a place in Surah Sad where Ibn Abbas made sajdah. He said: {q} Ibn Abbas answered him from the Qur'an, and told him that the Prophet ﷺ made sajdah there.",
+   "adult": "Ibn Abi Mulaykah, another scholar of Makkah, saw Mujahid asking Ibn Abbas about the meaning of the Qur'an with his writing boards beside him, and Ibn Abbas telling him to write, until he had asked about all of it. One question was about the sajdah in Surah Sad. He said: {q} Ibn Abbas answered with verses about the prophets, among them Dawud, and said that the Messenger of Allah ﷺ made sajdah there.",
+   "word": [
+    "Sajdah",
+    "Putting your forehead on the ground for Allah."
+   ],
+   "think": "What do you write down so that you do not forget it?",
    "pg": ""
   },
   {
    "v": 60,
-   "when": "About 50 AH to 73 AH (worked out: before Ibn Umar died)",
-   "title": "Served by a Companion",
-   "art": "af_mule",
+   "when": "On journeys with Ibn Umar, before about 74 AH",
+   "title": "He served me instead",
+   "art": "ib_stirrup",
+   "ssrc": "Siyar 4/452; Hilyat al-Awliya 3/285",
    "quotes": [
     {
-     "ar": "صَحِبْتُ ابْنَ عُمَرَ وَأَنَا أُرِيدُ أَنْ أَخْدُمَهُ فَكَانَ يَخْدُمُنِي",
-     "en": "I travelled with Ibn Umar wanting to serve him, but he was the one who served me.",
-     "by": "Mujahid (a report in al-Dhahabi's Siyar A'lam al-Nubala)"
+     "ar": "صَحِبْتُ ابْنَ عُمَرَ، وَأَنَا أُرِيْدُ أَنْ أَخْدُمَهُ، فَكَانَ يَخْدُمُنِي",
+     "en": "I travelled with Ibn Umar and wanted to serve him, but he would serve me.",
+     "by": "Mujahid, as it is told (Siyar 4/452)"
+    },
+    {
+     "ar": "رُبَّمَا أَخَذَ ابْنُ عُمَرَ لِي بِالرِّكَابِ",
+     "en": "Sometimes Ibn Umar held the stirrup for me.",
+     "by": "Mujahid, as it is told (Siyar 4/452)"
     }
    ],
-   "kid": "Mujahid travelled with the Companion Ibn Umar. He wanted to help Ibn Umar, but Ibn Umar kept helping him! Mujahid said: {q} Sometimes Ibn Umar even held his stirrup for him while he got on his animal.",
-   "adult": "He said: {q} and: sometimes Ibn Umar held my stirrup for me. Such was the honour the Companions gave to students of knowledge.",
+   "kid": "Mujahid went on journeys with Ibn Umar, a Companion of the Prophet ﷺ. He wanted to help the older man. But it is told that he said: {q} {q}",
+   "adult": "Ibn Umar was a Companion and much older than Mujahid. Yet it is told that Mujahid said: {q} And: {q} It is also told that Ibn Umar would straighten Mujahid's clothes for him once he had mounted.",
    "word": [
-    "Khidmah",
-    "Serving and helping others."
+    "Stirrup",
+    "The ring where a rider puts a foot."
    ],
+   "think": "How can an older person help a younger one?",
    "pg": ""
   },
   {
-   "v": 80,
-   "when": "About 60 AH to 104 AH (the book gives no single date)",
-   "title": "Pearls from his mouth",
-   "art": "ms_books",
-   "kid": "Mujahid did not look important. Al-A'mash said he looked like a porter who carries heavy loads, but when he spoke, pearls came out of his mouth! He also said: Don't praise me in front of people. He said he did not know which blessing was greater: that Allah guided him to Islam, or that Allah kept him safe from wrong ideas.",
-   "adult": "Al-A'mash said Mujahid looked like a porter in his plain dress, but when he spoke, pearls came out of his mouth. He would say: do not make much of me before people. He said: I do not know which of the two blessings is greater, that He guided me to Islam, or that He kept me safe from these desires, meaning, as al-Dhahabi explains, sects like the Rafidah, the Qadariyyah and the Jahmiyyah.",
-   "word": [
-    "Tawadu'",
-    "Humility."
+   "v": 63,
+   "when": "With Abdullah ibn Amr, before about 65 AH",
+   "title": "Begin with our neighbour",
+   "art": "uq_sheep",
+   "ssrc": "al-Adab al-Mufrad 128; Jami' al-Tirmidhi 1943",
+   "quotes": [
+    {
+     "ar": "يَا غُلَامُ، إِذَا فَرَغْتَ فَابْدَأْ بِجَارِنَا الْيَهُودِيِّ",
+     "en": "Boy, when you have finished, begin with our Jewish neighbour.",
+     "by": "Abdullah ibn Amr (al-Adab al-Mufrad 128, graded sound)"
+    }
    ],
+   "kid": "Mujahid was with another Companion, Abdullah ibn Amr, when his helper was preparing a sheep for food. Abdullah said: {q} A man was surprised. Abdullah said he had heard the Prophet ﷺ tell people again and again to be good to the neighbour.",
+   "adult": "Mujahid was sitting with the Companion Abdullah ibn Amr while a sheep was being prepared. Abdullah said: {q} When a man wondered at this, Abdullah answered that he had heard the Prophet ﷺ urge care for the neighbour so much that they thought he would give the neighbour a share of what a person leaves behind. Mujahid passed this on.",
+   "word": [
+    "Neighbour",
+    "Someone who lives near you."
+   ],
+   "think": "What could you share with your neighbour?",
+   "pg": ""
+  },
+  {
+   "v": 70,
+   "when": "With Ibn Umar, before about 74 AH",
+   "title": "Like a traveller",
+   "art": "sz_road",
+   "ssrc": "al-Zuhd of Ahmad 1059; Sahih al-Bukhari 6416",
+   "quotes": [
+    {
+     "ar": "ذَهَبُوا وَبَقِيَتْ أَعْمَالُهُمْ",
+     "en": "They have gone, and their deeds have stayed.",
+     "by": "Ibn Umar, as it is told (al-Zuhd of Ahmad 1059)"
+    },
+    {
+     "ar": "كُنْ فِي الدُّنْيَا كَأَنَّكَ غَرِيبٌ أَوْ عَابِرُ سَبِيلٍ",
+     "en": "Be in this world as if you were a stranger, or a traveller on the road.",
+     "by": "The Prophet ﷺ (Sahih al-Bukhari 6416)"
+    }
+   ],
+   "kid": "Mujahid and Ibn Umar walked past an old, empty house. Ibn Umar told him to ask the house where its people were. Then Ibn Umar said: {q} Ibn Umar also taught him what the Prophet ﷺ had once told him: {q}",
+   "adult": "As they passed a ruined house, Ibn Umar told Mujahid to call out and ask it what had become of its people. Then he said: {q} Mujahid also passed on from Ibn Umar that the Prophet ﷺ once took hold of his shoulder and said: {q}",
+   "word": [
+    "Deeds",
+    "The things that we do."
+   ],
+   "think": "What good deed would you like to leave behind?",
+   "pg": ""
+  },
+  {
+   "v": 85,
+   "when": "As a teacher (no date given)",
+   "title": "Not too shy, not too proud",
+   "art": "ms_books",
+   "ssrc": "Sahih al-Bukhari, heading before 130; Sunan al-Darimi 371",
+   "quotes": [
+    {
+     "ar": "لَا يَتَعَلَّمُ الْعِلْمَ مُسْتَحْيٍ وَلَا مُسْتَكْبِرٌ",
+     "en": "A person who is too shy will not learn, and nor will a person who is too proud.",
+     "by": "Mujahid (Sahih al-Bukhari, heading before 130)"
+    },
+    {
+     "ar": "طَلَبْنَا هَذَا الْعِلْمَ وَمَا لَنَا فِيهِ كَبِيرُ نِيَّةٍ، ثُمَّ رَزَقَ اللَّهُ بَعْدُ فِيهِ النِّيَّةَ",
+     "en": "We looked for this knowledge without much of an intention, and then Allah gave us the intention afterwards.",
+     "by": "Mujahid (al-Darimi 371, graded good)"
+    }
+   ],
+   "kid": "Mujahid knew that you must ask in order to learn. He said: {q} He was honest about himself too. At first he did not think much about why he was learning. He said: {q}",
+   "adult": "Al-Bukhari placed these words of Mujahid at the head of a chapter: {q} Mujahid also spoke honestly about his own beginning: {q}",
+   "word": [
+    "Intention",
+    "Why you do something, in your heart."
+   ],
+   "think": "When were you too shy to ask?",
+   "pg": ""
+  },
+  {
+   "v": 95,
+   "when": "As a teacher (no date given)",
+   "title": "Words like pearls",
+   "art": "al_necklace",
+   "ssrc": "Siyar 4/451–453; Tafsir al-Tabari 1/85; Sahih al-Bukhari, Surat al-Muzzammil",
+   "quotes": [
+    {
+     "ar": "كَانَ مُجَاهِدٌ كَأَنَّهُ حَمَّالٌ، فَإِذَا نَطَقَ، خَرَجَ مِنْ فِيْهِ اللُّؤْلُؤُ",
+     "en": "Mujahid looked like a porter, but when he spoke, pearls came out of his mouth.",
+     "by": "al-A'mash, as it is told (Siyar 4/453)"
+    }
+   ],
+   "kid": "Mujahid wore plain clothes. You would not guess that he was a great scholar! It is told that his student al-A'mash said: {q} He meant that his words were beautiful and precious. Mujahid also asked people not to make him famous.",
+   "adult": "His student al-A'mash said that he thought little of Mujahid when he first looked at his plain clothes. It is told that he also said: {q} Sufyan al-Thawri said that an explanation from Mujahid was enough, and al-Bukhari gives many of his explanations. For one word in Surat al-Muzzammil, he said it means to be sincere. Some scholars were careful with a few of his sayings. He asked people not to spread his name.",
+   "word": [
+    "Porter",
+    "Someone whose work is to carry heavy things."
+   ],
+   "think": "Why should we not judge people by their clothes?",
+   "pg": ""
+  },
+  {
+   "v": 98,
+   "when": "As a teacher (no date given)",
+   "title": "Come, we are finishing the Qur'an",
+   "art": "halaqa",
+   "ssrc": "Sunan al-Darimi 3525; Siyar 4/450",
+   "quotes": [
+    {
+     "ar": "إِنَّمَا دَعَوْنَاكَ أَنَّا أَرَدْنَا أَنْ نَخْتِمَ الْقُرْآنَ",
+     "en": "We invited you because we want to finish the Qur'an.",
+     "by": "Mujahid (al-Darimi 3525, graded sound)"
+    }
+   ],
+   "kid": "One day Mujahid sent for his student al-Hakam. He said: {q} He had heard that du'a is answered at that time. So they made du'a together.",
+   "adult": "Al-Hakam tells that Mujahid sent for him and said: {q} Mujahid added that it had reached him that du'a is answered when the Qur'an is finished, and they made du'a together. Many learned from him. Ibn Kathir and Abu Amr, two of the seven famous readers of the Qur'an, read it to him.",
+   "word": [
+    "Du'a",
+    "Asking Allah for something."
+   ],
+   "think": "Who would you invite when you finish the Qur'an?",
    "pg": ""
   },
   {
    "v": 104,
-   "when": "About 104 AH",
-   "title": "In sujud",
+   "when": "In Makkah, about 104 AH",
+   "title": "In sajdah",
    "art": "ab_mosque",
-   "kid": "Mujahid passed away in Makkah in about 104 AH, at over eighty years old. The scholars said: Mujahid died while he was in sujud!",
-   "adult": "Abu Nu'aym, al-Mada'ini and al-Haytham ibn Adi said: Mujahid died while in prostration. He died in about 104 AH, in his eighties.",
-   "word": [
-    "Sujud",
-    "Putting your forehead on the ground for Allah."
+   "ssrc": "Siyar 4/455–456; al-Tabaqat of Ibn Sa'd 6/20",
+   "quotes": [
+    {
+     "ar": "مَاتَ مُجَاهِدٌ وَهُوَ سَاجِدٌ",
+     "en": "Mujahid died while he was in sajdah.",
+     "by": "Abu Nu'aym, as it is told (Siyar 4/455)"
+    }
    ],
+   "kid": "Mujahid grew old, and his hair and beard were white. He died in Makkah when he was more than eighty. It is told: {q}",
+   "adult": "Mujahid died in Makkah, past the age of eighty; one report says eighty-three. The books give different years, most of them from 102 to 104 AH. It is told by more than one early scholar: {q}",
+   "word": [
+    "Scholar",
+    "Someone who has learned a lot and teaches others."
+   ],
+   "think": "What would you like to be doing often in your life?",
    "pg": ""
   }
  ],
  "lessons": [
   {
-   "t": "Ask questions",
-   "d": "He asked about every verse."
+   "t": "Ask about what you read",
+   "d": "He stopped at every verse."
   },
   {
-   "t": "Respect students",
-   "d": "Ibn Umar served him."
+   "t": "Write down what you learn",
+   "d": "He brought his writing boards."
   },
   {
-   "t": "Don't show off",
-   "d": "He asked people not to praise him."
+   "t": "Do not be too shy or too proud",
+   "d": "Both stop us from learning."
+  },
+  {
+   "t": "Be good to your neighbour",
+   "d": "He saw a Companion begin with his neighbour."
+  },
+  {
+   "t": "Stay humble",
+   "d": "He did not want to be made famous."
   }
  ],
  "quiz": [
   {
-   "q": "Who was Mujahid's teacher?",
+   "q": "To whom did Mujahid read the Qur'an, stopping at every verse?",
    "o": [
+    "Ibn Umar",
+    "Al-Hakam",
     "Ibn Abbas",
-    "Abu Bakr",
-    "Bilal",
-    "Salman"
-   ],
-   "a": 0,
-   "why": "He read the Qur'an to him."
-  },
-  {
-   "q": "What did Mujahid ask about each verse?",
-   "o": [
-    "How long it is",
-    "What it was about and how it came down",
-    "Who wrote it",
-    "Nothing"
-   ],
-   "a": 1,
-   "why": "He wanted to understand it."
-  },
-  {
-   "q": "How did Mujahid die?",
-   "o": [
-    "In battle",
-    "At sea",
-    "In sujud",
-    "In the market"
+    "Al-A'mash"
    ],
    "a": 2,
-   "why": "What a beautiful end."
+   "why": "He did it three times."
+  },
+  {
+   "q": "What did he bring with him when he asked?",
+   "o": [
+    "Writing boards",
+    "A lamp",
+    "A bag of dates",
+    "A spear"
+   ],
+   "a": 0,
+   "why": "Ibn Abbas told him to write."
+  },
+  {
+   "q": "What did Ibn Umar do on their journeys?",
+   "o": [
+    "He rode ahead",
+    "He helped Mujahid",
+    "He stayed silent all day",
+    "He sold his camel"
+   ],
+   "a": 1,
+   "why": "It is told that he even held the stirrup."
+  },
+  {
+   "q": "Who will not learn, as Mujahid said?",
+   "o": [
+    "The young and the old",
+    "The poor",
+    "The traveller",
+    "The too shy and the too proud"
+   ],
+   "a": 3,
+   "why": "Al-Bukhari wrote his words in his book."
+  },
+  {
+   "q": "Why did he send for al-Hakam?",
+   "o": [
+    "To buy a sheep",
+    "To be there when they finished the Qur'an",
+    "To go on a journey",
+    "To build a house"
+   ],
+   "a": 1,
+   "why": "They made du'a together."
   }
  ],
  "order": [
   {
-   "t": "Every verse, three times",
-   "y": "Young"
+   "t": "Leading his blind master",
+   "y": "In Makkah"
   },
   {
-   "t": "Served by a Companion",
-   "y": "Before 73 AH"
+   "t": "Stopping at every verse",
+   "y": "Before 68 AH"
   },
   {
-   "t": "In sujud",
+   "t": "Like a traveller",
+   "y": "Before about 74 AH"
+  },
+  {
+   "t": "Come, we are finishing the Qur'an",
+   "y": "As a teacher"
+  },
+  {
+   "t": "In sajdah",
    "y": "About 104 AH"
   }
  ],
  "orderShow": [
   2,
-  1,
-  0
- ],
- "src": "Hayat al-Tabi'in",
- "tnote": "Retold in simple words from the book حياة التابعين (Hayat al-Tabi'in), Yasir al-Hamadani's selection from Imam al-Dhahabi's سير أعلام النبلاء (Siyar A'lam al-Nubala). These are reports in the books of history, and the Arabic is as the book gives it. All dates are approximate.",
- "born": 21,
- "died": 104,
- "noAge": true,
- "rad": "رحمه الله",
- "name": "Mujahid ibn Jabr",
- "ar": "مجاهد بن جبر"
+  4,
+  0,
+  3,
+  1
+ ]
 }

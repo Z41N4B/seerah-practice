@@ -1,203 +1,427 @@
 {
  "short": "Sa'id ibn al-Musayyib",
+ "name": "Sa'id ibn al-Musayyib",
+ "ar": "سعيد بن المسيب",
+ "born": 15,
+ "died": 94,
+ "noAge": true,
+ "rad": "رحمه الله",
+ "src": "From Sahih al-Bukhari, Siyar A'lam al-Nubala, al-Tabaqat of Ibn Sa'd, Hilyat al-Awliya and al-Bidayah wa al-Nihayah",
+ "tnote": "Written from the classical books, in simple words: Sahih al-Bukhari (648, 4163, 6190 and 6193), Siyar A'lam al-Nubala (volume 4, pages 217–246), al-Tabaqat of Ibn Sa'd (volume 5, pages 89–109), Hilyat al-Awliya (volume 2, pages 161–173), Tahdhib al-Kamal (volume 11, pages 66–75), al-Bidayah wa al-Nihayah (volume 12, pages 471–474), Musnad al-Darimi (94) and Jami' Bayan al-Ilm (2396). The report of a sound from the grave in the days of al-Harrah is weak: none of its chains is sound. The long wedding story comes through one narrator whom some scholars found weak, but other reports also say that he married his daughter for two dirhams. The reports about dreams, and some of those about his hard days, come through al-Waqidi, who is weak. The books do not agree on the year he was born or the year he died: most say 94 AH, and others say 93, 95 or other years.",
  "cover": {
   "art": "tb_sm",
-  "quotes": [
-   {
-    "ar": "مَا رَأَيْتُ أَعْلَمَ مِنْ سَعِيدِ بْنِ المُسَيَّبِ",
-    "en": "I have not seen anyone with more knowledge than Sa'id ibn al-Musayyib.",
-    "by": "Qatadah (a report in al-Dhahabi's Siyar A'lam al-Nubala)"
-   }
-  ],
-  "kid": "Meet Sa'id ibn al-Musayyib! He was born in Madinah when Umar ibn al-Khattab was caliph, and he grew up learning from the Companions. He married the daughter of Abu Hurayrah, and knew his hadith better than anyone. People called him the leader of the tabi'een. A great scholar said: {q}",
-  "adult": "Sa'id ibn al-Musayyib al-Makhzumi, born in Madinah two years into Umar's caliphate, learnt from Zayd ibn Thabit, Sa'd, Ibn Abbas, Ibn Umar, Aishah and Umm Salamah, and above all from Abu Hurayrah, whose daughter he married. He was called the master of the tabi'een and the faqih of the fuqaha, and gave fatwa while Companions were still alive. Qatadah, Makhul and al-Zuhri all said: {q}",
+  "quotes": [],
+  "kid": "Meet Sa'id ibn al-Musayyib! He was born in Madinah after the time of the Prophet ﷺ, and he learnt from the Prophet's ﷺ own friends. He loved the mosque so much that he was there before every adhan. Come and follow his story.",
+  "adult": "Sa'id ibn al-Musayyib, of the Makhzum family of Quraysh, was born in Madinah in the caliphate of Umar. He did not meet the Prophet ﷺ, but his father and grandfather did. He learnt from many Companions, and al-Dhahabi calls him the leader of the tabi'een of his time.",
   "facts": [
-   "Called the master of the tabi'een",
-   "Son-in-law of Abu Hurayrah",
-   "Did not miss the prayer in congregation for forty years",
-   "Died about 94 AH"
+   "Born in Madinah when Umar was caliph",
+   "Learnt from many Companions",
+   "Married the daughter of Abu Hurayrah",
+   "In the mosque before every adhan for thirty years"
   ]
  },
  "scenes": [
   {
-   "v": 40,
-   "when": "About 30 AH to 60 AH (worked out: his years of learning)",
-   "title": "Days and nights for one hadith",
-   "art": "ad_road",
+   "v": 15,
+   "when": "Madinah, in the caliphate of Umar",
+   "title": "A name in the family",
+   "art": "us_valley",
+   "ssrc": "Sahih al-Bukhari 6190 and 6193; Siyar 4/218",
    "quotes": [
     {
-     "ar": "إِنْ كُنْتُ لَأَسِيرُ الأَيَّامَ وَاللَّيَالِيَ فِي طَلَبِ الحَدِيثِ الوَاحِدِ",
-     "en": "I used to travel for days and nights looking for a single hadith.",
-     "by": "Sa'id ibn al-Musayyib (a report in al-Dhahabi's Siyar A'lam al-Nubala)"
+     "ar": "فَمَا زَالَتِ الْحُزُونَةُ فِينَا بَعْدُ",
+     "en": "That roughness has stayed in our family ever since.",
+     "by": "Sa'id (Sahih al-Bukhari 6190)"
     }
    ],
-   "kid": "Sa'id loved learning so much that he travelled a long way just to hear one hadith of the Prophet ﷺ. He said: {q} He learnt from many Companions, like Abu Hurayrah, Aishah and Ibn Umar.",
-   "adult": "Imam Malik reported that Ibn al-Musayyib said: {q} He learnt above all from Abu Hurayrah, and it was said no one knew better the judgements of Umar and Uthman. Imam Ahmad said his mursal reports are sound.",
+   "kid": "Sa'id was born in Madinah. He used to tell a story about his grandfather, Hazn. Hazn means rough ground. The Prophet ﷺ had once offered him a softer name: Sahl, which means smooth and easy. But Hazn kept the name his father gave him. Sa'id said: {q}",
+   "adult": "Sa'id was born in Madinah about two years into Umar's caliphate. His father and grandfather were both Companions. He used to tell how the Prophet ﷺ met his grandfather Hazn, whose name means rough, hard ground, and offered him the name Sahl, smooth and easy. Hazn wished to keep the name his father had given him. Sa'id said honestly: {q}",
    "word": [
-    "Rihlah",
-    "Travelling to seek knowledge."
+    "Sahl",
+    "Smooth and easy."
    ],
+   "think": "Who gave you your name, and what does it mean?",
    "pg": ""
   },
   {
-   "v": 60,
-   "when": "About 40 AH to 94 AH (the book gives no single date)",
-   "title": "Always in the mosque",
-   "art": "ab_mosque",
+   "v": 40,
+   "when": "Madinah, in his younger years",
+   "title": "Learning from the Companions",
+   "art": "pr_cover",
+   "ssrc": "Siyar 4/218 and 4/222–224; al-Bidayah 12/473",
    "quotes": [
     {
-     "ar": "مَا أَذَّنَ المُؤَذِّنُ مُنْذُ ثَلَاثِينَ سَنَةً إِلَّا وَأَنَا فِي المَسْجِدِ",
-     "en": "For thirty years, the muezzin has never called the adhan without me already being in the mosque.",
-     "by": "Sa'id ibn al-Musayyib (a report in al-Dhahabi's Siyar A'lam al-Nubala)"
+     "ar": "وَكَانَ زَوْجَ بِنْتِ أَبِي هُرَيْرَةَ، وَأَعْلَمَ النَّاسِ بِحَدِيْثِهِ",
+     "en": "He was the husband of Abu Hurayrah's daughter, and the one who knew his hadith best.",
+     "by": "al-Dhahabi (Siyar 4/218)"
+    },
+    {
+     "ar": "هُوَ -وَاللهِ- أَحَدُ المُفْتِيْنَ",
+     "en": "He is, by Allah, one of those who can answer questions about the religion.",
+     "by": "Abdullah ibn Umar (Siyar 4/222)"
     }
    ],
-   "kid": "Sa'id loved the mosque. He said he had not missed praying in the congregation for forty years! He also said: {q} He went on Hajj forty times.",
-   "adult": "He said he had not missed the prayer in congregation for forty years, and: {q} Al-Dhahabi said its chain is firm. He also said he had performed Hajj forty times. When asked about a verse, he said: I say nothing about the Qur'an, so little tafsir is reported from him.",
+   "kid": "Many friends of the Prophet ﷺ still lived in Madinah. Sa'id learnt from them, and most of all from Abu Hurayrah. {q} Soon even Ibn Umar, a Companion, said about him: {q}",
+   "adult": "He learnt from Zayd ibn Thabit, Sa'd, Aishah, Umm Salamah, Ibn Abbas and others, and above all from Abu Hurayrah. {q} He gave rulings while Companions were still alive, and Ibn Umar said of him: {q} Imam Malik heard that Ibn Umar used to send to ask him about the judgements of his own father, Umar.",
    "word": [
-    "Jama'ah",
-    "Praying together with the people in the mosque."
+    "Tabi'i",
+    "A Muslim who met the Companions but not the Prophet ﷺ."
    ],
+   "think": "Who do you learn the most from?",
+   "pg": ""
+  },
+  {
+   "v": 45,
+   "when": "On the road",
+   "title": "Days and nights for one hadith",
+   "art": "sd_road",
+   "ssrc": "Siyar 4/222; Tahdhib al-Kamal 11/71",
+   "quotes": [
+    {
+     "ar": "إِنْ كُنْتُ لأَسِيْرُ الأَيَّامَ وَاللَّيَالِيَ فِي طَلَبِ الحَدِيْثِ الوَاحِدِ",
+     "en": "I used to travel for days and nights to look for a single hadith.",
+     "by": "Sa'id (Siyar 4/222)"
+    }
+   ],
+   "kid": "There were no phones or computers. To learn one saying of the Prophet ﷺ, Sa'id might have to go on a long trip! He said: {q}",
+   "adult": "Knowledge was kept by people, and people lived far apart. To hear one saying of the Prophet ﷺ from someone who knew it, he would set out on the road. Imam Malik passed on his words: {q}",
+   "word": [
+    "Hadith",
+    "A report of what the Prophet ﷺ said or did."
+   ],
+   "think": "What would you travel a long way to learn?",
+   "pg": ""
+  },
+  {
+   "v": 63,
+   "when": "Madinah, 63 AH",
+   "title": "Alone in the mosque",
+   "art": "ab_mosque",
+   "ssrc": "Musnad al-Darimi 94; Siyar 4/228–229",
+   "quotes": [
+    {
+     "ar": "وَلَمْ يَبْرَحْ سَعِيدُ بْنُ الْمُسَيِّبِ الْمَسْجِدَ",
+     "en": "And Sa'id ibn al-Musayyib did not leave the mosque.",
+     "by": "as it is told, in a report that is weak (Musnad al-Darimi 94)"
+    }
+   ],
+   "kid": "One year there was fighting in Madinah, and people stayed at home. For three days no adhan was called in the Prophet's ﷺ mosque. {q} Some tell that he knew the prayer times by a soft sound from the Prophet's ﷺ grave. Scholars say that this report is weak, so we cannot be sure of it.",
+   "adult": "In the sad days called al-Harrah, it is told that no adhan was called in the Prophet's ﷺ mosque for three days. {q} The report goes on to say that he knew the times of prayer only by a low sound from the grave of the Prophet ﷺ. This is told in several ways, but every chain is weak or broken, so it should not be told as certain.",
+   "word": [
+    "Weak report",
+    "A story that we cannot be sure is true."
+   ],
+   "think": "How can we check if a story is true?",
+   "pg": ""
+  },
+  {
+   "v": 65,
+   "when": "In the market of Madinah",
+   "title": "Oil and cloth",
+   "art": "ar_market",
+   "ssrc": "al-Bidayah 12/473; Siyar 4/238 and 4/241",
+   "quotes": [
+    {
+     "ar": "وَكَانَتْ لَهُ بِضَاعَةٌ، أَرْبَعُمِائَةِ دِينَارٍ، وَكَانَ يَتَّجِرُ فِي الزَّيْتِ",
+     "en": "He had goods worth four hundred dinars, and he traded in oil.",
+     "by": "al-Ijli (al-Bidayah 12/473)"
+    },
+    {
+     "ar": "مَا تِجَارَةٌ أَعْجَبَ إِلَيَّ مِنَ البَّزِّ، مَا لَمْ يَقَعْ فِيْهِ أَيْمَانٌ",
+     "en": "No trade pleases me more than cloth, as long as no one swears oaths to sell it.",
+     "by": "Sa'id (Siyar 4/241)"
+    }
+   ],
+   "kid": "Sa'id did not ask anyone for money. He worked! {q} He liked selling cloth too, but only in an honest way: {q}",
+   "adult": "He would not accept gifts, and he did not take the money that was set aside for him in the treasury. {q} He said that wealth should be earned in a lawful way, shared as it should be, and used so as not to need to ask people. He also liked honest selling: {q}",
+   "word": [
+    "Trade",
+    "Buying and selling things."
+   ],
+   "think": "Why is it good to be honest when you sell something?",
+   "pg": ""
+  },
+  {
+   "v": 72,
+   "when": "In Madinah",
+   "title": "You have seen good",
+   "art": "us_night",
+   "ssrc": "Siyar 4/235; al-Tabaqat of Ibn Sa'd 5/93–94",
+   "quotes": [
+    {
+     "ar": "مِنْ أَعْبَرِ النَّاسِ لِلرُّؤْيَا، أَخَذَ ذَلِكَ عَنْ أَسْمَاءَ بِنْتِ أَبِي بَكْرٍ الصِّدِّيْقِ، وَأَخَذَتْهُ أَسْمَاءُ عَنْ أَبِيْهَا",
+     "en": "One of the best of people at explaining dreams. He learnt it from Asma, the daughter of Abu Bakr, and she learnt it from her father.",
+     "by": "al-Waqidi, as it is told (Siyar 4/235)"
+    }
+   ],
+   "kid": "People came to Sa'id and told him their dreams. First he would say something kind: you have seen good! It is told that he was {q}",
+   "adult": "People brought him their dreams, and it is told that he would first say: you have seen good. Al-Waqidi, whose reports are weak, says he was {q} Al-Dhahabi too calls him a leader in this.",
+   "word": [
+    "Kind words",
+    "Words that make someone feel safe."
+   ],
+   "think": "What kind words can you say when someone is worried?",
    "pg": ""
   },
   {
    "v": 75,
-   "when": "About 75 AH (worked out: the time of Abd al-Malik)",
-   "title": "A wedding for two dirhams",
-   "art": "jh_door",
+   "when": "In the time of the caliph Abd al-Malik",
+   "title": "The servant who beckoned",
+   "art": "halaqa",
+   "ssrc": "Siyar 4/226; Hilyat al-Awliya 2/169",
    "quotes": [
     {
-     "ar": "إِنَّكَ كُنْتَ رَجُلًا عَزَبًا فَتَزَوَّجْتَ، فَكَرِهْتُ أَنْ تَبِيتَ اللَّيْلَةَ وَحْدَكَ، وَهَذِهِ امْرَأَتُكَ",
-     "en": "You were a single man and now you are married, and I did not want you to spend tonight alone. Here is your wife.",
-     "by": "Sa'id, at the door of his student Ibn Abi Wada'ah (a report in al-Dhahabi's Siyar A'lam al-Nubala)"
+     "ar": "اذْهَبْ، فَأَعْلِمْهُ أَنِّي لَسْتُ مِنْ حُدَّاثِهِ",
+     "en": "Go and tell him that I am not one of those who chat with him.",
+     "by": "Sa'id (Siyar 4/226)"
+    },
+    {
+     "ar": "ذَاكَ سَعِيْدُ بنُ المُسَيِّبِ، فَدَعْهُ",
+     "en": "That is Sa'id ibn al-Musayyib. Leave him be.",
+     "by": "the caliph Abd al-Malik (Siyar 4/226)"
     }
    ],
-   "kid": "The caliph Abd al-Malik wanted Sa'id's daughter to marry his son, but Sa'id said no. One of Sa'id's poor students, Ibn Abi Wada'ah, stopped coming to his lessons because his wife had died. Sa'id asked: Have you married again? He said: Who would marry me? I only have two or three dirhams! Sa'id said: I will! And he married him to his own daughter for two dirhams. That evening there was a knock at the student's door. It was Sa'id! He said: {q} She was beautiful, knew the Qur'an by heart, and knew the Sunnah well.",
-   "adult": "Abd al-Malik asked for Sa'id's daughter for his son al-Walid, and Sa'id refused, and was later flogged. His student Kathir ibn Abi Wada'ah, a poor widower, told him no one would marry him when he owned two or three dirhams. Sa'id married him to his daughter there and then. That evening, as the student broke his fast on bread and oil, Sa'id, who had not been seen for forty years except between his house and the mosque, knocked on his door and said: {q} The student found her one of the most beautiful of people, the best at knowing the Book of Allah and the Sunnah, and the most aware of a husband's rights. Later Sa'id sent him twenty thousand dirhams.",
+   "kid": "The caliph woke up from his nap and wanted someone to chat with. His servant went to the mosque and waved a finger at Sa'id. Sa'id stayed with his lesson. He said: {q} The caliph was not cross. He said: {q}",
+   "adult": "On a visit to Madinah, Abd al-Malik could not sleep at midday, and sent his servant to find someone in the mosque to talk with him. The servant beckoned to Sa'id, who was sitting in his circle of learning. Sa'id asked if the caliph had sent for him by name. He had not. So Sa'id said: {q} When the caliph heard, he said: {q}",
    "word": [
-    "Mahr",
-    "The gift a man gives to his bride."
+    "Circle",
+    "A group sitting together to learn."
    ],
+   "think": "What helps you to keep going when someone interrupts you?",
    "pg": ""
   },
   {
-   "v": 86,
-   "when": "About 64 AH to 94 AH (several times)",
-   "title": "Standing firm",
-   "art": "zh_kaaba",
+   "v": 78,
+   "when": "In the time of the caliph Abd al-Malik",
+   "title": "A wedding for two or three dirhams",
+   "art": "rb_door",
+   "ssrc": "Siyar 4/233–235; Hilyat al-Awliya 2/167–168",
    "quotes": [
     {
-     "ar": "جَلَدُونِي، وَمَنَعُوا النَّاسَ أَنْ يُجَالِسُونِي",
-     "en": "They whipped me, and they stopped people from sitting with me.",
-     "by": "Sa'id ibn al-Musayyib (a report in al-Dhahabi's Siyar A'lam al-Nubala)"
+     "ar": "وَمَنْ يُزَوِّجُنِي وَمَا أَمْلِكُ إِلاَّ دِرْهَمَيْنِ أَوْ ثَلاَثَةً",
+     "en": "Who would let me marry, when I own only two dirhams or three?",
+     "by": "Sa'id's student, as it is told (Siyar 4/233)"
+    },
+    {
+     "ar": "إِنَّكَ كُنْتَ رَجُلاً عَزَباً، فَتَزَوَّجْتَ، فَكَرِهْتُ أَنْ تَبِيْتَ اللَّيْلَةَ وَحْدَكَ، وَهَذِهِ امْرَأَتُكَ",
+     "en": "You were a single man, and now you are married. I did not like you to spend tonight alone. Here is your wife.",
+     "by": "Sa'id, as it is told (Siyar 4/234)"
     }
    ],
-   "kid": "Sa'id would not give his pledge to a ruler just because he was told to, if he thought it was not right. Rulers had him whipped more than once, and told people not to sit with him. He said: {q} Someone said: Make dua against them! But he did not. He made dua that Allah would make the religion strong and keep the Muslims safe.",
-   "adult": "He refused to give the pledge to Ibn al-Zubayr until the people agreed, and was given sixty lashes; Ibn al-Zubayr blamed his governor for it. Later he was flogged and imprisoned for refusing pledges to al-Walid, Sulayman and Hisham. People were forbidden to sit with him, so a visitor found him alone in the mosque. He said: {q} Yet when asked to curse Banu Umayyah, he would not; he prayed only for the honour of the religion and the safety of the Muslims.",
+   "kid": "One of Sa'id's students was sad. His wife had died, and he was poor. Sa'id asked if he would marry again. He said: {q} Sa'id said: I will let you marry my daughter! That evening the student was eating bread and oil when he heard a knock. It was Sa'id! He said: {q}",
+   "adult": "It is told that a student, Ibn Abi Wada'ah, missed some lessons because his wife had died. Sa'id asked if he had thought of marrying again. He said: {q} Sa'id married him to his own daughter there and then, for two or three dirhams. It is also told that the caliph had asked for her for his son, and Sa'id had said no. That evening, as the student broke his fast with bread and oil, there was a knock at the door. It was Sa'id with his daughter. He said: {q} The student found that she knew the Qur'an by heart and knew the Sunnah very well. Later Sa'id sent him a gift of twenty thousand dirhams.",
    "word": [
-    "Thabat",
-    "Standing firm on what is right."
+    "Dirham",
+    "A small silver coin."
    ],
+   "think": "What matters more than being rich?",
+   "pg": ""
+  },
+  {
+   "v": 80,
+   "when": "In Madinah, for many years",
+   "title": "Before every adhan",
+   "art": "um_minaret",
+   "ssrc": "Siyar 4/221 and 4/240; Sahih al-Bukhari 648",
+   "quotes": [
+    {
+     "ar": "مَا أَذَّنَ المُؤَذِّنُ مُنْذُ ثَلاَثِيْنَ سَنَةً، إِلاَّ وَأَنَا فِي المَسْجِدِ",
+     "en": "For thirty years, the adhan has never been called without my being in the mosque already.",
+     "by": "Sa'id (Siyar 4/221; al-Dhahabi says its chain is firm)"
+    },
+    {
+     "ar": "فَكَيْفَ أَصْنَعُ بِشُهُوْدِ العَتْمَةِ وَالصُّبْحِ",
+     "en": "Then what would I do about being there for the Isha and Fajr prayers?",
+     "by": "Sa'id (Siyar 4/240)"
+    }
+   ],
+   "kid": "Sa'id did not wait for the adhan. He came first! He said: {q} Once his eye hurt. People told him to go and look at the green valley outside the town, to feel better. But he said: {q}",
+   "adult": "He said: {q} He also said that he had not missed praying with the people for forty years. When his eye hurt, friends told him that it would help to go out to the green valley of al-Aqiq. He said: {q} He had passed on, from Abu Hurayrah, the Prophet's ﷺ words that prayer with others is twenty-five times better than prayer alone.",
+   "word": [
+    "Adhan",
+    "The call to prayer."
+   ],
+   "think": "How can you get ready for prayer before the adhan?",
+   "pg": ""
+  },
+  {
+   "v": 84,
+   "when": "In Madinah, about 84 AH",
+   "title": "Hard days",
+   "art": "ab_dusk",
+   "ssrc": "Siyar 4/230–232; Hilyat al-Awliya 2/170–172",
+   "quotes": [
+    {
+     "ar": "وَاللهِ لاَ يَقْتَدِي بِي أَحَدٌ مِنَ النَّاسِ",
+     "en": "By Allah, not one person will follow me in that!",
+     "by": "Sa'id (Siyar 4/231)"
+    }
+   ],
+   "kid": "The people were told to promise to obey two new leaders, one after the other. Sa'id did not think that it was right, so he would not promise. Someone said: just walk in one door and out of the other, and people will think you did! But he would not pretend. He said: {q} He was hurt and put in prison for it. Later he was set free.",
+   "adult": "The caliph Abd al-Malik named two of his sons to rule after him, one after the other, and people were asked to pledge to both. Sa'id would not pledge to two. It was suggested that he walk in by one door and out by the other, so that people would think he had. He said: {q} The governor of Madinah had him beaten and put in prison. It is told that the caliph wrote to blame the governor, saying Sa'id deserved kindness, and that the governor was sorry and let him go. For a time people were told not to sit with him, and he would warn any visitor, so that no one got into trouble because of him.",
+   "word": [
+    "Honest",
+    "Not pretending, even when it is hard."
+   ],
+   "think": "When is it hard to be honest?",
+   "pg": ""
+  },
+  {
+   "v": 87,
+   "when": "Madinah, when Umar ibn Abd al-Aziz was governor",
+   "title": "Ask him where he sits",
+   "art": "ib_council",
+   "ssrc": "Siyar 4/224–225",
+   "quotes": [
+    {
+     "ar": "أَخْطَأَ الرَّسُوْلُ، إِنَّمَا أَرْسَلْنَاهُ يَسْأَلُكَ فِي مَجْلِسِكَ",
+     "en": "The messenger made a mistake. We only sent him to ask you, in the place where you sit.",
+     "by": "Umar ibn Abd al-Aziz, to Sa'id (Siyar 4/225)"
+    }
+   ],
+   "kid": "A new governor came, Umar ibn Abd al-Aziz. He asked Sa'id before he judged between people. Once a messenger brought Sa'id all the way to him. Umar was sorry, and said: {q}",
+   "adult": "Imam Malik tells that Umar ibn Abd al-Aziz, as governor of Madinah, would not decide a case until he had asked Sa'id. Once he sent a man with a question, and the man brought Sa'id back with him. Umar did not want a scholar to be troubled, and said: {q}",
+   "word": [
+    "Governor",
+    "A person who looks after a city for the caliph."
+   ],
+   "think": "How do you show respect to a teacher?",
    "pg": ""
   },
   {
    "v": 94,
-   "when": "About 94 AH",
-   "title": "Rich through Allah",
-   "art": "ub_dusk",
+   "when": "Madinah, about 94 AH",
+   "title": "Sit me up",
+   "art": "ar_dusk",
+   "ssrc": "Jami' Bayan al-Ilm 2396; Siyar 4/244–246; al-Tabaqat of Ibn Sa'd 5/107–109",
    "quotes": [
     {
-     "ar": "مَنِ اسْتَغْنَى بِاللهِ افْتَقَرَ النَّاسُ إِلَيْهِ",
-     "en": "Whoever is content with Allah, people will come to need him.",
-     "by": "Sa'id ibn al-Musayyib (a report in al-Dhahabi's Siyar A'lam al-Nubala)"
+     "ar": "أَجْلِسُونِي؛ فَإِنِّي أَكْرَهُ أَنْ أُحَدِّثَ حَدِيثَ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ وَأَنَا مُضْطَجِعٌ",
+     "en": "Sit me up, for I do not like to tell a hadith of the Messenger of Allah ﷺ while I am lying down.",
+     "by": "Sa'id, as it is told (Jami' Bayan al-Ilm 2396)"
+    },
+    {
+     "ar": "وَجْهِي إِلَى اللهِ حَيْثُ مَا كُنْتُ",
+     "en": "My face is turned to Allah wherever I am.",
+     "by": "Sa'id (Siyar 4/245)"
     }
    ],
-   "kid": "Sa'id had more than thirty thousand dirhams waiting for him in the treasury, but he would not take it. He said: {q} Even the caliph Umar ibn Abd al-Aziz would not decide a case without asking him. Sa'id passed away in Madinah in about 94 AH, around eighty years old.",
-   "adult": "His stipend of thirty-odd thousand dirhams sat in the treasury, and he refused it, saying he had no need of it until Allah judged between him and Banu Marwan. Umar ibn Abd al-Aziz, as governor of Madinah, would not decide a case before asking him. Among his sayings: {q} He died in Madinah in about 94 AH.",
+   "kid": "Sa'id became old and ill. Someone asked him about a hadith. He said: {q} When his family turned his bed towards the qiblah, he said: {q} He died in Madinah. So many scholars died that year that people called it the year of the scholars.",
+   "adult": "When he was ill and was asked about a hadith, it is told that he said: {q} Too weak to stand, he still prayed lying down, moving his head. He fainted, and his bed was turned towards the qiblah. When he woke he said: {q} He left a little money, and said that he had kept it only to guard his honour and his religion. Most say that he died in 94 AH, called the year of the jurists because so many of them died in it. Others say 93 or 95.",
    "word": [
-    "Ghina",
-    "Being rich in the heart: needing no one but Allah."
+    "Respect",
+    "Showing that something matters to you."
    ],
+   "think": "How do you show respect when you hear the words of the Prophet ﷺ?",
    "pg": ""
   }
  ],
  "lessons": [
   {
    "t": "Work hard to learn",
-   "d": "He travelled days for one hadith."
+   "d": "He travelled days and nights for one hadith."
   },
   {
-   "t": "Love the mosque",
-   "d": "He was there before every adhan."
+   "t": "Be early for prayer",
+   "d": "He was in the mosque before the adhan."
+  },
+  {
+   "t": "Earn your own living",
+   "d": "He traded in oil and did not ask people for money."
   },
   {
    "t": "Make marriage easy",
-   "d": "He married his daughter to a poor student for two dirhams."
+   "d": "It is told that he married his daughter to a poor student for two or three dirhams."
   },
   {
-   "t": "Stand firm, but do not curse",
-   "d": "He prayed for the Muslims, not against his enemies."
+   "t": "Do not pretend",
+   "d": "He would not let people think he had made a promise."
   }
  ],
  "quiz": [
   {
-   "q": "How long would Sa'id travel for one hadith?",
+   "q": "Whose hadith did Sa'id know best?",
+   "o": [
+    "Khalid",
+    "Abu Hurayrah",
+    "Bilal",
+    "Salman"
+   ],
+   "a": 1,
+   "why": "He married his daughter and learnt from him."
+  },
+  {
+   "q": "How long would he travel for one hadith?",
    "o": [
     "An hour",
-    "Days and nights",
-    "A year",
-    "He never travelled"
+    "One morning",
+    "He never travelled",
+    "Days and nights"
    ],
-   "a": 1,
-   "why": "He loved knowledge."
+   "a": 3,
+   "why": "He said so himself."
   },
   {
-   "q": "Who did Sa'id marry his daughter to?",
+   "q": "What did Sa'id trade in?",
    "o": [
-    "The caliph's son",
-    "A rich merchant",
-    "A poor student",
-    "A governor"
+    "Oil",
+    "Horses",
+    "Swords",
+    "Books"
+   ],
+   "a": 0,
+   "why": "He earned his own living."
+  },
+  {
+   "q": "Where was he when the adhan was called?",
+   "o": [
+    "At home",
+    "In the market",
+    "Already in the mosque",
+    "On the road"
    ],
    "a": 2,
-   "why": "He chose religion over riches."
+   "why": "For thirty years he was there before the adhan."
   },
   {
-   "q": "What did Sa'id do when people asked him to curse the rulers?",
+   "q": "What did he ask for when he was ill and was asked about a hadith?",
    "o": [
-    "He cursed them",
-    "He prayed for the religion and the Muslims instead",
-    "He left Madinah",
-    "He said nothing"
+    "To be left alone",
+    "To sit up",
+    "Some water",
+    "A pen"
    ],
    "a": 1,
-   "why": "He did not curse."
+   "why": "He wanted to show respect for the words of the Prophet ﷺ."
   }
  ],
  "order": [
   {
+   "t": "A name in the family",
+   "y": "When he was born"
+  },
+  {
    "t": "Days and nights for one hadith",
-   "y": "Young"
+   "y": "Younger years"
   },
   {
-   "t": "A wedding for two dirhams",
-   "y": "About 75 AH"
+   "t": "Alone in the mosque",
+   "y": "63 AH"
   },
   {
-   "t": "Rich through Allah",
+   "t": "Hard days",
+   "y": "About 84 AH"
+  },
+  {
+   "t": "Sit me up",
    "y": "About 94 AH"
   }
  ],
  "orderShow": [
   2,
+  4,
   0,
+  3,
   1
- ],
- "src": "Hayat al-Tabi'in",
- "tnote": "Retold in simple words from the book حياة التابعين (Hayat al-Tabi'in), Yasir al-Hamadani's selection from Imam al-Dhahabi's سير أعلام النبلاء (Siyar A'lam al-Nubala). These are reports in the books of history, and the Arabic is as the book gives it. All dates are approximate.",
- "born": 15,
- "died": 94,
- "noAge": true,
- "rad": "رحمه الله",
- "name": "Sa'id ibn al-Musayyib",
- "ar": "سعيد بن المسيب"
+ ]
 }
