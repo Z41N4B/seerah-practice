@@ -5,148 +5,472 @@
  "born": 4,
  "died": 61,
  "noAge": true,
- "rad": "رضي الله عنه",
+ "rad": "رضي الله عنهما",
+ "src": "From Sahih al-Bukhari, Sahih Muslim, Jami' al-Tirmidhi, Sunan Abi Dawud, Musnad Ahmad, al-Tawadu' of Ibn Abi al-Dunya, al-Isti'ab, Siyar A'lam al-Nubala and al-Bidayah wa al-Nihayah",
+ "tnote": "Written from the classical books, in simple words: Sahih al-Bukhari (1127, 2004, 3748, 3751, 3753), Sahih Muslim (2424), Jami' al-Tirmidhi (3775, 3781, 3787), Sunan Abi Dawud (2841), Musnad Ahmad (648, 769, 1736, 9673, 17561, 26524), Ibn Abi al-Dunya's al-Tawadu' (110), al-Isti'ab (volume 1, page 393), Siyar A'lam al-Nubala (volume 3, pages 280–318) and al-Bidayah wa al-Nihayah (volume 11, pages 473–595). Scholars differ about the chain of \"Husayn is from me\". Much of what is told about the road and Karbala comes through weak narrators, such as Abu Mikhnaf and al-Waqidi, so it is marked \"it is told\" and kept short. His death as a martyr at Karbala on the day of Ashura, 61 AH, is agreed. Most books say that he was born in Sha'ban of 4 AH; some say later. Most childhood scenes have no date, so those years are only a guess.",
  "cover": {
   "art": "hn_cover",
-  "kid": "Meet al-Husayn, the younger grandson of the Prophet ﷺ, the son of Ali and Fatimah, and the brother of al-Hasan! The Prophet ﷺ played with him and loved him dearly, and said: {q} Come and follow his story, one scene at a time.",
-  "adult": "Al-Husayn ibn Ali, the Prophet's ﷺ younger grandson through Fatimah, was born in Madinah in about 4 AH. The Prophet ﷺ loved him and his brother dearly. He grew up devout and generous, and was martyred at Karbala in 61 AH, a loss the Ummah has grieved ever since. The Prophet ﷺ said: {q}",
+  "quotes": [
+   {
+    "ar": "حُسَيْنٌ مِنِّي وَأَنَا مِنْ حُسَيْنٍ، أَحَبَّ اللهُ مَنْ أَحَبَّ حُسَيْنًا",
+    "en": "Husayn is from me and I am from Husayn. Allah loves whoever loves Husayn.",
+    "by": "The Prophet ﷺ (Musnad Ahmad 17561 and al-Tirmidhi 3775, who graded it hasan; some scholars find its chain weak)"
+   }
+  ],
+  "kid": "Meet al-Husayn, the grandson of the Prophet ﷺ and the little brother of al-Hasan! The Prophet ﷺ played with him, carried him and kissed him. He ﷺ said: {q} Come and follow his story. It has happy parts, and a very sad part too.",
+  "adult": "Al-Husayn was the second son of Ali and Fatimah, and a grandson of the Prophet ﷺ. He grew up in Madinah, loved by the Companions, and was known for his worship, his courage and his giving. He was wronged and killed at Karbala, and Muslims honour him as a martyr. The Prophet ﷺ said: {q}",
   "facts": [
    "Grandson of the Prophet ﷺ",
    "Son of Ali and Fatimah",
-   "Brother of al-Hasan",
-   "Martyred at Karbala in 61 AH"
-  ],
-  "quotes": [
-   {
-    "ar": "حُسَيْنٌ مِنِّي وَأَنَا مِنْ حُسَيْنٍ، أَحَبَّ اللَّهُ مَنْ أَحَبَّ حُسَيْنًا",
-    "en": "Husayn is from me and I am from Husayn. Allah loves whoever loves Husayn.",
-    "by": "The Prophet ﷺ (Musnad Ahmad 17561)"
-   }
+   "Younger brother of al-Hasan",
+   "Died a martyr at Karbala, 61 AH"
   ]
  },
  "scenes": [
   {
-   "v": 5,
-   "when": "About 4 AH to 11 AH (worked out: his childhood)",
-   "title": "\"Husayn is from me\"",
-   "art": "ae_dolls",
-   "kid": "One day the Prophet ﷺ was walking with his Companions when he saw little al-Husayn playing in the street. The Prophet ﷺ went ahead of the people and held out his arms, and al-Husayn ran this way and that, and the Prophet ﷺ laughed until he caught him! Then he kissed him and said: {q}",
-   "adult": "Ya'la ibn Murrah related that they went out with the Prophet ﷺ to a meal they had been invited to, and found al-Husayn playing in the road. The Prophet ﷺ hurried ahead and opened his arms, and the boy ran here and there while the Prophet ﷺ made him laugh, until he caught him, put one hand under his chin and the other behind his head, kissed him and said: {q}",
-   "word": [
-    "Hubb",
-    "Love."
-   ],
+   "v": 4,
+   "when": "In Madinah, 4 AH",
+   "title": "No, he is Husayn",
+   "art": "ib_cradle",
+   "ssrc": "Musnad Ahmad 769; Sunan Abi Dawud 2841; Siyar 3/280",
    "quotes": [
     {
-     "ar": "حُسَيْنٌ مِنِّي وَأَنَا مِنْ حُسَيْنٍ، أَحَبَّ اللَّهُ مَنْ أَحَبَّ حُسَيْنًا",
-     "en": "Husayn is from me and I am from Husayn. Allah loves whoever loves Husayn.",
-     "by": "The Prophet ﷺ (Musnad Ahmad 17561) · scholars differ on whether this report is sound"
+     "ar": "بَلْ هُوَ حُسَيْنٌ",
+     "en": "No, he is Husayn.",
+     "by": "The Prophet ﷺ, to Ali (Musnad Ahmad 769, graded hasan)"
     }
    ],
+   "kid": "Little al-Hasan had a baby brother! Their father Ali liked the name Harb, which means war. He had chosen it for al-Hasan, and now he chose it again. The Prophet ﷺ came and said, \"Show me my son. What have you named him?\" Then he said: {q} The name Husayn comes from the same word as Hasan: good and beautiful.",
+   "adult": "Al-Husayn was born in Madinah in the month of Sha'ban, 4 AH, about a year after al-Hasan. Ali, a brave fighter, named this boy Harb too. The Prophet ﷺ asked to see \"my son\", asked his name, and said: {q} So the brothers had two names from one root, Hasan and Husayn. The Prophet ﷺ offered the aqiqah for him, as he had done for his brother.",
+   "word": [
+    "Husayn",
+    "A name from the word hasan: good and beautiful."
+   ],
+   "think": "Who chose your name?",
+   "pg": ""
+  },
+  {
+   "v": 7,
+   "when": "In a street of Madinah, when he was small",
+   "title": "Catch me!",
+   "art": "ah_road",
+   "ssrc": "Musnad Ahmad 17561; Jami' al-Tirmidhi 3775",
+   "quotes": [
+    {
+     "ar": "حُسَيْنٌ مِنِّي وَأَنَا مِنْ حُسَيْنٍ، أَحَبَّ اللهُ مَنْ أَحَبَّ حُسَيْنًا، حُسَيْنٌ سِبْطٌ مِنَ الْأَسْبَاطِ",
+     "en": "Husayn is from me and I am from Husayn. Allah loves whoever loves Husayn. Husayn is one of the grandsons.",
+     "by": "The Prophet ﷺ (Musnad Ahmad 17561 and al-Tirmidhi 3775, who graded it hasan; some scholars find its chain weak)"
+    }
+   ],
+   "kid": "The Prophet ﷺ was walking to a meal with some Companions. There was al-Husayn, playing with the other boys! The Prophet ﷺ went ahead to catch him. Al-Husayn ran this way. Then he ran that way! The Prophet ﷺ made him laugh until he caught him. He held his face gently, kissed him and said: {q}",
+   "adult": "Ya'la al-Amiri was there. They had been invited to eat, and on the way they saw al-Husayn playing with some boys. The Prophet ﷺ went in front of everyone and reached out for him. The boy ran here and there, and the Prophet ﷺ kept making him laugh until he caught him. He put one hand under his chin and the other behind his head, kissed him and said: {q} The word sibt means a grandchild, and it was also used for the tribes that came from the sons of Ya'qub عليه السلام.",
+   "word": [
+    "Sibt",
+    "A grandchild, above all a daughter's child."
+   ],
+   "think": "What game do you like to play with your family?",
    "pg": ""
   },
   {
    "v": 8,
-   "when": "About 4 AH to 11 AH (his childhood)",
-   "title": "Two sweet flowers",
-   "art": "hs_cover",
-   "kid": "The Prophet ﷺ loved both his grandsons, al-Hasan and al-Husayn. He called them: {q} Sometimes they climbed on his back while he was praying, and he waited gently for them.",
-   "adult": "The Prophet ﷺ said of al-Hasan and al-Husayn: {q} Al-Hasan's story tells more of the Prophet's ﷺ love for them.",
-   "word": [
-    "Rayhanah",
-    "A sweet-smelling flower."
-   ],
+   "when": "In Madinah, when he was small",
+   "title": "One on each shoulder",
+   "art": "pr_cover",
+   "ssrc": "Musnad Ahmad 9673",
    "quotes": [
     {
-     "ar": "هُمَا رَيْحَانَتَايَ مِنَ الدُّنْيَا",
-     "en": "They are my two sweet-smelling flowers of this world.",
-     "by": "The Prophet ﷺ (Sahih al-Bukhari 3753)"
+     "ar": "مَنْ أَحَبَّهُمَا فَقَدْ أَحَبَّنِي، وَمَنْ أَبْغَضَهُمَا فَقَدْ أَبْغَضَنِي",
+     "en": "Whoever loves them has loved me, and whoever hates them has hated me.",
+     "by": "The Prophet ﷺ (Musnad Ahmad 9673, graded hasan)"
     }
    ],
+   "kid": "The Prophet ﷺ came out to his Companions. Al-Hasan was on one shoulder, and al-Husayn was on the other! He kissed one, then he kissed the other, again and again, until he reached them. A man said, \"Messenger of Allah, you love them!\" He answered: {q}",
+   "adult": "Abu Hurayrah remembered this sight: the Prophet ﷺ walking towards them with a grandson on each shoulder, kissing one and then the other until he reached them. A man said to him that he must love them. He answered: {q} So to love al-Hasan and al-Husayn is part of loving the Prophet ﷺ, and Muslims everywhere love them both.",
+   "word": [
+    "Shoulder",
+    "The top of your arm, where a child can ride."
+   ],
+   "think": "How can you show two people that you love them both?",
+   "pg": ""
+  },
+  {
+   "v": 9,
+   "when": "At the house of the Prophet ﷺ, one morning",
+   "title": "Under the cloak",
+   "art": "tb_qs",
+   "ssrc": "Sahih Muslim 2424; Jami' al-Tirmidhi 3787; Qur'an 33:33",
+   "quotes": [
+    {
+     "ar": "إِنَّمَا يُرِيدُ اللَّهُ لِيُذْهِبَ عَنْكُمُ الرِّجْسَ أَهْلَ البَيْتِ وَيُطَهِّرَكُمْ تَطْهِيرًا",
+     "en": "Allah only wants to take away all that is unclean from you, people of the house, and to make you completely pure.",
+     "by": "Qur'an, Surat al-Ahzab 33:33"
+    }
+   ],
+   "kid": "One morning the Prophet ﷺ wore a big black cloak of wool. Al-Hasan came, and the Prophet ﷺ took him in under it. Then al-Husayn came and went in with him! Then their mother Fatimah came, and then their father Ali. They were all under one cloak! Then the Prophet ﷺ recited: {q}",
+   "adult": "Aishah told this. The Prophet ﷺ came out one morning in a patterned cloak of black wool. Al-Hasan came and he took him in, and al-Husayn went in beside his brother. Then he took in Fatimah, and then Ali. And he recited the words of Allah: {q} The verses around this one speak to the wives of the Prophet ﷺ, and they too are people of his house. In another report, in al-Tirmidhi, he made dua for the family under the cloak, that Allah would make them pure.",
+   "word": [
+    "Ahl al-Bayt",
+    "The people of the house: the family of the Prophet ﷺ."
+   ],
+   "think": "Where does your family sit close together?",
+   "pg": ""
+  },
+  {
+   "v": 9,
+   "when": "In the mosque of Madinah, at night",
+   "title": "Good news from an angel",
+   "art": "ms_lamp",
+   "ssrc": "Jami' al-Tirmidhi 3781; Musnad Ahmad 648 and 26524",
+   "quotes": [
+    {
+     "ar": "إِنَّ هَذَا مَلَكٌ لَمْ يَنْزِلِ الأَرْضَ قَطُّ قَبْلَ هَذِهِ اللَّيْلَةِ اسْتَأْذَنَ رَبَّهُ أَنْ يُسَلِّمَ عَلَيَّ وَيُبَشِّرَنِي بِأَنَّ فَاطِمَةَ سَيِّدَةُ نِسَاءِ أَهْلِ الجَنَّةِ وَأَنَّ الحَسَنَ وَالحُسَيْنَ سَيِّدَا شَبَابِ أَهْلِ الجَنَّةِ",
+     "en": "This is an angel who had never come down to the earth before tonight. He asked his Lord to let him greet me and give me the good news that Fatimah is the leader of the women of Paradise, and that al-Hasan and al-Husayn are the leaders of the young people of Paradise.",
+     "by": "The Prophet ﷺ, to Hudhayfah (al-Tirmidhi 3781; al-Albani graded it sahih)"
+    }
+   ],
+   "kid": "Hudhayfah prayed with the Prophet ﷺ until the night prayer was over. Then he followed him in the dark. \"Who is this? Hudhayfah?\" asked the Prophet ﷺ. Then he told him something wonderful: {q} What happy news for one family!",
+   "adult": "Hudhayfah's mother was upset that he had not visited the Prophet ﷺ for some time. So he went, prayed Maghrib and Isha behind him, and followed him afterwards. The Prophet ﷺ knew his voice and asked Allah to forgive him and his mother. Then he said: {q} There was sad news as well. In reports that scholars have graded good when taken together, an angel told the Prophet ﷺ that al-Husayn would one day be killed. In one of them, Ali found him with tears running from his eyes.",
+   "word": [
+    "Paradise",
+    "The garden of happiness that Allah has made ready for the believers."
+   ],
+   "think": "What good news would you like to bring to someone?",
+   "pg": ""
+  },
+  {
+   "v": 14,
+   "when": "In the mosque, when Umar was caliph",
+   "title": "Down from the minbar!",
+   "art": "um_minaret",
+   "ssrc": "Siyar 3/285",
+   "quotes": [
+    {
+     "ar": "إِنَّ أَبِي لَمْ يَكُنْ لَهُ مِنْبَرٌ",
+     "en": "My father had no minbar!",
+     "by": "Umar, to al-Husayn (Siyar 3/285, with a sound chain)"
+    },
+    {
+     "ar": "أَيْ بُنَيَّ! لَوْ جَعَلْتَ تَأْتِينَا وَتَغْشَانَا",
+     "en": "Dear son, if only you would come to us and visit us!",
+     "by": "Umar, to al-Husayn (Siyar 3/285, with a sound chain)"
+    }
+   ],
+   "kid": "Umar was the caliph now. He was speaking on the minbar when al-Husayn climbed up to him! \"Come down from my father's minbar,\" said the boy, \"and go to your own father's minbar!\" Was Umar angry? No! He said: {q} He sat the boy down next to him. Afterwards he put his hand on his head and said: {q}",
+   "adult": "Al-Husayn told this about himself. To him it was the minbar of his grandfather, whom he called his father. Umar answered: {q} He let him sit beside him until he had finished. Then he asked who had taught him to say it. \"No one,\" said al-Husayn. Umar spoke of how much he owed, first to Allah and then to this family, and said: {q} It is told that Umar once gave clothes to the children of the Companions, and found nothing good enough for al-Hasan and al-Husayn. He sent to Yemen for clothes for them, and only then was he content.",
+   "word": [
+    "Caliph",
+    "The leader of the Muslims after the Prophet ﷺ."
+   ],
+   "think": "How can grown-ups be kind when a child says something surprising?",
+   "pg": ""
+  },
+  {
+   "v": 41,
+   "when": "In Kufa and Madinah, about 41 AH",
+   "title": "Two brothers",
+   "art": "ib_mat",
+   "ssrc": "Siyar 3/287 and 3/291; al-Bidayah wa al-Nihayah 11/590–591",
+   "quotes": [
+    {
+     "ar": "وَدِدْتُ أَنَّ لِي بَعضَ شِدَّةِ قَلْبِكَ",
+     "en": "I wish I had some of your strength of heart.",
+     "by": "Al-Hasan, to al-Husayn, as it is told (Siyar 3/287)"
+    },
+    {
+     "ar": "وَأَنَا وَدِدْتُ أَنَّ لِي بَعضَ مَا بُسِطَ مِنْ لِسَانِكَ",
+     "en": "And I wish I had some of your gift with words.",
+     "by": "Al-Husayn, to al-Hasan, as it is told (Siyar 3/287)"
+    }
+   ],
+   "kid": "The two brothers grew up. They were different, and each loved what was good in the other. It is told that al-Hasan said: {q} And al-Husayn answered: {q} When al-Hasan made peace between the Muslims, al-Husayn had another idea. But he listened to his big brother and followed him.",
+   "adult": "It is told that al-Hasan said to his brother: {q} And al-Husayn answered: {q} When al-Hasan gave up rule for the sake of peace, it is told that al-Husayn did not agree at first. But he kept his feelings in, obeyed his elder brother and gave his pledge to Mu'awiyah, who honoured them both. It is also told that the two once had words and stopped speaking. Then al-Hasan came and kissed his brother's head. He said that al-Husayn had more right to do the better deed, and he had not wanted to take it from him. Al-Husayn kept the peace after his brother died, for as long as Mu'awiyah lived.",
+   "word": [
+    "Pledge",
+    "A promise to follow a leader."
+   ],
+   "think": "What do you admire in a brother, a sister or a friend?",
+   "pg": ""
+  },
+  {
+   "v": 45,
+   "when": "In Madinah, after 41 AH",
+   "title": "Come and eat with us",
+   "art": "ar_food",
+   "ssrc": "Ibn Abi al-Dunya, al-Tawadu' 110; al-Bidayah wa al-Nihayah 11/595",
+   "quotes": [
+    {
+     "ar": "قَدْ أَجَبْتُكُمْ فَأَجِيبُونِي",
+     "en": "I said yes to you, so now say yes to me.",
+     "by": "Al-Husayn, as it is told (Ibn Abi al-Dunya, al-Tawadu' 110)"
+    },
+    {
+     "ar": "لَعَمْرُكَ إِنَّنِي لَأُحِبُّ دَارًا، تَحُلُّ بِهَا سُكَيْنَةُ وَالرَّبَابُ",
+     "en": "Truly, I love a house where Sukaynah and al-Rabab live.",
+     "by": "Al-Husayn, in a poem, as it is told (al-Bidayah wa al-Nihayah 11/595)"
+    }
+   ],
+   "kid": "It is told that some poor people were sitting on the ground with a few dry pieces of bread. \"Come and eat with us!\" they called to al-Husayn. He got down and ate with them! Then he said: {q} He took them to his home and asked his wife al-Rabab to bring out the food she had saved. He loved his home. It is told that he made a poem about his wife and his little girl: {q}",
+   "adult": "It is told that al-Husayn rode past some poor people who had spread a cloth with crusts of bread on it. They invited him. He got down, recited that Allah does not love the proud (16:23), and ate with them. Then he said: {q} At home he told his wife al-Rabab to bring out what she had been storing. Many books of history also keep his lines about her and their daughter Sukaynah: {q} In the next line he says that he loves them both and spends most of his money on them.",
+   "word": [
+    "Humble",
+    "Not thinking that you are better than others."
+   ],
+   "think": "Who could you sit and eat with?",
+   "pg": ""
+  },
+  {
+   "v": 50,
+   "when": "In Madinah",
+   "title": "A knock at night",
+   "art": "aj_house",
+   "ssrc": "Sahih al-Bukhari 1127; Musnad Ahmad 1736; al-Isti'ab 1/393; Siyar 3/285",
+   "quotes": [
+    {
+     "ar": "أَلَا تُصَلِّيَانِ",
+     "en": "Will you two not pray?",
+     "by": "The Prophet ﷺ, to Ali and Fatimah (Sahih al-Bukhari 1127)"
+    },
+    {
+     "ar": "الْبَخِيلُ مَنْ ذُكِرْتُ عِنْدَهُ، ثُمَّ لَمْ يُصَلِّ عَلَيَّ",
+     "en": "The miser is the one who hears my name and does not ask Allah to bless me.",
+     "by": "The Prophet ﷺ, as al-Husayn told it (Musnad Ahmad 1736, with a strong chain)"
+    }
+   ],
+   "kid": "Al-Husayn loved to pray, to fast and to go to Hajj. He also taught his children. He told his son a story from their own family. One night the Prophet ﷺ knocked at the door of Ali and Fatimah. He said: {q} He wanted them to have the reward of praying at night! Al-Husayn also taught these words of his grandfather: {q} So when we hear his name, we say: peace and blessings be upon him!",
+   "adult": "Ibn Abd al-Barr wrote that al-Husayn was a good and devout man who fasted, prayed and made Hajj often. He passed on what he knew. His son Ali, known as Zayn al-Abidin, learned from him how the Prophet ﷺ had come to the door of Ali and Fatimah one night and said: {q} He also told his son these words of the Prophet ﷺ: {q} People could see his worth. Amr ibn al-As was sitting in the shade of the Ka'bah when al-Husayn came by. He said that this was the person on earth whom the people of heaven loved most that day.",
+   "word": [
+    "Miser",
+    "Someone who does not like to give."
+   ],
+   "think": "What do you say when you hear the name of the Prophet ﷺ?",
+   "pg": ""
+  },
+  {
+   "v": 60,
+   "when": "In Makkah, 60 AH",
+   "title": "Letters from Kufa",
+   "art": "zt_scrolls",
+   "ssrc": "Siyar 3/291–297; al-Bidayah wa al-Nihayah 11/477–479",
+   "quotes": [
+    {
+     "ar": "لاَ تَأْتِهِم",
+     "en": "Do not go to them.",
+     "by": "Ibn Umar, to al-Husayn, as it is told (Siyar 3/292)"
+    }
+   ],
+   "kid": "Mu'awiyah died, and his son Yazid became the ruler. Al-Husayn did not give him his pledge. He went to Makkah. Then letters came from the city of Kufa in Iraq, more and more of them! \"Come to us,\" they said. \"We will follow you.\" His friends were afraid for him. Could the people of Kufa be trusted? Ibn Abbas asked him to stay. Ibn Umar rode after him and said: {q} But al-Husayn had decided. Ibn Umar hugged him and said goodbye.",
+   "adult": "Al-Husayn had not agreed that Yazid should rule after his father, and he left Madinah for Makkah. The people of Kufa wrote to him again and again, and he sent his cousin Muslim ibn Aqil to see if they meant it. At first thousands promised to help. Companions who loved him remembered how Kufa had failed his father and his brother. Ibn Abbas said that he would have held him back with his own hands if it had been right to do so. Al-Husayn answered that he did not want the holy peace of Makkah to be broken because of him. It is told that Ibn Umar followed him and reached him two nights' journey away and said: {q} Al-Husayn showed him the letters. Ibn Umar embraced him and left him in Allah's care. Al-Husayn hoped to put things right for the Muslims, and his friends wanted to keep him safe.",
+   "word": [
+    "Advice",
+    "What someone tells you to help you choose well."
+   ],
+   "think": "Who gives you good advice?",
+   "pg": ""
+  },
+  {
+   "v": 60,
+   "when": "On the road to Iraq, the end of 60 AH",
+   "title": "A bag full of letters",
+   "art": "sz_road",
+   "ssrc": "Siyar 3/298–300 and 3/305",
+   "quotes": [
+    {
+     "ar": "هَذِهِ خَلْفِي مَمْلُوْءةٌ كُتُباً",
+     "en": "This one behind me is full of letters.",
+     "by": "Al-Husayn, as it is told (Siyar 3/305)"
+    },
+    {
+     "ar": "القُلُوبُ مَعَكَ، وَالسُّيوفُ مَعَ بَنِي أُمَيَّةَ",
+     "en": "The hearts are with you, and the swords are with Banu Umayyah.",
+     "by": "Al-Farazdaq the poet, as it is told (Siyar 3/298)"
+    },
+    {
+     "ar": "فَمَنْ أَحبَّ أَنْ يَرْجِعَ، فَلْيَرْجِعْ",
+     "en": "Whoever would like to go back, let him go back.",
+     "by": "Al-Husayn, to the people with him, as it is told (Siyar 3/300)"
+    }
+   ],
+   "kid": "Al-Husayn set out across the desert with his family. It is told that someone asked why so few people were with him. He pointed to his saddlebag: {q} He met a poet who was coming from Iraq. The poet told him: {q} Then very sad news came. Al-Husayn had sent a cousin, whose name was Muslim, to Kufa. The governor had killed him, and the people had not kept their promise. Al-Husayn did not force anyone to stay with him. He said: {q}",
+   "adult": "He left Makkah in the month of Hajj with the women, children and young men of his family. It is told that a man was surprised to see so few people with him, and that al-Husayn pointed to his saddlebag: {q} The poet al-Farazdaq, on his way to Hajj, told him how things were in Iraq: {q} Banu Umayyah was the family of the ruler. Then came the news that Ubaydullah ibn Ziyad, the new governor of Kufa, had killed Muslim ibn Aqil, and that those who had promised to help had gone home. It is told that al-Husayn said to everyone with him: {q} Some left. His family and his closest friends went on with him.",
+   "word": [
+    "Promise",
+    "Something you say you will do, and must do."
+   ],
+   "think": "Why is it important to keep a promise?",
    "pg": ""
   },
   {
    "v": 61,
-   "when": "About 61 AH",
+   "when": "At Karbala in Iraq, Muharram 61 AH",
    "title": "Karbala",
-   "art": "ad_dusk",
-   "kid": "Many years later, al-Husayn set out from Makkah for Iraq with his family. At a place called Karbala, an army stopped them. Al-Husayn and many of his family were martyred there, on the day of Ashura in 61 AH. It was one of the saddest days for the Muslims, and they still remember him with love. Allah honours the martyrs.",
-   "adult": "In 61 AH, invited by people of Kufa, al-Husayn set out from Makkah with his family. At Karbala he was surrounded by an army sent by the governor Ubaydullah ibn Ziyad, and on the day of Ashura he was killed with many of his family and companions. Ahl as-Sunnah regard him as a martyr and his killing as a grave crime; Ibn Umar, asked about killing a fly, wept that people asked such questions after killing the son of the Prophet's ﷺ daughter (Sahih al-Bukhari 3753). (The details are in the books of history.)",
-   "word": [
-    "Shahid",
-    "A martyr."
+   "art": "ub_dusk",
+   "ssrc": "Siyar 3/300–301, 3/308 and 3/318; al-Bidayah wa al-Nihayah 11/516 and 11/532",
+   "quotes": [
+    {
+     "ar": "لاَ أَبْقَانَا اللهُ بَعْدَكَ، وَاللهِ لاَ نُفَارِقُكَ",
+     "en": "May Allah not let us live on after you! By Allah, we will not leave you.",
+     "by": "His family, as it is told (Siyar 3/301)"
+    },
+    {
+     "ar": "اللَّهُمَّ أَنْتَ ثِقَتِي فِي كُلِّ كَرْبٍ، وَرَجَائِي فِي كُلِّ شِدَّةٍ، وَأَنْتَ فِيمَا نَزَلَ بِي ثِقَةٌ، وَأَنْت وَلِيُّ كُلِّ نِعْمَةٍ، وَصَاحِبُ كُلِّ حَسَنَةٍ",
+     "en": "O Allah, You are the One I trust in every trouble, and my hope in every hardship. You are the One I trust in what has come to me. Every blessing is from You, and every good thing is Yours.",
+     "by": "The dua of al-Husayn, as it is told (Siyar 3/301)"
+    }
    ],
+   "kid": "At a place called Karbala, an army of thousands stopped them. Al-Husayn asked to go back in peace, but the governor would not let him. It is told that at night he told his family to go and be safe. They said: {q} They prayed and made dua all night. In the morning he raised his hands: {q} That day al-Husayn was killed, and many of his family and friends with him. It was very wrong, and very sad. He is a martyr, and we ask Allah to be pleased with him.",
+   "adult": "The governor sent about four thousand men, and they stopped al-Husayn near the river Euphrates. Several reports say that he offered to go back, or to go to the frontier, or to go to Yazid. The governor would accept only that he give himself up to him, and al-Husayn refused. It is told that on the last night he told everyone to leave in the dark, because the army wanted only him. His family said: {q} It is told that they spent the night in prayer, asking Allah to forgive them, and that in the morning he made this dua: {q} On that day, the tenth of Muharram, 61 AH, he was killed, and with him his friends and many young men of the Prophet's ﷺ family. He was about fifty-six. He was wronged, and he died a martyr. His son Ali, who was ill, lived, and so did the women of the family.",
+   "word": [
+    "Martyr",
+    "Someone who dies for the sake of Allah, and whom Allah honours."
+   ],
+   "think": "Who can you turn to when you are very sad?",
+   "pg": ""
+  },
+  {
+   "v": 61,
+   "when": "In Madinah and everywhere, until today",
+   "title": "Remembered with love",
+   "art": "hs_cover",
+   "ssrc": "Sahih al-Bukhari 2004, 3748, 3751 and 3753; al-Bidayah wa al-Nihayah 11/579",
+   "quotes": [
+    {
+     "ar": "هُمَا رَيْحَانَتَايَ مِنَ الدُّنْيَا",
+     "en": "They are my two sweet-smelling flowers of this world.",
+     "by": "The Prophet ﷺ, as Ibn Umar remembered it (Sahih al-Bukhari 3753)"
+    },
+    {
+     "ar": "ارْقُبُوا مُحَمَّدًا ﷺ فِي أَهْلِ بَيْتِهِ",
+     "en": "Look after Muhammad ﷺ by looking after the people of his house.",
+     "by": "Abu Bakr (Sahih al-Bukhari 3751)"
+    }
+   ],
+   "kid": "The Muslims were full of sorrow. Ibn Umar was sad and upset. He remembered what the Prophet ﷺ had said about al-Hasan and al-Husayn: {q} We remember al-Husayn with love. We make dua for him, and we try to be brave, kind and generous as he was. Long before, Abu Bakr had told the Muslims: {q}",
+   "adult": "When people from Iraq came to Ibn Umar with a question about a tiny thing, killing a fly, he was amazed that they could ask it after the grandson of the Prophet ﷺ had been killed. He told them the words he had heard: {q} Anas said that al-Husayn looked very much like the Prophet ﷺ. Ibn Kathir wrote that every Muslim should be saddened by his killing, for he was one of the leaders of the Muslims, a worshipper, brave and generous. Many Muslims fast on the day of Ashura. The Prophet ﷺ taught that fast many years before Karbala, because on that day Allah saved Musa عليه السلام and his people. Loving the family of the Prophet ﷺ is part of our faith, and so is respect for all his Companions. Abu Bakr said: {q}",
+   "word": [
+    "Ashura",
+    "The tenth day of the month of Muharram."
+   ],
+   "think": "How can we show love for the family of the Prophet ﷺ?",
    "pg": ""
   }
  ],
  "lessons": [
   {
-   "t": "Show love to children",
-   "d": "The Prophet ﷺ played with al-Husayn."
+   "t": "Play with children and make them laugh",
+   "d": "The Prophet ﷺ chased al-Husayn in the street."
   },
   {
-   "t": "Love the Prophet's ﷺ family",
-   "d": "Allah loves whoever loves Husayn."
+   "t": "Love the family of the Prophet ﷺ",
+   "d": "Whoever loves his grandsons has loved him."
   },
   {
-   "t": "Remember the martyrs",
-   "d": "Allah honours them."
+   "t": "Sit with everyone",
+   "d": "It is told that he ate dry bread with the poor, and then invited them home."
+  },
+  {
+   "t": "Keep your promises",
+   "d": "The people of Kufa called him, and then left him alone."
+  },
+  {
+   "t": "Trust Allah in hard times",
+   "d": "In his hardest hour he made dua."
   }
  ],
  "quiz": [
   {
-   "q": "Who was al-Husayn's brother?",
+   "q": "What did the Prophet ﷺ do when he saw al-Husayn playing in the street?",
    "o": [
-    "Ali",
-    "Al-Hasan",
-    "Ja'far",
-    "Zayd"
-   ],
-   "a": 1,
-   "why": "Both were the Prophet's ﷺ grandsons."
-  },
-  {
-   "q": "What did the Prophet ﷺ say about al-Husayn?",
-   "o": [
-    "Husayn is from me and I am from Husayn",
-    "He is noisy",
-    "He is tall",
-    "He is a poet"
-   ],
-   "a": 0,
-   "why": "And Allah loves whoever loves him."
-  },
-  {
-   "q": "Where was al-Husayn martyred?",
-   "o": [
-    "Makkah",
-    "Madinah",
-    "Karbala",
-    "Syria"
+    "He sent him home",
+    "He gave him a date",
+    "He chased him and made him laugh",
+    "He called his mother"
    ],
    "a": 2,
-   "why": "On the day of Ashura, 61 AH."
+   "why": "Then he kissed him and said: Husayn is from me and I am from Husayn."
+  },
+  {
+   "q": "Who was under the cloak with the Prophet ﷺ?",
+   "o": [
+    "Al-Hasan, al-Husayn, Fatimah and Ali",
+    "Abu Bakr and Umar",
+    "Anas and Bilal",
+    "Hudhayfah and his mother"
+   ],
+   "a": 0,
+   "why": "Aishah saw it, and it is in Sahih Muslim."
+  },
+  {
+   "q": "What did Umar do when the boy told him to come down from the minbar?",
+   "o": [
+    "He sent him out",
+    "He became angry",
+    "He called for Ali",
+    "He sat him down beside him"
+   ],
+   "a": 3,
+   "why": "And he asked him to come and visit."
+  },
+  {
+   "q": "In the story of the poor people, what did al-Husayn do?",
+   "o": [
+    "He rode past them",
+    "He ate with them and invited them home",
+    "He asked them for water",
+    "He told them to work"
+   ],
+   "a": 1,
+   "why": "It is told that he said: I said yes to you, so now say yes to me."
+  },
+  {
+   "q": "Why did al-Husayn set out for Kufa?",
+   "o": [
+    "He wanted to buy dates",
+    "He was going to Hajj",
+    "He wanted to see the river",
+    "The people there wrote many letters asking him to come"
+   ],
+   "a": 3,
+   "why": "They promised to help him, but they did not keep their promise."
+  },
+  {
+   "q": "How do Muslims remember al-Husayn?",
+   "o": [
+    "As a martyr, with love",
+    "As a poet of Yemen",
+    "As a king of Persia",
+    "As a trader of Makkah"
+   ],
+   "a": 0,
+   "why": "He was wronged and killed at Karbala on the day of Ashura, 61 AH."
   }
  ],
  "order": [
   {
-   "t": "\"Husayn is from me\"",
-   "y": "About 4 AH to 11 AH"
+   "t": "No, he is Husayn",
+   "y": "4 AH"
   },
   {
-   "t": "Two sweet flowers",
-   "y": "About 4 AH to 11 AH"
+   "t": "Down from the minbar!",
+   "y": "When Umar was caliph"
+  },
+  {
+   "t": "Two brothers",
+   "y": "About 41 AH"
+  },
+  {
+   "t": "Letters from Kufa",
+   "y": "60 AH"
   },
   {
    "t": "Karbala",
-   "y": "About 61 AH"
+   "y": "61 AH"
   }
  ],
  "orderShow": [
+  3,
   1,
+  4,
   0,
   2
- ],
- "src": "Fada'il al-Sahabah",
- "tnote": "Retold in simple words from Imam Ahmad ibn Hanbal's book فضائل الصحابة (Fada'il al-Sahabah, The Virtues of the Companions). The quotations used are ones that are also in Sahih al-Bukhari, Sahih Muslim or Musnad Ahmad; reports from the history books are marked. All dates are approximate."
+ ]
 }

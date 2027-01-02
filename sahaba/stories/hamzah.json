@@ -1,158 +1,453 @@
 {
  "short": "Hamzah",
+ "name": "Hamzah ibn Abd al-Muttalib",
+ "ar": "حمزة بن عبد المطلب",
+ "born": -55,
+ "died": 3,
+ "noAge": true,
+ "rad": "رضي الله عنه",
+ "src": "From Sahih al-Bukhari, Jami' al-Tirmidhi, Sunan Abi Dawud, Sunan Ibn Majah, Musnad Ahmad, al-Mustadrak of al-Hakim, the Sira of Ibn Hisham, Ibn Sa'd's Tabaqat and al-Bidayah wa al-Nihayah",
+ "tnote": "Written from the classical books, in simple words: Sahih al-Bukhari (1275, 1343, 3965, 4042, 4072, 4251 and 5100), al-Tirmidhi (1016, 2374 and 3129), Abu Dawud (2520 and 2665), Ibn Majah (1591), Musnad Ahmad (948, 1418, 27316 and 27317), al-Mustadrak (4880 and 4884), Ibn Hisham (volume 1, pages 291–292, 346, 505, 595, 625 and 632), Ibn Sa'd (volumes 2 and 3) and al-Bidayah wa al-Nihayah (volume 4, page 84). The famous story of how Hamzah became Muslim comes from Ibn Ishaq, who heard it from a man he does not name. So it is marked \"it is told\", and so is the story of Umar at the door. Scholars do not agree about the chain of \"the master of the martyrs\": al-Hakim called it sound, al-Dhahabi weak, and al-Albani good. The books do not agree on how much older Hamzah was than the Prophet ﷺ, or on the year he became Muslim. All early dates are approximate.",
  "cover": {
   "art": "hz_cover",
-  "quotes": [
-   {
-    "ar": "أَنَا أَسَدُ اللهِ",
-    "en": "I am the Lion of Allah!",
-    "by": "Hamzah, fighting at Uhud (a report in al-Dhahabi's Siyar A'lam al-Nubala)"
-   }
-  ],
-  "kid": "Meet Hamzah, the uncle of the Prophet ﷺ, and his brother through nursing too! He was strong and brave, and when he became Muslim, Quraysh did not dare to hurt the Prophet ﷺ so much any more. At Uhud he fought with two swords, calling out: {q} Come and follow his story, one scene at a time.",
-  "adult": "Hamzah ibn Abd al-Muttalib al-Hashimi, Abu Umarah, the hero, the Lion of Allah, was the uncle of the Messenger of Allah ﷺ and his foster brother, of Makkah and then Madinah; he fought at Badr and was martyred at Uhud. Ibn Ishaq said that when Hamzah became Muslim, Quraysh knew the Messenger of Allah ﷺ was now protected, and held back from some of what they had been doing to him. Sa'd ibn Abi Waqqas said Hamzah fought before the Messenger of Allah ﷺ at Uhud with two swords, saying: {q}",
+  "quotes": [],
+  "kid": "Meet Hamzah, the uncle of the Prophet ﷺ, and his brother through nursing too! He was a strong hunter who loved the open desert. When he became Muslim, he stood up for the Prophet ﷺ with all his strength. People called him the Lion of Allah. Come and follow his story.",
+  "adult": "Hamzah ibn Abd al-Muttalib was the uncle of the Prophet ﷺ, his milk-brother, and close to him in age. He was one of the strongest men of Quraysh, and his Islam brought relief to the Muslims of Makkah. He fought at Badr and was martyred at Uhud, in the third year after the Hijra. He is known as the Lion of Allah and the master of the martyrs.",
   "facts": [
-   "Uncle and foster brother of the Prophet ﷺ",
-   "His Islam protected the Prophet ﷺ",
+   "Uncle and milk-brother of the Prophet ﷺ",
+   "A skilled hunter with the bow",
    "Fought at Badr",
    "Martyred at Uhud, 3 AH"
   ]
  },
  "scenes": [
   {
-   "v": -7,
-   "when": "About 7 BH (the book gives no exact year)",
-   "title": "Now he is protected",
-   "art": "as_kaaba",
-   "kid": "Hamzah was a strong, brave hunter, and the uncle of the Prophet ﷺ. He was only a little older than him, and they had been fed as babies by the same nurse. When Hamzah became Muslim, the leaders of Quraysh were worried. They knew that now Hamzah would protect the Prophet ﷺ, so they stopped some of the things they had been doing to hurt him.",
-   "adult": "Al-Dhahabi calls him the uncle of the Messenger of Allah ﷺ and his brother through nursing. Ibn Ishaq said: when Hamzah became Muslim, Quraysh knew that the Messenger of Allah ﷺ had become strong and protected, and that Hamzah would defend him, so they held back from some of what they had been doing to him. (A report in the books of seerah.)",
-   "word": [
-    "Himayah",
-    "Protection."
+   "v": -53,
+   "when": "Makkah, when they were babies",
+   "title": "Uncle and brother",
+   "art": "ib_cradle",
+   "ssrc": "Sahih al-Bukhari 5100; Ibn Sa'd 3/5–6; al-Isabah 2/105",
+   "quotes": [
+    {
+     "ar": "إِنَّهَا ابْنَةُ أَخِي مِنَ الرَّضَاعَةِ",
+     "en": "She is the daughter of my brother through nursing.",
+     "by": "The Prophet ﷺ, about Hamzah's daughter (Sahih al-Bukhari 5100)"
+    }
    ],
+   "kid": "Hamzah was the uncle of the Prophet ﷺ, but he was only a few years older. When they were babies, the same woman nursed them both. Her name was Thuwaybah. In Islam, that makes two children brothers! Many years later, the Prophet ﷺ said about Hamzah's little girl: {q}",
+   "adult": "Hamzah was a son of Abd al-Muttalib, so he was the uncle of the Prophet ﷺ. Some books say that he was two years older, and some say four. His mother, Halah, was a cousin of Aminah, the mother of the Prophet ﷺ. Safiyyah was his full sister. Thuwaybah nursed both Hamzah and the Prophet ﷺ, and in Islam children who are nursed by the same woman become brothers and sisters. That is why, when someone later suggested that the Prophet ﷺ could marry Hamzah's daughter, he answered: {q}",
+   "word": [
+    "Milk-brother",
+    "A boy who was nursed by the same woman as you."
+   ],
+   "think": "Who in your family is close to your age?",
+   "pg": ""
+  },
+  {
+   "v": -7,
+   "when": "Near the Ka'bah in Makkah",
+   "title": "The hunter comes home",
+   "art": "sd_cover",
+   "ssrc": "The Sira of Ibn Hisham 1/291–292",
+   "quotes": [
+    {
+     "ar": "أَتَشْتِمُهُ وَأَنَا عَلَى دِينِهِ أَقُولُ مَا يَقُولُ",
+     "en": "Do you insult him, when I follow his religion and say what he says?",
+     "by": "Hamzah to Abu Jahl, as it is told (Ibn Hisham 1/292)"
+    }
+   ],
+   "kid": "Hamzah loved to hunt with his bow. When he came home, he always went to the Ka'bah first. It is told that one day a woman stopped him. She said that Abu Jahl had been very rude to the Prophet ﷺ, and the Prophet ﷺ had not said a word back. Hamzah was angry! He went straight to Abu Jahl and hit him with his bow. He said: {q} Hamzah had taken the side of the Prophet ﷺ.",
+   "adult": "Ibn Ishaq heard this story from a man whose name he does not give. Hamzah was the strongest young man of Quraysh, and proud. After a hunt he used to walk around the Ka'bah and greet the people sitting there. That day a servant woman told him what Abu Jahl had said to his nephew near al-Safa, and how the Prophet ﷺ had gone away in silence. Hamzah greeted no one. He found Abu Jahl sitting among his people, struck him with his bow, and said: {q} Men of Abu Jahl's clan stood up to help him. But Abu Jahl told them to leave Hamzah alone, and admitted that he had insulted his nephew badly.",
+   "word": [
+    "Insult",
+    "To say something rude that hurts someone."
+   ],
+   "think": "How can you help someone who is treated badly?",
+   "pg": ""
+  },
+  {
+   "v": -7,
+   "when": "That night in Makkah",
+   "title": "A night of questions",
+   "art": "as_night",
+   "ssrc": "al-Bidayah wa al-Nihayah 4/84",
+   "quotes": [
+    {
+     "ar": "اللَّهُمَّ إِنْ كَانَ رُشْدًا فَاجْعَلْ تَصْدِيقَهُ فِي قَلْبِي",
+     "en": "O Allah, if this is the right way, then put belief in it in my heart.",
+     "by": "Hamzah, as it is told (al-Bidayah wa al-Nihayah 4/84)"
+    },
+    {
+     "ar": "فَأَظْهِرْ يَا بْنَ أَخِي دِينَكَ",
+     "en": "So show your religion openly, my nephew!",
+     "by": "Hamzah, as it is told (al-Bidayah wa al-Nihayah 4/84)"
+    }
+   ],
+   "kid": "It is told that Hamzah could not sleep that night. He had spoken when he was angry. Was it really true? He asked Allah for help: {q} In the morning he went to the Prophet ﷺ and told him everything. The Prophet ﷺ talked to him and taught him. Then Hamzah's heart was sure. He said: {q}",
+   "adult": "Another telling from Ibn Ishaq, through the same unnamed man, adds this. When Hamzah was home again, doubts came to him. Had he left the religion of his fathers too quickly? He prayed: {q} He also asked that, if it was not right, Allah would show him a way out. It was the hardest night he had known. In the morning he told the Prophet ﷺ that he was in a matter that he did not know how to get out of, and asked him to talk to him. The Prophet ﷺ reminded him, warned him and gave him good news, and Allah put faith in his heart. He said that he would not want everything under the sky if it meant going back to his old religion. {q}",
+   "word": [
+    "Guidance",
+    "When Allah shows you the right way."
+   ],
+   "think": "What do you do when you are not sure?",
+   "pg": ""
+  },
+  {
+   "v": -7,
+   "when": "A house near the hill of al-Safa",
+   "title": "Stronger together",
+   "art": "hk_house",
+   "ssrc": "The Sira of Ibn Hisham 1/292 and 1/346",
+   "quotes": [
+    {
+     "ar": "فَلَمَّا أَسْلَمَ حَمْزَةُ عَرَفَتْ قُرَيْشٌ أَنَّ رَسُولَ اللَّهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ قَدْ عَزَّ وَامْتَنَعَ",
+     "en": "When Hamzah became Muslim, Quraysh knew that the Messenger of Allah ﷺ was now strong and protected.",
+     "by": "Ibn Ishaq (Ibn Hisham 1/292)"
+    },
+    {
+     "ar": "فَأْذَنْ لَهُ، فَإِنْ كَانَ جَاءَ يُرِيدُ خَيْرًا بَذَلْنَاهُ لَهُ",
+     "en": "Let him in. If he has come for something good, we will give it to him.",
+     "by": "Hamzah, as it is told (Ibn Hisham 1/346)"
+    }
+   ],
+   "kid": "Now things changed in Makkah. {q} They stopped some of the things they used to do to him. It is told that one day there was a knock at the door. It was Umar, and he had a sword! The Muslims inside were worried. But Hamzah said: {q} Umar had come to become a Muslim! Now the Muslims had two strong men to stand with them.",
+   "adult": "Ibn Ishaq writes: {q} They knew that Hamzah would defend him, and so they held back from some of the harm they used to do. It is also told that Hamzah was with the Prophet ﷺ in a house near al-Safa when Umar knocked with his sword at his side. Someone looked through the door and came back afraid. Hamzah said: {q} He was ready to protect the Prophet ﷺ if Umar meant harm. But Umar said that he had come to believe. When the Companions left that day, they felt stronger, because both Hamzah and Umar were now with them. You can read more in the story of Umar.",
+   "word": [
+    "Protect",
+    "To keep someone safe."
+   ],
+   "think": "Who makes you feel safe?",
+   "pg": ""
+  },
+  {
+   "v": 1,
+   "when": "From Makkah to Madinah",
+   "title": "A new brother",
+   "art": "us_camel",
+   "ssrc": "The Sira of Ibn Hisham 1/505; Ibn Sa'd 3/6",
+   "quotes": [],
+   "kid": "The Muslims left their homes in Makkah and moved to Madinah. Hamzah went too. The Prophet ﷺ joined his Companions in pairs, like brothers, so that no one would feel alone. Hamzah's new brother was Zayd ibn Harithah. Hamzah came from a great family, and Zayd had once been a slave. In Islam they were brothers!",
+   "adult": "Hamzah made the Hijra to Madinah. Some say that he stayed with Kulthum ibn al-Hidm, and others say with Sa'd ibn Khaythamah. Ibn Ishaq tells that the Prophet ﷺ made Hamzah and Zayd ibn Harithah brothers. Zayd had been a slave, and the Prophet ﷺ had set him free and loved him dearly. Hamzah was a chief's son. The bond was real: before the battle of Uhud, it was Zayd whom Hamzah trusted with his last wishes. And years later Zayd still called Hamzah's daughter \"my brother's daughter\".",
+   "word": [
+    "Hijra",
+    "The move from Makkah to Madinah for the sake of Allah."
+   ],
+   "think": "How can you make a new person feel welcome?",
+   "pg": ""
+  },
+  {
+   "v": 1,
+   "when": "The coast of the Red Sea",
+   "title": "Thirty riders by the sea",
+   "art": "zh_banner",
+   "ssrc": "The Sira of Ibn Hisham 1/595; Ibn Sa'd 2/4",
+   "quotes": [],
+   "kid": "The Prophet ﷺ gave Hamzah a white banner and sent him to the sea coast with thirty riders. There they met Abu Jahl again. He had three hundred men! Both sides stood ready to fight. Then a man called Majdi, who was a friend of both sides, walked between them and talked to them. So no one fought, and everyone went home.",
+   "adult": "In the first year after the Hijra, by most accounts, the Prophet ﷺ sent Hamzah towards the coast with thirty riders, all of them from the people who had left Makkah. They met a caravan of Quraysh with Abu Jahl and three hundred men. They had already lined up when Majdi ibn Amr, a chief who had peace with both sides, went back and forth between them until they parted. Ibn Sa'd says that Hamzah's banner was the first that the Prophet ﷺ ever gave. Ibn Ishaq had heard that it was Ubaydah's, and says that the two were sent at nearly the same time.",
+   "word": [
+    "Banner",
+    "A flag that a group follows."
+   ],
+   "think": "Have you ever helped two people to stop a quarrel?",
    "pg": ""
   },
   {
    "v": 2,
-   "when": "About 2 AH (worked out: the Battle of Badr)",
-   "title": "The Lion of Allah at Badr",
-   "art": "ub_badr",
-   "kid": "At the Battle of Badr, before the fighting began, three champions of Quraysh came out and called for someone to fight them. The Prophet ﷺ sent out Hamzah, Ali and Ubaydah. Hamzah was so brave and strong that he won his fight, and the Muslims went on to win the battle.",
-   "adult": "Ali said: the Messenger of Allah ﷺ said to me: call Hamzah. I asked: who is the man on the red camel? Hamzah said: it is Utbah ibn Rabi'ah; and Hamzah fought in single combat that day. (A report in the books of history; the duel of Hamzah, Ali and Ubaydah against the champions of Quraysh is in Sahih al-Bukhari.)",
-   "word": [
-    "Shaja'ah",
-    "Courage."
-   ],
-   "pg": ""
-  },
-  {
-   "v": 3,
-   "when": "About 3 AH (worked out: the Battle of Uhud)",
-   "title": "Two swords at Uhud",
-   "art": "ar_uhud",
-   "kid": "At the Battle of Uhud, Hamzah fought in front of the Prophet ﷺ with a sword in each hand, shouting: I am the Lion of Allah! But a man called Wahshi, who had been promised his freedom if he killed Hamzah, hid behind a rock and threw a spear. Hamzah was martyred. Years later Wahshi became Muslim, and you can read his story too.",
-   "adult": "Sa'd ibn Abi Waqqas said Hamzah fought at Uhud before the Messenger of Allah ﷺ with two swords, saying: I am the Lion of Allah. Wahshi, the slave of Jubayr ibn Mut'im, had been promised his freedom if he killed Hamzah in revenge for Jubayr's uncle, killed at Badr; he lay in wait behind a rock and threw his spear. Wahshi later became Muslim and told the Prophet ﷺ himself how it had happened. (Reports in the books of history.)",
-   "word": [
-    "Shahid",
-    "A martyr."
-   ],
-   "pg": ""
-  },
-  {
-   "v": 3,
-   "when": "About 3 AH (worked out: after Uhud)",
-   "title": "No one to weep for Hamzah",
-   "art": "ad_dusk",
+   "when": "Hamzah's home in Madinah",
+   "title": "A guest at home",
+   "art": "ai_cover",
+   "ssrc": "Musnad Ahmad 27316 and 27317; Jami' al-Tirmidhi 2374",
    "quotes": [
     {
-     "ar": "لَكِنَّ حَمْزَةَ لاَ بَوَاكِيَ لَهُ",
-     "en": "But Hamzah has no one to weep for him.",
-     "by": "The Prophet ﷺ, after Uhud (a report in al-Dhahabi's Siyar A'lam al-Nubala)"
+     "ar": "إِنَّ الدُّنْيَا خَضِرَةٌ حُلْوَةٌ، مَنْ أَخَذَهَا بِحَقِّهَا بُورِكَ لَهُ فِيهَا",
+     "en": "This world is green and sweet. Whoever takes it in the right way will be blessed in it.",
+     "by": "The Prophet ﷺ, in Hamzah's house (Musnad Ahmad 27317, graded sound)"
     }
    ],
-   "kid": "After Uhud, the Prophet ﷺ was very sad. His uncle's body had been hurt badly by the enemy. Hamzah was buried in a small cloak: when it covered his head, his feet showed, so they covered his feet with leaves. When the Prophet ﷺ heard the women of Madinah crying for their own family, he said: {q} So the women came and cried for Hamzah too.",
-   "adult": "Ibn Umar said the Messenger of Allah ﷺ returned from Uhud and heard the women of Banu Abd al-Ashhal weeping for their dead, and said: {q} The women of the Ansar came and wept for Hamzah at his house; he slept and woke while they were still weeping, and said: tell them to go back, and not to weep for anyone who dies after today. Anas said Hamzah was shrouded in a striped cloak: when his head was covered his feet showed, and when his feet were covered his head showed. (Reports in the books of history.)",
+   "kid": "In Madinah, Hamzah married Khawlah, a woman of the Ansar. The Prophet ﷺ used to visit them at home. One day Khawlah put a hot pot of food in front of him, and it burned his fingers! Another day he and Hamzah sat and talked about life in this world. The Prophet ﷺ said: {q}",
+   "adult": "Khawlah bint Qays, Hamzah's wife, remembered these visits and told others about them. Once she asked the Prophet ﷺ about his Basin on the Day of Judgement, and he said that her people were the ones he would most love to see drink from it. She served him a pot of food, and it was so hot that it burned his fingers. Another time he came in to see Hamzah, and they talked about this world. He said: {q} He also warned against those who take wealth that does not belong to them. The books do not say in which year these visits were.",
    "word": [
-    "Huzn",
-    "Sadness."
+    "Blessed",
+    "When Allah puts good in something."
    ],
+   "think": "What is a good way to use money?",
+   "pg": ""
+  },
+  {
+   "v": 2,
+   "when": "The wells of Badr",
+   "title": "The man with the feather",
+   "art": "ub_badr",
+   "ssrc": "Musnad Ahmad 948; Sahih al-Bukhari 3965; Sunan Abi Dawud 2665; the Sira of Ibn Hisham 1/625 and 1/632",
+   "quotes": [
+    {
+     "ar": "قُمْ يَا عَلِيُّ، وَقُمْ يَا حَمْزَةُ، وَقُمْ يَا عُبَيْدَةُ بْنَ الْحَارِثِ بْنِ الْمُطَّلِبِ",
+     "en": "Stand up, Ali! Stand up, Hamzah! Stand up, Ubaydah ibn al-Harith ibn al-Muttalib!",
+     "by": "The Prophet ﷺ (Musnad Ahmad 948, graded sound)"
+    },
+    {
+     "ar": "مَنْ الرَّجُلُ مِنْكُمْ الْمُعْلَمُ بِرِيشَةِ نَعَامَةٍ فِي صَدْرِهِ",
+     "en": "Who is the man among you with an ostrich feather on his chest?",
+     "by": "Umayyah ibn Khalaf, a leader of Quraysh (Ibn Hisham 1/632)"
+    },
+    {
+     "ar": "ذَاكَ حَمْزَةُ بْنُ عَبْدِ الْمُطَّلِبِ",
+     "en": "That is Hamzah ibn Abd al-Muttalib.",
+     "by": "Abd al-Rahman ibn Awf (Ibn Hisham 1/632)"
+    }
+   ],
+   "kid": "At Badr, three strong men of Quraysh came out and called for three men to fight them. The Prophet ﷺ said: {q} They went out bravely, and they won. Hamzah wore an ostrich feather on his chest, so everyone could see him. After the battle, a leader of Quraysh asked: {q} Abd al-Rahman ibn Awf told him: {q} The man said that he was the one who had done so much against them that day!",
+   "adult": "Before the battle, Utbah, his brother Shaybah and his son al-Walid stepped out. Young men of the Ansar came to meet them, but Utbah asked for men of his own family from Makkah. The Prophet ﷺ said: {q} Ali tells that Hamzah faced Utbah, and Ibn Ishaq says that it was Shaybah. Ubaydah was badly wounded, and his two friends carried him back. Al-Bukhari tells that an ayah of the Qur'an (22:19) came down about those who met that day. Later Abd al-Rahman ibn Awf was leading the captive Umayyah ibn Khalaf, who asked: {q} He answered: {q} Umayyah said that this was the man who had done such things to them.",
+   "word": [
+    "Courage",
+    "Doing what is right even when it is hard."
+   ],
+   "think": "When do you need to be brave?",
+   "pg": ""
+  },
+  {
+   "v": 3,
+   "when": "Below Mount Uhud",
+   "title": "The Lion of Allah",
+   "art": "ar_uhud",
+   "ssrc": "al-Mustadrak 4880; Siyar A'lam al-Nubala 1/177; Sahih al-Bukhari 4072; the Sira of Ibn Hisham 1/505",
+   "quotes": [
+    {
+     "ar": "كَانَ حَمْزَةُ بْنُ عَبْدِ الْمُطَّلِبِ يُقَاتِلُ يَوْمَ أُحُدٍ بَيْنَ يَدَيْ رَسُولِ اللَّهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ وَيَقُولُ: أَنَا أَسَدُ اللَّهِ",
+     "en": "On the day of Uhud, Hamzah ibn Abd al-Muttalib was fighting in front of the Messenger of Allah ﷺ and saying: I am the Lion of Allah!",
+     "by": "Sa'd ibn Abi Waqqas (al-Mustadrak 4880, graded sound)"
+    }
+   ],
+   "kid": "A year later, the army of Makkah came to Uhud, near Madinah. Hamzah stood in front of the Prophet ﷺ to protect him. Sa'd remembered: {q} But a man called Wahshi was hiding behind a rock with a spear. He threw it, and Hamzah was killed. He died for the sake of Allah. Wahshi was sorry later, and he became a Muslim. He has his own story.",
+   "adult": "Before the fighting, Hamzah told Zayd his last wishes, in case he did not come back. Sa'd ibn Abi Waqqas said: {q} Another telling says that he had a sword in each hand. Wahshi was a slave, and he had been promised his freedom if he killed Hamzah, who had killed his master's uncle at Badr. He waited behind a rock and threw his spear from there, and Hamzah was martyred. It was the month of Shawwal in the third year, and he was not yet sixty. Wahshi told all this himself, years after he had become a Muslim.",
+   "word": [
+    "Martyr",
+    "Someone who dies for the sake of Allah."
+   ],
+   "think": "What would you like to ask Hamzah?",
+   "pg": ""
+  },
+  {
+   "v": 3,
+   "when": "Uhud, after the battle",
+   "title": "One cloth each",
+   "art": "tq_shroud",
+   "ssrc": "Musnad Ahmad 1418; Jami' al-Tirmidhi 1016; Ibn Sa'd 3/10; Sahih al-Bukhari 1275",
+   "quotes": [
+    {
+     "ar": "فَوَجَدْنَا غَضَاضَةً وَحَيَاءً أَنْ نُكَفِّنَ حَمْزَةَ فِي ثَوْبَيْنِ، وَالْأَنْصَارِيُّ لَا كَفَنَ لَهُ",
+     "en": "We felt ashamed to wrap Hamzah in two cloths while the man of the Ansar had none.",
+     "by": "Al-Zubayr (Musnad Ahmad 1418, graded good)"
+    },
+    {
+     "ar": "وَقُتِلَ حَمْزَةُ وَهُوَ خَيْرٌ مِنِّي",
+     "en": "Hamzah was killed, and he was better than me.",
+     "by": "Abd al-Rahman ibn Awf (Sahih al-Bukhari 1275)"
+    }
+   ],
+   "kid": "Hamzah's sister Safiyyah brought two cloths to wrap him in. But next to him lay a man of the Ansar who had no cloth at all. Her son al-Zubayr said: {q} So they gave one to each. It is also told that Hamzah's cloth was too short. When it covered his head, his feet showed! So they put leaves over his feet. Long after, Abd al-Rahman ibn Awf was a rich man. He looked at his good food, thought of those days, and wept. He said: {q}",
+   "adult": "The Muslims were poor then, and there were not enough cloths for the martyrs. Safiyyah had brought two for her brother. Al-Zubayr said: {q} They drew lots, and each man was wrapped in one. Anas tells of a striped cloak that was too short for Hamzah, so that either his head or his feet showed, and others add that his feet were covered with leaves or sweet-smelling grass. Years later, when Abd al-Rahman ibn Awf was wealthy, food was brought to him while he was fasting. He spoke of Mus'ab ibn Umayr and his one short cloth, and then he said: {q} He was afraid that his own reward had been given to him early, in this world. He wept and left the food.",
+   "word": [
+    "Shroud",
+    "The cloth that a person is wrapped in for burial."
+   ],
+   "think": "What could you share, so that each person has some?",
+   "pg": ""
+  },
+  {
+   "v": 3,
+   "when": "The foot of Mount Uhud",
+   "title": "Master of the martyrs",
+   "art": "jh_grave",
+   "ssrc": "al-Mustadrak 4884; Sunan Abi Dawud 2520; Sahih al-Bukhari 1343 and 4042; Jami' al-Tirmidhi 3129",
+   "quotes": [
+    {
+     "ar": "سَيِّدُ الشُّهَدَاءِ حَمْزَةُ بْنُ عَبْدِ الْمُطَّلِبِ",
+     "en": "The master of the martyrs is Hamzah ibn Abd al-Muttalib.",
+     "by": "The Prophet ﷺ (al-Mustadrak 4884, graded good by al-Albani; others found it weak)"
+    }
+   ],
+   "kid": "Hamzah was buried at Uhud with the other martyrs. The Prophet ﷺ gave him a beautiful name: {q} He also told the Companions that the souls of the martyrs of Uhud are in green birds that fly to the rivers of Paradise and eat its fruit. They are happy there! Some people were so sad and angry that they wanted to pay the enemy back with even more. But Allah taught them that being patient is better.",
+   "adult": "The martyrs were buried where they fell, two or three to a grave, and the Prophet ﷺ asked which of them knew more of the Qur'an and put him first. It is told that Hamzah's nephew, Abdullah ibn Jahsh, was buried with him. The Prophet ﷺ said: {q} In the same hadith he puts beside Hamzah a person who tells an unjust ruler what is right, and is killed for it. He also said that Allah placed the souls of those who fell at Uhud in green birds that come to the rivers of Paradise. Some of the Ansar said that one day they would pay back even more than was done to them, but the Qur'an says that patience is better (16:126). Eight years after Uhud, near the end of his own life, the Prophet ﷺ prayed for its martyrs as if he were saying goodbye.",
+   "word": [
+    "Patience",
+    "To stay calm and trust Allah when things are hard."
+   ],
+   "think": "What helps you to be patient when you are upset?",
+   "pg": ""
+  },
+  {
+   "v": 3,
+   "when": "Madinah, the evening after Uhud",
+   "title": "Tears for Hamzah",
+   "art": "us_night",
+   "ssrc": "Sunan Ibn Majah 1591; Musnad Ahmad 4984",
+   "quotes": [
+    {
+     "ar": "لَكِنَّ حَمْزَةَ لَا بَوَاكِيَ لَهُ",
+     "en": "But Hamzah has no one to weep for him.",
+     "by": "The Prophet ﷺ (Ibn Majah 1591, graded good)"
+    },
+    {
+     "ar": "مُرُوهُنَّ فَلْيَنْقَلِبْنَ، وَلَا يَبْكِينَ عَلَى هَالِكٍ بَعْدَ الْيَوْمِ",
+     "en": "Tell them to go home, and not to weep over any dead person after today.",
+     "by": "The Prophet ﷺ (Ibn Majah 1591, graded good)"
+    }
+   ],
+   "kid": "The Prophet ﷺ came back to Madinah. In the houses, women were crying for their fathers, husbands and sons. He thought of his uncle. He said: {q} The women of the Ansar heard about it. They were sad too, but they came and wept for Hamzah! The Prophet ﷺ fell asleep, and when he woke up they were still there. He said: {q} It is all right to cry when we are sad. But we do not scream or wail for a long time.",
+   "adult": "Ibn Umar tells that the Prophet ﷺ passed the women of Abd al-Ashhal, a clan of the Ansar, as they wept for those they had lost at Uhud. He said: {q} The women of the Ansar came and wept for him, even though they had their own dead. The Prophet ﷺ slept, and when he woke they had still not gone. He said: {q} Scholars explain that this is about loud wailing for the dead, which Islam stopped. Quiet tears are a mercy, and the Prophet ﷺ himself wept when people he loved died.",
+   "word": [
+    "Grief",
+    "Deep sadness when someone has died."
+   ],
+   "think": "How can you comfort someone who is sad?",
+   "pg": ""
+  },
+  {
+   "v": 7,
+   "when": "Leaving Makkah after the Umrah",
+   "title": "Hamzah's little girl",
+   "art": "zh_dawn",
+   "ssrc": "Sahih al-Bukhari 4251; Ibn Sa'd 3/5",
+   "quotes": [
+    {
+     "ar": "يَا عَمِّ يَا عَمِّ",
+     "en": "Uncle! Uncle!",
+     "by": "Hamzah's daughter (Sahih al-Bukhari 4251)"
+    },
+    {
+     "ar": "الْخَالَةُ بِمَنْزِلَةِ الْأُمِّ",
+     "en": "A mother's sister is like a mother.",
+     "by": "The Prophet ﷺ (Sahih al-Bukhari 4251)"
+    }
+   ],
+   "kid": "Four years later, the Prophet ﷺ and his Companions came to Makkah for Umrah. When they were leaving, Hamzah's little daughter ran after them. She called: {q} Ali took her hand. Then Ali, Ja'far and Zayd all wanted to look after her! Ja'far's wife was her mother's sister. So the Prophet ﷺ gave the girl to her and said: {q} Hamzah's daughter had a loving home.",
+   "adult": "Hamzah's daughter was still in Makkah. As the Muslims left, she followed the Prophet ﷺ and called: {q} Ali took her by the hand and gave her to Fatimah to look after. Three men then asked to bring her up. Ali said that she was his cousin. Ja'far said that she was his cousin too, and that her aunt was his wife. Zayd said that she was his brother's daughter, because he and Hamzah had been made brothers. The Prophet ﷺ chose her aunt, and said: {q} He had a kind word for each of the three men. Most often she is called Umamah. Her father had given his life, and the people who loved him did not forget his child.",
+   "word": [
+    "Orphan",
+    "A child whose father has died."
+   ],
+   "think": "How can we be kind to a child who has lost a parent?",
    "pg": ""
   }
  ],
  "lessons": [
   {
-   "t": "Stand up for what is right",
-   "d": "Hamzah protected the Prophet ﷺ."
+   "t": "Stand up for others",
+   "d": "Hamzah did not stay quiet when the Prophet ﷺ was treated badly."
   },
   {
-   "t": "Be brave",
-   "d": "He fought with two swords at Uhud."
+   "t": "Ask Allah when you are not sure",
+   "d": "It is told that he prayed for guidance all night."
   },
   {
-   "t": "Allah forgives those who turn to Him",
-   "d": "Even Wahshi became Muslim later."
+   "t": "In Islam we are brothers",
+   "d": "A chief's son and a freed slave became brothers."
+  },
+  {
+   "t": "Share fairly",
+   "d": "Hamzah and the man beside him had one cloth each."
+  },
+  {
+   "t": "Care for orphans",
+   "d": "Three men wanted to look after his daughter."
   }
  ],
  "quiz": [
   {
-   "q": "What was Hamzah called?",
-   "o": [
-    "The Lion of Allah",
-    "The Sword of Allah",
-    "The Truthful",
-    "The Trusted"
-   ],
-   "a": 0,
-   "why": "He shouted it at Uhud."
-  },
-  {
    "q": "How was Hamzah related to the Prophet ﷺ?",
    "o": [
-    "His cousin",
-    "His uncle",
-    "His son",
-    "His grandfather"
+    "He was his cousin",
+    "He was his uncle and milk-brother",
+    "He was his grandfather",
+    "He was his son-in-law"
    ],
    "a": 1,
-   "why": "And his foster brother too."
+   "why": "Thuwaybah nursed them both when they were babies."
   },
   {
-   "q": "At which battle was Hamzah martyred?",
+   "q": "In the famous story, what was Hamzah carrying when he went to Abu Jahl?",
    "o": [
-    "Badr",
-    "Khaybar",
-    "Uhud",
-    "Tabuk"
+    "A banner",
+    "A book",
+    "A water skin",
+    "His bow"
+   ],
+   "a": 3,
+   "why": "It is told that he was coming home from hunting."
+  },
+  {
+   "q": "Who became Hamzah's brother in Madinah?",
+   "o": [
+    "Zayd ibn Harithah",
+    "Bilal",
+    "Umar",
+    "Salman"
+   ],
+   "a": 0,
+   "why": "Hamzah trusted him with his last wishes before Uhud."
+  },
+  {
+   "q": "How did people know Hamzah at Badr?",
+   "o": [
+    "By his red cloak",
+    "By his white horse",
+    "By an ostrich feather on his chest",
+    "By his golden shield"
    ],
    "a": 2,
-   "why": "In 3 AH."
+   "why": "A leader of Quraysh asked who the man with the feather was."
+  },
+  {
+   "q": "What did Hamzah say at Uhud?",
+   "o": [
+    "I am the Lion of Allah",
+    "I am the Sword of Allah",
+    "I am the chief of Makkah",
+    "I am the best hunter"
+   ],
+   "a": 0,
+   "why": "Sa'd ibn Abi Waqqas heard him say it in front of the Prophet ﷺ."
+  },
+  {
+   "q": "Who was chosen to look after Hamzah's daughter?",
+   "o": [
+    "A neighbour in Makkah",
+    "Her grandmother",
+    "Her mother's sister",
+    "Her teacher"
+   ],
+   "a": 2,
+   "why": "The Prophet ﷺ said that a mother's sister is like a mother."
   }
  ],
  "order": [
   {
-   "t": "Now he is protected",
-   "y": "In Makkah"
+   "t": "The hunter comes home",
+   "y": "About 7 BH"
   },
   {
-   "t": "The Lion of Allah at Badr",
+   "t": "A new brother",
+   "y": "1 AH"
+  },
+  {
+   "t": "The man with the feather",
    "y": "2 AH"
   },
   {
-   "t": "Two swords at Uhud",
+   "t": "The Lion of Allah",
    "y": "3 AH"
+  },
+  {
+   "t": "Hamzah's little girl",
+   "y": "7 AH"
   }
  ],
  "orderShow": [
-  2,
+  3,
+  1,
+  4,
   0,
-  1
- ],
- "src": "Siyar A'lam al-Nubala",
- "tnote": "Retold in simple words from Imam al-Dhahabi's سير أعلام النبلاء (Siyar A'lam al-Nubala). The words of the Prophet ﷺ and the Companions are checked against Sahih al-Bukhari and Sahih Muslim, and given with their numbers. Reports from the books of history are marked. All dates are approximate.",
- "born": -55,
- "died": 3,
- "noAge": true,
- "rad": "رضي الله عنه",
- "name": "Hamzah ibn Abd al-Muttalib",
- "ar": "حمزة بن عبد المطلب"
+  2
+ ]
 }

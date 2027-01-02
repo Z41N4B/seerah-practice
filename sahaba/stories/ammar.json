@@ -6,147 +6,512 @@
  "died": 37,
  "noAge": true,
  "rad": "رضي الله عنه",
+ "src": "From Sahih al-Bukhari, Sahih Muslim, Jami' al-Tirmidhi, Musnad Ahmad, al-Mustadrak of al-Hakim, Imam Ahmad's Fada'il al-Sahabah, the Sira of Ibn Hisham, the Tabaqat of Ibn Sa'd and Siyar A'lam al-Nubala",
+ "tnote": "Written from the classical books, in simple words: Sahih al-Bukhari (338, 447, 2812, 3287, 3660, 3924, 7100 and a chapter heading before 28), Sahih Muslim (368, 869 and 2916), al-Tirmidhi (3798 and 3799), Musnad Ahmad (16814 and 18880), al-Mustadrak (3362, 5666 and 5680), Imam Ahmad's Fada'il al-Sahabah (1546), Ibn Hisham (volume 1, pages 319–320, and volume 2, pages 208–209), Ibn Sa'd (volume 3, pages 186–200), Siyar A'lam al-Nubala (volume 1, pages 406–428) and Fath al-Bari (1/542 and 7/92). The meeting at the door, the question about his heart, the man at the well and his call at al-Yamamah have weak or broken chains, and are marked \"it is told\". The books do not agree on whether he went to Abyssinia, or on where he lost his ear. They do not give the year of his birth: it is worked out from his age, which most give as 93. About the battle of Siffin we give the words of the hadith and blame no Companion.",
  "cover": {
   "art": "am3_cover",
-  "kid": "Meet Ammar ibn Yasir, the son of Sumayyah! He and his parents were among the very first Muslims, and they suffered terribly for it in Makkah. Ammar grew up to be a hard worker and a brave Companion. When the Muslims built the Prophet's ﷺ mosque, Abu Sa'id said: {q} Come and follow his story, one scene at a time.",
-  "adult": "Ammar ibn Yasir, son of Yasir and Sumayyah, was among the first seven to declare Islam, and with his parents bore the worst of the Makkan persecution. He made the hijrah, fought in every battle, and later governed Kufa under Umar. Abu Sa'id said of the building of the mosque: {q}",
+  "quotes": [],
+  "kid": "Meet Ammar ibn Yasir! He and his parents were among the very first Muslims. They were hurt for their faith, but his heart stayed strong. He carried two bricks when others carried one. Later he became a governor who carried his own shopping home! Come and follow his story.",
+  "adult": "Ammar ibn Yasir, the son of Yasir and Sumayyah, was one of the first to show his Islam openly in Makkah, and he suffered greatly for it. He was with the Prophet ﷺ in all his battles, and the Prophet ﷺ said that he was filled with faith. Under Umar he was governor of Kufa, and he lived simply until he died, a very old man.",
   "facts": [
-   "Son of Sumayyah, the first martyr",
-   "One of the first seven to declare Islam",
+   "Son of Yasir and Sumayyah",
+   "One of the first seven to show their Islam openly",
    "Governor of Kufa under Umar",
-   "Lived to over ninety"
-  ],
-  "quotes": [
-   {
-    "ar": "كُنَّا نَحْمِلُ لَبِنَةً لَبِنَةً، وَعَمَّارٌ لَبِنَتَيْنِ لَبِنَتَيْنِ",
-    "en": "We were carrying one brick at a time, and Ammar was carrying two bricks at a time.",
-    "by": "Abu Sa'id al-Khudri (Sahih al-Bukhari 447)"
-   }
+   "Lived to be more than ninety"
   ]
  },
  "scenes": [
   {
-   "v": -10,
-   "when": "About 13 BH to 7 BH (worked out: the hard years in Makkah)",
+   "v": -56,
+   "when": "Makkah, long before Islam",
+   "title": "A father from Yemen",
+   "art": "ad_road",
+   "ssrc": "Siyar A'lam al-Nubala 1/407; al-Tabaqat 3/186–187",
+   "quotes": [
+    {
+     "ar": "قَدِمَ وَالِدُ عَمَّارٍ؛ يَاسِرُ بنُ عَامِرٍ، وَأَخَوَاهُ؛ الحَارِثُ وَمَالِكٌ مِنَ اليَمَنِ إِلَى مَكَّةَ يَطْلُبُوْنَ أَخاً لَهُم",
+     "en": "Ammar's father, Yasir ibn Amir, and his two brothers, al-Harith and Malik, came from Yemen to Makkah, looking for a brother of theirs.",
+     "by": "Ibn Sa'd, as it is told in the books of history (Siyar 1/407)"
+    }
+   ],
+   "kid": "Ammar's family story begins with a long journey. {q} Two of the brothers went home again. But Yasir stayed in Makkah. He married a woman called Sumayyah, and they had a little boy. That was Ammar! They were not rich, and they had no big tribe in Makkah to look after them.",
+   "adult": "Ammar's people were from Ans, an Arab tribe of Yemen. The books of history say: {q} Al-Harith and Malik went back, and Yasir stayed. He became an ally of Abu Hudhayfah, a man of Banu Makhzum, who married him to Sumayyah, a slave woman of his. When Ammar was born, Abu Hudhayfah set him free. Ammar had a brother named Abdullah. It was a family without a strong clan of its own in Makkah, and this would matter very much later.",
+   "word": [
+    "Ally",
+    "Someone who promises to stand with you and help you."
+   ],
+   "think": "Where did your family come from?",
+   "pg": ""
+  },
+  {
+   "v": -11,
+   "when": "The early days of Islam in Makkah",
+   "title": "Two men at a door",
+   "art": "hk_house",
+   "ssrc": "al-Mustadrak 3/449; Sahih al-Bukhari 3660",
+   "quotes": [
+    {
+     "ar": "فَدَخَلْنَا عَلَيْهِ فَعَرَضَ عَلَيْنَا الْإِسْلَامَ فَأَسْلَمْنَا",
+     "en": "So we went in to him, and he explained Islam to us, and we became Muslims.",
+     "by": "Ammar, as it is told (al-Mustadrak 3/449)"
+    },
+    {
+     "ar": "رَأَيْتُ رَسُولَ اللهِ ﷺ وَمَا مَعَهُ إِلَّا خَمْسَةُ أَعْبُدٍ وَامْرَأَتَانِ، وَأَبُو بَكْرٍ",
+     "en": "I saw the Messenger of Allah ﷺ when there was no one with him but five slaves, two women and Abu Bakr.",
+     "by": "Ammar (Sahih al-Bukhari 3660)"
+    }
+   ],
+   "kid": "It is told that Ammar went to the house of al-Arqam, where the Prophet ﷺ was teaching. Someone was already at the door. It was Suhayb! \"What do you want?\" each one asked. They both wanted to hear the Prophet ﷺ. Ammar said: {q} His father, his mother and his brother became Muslims too. There were very few Muslims then. Ammar remembered: {q}",
+   "adult": "It is told that Ammar met Suhayb at the door of the house of al-Arqam. Each asked the other what he wanted, and both had come to hear the words of the Prophet ﷺ. Ammar said: {q} They stayed until evening and left quietly, keeping it hidden. Yasir, Sumayyah and Abdullah also became Muslims. That story says that some thirty men had become Muslims before them, but what Ammar says in Sahih al-Bukhari may point to an even earlier time: {q}",
+   "word": [
+    "Early",
+    "Near the beginning."
+   ],
+   "think": "Is it easier to do something good with a friend?",
+   "pg": ""
+  },
+  {
+   "v": -9,
+   "when": "Makkah, the hard years",
    "title": "Patience, family of Yasir",
    "art": "kh_sun",
-   "kid": "Ammar, his father Yasir and his mother Sumayyah had no strong tribe to protect them, so the enemies of Islam hurt them badly in the hot sun of Makkah. The Prophet ﷺ told them: Be patient, family of Yasir! Your meeting place is Paradise. His mother Sumayyah became the first martyr in Islam. (Her story tells more.)",
-   "adult": "Without a protecting clan, Ammar and his parents were tortured on the burning ground of Makkah. The Prophet ﷺ passed them and said: be patient, family of Yasir, your promised meeting place is Paradise (Ibn Hisham). His mother Sumayyah was killed by Abu Jahl, the first martyr in Islam, and his father died under the persecution. (See Sumayyah's story.)",
-   "word": [
-    "Sabr",
-    "Patience."
+   "ssrc": "al-Mustadrak 5666; the Sira of Ibn Hisham 1/319–320; Siyar A'lam al-Nubala 1/408–409",
+   "quotes": [
+    {
+     "ar": "أَبْشِرُوا آلَ عَمَّارٍ، وَآلَ يَاسِرٍ، فَإِنَّ مَوْعِدَكُمُ الْجَنَّةُ",
+     "en": "Good news, family of Ammar and family of Yasir! Your meeting place is Paradise.",
+     "by": "The Prophet ﷺ (al-Mustadrak 5666, called sound by al-Hakim)"
+    }
    ],
+   "kid": "Ammar did not hide his faith. He was one of the first seven people to show it openly! The leaders of Makkah were angry. They took Ammar, his father and his mother out into the burning sun and hurt them, to make them leave Islam. The Prophet ﷺ passed by. He could not stop it, but he gave them a promise: {q} Ammar's mother, Sumayyah, never gave up. She was killed for her faith, and she is known as the first martyr in Islam.",
+   "adult": "Ibn Mas'ud counted seven who were the first to show their Islam openly, and Ammar and his mother were two of them. Those who had no clan to protect them were left in the sun in armour of iron. Ibn Ishaq says that Banu Makhzum would take out Ammar, his father and his mother when the heat of midday was at its worst. The Prophet ﷺ passed by them and said: {q} In Ibn Ishaq's book the words are, \"Patience, family of Yasir! Your meeting place is Paradise.\" Sumayyah was killed while she refused everything but Islam. Her own story tells more. The sound books do not clearly say how Yasir died.",
+   "word": [
+    "Patience",
+    "To stay strong and keep trusting Allah when life is hard."
+   ],
+   "think": "What can you say to someone who is having a hard time?",
+   "pg": ""
+  },
+  {
+   "v": -8,
+   "when": "Makkah, the hard years",
+   "title": "A heart at rest",
+   "art": "ae_lamp",
+   "ssrc": "al-Mustadrak 3362; al-Tabaqat 3/188–189; al-Isabah 4/474",
+   "quotes": [
+    {
+     "ar": "كَيْفَ تَجِدُ قَلْبَكَ",
+     "en": "How do you find your heart?",
+     "by": "The Prophet ﷺ, as it is told (al-Mustadrak 3362)"
+    },
+    {
+     "ar": "مُطْمَئِنٌّ بِالْإِيمانِ",
+     "en": "At rest, with faith.",
+     "by": "Ammar, as it is told (al-Mustadrak 3362)"
+    }
+   ],
+   "kid": "It is told that one day they hurt Ammar so much that he said the bad words they wanted to hear. He did not mean them at all! Then they let him go. He came to the Prophet ﷺ weeping. The Prophet ﷺ wiped his eyes and asked: {q} Ammar said: {q} So he had done nothing wrong. Allah knows what is in our hearts.",
+   "adult": "It is told that they did not leave Ammar until he had spoken against the Prophet ﷺ and praised their idols. He came in tears, and said that something bad had happened. The Prophet ﷺ asked: {q} He answered: {q} The Prophet ﷺ told him that if they did it again, he could do the same again. Al-Hakim called this report sound, but others found a gap in its chain. Ibn Hajar says that the scholars agree that an ayah came down about Ammar: Surat al-Nahl 16:106. It excuses a person who is forced to say such words while his heart is at rest with faith.",
+   "word": [
+    "Forced",
+    "Made to do something that you do not want to do."
+   ],
+   "think": "How does it feel to know that Allah sees what is in your heart?",
    "pg": ""
   },
   {
    "v": 1,
-   "when": "About 1 AH (worked out: building the mosque in Madinah)",
+   "when": "Madinah, 1 AH",
    "title": "Two bricks at a time",
-   "art": "ad_mosque",
-   "kid": "In Madinah, everyone helped to build the Prophet's ﷺ mosque, carrying mud bricks. Abu Sa'id said: {q} The Prophet ﷺ saw Ammar covered in dust, and gently brushed the dust off him.",
-   "adult": "When the Muslims built the mosque in Madinah, Abu Sa'id al-Khudri said: {q} The Prophet ﷺ saw him and began to shake the dust from him. (Sahih al-Bukhari 447.)",
-   "word": [
-    "Amal",
-    "Work done for Allah."
-   ],
+   "art": "ub_judge",
+   "ssrc": "Sahih al-Bukhari 447, 2812 and 3924; al-Tabaqat 3/189–190",
    "quotes": [
     {
-     "ar": "كُنَّا نَحْمِلُ لَبِنَةً لَبِنَةً، وَعَمَّارٌ لَبِنَتَيْنِ لَبِنَتَيْنِ",
+     "ar": "أَوَّلُ مَنْ قَدِمَ عَلَيْنَا مُصْعَبُ بْنُ عُمَيْرٍ وَابْنُ أُمِّ مَكْتُومٍ، ثُمَّ قَدِمَ عَلَيْنَا عَمَّارُ بْنُ يَاسِرٍ وَبِلَالٌ",
+     "en": "The first to come to us were Mus'ab ibn Umayr and Ibn Umm Maktum. Then Ammar ibn Yasir and Bilal came to us.",
+     "by": "Al-Bara ibn Azib (Sahih al-Bukhari 3924)"
+    },
+    {
+     "ar": "كُنَّا نَحْمِلُ لَبِنَةً لَبِنَةً، وَعَمَّارٌ لَبِنَتَيْنِ لَبِنَتَيْنِ",
      "en": "We were carrying one brick at a time, and Ammar was carrying two bricks at a time.",
      "by": "Abu Sa'id al-Khudri (Sahih al-Bukhari 447)"
+    },
+    {
+     "ar": "أَعُوذُ بِاللهِ مِنَ الْفِتَنِ",
+     "en": "I seek refuge in Allah from trials.",
+     "by": "Ammar (Sahih al-Bukhari 447)"
     }
    ],
+   "kid": "At last the Muslims could leave Makkah. Ammar was one of the first to go! A boy in Madinah remembered: {q} Then everyone helped to build the mosque of the Prophet ﷺ with heavy mud bricks. {q} Soon Ammar was covered in dust! The Prophet ﷺ brushed it off him. He spoke of him with pity, because a hard time would come to him one day. Ammar said: {q}",
+   "adult": "Al-Bara, who was a boy of Madinah, remembered the first people to arrive: {q} So two men who had both suffered in Makkah were among the first to reach safety. It is told that the Prophet ﷺ made Ammar and Hudhayfah ibn al-Yaman brothers, and that Ammar was the first to make a place of prayer in his own house. Some books say that he had gone to Abyssinia before this, but others are not sure. Then the mosque was built by hand, with bricks of dried mud. Abu Sa'id said: {q} The Prophet ﷺ saw him and wiped the dust from him. He told of something that would happen to Ammar many years later. We will come to it at the end of this story. Ammar said: {q}",
+   "word": [
+    "Trials",
+    "Hard times that test people."
+   ],
+   "think": "How can you do a little more than your share?",
    "pg": ""
   },
   {
-   "v": 20,
-   "when": "About 1 AH to 37 AH (worked out: after the Prophet ﷺ)",
-   "title": "Protected from Shaytan",
-   "art": "ib_council",
-   "kid": "Years later, a man came to Syria and asked Abu ad-Darda about the Companions. Abu ad-Darda asked him: {q} He meant Ammar! Umar later made Ammar the governor of Kufa. Ammar lived to be over ninety, and was killed at the Battle of Siffin in 37 AH.",
-   "adult": "Alqamah related that when he came to Syria, Abu ad-Darda asked him: {q} meaning Ammar. Umar appointed him governor of Kufa. He lived past ninety, and was killed at Siffin in 37 AH, fighting on Ali's side. (Sahih al-Bukhari 3287; the rest are reports in the books of history.)",
-   "word": [
-    "Hifz",
-    "Allah's protection."
-   ],
+   "v": 4,
+   "when": "A mountain pass on a journey, 4 AH",
+   "title": "Guarding the pass",
+   "art": "bs_pass",
+   "ssrc": "The Sira of Ibn Hisham 2/208–209; Sunan Abi Dawud 198",
    "quotes": [
     {
-     "ar": "أَفِيكُمُ الَّذِي أَجَارَهُ اللَّهُ مِنَ الشَّيْطَانِ عَلَى لِسَانِ نَبِيِّهِ ﷺ؟",
-     "en": "Is there not among you the man whom Allah protected from Shaytan, on the tongue of His Prophet ﷺ?",
-     "by": "Abu ad-Darda, about Ammar (Sahih al-Bukhari 3287)"
+     "ar": "سُبْحَانَ اللَّهِ! أَفَلَا أَهْبَبْتَنِي أَوَّلَ مَا رَمَاكَ",
+     "en": "SubhanAllah! Why did you not wake me the first time he shot at you?",
+     "by": "The guard who had been asleep, as it is told (Ibn Hisham 2/209)"
     }
    ],
+   "kid": "One night on a journey, the Prophet ﷺ asked who would guard the camp. Two men stood up. It is told that they were Ammar and Abbad. They took turns. Ammar slept first, and Abbad prayed. An enemy shot arrows at Abbad, but he did not stop his prayer until he had finished. Then he woke Ammar. The enemy saw two men and ran away! Ammar said: {q}",
+   "adult": "After the journey of Dhat al-Riqa the army camped by a mountain pass. The Prophet ﷺ asked for guards, and a man of the Muhajirun and a man of the Ansar came forward. Ibn Hisham says that they were Ammar ibn Yasir and Abbad ibn Bishr. Other books do not name them. Ammar asked his friend to take the first part of the night, and lay down to sleep. When he was woken, the enemy had been shooting arrows at Abbad as he prayed. The man saw that there were two of them, and fled. Ammar said: {q} Abbad's own story tells his answer.",
+   "word": [
+    "Guard",
+    "To keep watch so that others are safe."
+   ],
+   "think": "How do you and your friends take turns?",
+   "pg": ""
+  },
+  {
+   "v": 6,
+   "when": "On a journey, with no water",
+   "title": "Rolling in the dust",
+   "art": "sl_valley",
+   "ssrc": "Sahih al-Bukhari 338; Sahih Muslim 368",
+   "quotes": [
+    {
+     "ar": "إِنَّمَا كَانَ يَكْفِيكَ هَكَذَا",
+     "en": "It would have been enough for you to do this.",
+     "by": "The Prophet ﷺ (Sahih al-Bukhari 338)"
+    },
+    {
+     "ar": "أَمَا تَذْكُرُ أَنَّا كُنَّا فِي سَفَرٍ أَنَا وَأَنْتَ، فَأَمَّا أَنْتَ فَلَمْ تُصَلِّ، وَأَمَّا أَنَا فَتَمَعَّكْتُ فَصَلَّيْتُ",
+     "en": "Do you not remember that you and I were on a journey? You did not pray, and I rolled on the ground and prayed.",
+     "by": "Ammar, to Umar, years later (Sahih al-Bukhari 338)"
+    }
+   ],
+   "kid": "Once Ammar and Umar were travelling. They needed to wash before they could pray, but there was no water! Ammar had an idea. He rolled all over in the dust, and then he prayed. Later he told the Prophet ﷺ, who kindly said: {q} He touched the earth with his hands, blew on them, and wiped his face and hands. That was all! Years later Umar had forgotten it. Ammar reminded him: {q}",
+   "adult": "When there is no water, Muslims may make tayammum with clean earth. Ammar did not yet know how to do it when he needed a full wash, so he did his best and covered himself with dust. The Prophet ﷺ taught him gently. He said: {q} Then he put his palms on the ground, blew on them, and wiped his face and his hands. When Umar was caliph, a man asked him about this, and Ammar said: {q} Umar did not remember it, and told him to be careful. Ammar offered not to speak of it again, if Umar wished. But Umar let him go on teaching what he knew. They disagreed, and both were polite and honest.",
+   "word": [
+    "Tayammum",
+    "Wiping the face and hands with clean earth when there is no water."
+   ],
+   "think": "How do you feel when someone teaches you kindly?",
+   "pg": ""
+  },
+  {
+   "v": 7,
+   "when": "In Madinah",
+   "title": "Filled with faith",
+   "art": "ah_door",
+   "ssrc": "al-Mustadrak 5680 and Sunan al-Nasa'i 5007; Jami' al-Tirmidhi 3798 and 3799",
+   "quotes": [
+    {
+     "ar": "ائْذَنُوا لَهُ، مَرْحَبًا بِالطَّيِّبِ المُطَيَّبِ",
+     "en": "Let him in. Welcome to the good one, made good!",
+     "by": "The Prophet ﷺ (al-Tirmidhi 3798, graded good and sound)"
+    },
+    {
+     "ar": "مُلِئَ عَمَّارٌ إِيمَانًا إِلَى مُشَاشِهِ",
+     "en": "Ammar is filled with faith, right to the ends of his bones.",
+     "by": "The Prophet ﷺ (al-Mustadrak 5680 and al-Nasa'i, graded sound)"
+    }
+   ],
+   "kid": "One day Ammar came to the door of the Prophet ﷺ and asked to come in. The Prophet ﷺ was happy! He said: {q} Another time he said something wonderful about him: {q} Think of a cup filled right up to the top. Ammar's faith was like that. It was in every part of him!",
+   "adult": "Ali was there when Ammar asked to come in, and he heard the Prophet ﷺ say: {q} The Prophet ﷺ also said: {q} The people of Makkah had tried to take faith out of Ammar by hurting his body, and here the Prophet ﷺ says that his whole body was full of it. Aishah told that the Prophet ﷺ said that whenever Ammar was given a choice between two things, he chose the one that was better guided.",
+   "word": [
+    "Faith",
+    "Believing in Allah with your heart, your words and your actions."
+   ],
+   "think": "What fills your heart with faith?",
+   "pg": ""
+  },
+  {
+   "v": 8,
+   "when": "In Madinah, about 8 AH",
+   "title": "The quarrel with Khalid",
+   "art": "ah_road",
+   "ssrc": "Musnad Ahmad 16814; al-Mustadrak 5674",
+   "quotes": [
+    {
+     "ar": "كَانَ بَيْنِي وَبَيْنَ عَمَّارِ بْنِ يَاسِرٍ كَلَامٌ، فَأَغْلَظْتُ لَهُ فِي الْقَوْلِ",
+     "en": "There were some words between me and Ammar ibn Yasir, and I spoke to him harshly.",
+     "by": "Khalid ibn al-Walid (Musnad Ahmad 16814, graded sound)"
+    },
+    {
+     "ar": "مَنْ عَادَى عَمَّارًا، عَادَاهُ اللهُ، وَمَنْ أَبْغَضَ عَمَّارًا أَبْغَضَهُ اللهُ",
+     "en": "Whoever is an enemy to Ammar, Allah is an enemy to him. And whoever hates Ammar, Allah hates him.",
+     "by": "The Prophet ﷺ (Musnad Ahmad 16814, graded sound)"
+    },
+    {
+     "ar": "فَمَا كَانَ شَيْءٌ أَحَبَّ إِلَيَّ مِنْ رِضَا عَمَّارٍ، فَلَقِيتُهُ فَرَضِيَ",
+     "en": "Nothing was dearer to me than that Ammar should be pleased with me. So I met him, and he was pleased.",
+     "by": "Khalid ibn al-Walid (Musnad Ahmad 16814, graded sound)"
+    }
+   ],
+   "kid": "Good people can quarrel too. Khalid ibn al-Walid told this story about himself: {q} Ammar went to the Prophet ﷺ and wept. The Prophet ﷺ said: {q} These words changed Khalid's heart. He went to find Ammar. He said: {q} And so the quarrel was over.",
+   "adult": "We know this story because Khalid told it himself, and did not hide his own mistake. He said: {q} Ammar went to complain to the Prophet ﷺ, and Khalid came and spoke harshly there too. The Prophet ﷺ was silent. Ammar wept and said, \"O Messenger of Allah, do you not see him?\" The Prophet ﷺ raised his head and said: {q} Khalid went out a changed man: {q} Khalid had come to Islam after Ammar had already suffered for it for many years. One of them was brave enough to put it right, and the other was generous enough to accept.",
+   "word": [
+    "Harshly",
+    "In a hard and unkind way."
+   ],
+   "think": "Is there someone you should make peace with today?",
+   "pg": ""
+  },
+  {
+   "v": 9,
+   "when": "On a journey with the Prophet ﷺ",
+   "title": "Protected from Shaytan",
+   "art": "dd_well",
+   "ssrc": "Sahih al-Bukhari 3287 and 3743; Siyar A'lam al-Nubala 1/412; Fath al-Bari 7/92",
+   "quotes": [
+    {
+     "ar": "أَفِيكُمُ الَّذِي أَجَارَهُ اللهُ مِنَ الشَّيْطَانِ عَلَى لِسَانِ نَبِيِّهِ ﷺ",
+     "en": "Is there not among you the one whom Allah protected from Shaytan, by the words of His Prophet ﷺ?",
+     "by": "Abu al-Darda, about Ammar (Sahih al-Bukhari 3287)"
+    }
+   ],
+   "kid": "It is told that Ammar once took his bucket to a well. The Prophet ﷺ told him that someone would try to stop him. And someone did! Ammar wrestled with him and won, and he brought the water back. The Prophet ﷺ told him that it was Shaytan! Years later a man from Kufa came to Syria. Abu al-Darda asked him: {q} He meant Ammar.",
+   "adult": "Years after the Prophet ﷺ died, Alqamah came from Kufa to Syria and sat with Abu al-Darda, who asked him: {q} He meant that Kufa already had great teachers, and that one of them was Ammar. What was this protection? Ibn Hajar gives several ideas. It may be the story of the well, which is told with a break in its chain. It may be that Ammar always chose the better guided way. Or it may be that his heart stayed firm when he was forced to speak against his faith.",
+   "word": [
+    "Shaytan",
+    "The devil, who calls people to do wrong."
+   ],
+   "think": "What do you say to ask Allah to protect you from Shaytan?",
+   "pg": ""
+  },
+  {
+   "v": 12,
+   "when": "Al-Yamamah, about 11 or 12 AH",
+   "title": "Standing on a rock",
+   "art": "sd_banner",
+   "ssrc": "al-Mustadrak 3/434; Siyar A'lam al-Nubala 1/422",
+   "quotes": [
+    {
+     "ar": "يَا مَعْشَرَ الْمُسْلِمِينَ، أَمِنَ الْجَنَّةِ تَفِرُّونَ؟ أَنَا عَمَّارُ بْنُ يَاسِرٍ",
+     "en": "O Muslims! Are you running away from Paradise? I am Ammar ibn Yasir!",
+     "by": "Ammar, as it is told (al-Mustadrak 3/434)"
+    },
+    {
+     "ar": "خَيْرُ أُذُنَيَّ سَبَبْتَ",
+     "en": "You have insulted the better of my two ears!",
+     "by": "Ammar (Siyar 1/422)"
+    }
+   ],
+   "kid": "After the Prophet ﷺ died, there was a very hard battle at al-Yamamah. Ammar was nearly seventy! It is told that when people began to run, he climbed up on a rock and called: {q} Ammar lost an ear in battle. Once a man was rude to him about it. Ammar was not ashamed. He said: {q} He had lost it for the sake of Allah.",
+   "adult": "In the time of Abu Bakr the Muslims fought the army of Musaylimah, a man who falsely said that he was a prophet. It is told that Ibn Umar saw Ammar standing on a rock, hurt but still fighting, and calling out: {q} Ammar had lost an ear. Ibn Hajar says that it was at al-Yamamah, but others say that it was in a battle beside the Prophet ﷺ. Years later a man used it to insult him. Ammar answered: {q} What the man thought was a shame was an honour to Ammar.",
+   "word": [
+    "Honour",
+    "Something good that you can be proud of."
+   ],
+   "think": "How could you answer someone who is rude about how you look?",
+   "pg": ""
+  },
+  {
+   "v": 21,
+   "when": "Kufa in Iraq, about 21 AH",
+   "title": "The governor with a bundle",
+   "art": "su_river",
+   "ssrc": "Imam Ahmad's Fada'il al-Sahabah 1546; Siyar A'lam al-Nubala 1/422–423; al-Bidayah 10/127",
+   "quotes": [
+    {
+     "ar": "بَعَثْتُ إِلَيْكُمْ عَمَّارًا أَمِيرًا، وَعَبْدَ اللَّهِ مُعَلِّمًا وَوَزِيرًا، وَإِنَّهُمَا مِنْ نُجَبَاءِ أَصْحَابِ مُحَمَّدٍ، وَمِمَّنْ شَهِدَ بَدْرًا، اسْمَعُوا لَهُمَا وَأَطِيعُوا، وَقَدْ آثَرْتُكُمْ بِهِمَا عَلَى نَفْسِي",
+     "en": "I have sent you Ammar as a governor, and Abdullah as a teacher and a helper. They are among the finest Companions of Muhammad, and among those who were at Badr. Listen to them and obey them. I have put you before myself by giving you these two.",
+     "by": "Umar's letter to the people of Kufa (Fada'il al-Sahabah 1546, with a good chain)"
+    },
+    {
+     "ar": "رَأَيْتُ عَمَّاراً اشْتَرَى قَتّاً بِدِرْهَمٍ، وَحَمَلَهُ عَلَى ظَهْرِهِ، وَهُوَ أَمِيْرُ الكُوْفَةِ",
+     "en": "I saw Ammar buy some animal feed for one dirham and carry it on his back, when he was the governor of Kufa.",
+     "by": "Abdullah ibn Abi al-Hudhayl (Siyar 1/423, with a good chain)"
+    }
+   ],
+   "kid": "Umar chose Ammar to be the governor of a big city called Kufa. He wrote to the people there: {q} Did Ammar live in a palace, with servants to carry his things? No! A man who saw him said: {q} He was the leader of the city, and he carried his own shopping home.",
+   "adult": "Umar wrote to the people of Kufa about Ammar and Abdullah ibn Mas'ud: {q} Power did not change Ammar. One man remembered: {q} When people asked him a question, it is told that he would say, \"Has this happened yet?\" If it had not, he asked them to leave it until it did. Some people of Kufa complained about him, and after a time Umar gave the work to someone else. It is told that Umar asked him if he was upset. Ammar said that he had not been happy when he was chosen, and he was not happy when he was removed.",
+   "word": [
+    "Governor",
+    "A person who looks after a city or a land for its ruler."
+   ],
+   "think": "What job can you do yourself, without asking others to do it?",
+   "pg": ""
+  },
+  {
+   "v": 22,
+   "when": "In Kufa",
+   "title": "Three things",
+   "art": "ib_mat",
+   "ssrc": "Sahih al-Bukhari, before hadith 28; Sahih Muslim 869; Siyar A'lam al-Nubala 1/424",
+   "quotes": [
+    {
+     "ar": "ثَلَاثٌ مَنْ جَمَعَهُنَّ فَقَدْ جَمَعَ الْإِيمَانَ: الْإِنْصَافُ مِنْ نَفْسِكَ، وَبَذْلُ السَّلَامِ لِلْعَالَمِ، وَالْإِنْفَاقُ مِنَ الْإِقْتَارِ",
+     "en": "Whoever gathers three things has gathered faith: being fair even against yourself, giving salam to everyone, and giving when you have only a little.",
+     "by": "Ammar (Sahih al-Bukhari, in the chapter heading before hadith 28)"
+    },
+    {
+     "ar": "إِنَّ طُولَ صَلَاةِ الرَّجُلِ، وَقِصَرَ خُطْبَتِهِ، مَئِنَّةٌ مِنْ فِقْهِهِ. فَأَطِيلُوا الصَّلَاةَ وَاقْصُرُوا الْخُطْبَةَ",
+     "en": "When a man's prayer is long and his sermon is short, it is a sign of his understanding. So make the prayer long and the sermon short.",
+     "by": "The Prophet ﷺ, told by Ammar (Sahih Muslim 869)"
+    }
+   ],
+   "kid": "Ammar did not talk much, but his words were full of wisdom. He said: {q} Once he gave a very short talk, called a khutbah. It was so good that people wanted more! He told them that the Prophet ﷺ said: {q}",
+   "adult": "Ammar was known for long silence and few words. One of his sayings is in Sahih al-Bukhari: {q} A person who is fair gives everyone their rights. Salam for everyone keeps a person humble. And giving when you have little shows trust in Allah. Abu Wa'il said that Ammar once gave them a sermon that was short and clear. They told him that they wished he had gone on longer. He answered that he had heard the Prophet ﷺ say: {q}",
+   "word": [
+    "Sermon",
+    "A talk that teaches people, like the Friday khutbah."
+   ],
+   "think": "Which of the three things will you try today?",
+   "pg": ""
+  },
+  {
+   "v": 37,
+   "when": "Siffin, by the Euphrates, 37 AH",
+   "title": "The last drink of milk",
+   "art": "ah_milk",
+   "ssrc": "Sahih al-Bukhari 2812 and 7100; Sahih Muslim 2916; Musnad Ahmad 18880; Siyar A'lam al-Nubala 1/421–428; Fath al-Bari 1/542",
+   "quotes": [
+    {
+     "ar": "إِنَّهَا لَزَوْجَةُ نَبِيِّكُمْ ﷺ فِي الدُّنْيَا وَالْآخِرَةِ",
+     "en": "She is the wife of your Prophet ﷺ in this world and in the next.",
+     "by": "Ammar, about Aishah (Sahih al-Bukhari 7100)"
+    },
+    {
+     "ar": "وَيْحَ عَمَّارٍ تَقْتُلُهُ الْفِئَةُ الْبَاغِيَةُ",
+     "en": "Mercy on Ammar! The transgressing group will kill him.",
+     "by": "The Prophet ﷺ, many years before (Sahih al-Bukhari 2812)"
+    },
+    {
+     "ar": "وَلَكِنْ وَجَدْنَا اللهَ وَاسِعَ المَغْفِرَةِ",
+     "en": "But we found that Allah is vast in forgiveness.",
+     "by": "The words heard in Abu Maysarah's dream, as it is told (Siyar 1/428)"
+    }
+   ],
+   "kid": "When Ammar was very old, a sad time came. The caliph Uthman had been killed, and the Muslims did not agree about what to do. Ammar was with Ali. Aishah did not agree with them, but Ammar still spoke of her with honour: {q} Later two armies of Muslims met at a place called Siffin. There were good people on both sides. Ammar asked for a drink of milk. The Prophet ﷺ had told him that milk would be his last drink. He drank it, and he was killed that day. Long before, when Ammar was carrying the bricks, the Prophet ﷺ had said: {q} A good man later dreamed of Ammar in Paradise, together with a man from the other army. He was told: {q} We love all the Companions, and we ask Allah to be pleased with them.",
+   "adult": "After Uthman was killed, the Companions had to decide what was right in a very hard time, and they did not all agree. Ammar stood with Ali. In Kufa he spoke about Aishah, who saw things differently, and he said: {q} In 37 AH the armies of Ali and Mu'awiyah met at Siffin. Ammar, then about 93, asked for milk. He said that the Prophet ﷺ had told him that it would be his last drink. Then he went forward and was killed, and it is told that Ali prayed over him. Long before, at the building of the mosque, the Prophet ﷺ had said: {q} This is a sound hadith, told by many Companions. It has more words, and only the first part is given here. Imam Ahmad said that it is sound, and did not like to say more about it than that. Ibn Hajar wrote that the Companions on the other side also believed that they were calling to what was right, and that they are not to be blamed. Abu Maysarah, a student of Ibn Mas'ud, dreamed that he saw Ammar and Dhu al-Kala, who had been in the two different armies, together in Paradise. He asked how this could be, and was told: {q} A dream is not a proof, but it is a good hope. We speak of all of them with love and respect.",
+   "word": [
+    "Transgress",
+    "To go past the limit of what is right."
+   ],
+   "think": "How can we speak kindly about people when they do not agree?",
    "pg": ""
   }
  ],
  "lessons": [
   {
-   "t": "Patience brings Paradise",
-   "d": "The family of Yasir were promised Paradise."
+   "t": "Keep your heart firm",
+   "d": "They could hurt Ammar, but his heart was at rest with faith."
   },
   {
-   "t": "Work hard for good",
-   "d": "Ammar carried two bricks at a time."
+   "t": "Do more than your share",
+   "d": "He carried two bricks when others carried one."
   },
   {
-   "t": "Allah protects the faithful",
-   "d": "Ammar was protected from Shaytan."
+   "t": "Make peace quickly",
+   "d": "Khalid went to put things right, and Ammar was pleased with him again."
+  },
+  {
+   "t": "Stay humble",
+   "d": "The governor carried his own bundle home."
+  },
+  {
+   "t": "Be fair, give salam and share",
+   "d": "These are the three things that Ammar taught."
   }
  ],
  "quiz": [
   {
-   "q": "Who was Ammar's mother?",
+   "q": "Where did Ammar's father come from?",
    "o": [
-    "Khadijah",
-    "Sumayyah",
-    "Asma",
-    "Fatimah"
+    "Syria",
+    "Egypt",
+    "Yemen",
+    "Persia"
    ],
-   "a": 1,
-   "why": "She was the first martyr in Islam."
+   "a": 2,
+   "why": "Yasir came to Makkah with two brothers, looking for another brother."
+  },
+  {
+   "q": "How did Ammar find his heart when he was forced to say bad words?",
+   "o": [
+    "At rest, with faith",
+    "Full of anger",
+    "Full of doubt",
+    "He did not know"
+   ],
+   "a": 0,
+   "why": "It is told that the Prophet ﷺ asked him, and that was his answer."
   },
   {
    "q": "How many bricks did Ammar carry at a time?",
    "o": [
-    "Two",
     "One",
-    "Ten",
-    "None"
+    "Two",
+    "Five",
+    "Ten"
    ],
-   "a": 0,
-   "why": "Others carried one."
+   "a": 1,
+   "why": "The others carried one each."
   },
   {
-   "q": "Which city did Ammar govern?",
+   "q": "What did Ammar do when he had no water to wash for prayer?",
    "o": [
-    "Makkah",
-    "Madinah",
-    "Kufa",
-    "Cairo"
+    "He waited for rain",
+    "He went home",
+    "He dug a well",
+    "He rolled in the dust"
    ],
-   "a": 2,
-   "why": "Umar appointed him."
+   "a": 3,
+   "why": "Then the Prophet ﷺ showed him the easy way, called tayammum."
+  },
+  {
+   "q": "What did Khalid do after his quarrel with Ammar?",
+   "o": [
+    "He left Madinah",
+    "He went to make peace with him",
+    "He never spoke to him again",
+    "He wrote him a letter"
+   ],
+   "a": 1,
+   "why": "He said that nothing was dearer to him than that Ammar should be pleased with him."
+  },
+  {
+   "q": "What did people see the governor Ammar carry on his back?",
+   "o": [
+    "Animal feed that he had bought",
+    "A bag of gold",
+    "A big tent",
+    "A wooden chair"
+   ],
+   "a": 0,
+   "why": "He lived simply and did his own work."
   }
  ],
  "order": [
   {
    "t": "Patience, family of Yasir",
-   "y": "About 13 BH to 7 BH"
+   "y": "The hard years in Makkah"
   },
   {
    "t": "Two bricks at a time",
-   "y": "About 1 AH"
+   "y": "1 AH"
   },
   {
-   "t": "Protected from Shaytan",
-   "y": "About 1 AH to 37 AH"
+   "t": "The quarrel with Khalid",
+   "y": "About 8 AH"
+  },
+  {
+   "t": "The governor with a bundle",
+   "y": "About 21 AH"
+  },
+  {
+   "t": "The last drink of milk",
+   "y": "37 AH"
   }
  ],
  "orderShow": [
-  1,
+  3,
   0,
-  2
- ],
- "src": "Fada'il al-Sahabah",
- "tnote": "Retold in simple words from Imam Ahmad ibn Hanbal's book فضائل الصحابة (Fada'il al-Sahabah, The Virtues of the Companions). The quotations used are ones that are also in Sahih al-Bukhari, Sahih Muslim or Musnad Ahmad; reports from the history books are marked. All dates are approximate."
+  4,
+  2,
+  1
+ ]
 }

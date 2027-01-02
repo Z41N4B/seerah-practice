@@ -6,145 +6,540 @@
  "died": 36,
  "noAge": true,
  "rad": "رضي الله عنه",
+ "src": "From Sahih al-Bukhari, Sahih Muslim, Jami' al-Tirmidhi, al-Mustadrak of al-Hakim, the Sira of Ibn Hisham, al-Tabaqat of Ibn Sa'd and Siyar A'lam al-Nubala",
+ "tnote": "Written from the classical books, in simple words: Sahih al-Bukhari (107, 1471, 2359, 2708, 2846, 2976, 3129, 3700, 3717, 3720, 3721, 3906, 3973, 3998, 4077, 4280 and 5224), Sahih Muslim (2417 and 2418), al-Tirmidhi (3356, 3746 and 3747), Musnad Ahmad (681), al-Mustadrak (5547, 5551, 5552 and 5554), Ibn Hisham (volume 1, page 338), Ibn Sa'd (volume 3) and Siyar A'lam al-Nubala (volume 1). The stories of his childhood, his uncle, the first sword, the yellow turban and the ladder in Egypt do not have full, strong chains. They are marked \"it is told\". The books do not agree on his age when he became Muslim: most say fifteen or sixteen, and one says eight. They also differ on his age when he died. The reports about his last day differ too, so it is told here briefly. All early dates are approximate.",
  "cover": {
   "art": "sd_banner",
-  "kid": "Meet az-Zubayr ibn al-Awwam, the Prophet's ﷺ cousin and one of the ten promised Paradise! He became Muslim as a teenager, and he was always the first to step forward when the Prophet ﷺ asked for a volunteer. The Prophet ﷺ said: {q} Come and follow his story, one scene at a time.",
-  "adult": "Az-Zubayr ibn al-Awwam, son of the Prophet's ﷺ aunt Safiyyah bint Abd al-Muttalib and husband of Asma bint Abi Bakr, accepted Islam as a youth, made both hijrahs, and fought in every campaign. He was one of the ten promised Paradise, and the Prophet ﷺ said of him: {q}",
+  "quotes": [
+   {
+    "ar": "إِنَّ لِكُلِّ نَبِيٍّ حَوَارِيًّا وَحَوَارِيَّ الزُّبَيْرُ",
+    "en": "Every prophet has a hawari, and my hawari is az-Zubayr.",
+    "by": "The Prophet ﷺ (Sahih al-Bukhari 2846)"
+   }
+  ],
+  "kid": "Meet az-Zubayr ibn al-Awwam! He was the cousin of the Prophet ﷺ, and he was brave from the time he was a boy. When the Prophet ﷺ needed someone, az-Zubayr said: I will go! The Prophet ﷺ said: {q} A hawari is a special, loyal helper. Come and follow his story.",
+  "adult": "Az-Zubayr was the son of Safiyyah, the aunt of the Prophet ﷺ, and the nephew of Khadijah. He became Muslim as a youth and was one of the ten who were promised Paradise. The Prophet ﷺ gave him a name of honour: {q} He was a brave horseman, and a man whom others trusted with all that they had.",
   "facts": [
    "Cousin of the Prophet ﷺ",
    "Husband of Asma bint Abi Bakr",
    "One of the ten promised Paradise",
-   "Called the Prophet's ﷺ hawari"
-  ],
-  "quotes": [
-   {
-    "ar": "إِنَّ لِكُلِّ نَبِيٍّ حَوَارِيًّا، وَإِنَّ حَوَارِيَّ الزُّبَيْرُ بْنُ العَوَّامِ",
-    "en": "Every Prophet has a hawari, a special helper, and my hawari is az-Zubayr ibn al-Awwam.",
-    "by": "The Prophet ﷺ (Sahih al-Bukhari 2846)"
-   }
+   "From Banu Asad, a clan of Quraysh"
   ]
  },
  "scenes": [
   {
    "v": -13,
-   "when": "About 13 BH (worked out: the first years)",
-   "title": "A young believer",
-   "art": "as_kaaba",
-   "kid": "Az-Zubayr was the son of the Prophet's ﷺ aunt Safiyyah. He became Muslim when he was only about fifteen or sixteen, through Abu Bakr. It is reported that his uncle tried to frighten him into leaving Islam, but az-Zubayr said he would never go back to disbelief. Later he made the hijrah to Abyssinia, and then to Madinah.",
-   "adult": "Az-Zubayr, son of Safiyyah bint Abd al-Muttalib, accepted Islam at about fifteen or sixteen, at the invitation of Abu Bakr. The books of history report that his uncle would wrap him in a mat and smoke him to make him recant, and that he refused. He made the hijrah to Abyssinia and then to Madinah, and married Asma bint Abi Bakr.",
-   "word": [
-    "Thabat",
-    "Standing firm."
+   "when": "In Makkah, the first years of Islam",
+   "title": "Never going back",
+   "art": "sl_fire",
+   "ssrc": "Siyar 1/44–45; al-Isabah 2/458; al-Mustadrak 5547; Ibn Sa'd 3/75",
+   "quotes": [
+    {
+     "ar": "لَا أَكْفُرُ أَبَدًا",
+     "en": "I will never disbelieve!",
+     "by": "Young az-Zubayr, as it is told (al-Mustadrak 5547)"
+    }
    ],
+   "kid": "Az-Zubayr's father died when he was small. His mother Safiyyah was the aunt of the Prophet ﷺ. She was very strict, because she wanted her son to grow up strong and brave. He became a Muslim when he was still young, one of the very first. His uncle was angry! It is told that he wrapped az-Zubayr in a mat, in thick smoke, and told him to leave Islam. But az-Zubayr said: {q}",
+   "adult": "After al-Awwam died, Safiyyah brought up her son herself. It is told that she was so hard on him that people complained, and that she answered that she wanted him to be strong and to lead an army one day. Az-Zubayr was the fourth or fifth person to become Muslim after Abu Bakr, it is said. Many books say that he was fifteen or sixteen. It is told that his uncle wrapped him in a mat, lit a smoky fire under him and told him to go back to his old religion. He answered: {q}",
+   "word": [
+    "Strict",
+    "Having firm rules."
+   ],
+   "think": "What helps you to stay strong when something is hard?",
+   "pg": ""
+  },
+  {
+   "v": -12,
+   "when": "In the upper part of Makkah",
+   "title": "The first sword",
+   "art": "zt_sword",
+   "ssrc": "Siyar 1/41–42; al-Mustadrak 5551",
+   "quotes": [
+    {
+     "ar": "مَا لَكَ يَا زُبَيْرُ",
+     "en": "What is the matter, Zubayr?",
+     "by": "The Prophet ﷺ, as it is told (Siyar 1/42)"
+    },
+    {
+     "ar": "أَتَيْتُ أَضْرِبُ بِسَيْفِي مَنْ أَخَذَكَ",
+     "en": "I came to strike with my sword whoever had taken you.",
+     "by": "Young az-Zubayr, as it is told (Siyar 1/42)"
+    }
+   ],
+   "kid": "One day a terrible rumour went around Makkah: the Prophet ﷺ has been taken! It is told that az-Zubayr, still a boy, picked up a sword and ran through the streets. People stared at him. Then he found the Prophet ﷺ, safe and well! The Prophet ﷺ asked: {q} Az-Zubayr said: {q} The Prophet ﷺ made dua for him and for his sword.",
+   "adult": "His son Urwah used to tell this story, though he was not born when it happened. A false rumour spread that the Prophet ﷺ had been seized. Az-Zubayr, who was eleven or twelve in this report, hurried out with a sword in his hand, and everyone who saw him was amazed. He found the Prophet ﷺ in the upper part of Makkah, and nothing had happened to him. The Prophet ﷺ asked: {q} He answered: {q} The Prophet ﷺ prayed for him and for his sword. The books say that it was the first sword drawn for the sake of Allah.",
+   "word": [
+    "Rumour",
+    "A story that people pass on, which may not be true."
+   ],
+   "think": "How can you check if a story is true?",
+   "pg": ""
+  },
+  {
+   "v": -7,
+   "when": "In Abyssinia",
+   "title": "Across the river",
+   "art": "uq_nile",
+   "ssrc": "The Sira of Ibn Hisham 1/338; Ibn Sa'd 3/75",
+   "quotes": [
+    {
+     "ar": "أَلَا أَبْشِرُوا، فَقَدْ ظَفِرَ النَّجَاشِيُّ",
+     "en": "Good news! An-Najashi has won!",
+     "by": "Az-Zubayr (Ibn Hisham 1/338)"
+    }
+   ],
+   "kid": "Life in Makkah was hard for the Muslims, so some of them went to Abyssinia, where a fair king ruled. Az-Zubayr went too. One day an enemy came to fight the king. Who would go and see what happened? I will, said az-Zubayr! He was one of the youngest. He floated across the Nile on a water skin full of air. Later he came running back, waving his cloth. {q}",
+   "adult": "Az-Zubayr was one of those who went to Abyssinia for the sake of their religion. Umm Salamah remembered how worried they all were when a man rose up against an-Najashi, the king who had protected them. The Companions asked who would go to the battle and bring them news. Az-Zubayr offered at once. They blew up a water skin for him, and he swam over on it while the others prayed for the king. Then they saw him running towards them: {q} She said that they had never been so happy. Az-Zubayr later returned to Makkah.",
+   "word": [
+    "Water skin",
+    "A leather bag for carrying water."
+   ],
+   "think": "When have you brought someone good news?",
+   "pg": ""
+  },
+  {
+   "v": 1,
+   "when": "On the road to Madinah, 1 AH",
+   "title": "White clothes",
+   "art": "ar_caravan",
+   "ssrc": "Sahih al-Bukhari 3906",
+   "quotes": [
+    {
+     "ar": "فَكَسَا الزُّبَيْرُ رَسُولَ اللهِ ﷺ وَأَبَا بَكْرٍ ثِيَابَ بَيَاضٍ",
+     "en": "Az-Zubayr gave the Messenger of Allah ﷺ and Abu Bakr white clothes to wear.",
+     "by": "Urwah, his son (Sahih al-Bukhari 3906)"
+    }
+   ],
+   "kid": "The Prophet ﷺ and Abu Bakr were on their way to Madinah. It was a long, hot and dusty road. Then they met a caravan coming home from Sham. Az-Zubayr was in it, with other Muslim traders! He had a lovely gift for them. {q} So when the people of Madinah first saw the Prophet ﷺ coming, he and his companions were dressed in white.",
+   "adult": "While the Prophet ﷺ was making the Hijra, az-Zubayr was coming back from Sham with a group of Muslim traders. They met on the road. {q} In Madinah the people had been going out every morning to wait. Al-Bukhari tells that the travellers were first seen in the distance in their white clothes, shining through the heat of the desert. Az-Zubayr made the Hijra to Madinah too, and so did his mother Safiyyah and his wife Asma.",
+   "word": [
+    "Caravan",
+    "A group of people who travel together with their goods."
+   ],
+   "think": "What gift would you give to a tired traveller?",
+   "pg": ""
+  },
+  {
+   "v": 2,
+   "when": "In Madinah, the first years",
+   "title": "A horse, a camel and hard work",
+   "art": "si_dough",
+   "ssrc": "Sahih al-Bukhari 5224",
+   "quotes": [
+    {
+     "ar": "تَزَوَّجَنِي الزُّبَيْرُ وَمَا لَهُ فِي الْأَرْضِ مِنْ مَالٍ وَلَا مَمْلُوكٍ وَلَا شَيْءٍ",
+     "en": "When az-Zubayr married me, he had no land, no money, no servant and nothing else.",
+     "by": "Asma, his wife (Sahih al-Bukhari 5224)"
+    },
+    {
+     "ar": "وَاللهِ لَحَمْلُكِ النَّوَى كَانَ أَشَدَّ عَلَيَّ مِنْ رُكُوبِكِ مَعَهُ",
+     "en": "By Allah, it was harder for me that you had to carry the date stones than if you had ridden with him.",
+     "by": "Az-Zubayr (Sahih al-Bukhari 5224)"
+    }
+   ],
+   "kid": "Az-Zubayr married Asma, the daughter of Abu Bakr. They were poor! Asma said: {q} He had only a horse, and a camel to carry water. Asma worked hard and carried heavy date stones home on her head. One day the Prophet ﷺ met her on the road and offered her a ride, but she was shy. She told az-Zubayr. He was sad that she had to work so hard. He said: {q}",
+   "adult": "Asma told of those years herself: {q} There was only his horse, and a camel for carrying water. She fed the horse, drew water, mended the bucket and made the dough. The Prophet ﷺ gave az-Zubayr some land, and she carried date stones home from it, a long way on foot. Once the Prophet ﷺ met her and made his camel kneel so that she could ride, but she was too shy. When az-Zubayr heard, he told her: {q} Later her father sent a helper to look after the horse. Their son Abdullah was the first child born to the Muhajirun in Madinah.",
+   "word": [
+    "Date stone",
+    "The hard seed inside a date. It was used to feed animals."
+   ],
+   "think": "Who works hard for you at home?",
+   "pg": ""
+  },
+  {
+   "v": 2,
+   "when": "At Badr, 2 AH",
+   "title": "The yellow turban",
+   "art": "ub_badr",
+   "ssrc": "al-Mustadrak 5552 and 5554; Siyar 1/46; Sahih al-Bukhari 3998",
+   "quotes": [
+    {
+     "ar": "كَانَتْ عَلَى الزُّبَيْرِ يَوْمَ بَدْرٍ عمَامَةٌ صَفْرَاءُ، فَنَزَلَ جِبْرِيْلُ عَلَى سِيْمَاءِ الزُّبَيْرِ",
+     "en": "Az-Zubayr wore a yellow turban on the day of Badr, and Jibril came down dressed like az-Zubayr.",
+     "by": "Urwah, his son, as it is told (Siyar 1/46)"
+    },
+    {
+     "ar": "فَسَأَلَهُ إِيَّاهَا رَسُولُ اللهِ ﷺ فَأَعْطَاهُ",
+     "en": "The Messenger of Allah ﷺ asked him for it, and he gave it to him.",
+     "by": "Urwah, about the spear (Sahih al-Bukhari 3998)"
+    }
+   ],
+   "kid": "At Badr the Muslims had only two horses! One was az-Zubayr's. He tied a yellow turban around his head. Allah sent angels to help the Muslims that day. It is told: {q} Az-Zubayr fought bravely with a short spear. After the battle the Prophet ﷺ wanted to have that spear. {q} Later Abu Bakr, Umar and Uthman each asked for it too!",
+   "adult": "Ali said that there were only two horses with them at Badr, one belonging to az-Zubayr and one to al-Miqdad. It is told that the angels wore yellow turbans like his: {q} This comes from his family, who were not there, so the chain is not complete. In Sahih al-Bukhari az-Zubayr tells how he defeated a strong fighter who was covered in armour so that only his eyes could be seen. Afterwards the end of his spear was bent. {q} After the Prophet ﷺ had died, he took it back. Then Abu Bakr had it, then Umar, then Uthman, and in the end his son Abdullah.",
+   "word": [
+    "Turban",
+    "A long cloth that is wrapped around the head."
+   ],
+   "think": "Is there something in your family that is passed on to the children?",
+   "pg": ""
+  },
+  {
+   "v": 3,
+   "when": "After Uhud, 3 AH",
+   "title": "Tired, but ready",
+   "art": "ar_uhud",
+   "ssrc": "Sahih al-Bukhari 4077; Sahih Muslim 2418",
+   "quotes": [
+    {
+     "ar": "مَنْ يَذْهَبُ فِي إِثْرِهِمْ",
+     "en": "Who will go after them?",
+     "by": "The Prophet ﷺ (Sahih al-Bukhari 4077)"
+    },
+    {
+     "ar": "فَانْتَدَبَ مِنْهُمْ سَبْعُونَ رَجُلًا",
+     "en": "Seventy of them stepped forward.",
+     "by": "Aishah (Sahih al-Bukhari 4077)"
+    }
+   ],
+   "kid": "The battle of Uhud was over. Many Muslims were hurt, and everyone was tired and sad. But what if the enemy came back? The Prophet ﷺ asked: {q} {q} Two of them were Abu Bakr and az-Zubayr! Allah praised these people in the Qur'an. Aishah was proud of them. Years later she told az-Zubayr's son Urwah that his father and his grandfather were both there.",
+   "adult": "When the army of Quraysh had left Uhud, the Prophet ﷺ feared that they might turn round and attack again. He asked: {q} And though they had been wounded that day: {q} Surat Al Imran 3:172 praises those who answered Allah and the Messenger after they had been hurt. Aishah explained this ayah to her nephew Urwah, the son of az-Zubayr and Asma. She told him that Abu Bakr and az-Zubayr had been among them.",
+   "word": [
+    "Step forward",
+    "To offer to do something before you are made to."
+   ],
+   "think": "When did you help, even though you were tired?",
+   "pg": ""
+  },
+  {
+   "v": 4,
+   "when": "A stony field near Madinah, after Badr",
+   "title": "Water for two gardens",
+   "art": "sl_palms",
+   "ssrc": "Sahih al-Bukhari 2359 and 2708",
+   "quotes": [
+    {
+     "ar": "اسْقِ يَا زُبَيْرُ، ثُمَّ أَرْسِلِ الْمَاءَ إِلَى جَارِكَ",
+     "en": "Water your trees, Zubayr, and then let the water go to your neighbour.",
+     "by": "The Prophet ﷺ (Sahih al-Bukhari 2359)"
+    },
+    {
+     "ar": "وَاللهِ إِنِّي لأَحْسِبُ هَذِهِ الْآيَةَ نَزَلَتْ فِي ذَلِكَ",
+     "en": "By Allah, I think that this ayah came down about that.",
+     "by": "Az-Zubayr (Sahih al-Bukhari 2359)"
+    }
+   ],
+   "kid": "Az-Zubayr and his neighbour had palm trees, and one small stream gave water to both. The water came to az-Zubayr first. Who should have it? They asked the Prophet ﷺ. He said: {q} But the neighbour was upset, and spoke in anger. Then the Prophet ﷺ gave the full rule: az-Zubayr could keep the water until it filled the ground around his trees. Az-Zubayr remembered an ayah about trusting the Prophet ﷺ when he judges between people. He said: {q}",
+   "adult": "The water ran down from a stony hillside, and az-Zubayr's land was higher. His neighbour, a man of the Ansar who had been at Badr, wanted him to let it flow past. First the Prophet ﷺ suggested something kind and easy for both: {q} In a moment of anger the neighbour said that this was because az-Zubayr was the son of his aunt. It showed on the face of the Prophet ﷺ that he was hurt. Then he gave az-Zubayr his whole right, to hold the water until it reached the low wall. Surat an-Nisa 4:65 says that people do not truly believe until they let the Prophet ﷺ judge between them and accept it. Az-Zubayr said: {q}",
+   "word": [
+    "Neighbour",
+    "Someone who lives or works next to you."
+   ],
+   "think": "How can two people share one thing fairly?",
    "pg": ""
   },
   {
    "v": 5,
-   "when": "About 5 AH (worked out: the Trench and Banu Qurayzah)",
-   "title": "\"My hawari\"",
+   "when": "At the Trench, 5 AH",
+   "title": "My hawari",
    "art": "nu_trench",
-   "kid": "At the Battle of the Trench, the Prophet ﷺ asked who would go and bring him news about the enemy. Az-Zubayr said: I will! The Prophet ﷺ asked again, and again az-Zubayr stepped forward. He asked a third time, and it was az-Zubayr again! Then the Prophet ﷺ said: {q} Another time, when az-Zubayr came back with news, the Prophet ﷺ said to him: {q} That means: may my father and mother be given for you!",
-   "adult": "On the day of the Trench, Jabir related, the Prophet ﷺ called for someone to bring news of the enemy, and az-Zubayr volunteered; he called again and again, and each time it was az-Zubayr. Then he said: {q} His son Abdullah related that when az-Zubayr returned with news from Banu Qurayzah, the Prophet ﷺ named both his parents for him, saying: {q}",
-   "word": [
-    "Hawari",
-    "A special, loyal helper."
-   ],
+   "ssrc": "Sahih al-Bukhari 2846 and 3720",
    "quotes": [
     {
-     "ar": "إِنَّ لِكُلِّ نَبِيٍّ حَوَارِيًّا، وَإِنَّ حَوَارِيَّ الزُّبَيْرُ بْنُ العَوَّامِ",
-     "en": "Every Prophet has a hawari, a special helper, and my hawari is az-Zubayr ibn al-Awwam.",
+     "ar": "مَنْ يَأْتِينِي بِخَبَرِ الْقَوْمِ",
+     "en": "Who will bring me news of those people?",
      "by": "The Prophet ﷺ (Sahih al-Bukhari 2846)"
     },
     {
-     "ar": "فِدَاكَ أَبِي وَأُمِّي",
-     "en": "May my father and mother be your ransom!",
+     "ar": "إِنَّ لِكُلِّ نَبِيٍّ حَوَارِيًّا وَحَوَارِيَّ الزُّبَيْرُ",
+     "en": "Every prophet has a hawari, and my hawari is az-Zubayr.",
+     "by": "The Prophet ﷺ (Sahih al-Bukhari 2846)"
+    },
+    {
+     "ar": "فِدَاكَ أَبِي وَأُمِّي",
+     "en": "May my father and mother be given for you!",
      "by": "The Prophet ﷺ, to az-Zubayr (Sahih al-Bukhari 3720)"
     }
    ],
+   "kid": "A huge army stood around Madinah. It was dangerous to go out! The Prophet ﷺ asked: {q} I will, said az-Zubayr! The Prophet ﷺ asked again. I will, said az-Zubayr again! Then the Prophet ﷺ said: {q} Az-Zubayr rode out on his horse and came back with the news. The Prophet ﷺ was so pleased that he said: {q} People said this only to someone very dear.",
+   "adult": "In the days of the Trench the Prophet ﷺ needed to know what the other side was doing. He asked: {q} Az-Zubayr answered each time. Then he said: {q} The word is used in the Qur'an for the close helpers of the prophet Eesa عليه السلام. Az-Zubayr's small son Abdullah was in a fort with the women and children, and saw his father riding back and forth. That evening he told him so. \"Did you see me, my son?\" asked az-Zubayr. Then he told him what the Prophet ﷺ had said to him when he came back: {q}",
+   "word": [
+    "Hawari",
+    "A close and loyal helper."
+   ],
+   "think": "When could you be the first to say: I will do it?",
+   "pg": ""
+  },
+  {
+   "v": 8,
+   "when": "In Makkah, 8 AH, and on Mount Hira",
+   "title": "The flag and the mountain",
+   "art": "zh_banner",
+   "ssrc": "Sahih al-Bukhari 2976 and 4280; Ibn Sa'd 3/77; Sahih Muslim 2417; Siyar 1/53; al-Tirmidhi 3747",
+   "quotes": [
+    {
+     "ar": "هَا هُنَا أَمَرَكَ النَّبِيُّ ﷺ أَنْ تَرْكُزَ الرَّايَةَ",
+     "en": "Here the Prophet ﷺ told you to set up the flag.",
+     "by": "Al-Abbas, to az-Zubayr (Sahih al-Bukhari 2976)"
+    },
+    {
+     "ar": "اسْكُنْ حِرَاءُ! فَمَا عَلَيْكَ إِلاَّ نَبِيٌّ، أَوْ صِدِّيْقٌ، أَوْ شَهِيْدٌ",
+     "en": "Be still, Hira! There is no one on you but a prophet, a true believer or a martyr.",
+     "by": "The Prophet ﷺ, to the mountain (Siyar 1/53; the hadith is in Sahih Muslim 2417)"
+    }
+   ],
+   "kid": "The Muslims came back to Makkah, and the city opened its gates! Who carried the flag of the Prophet ﷺ? Az-Zubayr! He set it up on a hill called al-Hajun. Years later al-Abbas showed him the place. {q} Another time the Prophet ﷺ stood on Mount Hira with az-Zubayr and other close friends. The mountain shook! The Prophet ﷺ said to it: {q} And the mountain was told a true thing: one day az-Zubayr would be a martyr.",
+   "adult": "On the day Makkah was opened, the group around the Prophet ﷺ was the smallest of all, and az-Zubayr carried his flag. He ordered it to be set up at al-Hajun. Al-Abbas later said: {q} It is told, with a weak chain, that when all was calm the Prophet ﷺ wiped the dust from the faces of az-Zubayr and al-Miqdad with his own garment. Another hadith, which does not say when it happened, tells that he was on Mount Hira with Abu Bakr, Umar, Uthman, Ali, Talhah and az-Zubayr when the rock moved. He said: {q} Az-Zubayr is also one of the ten whom the Prophet ﷺ named as people of Paradise.",
+   "word": [
+    "Martyr",
+    "Someone who dies for the sake of Allah."
+   ],
+   "think": "What would you feel if you were given a flag to carry?",
+   "pg": ""
+  },
+  {
+   "v": 12,
+   "when": "In Madinah, after the time of the Prophet ﷺ",
+   "title": "Careful with every word",
+   "art": "ah_wood",
+   "ssrc": "Sahih al-Bukhari 107 and 1471; al-Tirmidhi 3356",
+   "quotes": [
+    {
+     "ar": "أَمَا إِنِّي لَمْ أُفَارِقْهُ، وَلَكِنْ سَمِعْتُهُ يَقُولُ: مَنْ كَذَبَ عَلَيَّ فَلْيَتَبَوَّأْ مَقْعَدَهُ مِنَ النَّارِ",
+     "en": "I never left him. But I heard him say: Whoever tells a lie about me, let him take his seat in the Fire.",
+     "by": "Az-Zubayr (Sahih al-Bukhari 107)"
+    },
+    {
+     "ar": "لَأَنْ يَأْخُذَ أَحَدُكُمْ حَبْلَهُ، فَيَأْتِيَ بِحُزْمَةِ الْحَطَبِ عَلَى ظَهْرِهِ فَيَبِيعَهَا، فَيَكُفَّ اللهُ بِهَا وَجْهَهُ، خَيْرٌ لَهُ مِنْ أَنْ يَسْأَلَ النَّاسَ، أَعْطَوْهُ أَوْ مَنَعُوهُ",
+     "en": "That one of you takes his rope, brings a bundle of firewood on his back and sells it, so that Allah saves him from begging, is better for him than asking people, whether they give to him or not.",
+     "by": "The Prophet ﷺ, told by az-Zubayr (Sahih al-Bukhari 1471)"
+    }
+   ],
+   "kid": "Az-Zubayr's son Abdullah was puzzled. Father, he asked, why do you not tell us many sayings of the Prophet ﷺ, as others do? Az-Zubayr said: {q} He was afraid of making even a small mistake! So he told only a few hadith. This is one of them: {q}",
+   "adult": "Abdullah had noticed that his father told far fewer hadith than some other Companions. It was not because he had been far away. Az-Zubayr said: {q} Those who told many hadith were careful too, but az-Zubayr chose to say little. One that he passed on is about honest work: {q} Another is about a question of his own. When the ayah came that people will be asked about their blessings (Surat al-Takathur 102:8), he asked which blessing that could be, when they had only dates and water. The Prophet ﷺ told him that it would come.",
+   "word": [
+    "Hadith",
+    "A report of what the Prophet ﷺ said or did."
+   ],
+   "think": "How can you be careful to tell only what is true?",
+   "pg": ""
+  },
+  {
+   "v": 15,
+   "when": "At al-Yarmuk, about 15 AH, and in Egypt, about 20 AH",
+   "title": "Scars and a ladder",
+   "art": "sz_yarmuk",
+   "ssrc": "Sahih al-Bukhari 3721 and 3973; al-Tirmidhi 3746; Futuh Misr, page 85",
+   "quotes": [
+    {
+     "ar": "فَكُنْتُ أُدْخِلُ أَصَابِعِي فِي تِلْكَ الضَّرَبَاتِ أَلْعَبُ وَأَنَا صَغِيرٌ",
+     "en": "I used to put my fingers into those scars and play, when I was little.",
+     "by": "Urwah, his son (Sahih al-Bukhari 3721)"
+    },
+    {
+     "ar": "مَا مِنِّي عُضْوٌ إِلَّا وَقَدْ جُرِحَ مَعَ رَسُولِ اللَّهِ ﷺ",
+     "en": "There is no part of me that was not wounded with the Messenger of Allah ﷺ.",
+     "by": "Az-Zubayr (al-Tirmidhi 3746, graded sound)"
+    }
+   ],
+   "kid": "At al-Yarmuk the Muslims faced a very big army. Az-Zubayr's friends said: if you charge, we will charge with you! He rode right through the enemy and back again, and was hurt on the shoulder. The wounds healed, but they left deep scars. His little son Urwah said: {q} Az-Zubayr once said: {q} In Egypt there was a strong fort that no one could open. It is told that he put up a ladder, climbed to the top and called out: Allahu akbar! Then the fort was opened.",
+   "adult": "At al-Yarmuk the Companions asked az-Zubayr to lead a charge. He broke through the lines and came out on the other side alone, then turned and came back. He was struck on the shoulder, near a scar that he already had from Badr. Urwah remembered: {q} The reports differ on which scars came from which battle. Az-Zubayr told his son Abdullah near the end of his life: {q} He also went to Egypt with the men whom Umar sent to help Amr ibn al-As. It is told that when the siege of the fort of Babylon grew long, he said that he would give himself to Allah, climbed a ladder and called out \"Allahu akbar\" from the wall. The others answered, and the gate was opened.",
+   "word": [
+    "Scar",
+    "A mark that stays on the skin after a wound has healed."
+   ],
+   "think": "What are you brave enough to try?",
+   "pg": ""
+  },
+  {
+   "v": 24,
+   "when": "In Madinah, from the end of 23 AH",
+   "title": "A man to trust",
+   "art": "ib_council",
+   "ssrc": "Sahih al-Bukhari 3700 and 3717; Siyar 1/55",
+   "quotes": [
+    {
+     "ar": "إِنَّهُ لَخَيْرُهُمْ مَا عَلِمْتُ، وَإِنْ كَانَ لَأَحَبَّهُمْ إِلَى رَسُولِ اللهِ ﷺ",
+     "en": "He is the best of them, as far as I know, and he was the dearest of them to the Messenger of Allah ﷺ.",
+     "by": "Uthman, about az-Zubayr (Sahih al-Bukhari 3717)"
+    },
+    {
+     "ar": "فَكَانَ يُنْفِقُ عَلَى الوَرَثَةِ مِنْ مَالِهِ، وَيَحْفَظُ أَمْوَالَهُمْ",
+     "en": "He used to spend on their families from his own money, and keep their money safe.",
+     "by": "Urwah, his son (Siyar 1/55)"
+    }
+   ],
+   "kid": "When Umar was dying, he named six men. One of them should be the next leader, because the Prophet ﷺ had been pleased with them all. Az-Zubayr was one of the six! But he did not ask to lead. He gave his place to Ali, and in the end Uthman was chosen. Uthman once said about az-Zubayr: {q} Many Companions asked him to look after their children's money when they died. {q}",
+   "adult": "The six were Ali, Uthman, az-Zubayr, Talhah, Sa'd and Abd al-Rahman ibn Awf. To make the choice easier, Abd al-Rahman asked three of them to step back, and az-Zubayr gave his say to Ali. Uthman became the caliph. Once, when Uthman was very ill, people suggested az-Zubayr to come after him. Uthman said: {q} Urwah tells that seven Companions, among them Uthman, Ibn Mas'ud and Abd al-Rahman ibn Awf, left their families' affairs in his hands. {q} Yet he never asked to be a governor or to collect taxes.",
+   "word": [
+    "Trust",
+    "To feel sure that someone will do what is right."
+   ],
+   "think": "What makes people trust someone?",
    "pg": ""
   },
   {
    "v": 36,
-   "when": "About 36 AH",
-   "title": "Leaving the fighting",
-   "art": "ad_road",
-   "kid": "After Uthman was killed, there was a sad time of fighting among the Muslims. Az-Zubayr was there at the start of the Battle of the Camel, but he remembered something the Prophet ﷺ had told him, and he left the battle and turned for home. On the way, a man attacked and killed him while he was praying. Ali was very sad, and said that az-Zubayr was a man who had defended the Prophet ﷺ.",
-   "adult": "In the trial after Uthman's death, az-Zubayr came to Basra and was present at the start of the Battle of the Camel in 36 AH, but, reminded by Ali of words of the Prophet ﷺ, withdrew from the fighting. He was killed on his way home by Amr ibn Jurmuz at Wadi as-Siba', reportedly while praying; when his sword was brought to Ali, Ali said it was a sword that had often driven grief from the face of the Messenger of Allah ﷺ. (Reports in the books of history.)",
-   "word": [
-    "Fitnah",
-    "A time of trial and confusion."
+   "when": "Near Basra, 36 AH",
+   "title": "The road home",
+   "art": "sz_road",
+   "ssrc": "Ibn Sa'd 3/81–84; Siyar 1/58–61; Musnad Ahmad 681",
+   "quotes": [
+    {
+     "ar": "إِنَّ لِكُلِّ نَبِيٍّ حَوَارِيًّا وَحَوَارِيَّ الزُّبَيْرُ",
+     "en": "Every prophet has a hawari, and my hawari is az-Zubayr.",
+     "by": "The Prophet ﷺ, repeated by Ali that day (Musnad Ahmad 681, graded good)"
+    }
    ],
+   "kid": "After Uthman was killed, there was a very sad time. Good people did not agree about what to do, and there was fighting near Basra. Az-Zubayr was there. But he left the fighting and turned his horse towards home. On the way, a man followed him and killed him. Ali wept for him. He remembered what the Prophet ﷺ had said: {q} Az-Zubayr was a martyr, just as the mountain had been told.",
+   "adult": "The Companions all wanted what was right, but they saw it differently, and the day known as the Camel was a grief to all of them. We speak of every one of them with respect. Az-Zubayr left before the end. Ibn Abbas had reminded him of his family tie with Ali. It is also told that Ali reminded him of something that the Prophet ﷺ had said. He was on his way home when a man named Ibn Jurmuz killed him in a valley called Wadi al-Siba. Ali would not welcome the killer. He said that he had heard the Prophet ﷺ say: {q} It is told that Ali held the sword of az-Zubayr and said how often it had driven worry from the face of the Messenger of Allah ﷺ. He sat and wept with his companions, and hoped that Allah would make them brothers in Paradise, with nothing bad left in their hearts (Surat al-Hijr 15:47).",
+   "word": [
+    "Grief",
+    "Deep sadness."
+   ],
+   "think": "What can you do when two people you love do not agree?",
+   "pg": ""
+  },
+  {
+   "v": 40,
+   "when": "In Madinah and at the Hajj, 36 to 40 AH",
+   "title": "Ask my Master",
+   "art": "ar_coins",
+   "ssrc": "Sahih al-Bukhari 3129",
+   "quotes": [
+    {
+     "ar": "لَا، وَلَكِنَّهُ سَلَفٌ، فَإِنِّي أَخْشَى عَلَيْهِ الضَّيْعَةَ",
+     "en": "No, let it be a loan, because I am afraid that it might get lost.",
+     "by": "Az-Zubayr, when people brought him money to keep (Sahih al-Bukhari 3129)"
+    },
+    {
+     "ar": "يَا بُنَيِّ إِنْ عَجَزْتَ عَنْهُ فِي شَيْءٍ فَاسْتَعِنْ عَلَيْهِ مَوْلَايَ",
+     "en": "My son, if you cannot pay some of it, ask my Master to help you.",
+     "by": "Az-Zubayr, to Abdullah (Sahih al-Bukhari 3129)"
+    },
+    {
+     "ar": "يَا مَوْلَى الزُّبَيْرِ اقْضِ عَنْهُ دَيْنَهُ",
+     "en": "O Master of az-Zubayr, pay his debt for him!",
+     "by": "Abdullah, in his dua (Sahih al-Bukhari 3129)"
+    }
+   ],
+   "kid": "People used to bring their money to az-Zubayr to keep it safe. He said: {q} If a loan is lost, you must still pay it back! So in the end he owed a great deal. On his last day he told his son Abdullah to pay it all. He said: {q} Who is your Master? asked Abdullah. Allah, said his father! So whenever it was hard, Abdullah said: {q} And Allah helped him. Every debt was paid, and there was plenty left for the family.",
+   "adult": "Az-Zubayr did not owe money because he had wasted it. When people wanted him to guard their savings, he said: {q} That way he had to give it back, whatever happened. On the morning of his last battle his greatest worry was this debt. He told Abdullah: {q} Abdullah did not understand until he asked who that was, and his father said: \"Allah.\" The debt came to two million and two hundred thousand. There was no gold or silver in the house, only land and houses. In every difficulty Abdullah prayed: {q} He sold land called al-Ghabah for far more than it had cost. Even when all was paid, he would not share out the rest. For four years he called out at the Hajj: whoever is owed anything by az-Zubayr, let him come to us! Only then did he divide what was left, and it was a very great sum.",
+   "word": [
+    "Loan",
+    "Money that you borrow and must give back."
+   ],
+   "think": "What do you do when something is too hard for you alone?",
    "pg": ""
   }
  ],
  "lessons": [
   {
-   "t": "Be first to help",
-   "d": "Az-Zubayr always stepped forward."
+   "t": "Be the first to help",
+   "d": "When the Prophet ﷺ asked, az-Zubayr said: I will."
   },
   {
-   "t": "Stand firm in faith",
-   "d": "He would not give up Islam."
+   "t": "Stand firm in what is true",
+   "d": "Even smoke could not make him leave Islam."
   },
   {
-   "t": "Step back from wrong",
-   "d": "He left the fighting."
+   "t": "Be careful with words",
+   "d": "He was afraid to make a mistake in a hadith."
+  },
+  {
+   "t": "Keep what people trust you with",
+   "d": "He made sure that no one could lose their money."
+  },
+  {
+   "t": "Ask Allah when it is hard",
+   "d": "His son called on the Master of az-Zubayr."
   }
  ],
  "quiz": [
   {
-   "q": "What did the Prophet ﷺ call az-Zubayr?",
+   "q": "Who was the mother of az-Zubayr?",
    "o": [
-    "His poet",
-    "His hawari, his special helper",
-    "His teacher",
-    "His guard"
-   ],
-   "a": 1,
-   "why": "He always volunteered."
-  },
-  {
-   "q": "Who was az-Zubayr's mother?",
-   "o": [
-    "Safiyyah, the Prophet's ﷺ aunt",
+    "Asma",
     "Khadijah",
-    "Aishah",
-    "Asma"
-   ],
-   "a": 0,
-   "why": "So he was the Prophet's ﷺ cousin."
-  },
-  {
-   "q": "What did az-Zubayr do at the Battle of the Camel?",
-   "o": [
-    "He led it",
-    "He ran to Syria",
-    "He left the fighting",
-    "He made a treaty"
+    "Safiyyah, the aunt of the Prophet ﷺ",
+    "Umm Salamah"
    ],
    "a": 2,
-   "why": "He remembered the Prophet's ﷺ words."
+   "why": "So az-Zubayr was the cousin of the Prophet ﷺ."
+  },
+  {
+   "q": "What did az-Zubayr give the Prophet ﷺ and Abu Bakr on the road to Madinah?",
+   "o": [
+    "White clothes",
+    "A horse",
+    "A bag of dates",
+    "A sword"
+   ],
+   "a": 0,
+   "why": "He was coming home from Sham with a caravan."
+  },
+  {
+   "q": "What did the Prophet ﷺ call az-Zubayr at the Trench?",
+   "o": [
+    "His poet",
+    "His teacher",
+    "His neighbour",
+    "His hawari"
+   ],
+   "a": 3,
+   "why": "A hawari is a close and loyal helper. Az-Zubayr offered each time the Prophet ﷺ asked."
+  },
+  {
+   "q": "Why did az-Zubayr tell only a few hadith?",
+   "o": [
+    "He had been far away",
+    "He was afraid of making a mistake",
+    "He had forgotten them all",
+    "No one asked him"
+   ],
+   "a": 1,
+   "why": "He had heard how serious it is to tell a lie about the Prophet ﷺ."
+  },
+  {
+   "q": "What did little Urwah play with?",
+   "o": [
+    "His father's flag",
+    "A yellow turban",
+    "The scars on his father's shoulder",
+    "A water skin"
+   ],
+   "a": 2,
+   "why": "They were from the battles of Badr and al-Yarmuk."
+  },
+  {
+   "q": "Who is \"the Master of az-Zubayr\"?",
+   "o": [
+    "Allah",
+    "Umar",
+    "Abu Bakr",
+    "An-Najashi"
+   ],
+   "a": 0,
+   "why": "Abdullah asked Allah to help him pay the debt, and Allah helped him."
   }
  ],
  "order": [
   {
-   "t": "A young believer",
-   "y": "About 13 BH"
+   "t": "The first sword",
+   "y": "About 12 BH"
   },
   {
-   "t": "\"My hawari\"",
-   "y": "About 5 AH"
+   "t": "White clothes",
+   "y": "1 AH"
   },
   {
-   "t": "Leaving the fighting",
-   "y": "About 36 AH"
+   "t": "My hawari",
+   "y": "5 AH"
+  },
+  {
+   "t": "Scars and a ladder",
+   "y": "About 15 AH"
+  },
+  {
+   "t": "Ask my Master",
+   "y": "36 to 40 AH"
   }
  ],
  "orderShow": [
-  1,
+  3,
   0,
-  2
- ],
- "src": "Fada'il al-Sahabah",
- "tnote": "Retold in simple words from Imam Ahmad ibn Hanbal's book فضائل الصحابة (Fada'il al-Sahabah, The Virtues of the Companions). The quotations used are ones that are also in Sahih al-Bukhari, Sahih Muslim or Musnad Ahmad; reports from the history books are marked. All dates are approximate."
+  4,
+  2,
+  1
+ ]
 }

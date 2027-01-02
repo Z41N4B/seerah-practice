@@ -6,158 +6,581 @@
  "died": 21,
  "noAge": true,
  "rad": "رضي الله عنه",
+ "src": "From Sahih al-Bukhari, Sahih Muslim, Musnad Ahmad, al-Mustadrak of al-Hakim, the Sira of Ibn Hisham, al-Waqidi's al-Maghazi, al-Bidayah wa al-Nihayah and Siyar A'lam al-Nubala",
+ "tnote": "Written from the classical books, in simple words: Sahih al-Bukhari (1468, 2731, 3673, 4262, 4265, 4280, 4339 and 5400), Sahih Muslim (983 and 2541), Musnad Ahmad (43, 15905, 16814, 16823, 19081 and 22551), al-Mustadrak (5299), Ibn Hisham (volume 2), al-Waqidi, al-Bidayah wa al-Nihayah and Siyar A'lam al-Nubala (1/366–384). The story of his brother's letter and his welcome in Madinah is famous, but it comes through al-Waqidi, who is weak in hadith. The speeches at Yarmuk come from Sayf, who is also weak. The reports about his wound at Hunayn and his cap have gaps in their chains. They are marked \"it is told\". The books do not agree on the year he became Muslim (7 or 8 AH), the year of Yarmuk (13 or 15 AH; most say 15), or where he died (most say Homs, some say Madinah). His year of birth is worked out from his age, about sixty. All dates are approximate.",
  "cover": {
   "art": "sd_sword",
-  "kid": "Meet Khalid ibn al-Walid, one of the greatest army leaders in history! At first he fought against the Muslims, but then he became Muslim, and the Prophet ﷺ called him: {q} Come and follow his story, one scene at a time.",
-  "adult": "Khalid ibn al-Walid of Banu Makhzum led the Quraysh cavalry at Uhud, then accepted Islam before the opening of Makkah. From Mu'tah onward he commanded Muslim armies with unmatched skill, in the wars after the Prophet ﷺ and in Iraq and Syria. The Prophet ﷺ said of him at Mu'tah: {q}",
+  "quotes": [],
+  "kid": "Meet Khalid ibn al-Walid, one of the greatest army leaders in history! At first he fought against the Muslims. Then Allah guided his heart, and the Prophet ﷺ called him one of the swords of Allah. Come and follow his story.",
+  "adult": "Khalid ibn al-Walid of Banu Makhzum led the horsemen of Quraysh against the Muslims, and then became one of Islam's best-known commanders. The Prophet ﷺ called him one of the swords of Allah. His story is also about changing your mind, putting mistakes right, and serving just as well when someone else is chosen to lead.",
   "facts": [
-   "A leader of Quraysh's horsemen at Uhud",
-   "Became Muslim in 8 AH",
    "Called the Sword of Allah",
-   "Never lost a battle, the books say"
-  ],
-  "quotes": [
-   {
-    "ar": "حَتَّى أَخَذَ الرَّايَةَ سَيْفٌ مِنْ سُيُوفِ اللَّهِ، حَتَّى فَتَحَ اللَّهُ عَلَيْهِمْ",
-    "en": "Until the banner was taken by one of the swords of Allah, and Allah gave them victory.",
-    "by": "The Prophet ﷺ, on the day of Mu'tah (Sahih al-Bukhari 4262)"
-   }
+   "From Banu Makhzum, a clan of Quraysh",
+   "Nephew of Maymunah, the wife of the Prophet ﷺ",
+   "Never beaten in battle, says Ibn Kathir"
   ]
  },
  "scenes": [
   {
    "v": 3,
-   "when": "About 3 AH (worked out: Uhud)",
-   "title": "On the other side",
+   "when": "Makkah, and then Uhud in 3 AH",
+   "title": "The best rider of Quraysh",
    "art": "ar_uhud",
-   "kid": "Khalid was a brilliant horseman from a rich family of Makkah. At the Battle of Uhud, he was fighting against the Muslims. When the archers left their hill, Khalid saw the gap and led his horsemen round behind the Muslims. It was a hard day for the Muslims. Nobody knew then that Khalid would one day become one of Islam's greatest heroes.",
-   "adult": "At Uhud, Khalid commanded the right wing of the Quraysh cavalry. When the archers left their post on the hill, he seized the moment and charged the Muslims from the rear, turning the course of the battle. (Reports in the books of seerah.)",
-   "word": [
-    "Hidayah",
-    "Guidance: Allah can guide anyone."
-   ],
-   "pg": ""
-  },
-  {
-   "v": 8,
-   "when": "About 8 AH (worked out: before the opening of Makkah)",
-   "title": "Becoming Muslim",
-   "art": "ad_road",
-   "kid": "Khalid began to think hard about Islam. He saw that the Prophet ﷺ was always helped by Allah. So, before Makkah was opened, he travelled to Madinah with Amr ibn al-As and became Muslim. The Prophet ﷺ was very happy, and said he had always hoped Khalid's good sense would lead him to Islam.",
-   "adult": "In the year before the opening of Makkah, Khalid set out for Madinah and on the way met Amr ibn al-As and Uthman ibn Talhah, all three going to accept Islam. The Prophet ﷺ welcomed him, saying he had seen in him a good mind that he hoped would lead him to good. (Reports in the books of seerah.)",
-   "word": [
-    "Tawbah",
-    "Turning back to Allah."
-   ],
-   "pg": ""
-  },
-  {
-   "v": 8,
-   "when": "About 8 AH (worked out: Mu'tah)",
-   "title": "The Sword of Allah",
-   "art": "ms2_banner",
-   "kid": "Soon after, the Muslims fought a huge Roman army at Mu'tah. Their three leaders, Zayd, Ja'far and Abdullah ibn Rawahah, were all martyred, one after another. Then Khalid took the banner and led the Muslims safely through. In Madinah, the Prophet ﷺ told the people what had happened, with tears in his eyes: {q} The Prophet ﷺ also defended Khalid once, saying he had given his armour and weapons for the sake of Allah.",
-   "adult": "At Mu'tah, when Zayd, Ja'far and Ibn Rawahah had fallen in turn, the Muslims chose Khalid, who regrouped the army and brought it back. The Prophet ﷺ announced their deaths in Madinah before the news arrived, his eyes streaming: {q} Once, when it was said that Khalid had withheld zakah, he said: you wrong Khalid; he has dedicated his armour and equipment in the way of Allah (Sahih Muslim 983).",
-   "word": [
-    "Sayf",
-    "A sword."
-   ],
+   "ssrc": "al-Isabah 2/215; al-Bidayah 10/135; al-Waqidi's al-Maghazi 1/232",
    "quotes": [
     {
-     "ar": "حَتَّى أَخَذَ الرَّايَةَ سَيْفٌ مِنْ سُيُوفِ اللَّهِ، حَتَّى فَتَحَ اللَّهُ عَلَيْهِمْ",
-     "en": "Until the banner was taken by one of the swords of Allah, and Allah gave them victory.",
-     "by": "The Prophet ﷺ, on the day of Mu'tah (Sahih al-Bukhari 4262)"
+     "ar": "نَظَرَ خَالِدُ بْنُ الْوَلِيدِ إلَى خَلَاءِ الْجَبَلِ وَقِلّةِ أَهْلِهِ، فَكَرّ بِالْخَيْلِ وَتَبِعَهُ عِكْرِمَةُ فِي الْخَيْلِ",
+     "en": "Khalid ibn al-Walid saw that the hill was empty and that few people were on it. So he turned back with the horses, and Ikrimah followed him with the horses.",
+     "by": "Rafi ibn Khadij, about Uhud, as it is told (al-Waqidi 1/232)"
     }
    ],
+   "kid": "Khalid grew up in a rich and important family in Makkah. He was strong! It is told that he and Umar once wrestled when they were boys, and Umar's leg was broken. It got better again. Khalid became the leader of the horsemen of Quraysh. At Uhud he was fighting against the Muslims. Most of the Muslim archers left their hill too early, and Khalid saw it at once. {q} It became a very hard day for the Muslims.",
+   "adult": "Khalid's clan, Banu Makhzum, was one of the great clans of Quraysh, and he was in charge of its horsemen. His mother was a sister of Maymunah and of Umm al-Fadl, the wife of al-Abbas. There is a story, with a weak chain, that he and Umar wrestled as boys and that Umar's leg was broken and then healed. At Uhud he led the right side of the horsemen against the Muslims. The Prophet ﷺ had told the archers to stay on their hill, but most of them left it when they thought the battle was won. Khalid noticed. {q} That changed the battle. Nobody knew then that this man would one day give his skill to Islam.",
+   "word": [
+    "Cavalry",
+    "Soldiers who ride horses."
+   ],
+   "think": "What are you good at, and how could you use it to help others?",
+   "pg": ""
+  },
+  {
+   "v": 6,
+   "when": "Near al-Hudaybiyyah, 6 AH",
+   "title": "Dust on the road",
+   "art": "us_split",
+   "ssrc": "Sahih al-Bukhari 2731; al-Bidayah 6/405",
+   "quotes": [
+    {
+     "ar": "إِنَّ خَالِدَ بْنَ الْوَلِيدِ بِالْغَمِيمِ، فِي خَيْلٍ لِقُرَيْشٍ طَلِيعَةً، فَخُذُوا ذَاتَ الْيَمِينِ",
+     "en": "Khalid ibn al-Walid is at al-Ghamim with horsemen of Quraysh, watching the road. So take the way to the right.",
+     "by": "The Prophet ﷺ (Sahih al-Bukhari 2731)"
+    },
+    {
+     "ar": "فَلَيْسَ فِي مَوْطِنٍ أَشْهَدُهُ إِلَّا أَنْصَرِفُ وَأَنَا أَرَى فِي نَفْسِي أَنِّي مَوْضِعٌ فِي غَيْرِ شَيْءٍ، وَأَنَّ مُحَمَّدًا سَيَظْهَرُ",
+     "en": "There was no battle I went to without leaving it feeling that I was on the wrong side, and that Muhammad would win.",
+     "by": "Khalid, years later, as it is told (al-Bidayah 6/405)"
+    }
+   ],
+   "kid": "The Prophet ﷺ and his Companions were travelling to Makkah for Umrah, not to fight. Quraysh sent Khalid with horsemen to watch the road. But the Prophet ﷺ knew! He said: {q} Khalid did not notice them until he saw the dust of their army. He galloped back to warn Quraysh. It is told that Khalid was starting to wonder. He said: {q}",
+   "adult": "In 6 AH the Prophet ﷺ set out for Umrah. Khalid was sent ahead with horsemen of Quraysh. The Prophet ﷺ told his Companions: {q} They took another path, and Khalid knew nothing until he saw the dust they raised. Then he rode off quickly to warn Quraysh. It is told that Khalid had also watched the Muslims praying and had thought of attacking, but he saw how they guarded one another in the prayer, and he said to himself that this man was protected. Later he spoke about those years: {q}",
+   "word": [
+    "Umrah",
+    "A visit to the Ka'bah to worship Allah, at any time of the year."
+   ],
+   "think": "Have you ever felt that you were on the wrong side?",
+   "pg": ""
+  },
+  {
+   "v": 7,
+   "when": "Makkah, 7 AH",
+   "title": "A letter from his brother",
+   "art": "ub_letter",
+   "ssrc": "al-Bidayah 6/406; al-Waqidi 2/746–747",
+   "quotes": [
+    {
+     "ar": "أَيْنَ خَالِدٌ",
+     "en": "Where is Khalid?",
+     "by": "The Prophet ﷺ, as it is told (al-Bidayah 6/406)"
+    },
+    {
+     "ar": "فَاسْتَدْرِكْ يَا أَخِي مَا قَدْ فَاتَكَ، فَقَدْ فَاتَكَ مَوَاطِنُ صَالِحَةٌ",
+     "en": "My brother, catch up with what you have missed, for you have missed many good things.",
+     "by": "His brother al-Walid, in the letter, as it is told (al-Bidayah 6/406)"
+    }
+   ],
+   "kid": "A year later the Prophet ﷺ came to Makkah for Umrah. Khalid went away, because he did not want to see it. His brother al-Walid was already a Muslim. He looked for Khalid and could not find him, so he left him a letter. It is told that the letter said the Prophet ﷺ had asked: {q} It also said: {q} Khalid was so happy that the Prophet ﷺ had asked about him! Now he wanted to go to Madinah.",
+   "adult": "Khalid's brother, al-Walid ibn al-Walid, had become Muslim before him. It is told that when he could not find Khalid, he wrote that nothing surprised him more than a man with such a good mind staying away from Islam. He told him that the Prophet ﷺ had asked: {q} and had said that a man like him could not fail to understand Islam, and that the Muslims would put him forward before others. The letter ended: {q} Khalid also dreamed that he left a narrow, dry land for a wide, green one. Later Abu Bakr told him what it meant: the narrow place was his old life, and the way out was Islam.",
+   "word": [
+    "Guidance",
+    "When Allah shows someone the right way."
+   ],
+   "think": "Who could you send a kind message to today?",
+   "pg": ""
+  },
+  {
+   "v": 8,
+   "when": "On the road to Madinah, about 8 AH",
+   "title": "Three travellers",
+   "art": "hd_road",
+   "ssrc": "The Sira of Ibn Hisham 2/277–278; al-Bidayah 6/407–408",
+   "quotes": [
+    {
+     "ar": "وَإِنَّ الرَّجُلَ لَنَبِيٌّ، أَذْهَبُ وَاَللَّهِ فَأُسْلِمَ، فَحَتَّى مَتَى",
+     "en": "The man really is a prophet. By Allah, I am going to become Muslim. How long should I wait?",
+     "by": "Khalid, to Amr ibn al-As (Ibn Hisham 2/278)"
+    },
+    {
+     "ar": "الْحَمْدُ لِلَّهِ الَّذِي هَدَاكَ، قَدْ كُنْتُ أَرَى لَكَ عَقْلًا رَجَوْتُ أَنْ لَا يُسْلِمَكَ إِلَّا إِلَى خَيْرٍ",
+     "en": "Praise be to Allah, who guided you. I used to see that you had a good mind, and I hoped that it would lead you only to good.",
+     "by": "The Prophet ﷺ, as it is told (al-Bidayah 6/408)"
+    }
+   ],
+   "kid": "Khalid set out for Madinah. On the way he met Amr ibn al-As. \"Where are you going?\" asked Amr. Khalid said: {q} Amr was going for the same reason! Uthman ibn Talhah was with them too. It is told that the Prophet ﷺ was happy when he heard they were coming, and kept smiling at Khalid until he stood in front of him. Khalid said the words of faith. The Prophet ﷺ said: {q}",
+   "adult": "Amr ibn al-As told this story himself: a little before the opening of Makkah, he met Khalid on the road. Khalid said: {q} They came to Madinah with Uthman ibn Talhah, and Khalid was the first to give his pledge. In Khalid's own account, as it is told, he put on good clothes and hurried, and the Prophet ﷺ smiled at him from the moment he saw him. He said: {q} Khalid was worried about the battles he had fought against the Muslims, and asked the Prophet ﷺ to pray that Allah would forgive him. He was told that Islam wipes out what came before it, and the Prophet ﷺ made dua for him by name.",
+   "word": [
+    "Pledge",
+    "A serious promise."
+   ],
+   "think": "What good thing have you been waiting too long to do?",
+   "pg": ""
+  },
+  {
+   "v": 8,
+   "when": "Mu'tah, in al-Sham, 8 AH",
+   "title": "The Sword of Allah",
+   "art": "zh_mutah",
+   "ssrc": "Sahih al-Bukhari 4262 and 4265; Musnad Ahmad 22551",
+   "quotes": [
+    {
+     "ar": "حَتَّى أَخَذَ الرَّايَةَ سَيْفٌ مِنْ سُيُوفِ اللهِ، حَتَّى فَتَحَ اللهُ عَلَيْهِمْ",
+     "en": "Until the banner was taken by one of the swords of Allah, and Allah gave them victory.",
+     "by": "The Prophet ﷺ (Sahih al-Bukhari 4262)"
+    },
+    {
+     "ar": "اللهُمَّ هُوَ سَيْفٌ مِنْ سُيُوفِكَ فَانْصُرْهُ",
+     "en": "O Allah, he is one of Your swords, so help him.",
+     "by": "The Prophet ﷺ (Musnad Ahmad 22551, graded sound)"
+    },
+    {
+     "ar": "لَقَدِ انْقَطَعَتْ فِي يَدِي يَوْمَ مُؤْتَةَ تِسْعَةُ أَسْيَافٍ، فَمَا بَقِيَ فِي يَدِي إِلَّا صَفِيحَةٌ يَمَانِيَةٌ",
+     "en": "On the day of Mu'tah nine swords broke in my hand. Only a wide sword from Yemen was left in my hand.",
+     "by": "Khalid (Sahih al-Bukhari 4265)"
+    }
+   ],
+   "kid": "Soon Khalid was in the Muslim army. At Mu'tah they met a huge army. The three leaders, Zayd, Ja'far and Abdullah ibn Rawahah, were martyred one after another. Who would lead now? Khalid took the banner. Far away in Madinah, the Prophet ﷺ told the people about it, with tears in his eyes: {q} He made dua: {q} From that day Khalid was called the Sword of Allah. Khalid had fought very hard. He said: {q}",
+   "adult": "Khalid had been a Muslim for only a few months, and he went to Mu'tah as an ordinary soldier. The Prophet ﷺ had named three leaders, and all three were martyred. Khalid was not one of those named, but he took the banner when the army had no one to lead it. Before any messenger reached Madinah, the Prophet ﷺ told the people of the three deaths, his eyes full of tears: {q} In another report he prayed: {q} Khalid brought the army home. He remembered that day: {q}",
+   "word": [
+    "Banner",
+    "A flag that soldiers follow."
+   ],
+   "think": "When have you stepped forward because someone had to help?",
+   "pg": ""
+  },
+  {
+   "v": 8,
+   "when": "Makkah and Nakhlah, 8 AH",
+   "title": "Back to Makkah",
+   "art": "zh_dawn",
+   "ssrc": "Sahih al-Bukhari 4280; the Sira of Ibn Hisham 2/407; al-Bidayah 6/607–608",
+   "quotes": [
+    {
+     "ar": "يَا عُزَّ كُفْرَانَكِ لَا سُبْحَانَكِ … إِنِّي رَأَيْتُ اللَّهَ قَدْ أَهَانَكِ",
+     "en": "O Uzza, I do not believe in you, and I do not praise you! I have seen that Allah has made you low.",
+     "by": "Khalid, as it is told (al-Bidayah 6/608)"
+    }
+   ],
+   "kid": "Once, Khalid had ridden out to keep the Prophet ﷺ away from Makkah. Now he came home as a Muslim! The Prophet ﷺ sent him into the city by one road and went in by another. There was only a little fighting, and then Makkah was open. Near the city stood a house for an idol called al-Uzza. The Prophet ﷺ sent Khalid to take it down. It is told that he said: {q}",
+   "adult": "At the opening of Makkah the Prophet ﷺ gave Khalid part of the army and sent him in by a different road from his own. Some men tried to stop Khalid's group, and there was a short fight in which two of his riders were martyred. Then the Prophet ﷺ sent him to Nakhlah, where Quraysh and other tribes had honoured the idol al-Uzza. Khalid had grown up among people who swore by its name. Now he pulled down its house, and it is told that he said: {q}",
+   "word": [
+    "Idol",
+    "A statue or thing that people worship instead of Allah."
+   ],
+   "think": "What would it feel like to come home as a changed person?",
+   "pg": ""
+  },
+  {
+   "v": 8,
+   "when": "South of Makkah, 8 AH",
+   "title": "A mistake put right",
+   "art": "tl_dishes",
+   "ssrc": "Sahih al-Bukhari 4339; the Sira of Ibn Hisham 2/428–431; al-Bidayah 6/600",
+   "quotes": [
+    {
+     "ar": "اللَّهُمَّ إِنِّي أَبْرَأُ إِلَيْكَ مِمَّا صَنَعَ خَالِدٌ مَرَّتَيْنِ",
+     "en": "\"O Allah, I tell You that I had no part in what Khalid has done.\" He said it twice.",
+     "by": "The Prophet ﷺ, told by Ibn Umar (Sahih al-Bukhari 4339)"
+    },
+    {
+     "ar": "أَصَبْتَ وَأَحْسَنْتَ",
+     "en": "You did right, and you did well.",
+     "by": "The Prophet ﷺ, to Ali, as it is told (al-Bidayah 6/600)"
+    }
+   ],
+   "kid": "The Prophet ﷺ sent Khalid to a tribe called Banu Jadhimah, to invite them to Islam. They wanted to say \"We have become Muslim\", but they used the wrong word. Khalid did not understand that they meant it. He fought them, and some of them died. That was a terrible mistake. Ibn Umar was there, and he would not do what Khalid ordered. When the Prophet ﷺ heard, he lifted his hands and said: {q} It is told that he sent Ali with money to pay the people for everything they had lost. He told Ali: {q}",
+   "adult": "Even great people can make serious mistakes, and our books do not hide it. Banu Jadhimah did not know how to say \"we have become Muslim\". They said \"saba'na\", which means \"we have changed our religion\". Khalid did not accept this, and people lost their lives. Ibn Umar and his friends refused to harm their prisoners. The Prophet ﷺ raised his hands: {q} It is told that he then sent Ali, who paid for every life and every loss, even a dog's drinking bowl. Ali gave them the money that was left over as well, in case something had been forgotten. The Prophet ﷺ said: {q} Al-Dhahabi says that Khalid had acted on his own judgement. The Prophet ﷺ still trusted him to lead after this.",
+   "word": [
+    "Compensation",
+    "Something you pay to make up for a loss."
+   ],
+   "think": "How can you put it right when your mistake hurts someone?",
+   "pg": ""
+  },
+  {
+   "v": 8.5,
+   "when": "Madinah; the books give no year",
+   "title": "Making up with Ammar",
+   "art": "zh_door",
+   "ssrc": "Musnad Ahmad 16814; Sahih al-Bukhari 3673; Sahih Muslim 2541",
+   "quotes": [
+    {
+     "ar": "مَنْ عَادَى عَمَّارًا، عَادَاهُ اللهُ، وَمَنْ أَبْغَضَ عَمَّارًا أَبْغَضَهُ اللهُ",
+     "en": "Whoever is an enemy to Ammar, Allah is an enemy to him. Whoever hates Ammar, Allah hates him.",
+     "by": "The Prophet ﷺ (Musnad Ahmad 16814, graded sound)"
+    },
+    {
+     "ar": "فَخَرَجْتُ، فَمَا كَانَ شَيْءٌ أَحَبَّ إِلَيَّ مِنْ رِضَا عَمَّارٍ، فَلَقِيتُهُ فَرَضِيَ",
+     "en": "I went out, and there was nothing I wanted more than for Ammar to be pleased with me. I met him, and he was pleased.",
+     "by": "Khalid (Musnad Ahmad 16814, graded sound)"
+    },
+    {
+     "ar": "لَا تَسُبُّوا أَصْحَابِي، فَلَوْ أَنَّ أَحَدَكُمْ أَنْفَقَ مِثْلَ أُحُدٍ ذَهَبًا، مَا بَلَغَ مُدَّ أَحَدِهِمْ وَلَا نَصِيفَهُ",
+     "en": "Do not speak badly of my Companions. If one of you gave gold as big as Mount Uhud, it would not be as much as a small measure given by one of them, or even half of it.",
+     "by": "The Prophet ﷺ (Sahih al-Bukhari 3673)"
+    }
+   ],
+   "kid": "Khalid once had an argument with Ammar, and he said hard words to him. Ammar cried. The Prophet ﷺ said: {q} Khalid was so sorry! He said: {q} Another time he spoke badly to Abd al-Rahman ibn Awf. The Prophet ﷺ taught everyone: {q}",
+   "adult": "Khalid told this story about himself. He and Ammar ibn Yasir had argued, and he had been harsh, even in front of the Prophet ﷺ. Ammar wept. The Prophet ﷺ lifted his head and said: {q} Khalid changed at once. He said: {q} Sahih Muslim tells that there was also a quarrel between Khalid and Abd al-Rahman ibn Awf, one of the very first Muslims, and that Khalid spoke ill of him. The Prophet ﷺ said: {q} Those who believed and gave in the hardest early years have a special place, and Khalid learned to honour it.",
+   "word": [
+    "Companion",
+    "A Muslim who met the Prophet ﷺ."
+   ],
+   "think": "Is there someone you should make up with?",
+   "pg": ""
+  },
+  {
+   "v": 9,
+   "when": "At Maymunah's home in Madinah; no year is given",
+   "title": "Dinner with his aunt",
+   "art": "sd_bowl",
+   "ssrc": "Sahih al-Bukhari 5400",
+   "quotes": [
+    {
+     "ar": "فَقَالَ خَالِدٌ: أَحَرَامٌ هُوَ؟ قَالَ: لَا، وَلَكِنَّهُ لَا يَكُونُ بِأَرْضِ قَوْمِي، فَأَجِدُنِي أَعَافُهُ",
+     "en": "Khalid said, \"Is it forbidden?\" He said, \"No, but it is not found in the land of my people, so I do not care for it.\"",
+     "by": "Khalid, about the Prophet ﷺ (Sahih al-Bukhari 5400)"
+    }
+   ],
+   "kid": "Maymunah, the wife of the Prophet ﷺ, was Khalid's aunt. One day he was at her home when roasted desert lizard was served. The Prophet ﷺ was about to eat. Then someone told him what it was, and he took his hand back. Khalid asked a good question: {q} So Khalid ate it, and the Prophet ﷺ watched him and did not stop him.",
+   "adult": "Khalid remembered a family meal with the Prophet ﷺ at the home of his aunt Maymunah. When the Prophet ﷺ was told that the roasted meat was desert lizard, he held back his hand. {q} Khalid ate while the Prophet ﷺ looked on. Scholars learn from this that the food is allowed, and that it is fine not to like something. The Prophet ﷺ did not blame the food, and he did not stop Khalid from enjoying it.",
+   "word": [
+    "Halal",
+    "Allowed in Islam."
+   ],
+   "think": "What do you ask when you are not sure if something is allowed?",
+   "pg": ""
+  },
+  {
+   "v": 9,
+   "when": "Hunayn in 8 AH, and Madinah",
+   "title": "Given to Allah",
+   "art": "sd_jubba",
+   "ssrc": "Sahih Muslim 983; Sahih al-Bukhari 1468; Musnad Ahmad 19081; al-Tirmidhi 3846",
+   "quotes": [
+    {
+     "ar": "مَنْ يَدُلُّ عَلَى رَحْلِ خَالِدِ بْنِ الْوَلِيدِ",
+     "en": "Who will show me where Khalid ibn al-Walid is resting?",
+     "by": "The Prophet ﷺ, after Hunayn, as it is told (Musnad Ahmad 19081)"
+    },
+    {
+     "ar": "وَأَمَّا خَالِدٌ فَإِنَّكُمْ تَظْلِمُونَ خَالِدًا. قَدِ احْتَبَسَ أَدْرَاعَهُ وَأَعْتَادَهُ فِي سَبِيلِ اللَّهِ",
+     "en": "As for Khalid, you are being unfair to Khalid. He has given his armour and his equipment for the sake of Allah.",
+     "by": "The Prophet ﷺ (Sahih Muslim 983)"
+    },
+    {
+     "ar": "نِعْمَ عَبْدُ اللَّهِ خَالِدُ بْنُ الوَلِيدِ، سَيْفٌ مِنْ سُيُوفِ اللَّهِ",
+     "en": "What a good servant of Allah Khalid ibn al-Walid is! He is one of the swords of Allah.",
+     "by": "The Prophet ﷺ (al-Tirmidhi 3846, graded sound by al-Albani)"
+    }
+   ],
+   "kid": "At the battle of Hunayn Khalid was wounded. It is told that the Prophet ﷺ walked among the people asking: {q} He found Khalid leaning on his saddle, and looked at his wound. Later, some people said that Khalid would not pay his zakah. The Prophet ﷺ spoke up for him: {q} Khalid had already given his things away! One day, when Khalid walked past, the Prophet ﷺ said: {q}",
+   "adult": "It is told that after Hunayn, when everyone had gone back to rest, the Prophet ﷺ went from place to place asking: {q} A boy ran ahead of him, calling out the same question, until they found Khalid leaning against his saddle. Another time, a man collecting zakah was told that Khalid had refused to pay. The Prophet ﷺ answered: {q} Khalid had set these things aside for Allah, so they were no longer his own wealth to pay zakah on. Abu Hurayrah was once asked who each person passing by was. When it was Khalid, the Prophet ﷺ said: {q}",
+   "word": [
+    "Zakah",
+    "The part of their money that Muslims must give to people in need."
+   ],
+   "think": "When could you speak up for someone who is being blamed unfairly?",
+   "pg": ""
+  },
+  {
+   "v": 9,
+   "when": "Dumat al-Jandal in 9 AH; Najran in 10 AH",
+   "title": "A king and a teacher",
+   "art": "sf_fort",
+   "ssrc": "The Sira of Ibn Hisham 2/526 and 592–594",
+   "quotes": [
+    {
+     "ar": "إنَّكَ سَتَجِدُهُ يَصِيدُ الْبَقَرَ",
+     "en": "You will find him hunting wild cattle.",
+     "by": "The Prophet ﷺ, as it is told (Ibn Hisham 2/526)"
+    },
+    {
+     "ar": "فَأَقَامَ فِيهِمْ خَالِدٌ يُعَلِّمُهُمْ الْإِسْلَامَ وَكِتَابَ اللَّهِ وَسُنَّةَ نَبِيِّهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ",
+     "en": "Khalid stayed among them, teaching them Islam, the Book of Allah and the way of His Prophet ﷺ.",
+     "by": "Ibn Ishaq, as it is told (Ibn Hisham 2/592)"
+    }
+   ],
+   "kid": "The Prophet ﷺ sent Khalid to Ukaydir, the king of Dumah, who lived in a strong fort. It is told that he said: {q} And that is what happened! On a bright moonlit night, wild cattle came and rubbed their horns on the gate. The king rode out to hunt them, and met Khalid's riders. The Prophet ﷺ made peace with him and let him go home. The next year Khalid went to Najran. He invited the people to Islam, and they said yes. There was no fighting at all. {q}",
+   "adult": "During the journey to Tabuk, the Prophet ﷺ sent Khalid to Ukaydir, the Christian king of Dumat al-Jandal. It is told that he said: {q} The king and his wife were on their roof in the moonlight when wild cattle came to the gate of the fort. He went out after them, and Khalid's riders were there. He was brought to the Prophet ﷺ, who spared his life, made a peace agreement with him and let him go home. In 10 AH Khalid was sent to Banu al-Harith ibn Ka'b at Najran. He was told to invite them to Islam for three days before anything else. They accepted. {q} Then he wrote to the Prophet ﷺ and asked what to do next, and brought their leaders to Madinah.",
+   "word": [
+    "Peace agreement",
+    "A promise between two sides not to fight."
+   ],
+   "think": "What is something you could teach someone else?",
+   "pg": ""
+  },
+  {
+   "v": 11,
+   "when": "Madinah and al-Yamamah, 11–12 AH",
+   "title": "Abu Bakr's commander",
+   "art": "sd_banner",
+   "ssrc": "Musnad Ahmad 43; al-Bidayah 9/469 and 10/132",
+   "quotes": [
+    {
+     "ar": "نِعْمَ عَبْدُ اللهِ وَأَخُو الْعَشِيرَةِ خَالِدُ بْنُ الْوَلِيدِ، وَسَيْفٌ مِنْ سُيُوفِ اللهِ",
+     "en": "What a good servant of Allah and brother of his people Khalid ibn al-Walid is! He is one of the swords of Allah.",
+     "by": "Abu Bakr, telling what he heard from the Prophet ﷺ (Musnad Ahmad 43, graded sound)"
+    },
+    {
+     "ar": "وَكُلُّ بَنِي أَبٍ عَلَى رَايَتِهِمْ، يُقَاتِلُونَ تَحْتَهَا، حَتَّى يَعْرِفَ النَّاسُ مِنْ أَيْنَ يُؤْتَوْنَ",
+     "en": "Each family was under its own banner and fought beneath it, so that people would know where the danger was coming from.",
+     "by": "Ibn Kathir (al-Bidayah 9/469)"
+    }
+   ],
+   "kid": "The Prophet ﷺ passed away, and Abu Bakr became the leader. Some tribes turned against the Muslims, and a man called Musaylimah falsely said that he was a prophet. Abu Bakr gave the banner to Khalid. He told everyone what he had heard the Prophet ﷺ say: {q} At al-Yamamah the Muslims were pushed back at first. So Khalid made a new plan. {q} Now everyone stood firm, and Allah gave them victory.",
+   "adult": "After the Prophet ﷺ passed away, Abu Bakr chose Khalid to face the tribes that had turned away from Islam. He said that he had heard the Prophet ﷺ say: {q} The hardest battle was at al-Yamamah, against Musaylimah, who claimed to be a prophet. The Muslims were driven back. Anas said that when things were hard, Khalid would look down for a while, and then look up at the sky for a while, before he spoke. Khalid put the Emigrants, the Ansar and the desert tribes in separate groups. {q} They held on with great patience until Allah gave them victory. Many who knew the Qur'an were martyred there, and after this Abu Bakr had the Qur'an gathered in one book.",
+   "word": [
+    "Strategy",
+    "A clever plan for reaching a goal."
+   ],
+   "think": "What do you do first when a plan is not working?",
+   "pg": ""
+  },
+  {
+   "v": 13,
+   "when": "Iraq, and the desert to al-Sham, 12–13 AH",
+   "title": "Across the empty desert",
+   "art": "sz_road",
+   "ssrc": "al-Bidayah 9/549–550; Siyar 1/375–376",
+   "quotes": [
+    {
+     "ar": "مَنَعَنِي الجِهَادُ كَثِيْراً مِنَ القِرَاءةِ",
+     "en": "Jihad kept me from much reciting of the Qur'an.",
+     "by": "Khalid, heard by Qays ibn Abi Hazim (Siyar 1/375–376)"
+    },
+    {
+     "ar": "عِنْدَ الصَّبَاحِ يَحْمَدُ الْقَوْمُ السُّرَى",
+     "en": "In the morning, people are glad that they travelled by night.",
+     "by": "Khalid, as it is told (al-Bidayah 9/550)"
+    }
+   ],
+   "kid": "Abu Bakr sent Khalid to Iraq, and many towns there made peace with him. He led the army, but he was humble. He wished that he knew more of the Qur'an. He said: {q} Then a letter came: the Muslims in al-Sham need help, hurry! The quick way was through a desert with almost no water. A guide called Rafi showed them the way. They went on for five days. It is told that they travelled all night to reach one special tree by morning, and they did! Khalid said: {q}",
+   "adult": "In Iraq the city of al-Hirah and many other places made agreements with Khalid. He also spoke openly about what he had missed: {q} Then Abu Bakr told him to leave another commander in Iraq and bring his men to help the armies in al-Sham. Khalid chose a path that, Ibn Kathir says, no one had taken before, across the dry land of al-Samawah. His guide was Rafi ibn Umayrah. It is told that they crossed it in five days, and that someone warned them they must reach a certain tree by morning or they would not live. They travelled through the night and came to it at dawn. Khalid said: {q} It became a well-known Arabic saying: hard work feels good when you see what it has brought.",
+   "word": [
+    "Jihad",
+    "Working hard for the sake of Allah. Here it means serving in the army."
+   ],
+   "think": "What hard work were you glad about afterwards?",
+   "pg": ""
+  },
+  {
+   "v": 13,
+   "when": "Al-Sham, in the time of Umar, from 13 AH",
+   "title": "A new commander",
+   "art": "ub_tents",
+   "ssrc": "Musnad Ahmad 15905 and 16823; Siyar 1/378; al-Bidayah 10/131",
+   "quotes": [
+    {
+     "ar": "بُعِثَ عَلَيْكُمْ أَمِينُ هَذِهِ الْأُمَّةِ",
+     "en": "The trustworthy one of this nation has been sent to you.",
+     "by": "Khalid, about Abu Ubaydah, as it is told (Musnad Ahmad 16823)"
+    },
+    {
+     "ar": "حَتَّى يُعْلَمَ أَنَّ اللهَ إِنَّمَا يَنْصُرُ دِيْنَهُ",
+     "en": "So that it is known that it is Allah who helps His religion.",
+     "by": "Umar, giving his reason, as it is told (Siyar 1/378)"
+    }
+   ],
+   "kid": "Abu Bakr passed away, and Umar became the leader. Umar chose Abu Ubaydah to lead in al-Sham instead of Khalid. Khalid had never been beaten! Was he angry? Did he go home? No. It is told that he said to the people: {q} Umar did not want people to think that they won because of Khalid. It is told that he said he did it: {q} Khalid stayed, and helped Abu Ubaydah as a soldier and adviser.",
+   "adult": "Umar gave the command in al-Sham to Abu Ubaydah. The two men said good things about each other, as Abu Ubaydah's story tells. Khalid said: {q} The books give more than one reason. It is told that Umar wanted people to trust in Allah and not in one man: {q} Later, at al-Jabiyah, Umar explained himself in front of everyone and said that he was sorry about Khalid. He had told him to keep some money for the poor among the Emigrants, but Khalid had given it to strong and well-known people. Both of them wanted what was good, and they saw it differently. Khalid did not leave. Ibn Kathir says that he stayed in al-Sham as an adviser in war until the end of his life.",
+   "word": [
+    "Sincere",
+    "Doing something for Allah, and not so that people will praise you."
+   ],
+   "think": "How do you act when someone else is chosen to lead?",
+   "pg": ""
+  },
+  {
+   "v": 15,
+   "when": "By the river Yarmuk, about 15 AH",
+   "title": "The day of Yarmuk",
+   "art": "sz_yarmuk",
+   "ssrc": "al-Bidayah 9/546, 552–553 and 563; al-Mustadrak 5299",
+   "quotes": [
+    {
+     "ar": "إِنَّ هَذَا يَوْمٌ مِنْ أَيَّامِ اللَّهِ، لَا يَنْبَغِي فِيهِ الْفَخْرُ وَلَا الْبَغْيُ، أَخْلِصُوا جِهَادَكُمْ وَأَرِيدُوا اللَّهَ بِعَمَلِكُمْ",
+     "en": "This is one of the days of Allah. There should be no boasting in it, and no wrong. Make your struggle sincere, and seek Allah by what you do.",
+     "by": "Khalid, as it is told (al-Bidayah 9/552–553)"
+    },
+    {
+     "ar": "مَنْزِلَتُنَا وَاحِدَةٌ فِيمَا افْتَرَضَ اللَّهُ عَلَيْنَا، شَرِيفُنَا وَوَضِيعُنَا وَأَوَّلُنَا وَآخِرُنَا",
+     "en": "We all have one rank in what Allah has asked of us: the noble and the simple, the first and the last.",
+     "by": "Khalid, as it is told (al-Bidayah 9/563)"
+    },
+    {
+     "ar": "فَسَبَقْتُهُمْ إِلَى نَاصِيَتِهِ فَجَعَلْتُهَا فِي هَذِهِ الْقَلَنْسُوَةِ",
+     "en": "I got to the hair from the front of his head before them, and I put it in this cap.",
+     "by": "Khalid, as it is told (al-Mustadrak 5299)"
+    }
+   ],
+   "kid": "A huge Roman army came to the river Yarmuk. It is told that Khalid told the Muslims to stand together, and said: {q} It is also told that a Roman commander rode out and asked him: if I become Muslim today, will I be the same as you? Khalid said: {q} And the man became Muslim! In the battle Khalid lost his cap. \"Look for it!\" he said. It was only an old cap. But when the Prophet ﷺ had his head shaved after Umrah, Khalid had kept some of his hair. He said: {q} Allah gave the Muslims a great victory.",
+   "adult": "Yarmuk was one of the greatest battles of that time, and the Muslims were far fewer than the Romans. Most scholars put it in 15 AH, when Abu Ubaydah was the commander. Sayf, whose reports are weak, puts it in 13 AH and says that Khalid led that day. It is told that Khalid found the armies camping apart and asked them to come together. He said: {q} In the same account a Roman commander named Jarajah asked what place a new Muslim would have. Khalid told him: {q} It is also told that Khalid would not give up looking for an old, worn cap. He explained that when the Prophet ﷺ had shaved his head after an Umrah, the people hurried to collect his hair: {q} He loved it because it came from the Prophet ﷺ.",
+   "word": [
+    "Boasting",
+    "Talking too proudly about yourself."
+   ],
+   "think": "What do you keep because it reminds you of someone you love?",
    "pg": ""
   },
   {
    "v": 21,
-   "when": "About 11 AH to 21 AH",
-   "title": "A soldier until the end",
-   "art": "sz_yarmuk",
-   "kid": "After the Prophet ﷺ, Khalid led Muslim armies in Iraq and Syria, and at the great Battle of Yarmuk. Later, the caliph Umar gave the command to Abu Ubaydah, and Khalid served humbly under him, saying he fought for Allah, not for Umar. Khalid passed away in his bed in Homs, in Syria, in about 21 AH.",
-   "adult": "Under Abu Bakr, Khalid fought in the wars of the apostasy and then led armies into Iraq and Syria, playing a great part at Yarmuk. Umar later removed him from overall command in favour of Abu Ubaydah, and he served on without complaint. He died in Homs in about 21 AH, reportedly lamenting that, after so many battles, he was dying in his bed. (Reports in the books of history.)",
-   "word": [
-    "Ikhlas",
-    "Doing things only for Allah."
+   "when": "Homs, 21 AH",
+   "title": "A bed in Homs",
+   "art": "si_homs",
+   "ssrc": "Siyar 1/381–384; al-Bidayah 10/131 and 134; Sahih al-Bukhari, the chapters on funerals",
+   "quotes": [
+    {
+     "ar": "لَقَدْ طَلَبْتُ القَتْلَ مَظَانَّهُ، فَلَمْ يُقَدَّرْ لِي إِلاَّ أَنْ أَمُوْتَ عَلَى فِرَاشِي",
+     "en": "I looked for death in battle in every place where it might be, but it was decided for me that I should die on my bed.",
+     "by": "Khalid, near the end of his life (Siyar 1/381)"
+    },
+    {
+     "ar": "إِذَا مِتُّ، فَانْظُرُوا إِلَى سِلاَحِي وَفَرَسِي، فَاجْعلُوْهُ عُدَّةً فِي سَبِيْلِ اللهِ",
+     "en": "When I die, look for my weapons and my horse, and keep them ready for the sake of Allah.",
+     "by": "Khalid (Siyar 1/381)"
+    },
+    {
+     "ar": "رَحِمَ اللهُ أَبَا سُلَيْمَانَ، كَانَ عَلَى مَا ظَنَنَّاهُ بِهِ",
+     "en": "May Allah have mercy on Abu Sulayman. He was just as we thought he was.",
+     "by": "Umar, when he heard, as it is told (Siyar 1/383)"
+    }
    ],
+   "kid": "Khalid had been in so many battles. He had hoped to die as a martyr. But he became ill at home in Homs. He said: {q} He said that, after believing in Allah alone, the deed that gave him most hope was one rainy night when he stood guard until morning. Then he said: {q} The man who had won so many battles left behind only his horse, his weapons and his servant. When Umar heard, it is told that he said: {q}",
+   "adult": "In his last years Khalid lived in Homs. When death came near he said: {q} After his faith in the oneness of Allah, he said, no deed gave him more hope than a night he had spent behind his shield with the rain pouring down, waiting for the dawn. It is also told that he wept and said there was hardly a place on his body without a scar, and yet he was dying in his bed: may the eyes of cowards never sleep! He said: {q} It is told that when he died, all he left was his horse, his weapons and a servant. Umar, who had once replaced him, said: {q} Umar let the women of his family weep for him, as long as they did not wail. Most of the books say that he died in Homs in 21 AH. Some say that it was in Madinah.",
+   "word": [
+    "Scar",
+    "A mark left on the skin by an old wound."
+   ],
+   "think": "Which of your good deeds gives you the most hope?",
    "pg": ""
   }
  ],
  "lessons": [
   {
    "t": "Allah can guide anyone",
-   "d": "Khalid went from enemy to hero."
+   "d": "A man who fought Islam became one of its great helpers."
   },
   {
-   "t": "Use your gifts for Allah",
-   "d": "He used his skill in Allah's way."
+   "t": "Use your gifts for good",
+   "d": "The same skill he used against the Muslims, he later used for Allah."
   },
   {
-   "t": "Be humble",
-   "d": "He served under Abu Ubaydah without complaint."
+   "t": "Put your mistakes right",
+   "d": "He went to find Ammar until Ammar was pleased with him."
+  },
+  {
+   "t": "Serve well, even when you are not the leader",
+   "d": "He stayed and helped Abu Ubaydah."
+  },
+  {
+   "t": "Victory comes from Allah",
+   "d": "Not from one clever person."
   }
  ],
  "quiz": [
   {
-   "q": "Which side was Khalid on at Uhud?",
+   "q": "What did Khalid notice at Uhud?",
    "o": [
-    "The Muslims'",
-    "Quraysh's",
-    "Neither",
-    "He was not born"
+    "A river in the way",
+    "That the hill of the archers was nearly empty",
+    "A letter on the ground",
+    "That it was going to rain"
    ],
    "a": 1,
-   "why": "He became Muslim later."
+   "why": "Most of the archers had left their place, so he turned back with his horsemen."
   },
   {
-   "q": "What did the Prophet ﷺ call Khalid?",
+   "q": "It is told that someone wrote Khalid a letter about Islam. Who was it?",
+   "o": [
+    "His aunt Maymunah",
+    "Amr ibn al-As",
+    "Umar",
+    "His brother al-Walid"
+   ],
+   "a": 3,
+   "why": "He told Khalid that the Prophet ﷺ had asked about him."
+  },
+  {
+   "q": "What did the Prophet ﷺ call Khalid after Mu'tah?",
    "o": [
     "One of the swords of Allah",
-    "The poet",
-    "The trader",
-    "The lion"
+    "The keeper of secrets",
+    "The lion of the desert",
+    "The poet of Islam"
    ],
    "a": 0,
-   "why": "After Mu'tah."
+   "why": "He took the banner when the three leaders had been martyred."
   },
   {
-   "q": "Where did Khalid pass away?",
+   "q": "What did Khalid do after he had been hard on Ammar?",
    "o": [
-    "On the battlefield",
-    "In Makkah",
-    "In his bed in Homs",
-    "In Egypt"
+    "He left Madinah",
+    "He told people to forget it",
+    "He wanted to make up with him, and he did",
+    "He sent him a camel"
    ],
    "a": 2,
-   "why": "In about 21 AH."
+   "why": "He said there was nothing he wanted more than for Ammar to be pleased with him."
+  },
+  {
+   "q": "What did Khalid do when Umar chose Abu Ubaydah to lead?",
+   "o": [
+    "He went back to Makkah",
+    "He stayed and helped him",
+    "He became a trader",
+    "He started his own army"
+   ],
+   "a": 1,
+   "why": "He called Abu Ubaydah the trustworthy one of this nation."
+  },
+  {
+   "q": "What did Khalid want done with his weapons and his horse when he died?",
+   "o": [
+    "They should be sold for gold",
+    "They should be buried",
+    "They should be given to the king of Dumah",
+    "They should be kept ready for the sake of Allah"
+   ],
+   "a": 3,
+   "why": "He had given his armour for the sake of Allah in the time of the Prophet ﷺ too."
   }
  ],
  "order": [
   {
-   "t": "On the other side",
-   "y": "About 3 AH"
+   "t": "The best rider of Quraysh",
+   "y": "3 AH"
   },
   {
-   "t": "Becoming Muslim",
-   "y": "About 8 AH"
+   "t": "A letter from his brother",
+   "y": "7 AH"
   },
   {
    "t": "The Sword of Allah",
-   "y": "About 8 AH"
+   "y": "8 AH"
   },
   {
-   "t": "A soldier until the end",
-   "y": "About 11 AH to 21 AH"
+   "t": "Across the empty desert",
+   "y": "About 13 AH"
+  },
+  {
+   "t": "A bed in Homs",
+   "y": "21 AH"
   }
  ],
  "orderShow": [
   3,
+  0,
+  4,
   2,
-  1,
-  0
- ],
- "src": "Fada'il al-Sahabah",
- "tnote": "Retold in simple words from Imam Ahmad ibn Hanbal's book فضائل الصحابة (Fada'il al-Sahabah, The Virtues of the Companions). The quotations used are ones that are also in Sahih al-Bukhari, Sahih Muslim or Musnad Ahmad; reports from the history books are marked. All dates are approximate."
+  1
+ ]
 }
