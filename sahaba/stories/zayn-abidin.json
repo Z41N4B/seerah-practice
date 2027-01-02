@@ -1,195 +1,441 @@
 {
  "short": "Zayn al-Abidin",
+ "name": "Ali Zayn al-Abidin",
+ "ar": "علي بن الحسين زين العابدين",
+ "born": 38,
+ "died": 94,
+ "noAge": true,
+ "rad": "رحمه الله",
+ "src": "From Sahih al-Bukhari, Sahih Muslim, al-Zuhd of Ahmad, al-Tabaqat of Ibn Sa'd, Siyar A'lam al-Nubala and al-Bidayah wa al-Nihayah",
+ "tnote": "Written from the classical books, in simple words: Sahih al-Bukhari (2035, 2517 and 3110), Sahih Muslim (1509), al-Zuhd of Ahmad (577, 922, 926, 927 and 928), al-Tabaqat of Ibn Sa'd (volume 5, pages 162–172), al-Ma'rifah wa al-Tarikh of al-Fasawi (volume 1, pages 544–545), al-Dhurriyyah al-Tahirah of al-Dulabi (159), al-Kamil of al-Mubarrad (volume 1, page 191), al-Jami' of al-Khatib (1591), Wafayat al-A'yan (volume 3, page 268), Hilyat al-Awliya (volume 3, pages 133–145), Tahdhib al-Kamal (volume 20, pages 382–404), Siyar A'lam al-Nubala (volume 4, pages 386–400) and al-Bidayah wa al-Nihayah (volume 12, pages 479–502). He did not meet the Prophet ﷺ. Many of the stories about him have a weak or broken chain of people who passed them on, so they are told here as \"it is told\": how he was taught the life of the Prophet ﷺ, his trembling at prayer, the fire in the house, his mother's dish, his cousin, the sick man's debt, the sack of bread he carried, the hundred families and the marks on his back. The story of al-Farazdaq's poem is weak too, and the books do not agree on who made the poem or for whom. The words of the Prophet ﷺ \"do not raise me above my right\" are mostly passed on with a gap in the chain, but other sound hadith have the same meaning. The books differ about when he was born (33 or 38 AH) and when he died (92, 93, 94 or 95 AH; most say 94). Most scenes have no year in the books, so their order here is only a guess.",
  "cover": {
   "art": "tb_za",
-  "quotes": [
-   {
-    "ar": "اللَّهُمَّ لَا تَكِلْنِي إِلَى نَفْسِي فَأَعْجَزَ عَنْهَا، وَلَا تَكِلْنِي إِلَى المَخْلُوقِينَ فَيُضَيِّعُونِي",
-    "en": "O Allah, do not leave me to myself, for I would not be able to cope, and do not leave me to people, for they would let me down.",
-    "by": "A dua of Zayn al-Abidin (a report in al-Dhahabi's Siyar A'lam al-Nubala)"
-   }
-  ],
-  "kid": "Meet Ali ibn al-Husayn! He was the son of al-Husayn and the great-grandson of the Prophet ﷺ through Fatimah. He worshipped Allah so much that people called him Zayn al-Abidin, the best of the worshippers. One of his duas was: {q}",
-  "adult": "Ali ibn al-Husayn ibn Ali ibn Abi Talib, al-Hashimi of Madinah, was the father of Muhammad al-Baqir and grandfather of Ja'far al-Sadiq. Al-Dhahabi says he was called Zayn al-Abidin because of his worship. Malik said there was no one like him among the People of the House, and al-Zuhri said he had seen no one of Quraysh more excellent. Zayd ibn Aslam reported his dua: {q}",
+  "quotes": [],
+  "kid": "Meet Ali ibn al-Husayn! His great-grandfather was the Prophet ﷺ. He loved to pray, and he helped people quietly. People called him Zayn al-Abidin, the finest of the worshippers. Come and follow his story.",
+  "adult": "Ali was the son of al-Husayn, the son of Ali and of Fatimah, the daughter of the Prophet ﷺ. He grew up to be one of the most loved and respected scholars of Madinah, and was called Zayn al-Abidin, the finest of the worshippers.",
   "facts": [
-   "Great-grandson of the Prophet ﷺ through Fatimah",
-   "Called the best of the worshippers",
-   "Fed a hundred families in secret",
-   "Died about 94 AH"
+   "Great-grandson of the Prophet ﷺ",
+   "His name means the finest of the worshippers",
+   "Learned from anyone who had knowledge",
+   "Gave to the poor in secret"
   ]
  },
  "scenes": [
   {
+   "v": 48,
+   "when": "When he was young; the year is not told",
+   "title": "Welcome, beloved!",
+   "art": "ae_cover",
+   "ssrc": "al-Bidayah 12/486; al-Tabaqat of Ibn Sa'd 5/164; al-Jami' of al-Khatib 1591",
+   "quotes": [
+    {
+     "ar": "مَرْحَبًا بِالْحَبِيبِ ابْنِ الْحَبِيبِ",
+     "en": "Welcome to the beloved, son of the beloved!",
+     "by": "Ibn Abbas, to Ali ibn al-Husayn (al-Bidayah 12/486)"
+    },
+    {
+     "ar": "كُنَّا نُعَلَّمُ مَغَازِيَ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ وَسَرَايَاهُ كَمَا نُعَلَّمُ السُّورَةَ مِنَ الْقُرْآنِ",
+     "en": "We used to be taught the journeys and battles of the Prophet ﷺ just as we were taught a surah of the Qur'an.",
+     "by": "Ali ibn al-Husayn, as it is told (al-Jami' of al-Khatib 1591)"
+    }
+   ],
+   "kid": "Ali's father was al-Husayn, the grandson of the Prophet ﷺ. Everyone loved this family. When Ali came to see Ibn Abbas, Ibn Abbas said: {q} It is told that Ali learned the life of the Prophet ﷺ very carefully. He said: {q}",
+   "adult": "His father was al-Husayn, son of Fatimah, the daughter of the Prophet ﷺ. Ibn Abbas, the cousin of the Prophet ﷺ, greeted him with these words: {q} We do not know how old he was that day. It is told that he remembered how the family learned about the Prophet ﷺ: {q}",
+   "word": [
+    "Beloved",
+    "Someone who is loved very much."
+   ],
+   "think": "How do you welcome someone you love?",
+   "pg": ""
+  },
+  {
+   "v": 49,
+   "when": "In Madinah; the year is not told",
+   "title": "What Safiyyah told him",
+   "art": "ms_lamp",
+   "ssrc": "Sahih al-Bukhari 2035",
+   "quotes": [
+    {
+     "ar": "عَلَى رِسْلِكُمَا، إِنَّمَا هِيَ صَفِيَّةُ بِنْتُ حُيَيٍّ",
+     "en": "Do not hurry. She is only Safiyyah bint Huyayy.",
+     "by": "The Prophet ﷺ, to two men of the Ansar (Sahih al-Bukhari 2035)"
+    },
+    {
+     "ar": "وَإِنِّي خَشِيتُ أَنْ يَقْذِفَ فِي قُلُوبِكُمَا شَيْئًا",
+     "en": "I was afraid that he would put something into your hearts.",
+     "by": "The Prophet ﷺ, about Shaytan (Sahih al-Bukhari 2035)"
+    }
+   ],
+   "kid": "Safiyyah, a wife of the Prophet ﷺ, told Ali a story. One night in Ramadan she visited the Prophet ﷺ in the mosque. When she left, he kindly walked with her. Two men passed by. The Prophet ﷺ told them: {q} They were surprised! They would never think badly of him. He said that Shaytan tries to give people bad thoughts: {q} Ali passed this story on, and we still read it today.",
+   "adult": "Ali heard this hadith from Safiyyah, the wife of the Prophet ﷺ. She had visited the Prophet ﷺ while he was staying in the mosque for i'tikaf, in the last ten nights of Ramadan. He got up to walk with her to the door. Two men of the Ansar passed and greeted him, and he said: {q} They said: Glory be to Allah, Messenger of Allah! He told them that Shaytan gets very close to people, and said: {q} Ali taught this to al-Zuhri, and so it reached us.",
+   "word": [
+    "I'tikaf",
+    "Staying in the mosque to worship Allah."
+   ],
+   "think": "How can you think well of other people?",
+   "pg": ""
+  },
+  {
    "v": 61,
-   "when": "About 61 AH (Karbala)",
-   "title": "A sad day",
+   "when": "At Karbala in Iraq, then in Madinah, 61 AH",
+   "title": "A very sad time",
    "art": "ib_tents",
-   "kid": "When Ali was a young man, his father al-Husayn was martyred at Karbala in Iraq. Ali was there, but he was ill and did not fight, and he was not harmed. He was taken with his family to Damascus, and then sent back home to Madinah. He was patient through this great sadness.",
-   "adult": "He was with his father al-Husayn at Karbala, aged twenty-three, but was ill and did not fight, and they did not harm him. He was brought with his family to Damascus, where Yazid treated him with honour and sent him back with them to Madinah. Ibn Sa'd says he was Ali the younger; his elder brother Ali was killed with their father at Karbala.",
-   "word": [
-    "Ahl al-Bayt",
-    "The family of the Prophet ﷺ."
+   "ssrc": "Siyar 4/386–388; Sahih al-Bukhari 3110",
+   "quotes": [
+    {
+     "ar": "وَكَانَ يَوْمَئِذٍ مَوْعُوْكاً، فَلَمْ يُقَاتِلْ",
+     "en": "He had a fever that day, so he did not fight.",
+     "by": "al-Dhahabi (Siyar 4/386)"
+    },
+    {
+     "ar": "هَلْ لَكَ إِلَيَّ مِنْ حَاجَةٍ تَأْمُرُنِي بِهَا",
+     "en": "Is there anything you need, that you would ask me to do?",
+     "by": "al-Miswar ibn Makhramah, a Companion, to Ali (Sahih al-Bukhari 3110)"
+    }
    ],
+   "kid": "When Ali was a young man, his dear father al-Husayn was killed at a place called Karbala. It was a very sad day for all Muslims. Ali was ill in bed. {q} Allah kept him safe. When he came home to Madinah, a Companion came to meet him and asked kindly: {q}",
+   "adult": "His father al-Husayn and others of his family were killed at Karbala, a grief that Muslims still feel. Ali was there, about twenty-three years old, and ill. {q} It is told that someone said the sick man must be left alone, and his life was spared. He was taken to Damascus, and then came home to Madinah with his family. Ali himself said that al-Miswar, a Companion, met him there and asked: {q}",
+   "word": [
+    "Grief",
+    "Being very sad when someone we love has died."
+   ],
+   "think": "What can you say to someone who is very sad?",
    "pg": ""
   },
   {
-   "v": 70,
-   "when": "About 61 AH to 94 AH (the book gives no single date)",
-   "title": "Bread in the dark",
-   "art": "ah_night",
-   "kid": "At night, Zayn al-Abidin carried sacks of bread on his back and took them to poor people in the dark, so that no one would know it was him. Many families in Madinah had food but did not know where it came from! When he died, it stopped, and they understood. On his back there were marks from carrying the heavy sacks. He had been looking after a hundred families!",
-   "adult": "Abu Hamzah al-Thumali said he used to carry bread on his back at night, following the poor in the darkness. Ibn Ishaq said people in Madinah lived without knowing where their provision came from, and when Ali ibn al-Husayn died they lost what used to come to them at night. They found marks on his back from carrying sacks to the homes of widows, and that he had been supporting a hundred households. Some said: we did not lose the secret charity until Ali ibn al-Husayn died.",
-   "word": [
-    "Sadaqat al-sirr",
-    "Secret charity, that only Allah knows about."
+   "v": 68,
+   "when": "In the mosque of Madinah",
+   "title": "Sitting where there is knowledge",
+   "art": "ib_school",
+   "ssrc": "Siyar 4/388–389; al-Fasawi 1/544–545; Hilyat al-Awliya 3/137–138",
+   "quotes": [
+    {
+     "ar": "العِلْمُ يُبْتَغَى وَيُؤْتَى وَيُطْلَبُ مِنْ حَيْثُ كَانَ",
+     "en": "Knowledge is looked for, and gone to, and asked for, wherever it is.",
+     "by": "Ali ibn al-Husayn, as it is told (Siyar 4/388)"
+    },
+    {
+     "ar": "وَمَا رَأَيْتُ أَحَداً كَانَ أَفْقَهَ مِنْهُ",
+     "en": "I never saw anyone who understood better than him.",
+     "by": "al-Zuhri, his student (Siyar 4/389)"
+    }
    ],
+   "kid": "Ali came from a great family. But in the mosque he walked past the great men and sat down with Zayd ibn Aslam. Zayd's father had once been a slave. Someone asked: why do you sit with him? It is told that Ali said: {q} Ali became a great teacher too. His student al-Zuhri said: {q}",
+   "adult": "He used to pass by the leaders of Quraysh in the mosque to sit in the circle of Zayd ibn Aslam, whose father had been a slave and was set free by Umar. A man of Quraysh did not like this. It is told that Ali answered: {q} He also asked a friend to bring him together with Sa'id ibn Jubayr, so that he could ask him questions. His student al-Zuhri said about him: {q}",
+   "word": [
+    "Knowledge",
+    "What we learn and understand."
+   ],
+   "think": "Who could you learn something new from?",
    "pg": ""
   },
   {
-   "v": 75,
-   "when": "About 61 AH to 94 AH (the book gives no single date)",
-   "title": "Too busy with prayer",
-   "art": "tf_fire",
-   "kid": "Once a fire started in a house while Zayn al-Abidin was in sujud. People shouted: Fire! Fire! But he did not lift his head until the fire was out. When they asked him why, he said he had been thinking about the fire of the Hereafter, and that kept him from thinking about this one.",
-   "adult": "Abu Nuh al-Ansari reported that a fire broke out in a house where he was prostrating, and they cried: son of the Messenger of Allah, the fire! He did not raise his head until it was put out. Asked about it, he said: the other fire distracted me from it. When he put on ihram for Hajj he turned pale and trembled and could not say the talbiyah, fearing to hear: no labbayk to you. (Reports in the books of history.)",
-   "word": [
-    "Khushu'",
-    "Being fully focused in prayer."
+   "v": 71,
+   "when": "In Madinah",
+   "title": "He went at once",
+   "art": "ab_chain",
+   "ssrc": "Sahih al-Bukhari 2517; Sahih Muslim 1509",
+   "quotes": [
+    {
+     "ar": "أَيُّمَا رَجُلٍ أَعْتَقَ امْرَأً مُسْلِمًا، اسْتَنْقَذَ اللهُ بِكُلِّ عُضْوٍ مِنْهُ عُضْوًا مِنْهُ مِنَ النَّارِ",
+     "en": "If any man sets a Muslim free, Allah will save a part of his body from the Fire for every part of the one he set free.",
+     "by": "The Prophet ﷺ, passed on by Abu Hurayrah (Sahih al-Bukhari 2517)"
+    }
    ],
+   "kid": "A friend told Ali some words of the Prophet ﷺ that he had heard from Abu Hurayrah: {q} Ali had a slave. A man had offered him a thousand gold coins for him! But Ali did not want the gold. He went and set him free.",
+   "adult": "Sa'id ibn Marjanah, a friend of Ali, heard Abu Hurayrah pass on these words of the Prophet ﷺ: {q} Sa'id went and told Ali. Ali went to a slave of his, for whom Abd Allah ibn Ja'far had offered ten thousand silver coins, or a thousand gold coins, and he set him free.",
+   "word": [
+    "Set free",
+    "To let someone go, so that nobody owns them."
+   ],
+   "think": "What good thing could you do as soon as you hear about it?",
+   "pg": ""
+  },
+  {
+   "v": 74,
+   "when": "At home in Madinah; the year is not told",
+   "title": "The best bite is for Mother",
+   "art": "sl_dates",
+   "ssrc": "al-Kamil of al-Mubarrad 1/191; Wafayat al-A'yan 3/268",
+   "quotes": [],
+   "kid": "Ali was very kind to his mother. But people saw that he did not eat from the same dish as her. They asked him why. It is told that he said he was afraid that his hand might take a piece of food that his mother had already looked at and wanted!",
+   "adult": "It is told that people said to him: you are one of the kindest people to your mother, but we never see you eat with her from one dish. He answered that he was afraid his hand might reach for something her eye had already chosen, and then he would have been unkind to her. This story is in old books of language and history, without a chain of people who passed it on.",
+   "word": [
+    "Kindness to parents",
+    "Being good and gentle to your mother and father."
+   ],
+   "think": "What small kind thing can you do for your mother or father?",
+   "pg": ""
+  },
+  {
+   "v": 77,
+   "when": "In Madinah",
+   "title": "Do you know before whom I stand?",
+   "art": "ib_jug",
+   "ssrc": "Siyar 4/391–392; Tahdhib al-Kamal 20/389–390",
+   "quotes": [
+    {
+     "ar": "تَدْرُوْنَ بَيْنَ يَدَيْ مَنْ أَقُوْمُ وَمَنْ أُنَاجِي",
+     "en": "Do you know before whom I am going to stand, and to whom I am going to speak?",
+     "by": "Ali ibn al-Husayn, as it is told (Siyar 4/392)"
+    },
+    {
+     "ar": "أَلْهَتْنِي عَنْهَا النَّارُ الأُخْرَى",
+     "en": "The other Fire kept my mind off it.",
+     "by": "Ali ibn al-Husayn, as it is told (Siyar 4/391–392)"
+    }
+   ],
+   "kid": "It is told that Ali's face turned pale when he made wudu, and that he trembled when he stood up to pray. People asked him why. He said: {q} It is also told that a fire began in a house while he was in sujud, and he did not notice until it was out! He said he had been thinking of the Fire of the next life: {q} But if there is a fire near you, leave quickly and call a grown-up. You can pray again when you are safe.",
+   "adult": "It is told that he turned pale at wudu and trembled when he stood for prayer, and that he explained it like this: {q} It is also told that a fire broke out in a house while he was in sujud. People shouted to him, but he did not raise his head until it was put out. He said: {q} These reports are weak or broken, and Islam teaches us to keep ourselves safe: in a real fire, stop the prayer and get out. But everyone agreed that he loved worship, and that is how he got his name.",
+   "word": [
+    "Sujud",
+    "Putting your forehead on the ground in prayer."
+   ],
+   "think": "What helps you to think about Allah when you pray?",
    "pg": ""
   },
   {
    "v": 80,
-   "when": "About 61 AH to 94 AH (the book gives no single date)",
-   "title": "If you are right, may Allah forgive me",
-   "art": "jh_door",
+   "when": "At night in Madinah",
+   "title": "A knock at his cousin's door",
+   "art": "ah_door",
+   "ssrc": "Siyar 4/397; Tahdhib al-Kamal 20/397; al-Bidayah 12/484",
    "quotes": [
     {
-     "ar": "يَا ابْنَ عَمِّي، إِنْ كُنْتَ صَادِقًا فَغَفَرَ اللهُ لِي، وَإِنْ كُنْتَ كَاذِبًا فَغَفَرَ اللهُ لَكَ",
-     "en": "Cousin, if what you said is true, may Allah forgive me, and if it is false, may Allah forgive you.",
-     "by": "Zayn al-Abidin, to his cousin al-Hasan ibn al-Hasan (a report in al-Dhahabi's Siyar A'lam al-Nubala)"
+     "ar": "يَا ابْنَ عَمِّي، إِنْ كُنْتَ صَادِقاً، فَغَفَرَ اللهُ لِي، وَإِنْ كُنْتَ كَاذِباً، فَغَفَرَ اللهُ لَكَ، السَّلاَمُ عَلَيْكَ",
+     "en": "Cousin, if what you said is true, may Allah forgive me. If it is not true, may Allah forgive you. Peace be upon you.",
+     "by": "Ali ibn al-Husayn, as it is told (Siyar 4/397)"
     }
    ],
-   "kid": "Once his cousin was very angry and said lots of hurtful things to him. Zayn al-Abidin stayed quiet. That night he went to his cousin's house and said: {q} Then he said salam. His cousin hugged him and cried, and they made up.",
-   "adult": "There was a dispute between him and his cousin al-Hasan ibn al-Hasan, who said everything he could while Ali stayed silent. That night Ali went to him and said: {q} and greeted him with salam. Al-Hasan embraced him and wept until Ali felt sorry for him.",
+   "kid": "It is told that one day Ali's cousin Hasan was angry with him. He said many hurtful things. Ali stayed quiet. That night, Ali went to his cousin's house and said: {q} Hasan hugged him and cried. They were friends again.",
+   "adult": "It is told that there was some trouble between him and his cousin Hasan ibn Hasan. Hasan said everything he could against him, and Ali did not answer. At night Ali went to his house and said: {q} Hasan held him and wept, and they made peace.",
    "word": [
-    "Hilm",
-    "Staying calm and gentle when someone is unkind."
+    "Forgive",
+    "To stop being angry with someone who was wrong."
    ],
+   "think": "How can you make peace after a quarrel?",
+   "pg": ""
+  },
+  {
+   "v": 83,
+   "when": "In Madinah; the year is not told",
+   "title": "I will pay it",
+   "art": "ar_purses",
+   "ssrc": "Siyar 4/394; Hilyat al-Awliya 3/141",
+   "quotes": [
+    {
+     "ar": "عَلَيَّ دَيْنٌ",
+     "en": "I have a debt.",
+     "by": "Muhammad ibn Usamah, as it is told (Siyar 4/394)"
+    },
+    {
+     "ar": "فَهِيَ عَلَيَّ",
+     "en": "Then I will pay it.",
+     "by": "Ali ibn al-Husayn, as it is told (Siyar 4/394)"
+    }
+   ],
+   "kid": "It is told that Ali went to visit a sick man, Muhammad, the son of Usamah ibn Zayd. The man was crying. Ali asked him what was wrong. He said: {q} Ali asked how much it was. It was thousands of gold coins! Ali said: {q}",
+   "adult": "Muhammad was the son of Usamah ibn Zayd, whom the Prophet ﷺ loved. It is told that Ali visited him when he was ill, and found him weeping. He asked what was the matter. Muhammad said: {q} It was about fifteen thousand gold coins. Ali said: {q}",
+   "word": [
+    "Debt",
+    "Money that you owe to someone."
+   ],
+   "think": "How can you help someone who is worried?",
+   "pg": ""
+  },
+  {
+   "v": 86,
+   "when": "In Madinah",
+   "title": "Love us as Islam teaches",
+   "art": "um_minaret",
+   "ssrc": "al-Bidayah 12/481; al-Tabaqat of Ibn Sa'd 5/165; al-Dhurriyyah al-Tahirah 159; al-Zuhd of Ahmad 577",
+   "quotes": [
+    {
+     "ar": "يَا أَيُّهَا النَّاسُ، أَحِبُّونَا حُبَّ الْإِسْلَامِ",
+     "en": "O people, love us with the love of Islam.",
+     "by": "Ali ibn al-Husayn (al-Bidayah 12/481)"
+    },
+    {
+     "ar": "لَا تَرْفَعُونِي فَوْقَ حَقِّي فَإِنَّ اللَّهَ عَزَّ وَجَلَّ قَدِ اتَّخَذَنِي عَبْدًا قَبْلَ أَنْ يَتَّخِذَنِي نَبِيًّا",
+     "en": "Do not raise me above my right, for Allah took me as a servant before He took me as a prophet.",
+     "by": "The Prophet ﷺ, passed on by Ali from his father (al-Dhurriyyah al-Tahirah 159; the chain has a gap, but the meaning is sound)"
+    },
+    {
+     "ar": "كَمَنْزِلَتِهِمَا مِنْهُ السَّاعَةَ",
+     "en": "The same as their place with him now.",
+     "by": "Ali ibn al-Husayn, about Abu Bakr and Umar, as it is told (al-Zuhd of Ahmad 577)"
+    }
+   ],
+   "kid": "All Muslims love the family of the Prophet ﷺ. Ali told people to love them in the right way: {q} He did not want anyone to say too much about him. He told them that the Prophet ﷺ had said: {q} Once a man asked him how close Abu Bakr and Umar were to the Prophet ﷺ. They are buried right beside him. Ali said: {q}",
+   "adult": "Visitors praised him and his family, and some went too far. He told them: {q} He passed on from his father that the Prophet ﷺ had said: {q} He also said that it was enough for his family to be among the good people. When he was asked about the place of Abu Bakr and Umar with the Prophet ﷺ, he pointed to the grave, where they lie beside him, and said: {q}",
+   "word": [
+    "Humble",
+    "Not thinking that you are better than others."
+   ],
+   "think": "How can we show love for the family of the Prophet ﷺ?",
    "pg": ""
   },
   {
    "v": 90,
-   "when": "About 90 AH (worked out: before Hisham was caliph)",
-   "title": "Making way at the Black Stone",
+   "when": "At the Kaaba, in the time of Hajj",
+   "title": "They made way for him",
    "art": "um_kaaba",
-   "kid": "One year, the prince Hisham could not reach the Black Stone at the Ka'bah because of the crowds. But when Zayn al-Abidin came, the people stepped aside out of respect and let him through. Hisham pretended not to know him. So the poet al-Farazdaq stood up and made a famous poem straight away, saying: This is the one whose footsteps the valley of Makkah knows, and the House knows him too!",
-   "adult": "Hisham ibn Abd al-Malik, on Hajj before his caliphate, was crowded back from the Black Stone, but when Ali ibn al-Husayn approached it the people parted for him in reverence. Angered, Hisham asked: who is this? I do not know him. Al-Farazdaq at once composed his famous ode: this is the one whose footsteps al-Batha knows, and the House knows him, and the sacred land and beyond. Hisham imprisoned the poet, and Ali sent him twelve thousand dirhams; al-Farazdaq returned it, saying he spoke only in anger for Allah and His Messenger, and Ali insisted he take it, saying Allah knew his intention.",
-   "word": [
-    "Ihtiram",
-    "Respect."
+   "ssrc": "Siyar 4/398–399; Hilyat al-Awliya 3/139; Tahdhib al-Kamal 20/400–402",
+   "quotes": [
+    {
+     "ar": "هَذَا الَّذِي تَعْرِفُ البَطْحَاءُ وَطْأَتَهُ",
+     "en": "This is the one whose footstep the valley of Makkah knows.",
+     "by": "Lines of a famous poem, said to be by al-Farazdaq (Siyar 4/398)"
+    },
+    {
+     "ar": "وَالبَيْتُ يَعْرِفُهُ وَالحِلُّ وَالحَرَمُ",
+     "en": "The House knows him, and so does all the land, outside the Haram and inside it.",
+     "by": "The same poem (Siyar 4/398)"
+    }
    ],
+   "kid": "It is told that one year a prince could not reach the Black Stone, because there were too many people. Then Ali came, and the people stepped back to let him pass. Someone asked: who is this? A poet called al-Farazdaq answered with a poem: {q} {q} This is a famous story, but it is weak. Some scholars say that the poem was made for another man.",
+   "adult": "It is told that a prince who had come for Hajj could not get to the Black Stone in the crowd, but when Ali came near, the people moved aside out of respect. When someone asked who he was, the poet al-Farazdaq is said to have answered: {q} {q} It is told that the poet was locked up for this, and that Ali sent him a gift. The story is much loved, but its chain is weak, and scholars do not agree about the poem: some say that another poet made it, for another man.",
+   "word": [
+    "Respect",
+    "Showing that someone is important to you."
+   ],
+   "think": "Whom do you respect, and why?",
    "pg": ""
   },
   {
    "v": 94,
-   "when": "About 94 AH",
-   "title": "Love us for Islam",
-   "art": "ad_dusk",
+   "when": "In Madinah, about 94 AH",
+   "title": "Who brought the bread?",
+   "art": "tb_za",
+   "ssrc": "al-Zuhd of Ahmad 922, 926, 927 and 928; Siyar 4/393–400; al-Tabaqat of Ibn Sa'd 5/171–172",
    "quotes": [
     {
-     "ar": "يَا أَهْلَ العِرَاقِ، أَحِبُّونَا حُبَّ الإِسْلَامِ",
-     "en": "People of Iraq, love us with the love of Islam.",
-     "by": "Zayn al-Abidin (a report in al-Dhahabi's Siyar A'lam al-Nubala)"
+     "ar": "إِنَّ صَدَقَةَ اللَّيْلِ تُطْفِئُ غَضَبَ الرَّبِّ",
+     "en": "Charity at night puts out the anger of the Lord.",
+     "by": "Ali ibn al-Husayn, as it is told (al-Zuhd of Ahmad 927)"
+    },
+    {
+     "ar": "فَلَمَّا مَاتَ عَلِيُّ بْنُ الْحُسَيْنِ رَحِمَهُ اللَّهُ فَقَدُوا مَا كَانُوا يُؤْتَوْنَ بِهِ بِاللَّيْلِ",
+     "en": "When Ali ibn al-Husayn died, may Allah have mercy on him, they lost what used to be brought to them at night.",
+     "by": "Ibn Ishaq (al-Zuhd of Ahmad 928)"
     }
    ],
-   "kid": "Some people loved the family of the Prophet ﷺ so much that they said things about them that were too much. Zayn al-Abidin told them: {q} He meant: love us in the right way, the way Islam teaches, and do not raise us higher than we are. He passed away in Madinah in about 94 AH, aged about fifty-eight.",
-   "adult": "When a group from Kufa came to him, he said: {q} and reported from his father that the Prophet ﷺ said: O people, do not raise me above my rank, for Allah took me as a servant before He took me as a prophet (al-Hakim, al-Mustadrak 4825; al-Dhahabi graded it sahih). Asked about the rank of Abu Bakr and Umar with the Prophet ﷺ, he pointed to the grave and said: as their place is with him now. He died in about 94 AH, aged fifty-eight.",
+   "kid": "Some poor people in Madinah did not know who was sending them food. It is told that Ali carried a sack of bread in the dark and said: {q} He did not tell anyone. Then Ali died, when he was about fifty-eight. {q} Now they knew! It is told that his back had marks from the heavy sacks. He was buried in al-Baqi', in Madinah.",
+   "adult": "He was seen giving to the poor with his own hand. It is told that at night he carried a sack of bread, and said: {q} Ibn Ishaq, who was a boy in Madinah then, said that some people lived without knowing where their food came from. {q} It is also told that he had been feeding a hundred families, and that people found marks on his back from the sacks. He died in Madinah, most say in 94 AH, aged fifty-eight, and was buried in al-Baqi'. May Allah have mercy on him.",
    "word": [
-    "Wasatiyyah",
-    "Keeping the middle way, not going too far."
+    "Charity",
+    "Giving to people in need, to please Allah."
    ],
+   "think": "What good thing could you do in secret?",
    "pg": ""
   }
  ],
  "lessons": [
   {
-   "t": "Give in secret",
-   "d": "He carried bread at night so no one would know."
+   "t": "Learn from everyone",
+   "d": "He sat with anyone who could teach him."
   },
   {
-   "t": "Forgive family",
-   "d": "He went to his cousin and made peace."
+   "t": "Do good at once",
+   "d": "He heard a hadith and set a slave free."
   },
   {
-   "t": "Focus in prayer",
-   "d": "Nothing distracted him in sujud."
+   "t": "Make peace first",
+   "d": "He went to his cousin's door and asked Allah to forgive."
   },
   {
    "t": "Love in the right way",
-   "d": "Love the family of the Prophet ﷺ as Islam teaches."
+   "d": "He asked people to love his family as Islam teaches."
+  },
+  {
+   "t": "Give in secret",
+   "d": "People only found out after he died."
   }
  ],
  "quiz": [
   {
-   "q": "What does Zayn al-Abidin mean?",
+   "q": "Who was the father of Ali, Zayn al-Abidin?",
    "o": [
-    "The best of the worshippers",
-    "The king",
-    "The strong one",
-    "The traveller"
-   ],
-   "a": 0,
-   "why": "He worshipped Allah so much."
-  },
-  {
-   "q": "What did he carry at night?",
-   "o": [
-    "Swords",
-    "Bread for the poor",
-    "Books",
-    "Water for his garden"
+    "Umar",
+    "al-Husayn",
+    "Abu Hurayrah",
+    "Ibn Abbas"
    ],
    "a": 1,
-   "why": "In secret, for a hundred families."
+   "why": "So the Prophet ﷺ was his great-grandfather."
   },
   {
-   "q": "What did he do when his cousin was unkind?",
+   "q": "Who told him about her visit to the Prophet ﷺ in Ramadan?",
    "o": [
-    "Went to him at night and made peace",
-    "Shouted back",
-    "Never spoke to him again",
-    "Told everyone"
+    "Hafsah",
+    "Zaynab",
+    "Asma",
+    "Safiyyah"
+   ],
+   "a": 3,
+   "why": "The Prophet ﷺ walked with her to the door of the mosque."
+  },
+  {
+   "q": "What did he do when he heard the hadith about setting people free?",
+   "o": [
+    "He set a slave free",
+    "He wrote a book",
+    "He bought a garden",
+    "He went on a journey"
    ],
    "a": 0,
-   "why": "He forgave him."
+   "why": "A man had offered him a thousand gold coins, but he let him go free."
+  },
+  {
+   "q": "How did he want people to love the Prophet's ﷺ family?",
+   "o": [
+    "More than anything",
+    "Only in secret",
+    "With the love of Islam",
+    "With gifts of gold"
+   ],
+   "a": 2,
+   "why": "He did not want people to say too much about them."
+  },
+  {
+   "q": "When did the poor find out who had helped them at night?",
+   "o": [
+    "On the day of Eid",
+    "When he died",
+    "When he told them",
+    "In Ramadan"
+   ],
+   "a": 1,
+   "why": "After he died, the food at night stopped."
   }
  ],
  "order": [
   {
-   "t": "A sad day",
-   "y": "About 61 AH"
+   "t": "What Safiyyah told him",
+   "y": "When he was young"
   },
   {
-   "t": "Making way at the Black Stone",
-   "y": "About 90 AH"
+   "t": "A very sad time",
+   "y": "61 AH"
   },
   {
-   "t": "Love us for Islam",
+   "t": "He went at once",
+   "y": "After he came home to Madinah"
+  },
+  {
+   "t": "They made way for him",
+   "y": "Before 94 AH"
+  },
+  {
+   "t": "Who brought the bread?",
    "y": "About 94 AH"
   }
  ],
  "orderShow": [
-  1,
   2,
-  0
- ],
- "src": "Hayat al-Tabi'in",
- "tnote": "Retold in simple words from the book حياة التابعين (Hayat al-Tabi'in), Yasir al-Hamadani's selection from Imam al-Dhahabi's سير أعلام النبلاء (Siyar A'lam al-Nubala). These are reports in the books of history, and the Arabic is as the book gives it. All dates are approximate.",
- "born": 38,
- "died": 94,
- "noAge": true,
- "rad": "رحمه الله",
- "name": "Ali Zayn al-Abidin",
- "ar": "علي بن الحسين زين العابدين"
+  4,
+  0,
+  3,
+  1
+ ]
 }

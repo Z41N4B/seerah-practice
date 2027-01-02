@@ -1,140 +1,400 @@
 {
  "short": "al-Qasim",
+ "name": "al-Qasim ibn Muhammad",
+ "ar": "القاسم بن محمد بن أبي بكر",
+ "born": 36,
+ "died": 106,
+ "noAge": true,
+ "rad": "رحمه الله",
+ "src": "From Sahih al-Bukhari, Sahih Muslim, Sunan Abi Dawud, the Muwatta of Malik, al-Ma'rifah of al-Fasawi, al-Tabaqat of Ibn Sa'd and Siyar A'lam al-Nubala",
+ "tnote": "Written from the classical books, in simple words: Sahih al-Bukhari (1032, 1387, 1754, 3771, and the chapter heading before 2602), Sahih Muslim (560 and 783), Sunan Abi Dawud (3220, graded good), al-Mustadrak of al-Hakim (1368), Fath al-Bari (volume 5, page 225), the Muwatta of Malik (volume 1, page 251 and volume 2, page 992), al-Ma'rifah wa al-Tarikh of al-Fasawi (volume 1, pages 545–549 and 559), al-Tabaqat of Ibn Sa'd (volume 5, pages 142–148), Hilyat al-Awliya (volume 2, page 184), Tarikh al-Islam (volume 7, pages 217–222) and Siyar A'lam al-Nubala (volume 5, pages 53–60). He did not meet the Prophet ﷺ. Some reports have weak or broken chains, and we say \"it is told\": Aishah getting the children ready for Eid, his own words about his teachers, what he said when someone argued with him, Umar ibn Abd al-Aziz's offer and his wish, and al-Qasim's answer to that wish. Al-Bukhari gives the report of Asma's gift without its chain. The books do not agree on the year he was born. They also do not agree on the year he died: they give years from 101 to 117 AH. Ibn Hajar says that 106 is the sound view.",
  "cover": {
   "art": "tb_qs",
-  "quotes": [
-   {
-    "ar": "مَا أَدْرَكْنَا بِالمَدِينَةِ أَحَدًا نُفَضِّلُهُ عَلَى القَاسِمِ بْنِ مُحَمَّدٍ",
-    "en": "We did not find anyone in Madinah we would put above al-Qasim ibn Muhammad.",
-    "by": "Yahya ibn Sa'id (a report in al-Dhahabi's Siyar A'lam al-Nubala)"
-   }
-  ],
-  "kid": "Meet al-Qasim! He was the grandson of Abu Bakr al-Siddiq. When he was a little boy, his father died, and his aunt Aishah, the Mother of the Believers, brought him up and taught him. He became one of the great scholars of Madinah. People said: {q}",
-  "adult": "Al-Qasim, son of Muhammad ibn Abi Bakr al-Siddiq, was raised in the care of his aunt Aishah and learnt fiqh from her, narrating much from her as well as from Ibn Abbas, Ibn Umar and Abu Hurayrah. Ibn Sa'd called him trustworthy, learned, a faqih, an imam, scrupulous and rich in hadith; he was one of the seven fuqaha of Madinah. Yahya ibn Sa'id said: {q}",
+  "quotes": [],
+  "kid": "Meet al-Qasim! He was the grandson of Abu Bakr. His aunt Aishah brought him up and taught him. He became a great scholar, but he was not afraid to say, \"I do not know.\" Come and follow his story.",
+  "adult": "Al-Qasim ibn Muhammad was a grandson of Abu Bakr al-Siddiq. He grew up as an orphan with his aunt Aishah, the Mother of the Believers, and learned from her. He became one of the seven well-known scholars of Madinah, and he was known for his care with words.",
   "facts": [
-   "Grandson of Abu Bakr al-Siddiq",
-   "Brought up by Aishah",
+   "A grandson of Abu Bakr",
+   "Brought up by his aunt Aishah",
    "One of the seven scholars of Madinah",
-   "Died about 106 AH"
+   "Died in about 106 AH"
   ]
  },
  "scenes": [
   {
    "v": 40,
-   "when": "About 38 AH to 58 AH (worked out: his childhood with Aishah)",
-   "title": "Raised by Aishah",
+   "when": "In Madinah, when he was a child",
+   "title": "A home with his aunt",
    "art": "ae_cover",
-   "kid": "Al-Qasim grew up in the house of his aunt Aishah. She taught him the hadith of the Prophet ﷺ and the fiqh of the religion. Later, people said the three who knew Aishah's hadith best were al-Qasim, Urwah and Amrah.",
-   "adult": "He was brought up in the lap of his aunt, the Mother of the Believers Aishah, and learnt fiqh from her. Sufyan ibn Uyaynah said: the most knowledgeable of people in the hadith of Aishah were three: al-Qasim, Urwah and Amrah. He narrated hadith word for word, as Ibn Awn noted.",
-   "word": [
-    "Tarbiyah",
-    "Bringing up a child well."
+   "ssrc": "The Muwatta of Malik 1/251; al-Tabaqat of Ibn Sa'd 5/142",
+   "quotes": [
+    {
+     "ar": "كَانَتْ عَائِشَةُ تَلِينِي وَأَخًا لِي يَتِيمَيْنِ فِي حَجْرِهَا",
+     "en": "Aishah looked after me and a brother of mine. We were two orphans in her care.",
+     "by": "al-Qasim (the Muwatta of Malik 1/251)"
+    }
    ],
+   "kid": "Al-Qasim's father died when he was small. His aunt Aishah took him into her care. Later he said: {q} It is told that before Eid she got the children ready and sent them to the mosque.",
+   "adult": "Al-Qasim's father, Muhammad, was a son of Abu Bakr. He died when al-Qasim was small, and the boy grew up with his aunt Aishah. He said: {q} She also paid the zakah on the orphans' money for them. It is told that on the evening of Arafah she would have their heads shaved and send them to the mosque, and that the next day she would offer a sacrifice for them.",
+   "word": [
+    "Orphan",
+    "A child whose father has died."
+   ],
+   "think": "Who takes care of you?",
+   "pg": ""
+  },
+  {
+   "v": 45,
+   "when": "In Aishah's home",
+   "title": "Sit down!",
+   "art": "ar_food",
+   "ssrc": "Sahih Muslim 560",
+   "quotes": [
+    {
+     "ar": "لَا صَلَاةَ بِحَضْرَةِ الطَّعَامِ",
+     "en": "There is no prayer when food is ready.",
+     "by": "The Prophet ﷺ, told by Aishah (part of Sahih Muslim 560)"
+    }
+   ],
+   "kid": "Al-Qasim made some mistakes when he spoke, and Aishah told him so. He was cross! When her food was brought, he got up to pray. \"Sit down,\" she said. She told him that she had heard the Prophet ﷺ say: {q}",
+   "adult": "Al-Qasim and his cousin were talking in Aishah's home. Al-Qasim made mistakes in his Arabic. Aishah corrected him, and he was upset. When he saw her food being brought, he got up and said that he was going to pray. She told him to sit, because she had heard the Prophet ﷺ say: {q} Even when he was cross, his aunt went on teaching him.",
+   "word": [
+    "Correct",
+    "To show someone the right way to do something."
+   ],
+   "think": "How do you feel when someone corrects you?",
+   "pg": ""
+  },
+  {
+   "v": 50,
+   "when": "In Aishah's home",
+   "title": "What Aishah taught him",
+   "art": "ib_books",
+   "ssrc": "Sahih al-Bukhari 1032; Sahih Muslim 783; Siyar 5/56",
+   "quotes": [
+    {
+     "ar": "صَيِّبًا نَافِعًا",
+     "en": "Let it be a rain that helps.",
+     "by": "The Prophet ﷺ, when he saw rain (Sahih al-Bukhari 1032)"
+    },
+    {
+     "ar": "أَحَبُّ الأَعْمَالِ إِلَى اللَّهِ تَعَالَى أَدْوَمُهَا وَإِنْ قَلَّ",
+     "en": "The deeds that Allah loves most are the ones done most steadily, even if they are few.",
+     "by": "The Prophet ﷺ (Sahih Muslim 783)"
+    }
+   ],
+   "kid": "Aishah taught al-Qasim many hadith, and he taught them to others. One tells us what the Prophet ﷺ said when he saw rain: {q} Another says: {q} Al-Qasim said that when Aishah did a good deed, she kept on doing it.",
+   "adult": "Many hadith of Aishah have come to us through al-Qasim. She told him what the Prophet ﷺ said when he saw rain: {q} She also told him that the Prophet ﷺ said: {q} Al-Qasim added that when Aishah did a deed, she kept to it. A later scholar said that three people knew her hadith best: al-Qasim, Urwah and Amrah. Al-Qasim took care to pass on each hadith word for word.",
+   "word": [
+    "Steadily",
+    "Again and again, without giving up."
+   ],
+   "think": "What small good deed can you do every day?",
+   "pg": ""
+  },
+  {
+   "v": 54,
+   "when": "In Aishah's room",
+   "title": "Three graves",
+   "art": "ad_house",
+   "ssrc": "Sunan Abi Dawud 3220; al-Mustadrak 1368",
+   "quotes": [
+    {
+     "ar": "يَا أُمَّاهُ، اكْشِفِي لِي عَنْ قَبْرِ النَّبِيِّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ وَصَاحِبَيْهِ",
+     "en": "Mother, uncover for me the grave of the Prophet ﷺ and his two companions.",
+     "by": "al-Qasim, to Aishah (al-Mustadrak 1368, graded sound by al-Hakim)"
+    }
+   ],
+   "kid": "The Prophet ﷺ was buried in Aishah's room. Abu Bakr and Umar were buried there too. Al-Qasim asked his aunt: {q} She showed him. The three graves were simple and low, with small red stones on them.",
+   "adult": "The Prophet ﷺ was buried in Aishah's room, and later Abu Bakr and Umar were buried beside him. Al-Qasim asked her: {q} She uncovered three graves for him. He said that they were not raised high and not level with the ground, and that small red stones were spread over them. One of those graves was his own grandfather's.",
+   "word": [
+    "Grave",
+    "The place where a person is buried."
+   ],
+   "think": "What dua can we make for people who have died?",
+   "pg": ""
+  },
+  {
+   "v": 59,
+   "when": "After Aishah died, about 58 AH",
+   "title": "A gift from his aunt Asma",
+   "art": "ar_purses",
+   "ssrc": "Sahih al-Bukhari, the chapter before 2602; Fath al-Bari 5/225",
+   "quotes": [
+    {
+     "ar": "وَرِثْتُ عَنْ أُخْتِي عَائِشَةَ بِالْغَابَةِ وَقَدْ أَعْطَانِي بِهِ مُعَاوِيَةُ مِائَةَ أَلْفٍ فَهُوَ لَكُمَا",
+     "en": "I inherited land at al-Ghabah from my sister Aishah. Mu'awiyah has offered me a hundred thousand for it. It is for the two of you.",
+     "by": "Asma, to al-Qasim and Ibn Abi Atiq (Sahih al-Bukhari, chapter heading before 2602)"
+    }
+   ],
+   "kid": "When Aishah died, al-Qasim did not inherit from her. His other aunt, Asma, had some of Aishah's land. She gave its price to al-Qasim and his cousin! She said: {q}",
+   "adult": "By the rules of inheritance, al-Qasim had no share in what Aishah left, because his father was only her half-brother. Her sister Asma inherited some land. She said to al-Qasim and to Ibn Abi Atiq: {q} Ibn Hajar says that it seems she wanted to comfort al-Qasim's heart.",
+   "word": [
+    "Inherit",
+    "To receive what someone leaves when they die."
+   ],
+   "think": "Who could you cheer up with a gift?",
+   "pg": ""
+  },
+  {
+   "v": 75,
+   "when": "In the Prophet's mosque in Madinah",
+   "title": "One of the seven",
+   "art": "ab_mosque",
+   "ssrc": "Siyar 5/55; Sahih al-Bukhari 1754; al-Ma'rifah of al-Fasawi 1/559; al-Tabaqat of Ibn Sa'd 5/145",
+   "quotes": [
+    {
+     "ar": "وَقَدْ جَلَسْتُ مَعَ أَبِي هُرَيْرَةَ، وَابْنِ عُمَرَ، فَأَكْثَرْتُ",
+     "en": "I sat with Abu Hurayrah and Ibn Umar, and I did so a lot.",
+     "by": "al-Qasim, as it is told (Siyar 5/55)"
+    },
+    {
+     "ar": "مَا أَدْرَكْنَا بِالمَدِيْنَةِ أَحَداً نُفَضِّلُهُ عَلَى القَاسِمِ",
+     "en": "We did not find anyone in Madinah we would put above al-Qasim.",
+     "by": "Yahya ibn Sa'id, who learned from him (Siyar 5/55)"
+    }
+   ],
+   "kid": "Al-Qasim learned from other Companions too. It is told that he sat with Ibn Abbas, and that he said: {q} Then al-Qasim became a teacher. Each morning he came to the mosque, prayed, and sat with the people. One of his students said: {q}",
+   "adult": "He learned from other Companions as well. It is told that he used to sit with Ibn Abbas, whom he called \"the Sea\", and that he said: {q} He said that with Ibn Umar he found great care, much knowledge, and stopping at what he did not know. Later al-Qasim was counted among the seven scholars of Madinah whose word people followed. In the early morning he would come to the mosque, pray, and sit with the people. His student Yahya ibn Sa'id said: {q} In Sahih al-Bukhari, a narrator calls him the best of the people of his time.",
+   "word": [
+    "Scholar",
+    "Someone who has learned a lot and teaches others."
+   ],
+   "think": "What would you ask a great teacher?",
    "pg": ""
   },
   {
    "v": 80,
-   "when": "About 60 AH to 106 AH (the book gives no single date)",
-   "title": "The best of his time",
-   "art": "ab_mosque",
-   "kid": "Al-Qasim was so good that Imam al-Bukhari wrote in his Sahih that he was the best person of his time. Umar ibn Abd al-Aziz said that if it were up to him, he would have made al-Qasim the next caliph! He only answered questions when the answer was clear, and he once gave up a hundred thousand dirhams even though it was halal for him.",
-   "adult": "Al-Bukhari records in his Sahih that he was the best of the people of his time (Sahih al-Bukhari, after hadith 1754). Malik reported that Umar ibn Abd al-Aziz said: if I had any say in this matter, I would have entrusted it to none but al-Qasim. Ayyub said he left a hundred thousand that were lawful for him. Abu al-Zinad said he answered only in what was clear.",
-   "word": [
-    "Fadl",
-    "Goodness and excellence."
+   "when": "At Mina and in Madinah",
+   "title": "I do not know",
+   "art": "ib_tents",
+   "ssrc": "al-Ma'rifah of al-Fasawi 1/548–549; Hilyat al-Awliya 2/184; Siyar 5/57",
+   "quotes": [
+    {
+     "ar": "مَا كُلُّ مَا تَسْأَلُونَا عَنْهُ نَعْلَمُ، وَلَوْ عَلِمْنَا مَا كَتَمْنَاكُمْ",
+     "en": "We do not know everything that you ask us about. If we knew, we would not hide it from you.",
+     "by": "al-Qasim (al-Ma'rifah of al-Fasawi 1/548)"
+    },
+    {
+     "ar": "لأَنْ يَعِيْشَ الرَّجُلُ جَاهِلاً بَعْد أَنْ يَعْرِفَ حَقَّ اللهِ عَلَيْهِ، خَيْرٌ لَهُ مِنْ أَنْ يَقُوْلَ مَا لاَ يَعْلَمُ",
+     "en": "For a man to live without knowledge, once he knows what he owes to Allah, is better for him than to say what he does not know.",
+     "by": "al-Qasim (Siyar 5/57)"
+    }
    ],
+   "kid": "People asked al-Qasim many, many questions. Sometimes he said, \"I do not know.\" They kept on asking, so he said: {q} He did not want to guess about the religion. He said: {q}",
+   "adult": "At Mina, people crowded him with questions, and he kept answering, \"I do not know.\" When they asked even more, he said: {q} Why was he so careful? He said: {q} Imam Malik liked these words. He said that even Abu Bakr, al-Qasim's grandfather, used to say, \"I do not know.\"",
+   "word": [
+    "Guess",
+    "To give an answer when you are not sure."
+   ],
+   "think": "When did you last say, \"I do not know\"?",
+   "pg": ""
+  },
+  {
+   "v": 90,
+   "when": "In Madinah, about 87 to 93 AH",
+   "title": "It is yours",
+   "art": "ar_coins2",
+   "ssrc": "Siyar 5/55 and 5/57; al-Ma'rifah of al-Fasawi 1/545–548",
+   "quotes": [
+    {
+     "ar": "هَذَا الَّذِي تُرِيدُ أَنْ تُخَاصِمَنِي فِيهِ هُوَ لَكَ",
+     "en": "This thing that you want to argue with me about is yours.",
+     "by": "al-Qasim, as it is told (al-Ma'rifah of al-Fasawi 1/548)"
+    },
+    {
+     "ar": "إِنِّي لَا أَرْزَأُ أَحَدًا شَيْئًا",
+     "en": "I do not take anything from anyone.",
+     "by": "al-Qasim, as it is told (al-Ma'rifah of al-Fasawi 1/547)"
+    }
+   ],
+   "kid": "Al-Qasim did not like to argue over things. It is told that he would say: {q} Umar ibn Abd al-Aziz was the governor of Madinah then. It is told that he offered al-Qasim extra food and goods, but al-Qasim said: {q}",
+   "adult": "It is told that when someone argued with him over something, he would say: {q} If it was the other man's right, he could take it with no need for thanks. If it was al-Qasim's, he gave it to him freely. When Umar ibn Abd al-Aziz was governor of Madinah, it is told that he offered al-Qasim extra food and goods. He answered: {q} Ayyub said that al-Qasim once left a hundred thousand, though it was lawful for him.",
+   "word": [
+    "Argue",
+    "To fight with words."
+   ],
+   "think": "What could you give up to stop an argument?",
+   "pg": ""
+  },
+  {
+   "v": 98,
+   "when": "In Madinah, when he was old",
+   "title": "Who knows more?",
+   "art": "ah_door",
+   "ssrc": "Siyar 5/56; Hilyat al-Awliya 2/184",
+   "quotes": [
+    {
+     "ar": "ذَاكَ سَالِمٌ، انْطَلِقْ، فَسَلْهُ",
+     "en": "That is Salim. Go and ask him.",
+     "by": "al-Qasim (Siyar 5/56)"
+    }
+   ],
+   "kid": "A man from the desert asked al-Qasim, \"Who knows more, you or Salim?\" Salim was another great scholar of Madinah. Al-Qasim did not want to praise himself, and he did not want to say anything untrue. The man asked again and again. Al-Qasim said: {q}",
+   "adult": "Ibn Ishaq saw this himself. A bedouin came and asked, \"Which of you knows more, you or Salim?\" Al-Qasim said that each of them would tell him what he knew. The man asked again and again, until al-Qasim said: {q} Ibn Ishaq explained it. To say \"I know more\" would be praising himself. To say \"Salim knows more than me\" would not be true. So he said neither.",
+   "word": [
+    "Bedouin",
+    "A person who lives in the desert."
+   ],
+   "think": "How can you be honest without showing off?",
+   "pg": ""
+  },
+  {
+   "v": 100,
+   "when": "When Umar ibn Abd al-Aziz was caliph, 99 to 101 AH",
+   "title": "A wish of the caliph",
+   "art": "ub_letter",
+   "ssrc": "al-Ma'rifah of al-Fasawi 1/546–547; Siyar 5/59; the Muwatta of Malik 2/992",
+   "quotes": [
+    {
+     "ar": "لَوْ كَانَ لِي مِنَ الْأَمْرِ شَيْءٌ لَوَلَّيْتُ الْقَاسِمَ الْخِلَافَةَ",
+     "en": "If I had any say in the matter, I would have made al-Qasim the caliph.",
+     "by": "Umar ibn Abd al-Aziz, as it is told (al-Ma'rifah of al-Fasawi 1/546)"
+    },
+    {
+     "ar": "إِنِّي لأَضْعُفُ عَنْ أَهْلِي، فَكَيْفَ بِأَمْرِ الأُمَّةِ",
+     "en": "I am too weak to look after my own family, so how could I look after the whole Ummah?",
+     "by": "al-Qasim, as it is told (Siyar 5/59)"
+    }
+   ],
+   "kid": "Al-Qasim was a quiet man. Umar ibn Abd al-Aziz, the caliph, thought very well of him. It is told that Umar said: {q} But the next caliph had already been chosen. It is told that when al-Qasim heard this, he said: {q}",
+   "adult": "Al-Qasim spoke little. Malik heard that he used to say that he had met people who were not impressed by words. Malik explained that they looked at what a person did. It is told that the caliph Umar ibn Abd al-Aziz said: {q} But Yazid ibn Abd al-Malik had already been named to come after Umar. It is told that when the wish reached al-Qasim, he said: {q}",
+   "word": [
+    "Caliph",
+    "The leader of all the Muslims."
+   ],
+   "think": "Do you look at what people say, or at what they do?",
    "pg": ""
   },
   {
    "v": 106,
-   "when": "About 106 AH",
-   "title": "Shroud me like Abu Bakr",
-   "art": "ub_dusk",
+   "when": "On the road between Madinah and Makkah, about 106 AH",
+   "title": "The clothes he prayed in",
+   "art": "tq_shroud",
+   "ssrc": "Tarikh al-Islam 7/221–222; al-Tabaqat of Ibn Sa'd 5/145 and 5/148; Sahih al-Bukhari 1387",
    "quotes": [
     {
-     "ar": "كَفِّنُونِي فِي ثِيَابِيَ الَّتِي كُنْتُ أُصَلِّي فِيهَا: قَمِيصِي وَرِدَائِي، هَكَذَا كُفِّنَ أَبُو بَكْرٍ",
-     "en": "Shroud me in the clothes I used to pray in: my shirt and my cloak. That is how Abu Bakr was shrouded.",
-     "by": "al-Qasim, before he died (a report in al-Dhahabi's Siyar A'lam al-Nubala)"
+     "ar": "كَفِّنُونِي فِي ثِيَابِي الَّتِي كُنْتُ أُصَلِّي فِيهَا، قَمِيصِي وَإِزَارِي وَرِدَائِي، هَكَذَا كُفِّنَ أَبُو بَكْرٍ",
+     "en": "Shroud me in the clothes that I used to pray in: my shirt, my waist-cloth and my cloak. That is how Abu Bakr was shrouded.",
+     "by": "al-Qasim (Tarikh al-Islam 7/222)"
     }
    ],
-   "kid": "Al-Qasim passed away at Qudayd, between Makkah and Madinah, in about 106 AH. Before he died, he said: {q} He wanted to be simple, just like his grandfather.",
-   "adult": "He died at Qudayd, between Makkah and Madinah, in about 106 AH, saying: {q} and he asked that nothing be built over his grave. Among his sayings: Allah has made in the loyal friend who comes close a replacement for the relative who cuts you off and turns away.",
+   "kid": "When he was old, al-Qasim became weak, and he could no longer see. He set out for Hajj or Umrah, and he died on the way. Before he died, he said: {q} He said that living people need new clothes more.",
+   "adult": "In old age he was very weak, and he went blind. On Hajj he would ride as far as the mosque at Mina, then get down and walk to throw the pebbles. He died at Qudayd, on the way to Hajj or Umrah. He said: {q} His son asked if he would not like two cloths. He answered that the living need new cloth more than the dead. Abu Bakr had said much the same, as al-Bukhari tells. He also asked that nothing be built over his grave. The books do not agree on the year.",
    "word": [
-    "Kafan",
-    "The cloth a Muslim is buried in."
+    "Shroud",
+    "The cloth that a Muslim is buried in."
    ],
+   "think": "What do you want people to remember about you?",
    "pg": ""
   }
  ],
  "lessons": [
   {
-   "t": "Learn from family",
-   "d": "Aishah taught him."
+   "t": "Say \"I do not know\"",
+   "d": "He would not guess about the religion."
   },
   {
-   "t": "Only speak when sure",
-   "d": "He answered only what was clear."
+   "t": "Learn from your family",
+   "d": "His aunt Aishah was his first great teacher."
   },
   {
-   "t": "Keep it simple",
-   "d": "He wanted a plain shroud like Abu Bakr."
+   "t": "Keep doing small good deeds",
+   "d": "He passed on that Allah loves steady deeds."
+  },
+  {
+   "t": "Do not show off",
+   "d": "He did not say that he knew more than Salim."
+  },
+  {
+   "t": "Let go of an argument",
+   "d": "He would say, \"It is yours.\""
   }
  ],
  "quiz": [
   {
    "q": "Who brought al-Qasim up?",
    "o": [
+    "His aunt Asma",
+    "His grandfather",
     "His aunt Aishah",
-    "Umar",
-    "His uncle",
-    "A teacher"
-   ],
-   "a": 0,
-   "why": "The Mother of the Believers."
-  },
-  {
-   "q": "Who was al-Qasim's grandfather?",
-   "o": [
-    "Umar",
-    "Abu Bakr al-Siddiq",
-    "Uthman",
-    "Ali"
-   ],
-   "a": 1,
-   "why": "His father was Muhammad ibn Abi Bakr."
-  },
-  {
-   "q": "How did al-Qasim want to be shrouded?",
-   "o": [
-    "In silk",
-    "In new clothes",
-    "In the clothes he prayed in",
-    "In gold"
+    "Salim"
    ],
    "a": 2,
-   "why": "Like Abu Bakr."
+   "why": "He was an orphan in her care."
+  },
+  {
+   "q": "What did al-Qasim say when he was not sure of an answer?",
+   "o": [
+    "\"I do not know\"",
+    "\"Maybe\"",
+    "\"Do not ask me\"",
+    "\"Ask me tomorrow\""
+   ],
+   "a": 0,
+   "why": "He did not want to say what he did not know."
+  },
+  {
+   "q": "How many graves did Aishah show him?",
+   "o": [
+    "One",
+    "Two",
+    "Four",
+    "Three"
+   ],
+   "a": 3,
+   "why": "The Prophet ﷺ, Abu Bakr and Umar are buried there."
+  },
+  {
+   "q": "Which aunt gave him a gift after Aishah died?",
+   "o": [
+    "Hafsah",
+    "Asma",
+    "Safiyyah",
+    "Amrah"
+   ],
+   "a": 1,
+   "why": "She said, \"It is for the two of you.\""
+  },
+  {
+   "q": "What did al-Qasim want to be shrouded in?",
+   "o": [
+    "New white cloth",
+    "A green cloak",
+    "The clothes he prayed in",
+    "A gift from the caliph"
+   ],
+   "a": 2,
+   "why": "He wanted to be like Abu Bakr."
   }
  ],
  "order": [
   {
-   "t": "Raised by Aishah",
-   "y": "Young"
+   "t": "A home with his aunt",
+   "y": "When he was a child"
   },
   {
-   "t": "Shroud me like Abu Bakr",
+   "t": "A gift from his aunt Asma",
+   "y": "After Aishah died"
+  },
+  {
+   "t": "It is yours",
+   "y": "About 87 to 93 AH"
+  },
+  {
+   "t": "A wish of the caliph",
+   "y": "About 100 AH"
+  },
+  {
+   "t": "The clothes he prayed in",
    "y": "About 106 AH"
   }
  ],
  "orderShow": [
-  1,
-  0
- ],
- "src": "Hayat al-Tabi'in",
- "tnote": "Retold in simple words from the book حياة التابعين (Hayat al-Tabi'in), Yasir al-Hamadani's selection from Imam al-Dhahabi's سير أعلام النبلاء (Siyar A'lam al-Nubala). These are reports in the books of history, and the Arabic is as the book gives it. All dates are approximate.",
- "born": 36,
- "died": 106,
- "noAge": true,
- "rad": "رحمه الله",
- "name": "al-Qasim ibn Muhammad",
- "ar": "القاسم بن محمد بن أبي بكر"
+  2,
+  4,
+  0,
+  3,
+  1
+ ]
 }

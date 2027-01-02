@@ -1,133 +1,335 @@
 {
  "short": "al-Ala",
+ "name": "al-Ala ibn Ziyad",
+ "ar": "العلاء بن زياد",
+ "born": 30,
+ "died": 94,
+ "noAge": true,
+ "rad": "رحمه الله",
+ "src": "From Sahih al-Bukhari, Musnad Ahmad, al-Zuhd of Ahmad, Siyar A'lam al-Nubala, al-Tabaqat of Ibn Sa'd and Hilyat al-Awliya",
+ "tnote": "Written from the classical books, in simple words: Sahih al-Bukhari (the opening of the explanation of Surah Ghafir, before hadith 4815, given there without a chain), Musnad Ahmad (8747, 12529 and 13114), Jami' al-Tirmidhi (1034), Musnad al-Darimi (3240), al-Zuhd of Ahmad (1419, 1427, 1429 and 1430), Siyar A'lam al-Nubala (volume 4, pages 202–206 and 511), al-Tabaqat of Ibn Sa'd (volume 7, page 163), Hilyat al-Awliya (volume 2, pages 242–249), al-Ma'rifah wa al-Tarikh (volume 2, page 93) and Tahdhib al-Kamal (volume 22, pages 497–506). The hadith about Paradise and the report about the funeral prayer are sound. The reports about his fasting, his giving and the traveller's dream are stories told in the books of history, and the long report about his giving has a gap in its chain. A dream is not proof that someone is in Paradise. The books give no year for most of his life, so the order here is a guess. Most say that he died in 94 AH, but Ibn Kathir puts him in 78 AH, and they do not agree if he died in al-Sham or in Basra.",
  "cover": {
   "art": "tb_az",
   "quotes": [
    {
-    "ar": "إِنَّمَا أَتَذَلَّلُ للهِ لَعَلَّهُ يَرْحَمُنِي",
-    "en": "I am only making myself humble before Allah, hoping that He will have mercy on me.",
-    "by": "al-Ala ibn Ziyad (a report in al-Dhahabi's Siyar A'lam al-Nubala)"
+    "ar": "وَكَانَ رَبَّانِيّاً، تَقِيّاً، قَانِتاً للهِ، بَكَّاءً مِنْ خَشْيَةِ اللهِ",
+    "en": "He was a man of God, careful and devoted to Allah, who often wept from fear of Allah.",
+    "by": "al-Dhahabi (Siyar 4/202)"
    }
   ],
-  "kid": "Meet al-Ala ibn Ziyad of Basra! He learnt from the Companions Abu Hurayrah and Imran ibn Husayn. He loved Allah so much and was so afraid of displeasing Him that he cried a lot. He freed his servants and gave up his riches. When people asked why, he said: {q}",
-  "adult": "Al-Ala ibn Ziyad al-Adawi of Basra narrated from Imran ibn Husayn and Abu Hurayrah. Qatadah said he wept until his sight grew dim, and could hardly recite or speak without weeping. Awfa ibn Dilham said he had wealth and slaves, freed some and sold others, and devoted himself to worship; when spoken to about it, he said: {q}",
+  "kid": "Meet al-Ala ibn Ziyad of Basra! He smiled a lot at people, and he cried when he was alone with Allah. He asked good questions, and he told people never to lose hope. A great scholar wrote about him: {q}",
+  "adult": "Al-Ala ibn Ziyad al-Adawi was a tabi'i of Basra in Iraq. He did not meet the Prophet ﷺ, but he learnt from Companions such as Abu Hurayrah and Imran ibn Husayn. He was known for worship, for his smile and for thinking little of himself. Al-Dhahabi wrote: {q}",
   "facts": [
-   "Learnt from Abu Hurayrah",
-   "Cried from fear of Allah",
-   "Friend of al-Hasan al-Basri",
-   "Died about 94 AH"
+   "Lived in Basra, in Iraq",
+   "Learnt from Abu Hurayrah and Imran ibn Husayn",
+   "Asked Anas about the Prophet ﷺ",
+   "Named once in Sahih al-Bukhari"
   ]
  },
  "scenes": [
   {
-   "v": 70,
-   "when": "About 60 AH to 94 AH (the book gives no single date)",
+   "v": 57,
+   "when": "In his younger years (no year is given)",
+   "title": "Bricks of gold and silver",
+   "art": "ib_school",
+   "ssrc": "Musnad Ahmad 8747; Siyar 4/202 and 4/206",
+   "quotes": [
+    {
+     "ar": "بِنَاءُ الْجَنَّةِ لَبِنَةٌ مِنْ ذَهَبٍ، وَلَبِنَةٌ مِنْ فِضَّةٍ",
+     "en": "The building of Paradise is a brick of gold and a brick of silver.",
+     "by": "the Prophet ﷺ, told by Abu Hurayrah to al-Ala (Musnad Ahmad 8747, graded sound by its editors)"
+    }
+   ],
+   "kid": "Al-Ala never met the Prophet ﷺ, but he met people who had! One of them was Abu Hurayrah. He taught al-Ala what the Prophet ﷺ said about Paradise: {q} Al-Ala remembered it and taught it to others.",
+   "adult": "He learnt from Companions, among them Imran ibn Husayn, Iyad ibn Himar and Abu Hurayrah. From Abu Hurayrah he passed on these words of the Prophet ﷺ: {q} His student Qatadah learnt it from him, and so it reached the books we read today.",
+   "word": [
+    "Tabi'i",
+    "A Muslim who met the Companions but not the Prophet ﷺ."
+   ],
+   "think": "What would you like to ask someone who had met the Prophet ﷺ?",
+   "pg": ""
+  },
+  {
+   "v": 65,
+   "when": "In Basra (no year is given)",
+   "title": "His father's will",
+   "art": "ar_will",
+   "ssrc": "Musnad al-Darimi 3240; al-Tabaqat of Ibn Sa'd 7/163",
+   "quotes": [
+    {
+     "ar": "وَصِيَّتِي مَا اتَّفَقَ عَلَيْهِ فُقَهَاءُ أَهْلِ الْبَصْرَةِ",
+     "en": "My will is whatever the scholars of Basra agree on.",
+     "by": "his father, Ziyad ibn Matar (Musnad al-Darimi 3240, its chain graded sound by its editor)"
+    }
+   ],
+   "kid": "Al-Ala's father was called Ziyad. He wanted some of his money to be given away after he died. But how much would be right? He did not guess. He said: {q} So al-Ala went and asked them. They all said: one fifth.",
+   "adult": "His father, Ziyad ibn Matar, was also a man who wept from fear of Allah. When he made his will he did not choose the amount by himself. He said: {q} Al-Ala asked the scholars, and they agreed on a fifth of what he owned.",
+   "word": [
+    "Will",
+    "What a person asks to be done with their things after they die."
+   ],
+   "think": "Who do you ask when you are not sure what is right?",
+   "pg": ""
+  },
+  {
+   "v": 75,
+   "when": "In Basra, with Anas ibn Malik",
+   "title": "Remember this!",
+   "art": "ib_council",
+   "ssrc": "Musnad Ahmad 12529 and 13114; Jami' al-Tirmidhi 1034",
+   "quotes": [
+    {
+     "ar": "كَأَشَبِّ الرِّجَالِ، وَأَحْسَنِهِ، وَأَجْمَلِهِ",
+     "en": "Like the youngest-looking of men, the finest and the most handsome.",
+     "by": "Anas ibn Malik, about how the Prophet ﷺ looked at the end of his life (Musnad Ahmad 12529)"
+    },
+    {
+     "ar": "فَالْتَفَتَ إِلَيْنَا الْعَلَاءُ فَقَالَ: احْفَظُوا",
+     "en": "Then al-Ala turned to us and said: Remember this.",
+     "by": "Abu Ghalib, who was there (Musnad Ahmad 13114, graded sound by its editors)"
+    }
+   ],
+   "kid": "Anas had served the Prophet ﷺ. Al-Ala asked him: how did the Prophet ﷺ look when he was older? Anas said: {q} Another time, Anas led a funeral prayer. Al-Ala watched where he stood, and asked: is this how the Prophet ﷺ did it? Anas said yes. {q}",
+   "adult": "Anas ibn Malik, who had served the Prophet ﷺ, lived in Basra. Al-Ala asked him how old the Prophet ﷺ was when he was sent, and Anas said forty. He asked how he looked at the end of his life: {q} Anas also led the funeral prayer for a man and then for a woman, and did not stand in the same place for both. Al-Ala noticed, and asked if the Messenger of Allah ﷺ used to do this. Anas said yes. {q}",
+   "word": [
+    "Sunnah",
+    "The way of the Prophet ﷺ."
+   ],
+   "think": "What good question did you ask this week?",
+   "pg": ""
+  },
+  {
+   "v": 80,
+   "when": "In Basra",
    "title": "Allah did not ask for all this",
    "art": "ib_mat",
-   "kid": "Al-Ala fasted so much and prayed for so long that he would fall down from tiredness, and he ate only one small loaf a day. The Companion Anas ibn Malik and al-Hasan al-Basri came to visit him and said: Allah has not told you to do all of this! They taught him that Islam is balanced: we worship Allah, but we also look after our bodies.",
-   "adult": "Hisham ibn Hassan said he used to fast until he turned pale and pray until he collapsed, and his daily food was a single loaf. Anas and al-Hasan visited him and said: Allah has not commanded you to do all this.",
-   "word": [
-    "Wasatiyyah",
-    "Balance: not too little and not too much."
+   "ssrc": "Siyar 4/203–205; Hilyat al-Awliya 2/243; al-Zuhd of Ahmad 1427",
+   "quotes": [
+    {
+     "ar": "إِنَّمَا أَتَذَلَّلُ للهِ، لَعَلَّهُ يَرْحَمُنِي",
+     "en": "I am only making myself humble before Allah; perhaps He will have mercy on me.",
+     "by": "al-Ala, as it is told (Siyar 4/203)"
+    },
+    {
+     "ar": "إِنَّ اللهَ لَمْ يَأْمُرْكَ بِهَذَا كُلِّهِ",
+     "en": "Allah has not commanded you to do all of this.",
+     "by": "Anas and al-Hasan al-Basri, as it is told (Siyar 4/204)"
+    }
    ],
+   "kid": "It is told that al-Ala had money and servants. He set some of them free, and spent his days in worship. He said: {q} But he ate too little and prayed until he fell down. His friends were worried! Anas and al-Hasan came and told him: {q} Allah wants us to worship Him, and to look after our bodies too.",
+   "adult": "It is told that he owned money and slaves. He freed some, gave some to his family, sold some, and kept one or two whose earnings fed him. Then he gave himself to worship. He still prayed with the people, visited the sick and followed funerals, and he kept the night before Friday in prayer. When people spoke to him about how hard he was on himself, he said: {q} He fasted until he was pale and prayed until he fell. Anas and al-Hasan al-Basri visited him and said: {q} Their advice is the lesson to keep.",
+   "word": [
+    "Balance",
+    "Not too little and not too much."
+   ],
+   "think": "How do you look after the body Allah gave you?",
    "pg": ""
   },
   {
    "v": 85,
-   "when": "About 60 AH to 94 AH (the book gives no single date)",
-   "title": "Good news he kept secret",
-   "art": "ah_door",
-   "kid": "A man from Syria had a dream three times telling him to go to Basra and give al-Ala good news of Paradise. He came, gave him the message, and left. Al-Ala cried for days and kept saying: Me? Me? Al-Hasan came and said: Will you kill yourself because you were given good news? Al-Ala asked them not to tell anyone about the dream while he was alive.",
-   "adult": "His brother Hisham reported that a man of Syria preparing for Hajj was told three times in a dream to go to Basra and give al-Ala ibn Ziyad, a man of middling height with a broken front tooth who smiles a lot, the glad tidings of Paradise. He came, recognised him by his smile, delivered it, and rode away. Al-Ala shut his door and wept for days without eating, saying: me? me? until al-Hasan came and said: and of the people of Paradise, if Allah wills; will you kill yourself? He told them of the dream and said: do not speak of it while I live. (A report of a dream in the books of history.)",
-   "word": [
-    "Bushra",
-    "Good news."
+   "when": "In Basra",
+   "title": "Never lose hope",
+   "art": "tb_am",
+   "ssrc": "Sahih al-Bukhari, explanation of Surah Ghafir; Fath al-Bari 8/555",
+   "quotes": [
+    {
+     "ar": "وَأَنَا أَقْدِرُ أَنْ أُقَنِّطَ النَّاسَ",
+     "en": "Could I make people lose hope?",
+     "by": "al-Ala (Sahih al-Bukhari, Surah Ghafir)"
+    },
+    {
+     "ar": "وَإِنَّمَا بَعَثَ اللهُ مُحَمَّدًا ﷺ مُبَشِّرًا بِالْجَنَّةِ لِمَنْ أَطَاعَهُ",
+     "en": "Allah only sent Muhammad ﷺ with good news of Paradise for those who obey Him.",
+     "by": "al-Ala (Sahih al-Bukhari, Surah Ghafir); he went on to speak of the warning for those who disobey"
+    }
    ],
+   "kid": "Al-Ala used to remind people about the Fire, so that they would stop doing wrong. A man asked: why do you make people lose hope? Al-Ala said: {q} He told him that Allah says in the Qur'an not to lose hope in His mercy. And he said: {q} We say sorry to Allah, we try again, and we keep hoping.",
+   "adult": "Al-Ala used to warn people of the Fire. A man asked him why he made people lose hope. He answered: {q} He recited a verse that forbids losing hope in Allah's mercy (al-Zumar 39:53) and a verse that warns those who go beyond the limits (Ghafir 40:43). He said that people love good news even while they do wrong. Then he said: {q} And the Prophet ﷺ also came with a warning for those who disobey. Ibn Hajar explains that this calls people to turn back to Allah before it is too late.",
+   "word": [
+    "Tawbah",
+    "Turning back to Allah and saying sorry to Him."
+   ],
+   "think": "What can you do after you make a mistake?",
+   "pg": ""
+  },
+  {
+   "v": 88,
+   "when": "In Basra",
+   "title": "The traveller with good news",
+   "art": "ah_door",
+   "ssrc": "al-Zuhd of Ahmad 1419; Siyar 4/203–204",
+   "quotes": [
+    {
+     "ar": "لاَ تُحَدِّثُوا بِهَا مَا كُنْتُ حَيّاً",
+     "en": "Do not tell anyone about it while I am alive.",
+     "by": "al-Ala to his brother and al-Hasan, as it is told (Siyar 4/204)"
+    }
+   ],
+   "kid": "His brother Hisham told this story. A man in al-Sham had the same dream three nights: go to Basra and find al-Ala, a man who smiles a lot, and give him good news of Paradise. The man came. Al-Ala smiled, and the man said: this is him! Al-Ala did not show off. He shut his door and cried: me? Me? Al-Hasan came to comfort him. Then al-Ala said: {q}",
+   "adult": "His brother Hisham told it. A man of al-Sham was getting ready for Hajj when he dreamt, three nights, that he should go to Basra and give good news of Paradise to al-Ala ibn Ziyad, a man of middle height with a broken front tooth, who smiled a lot. At first he said that a dream is nothing, but in the end he went. He knew al-Ala by his smile, told him alone, and rode away. Al-Ala shut himself in for days and wept, saying: me? Me? Hisham was afraid for him and brought al-Hasan, who said that he was of the people of Paradise, if Allah wills, and that he must not harm himself. Al-Ala told them the dream, and said: {q} This is a story about a dream, and only Allah knows who is in Paradise.",
+   "word": [
+    "Humble",
+    "Not thinking that you are better than others."
+   ],
+   "think": "How can we stay humble when people praise us?",
+   "pg": ""
+  },
+  {
+   "v": 90,
+   "when": "In Basra (no year is given)",
+   "title": "A dream about the world",
+   "art": "ar_coins2",
+   "ssrc": "al-Zuhd of Ahmad 1429; Siyar 4/204–205",
+   "quotes": [
+    {
+     "ar": "أَسْأَلُ اللهَ أَنْ يُبَغِّضَكِ إِلَيَّ. قَالَتْ: نَعَمْ، إِنْ أَبْغَضْتَ الدَّرَاهِمَ",
+     "en": "I said: I ask Allah to make me dislike you. She said: Yes, if you dislike the silver coins.",
+     "by": "al-Ala, telling his own dream (Siyar 4/205)"
+    }
+   ],
+   "kid": "One night al-Ala had a dream. People were all running after something. He ran too, and saw an old woman wearing every kind of jewel. Who are you? he asked. She said: I am the world! Al-Ala did not want to run after her. {q} He learnt not to let money fill his heart.",
+   "adult": "He told this dream himself. He saw people following something, and he followed it too. It was an old woman dressed in every ornament. He asked what she was, and she said that she was the world. {q} Earning money is not wrong. The dream warns about loving it so much that a person runs after it and forgets Allah.",
+   "word": [
+    "Dirham",
+    "A silver coin."
+   ],
+   "think": "What is worth more to you than money?",
    "pg": ""
   },
   {
    "v": 94,
-   "when": "About 94 AH",
-   "title": "At the end of al-Hajjaj's rule",
-   "art": "ad_dusk",
-   "kid": "Al-Ala passed away in Basra in about 94 AH, near the end of al-Hajjaj's rule. He was remembered as a man who loved Allah, cried for Him, and was always smiling at people.",
-   "adult": "He died in about 94 AH, towards the end of al-Hajjaj's governorship. He was described as one who smiled much, though he wept much in private.",
-   "word": [
-    "Tabassum",
-    "Smiling."
+   "when": "At the end of al-Hajjaj's rule, about 94 AH",
+   "title": "He saw the good in others",
+   "art": "ib_dusk",
+   "ssrc": "Siyar 4/205 and 4/511; al-Ma'rifah wa al-Tarikh 2/93; al-Zuhd of Ahmad 1430; Tahdhib al-Kamal 22/505",
+   "quotes": [
+    {
+     "ar": "لَوْ كُنْتُ مُتَمَنِّياً، لَتَمَنَّيْتُ فِقْهَ الحَسَنِ، وَوَرَعَ ابْنِ سِيْرِيْنَ، وَصَوَابَ مُطَرِّفٍ، وَصَلاَةَ مُسْلِمِ بنِ يَسَارٍ",
+     "en": "If I were to make a wish, I would wish for the understanding of al-Hasan, the carefulness of Ibn Sirin, the good judgement of Mutarrif and the prayer of Muslim ibn Yasar.",
+     "by": "al-Ala (Siyar 4/511)"
+    },
+    {
+     "ar": "مَا رَأَيْتُ عِرَاقِيًّا أَفْضَلَ مِنَ الْعَلَاءِ بْنِ زِيَادِ بْنِ مَطَرٍ الْعَدَوِيِّ",
+     "en": "I have not seen anyone from Iraq better than al-Ala ibn Ziyad ibn Matar al-Adawi.",
+     "by": "a man of al-Sham who met him (al-Ma'rifah wa al-Tarikh 2/93)"
+    }
    ],
+   "kid": "Al-Ala did not wish for gold. He looked at his friends and saw something good in each one: {q} And others saw the good in him! A man of al-Sham said: {q} Al-Ala died in about 94 AH. May Allah have mercy on him.",
+   "adult": "He saw the best in the people around him: {q} He used to say: think that death had come to you, that you asked your Lord for another chance, and that He gave it to you; so now work in obedience to Him. He also went to al-Sham, and a man there said: {q} Most books say that he died in 94 AH, at the end of al-Hajjaj's rule. Some say that he died in al-Sham, and others in Basra. May Allah have mercy on him.",
+   "word": [
+    "Another chance",
+    "A new time to do better."
+   ],
+   "think": "What good thing do you see in each of your friends?",
    "pg": ""
   }
  ],
  "lessons": [
   {
-   "t": "Be humble before Allah",
-   "d": "He hoped for Allah's mercy."
+   "t": "Ask good questions",
+   "d": "He asked Anas about the Prophet ﷺ, and remembered the answers."
   },
   {
-   "t": "Keep balance",
-   "d": "Islam does not ask us to harm ourselves."
+   "t": "Keep a balance",
+   "d": "His friends told him that Allah did not ask for all that."
   },
   {
-   "t": "Smile at people",
-   "d": "He was known for his smile."
+   "t": "Never lose hope",
+   "d": "Allah's mercy is open to those who turn back to Him."
+  },
+  {
+   "t": "Stay humble",
+   "d": "He kept the good news a secret."
+  },
+  {
+   "t": "See the good in others",
+   "d": "He wished for the good he saw in his friends."
   }
  ],
  "quiz": [
   {
-   "q": "What did Anas and al-Hasan tell al-Ala?",
+   "q": "Who taught al-Ala about the gold and silver bricks of Paradise?",
    "o": [
-    "Pray more",
-    "Allah did not ask you to do all this",
-    "Eat more sweets",
-    "Leave Basra"
+    "Al-Hajjaj",
+    "Abu Hurayrah",
+    "His brother Hisham",
+    "A traveller"
    ],
    "a": 1,
+   "why": "Abu Hurayrah heard it from the Prophet ﷺ."
+  },
+  {
+   "q": "What did his father's will say?",
+   "o": [
+    "Give everything away",
+    "Build a house",
+    "Keep all the money",
+    "Do what the scholars of Basra agree on"
+   ],
+   "a": 3,
+   "why": "They agreed on a fifth."
+  },
+  {
+   "q": "What did Anas and al-Hasan tell him when he was too hard on himself?",
+   "o": [
+    "Allah has not commanded you to do all of this",
+    "You must fast more",
+    "Leave Basra",
+    "Stop praying"
+   ],
+   "a": 0,
    "why": "Islam is balanced."
   },
   {
-   "q": "How did the man from Syria recognise al-Ala?",
+   "q": "How did the traveller know al-Ala?",
    "o": [
-    "By his smile and broken tooth",
     "By his horse",
-    "By his name on his door",
-    "By his clothes"
-   ],
-   "a": 0,
-   "why": "Just as the dream said."
-  },
-  {
-   "q": "What did al-Ala ask about the dream?",
-   "o": [
-    "Tell everyone",
-    "Write it down",
-    "Don't tell anyone while I'm alive",
-    "Forget it"
+    "By his loud voice",
+    "By his smile",
+    "By his fine clothes"
    ],
    "a": 2,
-   "why": "He was humble."
+   "why": "He had been told of a man who smiles a lot."
+  },
+  {
+   "q": "What did al-Ala say about the good news?",
+   "o": [
+    "Tell everyone",
+    "Do not tell anyone while I am alive",
+    "Write it on my door",
+    "Tell the ruler"
+   ],
+   "a": 1,
+   "why": "He did not want to show off."
   }
  ],
  "order": [
+  {
+   "t": "Bricks of gold and silver",
+   "y": "In his younger years"
+  },
+  {
+   "t": "Remember this!",
+   "y": "With Anas ibn Malik"
+  },
   {
    "t": "Allah did not ask for all this",
    "y": "In Basra"
   },
   {
-   "t": "At the end of al-Hajjaj's rule",
+   "t": "The traveller with good news",
+   "y": "In Basra, later"
+  },
+  {
+   "t": "He saw the good in others",
    "y": "About 94 AH"
   }
  ],
  "orderShow": [
-  1,
-  0
- ],
- "src": "Hayat al-Tabi'in",
- "tnote": "Retold in simple words from the book حياة التابعين (Hayat al-Tabi'in), Yasir al-Hamadani's selection from Imam al-Dhahabi's سير أعلام النبلاء (Siyar A'lam al-Nubala). These are reports in the books of history, and the Arabic is as the book gives it. All dates are approximate.",
- "born": 30,
- "died": 94,
- "noAge": true,
- "rad": "رحمه الله",
- "name": "al-Ala ibn Ziyad",
- "ar": "العلاء بن زياد"
+  2,
+  4,
+  0,
+  3,
+  1
+ ]
 }

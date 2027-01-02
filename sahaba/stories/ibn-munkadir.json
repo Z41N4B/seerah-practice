@@ -1,133 +1,399 @@
 {
  "short": "Ibn al-Munkadir",
+ "name": "Muhammad ibn al-Munkadir",
+ "ar": "محمد بن المنكدر",
+ "born": 33,
+ "died": 130,
+ "noAge": true,
+ "rad": "رحمه الله",
+ "src": "From Sahih al-Bukhari, Musnad Ahmad, Musnad al-Humaydi, al-Zuhd of Ahmad, al-Tabaqat of Ibn Sa'd, al-Ma'rifah wa al-Tarikh of al-Fasawi, Siyar A'lam al-Nubala and Tarikh al-Islam",
+ "tnote": "Written from the classical books, in simple words: Sahih al-Bukhari (370 and 6021), Musnad Ahmad (11660), Musnad al-Humaydi (515), al-Zuhd of Ahmad (440), al-Tabaqat of Ibn Sa'd (volume 5, pages 20 and 357–362), al-Ma'rifah wa al-Tarikh of al-Fasawi (volume 1, pages 656–659), Hilyat al-Awliya (volume 3, pages 146–153), Siyar A'lam al-Nubala (volume 5, pages 353–361), Tarikh al-Islam (volume 8, pages 253–257) and Tahdhib al-Kamal (volume 26, pages 503–509). Most of the sayings are his own words, not hadith. These reports come by weak roads: Aishah's gift to his father, the night he wept with Abu Hazim, the forty dinars for Safwan, the hundred dinars, and his last words. His words about the night with his mother are well known, but a link in the chain may be missing. The story of the man who prayed for rain is told by three roads. The short one is the best; the part about the cups and the secret is weaker. No full chain of known people was found for his words about forty years. Some books say that he was afraid of a verse when he was dying, but Ibn Sa'd tells this, by a better road, about his brother Umar. The books do not agree on when he was born: al-Dhahabi says in the thirties AH, but his student Sufyan said he lived seventy and some years, which means a little before 60 AH. So they also differ on whether he heard from Aishah. He died in 130 or 131 AH. The years of most of the scenes are a guess.",
  "cover": {
   "art": "tb_mn",
-  "quotes": [
-   {
-    "ar": "كَابَدْتُ نَفْسِي أَرْبَعِينَ سَنَةً حَتَّى اسْتَقَامَتْ",
-    "en": "I struggled with myself for forty years until I became upright.",
-    "by": "Muhammad ibn al-Munkadir (a report in al-Dhahabi's Siyar A'lam al-Nubala)"
-   }
-  ],
-  "kid": "Meet Muhammad ibn al-Munkadir of Madinah! He learnt from Aishah, Abu Hurayrah, Ibn Umar and Jabir. He and his brothers were all such good worshippers that people could not tell which was best. Being good was not always easy for him. He said: {q}",
-  "adult": "Muhammad ibn al-Munkadir al-Taymi of Madinah, born in the thirties AH, narrated from Aishah, Abu Hurayrah, Ibn Umar, Jabir, Ibn Abbas and Anas; al-Zuhri, Malik, Ja'far al-Sadiq and the two Sufyans narrated from him. Malik called him the master of the reciters. He said: {q}",
+  "quotes": [],
+  "kid": "Meet Muhammad ibn al-Munkadir of Madinah! He never met the Prophet ﷺ, but he learned from Jabir, who had. He loved his mother, he loved to give, and he loved to make people happy. Come and follow his story.",
+  "adult": "Muhammad ibn al-Munkadir was a scholar and worshipper of Madinah, from Taym, the clan of Abu Bakr. He did not meet the Prophet ﷺ. He learned from Jabir ibn Abdullah and others, and Malik and Sufyan ibn Uyaynah were among his students. Ibn Sa'd calls him trustworthy, careful and a worshipper.",
   "facts": [
-   "Learnt from Aishah and Jabir",
-   "Called the master of the reciters",
-   "Loved giving to his brothers",
-   "Died about 130 AH"
+   "A student of Jabir",
+   "A teacher of Malik",
+   "Loved to make people happy",
+   "Lived and died in Madinah"
   ]
  },
  "scenes": [
   {
-   "v": 90,
-   "when": "About 60 AH to 130 AH (the book gives no single date)",
-   "title": "The hidden man in the mosque",
-   "art": "ab_mosque",
-   "kid": "One night, when there had been no rain for a long time, Ibn al-Munkadir was making dua in the Prophet's ﷺ mosque. He heard a man with his face covered asking Allah: O Lord, the drought is so hard on Your servants, please send them rain! Soon a cloud came and it rained. Ibn al-Munkadir followed the man home. He was a poor carpenter who made wooden cups. The man asked him: Please don't tell anyone about me while I am alive. And he kept the secret.",
-   "adult": "He said: one night I was facing this minbar in the depth of the night, making dua, when I heard a man by a pillar, his head covered, say: O Lord, the drought has become severe on Your servants, and I adjure You, O Lord, to give them rain. It was only a short while before a cloud came, and Allah sent it. He followed the man to the house of Anas and found him carving cups. When he offered him support, the man said: no; but do not mention me to anyone, nor this, until I die, and do not come to me, for you will make me known. He kept the secret until the man died. (A report in the books of history.)",
-   "word": [
-    "Khafa'",
-    "Doing good in secret."
+   "v": 33,
+   "when": "Before he was born (the year is not known)",
+   "title": "A gift from Aishah",
+   "art": "ar_coins",
+   "ssrc": "Siyar 5/357–358; al-Tabaqat of Ibn Sa'd 5/20 and 5/357",
+   "quotes": [
+    {
+     "ar": "أَوَّلُ شَيْءٍ يَأْتِيْنِي أَبعَثُ بِهِ إِلَيْكَ",
+     "en": "The first thing that comes to me, I will send to you.",
+     "by": "Aishah, as it is told (Siyar 5/358)"
+    },
+    {
+     "ar": "مَا أَسرَعَ مَا امْتُحِنْتِ يَا عَائِشَةُ",
+     "en": "How quickly you have been tested, Aishah!",
+     "by": "Aishah, to herself, as it is told (Siyar 5/358)"
+    }
    ],
+   "kid": "His father, al-Munkadir, was in need. He told Aishah, the wife of the Prophet ﷺ. She had nothing to give that day. It is told that she said: {q} Then a lot of money came to her: ten thousand silver coins! She said: {q} And she sent it all to him. Later he had three sons, Muhammad, Abu Bakr and Umar. All three loved to worship Allah.",
+   "adult": "It is told that al-Munkadir, who was of Aishah's clan, came to her in need, and she had nothing. She said: {q} Ten thousand dirhams then reached her, and she said: {q} She kept her word and sent it to him. With part of it he took into his home the woman, then a slave, who became the mother of Muhammad, Abu Bakr and Umar. Sufyan said they were a family of worship, and Ibn Bukayr said that no one knew which of the three was best. (The chain of the gift story is weak.)",
+   "word": [
+    "Promise",
+    "Something you say you will do."
+   ],
+   "think": "When did you keep a promise, even when it was hard?",
+   "pg": ""
+  },
+  {
+   "v": 78,
+   "when": "In Madinah, until about 78 AH",
+   "title": "Learning from Jabir",
+   "art": "ib_school",
+   "ssrc": "Sahih al-Bukhari 370 and 6021; Musnad Ahmad 11660",
+   "quotes": [
+    {
+     "ar": "كُلُّ مَعْرُوفٍ صَدَقَةٌ",
+     "en": "Every good deed is a charity.",
+     "by": "The Prophet ﷺ, passed on by Ibn al-Munkadir from Jabir (Sahih al-Bukhari 6021)"
+    },
+    {
+     "ar": "أَقْرِئْ رَسُولَ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ مِنِّي السَّلَامَ",
+     "en": "Give the Messenger of Allah ﷺ my greeting of peace.",
+     "by": "Ibn al-Munkadir, to Jabir (Musnad Ahmad 11660, its editors graded the chain sound)"
+    }
+   ],
+   "kid": "His teacher was Jabir, a Companion of the Prophet ﷺ. Ibn al-Munkadir watched how Jabir prayed and asked him why. He learned many hadith from him. One of them says: {q} When Jabir was old and dying, Ibn al-Munkadir came to see him and said: {q}",
+   "adult": "He visited Jabir ibn Abdullah and saw him pray in a single garment, with his cloak laid aside. When he asked about it, Jabir said that he had wanted people who did not know to see it, for he had seen the Prophet ﷺ pray like that. Among the hadith he passed on from Jabir is: {q} He also came to Jabir when he was dying, and said: {q}",
+   "word": [
+    "Hadith",
+    "A report of what the Prophet ﷺ said or did."
+   ],
+   "think": "What small good deed can you do today?",
+   "pg": ""
+  },
+  {
+   "v": 85,
+   "when": "At home, one night (the year is not known)",
+   "title": "A night for his mother",
+   "art": "us_lamp",
+   "ssrc": "al-Zuhd of Ahmad 440; Siyar 5/356 and 5/359",
+   "quotes": [
+    {
+     "ar": "بِتُّ أَغْمِزُ رِجْلَ أُمِّي، وَبَاتَ عُمَرُ يُصَلِّي، وَمَا يَسُرُّنِي أَنَّ لَيْلَتِي بِلَيْلَتِهِ",
+     "en": "I spent the night pressing my mother's foot, and Umar spent the night praying. I would not be happier to have his night in place of mine.",
+     "by": "Ibn al-Munkadir (al-Zuhd of Ahmad 440)"
+    }
+   ],
+   "kid": "One night his brother Umar stayed up to pray. Ibn al-Munkadir stayed up too, but he was rubbing his mother's foot. He said: {q} Caring for his mother was worship too.",
+   "adult": "His brother Umar was known for praying through the night. Of one such night he said: {q} It is also told that he would put his cheek on the ground and ask his mother to place her foot on it, which was a way of being humble before her.",
+   "word": [
+    "Serve",
+    "To help and care for someone."
+   ],
+   "think": "How can you help your mother or father tonight?",
+   "pg": ""
+  },
+  {
+   "v": 100,
+   "when": "Over many years",
+   "title": "Forty years of practice",
+   "art": "night",
+   "ssrc": "Siyar 5/355; Tarikh al-Islam 8/255–256; Hilyat al-Awliya 3/146–147",
+   "quotes": [
+    {
+     "ar": "كَابَدتُ نَفْسِي أَرْبَعِيْنَ سَنَةً حَتَّى اسْتَقَامَتْ",
+     "en": "I struggled with myself for forty years, until it went straight.",
+     "by": "Ibn al-Munkadir, as it is told (Siyar 5/355)"
+    },
+    {
+     "ar": "أَرْفَعُ صَوْتِي بِالنِّعْمَةِ",
+     "en": "I raise my voice for the blessing.",
+     "by": "Ibn al-Munkadir (Tarikh al-Islam 8/256)"
+    }
+   ],
+   "kid": "Being good was not always easy for him. He had to practise! It is told that he said: {q} Sometimes he got up at night to pray. A sick neighbour used to cry out in pain. Then Ibn al-Munkadir praised Allah in a loud voice, to thank Him for His blessings. He said: {q}",
+   "adult": "It is told that he said of his long training: {q} Sufyan, his student, tells that he would sometimes get up at night, when a sick neighbour could be heard crying out, and that he would raise his voice in praise of Allah. Asked why, he said that the man was raising his voice because of his trouble: {q}",
+   "word": [
+    "Practise",
+    "To do something again and again until you do it well."
+   ],
+   "think": "What good habit are you still practising?",
+   "pg": ""
+  },
+  {
+   "v": 105,
+   "when": "In Madinah, at night",
+   "title": "Tears in the prayer",
+   "art": "ah_night",
+   "ssrc": "Tarikh al-Islam 8/254; Siyar 5/355; Hilyat al-Awliya 3/146",
+   "quotes": [
+    {
+     "ar": "لا يَكَادُ أَحَدٌ يَسْأَلُهُ عَنْ حَدِيثٍ إِلا كَادَ يَبْكِي",
+     "en": "Hardly anyone would ask him about a hadith without him almost weeping.",
+     "by": "Malik, his student (Tarikh al-Islam 8/254)"
+    },
+    {
+     "ar": "مَرَّتْ بِيَ آيَةٌ",
+     "en": "A verse came to me.",
+     "by": "Ibn al-Munkadir, as it is told (Siyar 5/355)"
+    }
+   ],
+   "kid": "He had a soft heart. Malik, his student, said: {q} It is told that one night he cried so much in his prayer that his family were worried. They called his friend Abu Hazim, who asked him why. He said: {q} It was about the Day when people will see what they did not expect. Abu Hazim listened, and then he cried too!",
+   "adult": "Malik called him the master of the reciters, and said: {q} It is told that he once wept so long in his night prayer that his family sent for his friend Abu Hazim. He told him: {q} It was: “And there will appear to them from Allah that which they had not taken into account” (al-Zumar 39:47, Sahih International). Abu Hazim wept with him, and the family said they had brought him to give comfort, and he had made it worse. (The man who told this story is not named.)",
+   "word": [
+    "Verse",
+    "One part of a surah of the Qur'an."
+   ],
+   "think": "Which verse of the Qur'an touches your heart?",
+   "pg": ""
+  },
+  {
+   "v": 108,
+   "when": "In Madinah",
+   "title": "The best thing to do",
+   "art": "us_cover",
+   "ssrc": "al-Ma'rifah wa al-Tarikh 1/656; Siyar 5/354–356",
+   "quotes": [
+    {
+     "ar": "إِدْخَالُ السُّرُورِ عَلَى الْمُؤْمِنِ",
+     "en": "Bringing joy to a believer.",
+     "by": "Ibn al-Munkadir, as it is told (al-Fasawi, al-Ma'rifah 1/656)"
+    },
+    {
+     "ar": "الْإِفْضَالُ عَلَى الْإِخْوَانِ",
+     "en": "Being generous to brothers.",
+     "by": "Ibn al-Munkadir (al-Fasawi, al-Ma'rifah 1/656; Siyar 5/356)"
+    }
+   ],
+   "kid": "Someone asked him: What is the best thing to do? He said: {q} And what do you still enjoy? He said: {q} He gave people food, and good people loved to gather around him. Once he sent forty gold coins to his friend Safwan, so that Safwan would be free to worship Allah.",
+   "adult": "He was asked what the best of things is, and said: {q} Then he was asked what was left to enjoy in this world: {q} Abu Ma'shar, who knew him, said that he fed people and that the reciters gathered at his place. He tells that he sent forty dinars to Safwan ibn Sulaym, then asked his sons what they thought of the reward of someone who had freed Safwan to worship his Lord.",
+   "word": [
+    "Generous",
+    "Happy to give and to share."
+   ],
+   "think": "Who can you make happy today?",
    "pg": ""
   },
   {
    "v": 110,
-   "when": "About 60 AH to 130 AH (the book gives no single date)",
-   "title": "Giving to brothers",
+   "when": "In Madinah",
+   "title": "The helper who hid",
    "art": "ar_purses",
-   "kid": "Someone asked Ibn al-Munkadir: What do you love most in this world? He said: Being generous to my brothers! He once sent forty dinars to his friend Safwan ibn Sulaym, so that Safwan could spend all his time worshipping Allah. He said to his sons: Imagine the reward of someone who helped Safwan worship his Lord!",
-   "adult": "Asked what he loved most of this world, he said: doing good to my brothers. Abu Ma'shar said he was a leader who fed people, and the reciters gathered around him. He sent forty dinars to Safwan ibn Sulaym, then said to his sons: what do you think of one who freed Safwan ibn Sulaym for the worship of his Lord? He said: what a good help riches are for taqwa.",
+   "ssrc": "al-Ma'rifah wa al-Tarikh 1/657–658; al-Tabaqat of Ibn Sa'd 5/359; Hilyat al-Awliya 3/152–153",
+   "quotes": [],
+   "kid": "A man left a hundred gold coins with Ibn al-Munkadir to keep safe. He asked: If we need it, may we use it and pay you back? The man said yes. Then the man wanted his money, and it was all spent! It is told that Ibn al-Munkadir asked Allah to help him pay. A stranger came and gave him a bag. Inside were a hundred gold coins! Much later, people found out who had sent it: a good man called Amir. He had asked that his name be kept secret.",
+   "adult": "It is told that a man left a hundred dinars in his care and agreed that the family could spend it in need and pay it back. They did, and then the man sent for it when there was nothing in the house. Ibn al-Munkadir begged Allah not to let him fail in his trust. A stranger handed him a bag with a hundred dinars. Only when both men had died did it become known that Amir, the son of the Companion Abdullah ibn al-Zubayr, had sent it, and had said that he must not be named while they lived. (The roads of this story are weak.)",
    "word": [
-    "Sadaqah",
-    "Charity."
+    "Trust",
+    "Something you are asked to keep safe."
    ],
+   "think": "What good deed could you do in secret?",
+   "pg": ""
+  },
+  {
+   "v": 112,
+   "when": "In the mosque of the Prophet ﷺ, in a dry time",
+   "title": "The man who prayed for rain",
+   "art": "ab_mosque",
+   "ssrc": "Siyar 5/356–357; al-Tabaqat of Ibn Sa'd 5/360",
+   "quotes": [
+    {
+     "ar": "يَا رَبِّ، لَيْسَ هَكَذَا أُرِيْدُ",
+     "en": "Lord, this is not how I want it!",
+     "by": "An old man in the mosque (Siyar 5/356)"
+    }
+   ],
+   "kid": "There had been no rain. In the mosque, Ibn al-Munkadir saw an old man praying for rain. Then rain came, with a loud noise! The man said: {q} Ibn al-Munkadir followed him home and offered him something, but the man would not take it. It is also told that the man made wooden cups for a living, and said: Tell nobody about me until I die. Ibn al-Munkadir kept the secret.",
+   "adult": "He told how he found an old man by the minbar praying for rain. It came at once, with a great noise, and the man said: {q} He followed him to his house and offered him something, and he refused it. In a longer and weaker telling it was the middle of the night, and the man's head was covered. Ibn al-Munkadir later found him carving cups, and the man asked him to tell no one until he died. So he told no one while the man lived.",
+   "word": [
+    "Secret",
+    "Something you do not tell others."
+   ],
+   "think": "Why might someone hide a good deed?",
+   "pg": ""
+  },
+  {
+   "v": 115,
+   "when": "On the road to Makkah",
+   "title": "Hajj with the children",
+   "art": "at2_cover",
+   "ssrc": "Musnad al-Humaydi 515; Siyar 5/358–359",
+   "quotes": [
+    {
+     "ar": "الْحَجُّ أَقْضَى لِلدَّيْنِ",
+     "en": "Hajj is better at paying off the debt.",
+     "by": "Ibn al-Munkadir (Musnad al-Humaydi 515)"
+    },
+    {
+     "ar": "أَعرِضُهُم للهِ",
+     "en": "I present them to Allah.",
+     "by": "Ibn al-Munkadir, from his son (Siyar 5/359)"
+    }
+   ],
+   "kid": "He loved Hajj and went even when he owed money. People asked him about it. He said: {q} He trusted that Allah would help him pay it all back. He took his children with him too. Why do you take them? people asked. He said: {q}",
+   "adult": "His student Muhammad ibn Suqah tells that he was asked how he could go on Hajj while in debt. He said: {q} This was his own trust in Allah, and not a rule for everyone: a person in debt should first ask the one they owe, and someone with knowledge. His son tells that he took his children on Hajj, and when asked why, he said: {q}",
+   "word": [
+    "Hajj",
+    "The journey to Makkah that Muslims make to worship Allah."
+   ],
+   "think": "Where would you love to go with your family to worship Allah?",
+   "pg": ""
+  },
+  {
+   "v": 120,
+   "when": "In Madinah",
+   "title": "Mercy for everyone",
+   "art": "ab_dusk",
+   "ssrc": "Siyar 5/359; Tarikh al-Islam 8/256–257; al-Tabaqat of Ibn Sa'd 5/358",
+   "quotes": [
+    {
+     "ar": "وَاللهِ إِنِّي لأَسْتَحْيِي مِنَ اللهِ أَنْ أَرَى رَحمَتَه عَجِزَتْ عَنْ أَحَدٍ",
+     "en": "By Allah, I am shy before Allah to think that His mercy is too small for anyone.",
+     "by": "Ibn al-Munkadir (Siyar 5/359)"
+    }
+   ],
+   "kid": "A man died in Madinah. People said he had not behaved well. Ibn al-Munkadir still went to his funeral. Some people did not like that. He told them: {q}",
+   "adult": "Sufyan tells that he followed the funeral of a man with a bad name in Madinah, and that people blamed him for it. He answered: {q} Ibn Sa'd says that he prayed over the man.",
+   "word": [
+    "Mercy",
+    "Great kindness, and forgiving others."
+   ],
+   "think": "How can you be kind to someone whom others speak badly about?",
    "pg": ""
   },
   {
    "v": 130,
-   "when": "About 130 AH",
-   "title": "Afraid at the end",
-   "art": "ad_dusk",
-   "kid": "When Ibn al-Munkadir was dying, he was afraid. People asked why. He said he was thinking of a verse in the Qur'an about people finding things from Allah they had not expected. He hoped Allah would be pleased with him. He passed away in Madinah in about 130 AH.",
-   "adult": "At his death he was anxious, and when asked why, he said: I fear a verse of the Book of Allah: And there will appear to them from Allah that which they had not taken into account (al-Zumar 39:47, Sahih International); I fear that something will appear to me from Allah that I did not reckon with. He died in 130 or 131 AH.",
-   "word": [
-    "Khawf",
-    "Fear of Allah that keeps you good."
+   "when": "In Madinah, 130 or 131 AH",
+   "title": "A face full of light",
+   "art": "ar_dusk",
+   "ssrc": "al-Ma'rifah wa al-Tarikh 1/656; Siyar 5/360; al-Tabaqat of Ibn Sa'd 5/361–362",
+   "quotes": [
+    {
+     "ar": "لَوْ تَرَى مَا أَنَا فِيهِ لَقَرَّتْ عَيْنُكَ",
+     "en": "If you could see what I am in, your eyes would be glad.",
+     "by": "Ibn al-Munkadir, as it is told (al-Fasawi, al-Ma'rifah 1/656)"
+    }
    ],
+   "kid": "When Ibn al-Munkadir was dying, his friend Safwan sat with him and spoke gently to him. It is told that his face began to shine as if there were lamps in it. He said to Safwan: {q} Then he died. He had taught many people, and they passed on what he taught.",
+   "adult": "It is told that Safwan ibn Sulaym came to him as he was dying and kept easing it for him, until his face was as bright as lamps. He said: {q} Then he died. Some books say that he was afraid at the end because of the verse he had once wept over, but others tell that about one of his brothers. He died in Madinah in 130 or 131 AH, and his hadith are in all six of the famous collections.",
+   "word": [
+    "Comfort",
+    "To help someone feel calm."
+   ],
+   "think": "How can you comfort a friend who is ill?",
    "pg": ""
   }
  ],
  "lessons": [
   {
-   "t": "Keep working on yourself",
-   "d": "It took him forty years."
+   "t": "Care for your parents",
+   "d": "He rubbed his mother's foot through the night."
   },
   {
-   "t": "Keep secrets",
-   "d": "He kept the hidden man's secret."
+   "t": "Keep practising",
+   "d": "It is told that he trained himself for forty years."
   },
   {
-   "t": "Help others worship",
-   "d": "He supported Safwan."
+   "t": "Make people happy",
+   "d": "He called it the best thing to do."
+  },
+  {
+   "t": "Keep a secret",
+   "d": "He did not name the man who prayed for rain."
+  },
+  {
+   "t": "Hope in Allah's mercy",
+   "d": "He would not think it too small for anyone."
   }
  ],
  "quiz": [
   {
-   "q": "How long did Ibn al-Munkadir say he struggled with himself?",
+   "q": "What did he do while his brother Umar prayed all night?",
    "o": [
-    "Forty years",
-    "One day",
-    "A month",
-    "He never did"
-   ],
-   "a": 0,
-   "why": "Being good takes effort."
-  },
-  {
-   "q": "What did the hidden man in the mosque ask Allah for?",
-   "o": [
-    "Gold",
-    "Rain for the people",
-    "A house",
-    "Fame"
+    "He slept",
+    "He rubbed his mother's foot",
+    "He wrote a book",
+    "He went to the market"
    ],
    "a": 1,
-   "why": "And it rained."
+   "why": "He was glad to spend his night that way."
   },
   {
-   "q": "What did Ibn al-Munkadir love most in this world?",
+   "q": "What did he say was the best thing to do?",
    "o": [
-    "Food",
-    "Sleep",
-    "Being generous to his brothers",
-    "Horses"
+    "Winning a race",
+    "Building a big house",
+    "Travelling far",
+    "Bringing joy to a believer"
+   ],
+   "a": 3,
+   "why": "And he loved being generous to his brothers."
+  },
+  {
+   "q": "Which Companion did he learn many hadith from?",
+   "o": [
+    "Jabir",
+    "Bilal",
+    "Hamzah",
+    "Mus'ab"
+   ],
+   "a": 0,
+   "why": "He also visited Jabir when he was dying."
+  },
+  {
+   "q": "What did the old man in the mosque pray for?",
+   "o": [
+    "Gold",
+    "A new house",
+    "Rain",
+    "A horse"
    ],
    "a": 2,
-   "why": "He loved giving."
+   "why": "The rain came with a loud noise."
+  },
+  {
+   "q": "Why did he take his children on Hajj?",
+   "o": [
+    "To buy toys",
+    "To present them to Allah",
+    "To see camels",
+    "To find a house"
+   ],
+   "a": 1,
+   "why": "His son tells it."
   }
  ],
  "order": [
   {
-   "t": "The hidden man in the mosque",
-   "y": "In Madinah"
+   "t": "A gift from Aishah",
+   "y": "Before he was born"
   },
   {
-   "t": "Afraid at the end",
-   "y": "About 130 AH"
+   "t": "Learning from Jabir",
+   "y": "Until about 78 AH"
+  },
+  {
+   "t": "Forty years of practice",
+   "y": "Over many years"
+  },
+  {
+   "t": "Hajj with the children",
+   "y": "On the road to Makkah"
+  },
+  {
+   "t": "A face full of light",
+   "y": "130 or 131 AH"
   }
  ],
  "orderShow": [
-  1,
-  0
- ],
- "src": "Hayat al-Tabi'in",
- "tnote": "Retold in simple words from the book حياة التابعين (Hayat al-Tabi'in), Yasir al-Hamadani's selection from Imam al-Dhahabi's سير أعلام النبلاء (Siyar A'lam al-Nubala). These are reports in the books of history, and the Arabic is as the book gives it. All dates are approximate.",
- "born": 33,
- "died": 130,
- "noAge": true,
- "rad": "رحمه الله",
- "name": "Muhammad ibn al-Munkadir",
- "ar": "محمد بن المنكدر"
+  2,
+  4,
+  0,
+  3,
+  1
+ ]
 }
