@@ -6,179 +6,401 @@
  "died": 51,
  "noAge": true,
  "rad": "رضي الله عنها",
+ "src": "From Sahih al-Bukhari, Sahih Muslim, Musnad Ahmad, al-Mustadrak, Musnad Abi Ya'la, the Sira of Ibn Hisham, al-Tabaqat of Ibn Sa'd and Siyar A'lam al-Nubala",
+ "tnote": "Written from the classical books, in simple words: Sahih al-Bukhari (117, 138, 1837, 1989, 2592, 4259, 5067 and 5391), Sahih Muslim (363, 418, 999, 1124, 1396, 1411, 1465 and 1948), Musnad Ahmad (26816), al-Mustadrak (volume 4, pages 32–35), Musnad Abi Ya'la (7110), the Sira of Ibn Hisham (volume 2, page 372), Siyar A'lam al-Nubala (volume 2, pages 238–245) and al-Tabaqat of Ibn Sa'd (volume 8, pages 104–111). The reports differ on whether the Prophet ﷺ was in ihram when the marriage was agreed: Ibn Abbas said he was, and Maymunah herself said he was not. The details of the proposal and of the talk with Quraysh come from the books of history. Some books say her first name was Barrah, but others say that report is about Juwayriyah or Zaynab. The books do not give the year she was born. Her death is best known as 51 AH; 61, 63 and 66 AH are also told. Scenes marked \"no year is given\" are placed by guess.",
  "cover": {
   "art": "my_cover",
-  "kid": "Meet Maymunah, the last lady the Prophet ﷺ married and a Mother of the Believers! She came from a family of famous sisters, and she was the aunt of Abdullah ibn Abbas and of Khalid ibn al-Walid. She was kind to her family and very careful to obey Allah. Aishah said about her: {q} Come and follow her story, one scene at a time.",
-  "adult": "Maymunah bint al-Harith of Banu Hilal was the last woman the Prophet ﷺ married, in 7 AH. Her sisters and half-sisters were married to some of the greatest men of the time, and she was aunt to both Abdullah ibn Abbas and Khalid ibn al-Walid. Some seventy-six hadith are attributed to her. When she died, Aishah said: {q}",
-  "facts": [
-   "The last wife the Prophet ﷺ married",
-   "Aunt of Ibn Abbas and of Khalid ibn al-Walid",
-   "A Mother of the Believers",
-   "Passed away in about 51 AH"
-  ],
   "quotes": [
    {
-    "ar": "أَمَا إِنَّهَا كَانَتْ مِنْ أَتْقَانَا لِلَّهِ وَأَوْصَلِنَا لِلرَّحِمِ",
-    "en": "Truly, she was one of the most God-fearing of us, and one of the best of us at keeping ties with family.",
-    "by": "Aishah, about Maymunah (a report in Ibn Sa'd, al-Tabaqat al-Kubra)"
+    "ar": "أَمَا إِنَّهَا كَانَتْ مِنْ أَتْقَانَا للهِ، وَأَوْصَلِنَا لِلرَّحِمِ",
+    "en": "Truly, she was one of the most God-fearing of us, and one of the best of us at keeping family ties.",
+    "by": "Aishah, about Maymunah (Siyar 2/244, graded good)"
    }
+  ],
+  "kid": "Meet Maymunah, the last lady the Prophet ﷺ married and a Mother of the Believers! She had many sisters and some very famous nephews. Aishah said about her: {q} Come and follow her story.",
+  "adult": "Maymunah bint al-Harith, of Banu Hilal, was the last woman the Prophet ﷺ married. She was the aunt of Abdullah ibn Abbas and of Khalid ibn al-Walid, and both of them tell of her home. Aishah said about her: {q}",
+  "facts": [
+   "The last lady the Prophet ﷺ married",
+   "Sister of Umm al-Fadl",
+   "Aunt of Ibn Abbas and Khalid ibn al-Walid",
+   "Passed away at Sarif, near Makkah"
   ]
  },
  "scenes": [
   {
    "v": -5,
-   "when": "About 20 BH to 7 AH (worked out: before her marriage; the book gives no year)",
+   "when": "Before 7 AH; the books give no year",
    "title": "A family of sisters",
    "art": "us_lamp",
-   "kid": "Maymunah had a big family with lots of sisters! Her sister Umm al-Fadl was married to al-Abbas, the Prophet's ﷺ uncle, and their son was the great scholar Abdullah ibn Abbas. Another sister was the mother of the brave Khalid ibn al-Walid. Her half-sister Asma bint Umays was married to Ja'far ibn Abi Talib. Maymunah's husband had passed away, and she lived in Makkah with her family.",
-   "adult": "Maymunah was the daughter of al-Harith ibn Hazn of Banu Hilal and of Hind bint Awf. Her full sister Umm al-Fadl Lubabah was the wife of al-Abbas ibn Abd al-Muttalib and mother of Abdullah ibn Abbas; another sister, Lubabah the younger, was the mother of Khalid ibn al-Walid; and among her half-sisters by her mother were Asma bint Umays, wife of Ja'far and later of Abu Bakr and Ali, and Salma bint Umays, wife of Hamzah. Widowed from her husband Abu Ruhm, she lived in Makkah.",
-   "word": [
-    "Rahim",
-    "Family ties: the bond between relatives."
+   "ssrc": "al-Mustadrak 4/35; Siyar 2/238–239",
+   "quotes": [
+    {
+     "ar": "الْأَخَوَاتُ مُؤْمِنَاتٌ",
+     "en": "The sisters are believers.",
+     "by": "The Prophet ﷺ (al-Mustadrak 4/35, graded sound)"
+    }
    ],
-   "think": "Maymunah's family was full of good people. How can you help your relatives?",
+   "kid": "Maymunah had many sisters. Umm al-Fadl was married to al-Abbas, the Prophet's ﷺ uncle. Asma and Salma were her sisters too, from the same mother. Later the Prophet ﷺ said about them: {q}",
+   "adult": "Her sister Umm al-Fadl was the wife of al-Abbas, and another sister was the mother of Khalid ibn al-Walid. Asma and Salma, the daughters of Umays, were her sisters through their mother, Hind bint Awf. Years later the Prophet ﷺ named Maymunah, Umm al-Fadl, Salma and Asma, and said: {q} Maymunah had been married before, and her husband had died.",
+   "word": [
+    "Believer",
+    "Someone who has faith in Allah."
+   ],
+   "think": "What good thing do the people in your family share?",
    "pg": ""
   },
   {
    "v": 7,
-   "when": "About 7 AH (worked out: the make-up umrah)",
+   "when": "The make-up umrah, 7 AH",
    "title": "A wedding at Sarif",
    "art": "ah_camel",
-   "kid": "In 7 AH, the Prophet ﷺ and the Muslims came to Makkah for umrah, as agreed at Hudaybiyyah. Maymunah wished to marry the Prophet ﷺ, and her brother-in-law al-Abbas arranged it. The people of Quraysh would not let the Muslims stay in Makkah more than three days, so the Prophet ﷺ left the city and camped at a place called Sarif. Maymunah was brought there on a camel, and there they were married. She was the last lady he married.",
-   "adult": "In 7 AH the Prophet ﷺ came to Makkah with the Muslims for the make-up umrah agreed at Hudaybiyyah. Maymunah is said to have wished to marry him; she entrusted her affair to al-Abbas, and the Prophet ﷺ sent Ja'far ibn Abi Talib with his proposal. When the three days were up, Quraysh insisted that he leave, so he camped at Sarif, some miles from Makkah, where his freed slave Abu Rafi' brought Maymunah to him, and the marriage was completed there. (Reports in the books of seerah.) She was the last woman he married.",
+   "ssrc": "Sahih al-Bukhari 1837 and 4259; Sahih Muslim 1411; the Sira of Ibn Hisham 2/372; al-Mustadrak 4/32",
+   "quotes": [
+    {
+     "ar": "وَمَا عَلَيْكُمْ لَوْ تَرَكْتُمُونِي فَأَعْرَسْتُ بَيْنَ أَظْهُرِكُمْ، وَصَنَعْنَا لَكُمْ طَعَامًا فَحَضَرْتُمُوهُ",
+     "en": "What harm would it do you to leave me, so that I hold my wedding among you, and we make food for you and you come to it?",
+     "by": "The Prophet ﷺ, to the men of Quraysh, as it is told (Ibn Hisham 2/372)"
+    }
+   ],
+   "kid": "The Prophet ﷺ came to Makkah for umrah, and it was agreed that he would marry Maymunah. Al-Abbas arranged it. After three days, Quraysh told the Muslims to leave. The Prophet ﷺ invited them to the wedding meal! It is told that he said: {q} They said no. So the wedding was at Sarif, outside Makkah.",
+   "adult": "The marriage took place at the time of the make-up umrah, the year after al-Hudaybiyyah. It is told that Maymunah left the matter to al-Abbas, her sister's husband, and he arranged it. After three days, men of Quraysh came and told the Prophet ﷺ to leave. It is told that he answered: {q} They refused, so he left, and Maymunah was brought to him at Sarif, where the wedding was held. Ibn Abbas said the Prophet ﷺ married her while in ihram; Maymunah herself said he was not in ihram.",
    "word": [
     "Umrah",
-    "The lesser pilgrimage to the Ka'bah."
+    "A visit to the Ka'bah to worship Allah."
    ],
-   "think": "Maymunah's wedding happened at a simple camp on the road. Why do you think simple weddings can be so blessed?",
+   "think": "How can you be kind to people who are not kind to you?",
+   "pg": ""
+  },
+  {
+   "v": 8,
+   "when": "In Madinah; no year is given",
+   "title": "The girl she set free",
+   "art": "zh_door",
+   "ssrc": "Sahih al-Bukhari 2592; Sahih Muslim 999",
+   "quotes": [
+    {
+     "ar": "أَشَعَرْتَ يَا رَسُولَ اللهِ، أَنِّي أَعْتَقْتُ وَلِيدَتِي",
+     "en": "Did you know, Messenger of Allah, that I have freed my servant girl?",
+     "by": "Maymunah (Sahih al-Bukhari 2592)"
+    },
+    {
+     "ar": "أَمَا إِنَّكِ لَوْ أَعْطَيْتِهَا أَخْوَالَكِ كَانَ أَعْظَمَ لِأَجْرِكِ",
+     "en": "If you had given her to your mother's brothers, your reward would have been greater.",
+     "by": "The Prophet ﷺ (Sahih al-Bukhari 2592)"
+    }
+   ],
+   "kid": "In those days some people were slaves. Maymunah set a servant girl free, which is a very good deed. She told the Prophet ﷺ: {q} He told her about another good deed, helping her own family: {q}",
+   "adult": "She freed a servant girl without asking the Prophet ﷺ first, and told him on the day he was with her: {q} He said: {q} He did not blame her or undo what she had done. Ibn Hajar explains that her family needed help at that time, and that which deed is better depends on people's needs.",
+   "word": [
+    "Reward",
+    "The good that Allah gives for a good deed."
+   ],
+   "think": "Who in your family could use your help today?",
+   "pg": ""
+  },
+  {
+   "v": 8,
+   "when": "At her home in Madinah",
+   "title": "A night at Aunt Maymunah's",
+   "art": "ib_mat",
+   "ssrc": "Sahih al-Bukhari 117, 138 and 859",
+   "quotes": [
+    {
+     "ar": "بِتُّ عِنْدَ خَالَتِي مَيْمُونَةَ لَيْلَةً، فَقَامَ النَّبِيُّ ﷺ مِنَ اللَّيْلِ",
+     "en": "I spent a night at my aunt Maymunah's, and the Prophet ﷺ got up in the night.",
+     "by": "Ibn Abbas (Sahih al-Bukhari 138)"
+    }
+   ],
+   "kid": "Her nephew Ibn Abbas was a boy. He said: {q} The Prophet ﷺ made wudu and prayed. Ibn Abbas did the same and stood on his left. The Prophet ﷺ moved him to his right side.",
+   "adult": "Her home was a place of learning for her sister's son. He said: {q} The Prophet ﷺ made a light wudu from a hanging water skin and stood to pray. Ibn Abbas did as he had done and stood on his left, and the Prophet ﷺ moved him to his right. Muslims still learn about the night prayer from what the boy saw that night.",
+   "word": [
+    "Wudu",
+    "Washing before prayer."
+   ],
+   "think": "What good thing have you learned at the home of an aunt or uncle?",
    "pg": ""
   },
   {
    "v": 9,
-   "when": "About 8 AH to 10 AH (in the Prophet's ﷺ lifetime; the book gives no year)",
-   "title": "A night at Aunt Maymunah's",
-   "art": "ib_mat",
+   "when": "At her home in Madinah; no year is given",
+   "title": "An unusual meal",
+   "art": "sd_bowl",
+   "ssrc": "Sahih al-Bukhari 5391; Sahih Muslim 1948",
    "quotes": [
     {
-     "ar": "بِتُّ عِنْدَ خَالَتِي مَيْمُونَةَ لَيْلَةً، فَقَامَ النَّبِيُّ ﷺ مِنَ اللَّيْلِ",
-     "en": "I spent a night at my aunt Maymunah's house, and the Prophet ﷺ got up in the night to pray.",
-     "by": "Abdullah ibn Abbas (Sahih al-Bukhari 138)"
+     "ar": "إِنَّهُ لَحْمُ ضَبٍّ",
+     "en": "It is lizard meat.",
+     "by": "Maymunah (Sahih Muslim 1948)"
+    },
+    {
+     "ar": "لَا، وَلَكِنْ لَمْ يَكُنْ بِأَرْضِ قَوْمِي فَأَجِدُنِي أَعَافُهُ",
+     "en": "No, but it was not in the land of my people, so I do not care for it.",
+     "by": "The Prophet ﷺ (Sahih al-Bukhari 5391)"
     }
    ],
-   "kid": "Maymunah's nephew, young Abdullah ibn Abbas, wanted to see how the Prophet ﷺ prayed at night. So he stayed over at his aunt's house! He said: {q} The Prophet ﷺ made wudu and stood to pray. Abdullah did the same and stood on his left, and the Prophet ﷺ gently moved him round to his right. Abdullah learned so much from that one night.",
-   "adult": "Maymunah's home was a place of learning for her nephew Abdullah ibn Abbas. He said: {q} The Prophet ﷺ made a light wudu from a hanging water-skin and stood to pray; Ibn Abbas did as he had done and stood at his left, and the Prophet ﷺ turned him round to stand on his right. Many of the hadith on the Prophet's ﷺ night prayer and on ghusl come through Maymunah and her nephew.",
+   "kid": "Maymunah's sister brought roasted desert lizard from Najd. The Prophet ﷺ was about to eat when Maymunah said: {q} He drew back his hand. Her nephew Khalid asked if it was forbidden. He said: {q} So Khalid ate it!",
+   "adult": "Her sister Hufaydah had brought roasted desert lizard from Najd. When the Prophet ﷺ reached for it, Maymunah told him what it was: {q} He held back his hand. Khalid ibn al-Walid, her nephew, asked whether it was forbidden, and he said: {q} Khalid ate it while the Prophet ﷺ looked on. Maymunah said she would eat only what the Messenger of Allah ﷺ ate.",
    "word": [
-    "Tahajjud",
-    "The voluntary prayer at night."
+    "Forbidden",
+    "Not allowed in Islam."
    ],
-   "think": "Ibn Abbas learned by watching the Prophet ﷺ pray. Who could you learn good things from by watching them?",
+   "think": "How can you politely say no to a food you do not like?",
+   "pg": ""
+  },
+  {
+   "v": 9,
+   "when": "In Madinah; no year is given",
+   "title": "Do not waste it",
+   "art": "nm_sheep",
+   "ssrc": "Sahih Muslim 363",
+   "quotes": [
+    {
+     "ar": "هَلَّا أَخَذْتُمْ إِهَابَهَا، فَدَبَغْتُمُوهُ، فَانْتَفَعْتُمْ بِهِ",
+     "en": "Why did you not take its skin, tan it and make use of it?",
+     "by": "The Prophet ﷺ (Sahih Muslim 363)"
+    }
+   ],
+   "kid": "A lady who had once been Maymunah's servant was given a sheep, but it died. The Prophet ﷺ passed by and said: {q} The meat could not be eaten, but the skin could still be useful.",
+   "adult": "A sheep was given in charity to a freed servant of Maymunah's, and it died. The Prophet ﷺ passed by it and said: {q} They said that it had died by itself. He explained that only eating it was forbidden.",
+   "word": [
+    "Tan",
+    "To turn an animal skin into leather."
+   ],
+   "think": "What could you use again and not throw away?",
+   "pg": ""
+  },
+  {
+   "v": 10,
+   "when": "The day of Arafah, 10 AH",
+   "title": "A bowl of milk at Arafah",
+   "art": "ms_arafa",
+   "ssrc": "Sahih al-Bukhari 1989; Sahih Muslim 1124",
+   "quotes": [
+    {
+     "ar": "فَأَرْسَلَتْ إِلَيْهِ بِحِلَابٍ، وَهْوَ وَاقِفٌ فِي الْمَوْقِفِ، فَشَرِبَ مِنْهُ وَالنَّاسُ يَنْظُرُونَ",
+     "en": "So she sent him a bowl of milk while he was standing at Arafah, and he drank from it while the people were looking.",
+     "by": "Told from Maymunah (Sahih al-Bukhari 1989)"
+    }
+   ],
+   "kid": "On the day of Arafah, people wondered: is the Prophet ﷺ fasting? {q} Now everyone could see that he was not fasting.",
+   "adult": "During the Farewell Hajj people were not sure whether the Prophet ﷺ was fasting on the day of Arafah. {q} Another report in al-Bukhari says that her sister Umm al-Fadl sent the milk. Ibn Hajar says that perhaps the two sisters sent it together, or that it happened twice.",
+   "word": [
+    "Arafah",
+    "The plain near Makkah where pilgrims stand and pray."
+   ],
+   "think": "What is a good way to find out something you are not sure about?",
    "pg": ""
   },
   {
    "v": 11,
-   "when": "About 11 AH (worked out: the Prophet's ﷺ last illness)",
+   "when": "The last illness, 11 AH",
    "title": "Where the last illness began",
    "art": "ae_lamp",
+   "ssrc": "Sahih Muslim 418",
    "quotes": [
     {
-     "ar": "أَوَّلُ مَا اشْتَكَى رَسُولُ اللَّهِ ﷺ فِي بَيْتِ مَيْمُونَةَ، فَاسْتَأْذَنَ أَزْوَاجَهُ أَنْ يُمَرَّضَ فِي بَيْتِهَا، وَأَذِنَّ لَهُ",
-     "en": "The Messenger of Allah ﷺ first fell ill in Maymunah's house. He asked his wives for permission to be nursed in her house (Aishah's), and they gave it.",
-     "by": "Aishah (Sahih Muslim 418)"
+     "ar": "أَوَّلُ مَا اشْتَكَى رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ فِي بَيْتِ مَيْمُونَةَ. فَاسْتَأْذَنَ أَزْوَاجَهُ أَنْ يُمَرَّضَ فِي بَيْتِهَا. وَأَذِنَّ لَهُ",
+     "en": "The Messenger of Allah ﷺ first fell ill in Maymunah's house. He asked his wives if he could be cared for in her house, and they agreed.",
+     "by": "Aishah, meaning her own house (Sahih Muslim 418)"
     }
    ],
-   "kid": "In his last illness, the Prophet ﷺ first became ill while he was at Maymunah's house. Aishah said: {q} Maymunah and the other wives put the Prophet's ﷺ comfort first.",
-   "adult": "Aishah related: {q} He went out leaning on al-Fadl ibn Abbas and Ali, his feet dragging on the ground. His wives, Maymunah among them, readily agreed to what eased him.",
+   "kid": "The Prophet ﷺ was at Maymunah's house when he became ill. Aishah said: {q} He went to Aishah's house, and all his wives had agreed.",
+   "adult": "His last illness began in Maymunah's home. Aishah said: {q} Maymunah and his other wives all gave their permission.",
    "word": [
-    "Marad",
-    "Illness."
+    "Care",
+    "Looking after someone."
    ],
-   "think": "The wives all agreed to what made the Prophet ﷺ most comfortable. How can we care for someone who is ill?",
+   "think": "How can you help someone at home who is ill?",
+   "pg": ""
+  },
+  {
+   "v": 25,
+   "when": "Years later, in Madinah; no year is given",
+   "title": "Pray in the Prophet's ﷺ mosque",
+   "art": "ab_mosque",
+   "ssrc": "Sahih Muslim 1396",
+   "quotes": [
+    {
+     "ar": "صَلَاةٌ فِيهِ أَفْضَلُ مِنْ أَلْفِ صَلَاةٍ فِيمَا سِوَاهُ",
+     "en": "One prayer in it is better than a thousand prayers in any other.",
+     "by": "The Prophet ﷺ, told by Maymunah (Sahih Muslim 1396)"
+    }
+   ],
+   "kid": "A woman had been ill. She had promised that if Allah healed her, she would travel to Jerusalem to pray. When she was well, she came to say goodbye. Maymunah told her to stay and pray in the Prophet's ﷺ mosque, because he had said: {q} Only the mosque of the Ka'bah is different.",
+   "adult": "A woman who was ill vowed that if Allah healed her she would go and pray in Jerusalem. When she was well and ready to travel, she came to greet Maymunah. Maymunah told her to sit, to eat the food she had made, and to pray in the mosque of the Messenger of Allah ﷺ, for she had heard him say: {q} He then made one exception, the mosque of the Ka'bah.",
+   "word": [
+    "Vow",
+    "A promise made to Allah."
+   ],
+   "think": "Would you like to pray in the Prophet's ﷺ mosque one day?",
+   "pg": ""
+  },
+  {
+   "v": 30,
+   "when": "In Madinah; no year is given",
+   "title": "Meaning to pay it back",
+   "art": "ar_purses",
+   "ssrc": "Musnad Ahmad 26816",
+   "quotes": [
+    {
+     "ar": "مَا مِنْ أَحَدٍ يَسْتَدِينُ دَيْنًا، يَعْلَمُ اللهُ أَنَّهُ يُرِيدُ أَدَاءَهُ، إِلَّا أَدَّاهُ",
+     "en": "No one takes a loan, and Allah knows that he means to pay it, without Allah paying it for him.",
+     "by": "The Prophet ﷺ, told by Maymunah (Musnad Ahmad 26816, graded sound through other reports)"
+    }
+   ],
+   "kid": "Maymunah once borrowed money. Someone asked how she would pay it back. She answered that she had heard the Prophet ﷺ say: {q}",
+   "adult": "It is told that Maymunah took a loan and was asked why she borrowed when she had nothing to pay it with. She answered that she had heard the Prophet ﷺ say: {q} What matters is an honest wish to pay back what we owe.",
+   "word": [
+    "Loan",
+    "Money you borrow and must give back."
+   ],
+   "think": "What have you borrowed that you should give back?",
+   "pg": ""
+  },
+  {
+   "v": 40,
+   "when": "After the Prophet's ﷺ time; no year is given",
+   "title": "Busy with good",
+   "art": "ib_jug",
+   "ssrc": "Siyar 2/244; al-Tabaqat of Ibn Sa'd 8/110",
+   "quotes": [
+    {
+     "ar": "فَلَمْ أَزَلْ أَسْمَعُهَا تُهِلُّ، حَتَّى رَمَتِ الجَمْرَةَ",
+     "en": "I kept hearing her say the talbiyah until she threw the pebbles.",
+     "by": "Kurayb, who led her camel (Siyar 2/244, graded sound)"
+    }
+   ],
+   "kid": "Maymunah kept her siwak, her tooth-stick, in water. When she was not working or praying, she cleaned her teeth. On Hajj, a man called Kurayb led her camel. He said: {q}",
+   "adult": "Her nephew Yazid ibn al-Asamm said that her siwak was kept soaking in water, and that she used it whenever work or prayer did not keep her busy. Ibn Abbas once sent Kurayb to lead her camel on Hajj, and Kurayb said: {q}",
+   "word": [
+    "Talbiyah",
+    "The words pilgrims say: here I am, O Allah."
+   ],
+   "think": "What good thing can you do in a spare minute?",
    "pg": ""
   },
   {
    "v": 51,
-   "when": "About 51 AH (worked out: Mu'awiyah's time)",
-   "title": "Back to Sarif",
-   "art": "ad_dusk",
+   "when": "About 51 AH",
+   "title": "Take me out of Makkah",
+   "art": "us_camel",
+   "ssrc": "Musnad Abi Ya'la 7110",
    "quotes": [
     {
-     "ar": "هَذِهِ زَوْجَةُ النَّبِيِّ ﷺ، فَإِذَا رَفَعْتُمْ نَعْشَهَا فَلَا تُزَعْزِعُوهَا، وَلَا تُزَلْزِلُوهَا، وَارْفُقُوا",
-     "en": "This is the wife of the Prophet ﷺ. When you lift her bier, do not shake it or jolt it. Be gentle.",
-     "by": "Abdullah ibn Abbas, at her funeral (Sahih al-Bukhari 5067)"
+     "ar": "أَخْرِجُونِي مِنْ مَكَّةَ، فَإِنِّي لَا أَمُوتُ بِهَا، إِنَّ رَسُولَ اللَّهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ أَخْبَرَنِي أَنِّي لَا أَمُوتُ بِمَكَّةَ",
+     "en": "Take me out of Makkah, for I will not die there. The Messenger of Allah ﷺ told me that I will not die in Makkah.",
+     "by": "Maymunah (Musnad Abi Ya'la 7110, graded sound)"
     }
    ],
-   "kid": "Many years later, Maymunah fell ill in Makkah. She asked to be taken to Sarif, the place where she had married the Prophet ﷺ, and she passed away there in about 51 AH. Her nephew Abdullah ibn Abbas led the funeral prayer, and said: {q} She was buried at Sarif.",
-   "adult": "Maymunah fell ill in Makkah in about 51 AH and, at her wish, was taken to Sarif, the place of her wedding, where she died and was buried. Ata' said they attended her funeral at Sarif with Ibn Abbas, who said: {q}",
+   "kid": "Many years later, Maymunah became very ill in Makkah. She remembered what the Prophet ﷺ had told her, and she said: {q} They took her to Sarif, the place of her wedding. She passed away there.",
+   "adult": "Yazid ibn al-Asamm said that she became very ill in Makkah, and said: {q} They carried her as far as Sarif, to the tree where her wedding tent had once stood, and there she died. The best-known date for this is 51 AH.",
    "word": [
-    "Rifq",
-    "Gentleness."
+    "Trust",
+    "To be sure that someone tells the truth."
    ],
-   "think": "Ibn Abbas wanted people to be gentle even with Maymunah's bier. How can we show respect to people we love?",
+   "think": "Whose words do you trust most?",
+   "pg": ""
+  },
+  {
+   "v": 51,
+   "when": "At Sarif, about 51 AH",
+   "title": "Be gentle with her",
+   "art": "ad_dusk",
+   "ssrc": "Sahih al-Bukhari 5067; Sahih Muslim 1465; Siyar 2/245",
+   "quotes": [
+    {
+     "ar": "هَذِهِ زَوْجَةُ النَّبِيِّ ﷺ، فَإِذَا رَفَعْتُمْ نَعْشَهَا فَلَا تُزَعْزِعُوهَا وَلَا تُزَلْزِلُوهَا وَارْفُقُوا",
+     "en": "This is the wife of the Prophet ﷺ. When you lift her bier, do not shake it or jolt it, and be gentle.",
+     "by": "Ibn Abbas (Sahih al-Bukhari 5067)"
+    }
+   ],
+   "kid": "Ibn Abbas, the boy who once stayed at her home, was now a great scholar. At her funeral he told the people who carried her: {q} She was buried at Sarif, where she had been married.",
+   "adult": "Ibn Abbas was at her funeral and told those who carried her: {q} She was buried at Sarif, in the same place where her wedding shelter had been, and her nephews laid her in her grave.",
+   "word": [
+    "Bier",
+    "The frame on which a person who has died is carried."
+   ],
+   "think": "How do we show respect to someone who has passed away?",
    "pg": ""
   }
  ],
  "lessons": [
   {
    "t": "Keep family ties",
-   "d": "Maymunah was among the best at it."
+   "d": "Aishah praised her for this."
   },
   {
-   "t": "Learn by watching",
-   "d": "Ibn Abbas learned the night prayer in her home."
+   "t": "Help your own family too",
+   "d": "The Prophet ﷺ taught her this."
   },
   {
-   "t": "Put others first",
-   "d": "The wives agreed to what eased the Prophet ﷺ."
+   "t": "Do not waste",
+   "d": "Even a sheepskin can be useful."
   },
   {
-   "t": "Be gentle",
-   "d": "Ibn Abbas asked for gentleness at her funeral."
+   "t": "Mean to pay what you owe",
+   "d": "Allah knows what we intend."
+  },
+  {
+   "t": "Fill your time with good",
+   "d": "Work, prayer, and her siwak in between."
   }
  ],
  "quiz": [
   {
-   "q": "Who was Maymunah's nephew, the great scholar?",
+   "q": "Where was Maymunah's wedding?",
    "o": [
-    "Anas ibn Malik",
-    "Abdullah ibn Abbas",
-    "Zayd ibn Thabit",
-    "Abu Hurayrah"
+    "In Ta'if",
+    "At Sarif, outside Makkah",
+    "In Jerusalem",
+    "At Khaybar"
    ],
    "a": 1,
-   "why": "He stayed a night at her house."
-  },
-  {
-   "q": "Where did Maymunah marry the Prophet ﷺ?",
-   "o": [
-    "At Sarif, near Makkah",
-    "In Madinah",
-    "In Ta'if",
-    "In Syria"
-   ],
-   "a": 0,
    "why": "Quraysh would not let the Muslims stay in Makkah."
   },
   {
-   "q": "What did Ibn Abbas learn at her house?",
+   "q": "Which nephew stayed the night and prayed beside the Prophet ﷺ?",
    "o": [
-    "How to trade",
-    "How to ride",
-    "How the Prophet ﷺ prayed at night",
-    "How to cook"
-   ],
-   "a": 2,
-   "why": "He stood to pray beside the Prophet ﷺ."
-  },
-  {
-   "q": "Where did Maymunah pass away?",
-   "o": [
-    "In Madinah",
-    "In Syria",
-    "In Iraq",
-    "At Sarif"
+    "Khalid ibn al-Walid",
+    "Yazid ibn al-Asamm",
+    "Kurayb",
+    "Abdullah ibn Abbas"
    ],
    "a": 3,
-   "why": "The same place where she had married."
+   "why": "He was a boy, and she was his aunt."
+  },
+  {
+   "q": "What did she send to the Prophet ﷺ at Arafah?",
+   "o": [
+    "A bowl of milk",
+    "A bag of dates",
+    "A cloak",
+    "A camel"
+   ],
+   "a": 0,
+   "why": "He drank it, so people knew he was not fasting."
+  },
+  {
+   "q": "Why did the Prophet ﷺ not eat the lizard?",
+   "o": [
+    "It was forbidden",
+    "It was cold",
+    "It was not a food of his people",
+    "He was fasting"
+   ],
+   "a": 2,
+   "why": "He said it was not forbidden."
+  },
+  {
+   "q": "What did Ibn Abbas ask for at her funeral?",
+   "o": [
+    "Speed",
+    "Gentleness",
+    "Silence",
+    "Lamps"
+   ],
+   "a": 1,
+   "why": "He said not to shake or jolt her bier."
   }
  ],
  "order": [
@@ -188,28 +410,26 @@
   },
   {
    "t": "A wedding at Sarif",
-   "y": "About 7 AH"
+   "y": "7 AH"
   },
   {
-   "t": "A night at Aunt Maymunah's",
-   "y": "In Madinah"
+   "t": "A bowl of milk at Arafah",
+   "y": "10 AH"
   },
   {
    "t": "Where the last illness began",
-   "y": "About 11 AH"
+   "y": "11 AH"
   },
   {
-   "t": "Back to Sarif",
+   "t": "Be gentle with her",
    "y": "About 51 AH"
   }
  ],
  "orderShow": [
-  3,
-  1,
+  2,
   4,
   0,
-  2
- ],
- "src": "Great Women of Islam",
- "tnote": "Retold in simple words from Mahmood Ahmad Ghadanfar's English book Great Women of Islam. Where the Arabic words were found in the books of hadith and seerah, they are shown too."
+  3,
+  1
+ ]
 }

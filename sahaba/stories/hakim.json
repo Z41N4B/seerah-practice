@@ -5,231 +5,437 @@
  "born": -66,
  "died": 54,
  "rad": "رضي الله عنه",
- "pages": "341–347",
+ "src": "From Sahih al-Bukhari, Sahih Muslim, Musnad Ahmad, the Sira of Ibn Hisham, Siyar A'lam al-Nubala and Tahdhib al-Kamal",
+ "tnote": "Written from the classical books, in simple words: Sahih al-Bukhari (1472, 2079, 2538, 3129 and 4280), Sahih Muslim (123, 1035 and 1532), Musnad Ahmad (15311 and 15323), Sunan Abi Dawud (3503), Jami' al-Tirmidhi (1232), al-Mustadrak (6050), the Sira of Ibn Hisham (volume 1, pages 247–248, 353–354 and 622, and volume 2, page 493), Siyar A'lam al-Nubala (volume 3, pages 44–51), Tahdhib al-Kamal (volume 7, pages 172–192) and Fath al-Bari (volume 8, page 13). Imam Muslim himself wrote that Hakim was born inside the Ka'bah and lived 120 years, but he gave no chain for it, and some scholars doubted the sum of the years. The dates here follow the report that he was born 13 years before the Year of the Elephant. Most books say that he died in 54 AH; others say 50, 58 or 60. The stories of Zayd, the wheat and the day of Badr come from Ibn Ishaq and Ibn Hisham without a full chain. The report that the Prophet ﷺ wore the cloak on the minbar has a weak narrator, and the story of Hakim's tears comes from al-Waqidi, who is weak. The stories of the silver coin and the orphans were told by his family's historians without a full chain. That his house was named as a safe place is reported without the name of the Companion who told it. The books differ on whether he became Muslim just before Makkah was opened or just after.",
  "cover": {
   "art": "zh_kaaba",
-  "kid": "Meet Hakim ibn Hizam! He was the nephew of Khadijah, the Mother of the Believers, and a close friend of the Prophet ﷺ even before Islam. He is the only person history tells us was born inside the Ka'bah. He became Muslim late, but then he spent the rest of his long life making up for it. Come and follow his story, one scene at a time.",
-  "adult": "Have you heard the news of this Companion?! History records that he is the only baby born inside the honoured Ka'bah.",
+  "quotes": [],
+  "kid": "Meet Hakim ibn Hizam! He was born inside the Ka'bah. He loved Muhammad ﷺ as a friend, but he became a Muslim only when he was old. Then he gave and gave. Come and follow his story.",
+  "adult": "Hakim ibn Hizam was a nobleman of Quraysh, a nephew of Khadijah and a friend of the Prophet ﷺ long before Islam. He became Muslim when Makkah was opened, and is remembered for his giving and for a promise that he kept until he died.",
   "facts": [
    "Born inside the Ka'bah",
    "Nephew of Khadijah",
-   "A friend of the Prophet ﷺ before Islam",
-   "Book pages 341–347"
-  ],
-  "quotes": []
+   "Became Muslim in 8 AH",
+   "Never took from anyone after his promise"
+  ]
  },
  "scenes": [
   {
    "v": -66,
-   "when": "About 66 BH (most old books: thirteen years before the Year of the Elephant; the story book says five years before the Prophet ﷺ was born)",
-   "pg": "341",
+   "when": "In Makkah, before the Year of the Elephant",
    "title": "Born inside the Ka'bah",
    "art": "zh_kaaba",
-   "kid": "Hakim's mother went into the Ka'bah one day with a group of her friends, to look around. It was open that day for a special occasion. She was expecting a baby, and while she was inside, the pains of birth came on her suddenly, and she could not get out. A leather mat was brought for her, and she gave birth to her baby on it. That baby was Hakim ibn Hizam ibn Khuwaylid, the nephew of Khadijah bint Khuwaylid, the Mother of the Believers.",
-   "adult": "The story of his birth, in short, is that his mother went in with a group of her friends to the inside of the Ka'bah to look round it. It was open that day for an occasion. His mother was then expecting him, and the birth pains came on her suddenly while she was inside the Ka'bah, and she could not leave it. A leather mat was brought for her, and she gave birth to her baby on it. That baby was Hakim ibn Hizam ibn Khuwaylid, the son of the brother of the Mother of the Believers, the lady Khadijah bint Khuwaylid, may Allah be pleased with her and please her.",
+   "ssrc": "Siyar 3/46; Sahih Muslim, after 1532",
+   "quotes": [
+    {
+     "ar": "وُلِدَ حَكِيمُ بْنُ حِزَامٍ فِي جَوْفِ الْكَعْبَةِ",
+     "en": "Hakim was born inside the Ka'bah.",
+     "by": "Ibn Mandah (Siyar 3/46)"
+    }
+   ],
+   "kid": "One day Hakim's mother went into the Ka'bah with some other women. Suddenly, her baby came! {q}",
+   "adult": "It is told that his mother had gone into the Ka'bah with some women of Quraysh when the baby came, too quickly for her to leave. {q} Imam Muslim wrote the same in his Sahih. Hakim's father was the brother of Khadijah.",
    "word": [
     "Ka'bah",
-    "The House of Allah in Makkah, which Muslims face when they pray."
+    "The house of Allah in Makkah."
    ],
-   "think": "Hakim was born in the most special place on earth. Does where we are born make us good, or what we do?"
+   "think": "What do you know about the day you were born?",
+   "pg": ""
   },
   {
-   "v": -25,
-   "when": "About 40 BH to 13 BH (worked out: before the Prophet ﷺ was sent; the book gives no year)",
-   "pg": "342",
-   "title": "A close friend",
+   "v": -26,
+   "when": "In Makkah, before Islam",
+   "title": "A friend and a trader",
    "art": "zh_market",
-   "kid": "Hakim grew up in a noble, rich and respected family. He was clever, generous and good, so his people made him a leader and gave him the job of rifada: looking after pilgrims to Allah's House who had run out of food or money. He paid for it from his own money. Hakim was a close friend of the Prophet ﷺ before he was sent as a prophet. Hakim was five years older, but he liked being with him and enjoyed his company, and the Prophet ﷺ loved him back as a true friend. Then they became family too, when the Prophet ﷺ married Hakim's aunt, Khadijah. You might be surprised, after all this, to learn that Hakim did not become Muslim until the day Makkah was opened, more than twenty years after the Prophet ﷺ was sent!",
-   "adult": "Hakim ibn Hizam grew up in a family of noble lineage, wide standing and great wealth. He was besides that sensible, honourable and virtuous, so his people made him their master and entrusted him with the post of rifada (one of the posts of Quraysh in the Jahiliyyah, whose holder helped the needy and stranded among the pilgrims). He used to spend from his own wealth to help those of the pilgrims to the Sacred House of Allah who had been left stranded in the Jahiliyyah. Hakim was a close friend of the Messenger of Allah ﷺ before he was sent. Though he was five years older than the noble Prophet, he was fond of him, at ease with him, and found comfort in his company and in sitting with him; and the Messenger ﷺ returned his affection with love and true friendship. Then the bond of kinship came to strengthen what was between them, when the Prophet ﷺ married his aunt Khadijah bint Khuwaylid. You may be surprised, after all we have laid out of Hakim's ties to the Messenger, when you learn that Hakim did not become Muslim until the day of the Opening, when more than twenty years had passed since the Messenger was sent!!",
-   "word": [
-    "Rifada",
-    "Looking after the poor pilgrims who come to the Ka'bah, with food and help."
-   ],
-   "think": "Hakim was the Prophet's ﷺ friend for years but did not become Muslim. Why do you think it took him so long?"
-  },
-  {
-   "v": 8,
-   "when": "About 8 AH (worked out: Makkah was opened)",
-   "pg": "343–345",
-   "title": "Muslim at last",
-   "art": "zh_kaaba",
-   "quotes": [],
-   "kid": "We might expect a man like Hakim, who was given so much good sense, and who was so close to the Prophet ﷺ, to be among the very first to believe in him. But it was what Allah willed, and what Allah wills happens. Just as we are surprised that Hakim took so long to become Muslim, the Prophet ﷺ himself was surprised too. He wondered how a man as wise as Hakim could miss Islam, and he hoped that Hakim and people like him would hurry to enter the religion of Allah. In the end, Hakim became Muslim on the day Makkah was opened.",
-   "adult": "One would expect that a man like Hakim ibn Hizam, whom Allah gave that excellent mind and for whom that close kinship with the Prophet ﷺ was made easy, would be the first of the believers in him, the believers in his call and the guided by his guidance. But it was the will of Allah, and what Allah wills, happens. And just as we are surprised at the lateness of Hakim ibn Hizam's Islam, the Prophet ﷺ was surprised by it too; he used to wonder how a man of Hakim ibn Hizam's intelligence and understanding could miss Islam, and he wished that he and the group of people like him would hurry to enter the religion of Allah. In the end, Hakim ibn Hizam became Muslim on the day of the opening of Makkah.",
-   "word": [
-    "Fath Makka",
-    "The opening of Makkah, when the Muslims entered it in 8 AH."
-   ],
-   "think": "Hakim took many years to become Muslim. Why should we never give up hope for anyone?"
-  },
-  {
-   "v": 8,
-   "when": "About 8 AH (worked out: after Hunayn)",
-   "pg": "346–347",
-   "title": "The upper hand",
-   "art": "ai_camels",
+   "ssrc": "Musnad Ahmad 15323; the Sira of Ibn Hisham 1/247–248",
    "quotes": [
     {
-     "ar": "يا حكيم، إن هذا المال حلوة خضرة... فمن أخذه بسخاوة نفس بورك له فيه... ومن أخذه بإشراف نفس لم يبارك له فيه... وكان كالذي يأكل ولا يشبع... واليد العليا خير من اليد السفلى",
-     "en": "Hakim, this wealth is sweet and green... Whoever takes it with a contented heart will be blessed in it... and whoever takes it greedily will not be blessed in it, and will be like someone who eats and is never full... And the upper hand is better than the lower hand.",
-     "by": "The Prophet ﷺ"
+     "ar": "كَانَ مُحَمَّدٌ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ أَحَبَّ رَجُلٍ فِي النَّاسِ إِلَيَّ فِي الْجَاهِلِيَّةِ",
+     "en": "Of all people, Muhammad ﷺ was the man I loved most in the days before Islam.",
+     "by": "Hakim (Musnad Ahmad 15323, graded sound)"
     },
     {
-     "ar": "يا رسول الله، والذي بعثك بالحق لا أسأل أحداً بعدك شيئاً... ولا آخذ من أحد شيئاً حتى أفارق الدنيا",
-     "en": "O Messenger of Allah, by the One who sent you with the truth, I will not ask anyone for anything after you... and I will not take anything from anyone until I leave this world.",
-     "by": "Hakim ibn Hizam"
+     "ar": "اخْتَارِي يَا عَمَّةُ أَيَّ هَؤُلَاءِ الْغِلْمَانِ شِئْتِ فَهُوَ لَكَ",
+     "en": "Choose, aunt! Whichever of these boys you like is yours.",
+     "by": "Hakim to Khadijah, as it is told (Ibn Hisham 1/248)"
     }
    ],
-   "kid": "After the battle of Hunayn, Hakim asked the Prophet ﷺ for some of the spoils, and he gave him some. Then Hakim asked again, and he gave him more, until he had taken a hundred camels. He was still new to Islam then. The Prophet ﷺ said to him: {q} The upper hand is the one that gives, and the lower hand is the one that takes. When Hakim heard this, he said: {q} And Hakim kept his promise in the truest way. When Abu Bakr was the leader, he called Hakim more than once to take his share from the Muslims' treasury, but Hakim would not take it. When Umar was the leader, he called him too, and Hakim would not take anything. Umar stood up in front of the people and said: People of the Muslims, I call you to witness that I invite Hakim to take his share, and he refuses. And Hakim never took anything from anyone until he died.",
-   "adult": "After the battle of Hunayn, Hakim ibn Hizam asked the Messenger of Allah ﷺ for some of the spoils, and he gave him; then he asked him again, and he gave him, until what he had taken reached a hundred camels. He was then new to Islam. The Messenger ﷺ said to him: {q} When Hakim ibn Hizam heard that from the Messenger, he said: {q} And Hakim fulfilled his oath with the truest fulfilment. In the time of Abu Bakr al-Siddiq, he called him more than once to take his stipend from the treasury of the Muslims, and he refused to take it. When the caliphate passed to al-Faruq, he called him to take his stipend, and he refused to take anything from it too. Umar stood among the people and said: I call you to witness, people of the Muslims, that I call Hakim to take his stipend and he refuses. And Hakim kept so, taking nothing from anyone until he left life.",
+   "kid": "Hakim bought and sold things in far lands. He had a dear friend. He said: {q} His aunt Khadijah was married to Muhammad ﷺ. In those days people were bought and sold. Hakim came home with some boys and told her: {q} She chose Zayd. Muhammad ﷺ set Zayd free!",
+   "adult": "He was a trader who travelled to Yemen and al-Sham, and it is told that he shared his profits with the poor of his people. He said: {q} Ibn Hisham tells that he brought some young slaves from al-Sham and said to his aunt Khadijah: {q} She chose Zayd ibn Harithah and gave him to her husband Muhammad ﷺ, who set him free and took him as a son. Another telling says that Zayd was bought at the fair of Ukaz.",
    "word": [
-    "Qana'a",
-    "Being content with what you have, and not being greedy."
+    "Trader",
+    "Someone who buys and sells things."
    ],
-   "think": "The Prophet ﷺ said the giving hand is better than the taking hand. How can we be people who give?"
+   "think": "What makes someone a dear friend?",
+   "pg": ""
   },
   {
-   "v": 10,
-   "when": "About 8 AH to 54 AH (the book gives no date)",
-   "pg": "343",
-   "title": "Why he cried",
-   "art": "hd_dawn",
+   "v": -5,
+   "when": "The valley in Makkah",
+   "title": "Wheat for the valley",
+   "art": "th_wheat",
+   "ssrc": "The Sira of Ibn Hisham 1/353–354; Siyar 3/47",
    "quotes": [
     {
-     "ar": "أمور كثيرة كلها أبكاني يا بني: أولها بطء إسلامي، مما جعلني أسبق إلى مواطن كثيرة صالحة، حتى لو أنني أنفقت ملء الأرض ذهباً لما بلغت شيئاً منها... ثم إني كنت كلما هممت بالإسلام نظرت إلى بقايا من رجالات قريش لهم أسنان وأقدار، متمسكين بما هم عليه من أمر الجاهلية، فأقتدي بهم وأجاريهم... ويا ليت أني لم أفعل... فما أهلكنا إلا الاقتداء بآبائنا وكبرائنا... فلم لا أبكي يا بني؟!",
-     "en": "Many things made me cry, my son. The first is how slow I was to become Muslim, so that others went ahead of me to many good deeds that I could not reach, even if I spent the earth's fill of gold... And then, every time I thought of becoming Muslim, I looked at the old, important men of Quraysh who were left, holding on to the ways of the Jahiliyyah, and I copied them and went along with them... and I wish I had not... Nothing ruined us but copying our fathers and our elders... So why should I not cry, my son?!",
-     "by": "Hakim, to his son"
+     "ar": "خَلِّ سَبِيلَ الرَّجُلِ",
+     "en": "Let the man go!",
+     "by": "Abu al-Bakhtari, as it is told (Ibn Hisham 1/354)"
     }
    ],
-   "kid": "Hakim became Muslim with all his heart, and tasted the sweetness of faith so much that he regretted every moment he had lived as an idol-worshipper, calling the Prophet ﷺ a liar. Once his son saw him crying after he had become Muslim, and asked: Why are you crying, father? He said: {q} He also told him that Allah had saved him at Badr and Uhud, and he had promised himself never again to help Quraysh against the Prophet ﷺ, but he was dragged into it anyway.",
-   "adult": "Hakim ibn Hizam had hardly entered Islam and tasted the sweetness of faith before he began biting his fingers in regret for every moment of his life he had spent as an idolater, calling His Prophet a liar. His son saw him weeping after his Islam, and said: what makes you weep, father?! He said: {q} He also said that Allah had saved him on the day of Badr and Uhud, and he had said to himself then: after this I will not help Quraysh against the Messenger of Allah ﷺ, nor go out from Makkah; but it was not long before he was dragged into helping Quraysh.",
+   "kid": "The leaders of Makkah would not let food reach the Prophet ﷺ and his family. Hakim was not a Muslim yet, but he took wheat to his aunt Khadijah. Abu Jahl stopped him! Another man said: {q}",
+   "adult": "When Quraysh cut off the clan of the Prophet ﷺ, Ibn Ishaq says, people mention that Abu Jahl caught Hakim with a boy carrying wheat for Khadijah. Abu al-Bakhtari, who was not a Muslim either, said that it was her own food: {q} It is also told that when camels came to Hakim loaded with wheat, he turned them towards the valley and sent them in, so that the people there could take what they carried.",
    "word": [
-    "Nadam",
-    "Regret: being truly sorry for something you did."
+    "Wheat",
+    "A grain that we make into bread."
    ],
-   "think": "Hakim said copying his elders kept him from Islam. When is it good to follow others, and when is it not?"
+   "think": "How can you help someone who is being treated unfairly?",
+   "pg": ""
   },
   {
-   "v": 20,
-   "when": "About 8 AH to 54 AH (the book gives no date)",
-   "pg": "345–346",
-   "title": "Selling Dar an-Nadwah",
+   "v": 2,
+   "when": "At Badr, 2 AH",
+   "title": "Saved from Badr",
+   "art": "ub_badr",
+   "ssrc": "The Sira of Ibn Hisham 1/622",
+   "quotes": [
+    {
+     "ar": "لَا وَاَلَّذِي نَجَّانِي مِنْ يَوْمِ بَدْرٍ",
+     "en": "No, by Him who saved me from the day of Badr!",
+     "by": "The oath of Hakim, as it is told (Ibn Hisham 1/622)"
+    }
+   ],
+   "kid": "At Badr, Hakim was still with the army of Makkah. He tried to stop the battle, and asked a leader to take everyone home. But Abu Jahl said no. Hakim came home safe, and he never forgot it. Later, when he made a serious promise, he would say: {q}",
+   "adult": "Hakim came to Badr on the side of Quraysh. It is told that he asked Utbah ibn Rabi'ah to take the people home without fighting, and that Utbah agreed but Abu Jahl refused. Some of Quraysh came to drink at the Muslims' water, with Hakim among them, and the Prophet ﷺ said to let them be. Long afterwards, as a Muslim, his strongest oath was: {q}",
+   "word": [
+    "Oath",
+    "A very serious promise, said in the name of Allah."
+   ],
+   "think": "When did you try to stop a quarrel?",
+   "pg": ""
+  },
+  {
+   "v": 7,
+   "when": "In Madinah, before he was a Muslim",
+   "title": "The cloak of a king",
+   "art": "zh_gift",
+   "ssrc": "Musnad Ahmad 15323; al-Mustadrak 6050",
+   "quotes": [
+    {
+     "ar": "إِنَّا لَا نَقْبَلُ شَيْئًا مِنَ الْمُشْرِكِينَ، وَلَكِنْ إِنْ شِئْتَ أَخَذْنَاهَا بِالثَّمَنِ",
+     "en": "We do not accept anything from those who worship others beside Allah. But if you wish, we will take it for its price.",
+     "by": "The Prophet ﷺ, as the narrator thought he said it (Musnad Ahmad 15323, graded sound)"
+    }
+   ],
+   "kid": "At a fair, Hakim saw a beautiful cloak that had belonged to a king of Yemen. He bought it for his friend, and took it all the way to Madinah. But Hakim still prayed to idols. The Prophet ﷺ said: {q} So Hakim let him pay for it.",
+   "adult": "Hakim still followed the old religion, but he had not stopped loving his friend. He bought a cloak of Dhu Yazan, a king of Yemen, for fifty dinars and brought it to Madinah as a gift. The Prophet ﷺ said: {q} So Hakim gave it to him for its price. One telling adds that the Prophet ﷺ wore it on the minbar, and that Hakim had never seen anything more beautiful. The books do not give a sure date; one report puts it in the time of the truce of al-Hudaybiyah.",
+   "word": [
+    "Cloak",
+    "A long, loose piece of clothing worn over other clothes."
+   ],
+   "think": "What gift would you choose for someone you love?",
+   "pg": ""
+  },
+  {
+   "v": 8,
+   "when": "The opening of Makkah, 8 AH",
+   "title": "A safe house",
+   "art": "hk_house",
+   "ssrc": "Sahih al-Bukhari 4280; Siyar 3/48; Fath al-Bari 8/13",
+   "quotes": [
+    {
+     "ar": "وَمَنْ دَخَلَ دَارَ حَكِيْمِ بنِ حِزَامٍ فَهُوَ آمِنٌ",
+     "en": "And whoever enters the house of Hakim ibn Hizam is safe.",
+     "by": "The Prophet ﷺ, as it is told (Siyar 3/48)"
+    }
+   ],
+   "kid": "One night Hakim and two others saw many, many fires near Makkah. The Muslims had come! Soon Hakim became a Muslim too. The Prophet ﷺ wanted the people to be safe. It is told that he named some safe houses, and said: {q}",
+   "adult": "Abu Sufyan, Hakim and Budayl went out to look for news and saw fires like the fires of Arafah: the camp of the Muslims. Hakim became Muslim at that time, either there on the road or just after Makkah was opened; the books differ. Urwah tells that the Prophet ﷺ named houses where people would be safe: {q} It is told that Hakim later wept because he had been so slow. He had looked at the old men of his people and copied them, and he wished that he had not.",
+   "word": [
+    "Safe",
+    "Not in any danger."
+   ],
+   "think": "How can your home be a safe place for others?",
+   "pg": ""
+  },
+  {
+   "v": 8,
+   "when": "After Hunayn, 8 AH",
+   "title": "The upper hand",
+   "art": "ai_camels",
+   "ssrc": "Sahih al-Bukhari 1472; Sahih Muslim 1035",
+   "quotes": [
+    {
+     "ar": "يَا حَكِيمُ، إِنَّ هَذَا الْمَالَ خَضِرَةٌ حُلْوَةٌ، فَمَنْ أَخَذَهُ بِسَخَاوَةِ نَفْسٍ بُورِكَ لَهُ فِيهِ",
+     "en": "Hakim, this wealth is green and sweet. Whoever takes it with a generous heart will be blessed in it.",
+     "by": "The Prophet ﷺ (Sahih al-Bukhari 1472)"
+    },
+    {
+     "ar": "الْيَدُ الْعُلْيَا خَيْرٌ مِنَ الْيَدِ السُّفْلَى",
+     "en": "The upper hand is better than the lower hand.",
+     "by": "The Prophet ﷺ (Sahih al-Bukhari 1472)"
+    },
+    {
+     "ar": "وَالَّذِي بَعَثَكَ بِالْحَقِّ، لَا أَرْزَأُ أَحَدًا بَعْدَكَ شَيْئًا حَتَّى أُفَارِقَ الدُّنْيَا",
+     "en": "By Him who sent you with the truth, I will not take anything from anyone after you until I leave this world.",
+     "by": "Hakim (Sahih al-Bukhari 1472)"
+    }
+   ],
+   "kid": "Hakim asked the Prophet ﷺ for a gift, and he gave him one. He asked again, and again, and each time he was given more. Then the Prophet ﷺ said: {q} {q} The upper hand is the hand that gives! Hakim made a big promise: {q}",
+   "adult": "Ibn Ishaq says that after the battle of Hunayn Hakim was given a hundred camels. Al-Bukhari tells that he asked three times, and the Prophet ﷺ gave him each time. Then he said: {q} But whoever takes it greedily, he said, is like someone who eats and is never full. {q} Hakim answered: {q}",
+   "word": [
+    "Generous",
+    "Happy to give and share."
+   ],
+   "think": "How does it feel to be the one who gives?",
+   "pg": ""
+  },
+  {
+   "v": 8,
+   "when": "After he became a Muslim",
+   "title": "The good you did before",
+   "art": "zh_dawn",
+   "ssrc": "Sahih al-Bukhari 2538; Sahih Muslim 123",
+   "quotes": [
+    {
+     "ar": "أَسْلَمْتَ عَلَى مَا سَلَفَ لَكَ مِنْ خَيْرٍ",
+     "en": "You became a Muslim with the good that you did before.",
+     "by": "The Prophet ﷺ (Sahih al-Bukhari 2538)"
+    },
+    {
+     "ar": "فَوَاللَّهِ! لَا أَدَعُ شَيْئًا صَنَعْتُهُ فِي الْجَاهِلِيَّةِ إِلَّا فَعَلْتُ فِي الإِسْلَامِ مِثْلَهُ",
+     "en": "By Allah, I will not leave out anything that I did before Islam: I will do the same in Islam.",
+     "by": "Hakim (Sahih Muslim 123)"
+    }
+   ],
+   "kid": "Before Islam, Hakim had set a hundred slaves free and had given people a hundred camels to ride. Did that still count? The Prophet ﷺ told him: {q} Hakim was not finished! He said: {q} So he freed a hundred more, and gave a hundred more camels.",
+   "adult": "In the days before Islam Hakim had freed a hundred slaves, given a hundred camels to carry people, and been good to his family. He asked the Prophet ﷺ about those deeds. The answer was: {q} Hakim said: {q} And as a Muslim he freed another hundred slaves and gave another hundred camels.",
+   "word": [
+    "Deed",
+    "Something that you do."
+   ],
+   "think": "Which good thing would you like to do again?",
+   "pg": ""
+  },
+  {
+   "v": 9,
+   "when": "In the market",
+   "title": "Honest selling",
+   "art": "ar_market",
+   "ssrc": "Sahih al-Bukhari 2079; Musnad Ahmad 15311",
+   "quotes": [
+    {
+     "ar": "فَإِنْ صَدَقَا وَبَيَّنَا بُورِكَ لَهُمَا فِي بَيْعِهِمَا، وَإِنْ كَتَمَا وَكَذَبَا مُحِقَتْ بَرَكَةُ بَيْعِهِمَا",
+     "en": "If they tell the truth and make things clear, their sale will be blessed. If they hide things and lie, the blessing of their sale will be wiped out.",
+     "by": "The Prophet ﷺ (Sahih al-Bukhari 2079)"
+    },
+    {
+     "ar": "لَا تَبِعْ مَا لَيْسَ عِنْدَكَ",
+     "en": "Do not sell what you do not have.",
+     "by": "The Prophet ﷺ (Musnad Ahmad 15311, graded sound through other reports)"
+    }
+   ],
+   "kid": "Hakim was a trader, so he asked the Prophet ﷺ about buying and selling. He passed on what he learned. About a buyer and a seller, the Prophet ﷺ said: {q} And when Hakim asked about selling something before he had it, he was told: {q}",
+   "adult": "Many of the hadith that Hakim passed on are about trade. Of the buyer and the seller the Prophet ﷺ said: {q} Hakim also asked about people who wanted to buy something from him that he did not have, so that he would sell it and then go and get it from the market. The answer was: {q}",
+   "word": [
+    "Honest",
+    "Telling the truth and not cheating."
+   ],
+   "think": "Why is it important to tell a buyer about a broken part?",
+   "pg": ""
+  },
+  {
+   "v": 13,
+   "when": "Under Abu Bakr and Umar",
+   "title": "The promise he kept",
+   "art": "ar_purses",
+   "ssrc": "Sahih al-Bukhari 1472",
+   "quotes": [
+    {
+     "ar": "إِنِّي أُشْهِدُكُمْ يَا مَعْشَرَ الْمُسْلِمِينَ عَلَى حَكِيمٍ، أَنِّي أَعْرِضُ عَلَيْهِ حَقَّهُ مِنْ هَذَا الْفَيْءِ، فَيَأْبَى أَنْ يَأْخُذَهُ",
+     "en": "Muslims, I call you to witness about Hakim: I offer him his right from this wealth, and he refuses to take it.",
+     "by": "Umar (Sahih al-Bukhari 1472)"
+    }
+   ],
+   "kid": "Years went by. Abu Bakr called Hakim to come and take his share of money. Hakim said no. Then Umar called him, and he said no again! Umar told everyone: {q} Hakim kept his promise until he died.",
+   "adult": "The money was his by right, yet he would not take it. Abu Bakr offered it and he refused; then Umar offered it and he refused, until Umar said in front of the people: {q} The hadith ends by saying that after the Prophet ﷺ Hakim took nothing from anyone until he died.",
+   "word": [
+    "Promise",
+    "When you say that you will surely do something."
+   ],
+   "think": "Which promise have you kept for a long time?",
+   "pg": ""
+  },
+  {
+   "v": 36,
+   "when": "In Madinah",
+   "title": "One silver coin",
+   "art": "ar_coins",
+   "ssrc": "Tahdhib al-Kamal 7/187–188; Sahih al-Bukhari 3129",
+   "quotes": [
+    {
+     "ar": "فَإِنْ عَجَزْتُمْ عَنْ شَيْءٍ مِنْهُ فَاسْتَعِينُوا بِي",
+     "en": "If you cannot manage any of it, ask me for help.",
+     "by": "Hakim (Sahih al-Bukhari 3129)"
+    }
+   ],
+   "kid": "It is told that Hakim walked his camel around the hot market until he earned just one silver coin. Then he gave it to a poor old woman! He had promised Allah to give her all that he earned that day. When his cousin al-Zubayr died and left a big debt, Hakim told al-Zubayr's son: {q}",
+   "adult": "When al-Zubayr died owing a great debt, his son Abdullah came to Hakim for advice. It is told that he found him leading a camel around the market in the sun, until he had earned one dirham. Hakim gave it to an old woman, because he had promised Allah that she would have whatever he earned that day. About the debt, al-Bukhari tells that he said: {q} It is also told that he did not like to eat alone: he would look at his food and call as many orphans as it could feed.",
+   "word": [
+    "Debt",
+    "Money that must be paid back."
+   ],
+   "think": "What small thing could you give today?",
+   "pg": ""
+  },
+  {
+   "v": 50,
+   "when": "In the time of Mu'awiyah",
+   "title": "A house in Paradise",
    "art": "ah_gold",
+   "ssrc": "Siyar 3/50; Tahdhib al-Kamal 7/186",
    "quotes": [
     {
-     "ar": "هيهات يا بني، ذهبت المكارم كلها ولم يبق إلا التقوى... وإني ما بعتها إلا لأشتري بثمنها بيتاً في الجنة... وإني أشهدكم أنني جعلت ثمنها في سبيل الله عز وجل",
-     "en": "Far from it, my son. All the honours are gone, and nothing is left but taqwa... I sold it only to buy a house in Paradise with its price... And I call you to witness that I have given its price in the way of Allah, the Mighty and Majestic.",
-     "by": "Hakim ibn Hizam"
+     "ar": "ذَهَبَتِ المَكَارِمُ يَا ابْنَ أَخِي إِلاَّ التَّقْوَى",
+     "en": "Honours have gone, nephew, except for being mindful of Allah.",
+     "by": "Hakim, as it is told (Siyar 3/50)"
+    },
+    {
+     "ar": "إِنِّيْ اشْتَرَيْتُ بِهَا دَاراً فِي الجَنَّةِ",
+     "en": "I have bought with it a house in Paradise.",
+     "by": "Hakim, as it is told (Siyar 3/50)"
     }
    ],
-   "kid": "Hakim promised himself that he would make up for every place he had stood against Islam, and every bit of money he had spent fighting the Prophet ﷺ, with good deeds just as great. And he kept that promise. He owned Dar an-Nadwah, an old, famous house in Makkah where Quraysh had held their meetings before Islam, and where their leaders had met to plot against the Prophet ﷺ. Hakim wanted to be rid of that bad past, so he sold the house for a hundred thousand dirhams. A young man of Quraysh said: Uncle, you have sold the pride of Quraysh! Hakim said: {q} Once on Hajj he brought a hundred camels dressed in beautiful cloths, and sacrificed them all for Allah. On another Hajj he stood at Arafah with a hundred of his slaves, each wearing a silver collar with the words: Freed for Allah, the Mighty and Majestic, by Hakim ibn Hizam. And he set them all free. On a third Hajj he brought a thousand sheep, sacrificed them all at Mina, and fed the meat to the poor Muslims, to come closer to Allah.",
-   "adult": "He swore to himself that he would make up for every stand he had taken in the Jahiliyyah, or money he had spent in enmity to the Messenger, with its like; and he kept his oath. One example is that Dar an-Nadwah came to him, an old house with a history, in which Quraysh used to hold their meetings in the Jahiliyyah, and in which their masters and elders gathered to plot against the Messenger of Allah ﷺ. Hakim ibn Hizam wanted to rid himself of it, as if he wanted to draw a curtain of forgetting over that hateful past, so he sold it for a hundred thousand dirhams. One of the young men of Quraysh said to him: you have sold the pride of Quraysh, uncle. Hakim said to him: {q} Hakim ibn Hizam made Hajj after his Islam, and drove before him a hundred camels dressed in splendid cloths, then sacrificed them all to draw near to Allah. In another Hajj he stood at Arafah with a hundred of his slaves, each of whom had on his neck a collar of silver engraved: freed for Allah, Mighty and Majestic, by Hakim ibn Hizam; then he freed them all. In a third Hajj he drove before him a thousand sheep (yes, a thousand sheep) and shed their blood at Mina, and fed their meat to the poor of the Muslims, to draw near to Allah, Mighty and Majestic.",
+   "kid": "Hakim owned a famous old house where the leaders of Makkah used to meet. He sold it for a hundred thousand silver coins! Someone said: You have sold the honour of Quraysh! Hakim answered: {q} {q} He gave all the money away for Allah.",
+   "adult": "Dar al-Nadwah was the council house of Quraysh. It is told that men under forty could not give their opinion there, but that Hakim was let in at fifteen. In his old age he sold it to Mu'awiyah for a hundred thousand dirhams. Ibn al-Zubayr told him that he had sold the honour of Quraysh. He answered: {q} {q} Then he called people to witness that he had given the money for Allah.",
    "word": [
-    "Taqwa",
-    "Being mindful of Allah, and careful to do what pleases Him."
+    "Paradise",
+    "The beautiful garden that Allah has promised to those who believe and do good."
    ],
-   "think": "Hakim swapped a famous house for a house in Paradise. What would you be ready to give up for Paradise?"
+   "think": "What is worth more than a big house?",
+   "pg": ""
+  },
+  {
+   "v": 54,
+   "when": "In Madinah, 54 AH",
+   "title": "Today I hope in You",
+   "art": "hd_dawn",
+   "ssrc": "Siyar 3/51",
+   "quotes": [
+    {
+     "ar": "لاَ إِلَهَ إِلاَّ اللهُ، قَدْ كُنْتُ أَخْشَاكَ، وَأَنَا اليَوْمَ أَرْجُوْكَ",
+     "en": "There is no god but Allah. I used to fear You, and today I hope in You.",
+     "by": "Hakim, as it is told (Siyar 3/51)"
+    }
+   ],
+   "kid": "Hakim lived a very, very long life. The books say that he reached 120 years! When he was dying, it is told, he said softly: {q}",
+   "adult": "Most of the books say that he died in Madinah in 54 AH, at the age of 120. It is told that in his last years he could no longer see, and that someone who was with him listened closely to what he was saying, and it was: {q}",
+   "word": [
+    "Hope",
+    "To look forward to something good."
+   ],
+   "think": "What do you hope for from Allah?",
+   "pg": ""
   }
  ],
  "lessons": [
   {
-   "t": "Be a true friend",
-   "d": "Hakim and the Prophet ﷺ were close friends for many years."
-  },
-  {
-   "t": "Don't just copy others",
-   "d": "Following his elders kept Hakim from Islam for years."
-  },
-  {
-   "t": "Make up for lost time",
-   "d": "He spent the rest of his life doing great good."
+   "t": "It is never too late",
+   "d": "He was an old man when he became a Muslim."
   },
   {
    "t": "The giving hand is better",
-   "d": "He promised never to ask anyone for anything again."
+   "d": "He stopped asking and kept giving."
   },
   {
-   "t": "Buy a house in Paradise",
-   "d": "He gave the price of Dar an-Nadwah for Allah."
+   "t": "Keep your promise",
+   "d": "He would not take even his own share."
+  },
+  {
+   "t": "Be honest when you sell",
+   "d": "Truth brings a blessing and lies take it away."
+  },
+  {
+   "t": "Think for yourself",
+   "d": "He was sorry that he had only copied others."
   }
  ],
  "quiz": [
   {
    "q": "Where was Hakim born?",
    "o": [
+    "In a tent",
     "In Madinah",
     "Inside the Ka'bah",
-    "In the desert",
     "In Yemen"
    ],
-   "a": 1,
-   "why": "His mother was visiting the Ka'bah when he was born."
+   "a": 2,
+   "why": "His mother was visiting when the baby came."
   },
   {
-   "q": "Who was Hakim's aunt?",
+   "q": "What did he try to take to his aunt Khadijah in the valley?",
    "o": [
-    "Khadijah",
-    "Aishah",
-    "Fatimah",
-    "Asma"
+    "Wheat",
+    "Gold",
+    "A cloak",
+    "A camel"
    ],
    "a": 0,
-   "why": "Khadijah bint Khuwaylid, the Mother of the Believers."
+   "why": "The family there had very little food."
   },
   {
-   "q": "When did Hakim become Muslim?",
+   "q": "Which hand is better?",
    "o": [
-    "At Badr",
-    "Before the Hijra",
-    "When Makkah was opened",
-    "At Uhud"
-   ],
-   "a": 2,
-   "why": "He became Muslim on the day Makkah was opened."
-  },
-  {
-   "q": "Which hand did the Prophet ﷺ say is better?",
-   "o": [
-    "The right hand",
+    "The lower hand",
+    "The strong hand",
     "The left hand",
-    "The lower hand that takes",
-    "The upper hand that gives"
+    "The upper hand"
    ],
    "a": 3,
-   "why": "After that, Hakim never took anything from anyone."
+   "why": "The upper hand is the one that gives."
   },
   {
-   "q": "Why did Hakim sell Dar an-Nadwah?",
+   "q": "What did Hakim do when Abu Bakr and Umar offered him his share?",
    "o": [
-    "To buy a house in Paradise",
-    "To buy a bigger house",
-    "To pay a debt",
-    "He needed money"
+    "He asked for more",
+    "He did not take it",
+    "He gave it to his son",
+    "He hid it"
    ],
-   "a": 0,
-   "why": "He gave all its price in the way of Allah."
+   "a": 1,
+   "why": "He had promised to take nothing from anyone."
+  },
+  {
+   "q": "What did he say he had bought with the price of the old council house?",
+   "o": [
+    "A garden",
+    "A ship",
+    "A house in Paradise",
+    "A new market"
+   ],
+   "a": 2,
+   "why": "He gave all the money for Allah."
   }
  ],
  "order": [
   {
    "t": "Born inside the Ka'bah",
-   "y": "About 58 BH"
+   "y": "Before the Year of the Elephant"
   },
   {
-   "t": "A close friend",
-   "y": "Before Islam"
+   "t": "Wheat for the valley",
+   "y": "Before the Hijra"
   },
   {
-   "t": "Muslim at last",
-   "y": "About 8 AH"
+   "t": "A safe house",
+   "y": "8 AH"
   },
   {
-   "t": "The upper hand",
-   "y": "About 8 AH"
+   "t": "The promise he kept",
+   "y": "Under Abu Bakr and Umar"
   },
   {
-   "t": "Selling Dar an-Nadwah",
-   "y": "Later"
+   "t": "A house in Paradise",
+   "y": "In the time of Mu'awiyah"
   }
  ],
  "orderShow": [

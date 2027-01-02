@@ -5,241 +5,464 @@
  "born": -21,
  "died": 44,
  "rad": "رضي الله عنه",
+ "src": "From Sahih al-Bukhari, Sahih Muslim, Siyar A'lam al-Nubala and al-Tabaqat of Ibn Sa'd",
+ "tnote": "Written from the classical books, in simple words: Sahih al-Bukhari (2062, 2486, 3136, 3674, 4128, 4205, 4230–4232, 4323, 4341–4342, 5048, 6124, 6245 and 7102, and a chapter heading before 945), Sahih Muslim (104, 793, 1733, 1816, 2153, 2154, 2403, 2498–2500, 2502, 2503 and 2704), Siyar A'lam al-Nubala (volume 2, pages 380–402), al-Tabaqat of Ibn Sa'd (volume 4, pages 78–87), Fath al-Bari (volume 2, page 435, and volume 7, pages 418 and 470) and al-Isabah (volume 4, pages 181–183). Some books say that he had already become a Muslim in Makkah. Here we follow his own words in al-Bukhari and Muslim: the news reached him in Yemen. Many writers put the campaign of Dhat al-Riqa' before Khaybar, but Ibn Hajar puts it after, because Abu Musa was there. The report that Umar used to say \"Remind us\" to him has a gap in its chain, so it is told as it has been passed down. The books give 42, 43, 44, 50, 51, 52 or 53 AH for his death, in al-Kufah or in Makkah. Al-Dhahabi prefers 44 in one of his books. His age is given as 63 or sixty-odd, so his year of birth is worked out. The night reading, the well of Aris and the gift of the flute have no date in the books, so their place in the story is a guess.",
  "cover": {
   "art": "am2_cover",
-  "kid": "Meet Abu Musa al-Ash'ari! His real name was Abdullah ibn Qays, and he came from Yemen. He and his people, the Ash'aris, were kind and gentle, and they shared everything they had. He read the Qur'an with such a beautiful voice that the Prophet ﷺ said: {q} Later he became a wise judge, a brave commander and the governor of Basra. Come and follow his story, one scene at a time.",
-  "adult": "His real name was Abdullah ibn Qays, but he was and still is known as Abu Musa al-Ash'ari. He came from Yemen, and became one of the leading judges and scholars of the early Muslims, a brave commander in the wars with Persia, and governor of Basra and Kufa. The Prophet ﷺ said to him: {q}",
+  "quotes": [],
+  "kid": "Meet Abu Musa! He came over the sea from Yemen to find the Prophet ﷺ. When he read the Qur'an, people stopped to listen. Come and follow his story.",
+  "adult": "His name was Abdullah ibn Qays, of the Ash'aris, a people of Yemen. He came to the Prophet ﷺ by ship, by way of Abyssinia, in 7 AH. He was loved for his beautiful reading of the Qur'an, and he became the teacher and governor of al-Basrah.",
   "facts": [
-   "From the Ash'ari tribe of Yemen",
-   "Famous for his beautiful recitation",
-   "A judge, commander and governor",
-   "Lived about 65 years"
-  ],
-  "quotes": [
-   {
-    "ar": "يَا أَبَا مُوسَى، لَقَدْ أُوتِيتَ مِزْمَارًا مِنْ مَزَامِيرِ آلِ دَاوُدَ",
-    "en": "Abu Musa, you have been given one of the flutes of the family of Dawud.",
-    "by": "The Prophet ﷺ (Sahih al-Bukhari 5048, Sahih Muslim 793)"
-   }
+   "From Yemen",
+   "Came by ship",
+   "A beautiful Qur'an reader",
+   "Teacher of al-Basrah"
   ]
  },
  "scenes": [
   {
-   "v": 7,
-   "when": "About 7 AH (worked out: the end of Khaybar)",
-   "title": "The Ash'aris arrive",
+   "v": 6,
+   "when": "Some time before Khaybar, 7 AH",
+   "title": "The ship from Yemen",
    "art": "am2_ship",
+   "ssrc": "Sahih al-Bukhari 3136; Sahih Muslim 2502",
    "quotes": [
     {
-     "ar": "إِنَّ الأَشْعَرِيِّينَ إِذَا أَرْمَلُوا فِي الْغَزْوِ، أَوْ قَلَّ طَعَامُ عِيَالِهِمْ بِالْمَدِينَةِ، جَمَعُوا مَا كَانَ عِنْدَهُمْ فِي ثَوْبٍ وَاحِدٍ، ثُمَّ اقْتَسَمُوهُ بَيْنَهُمْ فِي إِنَاءٍ وَاحِدٍ بِالسَّوِيَّةِ، فَهُمْ مِنِّي وَأَنَا مِنْهُمْ",
-     "en": "When the Ash'aris run short of food on a journey, or their families in Madinah have little to eat, they gather everything they have in one cloth, then share it out equally between them in one bowl. So they are from me, and I am from them.",
-     "by": "The Prophet ﷺ (Sahih al-Bukhari 2486, Sahih Muslim 2500)"
+     "ar": "بَلَغَنَا مَخْرَجُ النَّبِيِّ ﷺ وَنَحْنُ بِالْيَمَنِ",
+     "en": "News that the Prophet ﷺ had come forth reached us while we were in Yemen.",
+     "by": "Abu Musa (Sahih al-Bukhari 3136)"
+    },
+    {
+     "ar": "إِنَّ رَسُولَ اللهِ ﷺ بَعَثَنَا هَا هُنَا، وَأَمَرَنَا بِالْإِقَامَةِ، فَأَقِيمُوا مَعَنَا",
+     "en": "The Messenger of Allah ﷺ sent us here and told us to stay, so stay with us.",
+     "by": "Ja'far ibn Abi Talib (Sahih al-Bukhari 3136)"
     }
    ],
-   "kid": "Back in Yemen, Abu Musa heard that a Prophet had come in Makkah, calling people to worship one God and to have the best manners. He and his people decided to go to him. Just after the Battle of Khaybar, Abu Musa arrived in Madinah with more than fifty people from Yemen, all Muslims, including his brothers. They arrived at the same time as Ja'far ibn Abi Talib and the Muslims coming back from Abyssinia, and the Prophet ﷺ welcomed them all with joy. He called the group the Ash'aris, and he often praised them for their soft, gentle hearts. He said about them: {q}",
-   "adult": "Abu Musa left his homeland, Yemen, on hearing that a Prophet had appeared in Makkah, a man of rare insight who called people to worship one God and insisted on the highest standards of conduct. (The English book says he first went to Makkah, then went back to Yemen to spread Islam. In Sahih al-Bukhari, Abu Musa tells how he and his people set out by sea to reach the Prophet ﷺ, and their ship carried them to Abyssinia, where they stayed with Ja'far ibn Abi Talib until they all came together.) Just after the expedition of Khaybar he came to the Prophet ﷺ in Madinah, at the same time as Ja'far and the other Muslims from Abyssinia, and the Prophet ﷺ welcomed them all with joy. Abu Musa came with more than fifty people from Yemen, all of whom had accepted Islam, among them his two brothers, Abu Ruhm and Abu Burdah. The Prophet ﷺ called the whole group the Ash'aris, and often praised them for their soft and tender hearts, holding them up to his companions as an example. He said of them: {q}",
+   "kid": "Abu Musa lived in Yemen. He said: {q} He and his two big brothers got on a ship with about fifty of their people. But the ship took them to Abyssinia, across the sea! There they met Ja'far and other Muslims. Ja'far said: {q} So they stayed.",
+   "adult": "Abu Musa told the story himself: {q} He set out with his brothers Abu Burdah and Abu Ruhm, and he was the youngest. There were a little over fifty men of his people. Their ship carried them to the land of the Najashi, in Abyssinia, where they found Ja'far ibn Abi Talib and his companions. Ja'far told them: {q} They stayed with him until they could all leave together.",
    "word": [
-    "Ithar",
-    "Putting others first. The Ash'aris shared their food equally."
+    "Abyssinia",
+    "A land in Africa, across the sea from Arabia."
    ],
-   "think": "The Ash'aris shared everything equally when food was short. How could your family or class share like the Ash'aris?",
+   "think": "What would you do if your journey took you to the wrong place?",
+   "pg": ""
+  },
+  {
+   "v": 7,
+   "when": "At Khaybar and in Madinah, 7 AH",
+   "title": "Two migrations",
+   "art": "jf_khaybar",
+   "ssrc": "Sahih al-Bukhari 3136, 4230 and 4231; Sahih Muslim 2502 and 2503",
+   "quotes": [
+    {
+     "ar": "وَلَهُ وَلِأَصْحَابِهِ هِجْرَةٌ وَاحِدَةٌ، وَلَكُمْ أَنْتُمْ أَهْلَ السَّفِينَةِ هِجْرَتَانِ",
+     "en": "He and his companions have one migration, and you, the people of the ship, have two.",
+     "by": "The Prophet ﷺ to Asma bint Umays (Sahih al-Bukhari 4231)"
+    },
+    {
+     "ar": "فَلَقَدْ رَأَيْتُ أَبَا مُوسَى وَإِنَّهُ لَيَسْتَعِيدُ هَذَا الْحَدِيثَ مِنِّي",
+     "en": "I saw Abu Musa asking me to tell him this hadith again and again.",
+     "by": "Asma bint Umays (Sahih al-Bukhari 4231)"
+    }
+   ],
+   "kid": "At last they reached the Prophet ﷺ, just when Khaybar was won. Some people said: we made the hijrah before you! Umar said it too, and Asma told the Prophet ﷺ. He answered: {q} How happy they were! Asma said: {q}",
+   "adult": "They came to the Prophet ﷺ when he had just opened Khaybar, and he gave the people of the ships a share, though they had not been there. Some people told them: we were before you in the hijrah. When Umar said this to Asma bint Umays, she took it to the Prophet ﷺ. He said: {q} The people of the ship came to her in groups to hear those words, and nothing in the world made them happier. She said: {q}",
+   "word": [
+    "Hijrah",
+    "Leaving your home for the sake of Allah."
+   ],
+   "think": "What good news would you like to hear again and again?",
+   "pg": ""
+  },
+  {
+   "v": 7,
+   "when": "On the way back from Khaybar, 7 AH",
+   "title": "A treasure of Paradise",
+   "art": "us_valley",
+   "ssrc": "Sahih al-Bukhari 4205; Sahih Muslim 2704; Fath al-Bari 7/470",
+   "quotes": [
+    {
+     "ar": "إِنَّكُمْ لَا تَدْعُونَ أَصَمَّ وَلَا غَائِبًا، إِنَّكُمْ تَدْعُونَ سَمِيعًا قَرِيبًا، وَهُوَ مَعَكُمْ",
+     "en": "You are not calling someone who is deaf or far away. You are calling One who hears and is near, and He is with you.",
+     "by": "The Prophet ﷺ (Sahih al-Bukhari 4205)"
+    },
+    {
+     "ar": "لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللهِ",
+     "en": "There is no power and no strength except with Allah.",
+     "by": "The Prophet ﷺ, teaching Abu Musa (Sahih al-Bukhari 4205)"
+    }
+   ],
+   "kid": "The Muslims came to a valley and shouted: Allahu akbar! The Prophet ﷺ told them to be gentle with themselves. He said: {q} Abu Musa was behind him, saying some words of his own. The Prophet ﷺ told him that those words are a treasure of Paradise: {q}",
+   "adult": "When the people looked down on a valley, they raised their voices, saying that Allah is the Greatest. The Prophet ﷺ told them to be gentle with themselves, and said: {q} Abu Musa was behind the Prophet's ﷺ animal, and he was saying words of his own. The Prophet ﷺ heard him and called: Abdullah ibn Qays! Shall I not show you a word that is one of the treasures of Paradise? Then he told him the very words he had been saying: {q}",
+   "word": [
+    "Treasure",
+    "Something very precious that is kept safe."
+   ],
+   "think": "When could you say these words?",
+   "pg": ""
+  },
+  {
+   "v": 7,
+   "when": "With the Ash'aris, after 7 AH",
+   "title": "Voices in the night",
+   "art": "us_night",
+   "ssrc": "Sahih al-Bukhari 4232 and 2486; Sahih Muslim 2499 and 2500",
+   "quotes": [
+    {
+     "ar": "إِنِّي لَأَعْرِفُ أَصْوَاتَ رُفْقَةِ الْأَشْعَرِيِّينَ بِالْقُرْآنِ حِينَ يَدْخُلُونَ بِاللَّيْلِ",
+     "en": "I know the voices of the Ash'ari group reading the Qur'an when they come in at night.",
+     "by": "The Prophet ﷺ (Sahih al-Bukhari 4232)"
+    },
+    {
+     "ar": "فَهُمْ مِنِّي وَأَنَا مِنْهُمْ",
+     "en": "They are of me and I am of them.",
+     "by": "The Prophet ﷺ about the Ash'aris (Sahih al-Bukhari 2486)"
+    }
+   ],
+   "kid": "Abu Musa's people were called the Ash'aris. At night they read the Qur'an. The Prophet ﷺ said: {q} When they had only a little food, they put it all together in one cloth. Then everyone got the same share. The Prophet ﷺ said: {q}",
+   "adult": "The Prophet ﷺ loved the ways of Abu Musa's people. He said: {q} He could tell where they were staying from their voices, even if he had not seen them stop there by day. When their food ran low on a journey, or at home in Madinah, they gathered all they had in one cloth and shared it out equally with one bowl. He said of them: {q}",
+   "word": [
+    "Equally",
+    "When everyone gets the same amount."
+   ],
+   "think": "What could you share equally today?",
+   "pg": ""
+  },
+  {
+   "v": 7,
+   "when": "On the campaign of Dhat al-Riqa', after Khaybar",
+   "title": "Rags for shoes",
+   "art": "sd_road",
+   "ssrc": "Sahih al-Bukhari 4128; Sahih Muslim 1816; Fath al-Bari 7/418",
+   "quotes": [
+    {
+     "ar": "وَكُنَّا نَلُفُّ عَلَى أَرْجُلِنَا الْخِرَقَ",
+     "en": "We used to wrap rags round our feet.",
+     "by": "Abu Musa (Sahih al-Bukhari 4128)"
+    }
+   ],
+   "kid": "Abu Musa went on a long, hard journey with the Prophet ﷺ. Six men had only one camel, so they took turns to ride. Their feet became very sore from walking. He said: {q} Later he wished he had not told anyone. He did not want to show off!",
+   "adult": "Abu Musa went out with the Prophet ﷺ, and he was one of six men who took turns on a single camel. Their feet were worn sore by the walking. He said: {q} That is why, he said, it was called Dhat al-Riqa', the campaign of the rags. After telling this he was sorry that he had, as if he did not like to make his own good deeds known.",
+   "word": [
+    "Rags",
+    "Old pieces of cloth."
+   ],
+   "think": "What good deed could you do and keep secret?",
    "pg": ""
   },
   {
    "v": 8,
-   "when": "About 8 AH (worked out: after Hunayn)",
-   "title": "A dua for Abu Musa",
+   "when": "After Hunayn, 8 AH",
+   "title": "A dua for his uncle, and for him",
    "art": "tf_tents",
+   "ssrc": "Sahih al-Bukhari 4323; Sahih Muslim 2498",
    "quotes": [
     {
-     "ar": "اللَّهُمَّ اغْفِرْ لِعَبْدِ اللَّهِ بْنِ قَيْسٍ ذَنْبَهُ، وَأَدْخِلْهُ يَوْمَ الْقِيَامَةِ مُدْخَلًا كَرِيمًا",
-     "en": "O Allah, forgive Abdullah ibn Qays his sins, and on the Day of Judgement let him enter an honourable place.",
-     "by": "The Prophet ﷺ (Sahih al-Bukhari 4323, Sahih Muslim 2498)"
+     "ar": "اللَّهُمَّ اغْفِرْ لِعُبَيْدٍ أَبِي عَامِرٍ",
+     "en": "O Allah, forgive Ubayd, Abu Amir.",
+     "by": "The Prophet ﷺ (Sahih al-Bukhari 4323)"
+    },
+    {
+     "ar": "اللَّهُمَّ اغْفِرْ لِعَبْدِ اللهِ بْنِ قَيْسٍ ذَنْبَهُ، وَأَدْخِلْهُ يَوْمَ الْقِيَامَةِ مُدْخَلًا كَرِيمًا",
+     "en": "O Allah, forgive Abdullah ibn Qays his sin, and on the Day of Resurrection let him in by a noble entrance.",
+     "by": "The Prophet ﷺ for Abu Musa (Sahih al-Bukhari 4323)"
     }
    ],
-   "kid": "After the Battle of Hunayn, the Prophet ﷺ sent an army to a place called Awtas, led by Abu Musa's uncle, Abu Amir, and Abu Musa went with him. Abu Amir was badly hurt by an arrow, and before he passed away he asked Abu Musa to give the Prophet ﷺ his salam and ask him to pray for his forgiveness. When Abu Musa came back and told the Prophet ﷺ, the Prophet ﷺ made wudu, raised his hands and made dua for Abu Amir. Abu Musa said: And for me too, please! The Prophet ﷺ said: {q}",
-   "adult": "When the Prophet ﷺ had finished with Hunayn, he sent Abu Amir, Abu Musa's uncle, at the head of an army to Awtas, and Abu Musa went with him. Abu Amir was struck in the knee by an arrow. Abu Musa went after the man who shot it and killed him, then came back and pulled out the arrow. Abu Amir asked him to give the Prophet ﷺ his salam and to ask him to seek forgiveness for him, and then he died. Abu Musa came back and told the Prophet ﷺ, who called for water, made wudu, raised his hands and prayed for Abu Amir. Abu Musa said: and for me, ask forgiveness. He said: {q} (This scene is not in the English book. It is added from Sahih al-Bukhari.)",
+   "kid": "Abu Musa's uncle, Abu Amir, was hurt in a battle. He said: give my salam to the Prophet ﷺ, and ask him to pray for me. Then he died. Abu Musa took the message. The Prophet ﷺ made wudu, lifted his hands and said: {q} Abu Musa asked: and me? He said: {q}",
+   "adult": "After Hunayn the Prophet ﷺ sent Abu Amir with an army to Awtas, and Abu Musa went with his uncle. Abu Amir was wounded by an arrow. He put Abu Musa in charge, and asked him to carry his salam to the Prophet ﷺ and ask him to seek forgiveness for him. He died soon after. When the Prophet ﷺ heard, he asked for water, made wudu, raised his hands high and said: {q} He asked Allah to raise him above many people. Abu Musa said: and for me? He said: {q}",
    "word": [
-    "Istighfar",
-    "Asking Allah for forgiveness."
+    "Forgiveness",
+    "When a wrong is wiped away."
    ],
-   "think": "Abu Musa asked the Prophet ﷺ to make dua for him too. Who could you ask to make dua for you, and who could you make dua for?",
+   "think": "Who would you like to make dua for today?",
    "pg": ""
   },
   {
    "v": 9,
-   "when": "About 7 AH to 11 AH (in the Prophet's ﷺ lifetime)",
-   "title": "One of the flutes of Dawud",
-   "art": "ms_books",
+   "when": "In a garden in Madinah",
+   "title": "The doorkeeper at the well",
+   "art": "dd_well",
+   "ssrc": "Sahih al-Bukhari 3674; Sahih Muslim 2403",
    "quotes": [
+    {
+     "ar": "لَأَكُونَنَّ بَوَّابَ رَسُولِ اللهِ ﷺ الْيَوْمَ",
+     "en": "Today I will be the doorkeeper of the Messenger of Allah ﷺ!",
+     "by": "Abu Musa (Sahih al-Bukhari 3674)"
+    },
+    {
+     "ar": "ائْذَنْ لَهُ وَبَشِّرْهُ بِالْجَنَّةِ",
+     "en": "Let him in, and give him the good news of Paradise.",
+     "by": "The Prophet ﷺ (Sahih al-Bukhari 3674)"
+    }
+   ],
+   "kid": "One day Abu Musa wanted to stay with the Prophet ﷺ all day. He found him in a garden, sitting by a well. Abu Musa sat at the gate and said: {q} Abu Bakr came and asked to enter. The Prophet ﷺ said: {q} Then Umar came, and then Uthman. Each one got the same good news!",
+   "adult": "Abu Musa made wudu at home and decided to spend that day with the Prophet ﷺ. He followed him to the garden of the well of Aris. The gate was made of palm branches, and he sat beside it. He said to himself: {q} Abu Bakr came to the gate. Abu Musa told him to wait, and went to ask. The Prophet ﷺ said: {q} He said the same for Umar, and then for Uthman, and told of a trial that would come to Uthman. They sat with him on the edge of the well, with their feet hanging down.",
+   "word": [
+    "Doorkeeper",
+    "A person who looks after a door or gate."
+   ],
+   "think": "What good news could you carry to someone?",
+   "pg": ""
+  },
+  {
+   "v": 9,
+   "when": "One night in Madinah",
+   "title": "A voice like a gift",
+   "art": "ms_lamp",
+   "ssrc": "Sahih al-Bukhari 5048; Sahih Muslim 793; Siyar 2/398",
+   "quotes": [
+    {
+     "ar": "لَوْ رَأَيْتَنِي وَأَنَا أَسْتَمِعُ لِقِرَاءَتِكَ الْبَارِحَةَ",
+     "en": "If only you had seen me listening to your reading last night!",
+     "by": "The Prophet ﷺ (Sahih Muslim 793)"
+    },
     {
      "ar": "يَا أَبَا مُوسَى، لَقَدْ أُوتِيتَ مِزْمَارًا مِنْ مَزَامِيرِ آلِ دَاوُدَ",
      "en": "Abu Musa, you have been given one of the flutes of the family of Dawud.",
-     "by": "The Prophet ﷺ (Sahih al-Bukhari 5048, Sahih Muslim 793)"
+     "by": "The Prophet ﷺ (Sahih al-Bukhari 5048)"
     }
    ],
-   "kid": "Abu Musa had a beautiful voice, and when he read the Qur'an it moved everyone who heard it. The Prophet ﷺ said to him: {q} Prophet Dawud, peace be upon him, was famous for his beautiful voice when he praised Allah. Later, Umar often called Abu Musa and asked him to remind them of their Lord by reading from the Book of Allah. Abu Musa was also one of the few Companions who had written down his own copy of the Qur'an.",
-   "adult": "Strong warrior though he was, Abu Musa often left the battlefield a weeping, repentant man. At such times he would read the Qur'an in a voice that deeply stirred all who heard it. Of his moving recitation the Prophet ﷺ said: {q} Umar too often summoned Abu Musa and asked him to remind them of their Lord by reciting from the Book of Allah. As a mark of his devotion to the Qur'an, Abu Musa was one of the few Companions who had prepared a mushaf, a written collection of the revelation.",
+   "kid": "Abu Musa read the Qur'an at night in a beautiful voice. He did not know that someone was listening. It was the Prophet ﷺ! He told him: {q} And he said: {q} He meant that his voice was as sweet as that. The Prophet Dawud, peace be upon him, had a beautiful voice too.",
+   "adult": "One night the Prophet ﷺ stood and listened while Abu Musa read. He told him later: {q} He also said: {q} The scholars explain that the flute here means a beautiful voice, like the voice of the Prophet Dawud, peace be upon him. In a report with a sound chain, the wives of the Prophet ﷺ got up to listen too. When Abu Musa was told, he said that if he had known, he would have made his reading even more beautiful.",
    "word": [
-    "Tilawah",
-    "Reciting the Qur'an beautifully and carefully."
+    "Gift",
+    "Something good that is given to you."
    ],
-   "think": "Abu Musa's recitation made people long for Allah. How can you make your Qur'an reading more beautiful?",
+   "think": "Whose reading of the Qur'an do you love to hear?",
+   "pg": ""
+  },
+  {
+   "v": 10,
+   "when": "Before the Farewell Hajj, about 10 AH",
+   "title": "Make things easy",
+   "art": "ah_camel",
+   "ssrc": "Sahih al-Bukhari 6124 and 4341–4342; Sahih Muslim 1733",
+   "quotes": [
+    {
+     "ar": "يَسِّرَا وَلَا تُعَسِّرَا، وَبَشِّرَا وَلَا تُنَفِّرَا، وَتَطَاوَعَا",
+     "en": "Make things easy and do not make them hard. Give good news and do not drive people away. And agree with each other.",
+     "by": "The Prophet ﷺ to Abu Musa and Mu'adh (Sahih al-Bukhari 6124)"
+    },
+    {
+     "ar": "أَتَفَوَّقُهُ تَفَوُّقًا",
+     "en": "I read it a little at a time, again and again.",
+     "by": "Abu Musa to Mu'adh (Sahih al-Bukhari 4341–4342)"
+    }
+   ],
+   "kid": "The Prophet ﷺ sent Abu Musa back to Yemen, with his friend Mu'adh, to guide the people. He told them both: {q} Each had his own part of the land, but they visited each other. Mu'adh asked: how do you read the Qur'an? Abu Musa said: {q}",
+   "adult": "The Prophet ﷺ sent Abu Musa and Mu'adh ibn Jabal to Yemen, each to his own district, and told them: {q} When their travels brought them near each other, they would visit. Once they compared how they read the Qur'an. Abu Musa said: {q} Mu'adh said that he slept in the first part of the night, and then got up to read.",
+   "word": [
+    "District",
+    "One part of a country."
+   ],
+   "think": "How could you make something easy for a friend?",
    "pg": ""
   },
   {
    "v": 17,
-   "when": "About 17 AH to 21 AH (worked out: the wars with Persia in Umar's time; the book gives no year)",
-   "title": "The gates of Tustar",
-   "art": "br_fort",
-   "kid": "In the time of Umar, Abu Musa led the Muslim armies in the lands of Persia. He was wise, and enemies could not fool him. At Isfahan, some people offered to pay the jizyah and make peace, but really they were planning a surprise attack. Abu Musa saw through their trick and stayed ready, so when they attacked, the Muslims won. Then came the great siege of Tustar, a city with walls so strong that the Muslims could not break in, even after a long time. Then a Persian man came over to the Muslims' side. Abu Musa sent him back into the city with a few chosen men, and they opened the gates from the inside. Within hours, the city was opened.",
-   "adult": "Abu Musa's insight and sound judgement did not let an enemy deceive him in battle. Commanding the Muslim army in the lands of the Sasanian Empire, he came to Isfahan, where the people offered to pay the jizyah and make peace; but they were not sincere, and wanted only a chance to launch a treacherous attack. Abu Musa saw through them and stayed on the alert, so that when they attacked he was not caught off guard, and before midday of the next day he had won a decisive victory. In the great battle of Tustar he distinguished himself as a commander. The Persian commander al-Hurmuzan had withdrawn his forces into the strongly fortified city, and Umar sent a large army against him, with veterans like Ammar ibn Yasir, al-Bara ibn Malik and his brother Anas, and made Abu Musa its commander. The walls could not be stormed, and a long, hard siege followed. Then a Persian defected to the Muslims, and Abu Musa persuaded him to go back behind the walls with a picked force and open the city's gates from within. They succeeded, the gates opened for Abu Musa's army, and within hours the city was taken.",
-   "word": [
-    "Hikmah",
-    "Wisdom: seeing things clearly and acting wisely."
+   "when": "Al-Basrah, from 17 AH, when Umar was caliph",
+   "title": "The teacher of al-Basrah",
+   "art": "ut_tent",
+   "ssrc": "Siyar 2/389–392",
+   "quotes": [
+    {
+     "ar": "تَرَكْتُهُ يُعَلِّمُ النَّاسَ القُرْآنَ",
+     "en": "I left him teaching the people the Qur'an.",
+     "by": "Anas ibn Malik to Umar (Siyar 2/390, with trustworthy narrators)"
+    },
+    {
+     "ar": "أَمَا إِنَّهُ كَيِّسٌ! وَلاَ تُسْمِعْهَا إِيَّاهُ",
+     "en": "He is a clever man! But do not let him hear that.",
+     "by": "Umar ibn al-Khattab (Siyar 2/390, with trustworthy narrators)"
+    }
    ],
-   "think": "Abu Musa was not fooled by a false offer of peace. How can we be kind and trusting, but still careful?",
+   "kid": "Umar made Abu Musa governor of al-Basrah, a new city in Iraq. One day Anas came from there to see Umar. Umar asked: how is Abu Musa? Anas said: {q} Umar was pleased. He said: {q} It is told that after the dawn prayer Abu Musa helped the people with their reading, one by one.",
+   "adult": "Umar sent Abu Musa to be governor of al-Basrah, and the people learnt the Qur'an and their religion from him. Anas brought news to Umar, who asked how he had left Abu Musa. He said: {q} Umar answered: {q} It is told that after the dawn prayer he would go along the rows, man by man, teaching them to read. Al-Hasan al-Basri said that no one had ever come to the city who was better for its people.",
+   "word": [
+    "Governor",
+    "A person who looks after a city or a land."
+   ],
+   "think": "What could you teach someone younger than you?",
    "pg": ""
   },
   {
    "v": 18,
-   "when": "About 17 AH to 23 AH (worked out: Umar's caliphate)",
-   "title": "Governor of Basra",
-   "art": "ut_tent",
+   "when": "In Madinah, when Umar was caliph",
+   "title": "Three times at the door",
+   "art": "ah_door",
+   "ssrc": "Sahih al-Bukhari 2062 and 6245; Sahih Muslim 2153 and 2154; Siyar 2/398",
    "quotes": [
     {
-     "ar": "بعثني إليكم عمر بن الخطاب، أعلمكم كتاب ربكم وسنتكم، وأنظف طرقكم",
-     "en": "Umar ibn al-Khattab has sent me to you, to teach you the Book of your Lord and your Sunnah, and to clean your streets.",
-     "by": "Abu Musa al-Ash'ari, to the people of Basra (a report in Sunan al-Darimi 579)"
+     "ar": "إِذَا اسْتَأْذَنَ أَحَدُكُمْ ثَلَاثًا، فَلَمْ يُؤْذَنْ لَهُ فَلْيَرْجِعْ",
+     "en": "If one of you asks to come in three times and is not told to come in, let him go back.",
+     "by": "The Prophet ﷺ, as Abu Musa told Umar (Sahih al-Bukhari 6245)"
+    },
+    {
+     "ar": "ذَكِّرْنَا يَا أَبَا مُوْسَى",
+     "en": "Remind us, Abu Musa!",
+     "by": "Umar to Abu Musa, as it is told (Siyar 2/398)"
     }
    ],
-   "kid": "When Abu Musa went to Basra as its governor, he called the people together and said: {q} The people were surprised! They understood that a Muslim leader should teach them their religion, but cleaning their streets too? That was new to them. Al-Hasan, the grandson of the Prophet ﷺ, later said that no rider ever came to Basra who was better for its people than Abu Musa. People also said: The judges of this Ummah are four: Umar, Ali, Abu Musa and Zayd ibn Thabit.",
-   "adult": "When he went to Basra as governor, he called its people to a meeting and addressed them: {q} People were taken aback. They easily understood that a Muslim ruler should teach people their religion; but that one of his duties should be to clean the streets was new and surprising to them. Al-Hasan, the Prophet's ﷺ grandson, said of him that no rider ever came to Basra who was better for its people than he. Abu Musa was a faqih with intelligence and sound judgement, ranked among the leading judges of the early Muslims; people used to say: the judges of this Ummah are four: Umar, Ali, Abu Musa and Zayd ibn Thabit.",
+   "kid": "Abu Musa went to see Umar. He asked three times to come in. Umar was busy, so Abu Musa left. Umar asked him why. He said the Prophet ﷺ had taught: {q} Umar wanted to be sure, so young Abu Sa'id came and said that it was true. It is told that Umar loved Abu Musa's reading. He would say: {q}",
+   "adult": "Abu Musa asked three times to come in to Umar, who was busy, and then he went away. When Umar asked him why, he said that the Prophet ﷺ had taught: {q} Umar asked for another person who had heard it. The Ansar sent the youngest of them, Abu Sa'id al-Khudri, and he told Umar that it was so. Umar said that he had only wished to be sure, and that trading in the markets had kept him from hearing it. It is told that when he saw Abu Musa he would say: {q} Then Abu Musa would read the Qur'an for him.",
    "word": [
-    "Khidmah",
-    "Service: a good leader serves his people, even by keeping their streets clean."
+    "Permission",
+    "When someone says that you may do something."
    ],
-   "think": "Abu Musa said a leader should teach people and keep their streets clean. What small jobs can you do to serve the people around you?",
+   "think": "Do you knock and wait before you go in?",
    "pg": ""
   },
   {
-   "v": 37,
-   "when": "About 35 AH to 44 AH (worked out: the troubles after Uthman; the book gives no year)",
-   "title": "Keeping away from the fighting",
-   "art": "ar_dusk",
-   "kid": "Abu Musa fought bravely against armies that tried to stop people from following Islam. But when fighting broke out between Muslims, he kept away from it and took no part, because it hurt him to see Muslims fighting each other. He wanted the bloodshed to stop and the Muslims to come together again. He passed away in about 44 AH.",
-   "adult": "Abu Musa fought only against the armies of the idolaters, which tried to oppose the religion of Allah. When fighting broke out among Muslims, he kept away from it and took no part, as in the conflict that arose between Ali and Mu'awiyah. He saw Muslims killing each other and feared for the very future of the Ummah, and he longed for an end to the bloodshed and for the Muslims to come together again. He died in about 44 AH (sources differ).",
-   "word": [
-    "Fitnah",
-    "A time of trouble and confusion among people."
+   "v": 20,
+   "when": "At Tustar, about 20 AH",
+   "title": "Prayer after the battle",
+   "art": "br_fort",
+   "ssrc": "Sahih al-Bukhari, chapter heading before 945; Fath al-Bari 2/435",
+   "quotes": [
+    {
+     "ar": "فَصَلَّيْنَاهَا وَنَحْنُ مَعَ أَبِي مُوسَى فَفُتِحَ لَنَا",
+     "en": "We prayed it with Abu Musa, and the city was opened for us.",
+     "by": "Anas ibn Malik (Sahih al-Bukhari, in a chapter heading)"
+    }
    ],
-   "think": "Abu Musa wanted Muslims to stop fighting each other. How can we help bring people back together after a quarrel?",
+   "kid": "Abu Musa led the Muslim army at Tustar, a strong city in Persia. The battle began at dawn. It was so hard that nobody could stop to pray Fajr! When the sun was high, they prayed together. Anas said: {q} He said that he would not swap that prayer for the whole world.",
+   "adult": "When Umar was caliph, Abu Musa commanded the army at the fortress of Tustar in Persia. Anas was there. He said that the fighting grew so fierce at first light that they could not pray, and they only prayed Fajr when the sun was already high. He said: {q} He added that he would not be happy to have the world and all that is in it in place of that prayer. Khalifah, an early historian, says that the city was opened in 20 AH.",
+   "word": [
+    "Fortress",
+    "A strong place with high walls."
+   ],
+   "think": "How do you remember your prayers on a busy day?",
+   "pg": ""
+  },
+  {
+   "v": 44,
+   "when": "His last years, about 44 AH",
+   "title": "A clean heart",
+   "art": "ms_dusk",
+   "ssrc": "Siyar 2/391 and 396–398; Sahih Muslim 104; Sahih al-Bukhari 7102",
+   "quotes": [
+    {
+     "ar": "لَمْ تُغَيِّرْهُ الإِمَارَةُ، وَلاَ اغْتَرَّ بِالدُّنْيَا",
+     "en": "Being a governor did not change him, and the world did not fool him.",
+     "by": "Imam al-Dhahabi (Siyar 2/396)"
+    }
+   ],
+   "kid": "Abu Musa had been a governor, but he did not get rich. When he left al-Basrah, he had only six hundred silver coins. Once he was very ill, and he gently taught his family not to scream or tear their clothes when they were sad. Imam al-Dhahabi said of him: {q} Many of the hadith we read today came to us from Abu Musa.",
+   "adult": "His son Abu Burdah said that when Abu Musa left his post in al-Basrah, he took only six hundred dirhams with him. When fighting later broke out among the Muslims, he did not want to hurry into it. In an illness he fainted, and a woman of his family cried out. When he woke, he reminded them that the Prophet ﷺ had turned away from wailing and tearing clothes in times of loss. He died in al-Kufah or in Makkah, and 44 AH is one of several years given. Al-Dhahabi wrote that he fasted and prayed much, and joined knowledge with good deeds and a clean heart: {q}",
+   "word": [
+    "Dirham",
+    "A silver coin."
+   ],
+   "think": "How can you stay humble when people praise you?",
    "pg": ""
   }
  ],
  "lessons": [
   {
+   "t": "Love reading the Qur'an",
+   "d": "His voice made people stop and listen."
+  },
+  {
    "t": "Share what you have",
-   "d": "The Ash'aris shared their food equally."
+   "d": "The Ash'aris put their food together and shared it equally."
   },
   {
-   "t": "Ask for dua",
-   "d": "The Prophet ﷺ prayed for Abu Musa's forgiveness."
+   "t": "Make things easy",
+   "d": "The Prophet ﷺ told him to give good news."
   },
   {
-   "t": "Beautify the Qur'an",
-   "d": "His recitation made people long for Allah."
+   "t": "Do not show off",
+   "d": "He did not like to talk about his own good deeds."
   },
   {
-   "t": "Be wise and careful",
-   "d": "Enemies could not trick him."
-  },
-  {
-   "t": "Serve your people",
-   "d": "He taught them and cleaned their streets."
+   "t": "Ask before you go in",
+   "d": "He asked three times, and then he went back."
   }
  ],
  "quiz": [
   {
-   "q": "Where did Abu Musa come from?",
+   "q": "Where did Abu Musa's ship take him first?",
    "o": [
-    "Makkah",
-    "Yemen",
-    "Persia",
-    "Sham"
+    "To Egypt",
+    "To Persia",
+    "To Abyssinia",
+    "To Syria"
    ],
-   "a": 1,
-   "why": "His people were the Ash'aris."
+   "a": 2,
+   "why": "There he met Ja'far and other Muslims."
+  },
+  {
+   "q": "How many migrations did the people of the ship have?",
+   "o": [
+    "Two",
+    "None",
+    "Five",
+    "Ten"
+   ],
+   "a": 0,
+   "why": "The Prophet ﷺ gave them this good news."
   },
   {
    "q": "What did the Ash'aris do when food was short?",
    "o": [
-    "Bought more",
-    "Sold their things",
-    "Shared it all equally",
-    "Asked others"
-   ],
-   "a": 2,
-   "why": "The Prophet ﷺ said: they are from me and I am from them."
-  },
-  {
-   "q": "What did the Prophet ﷺ say Abu Musa's voice was like?",
-   "o": [
-    "One of the flutes of the family of Dawud",
-    "A lion's roar",
-    "A bird's song",
-    "Thunder"
-   ],
-   "a": 0,
-   "why": "He recited the Qur'an beautifully."
-  },
-  {
-   "q": "How was the city of Tustar opened?",
-   "o": [
-    "By climbing the walls",
-    "By starving it",
-    "By breaking the walls",
-    "Its gates were opened from the inside"
+    "They hid it",
+    "They sold it",
+    "They went home",
+    "They shared it equally"
    ],
    "a": 3,
-   "why": "A Persian man helped some chosen Muslims get in."
+   "why": "The Prophet ﷺ said: they are of me and I am of them."
   },
   {
-   "q": "What surprised the people of Basra in Abu Musa's first speech?",
+   "q": "What did Abu Musa decide to be at the well of Aris?",
    "o": [
-    "He promised to clean their streets",
-    "He was very young",
-    "He spoke Persian",
-    "He was very rich"
+    "A cook",
+    "A doorkeeper",
+    "A gardener",
+    "A trader"
    ],
-   "a": 0,
-   "why": "He saw serving people as part of his job."
+   "a": 1,
+   "why": "He carried the good news of Paradise to three people."
+  },
+  {
+   "q": "How many times should we ask to come in?",
+   "o": [
+    "Once",
+    "Ten times",
+    "Three times",
+    "Seven times"
+   ],
+   "a": 2,
+   "why": "After that we should go back."
   }
  ],
  "order": [
   {
-   "t": "The Ash'aris arrive",
-   "y": "About 7 AH"
+   "t": "The ship from Yemen",
+   "y": "Before 7 AH"
   },
   {
-   "t": "A dua for Abu Musa",
-   "y": "About 8 AH"
+   "t": "Two migrations",
+   "y": "7 AH"
   },
   {
-   "t": "The gates of Tustar",
-   "y": "In Umar's time"
+   "t": "Make things easy",
+   "y": "About 10 AH"
   },
   {
-   "t": "Keeping away from the fighting",
-   "y": "Later"
+   "t": "The teacher of al-Basrah",
+   "y": "From 17 AH"
+  },
+  {
+   "t": "Prayer after the battle",
+   "y": "About 20 AH"
   }
  ],
  "orderShow": [
-  2,
-  0,
   3,
-  1
- ],
- "src": "Hamid's book",
- "tnote": "Retold in simple words from Abdul Wahid Hamid's English book Companions of the Prophet. Where the Arabic words were found in the books of hadith and seerah, they are shown too."
+  1,
+  4,
+  0,
+  2
+ ]
 }

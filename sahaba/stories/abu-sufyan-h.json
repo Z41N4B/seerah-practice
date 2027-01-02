@@ -4,190 +4,304 @@
  "ar": "أبو سفيان بن الحارث",
  "born": -53,
  "died": 20,
+ "noAge": true,
  "rad": "رضي الله عنه",
- "pages": "276–284",
+ "src": "From Sahih al-Bukhari, Sahih Muslim, the Sira of Ibn Hisham, al-Mustadrak, al-Maghazi of al-Waqidi and Siyar A'lam al-Nubala",
+ "tnote": "Written from the classical books, in simple words: Sahih al-Bukhari (2874, 2930 and 3042), Sahih Muslim (1775, 2489 and 2490), the Sira of Ibn Hisham (volume 2, pages 400–401), al-Mustadrak of al-Hakim (4359, 5108 and 5111), al-Maghazi of al-Waqidi (volume 2, pages 806–811 and volume 3, page 900), al-Bidayah wa al-Nihayah (volume 6, page 532 and volume 8, page 177), Siyar A'lam al-Nubala (volume 1, pages 202–205), al-Tabaqat of Ibn Sa'd (volume 4, pages 36–39) and al-Isti'ab (volume 4, pages 1674–1677). What al-Waqidi tells is weak as hadith: the words of his wife and children, \"Yes, my brother\" at Hunayn, and the grave he dug. In al-Waqidi's telling he was forgiven only at Hunayn; we follow Ibn Ishaq, whose report is stronger: he was let in on the road, before Makkah was opened. The books only say \"it is told\" about his lowered eyes. His poem of grief has no chain, and his last words have a broken one. He died in 20 AH, or some say 15 AH. His year of birth is not given; the books say he was of the same age as the Prophet ﷺ. This is not Abu Sufyan ibn Harb, the leader of Quraysh.",
  "cover": {
   "art": "af_mule",
-  "kid": "Meet Abu Sufyan ibn al-Harith! He was the Prophet's ﷺ cousin, born at the same time as him, and they were even fed by the same nurse, Halimah. He looked very like the Prophet ﷺ and was his close friend, until Islam came. Then for nearly twenty years he was his enemy. But in the end he came back, sorry, and became one of the Muslims who stood firm beside the Prophet ﷺ at Hunayn. Come and follow his story, one scene at a time.",
-  "adult": "Rarely were the ties between two people as connected, and the bonds as strong, as they were between Muhammad ibn Abdullah ﷺ and Abu Sufyan ibn al-Harith. Abu Sufyan was the same age as the Messenger of Allah ﷺ and grew up with him; they were born at nearly the same time and grew up in one family. He was the son of the Prophet's paternal uncle: his father al-Harith and Abdullah, the father of the Messenger ﷺ, were brothers, sons of Abd al-Muttalib. He was also the Prophet's milk-brother, for the lady Halimah al-Sa'diyya nursed them both. And he was, besides all that, a close friend of the Messenger before prophethood, and the most like him of all people.",
+  "quotes": [],
+  "kid": "Meet Abu Sufyan ibn al-Harith! He was the Prophet's ﷺ cousin and childhood friend. Then, for about twenty years, he was against Islam. But he came back, said sorry, and stood firm beside the Prophet ﷺ. Come and follow his story.",
+  "adult": "Abu Sufyan ibn al-Harith was the Prophet's ﷺ cousin and milk-brother, and a poet. For about twenty years he used his poems against Islam. In 8 AH he came with his young son to ask forgiveness, became a Muslim, and stayed close to the Prophet ﷺ at Hunayn when others fell back. He is not Abu Sufyan ibn Harb.",
   "facts": [
    "The Prophet's ﷺ cousin",
-   "Nursed by Halimah with the Prophet ﷺ",
-   "Stood firm at Hunayn",
-   "Book pages 276–284"
-  ],
-  "quotes": []
+   "Nursed by Halimah too",
+   "Became Muslim in 8 AH",
+   "Stood firm at Hunayn"
+  ]
  },
  "scenes": [
   {
-   "v": -10,
-   "when": "About 13 BH to 8 AH (the book says: nearly twenty years)",
-   "pg": "276–278",
-   "title": "From friend to enemy",
+   "v": -50,
+   "when": "In Makkah, before Islam",
+   "title": "Cousin and milk-brother",
    "art": "ib_cradle",
-   "kid": "With such close ties, you would think Abu Sufyan would be one of the first to answer the Prophet's ﷺ call and follow him. But the opposite happened. As soon as the Prophet ﷺ began to call his family to Islam, jealousy and anger blazed up in Abu Sufyan's heart. Friendship turned into hostility, family love turned into cutting ties, and brotherhood turned into turning away. Abu Sufyan was one of the best-known horsemen of Quraysh and one of their top poets. He used his spear and his tongue against the Prophet ﷺ and his call. He even used his poetry to say ugly, hurtful things about the Prophet ﷺ. For nearly twenty years he kept up his hostility, using every kind of plot against the Prophet ﷺ and every kind of harm against the Muslims.",
-   "adult": "So it was expected that Abu Sufyan would be the first of people to answer the call of the Messenger ﷺ and the quickest to follow him. But the matter came out against everything expected. For no sooner did the Messenger ﷺ make his call public and warn his clan than the fire of resentment blazed in Abu Sufyan's soul against the Messenger ﷺ: friendship turned into enmity, kinship into cutting off, and brotherhood into opposition and turning away. Abu Sufyan ibn al-Harith, on the day the Messenger proclaimed the command of his Lord, was a famous horseman of the horsemen of Quraysh, and a poet of the highest rank among its poets. He set his spear and his tongue to fighting the Messenger and opposing his call, and mobilised all his energy to harm Islam and the Muslims. Quraysh fought no war against the Prophet but he stoked it, nor was harm brought on the Muslims without his having a big share in it. The devil of his poetry woke in Abu Sufyan, and he let his tongue loose in satirising the Messenger ﷺ, saying of him ugly, painful words. His enmity to the Prophet ﷺ lasted nearly twenty years, during which he left no kind of plot against the Messenger untried, and no kind of harm to the Muslims that he did not commit, carrying the weight of its sin.",
-   "word": [
-    "Hasad",
-    "Jealousy: being upset that someone else has something good."
+   "ssrc": "al-Maghazi of al-Waqidi 2/806; Siyar 1/203",
+   "quotes": [
+    {
+     "ar": "وَكَانَ أَخَا النَّبِيِّ -صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ- مِنَ الرَّضَاعَةِ، أَرْضَعَتْهُمَا حَلِيْمَةُ",
+     "en": "He was the brother of the Prophet ﷺ through nursing. Halimah nursed them both.",
+     "by": "al-Dhahabi (Siyar 1/203)"
+    },
+    {
+     "ar": "وَكَانَ يَأْلَفُ رَسُولَ اللهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ، وَكَانَ لَهُ تِرْبًا",
+     "en": "He was close to the Messenger of Allah ﷺ, and was of the same age.",
+     "by": "As it is told in al-Maghazi of al-Waqidi (2/806)"
+    }
    ],
-   "think": "Abu Sufyan had been the Prophet's ﷺ best friend, but jealousy turned him into an enemy. How can we keep jealousy out of our hearts?"
+   "kid": "Abu Sufyan's father and the Prophet's ﷺ father were brothers, so the boys were cousins. {q} They were friends too. {q} People said that he looked like the Prophet ﷺ.",
+   "adult": "His father al-Harith was a son of Abd al-Muttalib, as was the Prophet's ﷺ father. {q} al-Waqidi says that this nursing was for some days, and adds: {q} He is also named among the few people who looked like the Prophet ﷺ.",
+   "word": [
+    "Milk-brother",
+    "A boy who was fed by the same nurse as you."
+   ],
+   "think": "Which cousin or friend do you like to be with?",
+   "pg": ""
+  },
+  {
+   "v": -10,
+   "when": "From the first years of Islam until 8 AH",
+   "title": "An enemy for years",
+   "art": "zt_pen",
+   "ssrc": "al-Maghazi of al-Waqidi 2/806–807; Sahih Muslim 2489 and 2490",
+   "quotes": [
+    {
+     "ar": "كَيْفَ بِقَرَابَتِي مِنْهُ",
+     "en": "How, when I am his kinsman?",
+     "by": "The Prophet ﷺ (Sahih Muslim 2489)"
+    },
+    {
+     "ar": "هَجَوْتَ مُحَمَّدًا فَأَجَبْتُ عَنْهُ",
+     "en": "You mocked Muhammad, so I answered for him.",
+     "by": "Hassan ibn Thabit (Sahih Muslim 2490)"
+    }
+   ],
+   "kid": "When the Prophet ﷺ called people to Islam, his old friend turned against him. For about twenty years Abu Sufyan made poems that hurt the Prophet ﷺ and the Muslims. The Muslim poet Hassan asked to answer him. The Prophet ﷺ thought of their family and asked: {q} Hassan promised to be careful. In his poem he said: {q}",
+   "adult": "The man who had been close to the Prophet ﷺ became his enemy. He was a gifted poet, and used his poems against Islam. al-Waqidi tells that this lasted about twenty years, and that he was there wherever Quraysh marched out to fight. In Madinah Hassan ibn Thabit asked for leave to answer him in verse. The Prophet ﷺ said: {q} Hassan promised to draw him out from among them as a hair is drawn from dough. The scholars say that these words of his were for Abu Sufyan: {q}",
+   "word": [
+    "Mock",
+    "To make fun of someone in a way that hurts."
+   ],
+   "think": "How can words hurt people?",
+   "pg": ""
   },
   {
    "v": 8,
-   "when": "About 8 AH (worked out: just before Makkah was opened)",
-   "pg": "278–279",
-   "title": "Where shall I go?",
+   "when": "In Makkah, 8 AH",
+   "title": "It is time you saw",
    "art": "su_road",
+   "ssrc": "al-Maghazi of al-Waqidi 2/807",
    "quotes": [
     {
-     "ar": "أما آن لك أن تبصر أن العرب والعجم قد دانت لمحمد بالطاعة، واعتنقت دينه، وأنت ما تزال مصراً على عداوته، وكنت أولى الناس بتأييده ونصره؟!",
-     "en": "Isn't it time you saw that the Arabs and the non-Arabs are obeying Muhammad and taking up his religion, while you still insist on being his enemy, when you should have been the first to support and help him?!",
-     "by": "Abu Sufyan's wife and children"
+     "ar": "قَدْ آنَ لَك تُبْصِرَ أَنّ الْعَرَبَ وَالْعَجَمَ قَدْ تَبِعَتْ مُحَمّدًا وَأَنْتَ مُوضِعٌ فِي عَدَاوَتِهِ، وَكُنْت أَوْلَى النّاسِ بِنَصْرِهِ",
+     "en": "It is time for you to see that the Arabs and the non-Arabs have followed Muhammad, while you hurry on as his enemy. You should have been the first to help him!",
+     "by": "His wife and children, as it is told in al-Maghazi of al-Waqidi (2/807)"
     }
    ],
-   "kid": "Shortly before Makkah was opened, Abu Sufyan's heart turned to Islam. He told the story himself. When Islam became strong, and the news spread that the Prophet ﷺ was heading for Makkah to open it, the whole wide earth felt too narrow for me. I said: Where can I go? Who can I go with? Who can I be with? I went to my wife and children and said: Get ready to leave Makkah. Muhammad is almost here, and the Muslims will surely kill me if they catch me. But they said: {q} They kept encouraging me towards the religion of Muhammad until Allah opened my heart to Islam. So I got up at once and told my servant Madhkur to get camels and a horse ready for us. I took my son Ja'far with me, and we hurried towards al-Abwa', between Makkah and Madinah, because I had heard Muhammad had stopped there. As I came near, I disguised myself so that no one would know me and kill me before I could reach the Prophet ﷺ and declare my Islam in front of him. I walked on foot for about a mile, while the Muslim scouts were heading towards Makkah group after group, and I kept out of their way, afraid someone would recognise me.",
-   "adult": "A little before the Opening of Makkah, it was written for Abu Sufyan to become Muslim. His Islam has a stirring story that the books of the Sira keep and the books of history pass on; so let us leave the man to tell the story of his Islam himself, for his feeling for it is deepest and his description of it most exact and truthful. He said: when the affair of Islam had settled and become firm, and news spread that the Messenger ﷺ was heading for Makkah to open it, the earth became narrow for me, for all its wideness, and I said: where shall I go? With whom shall I go? With whom shall I be?! Then I came to my wife and children and said: get ready to leave Makkah, for Muhammad is about to arrive, and I will certainly be killed if the Muslims catch me. They said to me: {q} They kept encouraging me towards the religion of Muhammad and making me want it, until Allah opened my chest to Islam. I got up at once and said to my servant Madhkur: get camels and a horse ready for us. I took my son Ja'far with me, and we hurried towards al-Abwa', between Makkah and Madinah, for it had reached me that Muhammad had stopped there. When I drew near it, I disguised myself so that no one would recognise me and kill me before I reached the Prophet and declared my Islam before him. I went on walking about a mile, while the scouts of the Muslims were going towards Makkah group after group, and I kept off their road out of fear that one of the companions of Muhammad would recognise me.",
+   "kid": "The Prophet ﷺ was coming towards Makkah. It is told that Allah put Islam into Abu Sufyan's heart. He told his family to get ready to leave. They said: {q} So he set out, with his young son.",
+   "adult": "As the Prophet ﷺ set out for Makkah, al-Waqidi tells that Allah put Islam into Abu Sufyan's heart. He asked himself whom he could go with now, and told his wife and children to prepare. They answered: {q} He sent for camels and a horse, and took the road towards Madinah with his son Ja'far.",
    "word": [
-    "Tawba",
-    "Turning back to Allah, sorry for a wrong, and leaving it."
+    "Regret",
+    "To feel sorry for something you did."
    ],
-   "think": "Abu Sufyan's family helped him find the right way. How can families help each other do what is right?"
+   "think": "Has someone in your family helped you to see what is right?",
+   "pg": ""
   },
   {
    "v": 8,
-   "when": "About 8 AH",
-   "pg": "279–281",
-   "title": "Turned away",
+   "when": "On the road to Makkah",
+   "title": "Umm Salamah speaks for him",
+   "art": "ib_tents",
+   "ssrc": "The Sira of Ibn Hisham 2/400; al-Mustadrak 4359",
+   "quotes": [
+    {
+     "ar": "يَا رَسُولَ اللَّهِ، ابْنُ عَمِّكَ وَابْنُ عَمَّتِكَ وَصِهْرُكَ",
+     "en": "Messenger of Allah, they are your uncle's son, and your aunt's son who is also your in-law.",
+     "by": "Umm Salamah (Ibn Hisham 2/400, graded good)"
+    },
+    {
+     "ar": "وَاَللَّهِ لَيَأْذَنَنَّ لِي أَوْ لَآخُذَنَّ بِيَدَيْ بُنَيَّ هَذَا، ثُمَّ لَنَذْهَبَنَّ فِي الْأَرْضِ حَتَّى نَمُوتَ عَطَشًا وَجُوعًا",
+     "en": "By Allah, he will let me in, or I will take this little son of mine by the hand, and we will go off into the land until we die of thirst and hunger.",
+     "by": "Abu Sufyan (Ibn Hisham 2/400, graded good)"
+    }
+   ],
+   "kid": "Abu Sufyan and another man of the family asked to come in. The Prophet ﷺ did not want to see them, because they had hurt him so much. His wife Umm Salamah said kindly: {q} Abu Sufyan would not give up. He said: {q}",
+   "adult": "He came with Abdullah ibn Abi Umayyah, Umm Salamah's brother, to a place between Makkah and Madinah. She spoke for them both: {q} The Prophet ﷺ said that he had no need of them, and spoke of how each had wronged him. When Abu Sufyan heard, with a little son beside him, he said: {q}",
+   "word": [
+    "Speak for someone",
+    "To ask for kindness for another person."
+   ],
+   "think": "When could you speak up for someone?",
+   "pg": ""
+  },
+  {
+   "v": 8,
+   "when": "The same day",
+   "title": "A lost traveller finds the way",
    "art": "ms_lamp",
+   "ssrc": "The Sira of Ibn Hisham 2/401; al-Bidayah 6/532",
    "quotes": [
     {
-     "ar": "كنت لا أشك ــ وأنا مقبل على النبي ــ أن رسول الله ﷺ سيفرح بإسلامي، وأن أصحابه سيفرحون لفرحه",
-     "en": "As I came to the Prophet, I had no doubt that the Messenger of Allah ﷺ would be happy that I had become Muslim, and that his companions would be happy because he was happy.",
-     "by": "Abu Sufyan ibn al-Harith"
+     "ar": "رَقَّ لَهُمَا، ثُمَّ أَذِنَ لَهُمَا، فَدَخَلَا عَلَيْهِ، فَأَسْلَمَا",
+     "en": "He felt tenderness for them, then let them in. They came in to him and became Muslims.",
+     "by": "Ibn Hisham 2/401, graded good"
+    },
+    {
+     "ar": "لَكَالْمُدْلِجِ الْحَيْرَانِ أَظْلَمَ لَيْلُهُ … فَهَذَا أَوَانِي حِينَ أُهْدَى وَأَهْتَدِي",
+     "en": "I was like a lost traveller whose night was dark. Now is my time, when I am guided and find the way.",
+     "by": "Abu Sufyan, in his poem (al-Bidayah 6/532)"
     }
    ],
-   "kid": "Abu Sufyan said: While I was like that, the Prophet ﷺ appeared with his group of riders. I went towards him and stood right in front of him, and uncovered my face. As soon as he saw me and recognised me, he turned his face away from me to the other side. I moved round to where his face was, and he turned away again. I did that again and again. {q} But when the Muslims saw the Prophet ﷺ turn away from me, they all frowned at me and turned away from me too. Abu Bakr turned away from me very strongly. I looked at Umar ibn al-Khattab, hoping he would soften, and found he turned away even more. A man of the Ansar was even set against me, and said: You enemy of Allah! You used to hurt the Messenger of Allah ﷺ and his companions! I went to my uncle al-Abbas for help, and said: Uncle, I hoped the Prophet ﷺ would be happy I had become Muslim, because we are family. Speak to him for me. He said: No, by Allah, I will not say a word to him after seeing how he turned away from you, unless the right moment comes, because I respect and honour the Messenger of Allah ﷺ too much. I asked my cousin Ali ibn Abi Talib, and he said the same. So I went back to al-Abbas and said: Uncle, if you cannot soften the Prophet's ﷺ heart towards me, at least stop that man who is insulting me and setting people against me. He found out who it was, Nu'aym ibn al-Harith al-Najjari, and told him: Nu'aym, Abu Sufyan is the cousin of the Messenger of Allah ﷺ, and my nephew. If the Messenger of Allah ﷺ is upset with him today, he will be pleased with him another day. So leave him alone. And he kept at him until he agreed.",
-   "adult": "While I was so, the Messenger ﷺ appeared in his procession, and I set myself in his way and stood facing him, and uncovered my face. As soon as his eyes filled with me and he knew me, he turned his face away from me to the other side. I moved to where his face was, and he turned away from me and turned his face; I moved to where his face was, and so on, again and again. {q} But when the Muslims saw the Messenger of Allah ﷺ turn away from me, they frowned at me and all turned away from me. Abu Bakr met me and turned away from me most strongly. I looked at Umar ibn al-Khattab, hoping to soften his heart, and found him more turned away than his companion. Rather, he set a man of the Ansar against me, and the Ansari said to me: enemy of Allah, you are the one who used to hurt the Messenger of Allah ﷺ and hurt his companions, and you reached in enmity to the Prophet the easts and wests of the earth. The Ansari kept going on at me and raising his voice at me, and the Muslims were glaring at me and pleased with what he did. At that I saw my uncle al-Abbas and took refuge with him, and said: uncle, I hoped the Messenger of Allah ﷺ would be glad of my Islam because of my kinship with him and my standing among my people, and you know how he has been with me; speak to him so that he may be pleased with me. He said: no, by Allah, I will not speak to him a word ever, after what I saw of his turning away from you, unless a chance offers itself; for I honour the Messenger of Allah ﷺ and stand in awe of him. I said: uncle, to whom will you leave me then?! He said: I have nothing for you but what you have heard. Worry overcame me and sadness rode me, and before long I saw my cousin Ali ibn Abi Talib and spoke to him about my affair, and he said to me the like of what our uncle al-Abbas had said. At that I went back to my uncle al-Abbas and said: uncle, if you cannot soften the heart of the Messenger towards me, then stop from me that man who insults me and sets people on to insult me. He said: describe him to me; and I described him. He said: that is Nu'aym ibn al-Harith al-Najjari. He sent to him and said to him: Nu'aym, Abu Sufyan is the cousin of the Messenger of Allah ﷺ and my nephew; and if the Messenger of Allah ﷺ is displeased with him today, he will be pleased with him another day; so leave him. And he kept at him until he agreed to leave me, and said: I will not stand against him after this hour.",
+   "kid": "The Prophet ﷺ heard what Abu Sufyan had said. {q} Once he had made poems against Islam. Now he made one to say sorry. In it he said: {q}",
+   "adult": "When those words reached the Prophet ﷺ: {q} Abu Sufyan then recited a poem of apology for what had passed. He spoke of the day he carried a banner against Muhammad ﷺ, and said of himself: {q} It is also told that Ali had advised him to say what the brothers of Yusuf said when they were sorry.",
    "word": [
-    "Nadam",
-    "Regret: being truly sorry for what you did."
+    "Guided",
+    "Shown the right way."
    ],
-   "think": "Abu Sufyan had hurt the Muslims for twenty years. Why do you think they found it hard to welcome him?"
+   "think": "What is a good way to say sorry?",
+   "pg": ""
   },
   {
    "v": 8,
-   "when": "About 8 AH (worked out: at al-Juhfah, on the way to Makkah)",
-   "pg": "281",
-   "title": "Waiting at the door",
-   "art": "rb_door",
-   "quotes": [
-    {
-     "ar": "والله ليرضين عني رسول الله ﷺ، أو لآخذن بيدي ابني هذا، ثم لنذهبن هائمين على وجوهنا في الأرض حتى نموت جوعاً وعطشاً",
-     "en": "By Allah, either the Messenger of Allah ﷺ will be pleased with me, or I will take this son of mine by the hand, and we will wander off across the earth until we die of hunger and thirst.",
-     "by": "Abu Sufyan ibn al-Harith, to his wife"
-    }
-   ],
-   "kid": "When the Prophet ﷺ stopped at al-Juhfah, Abu Sufyan sat at the door of the place where he was staying, with his son Ja'far standing beside him. When the Prophet ﷺ came out and saw him, he turned his face away. But Abu Sufyan did not give up hope. Every time the Prophet ﷺ stopped somewhere, he sat at the door, with his son Ja'far standing next to him, and every time the Prophet ﷺ saw him, he turned away. This went on for some time. When it became very hard for him, Abu Sufyan said to his wife: {q} When the Prophet ﷺ heard about this, his heart softened towards him. When he came out of his tent, he looked at Abu Sufyan more gently than before, and Abu Sufyan hoped he would smile. Then the Prophet ﷺ entered Makkah, and Abu Sufyan entered it with him, riding in his group. When the Prophet ﷺ went out to the mosque, Abu Sufyan ran in front of him, never leaving him whatever happened.",
-   "adult": "When the Messenger of Allah ﷺ stopped at al-Juhfah (a place on the road between Madinah and Makkah, four stages from Makkah), I sat at the door of his lodging, with my son Ja'far standing with me. When he saw me as he came out of his lodging, he turned his face from me. I did not despair of winning his pleasure; whenever he stopped at a lodging, I sat at its door, with my son Ja'far standing opposite me, and whenever he saw me he turned away from me. I remained so for a time, and when it became hard for me and I felt cornered, I said to my wife: {q} When that reached the Messenger of Allah ﷺ, he softened towards me; and when he came out of his tent he looked at me more gently than his first look, and I hoped he would smile. Then the Messenger ﷺ entered Makkah, and I entered in his procession; he went out to the mosque, and I went out running in front of him, not leaving him in any state.",
-   "word": [
-    "Sabr",
-    "Patience: not giving up, even when it is hard."
-   ],
-   "think": "Abu Sufyan kept waiting at the door, day after day. What does that teach us about saying sorry?"
-  },
-  {
-   "v": 8,
-   "when": "About 8 AH (worked out: Hunayn)",
-   "pg": "281–283",
-   "title": "My brother, by my life",
+   "when": "At Hunayn",
+   "title": "He did not leave",
    "art": "af_mule",
+   "ssrc": "Sahih Muslim 1775; Sahih al-Bukhari 2874 and 3042",
    "quotes": [
     {
-     "ar": "والله لأكفرن اليوم عن كل ما سلف مني من عداوة رسول الله ﷺ، وليرين النبي من أثري ما يرضي الله ويرضيه",
-     "en": "By Allah, today I will make up for all the enmity I ever showed the Messenger of Allah ﷺ, and the Prophet will see from me what pleases Allah and pleases him.",
-     "by": "Abu Sufyan ibn al-Harith"
+     "ar": "فَلَزِمْتُ أَنَا وَأَبُو سُفْيَانَ بْنُ الْحَارِثِ بْنِ عَبْدِ الْمُطَّلِبِ رَسُولَ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ. فَلَمْ نُفَارِقْهُ",
+     "en": "I and Abu Sufyan ibn al-Harith ibn Abd al-Muttalib stayed close to the Messenger of Allah ﷺ, and we did not leave him.",
+     "by": "Al-Abbas (Sahih Muslim 1775)"
     },
     {
-     "ar": "من هذا؟",
-     "en": "Who is this?",
-     "by": "The Prophet ﷺ"
-    },
-    {
-     "ar": "قد فعلت، وغفر الله له كل عداوة عادانيها",
-     "en": "I have done so. And may Allah forgive him every hostility he showed me.",
-     "by": "The Prophet ﷺ (a report in the books of seerah)"
-    },
-    {
-     "ar": "أخي لعمري... تقدم فضارب",
-     "en": "My brother, by my life... Go forward and fight.",
-     "by": "The Prophet ﷺ (a report in the books of seerah)"
+     "ar": "أَنَا النَّبِيُّ لَا كَذِبْ … أَنَا ابْنُ عَبْدِ الْمُطَّلِبْ",
+     "en": "I am the Prophet, no lie. I am the son of Abd al-Muttalib.",
+     "by": "The Prophet ﷺ (Sahih al-Bukhari 2874)"
     }
    ],
-   "kid": "At the battle of Hunayn, the Arabs gathered against the Prophet ﷺ as they had never gathered before, determined to strike Islam a final blow. The Prophet ﷺ went out to meet them with crowds of his companions, and Abu Sufyan went with him. When he saw the huge enemy army, he said: {q} When the two armies met, the enemy attacked hard, and some Muslims lost heart and ran, and it nearly became a terrible defeat. But the Prophet ﷺ stood firm in the middle of the battle on his white mule, like a great mountain, fighting for himself and those around him like a lion. Abu Sufyan jumped off his horse and broke the sheath of his sword, wanting only to die defending the Prophet ﷺ. His uncle al-Abbas held the reins of the Prophet's ﷺ mule on one side, and Abu Sufyan stood on the other side, with his sword in his right hand, and his left hand holding the stirrup. When the Prophet ﷺ saw how bravely he was fighting, he asked al-Abbas: {q} Al-Abbas said: This is your brother and your cousin, Abu Sufyan ibn al-Harith. Be pleased with him, O Messenger of Allah. The Prophet ﷺ said: {q} Abu Sufyan's heart flew with joy that the Prophet ﷺ was pleased with him, and he kissed the Prophet's ﷺ foot in the stirrup. Then the Prophet ﷺ turned to him and said: {q} Those words set Abu Sufyan on fire with courage. He charged at the enemy and pushed them back, and the Muslims charged with him, until they drove the enemy away and scattered them.",
-   "adult": "On the day of Hunayn, the Arabs gathered for war against the Messenger ﷺ such crowds as they had never gathered before, and prepared to meet him as they had never prepared before, resolved to make it the decisive blow against Islam and the Muslims. The Messenger ﷺ went out to meet them with crowds of his companions, and I went out with him. When I saw the great crowds of the idolaters, I said: {q} When the two crowds met, the pressure of the idolaters grew on the Muslims; weakness and failure crept into them, people began scattering from the Prophet, and an ugly defeat nearly came down on us. But there was the Messenger, may my father and mother be his ransom, standing firm in the heart of the battle on his grey mule like the firm mountain, drawing his sword and fighting for himself and those around him like a ferocious lion. At that I leapt from my horse and broke the sheath of my sword, and Allah knows I wanted death in front of the Messenger of Allah. My uncle al-Abbas took the rein of the Prophet's mule and stood at his side, and I took my place on the other side, with my sword in my right hand defending the Messenger of Allah ﷺ, and my left hand holding his stirrup. When the Prophet ﷺ looked at my fierce fighting, he said to my uncle al-Abbas: {q} He said: this is your brother and your cousin, Abu Sufyan ibn al-Harith; be pleased with him, O Messenger of Allah. He said: {q} My heart flew with joy at the Messenger of Allah's pleasure with me, and I kissed his foot in the stirrup. Then he turned to me and said: {q} The words of the Messenger ﷺ set my zeal on fire, and I charged at the idolaters a charge that removed them from their positions; the Muslims charged with me until we drove them back a league and scattered them in every direction.",
+   "kid": "At Hunayn arrows came suddenly, and many people ran back. The Prophet ﷺ rode forward on his white mule. Abu Sufyan was at his side. Al-Abbas said: {q} The Prophet ﷺ was not afraid. He called out: {q}",
+   "adult": "When the Muslims were surprised at Hunayn and many fell back, the Prophet ﷺ urged his white mule towards the enemy. His uncle al-Abbas said: {q} In Muslim's report al-Abbas held the bridle and Abu Sufyan the stirrup; in al-Bukhari's, Abu Sufyan held the bridle. The Prophet ﷺ said: {q} Then the people came back, and Allah gave them victory.",
    "word": [
-    "Thabat",
-    "Standing firm and not running away."
+    "Stand firm",
+    "To stay and not run away."
    ],
-   "think": "At Hunayn, Abu Sufyan made up for twenty years. How can we make up for things we did wrong?"
+   "think": "Who stays with you when things are hard?",
+   "pg": ""
   },
   {
-   "v": 15,
-   "when": "About 8 AH to 20 AH (the book gives no year)",
-   "pg": "283–284",
-   "title": "Eyes lowered",
-   "art": "sa_cover",
-   "kid": "After Hunayn, Abu Sufyan lived happily, knowing the Prophet ﷺ was pleased with him. But he never once raised his eyes to look straight at the Prophet's ﷺ face, out of shyness and shame for his past. He kept biting his fingers in regret for the dark days he had spent cut off from the light of Allah and away from His Book. So he gave himself to the Qur'an night and day, reciting its verses, learning its rulings and taking its lessons. He turned away from the glitter of this world and turned to Allah with all his heart. When the Prophet ﷺ passed away, Abu Sufyan grieved for him like a mother grieves for her only child, and cried for him like a person cries for someone they love most, and wrote a poem full of sadness about him.",
-   "adult": "Abu Sufyan ibn al-Harith remained, from Hunayn on, enjoying the Prophet's good pleasure with him and happy in his noble company; but he never raised his gaze to him nor fixed his eyes on his face, out of shyness before him and shame at his past with him. Abu Sufyan began biting his fingers in regret for the black days he had spent in the Jahiliyya, veiled from the light of Allah and deprived of His Book. So he devoted himself to the Qur'an night and day, reciting its verses, understanding its rulings and filling himself with its lessons. He turned away from the world and its finery, and came to Allah with every limb. When the Messenger of Allah ﷺ joined the Highest Companion, Abu Sufyan ibn al-Harith grieved for him with the grief of a mother for her only child, wept for him as the beloved weeps for the beloved, and lamented him with a poem of the finest elegies, overflowing with pain and sorrow, melting with grief and moaning.",
-   "word": [
-    "Haya'",
-    "Shyness and modesty, which comes from faith."
+   "v": 8,
+   "when": "At Hunayn",
+   "title": "Yes, my brother",
+   "art": "ib_stirrup",
+   "ssrc": "al-Maghazi of al-Waqidi 3/900; al-Mustadrak 5108",
+   "quotes": [
+    {
+     "ar": "أَخُوك- فِدَاك أَبِي وَأُمّي- أَبُو سُفْيَانَ بْنُ الْحَارِثِ",
+     "en": "Your brother, may my father and mother be your ransom: Abu Sufyan ibn al-Harith.",
+     "by": "Abu Sufyan, as it is told in al-Maghazi of al-Waqidi (3/900)"
+    },
+    {
+     "ar": "نَعَمْ أَخِي، نَاوِلْنِي حَصًى مِنْ الْأَرْضِ",
+     "en": "Yes, my brother. Hand me pebbles from the ground!",
+     "by": "The Prophet ﷺ, as it is told in al-Maghazi of al-Waqidi (3/900)"
+    }
    ],
-   "think": "Abu Sufyan spent the rest of his life with the Qur'an. How can the Qur'an help us when we feel sorry for our mistakes?"
+   "kid": "Abu Sufyan's face was covered by his armour. It is told that the Prophet ﷺ asked who he was. He said: {q} The Prophet ﷺ answered: {q} After all those years, he called him brother!",
+   "adult": "al-Waqidi tells that the Prophet ﷺ turned to the man in armour who was holding on beside his mule, and asked who he was. He said: {q} The answer was: {q} In another telling from al-Waqidi, al-Abbas asked the Prophet ﷺ to be pleased with him, and he prayed that Allah would forgive Abu Sufyan all his enmity.",
+   "word": [
+    "Forgive",
+    "To stop being angry with someone who did wrong."
+   ],
+   "think": "How does it feel when someone forgives you?",
+   "pg": ""
+  },
+  {
+   "v": 9,
+   "when": "In Madinah",
+   "title": "Good words and lowered eyes",
+   "art": "sa_cover",
+   "ssrc": "al-Mustadrak 5111; Siyar 1/203; al-Isti'ab 4/1674",
+   "quotes": [
+    {
+     "ar": "ثُمَّ حَسُنَ إِسْلاَمُهُ",
+     "en": "Then he became a good Muslim.",
+     "by": "al-Dhahabi (Siyar 1/203)"
+    },
+    {
+     "ar": "أَبُو سُفْيَانَ بْنُ الْحَارِثِ خَيْرُ أَهْلِي",
+     "en": "Abu Sufyan ibn al-Harith is the best of my family.",
+     "by": "The Prophet ﷺ, as it is told (al-Mustadrak 5111; some scholars graded it good, others weak)"
+    }
+   ],
+   "kid": "{q} It is told that he felt so shy about the past that he did not lift his eyes to look at the Prophet ﷺ. And it is told that the Prophet ﷺ said: {q}",
+   "adult": "al-Dhahabi says: {q} It is told that out of shame for the past he never raised his head to look at the Prophet ﷺ. Kind words about him are also told: {q} Another wording is \"one of the best of my family\", and the scholars differ about how strong the report is.",
+   "word": [
+    "Shy",
+    "Quiet and careful because of a feeling inside."
+   ],
+   "think": "How can you show that you are really sorry?",
+   "pg": ""
+  },
+  {
+   "v": 11,
+   "when": "In Madinah, 11 AH",
+   "title": "A poem of tears",
+   "art": "ab_mosque",
+   "ssrc": "al-Bidayah 8/177; Siyar 1/204",
+   "quotes": [
+    {
+     "ar": "أَرِقْتُ فَبَاتَ لَيْلِيَ لَا يَزُولُ … وَلَيْلُ أَخِي الْمُصِيبَةِ فِيهِ طُولُ",
+     "en": "I lay awake, and my night would not pass. The night of one struck by grief is long.",
+     "by": "Abu Sufyan, in his poem (al-Bidayah 8/177)"
+    },
+    {
+     "ar": "وَيَهْدِيْنَا فَلاَ نَخْشَى ضَلاَلاً ... عَلَيْنَا وَالرَّسُوْلُ لَنَا دَلِيْلُ",
+     "en": "He guided us, so we did not fear to lose our way. The Messenger was our guide.",
+     "by": "Abu Sufyan, in his poem (Siyar 1/204)"
+    }
+   ],
+   "kid": "When the Prophet ﷺ died, Abu Sufyan wept very much. Once his poems had hurt the Prophet ﷺ. Now he made a poem of love. He said: {q} He also said: {q}",
+   "adult": "Ibn Ishaq tells that Abu Sufyan wept much for the Prophet ﷺ and made a poem for him. It begins: {q} He grieved that revelation would no longer come down, and remembered: {q}",
+   "word": [
+    "Grief",
+    "Great sadness when someone dies."
+   ],
+   "think": "What good things do you remember about someone you miss?",
+   "pg": ""
   },
   {
    "v": 20,
-   "when": "About 13 AH to 20 AH (the book says: in Umar's caliphate)",
-   "pg": "284",
-   "title": "Do not cry for me",
+   "when": "Under Umar, in 20 AH or a few years before",
+   "title": "Do not weep for me",
    "art": "jh_grave",
+   "ssrc": "Siyar 1/204; al-Mustadrak 5108; al-Isti'ab 4/1677",
    "quotes": [
     {
-     "ar": "لا تبكوا علي، فوالله ما تعلقت بخطيئة منذ أسلمت",
-     "en": "Do not cry for me. By Allah, I have not held on to a single sin since I became Muslim.",
-     "by": "Abu Sufyan ibn al-Harith, to his family"
+     "ar": "لاَ تَبْكُوا عَلَيَّ، فَإِنِّي لَمْ أَتَنَطَّفْ بِخَطِيْئَةٍ مُنْذُ أَسْلَمْتُ",
+     "en": "Do not weep for me, for I have not stained myself with a sin since I became Muslim.",
+     "by": "Abu Sufyan, as it is told (Siyar 1/204)"
     }
    ],
-   "kid": "When Umar was the leader, Abu Sufyan felt that his death was near, so he dug his own grave with his own hands. Only three days later, death came to him, as if they had an appointment. He turned to his wife, his children and his family and said: {q} Then his pure soul left him. Umar prayed over him, and Umar and the companions were very sad to lose him. They counted his death as a great loss for Islam and the Muslims.",
-   "adult": "In the caliphate of al-Faruq, may Allah be pleased with him, Abu Sufyan felt the nearness of his appointed time, and dug his grave for himself with his own hands. Only three days passed after that before death came to him, as if he and death had an appointment. He turned to his wife, his children and his family and said: {q} Then his pure soul passed. Al-Faruq, may Allah be pleased with him, prayed over him, and he and the noble Companions grieved at losing him, and counted his death a great calamity that had come down on Islam and its people.",
+   "kid": "It is told that Abu Sufyan fell ill after Hajj. He made his own grave ready three days before he died. He said to his family: {q} He had tried very hard to keep away from wrong. Umar led the prayer for him.",
+   "adult": "It is told that he fell ill after a Hajj, and that he dug his own grave three days before his death. As death came near he said to his family: {q} He died in Madinah in Umar's time, in 20 AH, or some say in 15 AH. Umar prayed over him, and he was buried at al-Baqi'.",
    "word": [
-    "Khatima",
-    "The end of someone's life. A good ending is a gift from Allah."
+    "Stained",
+    "Marked with something dirty."
    ],
-   "think": "Abu Sufyan started badly but ended well. Why does a good ending matter so much?"
+   "think": "What good habit would you like to keep all your life?",
+   "pg": ""
   }
  ],
  "lessons": [
   {
-   "t": "Keep jealousy out of your heart",
-   "d": "Jealousy turned a best friend into an enemy."
+   "t": "It is not too late to come back",
+   "d": "He came back after about twenty years."
   },
   {
-   "t": "It is never too late to come back",
-   "d": "After twenty years, Abu Sufyan returned to Allah."
+   "t": "Words can hurt and heal",
+   "d": "He used poems to hurt, then to say sorry."
   },
   {
-   "t": "Keep trying to put things right",
-   "d": "He waited at the door until the Prophet ﷺ forgave him."
+   "t": "Speak up for others",
+   "d": "Umm Salamah asked kindness for him."
   },
   {
-   "t": "Make up with good deeds",
-   "d": "At Hunayn he stood firm beside the Prophet ﷺ."
+   "t": "Stay when it is hard",
+   "d": "He did not leave the Prophet ﷺ at Hunayn."
   },
   {
-   "t": "End well",
-   "d": "\"I have not held on to a single sin since I became Muslim.\""
+   "t": "Forgive",
+   "d": "The Prophet ﷺ let him in after many years of hurt."
   }
  ],
  "quiz": [
@@ -195,78 +309,78 @@
    "q": "How was Abu Sufyan related to the Prophet ﷺ?",
    "o": [
     "His uncle",
-    "His cousin, and milk-brother",
     "His grandson",
-    "Not related"
-   ],
-   "a": 1,
-   "why": "Their fathers were brothers, and Halimah nursed them both."
-  },
-  {
-   "q": "What did Abu Sufyan do when the Prophet ﷺ kept turning away?",
-   "o": [
-    "Kept waiting at his door",
-    "Went home",
-    "Got angry",
-    "Left Arabia"
-   ],
-   "a": 0,
-   "why": "He sat at the door every time the Prophet ﷺ stopped."
-  },
-  {
-   "q": "Who helped stop the man who was insulting Abu Sufyan?",
-   "o": [
-    "Abu Bakr",
-    "Umar",
-    "His uncle al-Abbas",
-    "Khalid"
+    "His cousin",
+    "His son-in-law"
    ],
    "a": 2,
-   "why": "Al-Abbas told Nu'aym to leave him alone."
+   "why": "Their fathers were brothers."
   },
   {
-   "q": "Where was Abu Sufyan at Hunayn?",
+   "q": "Who spoke for him on the road to Makkah?",
    "o": [
-    "At home",
-    "Running away",
-    "In the back",
-    "Holding the Prophet's ﷺ stirrup and fighting"
-   ],
-   "a": 3,
-   "why": "Al-Abbas held the reins on the other side."
-  },
-  {
-   "q": "What did Abu Sufyan do before he died?",
-   "o": [
-    "Dug his own grave",
-    "Went on Hajj",
-    "Built a house",
-    "Wrote a book"
+    "Umm Salamah",
+    "Aishah",
+    "Hafsah",
+    "Asma"
    ],
    "a": 0,
-   "why": "Three days later, he passed away."
+   "why": "She reminded the Prophet ﷺ that they were family."
+  },
+  {
+   "q": "In his poem, what did he say he had been like?",
+   "o": [
+    "A strong lion",
+    "A tall tree",
+    "A fast horse",
+    "A lost traveller at night"
+   ],
+   "a": 3,
+   "why": "Then he was guided and found the way."
+  },
+  {
+   "q": "What did he do at Hunayn?",
+   "o": [
+    "He ran away",
+    "He stayed close to the Prophet ﷺ",
+    "He stayed at home",
+    "He guarded the camels"
+   ],
+   "a": 1,
+   "why": "Al-Abbas said that they did not leave him."
+  },
+  {
+   "q": "Who led the prayer for him when he died?",
+   "o": [
+    "Ali",
+    "Uthman",
+    "Umar",
+    "Al-Abbas"
+   ],
+   "a": 2,
+   "why": "He died in Umar's time."
   }
  ],
  "order": [
   {
-   "t": "From friend to enemy",
+   "t": "Cousin and milk-brother",
    "y": "Before Islam"
   },
   {
-   "t": "Where shall I go?",
-   "y": "About 8 AH"
+   "t": "An enemy for years",
+   "y": "Until 8 AH"
   },
   {
-   "t": "Waiting at the door",
-   "y": "About 8 AH"
+   "t": "Umm Salamah speaks for him",
+   "y": "8 AH, on the road"
   },
   {
-   "t": "My brother, by my life",
-   "y": "About 8 AH"
+   "t": "He did not leave",
+   "y": "Hunayn"
   },
   {
-   "t": "Do not cry for me",
-   "y": "In Umar's time"
+   "t": "A poem of tears",
+   "y": "11 AH"
   }
  ],
  "orderShow": [

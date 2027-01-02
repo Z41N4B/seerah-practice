@@ -6,231 +6,444 @@
  "died": 50,
  "noAge": true,
  "rad": "رضي الله عنها",
+ "src": "From Sahih al-Bukhari, Sahih Muslim, Jami' al-Tirmidhi, Musnad Ahmad, Sahih Ibn Hibban, the Sira of Ibn Hisham and Siyar A'lam al-Nubala",
+ "tnote": "Written from the classical books, in simple words: Sahih al-Bukhari (371, 3086, 3281, 4211, 4213 and 5086), Sahih Muslim (1365 and 2175), Jami' al-Tirmidhi (3894), Musnad Ahmad (12392 and 26866), Sahih Ibn Hibban (5199), the Sira of Ibn Hisham (volume 1, pages 518–519), al-Tabaqat of Ibn Sa'd (volume 8, pages 95–102), al-Bidayah wa al-Nihayah (volume 11, page 225), Fath al-Bari (volume 6, page 575) and Siyar A'lam al-Nubala (volume 2, pages 231–238). Some parts have a weak or broken chain and are told as \"it is told\": her memory of her father, the choice she was given at Khaybar, her tears on the Hajj, and her words in the Prophet's ﷺ last illness. The gold earrings come from Sa'id ibn al-Musayyib, who did not see it himself. Her answer to Umar is told without a chain. Scholars differ about the chain of her words on the Prophet's ﷺ character. The books differ about the year she died: 50 AH is most often given, and 52 AH is also told. Her age is not known for sure; one weak report says she was not yet seventeen at Khaybar.",
  "cover": {
   "art": "sf2_cover",
-  "kid": "Meet Safiyyah, a Mother of the Believers! She was born into a Jewish family in Madinah, from the family of Prophet Harun, the brother of Prophet Musa. After the Battle of Khaybar she became Muslim and married the Prophet ﷺ. When someone once made her cry, he comforted her: {q} Come and follow her story, one scene at a time.",
-  "adult": "Safiyyah, daughter of Huyayy ibn Akhtab, chief of the Jewish tribe of Banu an-Nadir, was descended from Prophet Harun. Taken captive at Khaybar, she was freed by the Prophet ﷺ and married him, and remained loyal to him and to Islam all her life. When she was taunted about her origin, he told her: {q}",
+  "quotes": [],
+  "kid": "Meet Safiyyah, a Mother of the Believers! Her family came from Prophet Harun, the brother of Prophet Musa. She lost a lot, and then she found kindness and a new home in Islam. Come and follow her story.",
+  "adult": "Safiyyah bint Huyayy was the daughter of a chief of Banu an-Nadir, a Jewish tribe of Madinah, and came from the family of the Prophet Harun. She became Muslim at Khaybar in 7 AH and married the Prophet ﷺ. al-Dhahabi calls her forbearing and dignified.",
   "facts": [
-   "Daughter of the chief of Banu an-Nadir",
    "From the family of Prophet Harun",
    "A Mother of the Believers",
-   "Passed away in about 50 AH"
-  ],
-  "quotes": [
-   {
-    "ar": "إِنَّكِ ابْنَةُ نَبِيٍّ، وَإِنَّ عَمَّكِ لَنَبِيٌّ، وَإِنَّكِ لَتَحْتَ نَبِيٍّ، فَفِيمَ تَفْخَرُ عَلَيْكِ",
-    "en": "You are the daughter of a Prophet, your uncle is a Prophet, and you are married to a Prophet. So how can she boast over you?",
-    "by": "The Prophet ﷺ, to Safiyyah (Musnad Ahmad 12392; also in Sunan al-Tirmidhi 3894)"
-   }
+   "Set free at Khaybar",
+   "Kept ties with her relatives"
   ]
  },
  "scenes": [
   {
-   "v": -2,
-   "when": "About 10 BH to 4 AH (worked out: her childhood; the book gives no year)",
-   "title": "A chief's daughter",
-   "art": "sf_fort",
-   "kid": "Safiyyah grew up in the tribe of Banu an-Nadir, in Madinah. Her father Huyayy was their chief, and her family was descended from Prophet Harun. When the Prophet ﷺ came to Madinah, her father refused to believe in him and became his enemy, even though he knew in his heart that the Prophet ﷺ was the one described in their books. Later, Banu an-Nadir were sent away from Madinah and went to live in Khaybar.",
-   "adult": "Safiyyah's father, Huyayy ibn Akhtab, was chief of Banu an-Nadir, and her mother was of Banu Qurayzah; the family traced its descent to Harun, brother of Musa. Huyayy recognised the Prophet ﷺ from the descriptions in the scriptures, yet chose enmity; after Banu an-Nadir broke their treaty they were expelled from Madinah and settled at Khaybar, and Huyayy went on to stir the tribes against the Muslims until he was killed after the Trench.",
-   "word": [
-    "Ahl al-Kitab",
-    "The People of the Book: Jews and Christians."
+   "v": 1,
+   "when": "In Madinah, 1 AH",
+   "title": "The dearest child",
+   "art": "zh_home",
+   "ssrc": "The Sira of Ibn Hisham 1/518–519; Siyar 2/231",
+   "quotes": [
+    {
+     "ar": "كُنْتُ أَحَبَّ وَلَدِ أَبِي إلَيْهِ، وَإِلَى عَمِّي أَبِي يَاسِرٍ",
+     "en": "I was the dearest of my father's children to him, and to my uncle Abu Yasir.",
+     "by": "Safiyyah, as it is told (Ibn Hisham 1/518–519)"
+    }
    ],
-   "think": "Safiyyah's father knew the truth but would not follow it. Why is it important to follow the truth when we find it?",
+   "kid": "Safiyyah's father was a chief in Madinah, and he loved her very much. She said: {q} When the Prophet ﷺ came to Madinah, her father went to see him. That evening he came home tired and sad. Safiyyah ran to him, but he did not even look at her.",
+   "adult": "Her father Huyayy was a chief of Banu an-Nadir, and the family came from the Prophet Harun. It is told that she said: {q} On the day the Prophet ﷺ reached Quba, her father and uncle went to see him at dawn and came home at sunset, tired and sad. She ran to them as she always did, but neither turned to her. She heard her father say that this was truly the one they knew of, and that he would still be against him.",
+   "word": [
+    "Chief",
+    "The leader of a tribe."
+   ],
+   "think": "Who is always happy to see you come home?",
    "pg": ""
   },
   {
    "v": 7,
-   "when": "About 7 AH (worked out: the Battle of Khaybar)",
-   "title": "Freedom at Khaybar",
+   "when": "At Khaybar, about 7 AH",
+   "title": "A moon in her dream",
+   "art": "sd_moon",
+   "ssrc": "Sahih Ibn Hibban 5199; al-Bidayah wa al-Nihayah 11/225",
+   "quotes": [
+    {
+     "ar": "فَرَأَيْتُ كَأَنَّ قَمَرًا وَقَعَ فِي حِجْرِي",
+     "en": "I saw as if a moon fell into my lap.",
+     "by": "Safiyyah (Sahih Ibn Hibban 5199, graded sound)"
+    }
+   ],
+   "kid": "Later her family moved to Khaybar, a place with forts and palm trees. One day Safiyyah had a dream. She said: {q} She told her husband, and he was angry. He thought it meant that she wished to marry the leader in Madinah.",
+   "adult": "When Banu an-Nadir had to leave Madinah, her family went to Khaybar, and she was married there. She later told the Prophet ﷺ about a dream: {q} Her husband was angry when he heard it, and said she was wishing for the king of Yathrib, which is the old name of Madinah.",
+   "word": [
+    "Yathrib",
+    "The old name of Madinah."
+   ],
+   "think": "Do you remember a dream you had?",
+   "pg": ""
+  },
+  {
+   "v": 7,
+   "when": "At Khaybar, 7 AH",
+   "title": "Free!",
    "art": "jf_khaybar",
+   "ssrc": "Sahih al-Bukhari 371 and 5086; Sahih Muslim 1365; al-Tabaqat of Ibn Sa'd 8/96",
    "quotes": [
     {
-     "ar": "أَنَّ رَسُولَ اللَّهِ ﷺ أَعْتَقَ صَفِيَّةَ، وَجَعَلَ عِتْقَهَا صَدَاقَهَا",
-     "en": "The Messenger of Allah ﷺ set Safiyyah free, and made her freedom her dowry.",
-     "by": "Anas ibn Malik (Sahih al-Bukhari 5086)"
+     "ar": "أَنَّ رَسُولَ اللهِ ﷺ أَعْتَقَ صَفِيَّةَ وَجَعَلَ عِتْقَهَا صَدَاقَهَا",
+     "en": "The Messenger of Allah ﷺ set Safiyyah free, and made her freedom her marriage gift.",
+     "by": "Anas (Sahih al-Bukhari 5086)"
     }
    ],
-   "kid": "The people of Khaybar fought the Muslims, and the Muslims won. Safiyyah was taken captive. The Prophet ﷺ offered her a choice, and she chose Islam. Anas said: {q} So instead of a gift of money, her gift was her freedom. She became a Mother of the Believers.",
-   "adult": "Khaybar fell to the Muslims in 7 AH, and Safiyyah, whose husband had been killed, was among the captives. The Prophet ﷺ offered her Islam and freedom, and she accepted. Anas said: {q} The wedding feast, on the way back to Madinah at as-Sahba', was a simple meal of hays, dates mixed with butter and curd, spread on a leather mat (Sahih al-Bukhari 4211).",
+   "kid": "There was a battle at Khaybar. Safiyyah lost people she loved, and she was taken as a captive. Then the Prophet ﷺ set her free and married her. Anas said: {q} It is told that he let her choose, and that she chose Allah and His Messenger.",
+   "adult": "Khaybar was taken in 7 AH. Safiyyah's husband died, and she was among the captives. Anas said: {q} It is told, in a weaker report, that the Prophet ﷺ first offered her a choice, and that she answered that she chose Allah and His Messenger. She became one of the Mothers of the Believers.",
    "word": [
-    "Itq",
-    "Setting someone free."
+    "Mothers of the Believers",
+    "The title of honour of the Prophet's ﷺ wives."
    ],
-   "think": "The Prophet ﷺ gave Safiyyah her freedom as her wedding gift. Why is freedom such a precious gift?",
+   "think": "Why is it so good to be free?",
    "pg": ""
   },
   {
    "v": 7,
-   "when": "About 7 AH (worked out: on the way back from Khaybar)",
-   "title": "A knee to step on",
+   "when": "On the road from Khaybar",
+   "title": "A simple meal, and a knee to step on",
    "art": "ah_camel",
+   "ssrc": "Sahih al-Bukhari 371, 4211 and 4213; Sahih Muslim 1365",
    "quotes": [
     {
-     "ar": "ثُمَّ يَجْلِسُ عِنْدَ بَعِيرِهِ، فَيَضَعُ رُكْبَتَهُ فَتَضَعُ صَفِيَّةُ رِجْلَهَا عَلَى رُكْبَتِهِ حَتَّى تَرْكَبَ",
-     "en": "Then he would sit down by his camel and put out his knee, and Safiyyah would put her foot on his knee to climb up.",
-     "by": "Anas ibn Malik (Sahih al-Bukhari 2235)"
+     "ar": "فَأَلْقَى عَلَيْهَا التَّمْرَ وَالْأَقِطَ وَالسَّمْنَ",
+     "en": "On them he put dates, dried curd and butter.",
+     "by": "Anas (Sahih al-Bukhari 4213)"
+    },
+    {
+     "ar": "ثُمَّ يَجْلِسُ عِنْدَ بَعِيرِهِ فَيَضَعُ رُكْبَتَهُ، وَتَضَعُ صَفِيَّةُ رِجْلَهَا عَلَى رُكْبَتِهِ حَتَّى تَرْكَبَ",
+     "en": "Then he would sit by his camel and put out his knee, and Safiyyah would put her foot on his knee until she was up.",
+     "by": "Anas (Sahih al-Bukhari 4211)"
     }
    ],
-   "kid": "On the way back to Madinah, the Prophet ﷺ was very kind and gentle to Safiyyah. He made a seat for her behind him on his camel and covered it with his cloak. Anas said: {q} Imagine the Messenger of Allah ﷺ helping his wife onto the camel like that!",
-   "adult": "On the journey back to Madinah, Anas saw the Prophet ﷺ arrange a seat for her behind him, screened with a cloak: {q} Such gentleness from the leader of the Muslims toward a new bride, so recently a captive, showed her the character of the man she had married.",
+   "kid": "The wedding meal was very simple, with no bread and no meat. Leather mats were spread out. {q} Then it was time to ride on. A camel is very tall! The Prophet ﷺ made a soft seat for Safiyyah with a cloak. {q}",
+   "adult": "They stopped for three nights on the road, and Anas called the Muslims to the wedding meal. There was no bread or meat. Bilal spread leather mats. {q} When they rode on, Anas saw the Prophet ﷺ fold a cloak into a seat for her behind him. {q}",
    "word": [
-    "Rifq",
-    "Gentleness and kindness."
+    "Cloak",
+    "A wide piece of cloth worn over clothes."
    ],
-   "think": "The Prophet ﷺ was gentle and kind to his wife. How can you show gentleness to your family?",
+   "think": "How can you help someone who cannot reach?",
+   "pg": ""
+  },
+  {
+   "v": 7,
+   "when": "After Khaybar",
+   "title": "The hurt left her heart",
+   "art": "ms_night",
+   "ssrc": "Sahih Ibn Hibban 5199; Fath al-Bari 6/575",
+   "quotes": [
+    {
+     "ar": "حَتَّى ذَهَبَ ذَلِكَ مِنْ نَفْسِي",
+     "en": "Until that left my heart.",
+     "by": "Safiyyah (Sahih Ibn Hibban 5199, graded sound)"
+    },
+    {
+     "ar": "مَا رَأَيْتُ أَحَدًا أَحْسَنَ خُلُقًا مِنْ رَسُولِ اللَّهِ",
+     "en": "I never saw anyone better in character than the Messenger of Allah ﷺ.",
+     "by": "Safiyyah (Fath al-Bari 6/575; Ibn Hajar called its chain good, others call it weak)"
+    }
+   ],
+   "kid": "At first Safiyyah's heart was full of hurt, because people she loved had died. The Prophet ﷺ did not stop explaining to her what had happened. She said: {q} She also said: {q}",
+   "adult": "She said honestly that at first she had strong dislike for the Prophet ﷺ, because her father, brother and husband had been killed. He kept on explaining to her what had happened, and how her father had gathered the tribes against him. He went on, she said: {q} It is also told that she said: {q}",
+   "word": [
+    "Character",
+    "How a person behaves with others."
+   ],
+   "think": "What helps when your heart is hurt?",
+   "pg": ""
+  },
+  {
+   "v": 7,
+   "when": "Near Madinah",
+   "title": "See to the woman",
+   "art": "hd_road",
+   "ssrc": "Sahih al-Bukhari 3086; Siyar 2/237",
+   "quotes": [
+    {
+     "ar": "وَلَكِنْ عَلَيْكَ بِالْمَرْأَةِ",
+     "en": "But see to the woman.",
+     "by": "The Prophet ﷺ (Sahih al-Bukhari 3086)"
+    },
+    {
+     "ar": "فَوَهَبَتْ لِفَاطِمَةَ مِنْهُ، وَلِنِسَاءٍ مَعَهَا",
+     "en": "She gave some of it to Fatimah, and to women who were with her.",
+     "by": "Sa'id ibn al-Musayyib (Siyar 2/237, a broken chain)"
+    }
+   ],
+   "kid": "Near Madinah their camel slipped, and they both fell! Abu Talhah ran to ask if the Prophet ﷺ was hurt. He said no. {q} Safiyyah got up, and they rode on. She came to Madinah with gold in her ears. {q}",
+   "adult": "The camel stumbled and both of them fell. Abu Talhah jumped down and asked the Prophet ﷺ if he was hurt. He answered no, and said: {q} Abu Talhah politely covered his own face, put his cloak over her and made their saddle firm. It is told that she arrived with gold rings in her ears, and: {q}",
+   "word": [
+    "Stumble",
+    "To trip and almost fall, or fall."
+   ],
+   "think": "Who do you check on first when something goes wrong?",
    "pg": ""
   },
   {
    "v": 8,
-   "when": "About 7 AH to 11 AH (in the Prophet's ﷺ lifetime)",
+   "when": "In Madinah",
    "title": "The daughter of a Prophet",
-   "art": "ae_lamp",
+   "art": "jf_lamp",
+   "ssrc": "Musnad Ahmad 12392; Jami' al-Tirmidhi 3894",
    "quotes": [
     {
      "ar": "إِنَّكِ ابْنَةُ نَبِيٍّ، وَإِنَّ عَمَّكِ لَنَبِيٌّ، وَإِنَّكِ لَتَحْتَ نَبِيٍّ، فَفِيمَ تَفْخَرُ عَلَيْكِ",
      "en": "You are the daughter of a Prophet, your uncle is a Prophet, and you are married to a Prophet. So how can she boast over you?",
-     "by": "The Prophet ﷺ, to Safiyyah (Musnad Ahmad 12392; also in Sunan al-Tirmidhi 3894)"
+     "by": "The Prophet ﷺ (Musnad Ahmad 12392, graded sound; also al-Tirmidhi 3894)"
     }
    ],
-   "kid": "Once someone said something unkind to Safiyyah about her being from a Jewish family, and she cried. The Prophet ﷺ came in and found her crying. When he heard what had happened, he said: {q} Prophet Harun was her great-great-grandfather from long ago, and Prophet Musa was his brother. Safiyyah felt honoured and happy.",
-   "adult": "Once it reached Safiyyah that Hafsah had called her the daughter of a Jew, and she wept. The Prophet ﷺ came in and asked why, and when she told him he said: {q} Then he told Hafsah to fear Allah. Safiyyah's descent from Harun, brother of Musa, was not something to be mocked but an honour.",
+   "kid": "One day the Prophet ﷺ found Safiyyah crying. Someone had said something unkind about her family. He told her: {q} He meant Prophet Harun, from long ago, and his brother, Prophet Musa.",
+   "adult": "The Prophet ﷺ came in and found her crying, because of an unkind word about her being from a Jewish family. He said: {q} The \"father\" was Harun, from whom her family came, and the \"uncle\" was his brother Musa. He also told the one who had said it to fear Allah.",
    "word": [
-    "Karamah",
-    "Honour and dignity."
+    "Boast",
+    "To say that you are better than others."
    ],
-   "think": "The Prophet ﷺ turned an unkind remark into a reason to be proud. How can you cheer up someone who has been teased?",
+   "think": "What kind words can you say to someone who is teased?",
+   "pg": ""
+  },
+  {
+   "v": 9,
+   "when": "In the mosque, in Ramadan",
+   "title": "A visit at night",
+   "art": "ms_lamp",
+   "ssrc": "Sahih al-Bukhari 3281; Sahih Muslim 2175",
+   "quotes": [
+    {
+     "ar": "عَلَى رِسْلِكُمَا إِنَّهَا صَفِيَّةُ بِنْتُ حُيَيٍّ",
+     "en": "Slowly, both of you. She is Safiyyah bint Huyayy.",
+     "by": "The Prophet ﷺ (Sahih al-Bukhari 3281)"
+    },
+    {
+     "ar": "إِنَّ الشَّيْطَانَ يَجْرِي مِنَ الْإِنْسَانِ مَجْرَى الدَّمِ",
+     "en": "Shaytan flows through a person as blood flows.",
+     "by": "The Prophet ﷺ (Sahih al-Bukhari 3281)"
+    }
+   ],
+   "kid": "The Prophet ﷺ was staying in the mosque to worship. Safiyyah came to visit him at night, and they talked. Then he got up to walk her home. Two men passed by and hurried away. He called to them: {q} He did not want them to have a bad thought. He said: {q}",
+   "adult": "During the Prophet's ﷺ i'tikaf in the last ten nights of Ramadan, Safiyyah came to visit him at night and talked with him. He got up to take her home. Two men of the Ansar saw him and walked faster. He said: {q} They said, \"Glory be to Allah!\" He answered: {q} He feared that something bad might come into their hearts. The year is not known.",
+   "word": [
+    "I'tikaf",
+    "Staying in the mosque for some time to worship Allah."
+   ],
+   "think": "When is it good to explain something quickly?",
    "pg": ""
   },
   {
    "v": 10,
-   "when": "About 7 AH to 11 AH (in the Prophet's ﷺ lifetime)",
-   "title": "A visit in the mosque",
-   "art": "ms_night",
+   "when": "On the way to Hajj",
+   "title": "He wiped her tears",
+   "art": "us_camel",
+   "ssrc": "Musnad Ahmad 26866",
    "quotes": [
     {
-     "ar": "عَلَى رِسْلِكُمَا، إِنَّهَا صَفِيَّةُ بِنْتُ حُيَيٍّ",
-     "en": "Slow down, you two! This is Safiyyah bint Huyayy.",
-     "by": "The Prophet ﷺ (Sahih al-Bukhari 3281)"
+     "ar": "فَجَعَلَ يَمْسَحُ دُمُوعَهَا بِيَدِهِ",
+     "en": "He began to wipe her tears with his hand.",
+     "by": "As it is told (Musnad Ahmad 26866, graded weak)"
     }
    ],
-   "kid": "In Ramadan, the Prophet ﷺ stayed in the mosque for i'tikaf, worshipping Allah day and night. One night Safiyyah went to visit him and talk with him. When she got up to go home, he walked with her. Two men of the Ansar passed by and walked away quickly. The Prophet ﷺ called: {q} He did not want anyone to think anything wrong, not even for a moment.",
-   "adult": "Safiyyah related that when the Prophet ﷺ was in i'tikaf she visited him one night and talked with him, then rose to go, and he got up to walk her home. Two men of the Ansar passed and, seeing him, hurried on. He said: {q} They said: SubhanAllah, O Messenger of Allah! He said: Shaytan runs through a person like blood, and I feared he might put some evil thought in your hearts.",
+   "kid": "It is told that on the way to Hajj, Safiyyah's camel sat down and would not go on. She cried. Someone told the Prophet ﷺ, and he came to her. {q}",
+   "adult": "It is told that the Prophet ﷺ went on Hajj with his wives, and told the man leading the camels not to drive them so fast. On the way Safiyyah's camel knelt down, and she cried. He came to her when he heard. {q}",
    "word": [
-    "I'tikaf",
-    "Staying in the mosque to worship Allah, especially in Ramadan."
+    "Hajj",
+    "The great journey to Makkah to worship Allah."
    ],
-   "think": "The Prophet ﷺ explained himself so no one would think wrong. Why is it good to clear up a misunderstanding quickly?",
+   "think": "What do you do when someone is crying?",
+   "pg": ""
+  },
+  {
+   "v": 11,
+   "when": "In Madinah, 11 AH",
+   "title": "I wish it were me",
+   "art": "ae_lamp",
+   "ssrc": "Siyar 2/235",
+   "quotes": [
+    {
+     "ar": "وَاللهِ يَا نَبِيَّ اللهِ، لَوَدِدْتُ أَنَّ الَّذِي بِكَ بِي",
+     "en": "By Allah, Prophet of Allah, I wish that what you have were on me.",
+     "by": "Safiyyah, as it is told (Siyar 2/235)"
+    },
+    {
+     "ar": "وَاللهِ إِنَّهَا لَصَادِقَةٌ",
+     "en": "By Allah, she is truthful.",
+     "by": "The Prophet ﷺ, as it is told (Siyar 2/235)"
+    }
+   ],
+   "kid": "The Prophet ﷺ became very ill. It is told that his wives came to sit with him, and Safiyyah said: {q} She wanted to take his pain away. He said: {q}",
+   "adult": "In the Prophet's ﷺ last illness his wives gathered around him. It is told that Safiyyah said: {q} And he said about her: {q}",
+   "word": [
+    "Truthful",
+    "Saying what is true."
+   ],
+   "think": "How can you show love to someone who is ill?",
+   "pg": ""
+  },
+  {
+   "v": 20,
+   "when": "Under Umar",
+   "title": "I have family among them",
+   "art": "ab_chain",
+   "ssrc": "Siyar 2/232–233; al-Isti'ab 4/1872; al-Tabaqat of Ibn Sa'd 8/101–102",
+   "quotes": [
+    {
+     "ar": "فَإِنَّ لِي فِيْهِمْ رَحِماً، فَأَنَا أَصِلُهَا",
+     "en": "I have family among them, and I keep ties with them.",
+     "by": "Safiyyah, as it is told (Siyar 2/232)"
+    },
+    {
+     "ar": "فَاذْهَبِي، فَأَنْتِ حُرَّةٌ",
+     "en": "Go, you are free.",
+     "by": "Safiyyah, as it is told (Siyar 2/233)"
+    }
+   ],
+   "kid": "Safiyyah still cared for her Jewish relatives. It is told that her servant complained about this to Umar. Safiyyah told him the truth: {q} Then she asked her servant why she had done it. The servant said that Shaytan had made her do it. Safiyyah was not harsh. She said: {q}",
+   "adult": "It is told that a servant went to Umar and said that Safiyyah loved Saturday and kept ties with the Jews. Umar asked her. She said that she had not loved Saturday since Allah gave her Friday in its place, and about the Jews she said: {q} The servant admitted that Shaytan had pushed her to do it. Safiyyah said: {q} It is also told that she left part of her wealth to a Jewish relative.",
+   "word": [
+    "Family ties",
+    "Staying kind and close to your relatives."
+   ],
+   "think": "Which relative could you call or visit?",
+   "pg": ""
+  },
+  {
+   "v": 35,
+   "when": "In Madinah, 35 AH",
+   "title": "Food and water for Uthman",
+   "art": "af_mule",
+   "ssrc": "Siyar 2/237; al-Isabah 8/212",
+   "quotes": [
+    {
+     "ar": "ثُمَّ وَضَعَتْ خَشَباً مِنْ مَنْزِلِهَا إِلَى مَنْزِلِ عُثْمَانَ، تَنْقُلُ عَلَيْهِ المَاءَ وَالطَّعَامَ",
+     "en": "Then she put a plank from her house to Uthman's house, and carried water and food over it.",
+     "by": "Kinanah, whom she had set free (Siyar 2/237; Ibn Hajar called its chain good)"
+    }
+   ],
+   "kid": "Uthman was surrounded in his house, and he needed food and water. Safiyyah rode out on her mule to help him, but she was turned back. So she found another way! {q}",
+   "adult": "In the hard days when Uthman was surrounded in his house, Safiyyah set out on her mule to speak up for him, but her mule was turned back on the way. She did not give up. Kinanah, who was leading the mule, said: {q}",
+   "word": [
+    "Plank",
+    "A long, flat piece of wood."
+   ],
+   "think": "When did you find another way to help?",
    "pg": ""
   },
   {
    "v": 50,
-   "when": "About 50 AH (worked out: Mu'awiyah's time)",
-   "title": "Loyal to the end",
-   "art": "ad_dusk",
-   "kid": "After the Prophet ﷺ, Safiyyah lived in Madinah for many years. She was kind and generous, and she cared for others. When the caliph Uthman was surrounded in his house by rebels, she tried to help him and carry food and water to him. She passed away in about 50 AH and was buried in al-Baqi'.",
-   "adult": "Safiyyah remained loyal to the Prophet ﷺ and to Islam all her life, intelligent, generous and gentle. When Uthman was besieged in his house, she is reported to have tried to reach him, and to have had food and water carried to him. (A report in the books of history.) She died in about 50 AH in the time of Mu'awiyah, and was buried in al-Baqi'.",
-   "word": [
-    "Wafa",
-    "Loyalty: staying faithful."
+   "when": "In Madinah, about 50 AH",
+   "title": "Forbearing and dignified",
+   "art": "sl_cloak",
+   "ssrc": "Siyar 2/235 and 2/238; al-Tabaqat of Ibn Sa'd 8/102",
+   "quotes": [
+    {
+     "ar": "وَكَانَتْ صَفِيَّةُ ذَاتَ حِلْمٍ، وَوَقَارٍ",
+     "en": "Safiyyah was forbearing and dignified.",
+     "by": "al-Dhahabi (Siyar 2/235)"
+    }
    ],
-   "think": "Safiyyah tried to help Uthman when he was in danger. How can we stand by people when they are in trouble?",
+   "kid": "It is told that Safiyyah gave away her house as charity while she was still alive. She died in Madinah and was buried at al-Baqi'. A scholar wrote about her: {q}",
+   "adult": "It is told that she gave her house in charity during her life. She died in the time of Mu'awiyah, in 50 AH or, in another report, 52 AH, and was buried at al-Baqi'. al-Dhahabi said: {q}",
+   "word": [
+    "Forbearing",
+    "Staying calm and patient when others are unkind."
+   ],
+   "think": "How can you stay calm when someone is unkind?",
    "pg": ""
   }
  ],
  "lessons": [
   {
-   "t": "Follow the truth",
-   "d": "Safiyyah chose Islam."
+   "t": "Be gentle with a hurt heart",
+   "d": "The Prophet ﷺ kept explaining to her until the hurt left."
   },
   {
-   "t": "Be gentle",
-   "d": "The Prophet ﷺ helped her onto the camel."
+   "t": "Never mock where someone comes from",
+   "d": "The Prophet ﷺ gave her an answer full of honour."
   },
   {
-   "t": "Comfort the hurt",
-   "d": "He turned a taunt into an honour."
+   "t": "Help in small ways",
+   "d": "He gave his knee as a step."
   },
   {
-   "t": "Clear up misunderstandings",
-   "d": "He explained, so no one would think wrong."
+   "t": "Keep family ties",
+   "d": "She stayed kind to her Jewish relatives."
+  },
+  {
+   "t": "Find another way to help",
+   "d": "She used a plank to carry food and water."
   }
  ],
  "quiz": [
   {
-   "q": "Which Prophet was Safiyyah descended from?",
+   "q": "What fell into Safiyyah's lap in her dream?",
    "o": [
-    "Prophet Ibrahim",
-    "Prophet Harun",
-    "Prophet Nuh",
-    "Prophet Yusuf"
-   ],
-   "a": 1,
-   "why": "Harun was the brother of Musa."
-  },
-  {
-   "q": "What was Safiyyah's wedding gift?",
-   "o": [
-    "Her freedom",
-    "A house",
-    "A garden",
-    "Gold"
-   ],
-   "a": 0,
-   "why": "The Prophet ﷺ freed her and made that her dowry."
-  },
-  {
-   "q": "How did the Prophet ﷺ help Safiyyah onto the camel?",
-   "o": [
-    "He lifted her",
-    "He called a servant",
-    "She stepped on his knee",
-    "She used a ladder"
+    "A star",
+    "A pearl",
+    "A moon",
+    "A flower"
    ],
    "a": 2,
-   "why": "He was gentle and kind with her."
+   "why": "Ibn Hibban tells it."
   },
   {
-   "q": "Where did Safiyyah visit the Prophet ﷺ in Ramadan?",
+   "q": "What was her marriage gift?",
    "o": [
-    "In the market",
-    "In Makkah",
-    "In a garden",
-    "In the mosque, during i'tikaf"
+    "Her freedom",
+    "A garden",
+    "A gold ring",
+    "A camel"
+   ],
+   "a": 0,
+   "why": "Anas tells it in al-Bukhari."
+  },
+  {
+   "q": "What did she step on to climb up on the camel?",
+   "o": [
+    "A stone",
+    "A box",
+    "A ladder",
+    "The Prophet's ﷺ knee"
    ],
    "a": 3,
-   "why": "He walked her home afterwards."
+   "why": "Anas saw it on the road from Khaybar."
+  },
+  {
+   "q": "Which Prophet did her family come from?",
+   "o": [
+    "Nuh",
+    "Harun",
+    "Yusuf",
+    "Yunus"
+   ],
+   "a": 1,
+   "why": "He was the brother of Prophet Musa."
+  },
+  {
+   "q": "How did she get food and water to Uthman?",
+   "o": [
+    "By boat",
+    "Over a plank",
+    "On a camel",
+    "Through a tunnel"
+   ],
+   "a": 1,
+   "why": "She put it between the two houses."
   }
  ],
  "order": [
   {
-   "t": "A chief's daughter",
-   "y": "Before Khaybar"
+   "t": "The dearest child",
+   "y": "1 AH"
   },
   {
-   "t": "Freedom at Khaybar",
-   "y": "About 7 AH"
+   "t": "Free!",
+   "y": "7 AH"
   },
   {
-   "t": "A knee to step on",
-   "y": "On the way to Madinah"
+   "t": "A visit at night",
+   "y": "In Ramadan"
   },
   {
-   "t": "The daughter of a Prophet",
-   "y": "In Madinah"
+   "t": "I wish it were me",
+   "y": "11 AH"
   },
   {
-   "t": "Loyal to the end",
-   "y": "About 50 AH"
+   "t": "Food and water for Uthman",
+   "y": "35 AH"
   }
  ],
  "orderShow": [
-  3,
-  1,
+  2,
   4,
   0,
-  2
- ],
- "src": "Great Women of Islam",
- "tnote": "Retold in simple words from Mahmood Ahmad Ghadanfar's English book Great Women of Islam. Where the Arabic words were found in the books of hadith and seerah, they are shown too."
+  3,
+  1
+ ]
 }
