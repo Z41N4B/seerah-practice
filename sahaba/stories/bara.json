@@ -6,224 +6,422 @@
  "died": 20,
  "noAge": true,
  "rad": "رضي الله عنه",
- "pages": "40–46",
+ "src": "From Sahih al-Bukhari, Jami' al-Tirmidhi, Musnad Ahmad, al-Mu'jam al-Kabir of al-Tabarani, al-Mustadrak and Siyar A'lam al-Nubala",
+ "tnote": "Written from the classical books, in simple words: Sahih al-Bukhari (2834 and 4154, which speak of everyone there and do not name him), Jami' al-Tirmidhi (3854), Musnad Ahmad (13670), al-Mustadrak (5271–5275), al-Mu'jam al-Kabir of al-Tabarani (1178, 1180 and 1182), al-Musannaf of Ibn Abi Shaybah (33721), Ma'rifat al-Sahabah of Abu Nu'aym (volume 1, page 381), al-Sunan al-Kubra of al-Bayhaqi (12916), the history of al-Tabari (volume 3, page 290), Usd al-Ghabah (volume 1, page 364) and Siyar A'lam al-Nubala (volume 1, pages 195–198). Umar's letter about him is weak: the man who tells it never met Umar. His words at the garden wall, and the shield on the spears, come from history books without a full chain. The books do not say when he was born or how he became Muslim, and they differ about who his mother was. Most say he died in 20 AH; others say 19, 21 or 23. He is not al-Bara ibn Azib or al-Bara ibn Ma'rur, who were other Companions.",
  "cover": {
   "art": "br_cover",
-  "kid": "Meet al-Bara ibn Malik al-Ansari, the brother of Anas ibn Malik, who served the Prophet ﷺ! He was thin and small, with messy, dusty hair, and people hardly noticed him. But he was one of the bravest fighters there ever was. He was so fearless that Umar ibn al-Khattab wrote to his governors: {q} Come and follow his story, one scene at a time.",
-  "adult": "He had dusty, matted hair, a thin body and little flesh on his bones; the eye that saw him would look past him, then turn away. And yet he killed a hundred of the idolaters in single combat alone, apart from those he killed in the thick of battle with the other fighters. He was the brave, fearless warrior about whom al-Faruq wrote to his governors everywhere: {q} He was al-Bara ibn Malik al-Ansari, the brother of Anas ibn Malik, the servant of the Messenger of Allah ﷺ. If I set out to tell you all the stories of al-Bara ibn Malik's heroism, the talk would be long and there would not be room; so I have chosen to tell you one of them, and it will tell you about the rest. The book gives no year for his birth or his death, so this story does not show his age.",
+  "quotes": [],
+  "kid": "Meet al-Bara ibn Malik, the brother of Anas! Some people did not notice him. But the Prophet ﷺ said something wonderful about him, and he was very, very brave. Come and follow his story.",
+  "adult": "Al-Bara ibn Malik was one of the Ansar of Madinah and the brother of Anas, who served the Prophet ﷺ. He sang for the camels on journeys, and became known for his courage and for having his prayers answered.",
   "facts": [
    "Brother of Anas ibn Malik",
-   "Of the Ansar",
-   "Too brave to be made a commander",
-   "Book pages 40–46"
-  ],
-  "quotes": [
-   {
-    "ar": "لا تولوا البراء جيشاً من جيوش المسلمين مخافة أن يهلك جنده بإقدامه",
-    "en": "Do not put al-Bara in command of any of the Muslim armies, in case he gets his soldiers killed with his daring.",
-    "by": "Umar ibn al-Khattab, to his governors"
-   }
+   "Of the Ansar of Madinah",
+   "Sang for the camels on journeys",
+   "Died at Tustar, in Persia"
   ]
  },
  "scenes": [
   {
-   "v": 11,
-   "when": "About 11 AH (worked out: just after the Prophet ﷺ passed away)",
-   "pg": "40–41",
-   "title": "A liar from our own tribe",
-   "art": "ub_tents",
+   "v": 3,
+   "when": "Uhud, 3 AH, and after",
+   "title": "Always there",
+   "art": "ub_uhud",
+   "ssrc": "al-Mustadrak 5271; Siyar 1/195",
    "quotes": [
     {
-     "ar": "أشهد أن مسيلمة كذاب، وأن محمداً صادق... لكن كذاب ربيعة أحب إلينا من صادق مضر",
-     "en": "I bear witness that Musaylimah is a liar and that Muhammad is truthful... but a liar from Rabi'ah is dearer to us than a truthful man from Mudar.",
-     "by": "One of the followers of Musaylimah"
+     "ar": "شَهِدَ أُحُدًا وَالْخَنْدَقَ، وَالْمَشَاهِدَ كُلَّهَا مَعَ رَسُولِ اللَّهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ",
+     "en": "He was at Uhud, at the Trench, and at all the battles with the Messenger of Allah ﷺ.",
+     "by": "al-Waqidi (al-Mustadrak 5271)"
     }
    ],
-   "kid": "This story begins in the very first hours after the Prophet ﷺ passed away. Arab tribes began leaving the religion of Allah in crowds, just as they had entered it in crowds. Soon only the people of Makkah, Madinah and al-Ta'if, and small groups here and there whose hearts Allah kept firm, were left in Islam. Abu Bakr stood firm against this dark trouble like a mountain. He prepared eleven armies of the Muhajirun and the Ansar, and sent them to every corner of Arabia to bring back those who had left Islam to the path of guidance and truth. The strongest of them were Banu Hanifa, the followers of Musaylimah the Liar, who claimed to be a prophet. Forty thousand of the toughest fighters had gathered around him. Most of them did not follow him because they believed in him, but out of loyalty to their own tribe. One of them even said: {q}",
-   "adult": "This story begins in the first hours after the death of the noble Prophet and his joining the Highest Companion, when the tribes of the Arabs began leaving the religion of Allah in crowds, as they had entered it in crowds, until no one remained in Islam except the people of Makkah, Madinah and al-Ta'if, and scattered groups here and there whose hearts Allah kept firm in faith. Al-Siddiq stood up to this blind, destructive trial like the firm mountains, and prepared from the Muhajirun and the Ansar eleven armies. He tied eleven banners for the leaders of these armies and sent them throughout the Arabian Peninsula, to bring back the apostates to the path of guidance and truth, and to make those who had swerved return to the straight road of Islam by the edge of the sword. The strongest of the apostates in force and the greatest in number were Banu Hanifa, the followers of Musaylimah the Liar. Forty thousand of the fiercest fighters had gathered round Musaylimah from his people and their allies. Most of them followed him out of tribal loyalty, the strong bond a man feels to his own people, whether they are right or wrong, not out of faith in him. Some of them even used to say: {q} (By the liar of Rabi'ah he meant Musaylimah, and by the truthful man of Mudar, Muhammad ﷺ.)",
+   "kid": "Al-Bara lived in Madinah. He and Anas were brothers. From Uhud on, al-Bara was always with the Prophet ﷺ when the Muslims had to defend themselves. {q}",
+   "adult": "Al-Bara was from Banu al-Najjar, a family of the Ansar, and was the brother of Anas ibn Malik. He was not at Badr, but he was there from Uhud on. {q}",
    "word": [
-    "'Asabiyya",
-    "Siding with your own people just because they are yours, whether they are right or wrong."
+    "Ansar",
+    "The people of Madinah who helped the Prophet ﷺ."
    ],
-   "think": "That man knew Musaylimah was lying, but followed him because he was from his tribe. Why is it wrong to side with someone just because they are 'one of us'?"
+   "think": "Who can always count on you?",
+   "pg": ""
+  },
+  {
+   "v": 5,
+   "when": "Madinah, 5 AH",
+   "title": "A cold morning at the Trench",
+   "art": "nu_trench",
+   "ssrc": "Sahih al-Bukhari 2834",
+   "quotes": [
+    {
+     "ar": "اللَّهُمَّ إِنَّ الْعَيْشَ عَيْشُ الْآخِرَهْ. … فَاغْفِرْ لِلْأَنْصَارِ وَالْمُهَاجِرَهْ",
+     "en": "O Allah, the true life is the life of the next world, so forgive the Ansar and the Muhajirun.",
+     "by": "The Prophet ﷺ (Sahih al-Bukhari 2834)"
+    }
+   ],
+   "kid": "The Muslims dug a long trench to keep Madinah safe. It was cold, and they were tired and hungry. The Prophet ﷺ saw them and said: {q}",
+   "adult": "Al-Bara was among the people of the Trench. Anas tells how the Muhajirun and the Ansar dug on a cold morning, with no one to do the work for them. When the Prophet ﷺ saw how tired and hungry they were, he said: {q}",
+   "word": [
+    "Trench",
+    "A long, deep ditch."
+   ],
+   "think": "What helps you to keep going when work is hard?",
+   "pg": ""
+  },
+  {
+   "v": 6,
+   "when": "Al-Hudaybiyyah, 6 AH",
+   "title": "A promise under the tree",
+   "art": "us_valley",
+   "ssrc": "Sahih al-Bukhari 4154; Siyar 1/195",
+   "quotes": [
+    {
+     "ar": "أَنْتُمْ خَيْرُ أَهْلِ الْأَرْضِ",
+     "en": "You are the best people on earth.",
+     "by": "The Prophet ﷺ, to everyone there (Sahih al-Bukhari 4154)"
+    }
+   ],
+   "kid": "Near Makkah, the Muslims gave the Prophet ﷺ a promise under a tree. Al-Bara promised too. The Prophet ﷺ told them all: {q}",
+   "adult": "Al-Dhahabi writes that al-Bara gave his pledge under the tree. To all who were there that day, about 1,400 people, the Prophet ﷺ said: {q}",
+   "word": [
+    "Pledge",
+    "A serious promise."
+   ],
+   "think": "What promise have you kept?",
+   "pg": ""
+  },
+  {
+   "v": 8,
+   "when": "On a journey (the year is not told)",
+   "title": "Singing for the camels",
+   "art": "us_camel",
+   "ssrc": "Musnad Ahmad 13670; Ma'rifat al-Sahabah 1/381",
+   "quotes": [
+    {
+     "ar": "كَانَ الْبَرَاءُ جَيِّدَ الْحُدَاءِ وَكَانَ حَادِيَ الرِّجَالِ",
+     "en": "Al-Bara was good at singing for the camels, and he was the singer for the men.",
+     "by": "Anas (Ma'rifat al-Sahabah 1/381)"
+    }
+   ],
+   "kid": "Camels walk well when someone sings to them! On journeys with the Prophet ﷺ, al-Bara had a special job. {q}",
+   "adult": "On journeys the Arabs sang to keep the camels moving. Anjashah sang for the camels that carried the women, and al-Bara for those of the men. His brother Anas said: {q}",
+   "word": [
+    "Huda",
+    "Singing that helps camels to walk."
+   ],
+   "think": "What good thing can you do with your voice?",
+   "pg": ""
+  },
+  {
+   "v": 9,
+   "when": "In Madinah (the year is not told)",
+   "title": "The man people did not notice",
+   "art": "sd_jubba",
+   "ssrc": "Jami' al-Tirmidhi 3854",
+   "quotes": [
+    {
+     "ar": "كَمْ مِنْ أَشْعَثَ أَغْبَرَ ذِي طِمْرَيْنِ لَا يُؤْبَهُ لَهُ لَوْ أَقْسَمَ عَلَى اللَّهِ لَأَبَرَّهُ مِنْهُمُ البَرَاءُ بْنُ مَالِكٍ",
+     "en": "How many a man with untidy, dusty hair and two worn garments, whom nobody notices, would have his oath fulfilled by Allah if he swore by Him! One of them is al-Bara ibn Malik.",
+     "by": "The Prophet ﷺ (al-Tirmidhi 3854, graded good)"
+    }
+   ],
+   "kid": "Some people have old clothes, and others do not look at them. But Allah knows what is in their hearts. The Prophet ﷺ said: {q}",
+   "adult": "The Prophet ﷺ taught that a person whom others overlook can be very dear to Allah, and he named al-Bara: {q} It means that when such a person asks Allah and swears by Him, Allah answers.",
+   "word": [
+    "Oath",
+    "A promise made in the name of Allah."
+   ],
+   "think": "How do you treat someone whom others do not notice?",
+   "pg": ""
   },
   {
    "v": 12,
-   "when": "About 11 AH to 12 AH (worked out: al-Yamamah)",
-   "pg": "41–43",
-   "title": "Heroes at al-Yamamah",
-   "art": "tf_tents",
-   "quotes": [
-    {
-     "ar": "إن أتيتم من قبلي فبئس حامل القرآن أكون",
-     "en": "If the enemy gets through to you from my side, then what a bad carrier of the Qur'an I would be!",
-     "by": "Salim, the freed slave of Abu Hudhayfah"
-    }
-   ],
-   "kid": "Musaylimah beat the first Muslim army sent against him, led by Ikrimah ibn Abi Jahl, and drove it back. So Abu Bakr sent a second army, led by Khalid ibn al-Walid, full of great companions of the Ansar and the Muhajirun. At the front was al-Bara ibn Malik with a group of brave Muslim fighters. The two armies met in the land of al-Yamamah in Najd. Soon Musaylimah's side was winning. The Muslims were pushed back, and Musaylimah's men even burst into Khalid's tent. The Muslims realised that if they lost now, Islam might never stand again in Arabia. So Khalid reorganised his army: he put the Muhajirun together, the Ansar together and the desert Arabs together, and each family under its own banner, so everyone could see who was doing well. The fighting was terrible. Musaylimah's men stood like mountains. But the Muslims fought like heroes. Zayd ibn al-Khattab, Umar's brother, called out to the Muslims to grit their teeth and charge, and fought until he was martyred. Salim, who carried the banner of the Muhajirun, was told: We are afraid the enemy will get through from your side. He said: {q} And he charged until he was martyred. But all these heroes seem small next to the bravery of al-Bara ibn Malik.",
-   "adult": "Musaylimah defeated the first army that went out against him from the Muslim armies, under the command of Ikrimah ibn Abi Jahl, and drove it back on its heels. So al-Siddiq sent a second army against him under the command of Khalid ibn al-Walid, and gathered in it the leading Companions of the Ansar and the Muhajirun; at the front of them was al-Bara ibn Malik al-Ansari with a group of the champions of the Muslims. The two armies met on the land of al-Yamamah in Najd, and it was only a little while before the scales tipped for Musaylimah and his companions. The earth shook under the feet of the Muslim soldiers, and they began falling back from their positions, until Musaylimah's men burst into Khalid ibn al-Walid's great tent, pulled it up from its roots, and nearly killed his wife, had not one of them protected her. At that, the Muslims felt the terrible danger, and realised that if they were defeated before Musaylimah, Islam would never stand again after that day, and Allah, alone without partner, would not be worshipped again in the Arabian Peninsula. Khalid sprang to his army and reorganised it: he separated the Muhajirun from the Ansar, and the desert Arabs from both, and gathered the sons of each father under a banner of their own, so that each group's effort in the battle would be known, and so that it would be known where the Muslims were being hit from. A fierce, deadly battle raged between the two sides such as the wars of the Muslims had never known before. Musaylimah's people stood firm on the battlefields like the firm mountains, paying no attention to how many of them were killed, and the Muslims showed extraordinary heroism that, if gathered, would make a great epic poem. Here is Thabit ibn Qays, carrying the banner of the Ansar, putting on perfume and his burial shroud, digging himself a hole in the ground and standing in it up to the middle of his shins, staying firm in his place fighting for his people's banner until he fell a martyr. Here is Zayd ibn al-Khattab, the brother of Umar ibn al-Khattab, calling out to the Muslims: people, grit your teeth, strike your enemy and press forward; people, by Allah I will not speak after this word until Musaylimah is defeated or I meet Allah and give Him my excuse; then he charged at the enemy and kept fighting until he was killed. Here is Salim, the freed slave of Abu Hudhayfah, carrying the banner of the Muhajirun, and his people fearing he would weaken or waver, so they said to him: we fear being attacked from your side. He said: {q} Then he charged at the enemies of Allah, bravely, until he was struck down. But the heroism of all these shrinks before the heroism of al-Bara ibn Malik, may Allah be pleased with him and with them all.",
-   "word": [
-    "Ridda",
-    "Leaving Islam. After the Prophet ﷺ died, some tribes turned away, and Abu Bakr fought them."
-   ],
-   "think": "Salim did not want the enemy to get through on his side. What does it mean to do your own part well?"
-  },
-  {
-   "v": 12,
-   "when": "About 11 AH to 12 AH (worked out: al-Yamamah)",
-   "pg": "44",
-   "title": "Only Allah, then Paradise",
+   "when": "Al-Yamamah, about 11–12 AH",
+   "title": "Shaking, and still brave",
    "art": "br_wall",
+   "ssrc": "Ibn Abi Shaybah 33721; Ma'rifat al-Sahabah 1/381",
    "quotes": [
     {
-     "ar": "يا معشر الأنصار، لا يفكرن أحد منكم بالرجوع إلى المدينة، فلا مدينة لكم بعد اليوم... وإنما هو الله وحده... ثم الجنة",
-     "en": "People of the Ansar, let none of you think of going back to Madinah. There is no Madinah for you after today... There is only Allah alone... and then Paradise.",
-     "by": "Al-Bara ibn Malik"
+     "ar": "يَا أَهْلَ الْمَدِينَةِ، لَا مَدِينَةَ لَكُمْ، وَإِنَّمَا هُوَ اللهُ وَحْدَهُ وَالْجَنَّةُ",
+     "en": "People of Madinah, there is no Madinah for you now. There is only Allah, and Paradise.",
+     "by": "Al-Bara, as Anas tells it (Ma'rifat al-Sahabah 1/381)"
     }
    ],
-   "kid": "When Khalid saw the battle at its hottest, he turned to al-Bara ibn Malik and said: At them, young man of the Ansar! Al-Bara turned to his people and said: {q} Then he charged at the enemy, and they charged with him. He cut through the rows of the enemy until Musaylimah and his men began to give way, and they took shelter in a walled garden. Because so many were killed in it that day, it became known in history as the Garden of Death.",
-   "adult": "That was because when Khalid saw the battle heating up and blazing, he turned to al-Bara ibn Malik and said: at them, young man of the Ansar. Al-Bara turned to his people and said: {q} Then he charged at the idolaters and they charged with him, and he set about splitting the ranks and using his sword on the necks of the enemies of Allah, until the feet of Musaylimah and his companions shook, and they took refuge in the garden that became known in history after that as the Garden of Death, because of how many were killed in it that day.",
+   "kid": "After the Prophet ﷺ passed away, a man called Musaylimah lied and said he was a prophet too. There was a hard battle. Al-Bara was shaking, and Anas held him. Then Khalid called him. Al-Bara got on his horse, thanked Allah and said: {q} And everyone followed him.",
+   "adult": "Musaylimah falsely claimed to be a prophet, and his army fought the Muslims at al-Yamamah. Twice the Muslims were pushed back. Anas was there, and tells that al-Bara was shaking while he held him. Khalid ibn al-Walid, the commander, looked up to the sky, then called al-Bara. He mounted, praised Allah and said: {q} He rode forward, and the people rode with him.",
    "word": [
-    "Janna",
-    "Paradise. It also means a garden."
+    "Brave",
+    "Doing what is right, even when it is hard."
    ],
-   "think": "Al-Bara told his people there was only Allah, and then Paradise. What did he mean?"
+   "think": "When were you brave, even while you were shaking?",
+   "pg": ""
   },
   {
    "v": 12,
-   "when": "About 11 AH to 12 AH (worked out: al-Yamamah)",
-   "pg": "44–45",
-   "title": "Throw me over the wall",
+   "when": "The same day",
+   "title": "Over the wall",
    "art": "br_shield",
+   "ssrc": "The history of al-Tabari 3/290; Siyar 1/196",
    "quotes": [
     {
-     "ar": "يا قوم، ضعوني على ترس، وارفعوا الترس على الرماح، ثم اقذفوني إلى الحديقة قريباً من بابها، فإما أن أستشهد، وإما أن أفتح لكم الباب",
-     "en": "My people, put me on a shield, lift the shield up on your spears, and then throw me into the garden near its gate. Either I will be martyred, or I will open the gate for you.",
-     "by": "Al-Bara ibn Malik"
+     "ar": "يَا مَعْشَرَ الْمُسْلِمِينَ، أَلْقُونِي عَلَيْهِمْ فِي الْحَدِيقَةِ",
+     "en": "Muslims, throw me over to them, into the garden!",
+     "by": "Al-Bara, as it is told (al-Tabari 3/290)"
+    },
+    {
+     "ar": "لا تَفْعَلْ يَا بَرَاءُ",
+     "en": "Do not do it, al-Bara!",
+     "by": "The people, as it is told (al-Tabari 3/290)"
     }
    ],
-   "kid": "The Garden of Death was a wide garden with very high walls. Musaylimah and thousands of his soldiers shut its gates and hid behind the high walls, raining arrows down on the Muslims from inside. Then the brave Muslim fighter al-Bara ibn Malik stepped forward and said: {q} In the blink of an eye, al-Bara, who was thin and light, sat on a shield. Dozens of spears lifted it up, and they threw him into the Garden of Death, among thousands of Musaylimah's soldiers. He landed among them like a thunderbolt, and kept fighting them at the gate, until he opened it, though he was wounded more than eighty times by arrows and swords. The Muslims rushed in through the gates and over the walls, and fought until they reached Musaylimah, and he was killed. Khalid ibn al-Walid carried al-Bara to his camp to be treated, and stayed there a whole month looking after his wounds, until Allah healed him. Allah gave the Muslims victory because of him.",
-   "adult": "The Garden of Death was a garden wide in its sides and lofty in its walls. Musaylimah and the thousands of his soldiers shut its gates on themselves and fortified themselves behind its high walls, and began showering the Muslims with their arrows from inside it, so that they fell on them like falling rain. At that the brave Muslim fighter al-Bara ibn Malik came forward and said: {q} In the blink of an eye, al-Bara ibn Malik sat on a shield, for he was thin and light in body, and dozens of spears lifted him up and threw him into the Garden of Death among the thousands of Musaylimah's soldiers. He came down on them like a thunderbolt, and kept fighting them in front of the gate of the garden, using his sword on their necks, until he had killed ten of them and opened the gate, while he had on him eighty-odd wounds, between arrows that had struck him and blows of the sword. The Muslims burst into the Garden of Death through its walls and its gates, and put the sword to the necks of the apostates sheltering within its walls, until they had killed nearly twenty thousand of them, and they reached Musaylimah and finished him off. Al-Bara ibn Malik was carried to his tent to be treated in it, and Khalid ibn al-Walid stayed with him a month treating his wounds, until Allah permitted him to recover, and wrote victory for the soldiers of the Muslims at his hands.",
+   "kid": "Musaylimah's men hid in a garden with a high wall and shut the gate. Al-Bara called: {q} The people said: {q} But he would not give up. It is told that they lifted him up on a shield. He went over the wall, all alone, and opened the gate!",
+   "adult": "Musaylimah and his men shut themselves in a walled garden. It is told that al-Bara called out: {q} They answered: {q} He insisted. Some books say that he sat on a shield and was raised on the spears. He went over the wall alone and held on until the gate was open. The Muslims came in, and that day Musaylimah's lie came to an end.",
    "word": [
-    "Turs",
-    "A shield: something a fighter holds to protect himself."
+    "Shield",
+    "Something a fighter holds to keep himself safe."
    ],
-   "think": "Al-Bara was ready to give everything so the Muslims could get through. Where do you think his courage came from?"
+   "think": "What hard thing would you do to help others?",
+   "pg": ""
+  },
+  {
+   "v": 12,
+   "when": "After the battle",
+   "title": "Khalid stays beside him",
+   "art": "tf_tents",
+   "ssrc": "Siyar 1/196; al-Isti'ab 1/155",
+   "quotes": [
+    {
+     "ar": "أَقَامَ خَالِدُ بنُ الوَلِيْدِ عَلَيْهِ شَهْراً يُدَاوِي جِرَاحَهُ",
+     "en": "Khalid ibn al-Walid stayed with him for a month, treating his wounds.",
+     "by": "al-Dhahabi (Siyar 1/196)"
+    }
+   ],
+   "kid": "Al-Bara had more than eighty wounds. They carried him to his tent. And the leader of the whole army took care of him! {q}",
+   "adult": "Al-Bara was carried to his tent with more than eighty wounds. The commander himself did not leave him: {q}",
+   "word": [
+    "Wound",
+    "A place where the body is hurt."
+   ],
+   "think": "How can you help someone who is hurt or ill?",
+   "pg": ""
+  },
+  {
+   "v": 14,
+   "when": "In the time of Umar",
+   "title": "The belt and the bracelets",
+   "art": "fy_bracelets",
+   "ssrc": "al-Tabarani 1180; al-Bayhaqi 12916",
+   "quotes": [
+    {
+     "ar": "إِنَّا كُنَّا لَا نُخَمِّسُ السَّلَبَ، وَإِنَّ سَلَبَ الْبَرَاءِ قَدْ بَلَغَ مَالًا كَثِيرًا",
+     "en": "We did not use to take a fifth of what a fighter won. But what al-Bara won has come to a great deal of wealth.",
+     "by": "Umar ibn al-Khattab (al-Tabarani 1180)"
+    }
+   ],
+   "kid": "Al-Bara beat a Persian chief and won his belt and two bracelets. They were worth thirty thousand! Umar was the leader of the Muslims. He thought that a part of so much should be for everybody. He said: {q}",
+   "adult": "Al-Bara met a Persian chief in battle and won his belt and bracelets, which were valued at thirty thousand. A fighter usually kept what he won in this way. Umar went to speak about it with Abu Talhah, a Companion, and said: {q} He said that he would take a fifth of it for the Muslims.",
+   "word": [
+    "A fifth",
+    "One part out of five."
+   ],
+   "think": "When you have a lot, whom do you share it with?",
+   "pg": ""
+  },
+  {
+   "v": 16,
+   "when": "In the time of Umar",
+   "title": "Too daring to lead",
+   "art": "ub_letter",
+   "ssrc": "al-Mustadrak, after 5271; Siyar 1/196",
+   "quotes": [
+    {
+     "ar": "أَنْ لَا تَسْتَعْمِلُوا الْبَرَاءَ بْنَ مَالِكٍ عَلَى جَيْشٍ مِنْ جُيُوشِ الْمُسْلِمِينَ، فَإِنَّهُ مَهْلَكَةٌ مِنَ الْمَهَالِكِ يَقْدَمُ بِهِمْ",
+     "en": "Do not put al-Bara ibn Malik in command of any of the Muslim armies, for he is a great danger: he leads them straight on.",
+     "by": "Umar, in a letter, as it is told (al-Mustadrak, a weak report)"
+    }
+   ],
+   "kid": "It is told that Umar wrote a letter about al-Bara. Al-Bara was so daring that his soldiers might not be safe! {q} A leader must be brave, and careful too.",
+   "adult": "It is told, in a weak report, that Umar wrote to his commanders: {q} Al-Bara did not fear for himself, but a commander has to think of everyone who follows him.",
+   "word": [
+    "Commander",
+    "The leader of an army."
+   ],
+   "think": "Why must a leader also be careful?",
+   "pg": ""
+  },
+  {
+   "v": 17,
+   "when": "At home (the year is not told)",
+   "title": "Two brothers talking",
+   "art": "aj_house",
+   "ssrc": "al-Tabarani 1178; al-Mustadrak 5272",
+   "quotes": [
+    {
+     "ar": "أَتُرَانِي أَمُوتُ عَلَى فِرَاشِي",
+     "en": "Do you think I will die in my bed?",
+     "by": "Al-Bara, to Anas (al-Tabarani 1178)"
+    }
+   ],
+   "kid": "One day al-Bara lay on his back, singing softly to himself. Anas said: my brother! Al-Bara sat up and asked him: {q} He hoped to give his life for Allah.",
+   "adult": "Anas found his brother lying on his back, singing to himself. In some reports he reminded him that Allah had given him something better, the Qur'an. Al-Bara sat up and said: {q} He hoped to die as a martyr.",
+   "word": [
+    "Martyr",
+    "Someone who dies for the sake of Allah."
+   ],
+   "think": "What do you and your family talk about when you rest?",
+   "pg": ""
+  },
+  {
+   "v": 18,
+   "when": "At a fort (the year is not told)",
+   "title": "Save your brother!",
+   "art": "br_fort",
+   "ssrc": "al-Tabarani 1182",
+   "quotes": [
+    {
+     "ar": "أَدْرِكْ أَخَاكَ",
+     "en": "Save your brother!",
+     "by": "The people, to al-Bara (al-Tabarani 1182, graded good)"
+    }
+   ],
+   "kid": "The enemy in a fort let down hot hooks on chains. A hook caught Anas and began to lift him up! The people called: {q} Al-Bara ran and jumped to the wall. He held on to the hot chain until the rope broke. His hands were badly hurt, but Anas was safe.",
+   "adult": "At an enemy fort, hot iron hooks were let down on chains to catch people. One caught Anas and lifted him off the ground. Someone called to al-Bara: {q} He came running, leapt to the wall, took hold of the hot chain and did not let go until the rope broke. His hands were badly hurt, and through this Allah saved Anas, who lived for many more years and taught a great many people.",
+   "word": [
+    "Save",
+    "To take someone out of danger."
+   ],
+   "think": "What have you done for a brother, a sister or a friend?",
+   "pg": ""
   },
   {
    "v": 20,
-   "when": "About 20 AH (worked out: Tustar; the book gives no year)",
-   "pg": "45–46",
-   "title": "The burning hooks of Tustar",
-   "art": "br_fort",
-   "kid": "Al-Bara ibn Malik kept longing for the martyrdom he had missed at the Garden of Death. He went into battle after battle, longing to achieve his greatest wish and to join his noble Prophet ﷺ. Then came the opening of Tustar, a city in Persia. The Persians shut themselves inside a strong fortress with high, smooth walls. The Muslims surrounded it with their walls like a bracelet around a wrist. When the siege went on a long time, the Persians began lowering iron chains from the top of the walls, with iron hooks on the end, heated in the fire until they glowed. The hooks would catch the Muslims and pull them up. One of the hooks caught Anas ibn Malik, al-Bara's brother. As soon as al-Bara saw it, he leapt onto the wall of the fortress, grabbed the burning chain that was carrying his brother, and kept pulling at the hook to free him. His hands burned and smoked, but he did not let go until he had saved his brother. He came down to the ground with his hands badly burned. In that battle, al-Bara ibn Malik prayed to Allah to give him martyrdom, and Allah answered his dua: he fell as a martyr, happy to meet Allah. May Allah make al-Bara ibn Malik's face shine in Paradise, give him the joy of being with his Prophet Muhammad ﷺ, and be pleased with him.",
-   "adult": "Al-Bara ibn Malik al-Ansari kept longing for the martyrdom that had passed him by on the day of the Garden of Death. He went into battle after battle, longing to achieve his greatest wish and yearning to join his noble Prophet, until the day of the opening of Tustar, a city in the land of Persia. The Persians had fortified themselves in one of their smooth, high fortresses, and the Muslims besieged them and surrounded them as a bracelet surrounds a wrist. When the siege grew long and the hardship on the Persians became severe, they began lowering chains of iron from above the walls of the fortress, with hooks of steel hung on them that had been heated in the fire until they were hotter than live coals. They would catch in the bodies of the Muslims and hold on, and the Persians would haul them up to them, either dead or near death. One of these hooks caught Anas ibn Malik, the brother of al-Bara ibn Malik. As soon as al-Bara saw it, he leapt onto the wall of the fortress and took hold of the chain that was carrying his brother, and began working at the hook to get it out of his body. His hand began to burn and smoke, but he did not let go until he had saved his brother, and he came down to the ground after his hand had become bones with no flesh on them. In this battle al-Bara ibn Malik al-Ansari prayed to Allah to grant him martyrdom, and Allah answered his dua: he fell to the ground a martyr, joyful at meeting Allah. May Allah make the face of al-Bara ibn Malik shine in Paradise, cool his eyes with the company of His Prophet Muhammad ﷺ, and be pleased with him and please him.",
-   "word": [
-    "Ukhuwwa",
-    "Brotherhood: caring for your brother, in family or in faith."
+   "when": "Tustar, in Persia, about 20 AH",
+   "title": "Ask your Lord",
+   "art": "nm_fires",
+   "ssrc": "Usd al-Ghabah 1/364; al-Mustadrak 5274–5275; Siyar 1/198",
+   "quotes": [
+    {
+     "ar": "يَا بَرَاءُ: اقْسِمْ عَلَى رَبِّكَ، فَقَالَ: أُقْسِمُ عَلَيْكَ يَا رَبِّ لَمَا مَنَحْتَنَا أَكْتَافَهُمْ، وَأَلْحَقْتَنِي بِنَبِيِّكَ",
+     "en": "\"Al-Bara, swear by your Lord!\" He said: \"I swear by You, my Lord: make them turn back, and join me to Your Prophet.\"",
+     "by": "The Muslims and al-Bara (Usd al-Ghabah 1/364; al-Mustadrak 5274 is like it, graded sound by al-Hakim)"
+    },
+    {
+     "ar": "اسْتُشْهِدَ يَوْمَ فَتْحِ تُسْتَرَ، سَنَةَ عِشْرِيْنَ",
+     "en": "He died a martyr on the day Tustar was opened, in the year twenty.",
+     "by": "al-Dhahabi (Siyar 1/198)"
+    }
    ],
-   "think": "Al-Bara held the burning chain to save his brother. What does that show about how much he loved him?"
+   "kid": "At the city of Tustar the battle was very hard. The people remembered what the Prophet ﷺ had said about al-Bara, and asked him to pray. {q} Allah answered him. The Muslims won, and al-Bara died as a martyr, as he had asked. {q}",
+   "adult": "At Tustar the Muslims were being pushed back. They remembered the words of the Prophet ﷺ, that if al-Bara swore by Allah, Allah would fulfil it. They said to him: {q} He went forward and the people went with him. The Muslims won, and al-Bara was killed. {q} Some books give another year.",
+   "word": [
+    "Tustar",
+    "A city in Persia. Today it is called Shushtar, in Iran."
+   ],
+   "think": "What would you most like to ask Allah for?",
+   "pg": ""
   }
  ],
  "lessons": [
   {
-   "t": "Don't judge by looks",
-   "d": "Thin and dusty, al-Bara was one of the bravest of all."
+   "t": "Do not judge by looks",
+   "d": "Few noticed him, but he was dear to Allah."
   },
   {
-   "t": "Stand with the truth, not just your side",
-   "d": "Loyalty to a tribe made people follow a liar."
+   "t": "You can shake and still be brave",
+   "d": "He trembled, and then he rode out."
   },
   {
-   "t": "Do your own part well",
-   "d": "Salim held his side of the line until the end."
+   "t": "Look after your family",
+   "d": "He hurt his own hands to save Anas."
   },
   {
-   "t": "Be brave for Allah",
-   "d": "\"Throw me over the wall.\""
+   "t": "Care for those who are hurt",
+   "d": "Khalid stayed with him for a month."
   },
   {
-   "t": "Look after your brother",
-   "d": "He held the burning chain to save Anas."
+   "t": "Ask Allah",
+   "d": "He turned to his Lord when things were hard."
   }
  ],
  "quiz": [
   {
    "q": "Who was al-Bara's brother?",
    "o": [
+    "Bilal",
     "Anas ibn Malik",
-    "Khalid ibn al-Walid",
-    "Zayd ibn al-Khattab",
-    "Salim"
-   ],
-   "a": 0,
-   "why": "Anas ibn Malik served the Prophet ﷺ."
-  },
-  {
-   "q": "Why did Umar say not to make al-Bara a commander?",
-   "o": [
-    "He was too young",
-    "He was so daring he might get his soldiers killed",
-    "He was ill",
-    "He could not read"
+    "Khalid",
+    "Umar"
    ],
    "a": 1,
-   "why": "His bravery had no limits."
+   "why": "Anas served the Prophet ﷺ."
   },
   {
-   "q": "How did al-Bara get into the Garden of Death?",
+   "q": "What did al-Bara do on journeys?",
    "o": [
-    "Through a tunnel",
-    "He climbed a tree",
-    "He was thrown over the wall on a shield",
-    "The gate was open"
-   ],
-   "a": 2,
-   "why": "His friends lifted the shield on their spears and threw him in."
-  },
-  {
-   "q": "What did al-Bara do once he was inside?",
-   "o": [
-    "Hid",
-    "Called for help",
-    "Ran away",
-    "Opened the gate for the Muslims"
+    "He cooked the food",
+    "He carried the water",
+    "He wrote letters",
+    "He sang for the camels"
    ],
    "a": 3,
-   "why": "He fought at the gate until he opened it."
+   "why": "He was the singer for the men's camels."
   },
   {
-   "q": "What did al-Bara do at Tustar?",
+   "q": "What did the Prophet ﷺ say about him?",
    "o": [
-    "Held a burning chain to save his brother",
-    "Built a bridge",
-    "Made peace",
-    "Wrote a letter"
+    "If he swore by Allah, Allah would fulfil it",
+    "He would be a rich man",
+    "He would lead an army",
+    "He would live for a hundred years"
    ],
    "a": 0,
-   "why": "He would not let go until Anas was free."
+   "why": "Al-Tirmidhi tells it."
+  },
+  {
+   "q": "Who took care of him for a month when he was hurt?",
+   "o": [
+    "Abu Talhah",
+    "Anjashah",
+    "Khalid ibn al-Walid",
+    "Musaylimah"
+   ],
+   "a": 2,
+   "why": "Khalid was the leader of the army."
+  },
+  {
+   "q": "How did he save Anas at the fort?",
+   "o": [
+    "He paid money",
+    "He held the hot chain until the rope broke",
+    "He called for Umar",
+    "He dug a tunnel"
+   ],
+   "a": 1,
+   "why": "His hands were badly hurt, but Anas was safe."
   }
  ],
  "order": [
   {
-   "t": "A liar from our own tribe",
-   "y": "About 11 AH"
+   "t": "A cold morning at the Trench",
+   "y": "5 AH"
   },
   {
-   "t": "Heroes at al-Yamamah",
-   "y": "About 12 AH"
+   "t": "A promise under the tree",
+   "y": "6 AH"
   },
   {
-   "t": "Throw me over the wall",
-   "y": "About 12 AH"
+   "t": "Over the wall",
+   "y": "Al-Yamamah"
   },
   {
-   "t": "The burning hooks of Tustar",
-   "y": "About 20 AH"
+   "t": "The belt and the bracelets",
+   "y": "In the time of Umar"
+  },
+  {
+   "t": "Ask your Lord",
+   "y": "Tustar, about 20 AH"
   }
  ],
  "orderShow": [
   2,
+  4,
   0,
   3,
   1

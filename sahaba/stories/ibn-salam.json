@@ -6,267 +6,440 @@
  "died": 43,
  "noAge": true,
  "rad": "رضي الله عنه",
- "pages": "428–435",
+ "src": "From Sahih al-Bukhari, Sahih Muslim, Jami' al-Tirmidhi, Musnad Ahmad, the Sira of Ibn Hisham and Siyar A'lam al-Nubala",
+ "tnote": "Written from the classical books, in simple words: Sahih al-Bukhari (3812, 3813, 3814, 3911, 3938 and 7342), Sahih Muslim (2483 and 2484), Jami' al-Tirmidhi (2485, 3309 and 3804), Musnad Ahmad (1591, 16407, 23784 and 23789), the Sira of Ibn Hisham (volume 1, pages 516–517), Siyar A'lam al-Nubala (volume 2, pages 413–426) and al-Isabah (volume 4, pages 102–104). The story of the palm tree and of his family becoming Muslim comes from Ibn Ishaq, through a man of Abdullah's family who is not named, so its chain is weak. The firewood story has one very weak chain in al-Hakim, but other chains that scholars called good. The books do not say when he was born. They agree that he died in 43 AH.",
  "cover": {
   "art": "sa_cover",
-  "kid": "Meet Abdullah ibn Salam! Before Islam his name was al-Husayn ibn Salam, and he was a great rabbi, a teacher of the Jews of Madinah. He read in the Torah that a prophet would come, and he longed to meet him. When the Prophet ﷺ came, Abdullah believed in him straight away. People in the mosque of Madinah used to say about him: {q} Come and follow his story, one scene at a time.",
-  "adult": "Al-Husayn ibn Salam was a rabbi of the Jews in Yathrib. The people of Madinah, whatever their religion and sect, respected and honoured him, for he was known among people for taqwa and righteousness, and described as upright and truthful. At the head of the chapter are the words: {q} The book gives no year for his birth or his death, so this story does not show his age.",
-  "facts": [
-   "Once a rabbi in Madinah",
-   "Called al-Husayn before Islam",
-   "Promised Paradise",
-   "Book pages 428–435"
-  ],
   "quotes": [
    {
-    "ar": "من سره أن ينظر إلى رجل من أهل الجنة، فلينظر إلى عبد الله بن سلام",
-    "en": "Whoever would like to look at a man of the people of Paradise, let him look at Abdullah ibn Salam.",
-    "by": "People in the mosque of Madinah"
+    "ar": "الإِمَامُ، الحَبْرُ، المَشْهُوْدُ لَهُ بِالجَنَّةِ",
+    "en": "The imam, the man of learning, the one who was promised Paradise.",
+    "by": "al-Dhahabi (Siyar 2/413)"
    }
+  ],
+  "kid": "Meet Abdullah ibn Salam! He was a man of learning among the Jews of Madinah. He saw the Prophet's ﷺ face, and he knew it was the face of a truthful man. Later, a writer called him: {q} Come and follow his story.",
+  "adult": "Abdullah ibn Salam was a scholar of the Jews of Madinah, from the family line of the Prophet Yusuf, peace be upon him. He became Muslim when the Prophet ﷺ arrived in the city. al-Dhahabi calls him: {q}",
+  "facts": [
+   "A scholar of the Jews of Madinah",
+   "From the family line of the Prophet Yusuf",
+   "Promised Paradise",
+   "Died in Madinah in 43 AH"
   ]
  },
  "scenes": [
   {
-   "v": -5,
-   "when": "About 10 BH to 1 BH (worked out: before the Hijra; the book gives no year)",
-   "pg": "428–429",
-   "title": "Waiting for the promised Prophet",
-   "art": "sa_garden",
-   "kid": "Al-Husayn lived a calm, peaceful life, but a busy and useful one. He divided his time into three parts: a part in the synagogue, teaching and worshipping, a part in his garden, looking after his palm trees, and a part with the Torah, learning about his religion. Whenever he read the Torah, he stopped for a long time at the parts that gave good news of a prophet who would come in Makkah, to complete the messages of the earlier prophets. He would look closely at what this prophet would be like, and his heart jumped with joy, because the Torah said this prophet would move from his own city to Yathrib, and live there. Every time he read it, he wished Allah would let him live long enough to see this prophet, meet him, and be the first to believe in him.",
-   "adult": "Al-Husayn lived a calm, gentle life, but at the same time a serious and useful one. He divided his time into three parts: a part in the synagogue for preaching and worship, a part in a garden of his, tending its palms with pruning and pollinating, and a part with the Torah (the Book sent down to Musa, peace be upon him) for understanding the religion. Whenever he read the Torah he stopped long at the reports that gave good news of the appearance of a prophet in Makkah who would complete the messages of the earlier prophets and seal them. He would trace the descriptions of this awaited prophet and his signs, and quiver with joy because he would emigrate from the land in which he was sent and take Yathrib as his place of emigration and his home. Whenever he read these reports, or they crossed his mind, he wished Allah would extend his life until he saw the appearance of this awaited prophet, was blessed with meeting him, and was the first of the believers in him.",
-   "word": [
-    "Tawrat",
-    "The Torah: the Book Allah sent down to the Prophet Musa, peace be upon him."
-   ],
-   "think": "Al-Husayn studied carefully, and it led him to the truth. How can learning lead us closer to Allah?"
-  },
-  {
    "v": 1,
-   "when": "About 1 AH (the Hijra)",
-   "pg": "429–430",
-   "title": "Allahu akbar from the top of a palm tree",
+   "when": "Madinah, 1 AH",
+   "title": "Good news in the palm tree",
    "art": "sl_palmtop",
+   "ssrc": "The Sira of Ibn Hisham 1/516–517; Sahih al-Bukhari 3911",
    "quotes": [
     {
-     "ar": "أي عمة، إنه والله أخو موسى بن عمران، وعلى دينه، وقد بعث بما بعث به",
-     "en": "Aunt, by Allah, he is the brother of Musa son of Imran, and on his religion, and he has been sent with what Musa was sent with.",
-     "by": "Al-Husayn ibn Salam, to his aunt"
+     "ar": "أَيْ عَمَّةُ، هُوَ وَاَللَّهِ أَخُو مُوسَى بْنِ عِمْرَانَ، وَعَلَى دِينِهِ",
+     "en": "Aunt, by Allah, he is the brother of Musa son of Imran, and follows his religion.",
+     "by": "Abdullah, to his aunt, as it is told (Ibn Hisham 1/516)"
     }
    ],
-   "kid": "Allah answered his dua and let him live until the Prophet of guidance and mercy was sent. Al-Husayn told the story of how he became Muslim himself. When he heard the Prophet ﷺ had come, he began quietly finding out about his name, family, looks, time and place, and compared them with what was written in his books. He became sure that this was the Prophet. But he kept it secret from the Jews. Then came the day the Prophet ﷺ left Makkah for Madinah. When he reached Quba, a man came running, calling out to everyone that he had arrived. Al-Husayn was working at the top of one of his palm trees, and his aunt Khalidah was sitting under it. As soon as he heard, he shouted: Allahu akbar! Allahu akbar! His aunt said: May Allah disappoint you! If you had heard that Musa son of Imran was coming, you would not have done more than that! He said: {q} She went quiet, then asked: Is he the prophet you told us would be sent to confirm the prophets before him? He said: Yes. She said: Then that is it.",
-   "adult": "Allah, Majestic and Mighty, answered the dua of al-Husayn ibn Salam and delayed his appointed time until the Prophet of guidance and mercy was sent, and it was written for him to have the honour of meeting him and his company, and of believing in the truth sent down to him. Let us leave the telling to al-Husayn, for he tells best the story of his own Islam. Al-Husayn ibn Salam said: when I heard of the appearance of the Messenger of Allah ﷺ, I began looking into his name, his lineage, his qualities, his time and his place, and comparing them with what was written with us in the books, until I was certain of his prophethood and sure of the truth of his call. Then I hid that from the Jews and held my tongue from speaking about it, until the day came when the Messenger left Makkah heading for Madinah. When he reached Yathrib and stopped at Quba (a village two miles from Madinah), a man came to us calling out among the people, announcing his arrival. I was at that moment at the top of a palm of mine, working in it, and my aunt Khalidah bint al-Harith was sitting under the tree. As soon as I heard the news, I called out: Allahu akbar... Allahu akbar. My aunt said to me when she heard my takbir: may Allah disappoint you... by Allah, if you had heard that Musa son of Imran was coming, you would not have done more than that. I said to her: {q} She fell silent, then said: is he the prophet you used to tell us would be sent to confirm what came before him and complete the messages of his Lord?! I said: yes. She said: then that is it.",
+   "kid": "Abdullah knew from his books that a prophet would come. It is told that he was working at the top of a palm tree when he heard: the Prophet ﷺ is here! He called out: Allahu akbar! His aunt Khalidah was surprised. He told her: {q}",
+   "adult": "It is told that Abdullah knew the description of the awaited prophet, and had kept quiet about it. He was at the top of his palm tree, with his aunt Khalidah sitting below, when a man brought the news from Quba. He said Allahu akbar, and told her: {q} al-Bukhari also tells that he was picking fruit for his family when he heard, and that he hurried to the Prophet ﷺ with the fruit still with him.",
    "word": [
     "Takbir",
     "Saying Allahu akbar: Allah is the greatest."
    ],
-   "think": "Al-Husayn shouted Allahu akbar the moment he heard the news. What made him so happy?"
+   "think": "What news makes you want to say Allahu akbar?",
+   "pg": ""
   },
   {
    "v": 1,
-   "when": "About 1 AH",
-   "pg": "430–431",
+   "when": "Madinah, 1 AH",
    "title": "Not the face of a liar",
    "art": "su_quba",
+   "ssrc": "Jami' al-Tirmidhi 2485; Musnad Ahmad 23784",
    "quotes": [
     {
-     "ar": "أيها الناس، أفشوا السلام، وأطعموا الطعام، وصلوا بالليل والناس نيام، تدخلوا الجنة بسلام",
-     "en": "O people, spread the salam, give food, and pray at night while people are asleep, and you will enter Paradise in peace.",
-     "by": "The Prophet ﷺ (Sunan at-Tirmidhi 2485)"
+     "ar": "عَرَفْتُ أَنَّ وَجْهَهُ لَيْسَ بِوَجْهِ كَذَّابٍ",
+     "en": "I knew that his face was not the face of a liar.",
+     "by": "Abdullah (al-Tirmidhi 2485, graded sound)"
     },
     {
-     "ar": "ما اسمك؟",
-     "en": "What is your name?",
-     "by": "The Prophet ﷺ · from the books of Seerah; no sound hadith found"
-    },
-    {
-     "ar": "بل عبد الله بن سلام",
-     "en": "Rather, Abdullah ibn Salam.",
-     "by": "The Prophet ﷺ · from the books of Seerah; no sound hadith found"
-    },
-    {
-     "ar": "نعم، عبد الله بن سلام، والذي بعثك بالحق ما أحب أن لي به اسماً آخر بعد اليوم",
-     "en": "Yes, Abdullah ibn Salam. By the One who sent you with the truth, I would not love to have any other name after today.",
-     "by": "Abdullah ibn Salam"
+     "ar": "أَفْشُوا السَّلَامَ، وَأَطْعِمُوا الطَّعَامَ، وَصِلُوا الْأَرْحَامَ، وَصَلُّوا وَالنَّاسُ نِيَامٌ تَدْخُلُوا الْجَنَّةَ بِسَلَامٍ",
+     "en": "Spread the salam, give food, keep family ties, and pray while people are asleep, and you will enter Paradise in peace.",
+     "by": "The Prophet ﷺ (Musnad Ahmad 23784, graded sound)"
     }
    ],
-   "kid": "Then al-Husayn went straight to the Prophet ﷺ. He found people crowding at his door, and he pushed through until he was close to him. The very first words he heard him say were: {q} He looked carefully at the Prophet's ﷺ face, and filled his eyes with it, and became sure that it was not the face of a liar. Then he came close and said: I bear witness that there is no god but Allah, and that Muhammad is the Messenger of Allah. The Prophet ﷺ turned to him and asked: {q} He said: Al-Husayn ibn Salam. The Prophet ﷺ said: {q} He said: {q}",
-   "adult": "Then I went at once to the Messenger of Allah ﷺ, and saw people crowding at his door. I pushed through them until I was close to him. The first thing I heard him say was: {q} I began to study him and fill my eyes with him, and became certain that his face was not the face of a liar. Then I came near him and bore witness that there is no god but Allah and that Muhammad is the Messenger of Allah. He turned to me and said: {q} I said: al-Husayn ibn Salam. He said: {q} I said: {q}",
+   "kid": "People hurried to see the Prophet ﷺ, and Abdullah went with them. He looked at his face. He said: {q} Then he heard the Prophet ﷺ speak. The first words he heard were: {q}",
+   "adult": "When the Prophet ﷺ arrived, the people hurried to him, and Abdullah went among them to look. He said: {q} The first thing he heard him say was: {q}",
    "word": [
-    "Ifsha' al-salam",
-    "Spreading the salam: greeting everyone with as-salamu alaykum."
+    "Salam",
+    "The greeting of peace: as-salamu alaykum."
    ],
-   "think": "The Prophet ﷺ gave him the name Abdullah, servant of Allah. Why was he so happy with that name?"
+   "think": "Which of these four good things can you do today?",
+   "pg": ""
   },
   {
    "v": 1,
-   "when": "About 1 AH",
-   "pg": "431–432",
-   "title": "Hide me and ask them",
-   "art": "ah_door",
+   "when": "Madinah, 1 AH",
+   "title": "Three questions",
+   "art": "zt_scrolls",
+   "ssrc": "Sahih al-Bukhari 3938",
    "quotes": [
     {
-     "ar": "يا معشر اليهود، اتقوا الله واقبلوا ما جاءكم به محمد، فوالله إنكم لتعلمون أنه لرسول الله، وتجدونه مكتوباً عندكم في التوراة باسمه وصفته، وإني أشهد أنه رسول الله وأومن به وأصدقه وأعرفه",
-     "en": "People of the Jews, fear Allah and accept what Muhammad has brought you. By Allah, you know that he is the Messenger of Allah, and you find him written with you in the Torah, by his name and his description. And I bear witness that he is the Messenger of Allah; I believe in him, I trust him, and I recognise him.",
-     "by": "Abdullah ibn Salam"
+     "ar": "إِنِّي سَائِلُكَ عَنْ ثَلَاثٍ لَا يَعْلَمُهُنَّ إِلَّا نَبِيٌّ",
+     "en": "I will ask you about three things that only a prophet knows.",
+     "by": "Abdullah (Sahih al-Bukhari 3938)"
+    },
+    {
+     "ar": "أَشْهَدُ أَنْ لَا إِلَهَ إِلَّا اللهُ وَأَنَّكَ رَسُولُ اللهِ",
+     "en": "I bear witness that there is no god but Allah, and that you are the Messenger of Allah.",
+     "by": "Abdullah (Sahih al-Bukhari 3938)"
     }
    ],
-   "kid": "Abdullah went home and invited his wife, his children and his family to Islam, and they all became Muslim, including his old aunt Khalidah. He told them to keep it secret from the Jews for now. Then he went back to the Prophet ﷺ and said: O Messenger of Allah, if their leaders know I am Muslim, they will say false things about me. I would like you to invite them to you, and hide me behind a curtain in one of your rooms. Ask them what they think of me before they know I am Muslim. So the Prophet ﷺ hid him in a room and called them in. He invited them to Islam, but they argued with him. When he saw they would not believe, he asked them what kind of man Abdullah was. They said: He is our leader and the son of our leader, our rabbi and our scholar, and the son of our rabbi and scholar. The Prophet ﷺ asked what they would think if he became Muslim. They said: Never! He would never become Muslim! Then Abdullah came out and said: {q} They said: You are lying! You are the worst of us and the son of the worst! And they said every bad thing about him. Abdullah said to the Prophet ﷺ: Didn't I tell you they would say false things about me?",
-   "adult": "Then I went back from the Messenger of Allah ﷺ to my house, and called my wife, my children and my family to Islam, and they all became Muslim, and with them my aunt Khalidah, who was an old woman. Then I said to them: hide my Islam and yours from the Jews until I permit you!! They said: yes. Then I went back to the Messenger of Allah ﷺ and said to him: O Messenger of Allah, the Jews are a people of slander and falsehood, and I would like you to call their leading men to you, and to hide me from them in one of your rooms, and then ask them about my standing among them before they know of my Islam, and then call them to Islam. For if they know that I have become Muslim, they will find fault with me, accuse me of every defect and slander me. So the Messenger of Allah ﷺ put me in one of his rooms, then called them to him and began urging them to Islam, making faith beloved to them, and reminding them of what they knew in their books of his affair. They began arguing with him with falsehood and disputing with him about the truth, while I listened. When he despaired of their believing, he asked them what kind of man Abdullah ibn Salam was among them (Sahih al-Bukhari 3911). They said: our master and the son of our master, our rabbi and our scholar, and the son of our rabbi and our scholar. He asked what they would think if he became a Muslim. They said: Allah forbid! He would never become Muslim; Allah protect him from becoming Muslim. So I came out to them and said: {q} They said: you lie. By Allah, you are the worst of us and the son of the worst of us, the most ignorant of us and the son of the most ignorant of us. And they left no fault without accusing me of it. I said to the Messenger of Allah ﷺ: did I not tell you that the Jews are a people of slander and falsehood, and people of treachery and wickedness?",
+   "kid": "Abdullah wanted to be sure. He said: {q} One question was: what is the first food that the people of Paradise will eat? The Prophet ﷺ answered all three. The angel Jibril had just told him. Abdullah said: {q}",
+   "adult": "Abdullah came to the Prophet ﷺ and said: {q} He asked about the first sign of the Last Hour, the first food of the people of Paradise, and why a child looks like its father or its mother. The Prophet ﷺ said that Jibril had just told him, and answered each one. Abdullah said: {q}",
    "word": [
-    "Sidq",
-    "Truthfulness: saying what is true, even when it is hard."
+    "Question",
+    "Something you ask in order to learn."
    ],
-   "think": "The leaders praised Abdullah until they heard he was Muslim. What does that show about them?"
+   "think": "What question would you like to ask about Islam?",
+   "pg": ""
+  },
+  {
+   "v": 1,
+   "when": "Madinah, 1 AH",
+   "title": "A new name, a Muslim family",
+   "art": "aj_house",
+   "ssrc": "Siyar 2/414; the Sira of Ibn Hisham 1/517",
+   "quotes": [
+    {
+     "ar": "ثُمَّ رَجَعْتُ إلَى أَهْلِ بَيْتِي، فَأَمَرْتُهُمْ فَأَسْلَمُوا",
+     "en": "Then I went back to my family and told them, and they became Muslim.",
+     "by": "Abdullah, as it is told (Ibn Hisham 1/517)"
+    }
+   ],
+   "kid": "His name used to be al-Husayn. The Prophet ﷺ gave him a new name: Abdullah, which means servant of Allah. It is told that he said: {q} His aunt Khalidah became a Muslim too.",
+   "adult": "His name before Islam was al-Husayn, and the Prophet ﷺ changed it to Abdullah, the servant of Allah. Of his family it is told that he said: {q} His aunt Khalidah bint al-Harith also became a Muslim, and a good one.",
+   "word": [
+    "Abdullah",
+    "A name that means servant of Allah."
+   ],
+   "think": "What does your name mean?",
+   "pg": ""
+  },
+  {
+   "v": 1,
+   "when": "Madinah, 1 AH",
+   "title": "What they said about him",
+   "art": "ah_door",
+   "ssrc": "Sahih al-Bukhari 3938 and 3911",
+   "quotes": [
+    {
+     "ar": "خَيْرُنَا وَابْنُ خَيْرِنَا، وَأَفْضَلُنَا وَابْنُ أَفْضَلِنَا",
+     "en": "He is the best of us and the son of the best of us, the finest of us and the son of the finest of us.",
+     "by": "Men who knew him (Sahih al-Bukhari 3938)"
+    }
+   ],
+   "kid": "Abdullah asked the Prophet ﷺ to find out what people thought of him, before they knew he was a Muslim. Some men from his people said: {q} Then Abdullah came out and told them he was a Muslim. They took back their praise. He had feared this, but he still told the truth.",
+   "adult": "Abdullah asked the Prophet ﷺ to ask about him before his Islam was known. Some men of his people came, and said: {q} Then he came out and said the testimony of faith in front of them. They took back their praise and spoke against him. He said that this was what he had feared. He lost their praise, but he did not hide the truth.",
+   "word": [
+    "Brave",
+    "Doing what is right even when it is hard."
+   ],
+   "think": "When is it hard to tell the truth?",
+   "pg": ""
+  },
+  {
+   "v": 2,
+   "when": "In Madinah (the books give no year)",
+   "title": "The food that was left",
+   "art": "jf_pot",
+   "ssrc": "Musnad Ahmad 1591; Sahih al-Bukhari 3812; Sahih Muslim 2483",
+   "quotes": [
+    {
+     "ar": "يَدْخُلُ مِنْ هَذَا الْفَجِّ رَجُلٌ مِنْ أَهْلِ الْجَنَّةِ يَأْكُلُ هَذِهِ الْفَضْلَةَ",
+     "en": "From this path a man of the people of Paradise will come in, and he will eat this food that is left.",
+     "by": "The Prophet ﷺ (Musnad Ahmad 1591, graded good)"
+    },
+    {
+     "ar": "مَا سَمِعْتُ النَّبِيَّ ﷺ يَقُولُ لِأَحَدٍ يَمْشِي عَلَى الْأَرْضِ: إِنَّهُ مِنْ أَهْلِ الْجَنَّةِ، إِلَّا لِعَبْدِ اللهِ بْنِ سَلَامٍ",
+     "en": "I never heard the Prophet ﷺ say about anyone walking on the earth that he is of the people of Paradise, except Abdullah ibn Salam.",
+     "by": "Sa'd ibn Abi Waqqas (Sahih al-Bukhari 3812)"
+    }
+   ],
+   "kid": "One day some food was left in the Prophet's ﷺ dish. He said: {q} Who would it be? Sa'd hoped it would be his own brother. Then Abdullah ibn Salam walked in and ate it! Sa'd also said: {q}",
+   "adult": "The Prophet ﷺ ate from a dish of bread and meat broth, and some was left. He said: {q} Sa'd ibn Abi Waqqas hoped that it would be his brother Umayr, but it was Abdullah ibn Salam who came and ate it. Sa'd also said: {q} Other Companions were promised Paradise too; Sa'd was telling what he himself had heard.",
+   "word": [
+    "Paradise",
+    "The beautiful home Allah has made for the believers."
+   ],
+   "think": "How would you feel if you heard such good news?",
+   "pg": ""
+  },
+  {
+   "v": 4,
+   "when": "In Madinah (the books give no year)",
+   "title": "A little boy named Yusuf",
+   "art": "ib_cradle",
+   "ssrc": "Musnad Ahmad 16407",
+   "quotes": [
+    {
+     "ar": "أَجْلَسَنِي رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ فِي حَجْرِهِ وَمَسَحَ عَلَى رَأْسِي وَسَمَّانِي يُوسُفَ",
+     "en": "The Messenger of Allah ﷺ sat me on his lap, stroked my head, and named me Yusuf.",
+     "by": "Yusuf, son of Abdullah (Musnad Ahmad 16407, graded sound)"
+    }
+   ],
+   "kid": "Abdullah had a little son. When the boy grew up, he remembered this: {q}",
+   "adult": "Abdullah's family came from the line of the Prophet Yusuf, peace be upon him, and the Prophet ﷺ gave his little son that name. The son told of it later: {q}",
+   "word": [
+    "Gentle",
+    "Soft and kind."
+   ],
+   "think": "How can you be kind to a small child?",
+   "pg": ""
+  },
+  {
+   "v": 5,
+   "when": "In Madinah (the books give no year)",
+   "title": "Which deed does Allah love most?",
+   "art": "ms_books",
+   "ssrc": "Jami' al-Tirmidhi 3309; Musnad Ahmad 23789",
+   "quotes": [
+    {
+     "ar": "لَوْ نَعْلَمُ أَيَّ الأَعْمَالِ أَحَبَّ إِلَى اللَّهِ لَعَمِلْنَاهُ",
+     "en": "If we knew which deed Allah loves most, we would do it.",
+     "by": "Abdullah and his friends (al-Tirmidhi 3309, graded sound)"
+    }
+   ],
+   "kid": "Abdullah sat with some friends. They said: {q} They were too shy to go and ask. But the Prophet ﷺ sent for them. Allah had sent down a surah, Surat as-Saff, and he read it to them.",
+   "adult": "A few of the Companions were sitting together, and said: {q} None of them dared to get up and ask. The Prophet ﷺ sent for them one by one, and recited to them Surat as-Saff. Abdullah recited it to his students, and they recited it to theirs.",
+   "word": [
+    "Deed",
+    "Something that you do."
+   ],
+   "think": "Which good deed do you love to do?",
+   "pg": ""
   },
   {
    "v": 6,
-   "when": "About 1 AH to 10 AH (worked out: in the Prophet's ﷺ time; the book gives no year)",
-   "pg": "433–435",
+   "when": "In Madinah, in the time of the Prophet ﷺ",
    "title": "The dream of the green garden",
    "art": "sa_pillar",
+   "ssrc": "Sahih al-Bukhari 3813; Sahih Muslim 2484",
    "quotes": [
     {
-     "ar": "أما الطريق التي رأيتها عن شمالك فهي طريق أصحاب الشمال من أهل النار... وأما الطريق التي رأيتها عن يمينك فهي طريق أصحاب اليمين من أهل الجنة... وأما الروضة التي شاقتك بخضرتها ونضرتها فهي الإسلام... وأما العمود الذي في وسطها فهو عمود الدين... وأما الحلقة فهي العروة الوثقى... ولن تزال مستمسكاً بها حتى تموت",
-     "en": "As for the path you saw on your left, it is the path of the people of the left... As for the path you saw on your right, it is the path of the people of the right... As for the garden that delighted you with its greenness and freshness, it is Islam... As for the pillar in its middle, it is the pillar of the religion... As for the ring, it is the firmest handhold... and you will keep holding on to it until you die.",
-     "by": "The Prophet ﷺ"
+     "ar": "تِلْكَ الرَّوْضَةُ الْإِسْلَامُ، وَذَلِكَ الْعَمُودُ عَمُودُ الْإِسْلَامِ، وَتِلْكَ الْعُرْوَةُ عُرْوَةُ الْوُثْقَى، فَأَنْتَ عَلَى الْإِسْلَامِ حَتَّى تَمُوتَ",
+     "en": "That garden is Islam, that pillar is the pillar of Islam, and that handhold is the firmest handhold. You will stay on Islam until you die.",
+     "by": "The Prophet ﷺ (Sahih al-Bukhari 3813)"
+    },
+    {
+     "ar": "وَاللهِ مَا يَنْبَغِي لِأَحَدٍ أَنْ يَقُولَ مَا لَا يَعْلَمُ",
+     "en": "By Allah, nobody should say what he does not know.",
+     "by": "Abdullah (Sahih al-Bukhari 3813)"
     }
    ],
-   "kid": "Abdullah turned to Islam like a thirsty man who finds sweet water. He loved the Qur'an, and his tongue was always moving with its clear verses. He stayed so close to the Prophet ﷺ that he was like his shadow, and he gave himself to working for Paradise. One night, in the time of the Prophet ﷺ, he had a dream. A man came and took his hand. On his left he saw a path, and was about to take it, but the man said: Leave it, it is not for you. On his right was a clear path, and the man said: Take it. It led to a wide garden, very green and beautiful. In the middle stood an iron pillar, with its bottom in the earth and its top in the sky, and at the top a golden ring. The man told him to climb it. He said he could not. A helper came and lifted him up, and he climbed to the very top and held the ring with both hands, and he was still holding it when he woke up. In the morning he told the Prophet ﷺ his dream, and the Prophet ﷺ explained it: {q}",
-   "adult": "Abdullah ibn Salam came to Islam as a thirsty man comes to a delicious spring, devoted himself to the Qur'an so that his tongue was never without moisture from its clear verses, and attached himself to the Prophet ﷺ until he became more constant with him than his shadow, and vowed himself to working for Paradise, until the Messenger of Allah ﷺ gave him glad tidings of it, glad tidings that spread among the noble Companions. He told it later: while I was asleep one night in the time of the Messenger of Allah ﷺ, a man came to me and said: get up. I got up, and he took my hand, and there I was by a path on my left; I was about to take it, and he said: leave it, for it is not for you. I looked, and there was a clear path on my right, and he said: take it. I took it until I came to a lush garden, wide in its sides, very green and wonderfully fresh. In the middle of it was a pillar of iron, its base in the earth and its end in the sky, and at its top a ring of gold. He said to me: climb it. I said: I cannot. Then a servant came and lifted me, and I climbed until I was at the top of the pillar, and took hold of the ring with both hands, and stayed holding it until morning. In the morning I came to the Messenger of Allah ﷺ and told him my dream, and he said: {q}",
+   "kid": "Abdullah had a dream. He was in a wide, green garden. In the middle was a tall pillar that reached the sky, with a handhold at the top. Someone helped him up, and he held on tight! The Prophet ﷺ told him what it meant: {q} Years later, people said he was a man of Paradise. He did not boast. He said: {q} Then he told them about his dream.",
+   "adult": "He dreamed of a wide green garden with an iron pillar in it, its foot in the earth and its top in the sky, and a handhold at the top. He said he could not climb it, but a helper lifted him, and he was told to hold on. He woke up with it still in his hand. The Prophet ﷺ said: {q} Years later, when he heard that people called him a man of Paradise, he said: {q} Then he told of his dream.",
    "word": [
-    "al-'Urwa al-wuthqa",
-    "The firmest handhold: holding on to Islam and faith in Allah, which never breaks."
+    "Handhold",
+    "Something strong to hold on to."
    ],
-   "think": "The Prophet ﷺ said Abdullah would keep holding on to Islam until he died. How can we hold on tight to our faith?"
+   "think": "What helps you to hold on to your faith?",
+   "pg": ""
+  },
+  {
+   "v": 18,
+   "when": "18 AH, after the Prophet's ﷺ time",
+   "title": "Go and learn from him",
+   "art": "ib_school",
+   "ssrc": "Jami' al-Tirmidhi 3804",
+   "quotes": [
+    {
+     "ar": "إِنَّ العِلْمَ وَالإِيمَانَ مَكَانَهُمَا، مَنْ ابْتَغَاهُمَا وَجَدَهُمَا",
+     "en": "Knowledge and faith are in their place. Whoever looks for them will find them.",
+     "by": "Mu'adh ibn Jabal (al-Tirmidhi 3804, graded good)"
+    }
+   ],
+   "kid": "Mu'adh was one of the great teachers. When he was very ill, people asked him for advice. He said: {q} Then he named four people to learn from. One of them was Abdullah ibn Salam!",
+   "adult": "When Mu'adh ibn Jabal was dying, people asked him for advice. He said: {q} He told them to seek knowledge from four men: Abu al-Darda', Salman al-Farisi, Ibn Mas'ud and Abdullah ibn Salam.",
+   "word": [
+    "Knowledge",
+    "What you learn and understand."
+   ],
+   "think": "Who do you like to learn from?",
+   "pg": ""
   },
   {
    "v": 30,
-   "when": "About 11 AH to 43 AH (worked out: after the Prophet's ﷺ time; the book gives no year)",
-   "pg": "433–434",
-   "title": "A man of Paradise",
-   "art": "ms_lamp",
+   "when": "In Madinah, years later",
+   "title": "Come and be my guest",
+   "art": "sl_dates",
+   "ssrc": "Sahih al-Bukhari 7342 and 3814",
    "quotes": [
     {
-     "ar": "الله أعلم بأهل الجنة يا بني",
-     "en": "Allah knows best who the people of Paradise are, my son.",
-     "by": "Abdullah ibn Salam, to Qays"
+     "ar": "انْطَلِقْ إِلَى الْمَنْزِلِ، فَأَسْقِيَكَ فِي قَدَحٍ",
+     "en": "Come to my house, and I will give you a drink in a cup.",
+     "by": "Abdullah (Sahih al-Bukhari 7342)"
     }
    ],
-   "kid": "Years later, a man called Qays told this story. He was sitting in a circle of learning in the Prophet's ﷺ mosque in Madinah. In the circle was an old man whose company made everyone feel calm and at peace. He told them beautiful, moving things. When he got up to leave, people said: Whoever would like to look at a man of Paradise, let him look at this man. Qays asked: Who is he? They said: Abdullah ibn Salam. Qays said to himself: By Allah, I will follow him! He followed him almost to the edge of Madinah, until he went into his house. Qays asked to come in, and Abdullah let him in and asked: What do you need, son of my brother? Qays said: When you left the mosque, I heard people say you are a man of Paradise. I want to know why. Abdullah said: {q} Qays said: Yes, but there must be a reason they said it. So Abdullah told him the dream he had seen in the Prophet's ﷺ time, and what the Prophet ﷺ had said about it.",
-   "adult": "Of these glad tidings there is a story related by Qays ibn Ubada and others. The narrator said: I was sitting in one of the circles of knowledge in the mosque of the Messenger of Allah ﷺ in Madinah, and in the circle was an old man with whom the soul felt at ease and the heart found rest. He began telling the people beautiful, moving things. When he rose, the people said: whoever would like to look at a man of the people of Paradise, let him look at this one. I said: who is this?! They said: Abdullah ibn Salam. I said to myself: by Allah, I will follow him. I followed him, and he went on until he was nearly leaving Madinah, then entered his house. I asked his permission, and he permitted me, and said: what do you need, son of my brother? I said: I heard the people say about you, when you left the mosque: whoever would like to look at a man of the people of Paradise, let him look at this one. So I came after you to find out about you, and to know how people came to know that you are of the people of Paradise. He said: {q} I said: yes... but there must be a reason for what they said. He said: I will tell you its reason. I said: go on, and may Allah reward you with good. Then he told him the dream.",
+   "kid": "A man called Abu Burdah came to Madinah. Abdullah met him and said: {q} It was a cup the Prophet ﷺ had drunk from! He gave him a drink and some dates, and let him pray where the Prophet ﷺ had prayed.",
+   "adult": "Abu Burdah, the son of Abu Musa al-Ash'ari, came to Madinah, and Abdullah met him and said: {q} It was a cup that the Messenger of Allah ﷺ had drunk from. He gave him sawiq, a drink made with ground grain, and dates, and Abu Burdah prayed in the place where the Prophet ﷺ had prayed. Abdullah also warned him to be careful about gifts from a person who owes him money.",
    "word": [
-    "Halqa",
-    "A circle of people sitting together to learn, often in a mosque."
+    "Guest",
+    "Someone who visits your home."
    ],
-   "think": "When people praised him, Abdullah said: Allah knows best. Why is that a good answer?"
+   "think": "What do you like to give to your guests?",
+   "pg": ""
+  },
+  {
+   "v": 35,
+   "when": "In the market (the books give no year)",
+   "title": "A bundle of firewood",
+   "art": "ah_wood",
+   "ssrc": "Siyar 2/419; al-Mu'jam al-Kabir of al-Tabarani 14946",
+   "quotes": [
+    {
+     "ar": "بَلَى، وَلَكِنْ أَرَدْتُ أَنْ أَقْمَعَ الكِبْرَ",
+     "en": "Yes, but I wanted to crush pride.",
+     "by": "Abdullah (Siyar 2/419; graded good in al-Tabarani)"
+    }
+   ],
+   "kid": "Abdullah walked through the market carrying firewood. People were surprised. Had Allah not given him enough money, so that he did not need to do this? He said: {q} He had heard the Prophet ﷺ warn people about pride.",
+   "adult": "He passed through the market with a bundle of firewood on him. Someone asked whether Allah had not given him enough to be free of such work. He said: {q} Then he told them the Prophet's ﷺ warning about even a tiny seed of pride in the heart.",
+   "word": [
+    "Pride",
+    "Thinking you are better than others."
+   ],
+   "think": "What job can you do to help, even if it looks small?",
+   "pg": ""
+  },
+  {
+   "v": 43,
+   "when": "Madinah, 43 AH",
+   "title": "Holding on until the end",
+   "art": "ib_dusk",
+   "ssrc": "Siyar 2/418 and 2/420; al-Isabah 4/104",
+   "quotes": [
+    {
+     "ar": "تَمُوْتُ وَأَنْتَ مُسْتَمْسِكٌ بِالعُرْوَةِ الوُثْقَى",
+     "en": "You will die holding on to the firmest handhold.",
+     "by": "The Prophet ﷺ, about his dream (Siyar 2/418, graded strong)"
+    }
+   ],
+   "kid": "Abdullah died in Madinah, the city where he had first seen the Prophet ﷺ. Long before, the Prophet ﷺ had told him: {q}",
+   "adult": "He died in Madinah in 43 AH, in the time of Mu'awiyah. The historians agree on that year, but the books do not tell us his age. Long before, the Prophet ﷺ had given him this good news: {q}",
+   "word": [
+    "Firm",
+    "Strong, and not letting go."
+   ],
+   "think": "What good thing do you want to keep doing all your life?",
+   "pg": ""
   }
  ],
  "lessons": [
   {
-   "t": "Seek the truth and follow it",
-   "d": "Abdullah studied the Torah and recognised the Prophet ﷺ."
+   "t": "Look for the truth",
+   "d": "He asked questions, listened, and then believed."
   },
   {
-   "t": "Spread the salam",
-   "d": "The first words he heard: spread the salam, give food, pray at night."
+   "t": "Spread peace",
+   "d": "Give salam, share food, keep family ties and pray at night."
   },
   {
-   "t": "Speak the truth, whatever people say",
-   "d": "He told his people the truth, though they insulted him."
+   "t": "Tell the truth, even when it is hard",
+   "d": "He told his people that he was a Muslim."
   },
   {
-   "t": "Hold on to Islam",
-   "d": "The firmest handhold, until you die."
+   "t": "Do not boast",
+   "d": "He said nobody should say what he does not know."
   },
   {
-   "t": "Be humble when praised",
-   "d": "\"Allah knows best who the people of Paradise are.\""
+   "t": "Push away pride",
+   "d": "He carried firewood though he had enough."
   }
  ],
  "quiz": [
   {
-   "q": "What was Abdullah ibn Salam's name before Islam?",
+   "q": "What did Abdullah say about the Prophet's ﷺ face?",
    "o": [
-    "Al-Husayn",
-    "Khalid",
-    "Zayd",
-    "Amr"
-   ],
-   "a": 0,
-   "why": "The Prophet ﷺ renamed him Abdullah."
-  },
-  {
-   "q": "Where was he when he heard the Prophet ﷺ had arrived?",
-   "o": [
-    "In the market",
-    "At the top of a palm tree",
-    "In Makkah",
-    "Asleep"
-   ],
-   "a": 1,
-   "why": "He shouted Allahu akbar from the top of his palm tree."
-  },
-  {
-   "q": "What were the first words he heard the Prophet ﷺ say?",
-   "o": [
-    "Follow me",
-    "Who are you?",
-    "Spread the salam, give food, and pray at night",
-    "Welcome to Madinah"
+    "It looked tired",
+    "It was hidden",
+    "It was not the face of a liar",
+    "It was like his own"
    ],
    "a": 2,
-   "why": "...and you will enter Paradise in peace."
+   "why": "He knew it as soon as he saw him."
   },
   {
-   "q": "What did the Jewish leaders say about him once they heard he was Muslim?",
+   "q": "How many questions did he ask the Prophet ﷺ?",
    "o": [
-    "They praised him more",
-    "They became Muslim",
-    "Nothing",
-    "They called him the worst of them"
+    "Three",
+    "One",
+    "Seven",
+    "Ten"
+   ],
+   "a": 0,
+   "why": "He said only a prophet would know the answers."
+  },
+  {
+   "q": "In his dream, what was the green garden?",
+   "o": [
+    "Madinah",
+    "His palm trees",
+    "A market",
+    "Islam"
    ],
    "a": 3,
-   "why": "A moment before, they had called him their leader and scholar."
+   "why": "The Prophet ﷺ told him what it meant."
   },
   {
-   "q": "What was the golden ring in his dream?",
+   "q": "What name did the Prophet ﷺ give his little son?",
    "o": [
-    "Gold for him",
-    "The firmest handhold",
-    "A wedding ring",
-    "A key to a house"
+    "Musa",
+    "Yusuf",
+    "Umar",
+    "Salman"
    ],
    "a": 1,
-   "why": "The Prophet ﷺ said he would keep holding it until he died."
+   "why": "He sat him on his lap and stroked his head."
+  },
+  {
+   "q": "Why did he carry firewood in the market?",
+   "o": [
+    "He was lost",
+    "He had no food",
+    "To push away pride",
+    "To win a race"
+   ],
+   "a": 2,
+   "why": "He had enough money, but he wanted to stay humble."
   }
  ],
  "order": [
   {
-   "t": "Waiting for the promised Prophet",
-   "y": "Before the Hijra"
+   "t": "Good news in the palm tree",
+   "y": "1 AH"
   },
   {
-   "t": "Allahu akbar from the top of a palm tree",
-   "y": "About 1 AH"
-  },
-  {
-   "t": "Hide me and ask them",
-   "y": "About 1 AH"
+   "t": "Three questions",
+   "y": "1 AH"
   },
   {
    "t": "The dream of the green garden",
    "y": "In the Prophet's ﷺ time"
   },
   {
-   "t": "A man of Paradise",
-   "y": "Years later"
+   "t": "Go and learn from him",
+   "y": "18 AH"
+  },
+  {
+   "t": "Holding on until the end",
+   "y": "43 AH"
   }
  ],
  "orderShow": [
   2,
   4,
+  1,
   0,
-  3,
-  1
+  3
  ]
 }

@@ -4,246 +4,459 @@
  "ar": "أبو أيوب الأنصاري",
  "born": -28,
  "died": 52,
+ "noAge": true,
  "rad": "رضي الله عنه",
- "pages": "64–72",
+ "src": "From Sahih al-Bukhari, Sahih Muslim, the Musnad of Ahmad, the Sira of Ibn Hisham and Siyar A'lam al-Nubala",
+ "tnote": "Written from the classical books, in simple words: Sahih al-Bukhari (428, 3911, 5983 and 6077), Sahih Muslim (2053), the Musnad of Ahmad (17454, 23499, 23560 and 23570), Sunan Abi Dawud (2512), Jami' al-Tirmidhi (2972), Sahih Ibn Hibban (5216), al-Mustadrak (5928), the Sira of Ibn Hisham (volume 1, pages 456–457 and 494–499, and volume 2, page 302) and Siyar A'lam al-Nubala (volume 2, pages 402–412). The early biographers tell how the camel chose the place, but without a sound chain. The meal of bread, meat and dates is sound in Sahih Muslim (2038) without the host's name; the report that names Abu Ayyub is weaker. The story of what he said about Aishah and the story of his long journey have weak chains. The books differ about the year he died (50, 51 or 52 AH) and do not say when he was born.",
  "cover": {
   "art": "ay_cover",
-  "kid": "Meet Abu Ayyub al-Ansari! His real name was Khalid ibn Zayd, from the family of Banu al-Najjar in Madinah. When the Prophet ﷺ arrived in Madinah, Allah chose Abu Ayyub's house, out of all the houses of the Muslims, for the Prophet ﷺ to stay in. That was honour enough! The book's heading says: {q} Come and follow his story, one scene at a time.",
-  "adult": "This great Companion was called Khalid ibn Zayd ibn Kulayb, of Banu al-Najjar. His kunya was Abu Ayyub, and his lineage was to the Ansar. Which of us Muslims does not know Abu Ayyub al-Ansari?! Allah raised his mention in the east and the west, and lifted his standing among people, when He chose his house out of all the houses of the Muslims for the noble Prophet to stay in when he came to Madinah as an emigrant; and that is pride enough for him. The chapter's heading: {q}",
+  "quotes": [],
+  "kid": "Meet Abu Ayyub! His own name was Khalid ibn Zayd. When the Prophet ﷺ came to live in Madinah, he stayed in Abu Ayyub's house. Come and follow his story.",
+  "adult": "Khalid ibn Zayd, known as Abu Ayyub, was of Banu al-Najjar, a family of the Ansar in Madinah. The Prophet ﷺ was his guest until the mosque and its rooms were built. He lived a long life after that, and was buried far away, by the wall of Constantinople.",
   "facts": [
-   "Khalid ibn Zayd",
+   "His own name was Khalid ibn Zayd",
    "Of Banu al-Najjar, the Ansar",
    "The Prophet ﷺ stayed in his house",
-   "Book pages 64–72"
-  ],
-  "quotes": [
-   {
-    "ar": "يدفن تحت أسوار القسطنطينية",
-    "en": "He is buried beneath the walls of Constantinople.",
-    "by": "The heading of the chapter"
-   }
+   "Buried by the wall of Constantinople"
   ]
  },
  "scenes": [
   {
-   "v": 1,
-   "when": "About 1 AH (the Hijra)",
-   "pg": "64–66",
-   "title": "Where the camel knelt",
-   "art": "ay_camel",
+   "v": -1,
+   "when": "Al-Aqabah, before the Hijra",
+   "title": "A promise at al-Aqabah",
+   "art": "aqaba",
+   "ssrc": "The Sira of Ibn Hisham 1/456–457; Siyar 2/405",
    "quotes": [
     {
-     "ar": "دعوها فإنها مأمورة",
-     "en": "Let her go, for she is under orders.",
-     "by": "The Prophet ﷺ (from the books of Seerah; no sound hadith found)"
-    },
-    {
-     "ar": "أقم عندنا يا رسول الله في العدد والعدد والمنعة",
-     "en": "Stay with us, O Messenger of Allah, with our numbers, our weapons and our strength.",
-     "by": "The chiefs of Yathrib"
+     "ar": "شَهِدَ العَقَبَةَ الثَّانِيَةَ",
+     "en": "He was there at the second al-Aqabah.",
+     "by": "Ibn Ishaq (Siyar 2/405)"
     }
    ],
-   "kid": "When the Prophet ﷺ reached Madinah, everyone longed for him to stay in their home. First he stayed more than ten nights in Quba, a village near Madinah, and built the first mosque there. Then he rode on his camel into the city. The chiefs of Madinah stood in her way, one after another, each hoping the Prophet ﷺ would stay with him. They said: {q} The Prophet ﷺ said: {q} The camel walked on, with every eye following her. When she passed a house, its family was sad, and the next family hoped. At last she knelt in an empty space in front of Abu Ayyub's house. But the Prophet ﷺ did not get down. She got up, walked a little, then came back and knelt in the same place again. Abu Ayyub's heart filled with joy. He rushed to welcome the Prophet ﷺ, and carried his things into his house as if he were carrying all the treasures of the world.",
-   "adult": "When the Prophet ﷺ reached Madinah, the hearts of its people received him with the most generous welcome ever given to a visitor; their eyes looked to him with the longing of a lover for a beloved, they opened their hearts to him so he could take their innermost places, and they opened the doors of their houses so he could stay in the finest lodging. But the Messenger first stayed more than ten nights (Sahih al-Bukhari 3906) in Quba (a village about two miles from Madinah), during which he built his mosque, the first mosque founded on taqwa. Then he left it riding his she-camel, and the chiefs of Yathrib stood in his way, each wanting to win the honour of the Messenger of Allah ﷺ staying in his house. They kept blocking the camel, chief after chief, saying: {q} He said to them: {q} The camel went on towards her goal, eyes following her and hearts circling around her. Whenever she passed a home, its people grieved and despair struck them, while hope rose in those next to them. The camel kept on, people walking after her, longing to know the fortunate one, until she reached an open space in front of the house of Abu Ayyub al-Ansari and knelt in it. But the Messenger did not get down from her. She soon jumped up and set off walking, the Messenger loosening her rein for her; then before long she turned back on her tracks and knelt in her first kneeling place. At that, joy flooded the heart of Abu Ayyub al-Ansari. He hurried to the Messenger of Allah to welcome him, carried his belongings in his arms as if he were carrying all the treasures of the world, and went with them into his house.",
+   "kid": "Before the Prophet ﷺ came to Madinah, some of its people met him at a place called al-Aqabah, near Makkah. They promised to help him. Was Abu Ayyub there? Yes! {q}",
+   "adult": "Abu Ayyub became a Muslim before the Hijra. The books do not tell how. They name him among the people of Madinah who gave the Prophet ﷺ their pledge at al-Aqabah: {q}",
    "word": [
-    "Hijra",
-    "The Prophet's ﷺ move from Makkah to Madinah. The Islamic calendar counts its years from it."
+    "Pledge",
+    "A serious promise."
    ],
-   "think": "Everyone wanted the Prophet ﷺ in their home. How would you feel if he chose yours?"
+   "think": "What promise have you kept?",
+   "pg": ""
   },
   {
    "v": 1,
-   "when": "About 1 AH",
-   "pg": "66–67",
-   "title": "Upstairs and downstairs",
-   "art": "ay_jar",
+   "when": "1 AH, the Hijra",
+   "title": "Let the camel go",
+   "art": "ay_camel",
+   "ssrc": "The Sira of Ibn Hisham 1/494–496",
    "quotes": [
     {
-     "ar": "وممّ ذاك يا أبا أيوب؟!",
-     "en": "And why is that, Abu Ayyub?!",
-     "by": "The Prophet ﷺ"
+     "ar": "أَقِمْ عِنْدَنَا فِي الْعَدَدِ وَالْعِدَّةِ وَالْمَنَعَةِ",
+     "en": "Stay with us, where there are many of us, with weapons and protection.",
+     "by": "The people of one clan, as it is told (Ibn Hisham 1/494)"
     },
     {
-     "ar": "هون عليك يا أبا أيوب، إنه أرفق بنا أن نكون في السفل، لكثرة من يغشانا من الناس",
-     "en": "Take it easy, Abu Ayyub. It is easier for us to be downstairs, because of the many people who come to see us.",
-     "by": "The Prophet ﷺ"
-    },
-    {
-     "ar": "ويحك، ماذا صنعنا؟! أيكون رسول الله ﷺ أسفل ونحن أعلى منه؟! أنمشي فوق رسول الله ﷺ؟!",
-     "en": "Woe to us, what have we done?! Is the Messenger of Allah ﷺ to be below while we are above him?! Are we walking above the Messenger of Allah ﷺ?!",
-     "by": "Abu Ayyub, to his wife"
+     "ar": "خَلُّوا سَبِيلَهَا، فَإِنَّهَا مَأْمُورَةٌ",
+     "en": "Leave her way free, for she is under orders.",
+     "by": "The Prophet ﷺ, as it is told (Ibn Hisham 1/494)"
     }
    ],
-   "kid": "Abu Ayyub's house had two floors. He emptied the top floor so the Prophet ﷺ could stay there, but the Prophet ﷺ chose the bottom floor, and Abu Ayyub did as he wished. At night, when Abu Ayyub and his wife went upstairs and shut the door, he turned to her and said: {q} They did not know what to do. They moved to the side of the room that was not above the Prophet ﷺ, and walked only along the edges. They did not sleep all night. In the morning Abu Ayyub told the Prophet ﷺ that neither he nor Umm Ayyub had closed their eyes. The Prophet ﷺ asked: {q} He explained that he was afraid of dropping dust on him, and of being between him and the revelation. The Prophet ﷺ said: {q} So Abu Ayyub obeyed. Then one cold night, a jar of water broke upstairs. Abu Ayyub and Umm Ayyub rushed to soak up the water with their only blanket, so that not a drop would drip down onto the Prophet ﷺ. In the morning Abu Ayyub told him about it, and this time the Prophet ﷺ agreed to move upstairs. The Prophet ﷺ stayed in his house for about seven months, until his mosque and rooms were built.",
-   "adult": "Abu Ayyub's house was made of a lower floor with an upper floor above it. He emptied the upper floor of his belongings and his family's so the Messenger of Allah could stay in it, but the Prophet ﷺ preferred the lower floor; Abu Ayyub obeyed and lodged him where he liked. When night came and the Messenger ﷺ went to bed, Abu Ayyub and his wife went up to the upper floor, and as soon as they had shut its door on themselves, Abu Ayyub turned to his wife and said: {q} Are we to come between the Prophet and the revelation?! Then we are surely ruined. The couple were bewildered, not knowing what to do, and were only somewhat calmed when they moved to the side of the upper floor that was not above the Messenger of Allah ﷺ, keeping to it and walking only on the edges, away from the middle. In the morning Abu Ayyub said to the Prophet: by Allah, neither I nor Umm Ayyub closed an eye last night. He said: {q} He said: I remembered that I was on top of a house that you were under, and that if I moved, dust would scatter on you and hurt you; and that I was between you and the revelation. The Messenger said: {q} (Meaning: because of the many people who visit us and call on us.) Abu Ayyub said: so I obeyed the command of the Messenger of Allah ﷺ, until one cold night a jar of ours broke and its water spilled in the upper floor. Umm Ayyub and I rose to the water, and we had only one velvet cloth that we used as a blanket, and we dried the water with it, fearing it would reach the Messenger of Allah ﷺ. In the morning I went to the Messenger and said: may my father and mother be your ransom, I hate to be above you and you below me; and I told him about the jar. He agreed, went up to the upper floor, and Umm Ayyub and I came down to the lower. The Prophet ﷺ stayed in Abu Ayyub's house about seven months, until the building of his mosque was finished on the empty land where the camel had knelt, and he moved to the rooms built around the mosque for him and his wives. So he became a neighbour of Abu Ayyub, and what noble neighbours they were.",
+   "kid": "The Prophet ﷺ rode into Madinah on his camel. Everyone wanted him as a guest! One family after another said: {q} It is told that he answered: {q} The camel knelt, got up, walked a little, and came back to the same place. Abu Ayyub picked up the Prophet's ﷺ bags and took them home.",
+   "adult": "The early biographers tell that clan after clan stopped the Prophet ﷺ on his way into Madinah and said: {q} To each he answered: {q} The camel knelt on a piece of ground where dates were dried, which later became the mosque. She rose, went a little way, then came back and knelt again. Abu Ayyub carried the bags into his house.",
    "word": [
-    "Adab",
-    "Good manners and respect, especially towards people who deserve honour."
+    "Hijra",
+    "The Prophet's ﷺ move from Makkah to Madinah."
    ],
-   "think": "Abu Ayyub would not even walk above the Prophet ﷺ. How do we show respect to people we love?"
+   "think": "How would you get your home ready for a guest?",
+   "pg": ""
+  },
+  {
+   "v": 1,
+   "when": "The same day",
+   "title": "This is my door",
+   "art": "zh_door",
+   "ssrc": "Sahih al-Bukhari 3911 and 428",
+   "quotes": [
+    {
+     "ar": "أَيُّ بُيُوتِ أَهْلِنَا أَقْرَبُ",
+     "en": "Which of the houses of our family is nearest?",
+     "by": "The Prophet ﷺ (Sahih al-Bukhari 3911)"
+    },
+    {
+     "ar": "أَنَا يَا نَبِيَّ اللهِ، هَذِهِ دَارِي وَهَذَا بَابِي",
+     "en": "Mine, Prophet of Allah! This is my house, and this is my door.",
+     "by": "Abu Ayyub (Sahih al-Bukhari 3911)"
+    },
+    {
+     "ar": "قُومَا عَلَى بَرَكَةِ اللهِ",
+     "en": "Come, both of you, with the blessing of Allah.",
+     "by": "Abu Ayyub (Sahih al-Bukhari 3911)"
+    }
+   ],
+   "kid": "The Prophet ﷺ stopped beside Abu Ayyub's house. He asked: {q} Abu Ayyub said: {q} The Prophet ﷺ asked him to get a place ready for them to rest. Then Abu Ayyub said to him and Abu Bakr: {q}",
+   "adult": "Anas tells that the Prophet ﷺ stopped beside Abu Ayyub's house and asked: {q} Banu al-Najjar were relatives of his grandfather. Abu Ayyub answered: {q} The Prophet ﷺ told him to go and prepare a place to rest. Then Abu Ayyub said to him and Abu Bakr: {q}",
+   "word": [
+    "Guest",
+    "Someone who visits or stays in your home."
+   ],
+   "think": "What kind words do you say at your door?",
+   "pg": ""
+  },
+  {
+   "v": 1,
+   "when": "At night in the house",
+   "title": "Above his head",
+   "art": "aj_house",
+   "ssrc": "Sahih Muslim 2053",
+   "quotes": [
+    {
+     "ar": "نَمْشِي فَوْقَ رَأْسِ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ",
+     "en": "We are walking above the head of the Messenger of Allah ﷺ!",
+     "by": "Abu Ayyub (Sahih Muslim 2053)"
+    },
+    {
+     "ar": "السُّفْلُ أَرْفَقُ",
+     "en": "Downstairs is easier.",
+     "by": "The Prophet ﷺ (Sahih Muslim 2053)"
+    },
+    {
+     "ar": "لَا أَعْلُو سَقِيفَةً أَنْتَ تَحْتَهَا",
+     "en": "I will not go up on a roof that you are under.",
+     "by": "Abu Ayyub (Sahih Muslim 2053)"
+    }
+   ],
+   "kid": "The Prophet ﷺ stayed downstairs, and Abu Ayyub's family slept upstairs. One night Abu Ayyub woke up and said: {q} They moved over and slept at the side. The Prophet ﷺ told him: {q} But Abu Ayyub said: {q} So they changed places.",
+   "adult": "The Prophet ﷺ took the lower floor and the family the upper one. One night Abu Ayyub woke with a thought: {q} They moved aside and spent the night at one edge. When he spoke of it, the Prophet ﷺ said: {q} Ibn Ishaq adds the reason: many people came to visit him. Abu Ayyub answered: {q} So the Prophet ﷺ moved upstairs and the family came down.",
+   "word": [
+    "Respect",
+    "Showing that someone matters to you."
+   ],
+   "think": "How do you show respect at home?",
+   "pg": ""
+  },
+  {
+   "v": 1,
+   "when": "In the same house",
+   "title": "The spilled water",
+   "art": "ay_jar",
+   "ssrc": "Musnad Ahmad 23570; the Sira of Ibn Hisham 1/499",
+   "quotes": [
+    {
+     "ar": "فَقُمْتُ أَنَا وَأُمُّ أَيُّوبَ بِقَطِيفَةٍ لَنَا نَتْبَعُ الْمَاءَ",
+     "en": "So Umm Ayyub and I got up with a thick cloth of ours, to follow the water.",
+     "by": "Abu Ayyub (Musnad Ahmad 23570, graded sound)"
+    },
+    {
+     "ar": "إِنَّهُ لَيْسَ يَنْبَغِي أَنْ نَكُونَ فَوْقَكَ",
+     "en": "It is not right that we should be above you.",
+     "by": "Abu Ayyub (Musnad Ahmad 23570, graded sound)"
+    }
+   ],
+   "kid": "Once some water spilled upstairs. What if it dripped on the Prophet ﷺ? Abu Ayyub said: {q} Umm Ayyub was his wife. It is told that the cloth was their only blanket! Then he went down and said: {q}",
+   "adult": "Another report tells of water spilled on the upper floor while the Prophet ﷺ was below. Abu Ayyub said: {q} In the telling of Ibn Ishaq a big jar had broken, and the cloth was the only blanket they had. He went down and said: {q} The Prophet ﷺ had his things moved up, and his things were few.",
+   "word": [
+    "Careful",
+    "Trying not to harm anyone."
+   ],
+   "think": "What do you do when you spill something?",
+   "pg": ""
+  },
+  {
+   "v": 1,
+   "when": "At supper",
+   "title": "I dislike what you dislike",
+   "art": "sd_bowl",
+   "ssrc": "Sahih Muslim 2053; Musnad Ahmad 23570",
+   "quotes": [
+    {
+     "ar": "أَحَرَامٌ هُوَ",
+     "en": "Is it forbidden?",
+     "by": "Abu Ayyub (Sahih Muslim 2053)"
+    },
+    {
+     "ar": "لَا. وَلَكِنِّي أَكْرَهُهُ",
+     "en": "No, but I do not like it.",
+     "by": "The Prophet ﷺ (Sahih Muslim 2053)"
+    },
+    {
+     "ar": "فَإِنِّي أَكْرَهُ مَا تَكْرَهُ",
+     "en": "Then I dislike what you dislike.",
+     "by": "Abu Ayyub (Sahih Muslim 2053)"
+    }
+   ],
+   "kid": "Abu Ayyub's family cooked for the Prophet ﷺ. One day the food had garlic in it, and it came back untouched. Abu Ayyub was worried. He asked: {q} The Prophet ﷺ said: {q} Abu Ayyub said: {q}",
+   "adult": "He used to send food to the Prophet ﷺ, and when the dish came back he ate from the place his fingers had touched. One day it held garlic and had not been eaten. Abu Ayyub hurried to him and asked: {q} The answer was: {q} He said: {q} A report in the Musnad, about onions, gives the reason: an angel used to come to the Prophet ﷺ. He told them that they could eat it.",
+   "word": [
+    "Dislike",
+    "Not to like something."
+   ],
+   "think": "What would you cook for a guest you love?",
+   "pg": ""
   },
   {
    "v": 5,
-   "when": "About 1 AH to 10 AH (the book gives no date)",
-   "pg": "68–70",
-   "title": "Bread, meat and dates",
-   "art": "sl_dates",
+   "when": "In Madinah, about 5 or 6 AH",
+   "title": "That is a lie",
+   "art": "al_necklace",
+   "ssrc": "The Sira of Ibn Hisham 2/302",
    "quotes": [
     {
-     "ar": "ما أخرجكما هذه الساعة؟!",
-     "en": "What brought you both out at this hour?!",
-     "by": "The Prophet ﷺ · a weak report"
+     "ar": "بَلَى، وَذَلِكَ الْكَذِبُ",
+     "en": "Yes, and that is a lie.",
+     "by": "Abu Ayyub, as it is told (Ibn Hisham 2/302)"
     },
     {
-     "ar": "وأنا والذي نفسي بيده ما أخرجني غير ذلك، قوما معي",
-     "en": "And I, by the One in whose hand my soul is, nothing brought me out but that. Come with me.",
-     "by": "The Prophet ﷺ · a weak report"
-    },
-    {
-     "ar": "يا نبي الله ليس هذا بالوقت الذي كنت تجيء فيه",
-     "en": "Prophet of Allah, this is not the time you usually come.",
-     "by": "Abu Ayyub"
-    },
-    {
-     "ar": "خبز، ولحم، وتمر، وبسر، ورطب!!!",
-     "en": "Bread, and meat, and dried dates, and unripe dates, and fresh dates!!!",
-     "by": "The Prophet ﷺ · a weak report"
-    },
-    {
-     "ar": "والذي نفسي بيده إن هذا هو النعيم الذي تسألون عنه يوم القيامة، فإذا أصبتم مثل هذا فضربتم بأيديكم فيه فقولوا: بسم الله، فإذا شبعتم فقولوا: الحمد لله الذي هو أشبعنا وأنعم علينا فأفضل",
-     "en": "By the One in whose hand my soul is, this is the blessing you will be asked about on the Day of Judgement. So when you get something like this and put your hands to it, say: Bismillah. And when you are full, say: Praise be to Allah, who has filled us, and blessed us, and been generous to us.",
-     "by": "The Prophet ﷺ · a weak report"
+     "ar": "فَعَائِشَةُ وَاَللَّهِ خَيْرٌ مِنْكَ",
+     "en": "Then Aishah, by Allah, is better than you.",
+     "by": "Abu Ayyub, as it is told (Ibn Hisham 2/302)"
     }
    ],
-   "kid": "Ibn Abbas told this story. One very hot midday, Abu Bakr went out to the mosque, and Umar saw him and asked why he was out at that hour. Abu Bakr said: Only because I am so hungry. Umar said: By Allah, that is why I came out too. Then the Prophet ﷺ came out to them and asked: {q} They said: Only hunger. He said: {q} They went to Abu Ayyub's house. Abu Ayyub used to save food for the Prophet ﷺ every day. Umm Ayyub welcomed them, and Abu Ayyub came running from his palm trees nearby, saying: {q} He cut a bunch with dried, unripe and fresh dates on it, and cooked a young goat. When the food was ready, the Prophet ﷺ put some meat in a loaf. When they had eaten and were full, he said: {q} His eyes filled with tears, and he said: {q}",
-   "adult": "Ibn Abbas related: Abu Bakr went out at midday in the great heat to the mosque, and Umar saw him and said: Abu Bakr, what brought you out at this hour?! He said: nothing brought me out but the severity of hunger that I feel. Umar said: and I, by Allah, nothing brought me out but that. While they were like that, the Messenger of Allah ﷺ came out to them and said: {q} They said: by Allah, nothing brought us out but the severity of hunger we find in our stomachs. He said: {q} They set off and came to the door of Abu Ayyub al-Ansari. Abu Ayyub used to save food for the Messenger of Allah ﷺ every day; if he was late and did not come to him in time, he fed it to his family. When they reached the door, Umm Ayyub came out and said: welcome to the Prophet of Allah and whoever is with him. The Prophet said: where is Abu Ayyub? Abu Ayyub heard the Prophet's voice while he was working in palms nearby, and came hurrying, saying: welcome to the Messenger of Allah and whoever is with him. Then he said: {q} He said: you are right. Then he cut a cluster from his palms with dried dates, fresh dates and unripe dates in it (busr is dates not fully ripe). The Prophet said: I did not want you to cut this; why did you not pick some of its dates for us? He said: O Messenger of Allah, I wanted you to eat of its dried dates, fresh dates and unripe dates; and I will slaughter for you too. He said: if you slaughter, do not slaughter one that gives milk. He slaughtered a young goat and said to his wife: make bread for us, for you know baking best. He cooked half of it and grilled the other half. When the food was ready and set before the Prophet and his two companions, the Messenger took a piece of the goat, put it in a loaf. When they had eaten and were full, the Prophet ﷺ said: {q} His eyes filled with tears, and he said: {q} (The report that names Abu Ayyub is weak. Sahih Muslim 2038 tells of a meal like this with another man of the Ansar.)",
+   "kid": "Some people told a lie about Aishah, the Prophet's ﷺ wife. Umm Ayyub asked her husband if he had heard it. It is told that he said: {q} He asked her, would you do such a thing? She said no, by Allah! He said: {q}",
+   "adult": "When a false story about Aishah was going round, Umm Ayyub asked her husband whether he had heard it. It is told that he said: {q} He asked if she herself would do such a thing. She said: no, by Allah. He said: {q} Later the Qur'an cleared Aishah's name.",
    "word": [
-    "Ni'ma",
-    "A blessing from Allah. We will be asked about how we used our blessings."
+    "Rumour",
+    "A story people pass on without knowing if it is true."
    ],
-   "think": "The Prophet ﷺ taught us to say Bismillah and Alhamdulillah. When will you remember to say them today?"
+   "think": "What can you say when someone tells a bad story about another person?",
+   "pg": ""
+  },
+  {
+   "v": 8,
+   "when": "In Madinah (the year is not told)",
+   "title": "Bread, meat and dates",
+   "art": "sl_dates",
+   "ssrc": "Sahih Ibn Hibban 5216; Sahih Muslim 2038",
+   "quotes": [
+    {
+     "ar": "إِذَا أَصَبْتُمْ مِثْلَ هَذَا, فَضَرَبْتُمْ بِأَيْدِيكُمْ, فَقُولُوا: بِسْمِ اللَّهِ, وَإِذَا شَبِعْتُمْ, فَقُولُوا: الْحَمْدُ لِلَّهِ الَّذِي هُوَ أَشْبَعَنَا, وَأَنْعَمَ عَلَيْنَا وَأَفْضَلَ",
+     "en": "When you are given something like this and reach out your hands, say: In the name of Allah. And when you are full, say: Praise be to Allah, who has filled us, and blessed us and been generous.",
+     "by": "The Prophet ﷺ, as it is told (Ibn Hibban 5216, a weaker report)"
+    }
+   ],
+   "kid": "It is told that one hot day the Prophet ﷺ, Abu Bakr and Umar were all hungry. They went to Abu Ayyub's house. He ran to them from his palm trees and brought three kinds of dates. Then there was bread and meat. The Prophet ﷺ taught them: {q}",
+   "adult": "Ibn Abbas tells that hunger brought Abu Bakr, Umar and then the Prophet ﷺ out at midday, and they went to Abu Ayyub. He cut a bunch with dry, fresh and unripe dates, so that they could choose, and a meal of meat and bread was made. The Prophet ﷺ said: {q} One narrator of this report was called weak. Sahih Muslim has a meal like it, at the house of a man of the Ansar who is not named.",
+   "word": [
+    "Blessing",
+    "A good thing that Allah gives us."
+   ],
+   "think": "What do you say before and after you eat?",
+   "pg": ""
+  },
+  {
+   "v": 10,
+   "when": "Words he passed on",
+   "title": "The one who says salam first",
+   "art": "halaqa",
+   "ssrc": "Sahih al-Bukhari 6077 and 5983",
+   "quotes": [
+    {
+     "ar": "وَخَيْرُهُمَا الَّذِي يَبْدَأُ بِالسَّلَامِ",
+     "en": "And the better of the two is the one who starts with the salam.",
+     "by": "The Prophet ﷺ (Sahih al-Bukhari 6077)"
+    }
+   ],
+   "kid": "Abu Ayyub taught others what he had heard. The Prophet ﷺ said that a Muslim must not stop talking to his brother for more than three nights, when they meet and both turn away. {q}",
+   "adult": "Many people learned hadith from Abu Ayyub. One is that a man may not keep away from his brother for more than three nights, each turning aside when they meet. {q} Another is the answer to a man who asked for a deed that leads to Paradise: to worship Allah alone, pray, give zakah and keep family ties.",
+   "word": [
+    "Salam",
+    "The greeting of peace."
+   ],
+   "think": "Who could you say salam to first?",
+   "pg": ""
+  },
+  {
+   "v": 46,
+   "when": "On a journey by sea (the year is not told)",
+   "title": "A mother and her child",
+   "art": "am2_ship",
+   "ssrc": "Musnad Ahmad 23499",
+   "quotes": [
+    {
+     "ar": "مَنْ فَرَّقَ بَيْنَ وَالِدَةٍ وَوَلَدِهَا فَرَّقَ اللهُ بَيْنَهُ وَبَيْنَ الْأَحِبَّةِ يَوْمَ الْقِيَامَةِ",
+     "en": "Whoever parts a mother and her child, Allah will part him from those he loves on the Day of Rising.",
+     "by": "The Prophet ﷺ (Musnad Ahmad 23499, graded good)"
+    }
+   ],
+   "kid": "Years later Abu Ayyub was away with an army. He saw a woman crying. She had been taken away from her child! He took the child by the hand and put that little hand in hers. Someone asked him why. He said he had heard the Prophet ﷺ say: {q}",
+   "adult": "On a campaign by sea, in the years after the Prophet ﷺ, he passed some captives and saw a woman weeping. They told him that she had been parted from her child. He took the child's hand and placed it in hers. When the commander asked why he had done so, he said that he had heard the Prophet ﷺ say: {q}",
+   "word": [
+    "Mercy",
+    "Being kind to someone who is in trouble."
+   ],
+   "think": "How can you help someone who is crying?",
+   "pg": ""
+  },
+  {
+   "v": 47,
+   "when": "To Egypt (the year is not told)",
+   "title": "A long ride for one hadith",
+   "art": "sz_road",
+   "ssrc": "Musnad Ahmad 17454",
+   "quotes": [
+    {
+     "ar": "مَنْ سَتَرَ مُؤْمِنًا فِي الدُّنْيَا عَلَى عَوْرَةٍ سَتَرَهُ اللهُ يَوْمَ الْقِيَامَةِ",
+     "en": "Whoever covers a fault of a believer in this world, Allah will cover him on the Day of Rising.",
+     "by": "The Prophet ﷺ (Musnad Ahmad 17454; these words are sound through other chains)"
+    }
+   ],
+   "kid": "It is told that Abu Ayyub rode all the way from Madinah to Egypt to ask about one saying. His friend Uqbah had heard it too. Uqbah told him: {q} Abu Ayyub turned round and rode home!",
+   "adult": "It is told, with a broken chain, that he rode to Egypt to ask Uqbah ibn Amir about one hadith, because only the two of them were left who had heard it. Uqbah said: {q} Then Abu Ayyub went back to Madinah, without even unpacking his camel.",
+   "word": [
+    "Hadith",
+    "A report of what the Prophet ﷺ said or did."
+   ],
+   "think": "How far would you go to learn something true?",
+   "pg": ""
+  },
+  {
+   "v": 50,
+   "when": "In his old age",
+   "title": "Light or heavy",
+   "art": "ib_stirrup",
+   "ssrc": "Siyar 2/404–405",
+   "quotes": [
+    {
+     "ar": "لاَ أَجِدُنِي إِلاَّ خَفِيْفاً أَوْ ثَقِيْلاً",
+     "en": "I find that I am only ever light or heavy.",
+     "by": "Abu Ayyub, as it is told (Siyar 2/405)"
+    }
+   ],
+   "kid": "Abu Ayyub had been at Badr and at every battle beside the Prophet ﷺ. Even many years later he did not stay at home. The Qur'an says to go out, light or heavy. He said: {q} He meant that he had no excuse!",
+   "adult": "He was at Badr, Uhud, the Trench and all the battles of the Prophet ﷺ, and it is told that he hardly missed a campaign after that. He used to recite the verse of Surat al-Tawbah (9:41) that tells the believers to go out, light and heavy, and say: {q} He meant that the verse left him no excuse.",
+   "word": [
+    "Excuse",
+    "A reason for not doing something."
+   ],
+   "think": "What good thing do you do even when you are tired?",
+   "pg": ""
   },
   {
    "v": 52,
-   "when": "About 49 AH to 52 AH (worked out: Mu'awiyah's time; the book gives no year)",
-   "pg": "71–72",
-   "title": "Beneath the walls of Constantinople",
+   "when": "About 50 to 52 AH",
+   "title": "By the wall of Constantinople",
    "art": "ay_walls",
+   "ssrc": "Musnad Ahmad 23560; Sunan Abi Dawud 2512; al-Mustadrak 5928",
    "quotes": [
     {
-     "ar": "اقرأ عني السلام على جنود المسلمين، وقل لهم: يوصيكم أبو أيوب أن توغلوا في أرض العدو إلى أبعد غاية، وأن تحملوه معكم، وأن تدفنوه تحت أقدامكم عند أسوار القسطنطينية",
-     "en": "Give my salam to the Muslim soldiers, and tell them: Abu Ayyub asks you to go deep into the enemy's land, as far as you can, and to carry him with you, and to bury him beneath your feet at the walls of Constantinople.",
-     "by": "Abu Ayyub"
+     "ar": "مَنْ مَاتَ لَا يُشْرِكُ بِاللهِ شَيْئًا دَخَلَ الْجَنَّةَ",
+     "en": "Whoever dies without joining anything with Allah will enter Paradise.",
+     "by": "The Prophet ﷺ, told by Abu Ayyub (Musnad Ahmad 23560, graded sound)"
     }
    ],
-   "kid": "Abu Ayyub spent his whole life striving for Allah. It is said that, from the time of the Prophet ﷺ until the time of Mu'awiyah, he never stayed behind from any battle unless he was busy in another. His last journey was with the army Mu'awiyah sent to open Constantinople, a great city by the sea. Abu Ayyub was an old man of nearly eighty, but that did not stop him from crossing the sea for Allah. Soon he became very ill and could not fight. The army's leader, Yazid, visited him and asked: Do you need anything, Abu Ayyub? He said: {q} Then he passed away. The Muslim soldiers did as he asked. They carried him with them, charging the enemy again and again, until they reached the walls of Constantinople, and there they dug a grave and buried him. May Allah have mercy on Abu Ayyub al-Ansari.",
-   "adult": "These are some pictures of Abu Ayyub al-Ansari's life in peace; if you could see some pictures of his life in war, you would see wonders. Abu Ayyub lived all his life fighting in Allah's way, until it was said that he never stayed behind from a battle the Muslims fought, from the time of the Messenger until the time of Mu'awiyah, unless he was busy with another. His last campaign was when Mu'awiyah prepared an army under the command of his son Yazid to open Constantinople. Abu Ayyub was then an old man nearing eighty, but that did not stop him from joining under Yazid's banner and sailing the waves of the sea fighting in the way of Allah. But not long after engaging the enemy, Abu Ayyub fell ill with an illness that kept him from continuing the fight. Yazid came to visit him and asked: do you need anything, Abu Ayyub? He said: {q} And he breathed his last pure breaths. The Muslim soldiers answered the wish of the companion of the Messenger of Allah ﷺ: they charged the enemy's soldiers again and again until they reached the walls of Constantinople, carrying Abu Ayyub with them, and there they dug him a grave and laid him in it. May Allah have mercy on Abu Ayyub al-Ansari: he refused to die anywhere but on the backs of fine horses, fighting in the way of Allah, at an age near eighty.",
+   "kid": "On his last journey Abu Ayyub went with an army to Constantinople, a great city that is now called Istanbul. There he became ill. He told the people one more thing he had heard from the Prophet ﷺ: {q} Then he died, and they buried him near the city wall, as he had asked.",
+   "adult": "In the time of Mu'awiyah he went with the army to Constantinople, today Istanbul, and fell ill there. He asked to be carried forward and buried where the army stood, at the foot of the city wall, and for a debt of his to be paid. Then he said that he would tell them a hadith which he would not have told but for the state he was in: {q} A man who was there said that what he asked for was done.",
    "word": [
-    "Jihad",
-    "Striving hard for the sake of Allah."
+    "Paradise",
+    "The garden of Allah, where there is no sadness."
    ],
-   "think": "Abu Ayyub was nearly eighty and still went with the army. What does that show about him?"
+   "think": "What would you like people to learn from you?",
+   "pg": ""
   }
  ],
  "lessons": [
   {
-   "t": "Welcome guests with joy",
-   "d": "Abu Ayyub carried the Prophet's ﷺ things as if they were the treasures of the world."
+   "t": "Open your door",
+   "d": "He said: this is my house, and this is my door."
   },
   {
    "t": "Show respect",
-   "d": "He would not even walk above the Prophet ﷺ."
+   "d": "He would not stay above the Prophet ﷺ."
   },
   {
-   "t": "Say Bismillah and Alhamdulillah",
-   "d": "Food is a blessing we will be asked about."
+   "t": "Do not pass on bad stories",
+   "d": "He said at once that it was a lie."
   },
   {
-   "t": "Share your food",
-   "d": "Abu Ayyub happily fed the Prophet ﷺ and his companions."
+   "t": "Be the first to say salam",
+   "d": "He passed on this hadith."
   },
   {
-   "t": "Never too old to strive",
-   "d": "At nearly eighty, he still went out for Allah."
+   "t": "Help those who are sad",
+   "d": "He gave a crying mother her child back."
   }
  ],
  "quiz": [
   {
-   "q": "Where did the Prophet's ﷺ camel kneel?",
+   "q": "What did Abu Ayyub say when the Prophet ﷺ asked for the nearest house?",
    "o": [
-    "At the Ka'bah",
-    "In front of Abu Ayyub's house",
-    "In Quba",
-    "At the market"
-   ],
-   "a": 1,
-   "why": "She knelt in front of Abu Ayyub's house, twice."
-  },
-  {
-   "q": "What did Abu Ayyub and Umm Ayyub do when the jar broke?",
-   "o": [
-    "Dried the water with their only blanket",
-    "Went to sleep",
-    "Called for help",
-    "Left the house"
-   ],
-   "a": 0,
-   "why": "They did not want a drop to fall on the Prophet ﷺ."
-  },
-  {
-   "q": "What should we say when we start eating?",
-   "o": [
-    "Alhamdulillah",
-    "Amin",
-    "Bismillah",
-    "Nothing"
+    "My house is full",
+    "Ask my neighbour",
+    "This is my house, and this is my door",
+    "Come back tomorrow"
    ],
    "a": 2,
-   "why": "The Prophet ﷺ said: say Bismillah, and when you are full, say Alhamdulillah."
+   "why": "Al-Bukhari tells it."
   },
   {
-   "q": "Why would Abu Ayyub not walk above the Prophet ﷺ?",
+   "q": "Why did he not want to sleep upstairs?",
    "o": [
-    "Out of respect for him",
-    "It was cold",
-    "It was noisy",
-    "The roof was broken"
+    "The Prophet ﷺ was below him",
+    "It was too cold",
+    "The stairs were broken",
+    "He could not sleep"
    ],
    "a": 0,
-   "why": "He would not even walk above the Prophet ﷺ."
+   "why": "He did not want to walk above his head."
+  },
+  {
+   "q": "What did he and Umm Ayyub use to follow the spilled water?",
+   "o": [
+    "A bucket",
+    "A thick cloth",
+    "A broom",
+    "A bowl"
+   ],
+   "a": 1,
+   "why": "They did not want it to drip on the Prophet ﷺ."
+  },
+  {
+   "q": "When two people are not talking, who is the better one?",
+   "o": [
+    "The older one",
+    "The stronger one",
+    "The one who walks away",
+    "The one who says salam first"
+   ],
+   "a": 3,
+   "why": "It is in Sahih al-Bukhari."
   },
   {
    "q": "Where was Abu Ayyub buried?",
    "o": [
-    "In Madinah",
-    "Beneath the walls of Constantinople",
     "In Makkah",
-    "In Damascus"
+    "By the wall of Constantinople",
+    "In Egypt",
+    "Beside Uhud"
    ],
    "a": 1,
-   "why": "The soldiers carried him there, as he had asked."
+   "why": "He had asked for it."
   }
  ],
  "order": [
   {
-   "t": "Where the camel knelt",
-   "y": "About 1 AH"
+   "t": "A promise at al-Aqabah",
+   "y": "Before the Hijra"
   },
   {
-   "t": "Upstairs and downstairs",
-   "y": "About 1 AH"
+   "t": "This is my door",
+   "y": "1 AH"
   },
   {
-   "t": "Bread, meat and dates",
-   "y": "In Madinah"
+   "t": "That is a lie",
+   "y": "About 5 or 6 AH"
   },
   {
-   "t": "Beneath the walls of Constantinople",
-   "y": "About 52 AH"
+   "t": "A mother and her child",
+   "y": "After the Prophet's ﷺ time"
+  },
+  {
+   "t": "By the wall of Constantinople",
+   "y": "About 50 to 52 AH"
   }
  ],
  "orderShow": [
   2,
+  4,
   0,
   3,
   1

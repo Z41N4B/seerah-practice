@@ -11,8 +11,8 @@
   "kid": "This is the story of the Prophet ﷺ, told through the Companions who were with him. In each scene you meet one of them: a boy who looked after sheep, a young archer, a mother waiting for news, a soldier holding a banner. Put together, their stories follow the life of the Prophet ﷺ from Makkah to Madinah. Come and follow it, one scene at a time.",
   "adult": "These are the scenes from the Companions' stories in which they are with the Prophet ﷺ, set in time order. Together they tell the Seerah through the people who lived it beside him: in Makkah before and after the revelation, on the Hijra, and in Madinah up to his last years. Each scene is retold from that Companion's story, and its date is worked out from what the story tells, so the dates are approximate.",
   "facts": [
-   "474 scenes",
-   "From 116 Companions' stories",
+   "505 scenes",
+   "From 117 Companions' stories",
    "In time order"
   ],
   "quotes": []
@@ -1863,6 +1863,32 @@
    "think": "What promise is important to you?"
   },
   {
+   "from": "muadh",
+   "fi": 0,
+   "fname": "Mu'adh ibn Jabal",
+   "v": -1,
+   "when": "Al-Aqabah, before the Hijra",
+   "art": "aqaba",
+   "parts": null,
+   "title": "A young man at al-Aqabah",
+   "pg": "",
+   "ssrc": "Siyar 1/444–445; the Sira of Ibn Hisham 1/464",
+   "quotes": [
+    {
+     "ar": "شَهِدَ العَقَبَةَ شَابّاً أَمْرَدَ",
+     "en": "He was at al-Aqabah as a young man whose beard had not yet grown.",
+     "by": "al-Dhahabi (Siyar 1/444)"
+    }
+   ],
+   "kid": "Mu'adh became Muslim when he was about eighteen. He went with more than seventy people of Madinah to meet the Prophet ﷺ near Makkah, and made a promise to him. {q}",
+   "adult": "It is told that Mu'adh became Muslim at eighteen. All the books count him among the seventy or so people of Madinah who gave their pledge to the Prophet ﷺ at al-Aqabah. al-Dhahabi says: {q}",
+   "word": [
+    "Pledge",
+    "A serious promise."
+   ],
+   "think": "What good promise could a young person make?"
+  },
+  {
    "from": "abbas-am",
    "fi": 0,
    "fname": "Al-Abbas ibn Abd al-Muttalib",
@@ -2118,78 +2144,206 @@
   },
   {
    "from": "abu-ayyub",
-   "fi": 0,
+   "fi": 1,
    "fname": "Abu Ayyub al-Ansari",
    "v": 1,
-   "when": "About 1 AH (the Hijra)",
+   "when": "1 AH, the Hijra",
    "art": "ay_camel",
    "parts": [
     {
      "v": 1,
-     "when": "About 1 AH (the Hijra)",
-     "pg": "64–66",
-     "title": "Where the camel knelt",
+     "when": "1 AH, the Hijra",
+     "title": "Let the camel go",
      "art": "ay_camel",
+     "ssrc": "The Sira of Ibn Hisham 1/494–496",
      "quotes": [
       {
-       "ar": "دعوها فإنها مأمورة",
-       "en": "Let her go, for she is under orders.",
-       "by": "The Prophet ﷺ (from the books of Seerah; no sound hadith found)"
+       "ar": "أَقِمْ عِنْدَنَا فِي الْعَدَدِ وَالْعِدَّةِ وَالْمَنَعَةِ",
+       "en": "Stay with us, where there are many of us, with weapons and protection.",
+       "by": "The people of one clan, as it is told (Ibn Hisham 1/494)"
       },
       {
-       "ar": "أقم عندنا يا رسول الله في العدد والعدد والمنعة",
-       "en": "Stay with us, O Messenger of Allah, with our numbers, our weapons and our strength.",
-       "by": "The chiefs of Yathrib"
+       "ar": "خَلُّوا سَبِيلَهَا، فَإِنَّهَا مَأْمُورَةٌ",
+       "en": "Leave her way free, for she is under orders.",
+       "by": "The Prophet ﷺ, as it is told (Ibn Hisham 1/494)"
       }
      ],
-     "kid": "When the Prophet ﷺ reached Madinah, everyone longed for him to stay in their home. First he stayed more than ten nights in Quba, a village near Madinah, and built the first mosque there. Then he rode on his camel into the city. The chiefs of Madinah stood in her way, one after another, each hoping the Prophet ﷺ would stay with him. They said: {q} The Prophet ﷺ said: {q} The camel walked on, with every eye following her. When she passed a house, its family was sad, and the next family hoped. At last she knelt in an empty space in front of Abu Ayyub's house. But the Prophet ﷺ did not get down. She got up, walked a little, then came back and knelt in the same place again. Abu Ayyub's heart filled with joy. He rushed to welcome the Prophet ﷺ, and carried his things into his house as if he were carrying all the treasures of the world.",
-     "adult": "When the Prophet ﷺ reached Madinah, the hearts of its people received him with the most generous welcome ever given to a visitor; their eyes looked to him with the longing of a lover for a beloved, they opened their hearts to him so he could take their innermost places, and they opened the doors of their houses so he could stay in the finest lodging. But the Messenger first stayed more than ten nights (Sahih al-Bukhari 3906) in Quba (a village about two miles from Madinah), during which he built his mosque, the first mosque founded on taqwa. Then he left it riding his she-camel, and the chiefs of Yathrib stood in his way, each wanting to win the honour of the Messenger of Allah ﷺ staying in his house. They kept blocking the camel, chief after chief, saying: {q} He said to them: {q} The camel went on towards her goal, eyes following her and hearts circling around her. Whenever she passed a home, its people grieved and despair struck them, while hope rose in those next to them. The camel kept on, people walking after her, longing to know the fortunate one, until she reached an open space in front of the house of Abu Ayyub al-Ansari and knelt in it. But the Messenger did not get down from her. She soon jumped up and set off walking, the Messenger loosening her rein for her; then before long she turned back on her tracks and knelt in her first kneeling place. At that, joy flooded the heart of Abu Ayyub al-Ansari. He hurried to the Messenger of Allah to welcome him, carried his belongings in his arms as if he were carrying all the treasures of the world, and went with them into his house.",
+     "kid": "The Prophet ﷺ rode into Madinah on his camel. Everyone wanted him as a guest! One family after another said: {q} It is told that he answered: {q} The camel knelt, got up, walked a little, and came back to the same place. Abu Ayyub picked up the Prophet's ﷺ bags and took them home.",
+     "adult": "The early biographers tell that clan after clan stopped the Prophet ﷺ on his way into Madinah and said: {q} To each he answered: {q} The camel knelt on a piece of ground where dates were dried, which later became the mosque. She rose, went a little way, then came back and knelt again. Abu Ayyub carried the bags into his house.",
      "word": [
       "Hijra",
-      "The Prophet's ﷺ move from Makkah to Madinah. The Islamic calendar counts its years from it."
+      "The Prophet's ﷺ move from Makkah to Madinah."
      ],
-     "think": "Everyone wanted the Prophet ﷺ in their home. How would you feel if he chose yours?",
+     "think": "How would you get your home ready for a guest?",
+     "pg": "",
      "from": "abu-ayyub",
-     "fi": 0,
+     "fi": 1,
      "fname": "Abu Ayyub al-Ansari"
     },
     {
      "v": 1,
-     "when": "About 1 AH",
-     "pg": "66–67",
-     "title": "Upstairs and downstairs",
-     "art": "ay_jar",
+     "when": "The same day",
+     "title": "This is my door",
+     "art": "zh_door",
+     "ssrc": "Sahih al-Bukhari 3911 and 428",
      "quotes": [
       {
-       "ar": "وممّ ذاك يا أبا أيوب؟!",
-       "en": "And why is that, Abu Ayyub?!",
-       "by": "The Prophet ﷺ"
+       "ar": "أَيُّ بُيُوتِ أَهْلِنَا أَقْرَبُ",
+       "en": "Which of the houses of our family is nearest?",
+       "by": "The Prophet ﷺ (Sahih al-Bukhari 3911)"
       },
       {
-       "ar": "هون عليك يا أبا أيوب، إنه أرفق بنا أن نكون في السفل، لكثرة من يغشانا من الناس",
-       "en": "Take it easy, Abu Ayyub. It is easier for us to be downstairs, because of the many people who come to see us.",
-       "by": "The Prophet ﷺ"
+       "ar": "أَنَا يَا نَبِيَّ اللهِ، هَذِهِ دَارِي وَهَذَا بَابِي",
+       "en": "Mine, Prophet of Allah! This is my house, and this is my door.",
+       "by": "Abu Ayyub (Sahih al-Bukhari 3911)"
       },
       {
-       "ar": "ويحك، ماذا صنعنا؟! أيكون رسول الله ﷺ أسفل ونحن أعلى منه؟! أنمشي فوق رسول الله ﷺ؟!",
-       "en": "Woe to us, what have we done?! Is the Messenger of Allah ﷺ to be below while we are above him?! Are we walking above the Messenger of Allah ﷺ?!",
-       "by": "Abu Ayyub, to his wife"
+       "ar": "قُومَا عَلَى بَرَكَةِ اللهِ",
+       "en": "Come, both of you, with the blessing of Allah.",
+       "by": "Abu Ayyub (Sahih al-Bukhari 3911)"
       }
      ],
-     "kid": "Abu Ayyub's house had two floors. He emptied the top floor so the Prophet ﷺ could stay there, but the Prophet ﷺ chose the bottom floor, and Abu Ayyub did as he wished. At night, when Abu Ayyub and his wife went upstairs and shut the door, he turned to her and said: {q} They did not know what to do. They moved to the side of the room that was not above the Prophet ﷺ, and walked only along the edges. They did not sleep all night. In the morning Abu Ayyub told the Prophet ﷺ that neither he nor Umm Ayyub had closed their eyes. The Prophet ﷺ asked: {q} He explained that he was afraid of dropping dust on him, and of being between him and the revelation. The Prophet ﷺ said: {q} So Abu Ayyub obeyed. Then one cold night, a jar of water broke upstairs. Abu Ayyub and Umm Ayyub rushed to soak up the water with their only blanket, so that not a drop would drip down onto the Prophet ﷺ. In the morning Abu Ayyub told him about it, and this time the Prophet ﷺ agreed to move upstairs. The Prophet ﷺ stayed in his house for about seven months, until his mosque and rooms were built.",
-     "adult": "Abu Ayyub's house was made of a lower floor with an upper floor above it. He emptied the upper floor of his belongings and his family's so the Messenger of Allah could stay in it, but the Prophet ﷺ preferred the lower floor; Abu Ayyub obeyed and lodged him where he liked. When night came and the Messenger ﷺ went to bed, Abu Ayyub and his wife went up to the upper floor, and as soon as they had shut its door on themselves, Abu Ayyub turned to his wife and said: {q} Are we to come between the Prophet and the revelation?! Then we are surely ruined. The couple were bewildered, not knowing what to do, and were only somewhat calmed when they moved to the side of the upper floor that was not above the Messenger of Allah ﷺ, keeping to it and walking only on the edges, away from the middle. In the morning Abu Ayyub said to the Prophet: by Allah, neither I nor Umm Ayyub closed an eye last night. He said: {q} He said: I remembered that I was on top of a house that you were under, and that if I moved, dust would scatter on you and hurt you; and that I was between you and the revelation. The Messenger said: {q} (Meaning: because of the many people who visit us and call on us.) Abu Ayyub said: so I obeyed the command of the Messenger of Allah ﷺ, until one cold night a jar of ours broke and its water spilled in the upper floor. Umm Ayyub and I rose to the water, and we had only one velvet cloth that we used as a blanket, and we dried the water with it, fearing it would reach the Messenger of Allah ﷺ. In the morning I went to the Messenger and said: may my father and mother be your ransom, I hate to be above you and you below me; and I told him about the jar. He agreed, went up to the upper floor, and Umm Ayyub and I came down to the lower. The Prophet ﷺ stayed in Abu Ayyub's house about seven months, until the building of his mosque was finished on the empty land where the camel had knelt, and he moved to the rooms built around the mosque for him and his wives. So he became a neighbour of Abu Ayyub, and what noble neighbours they were.",
+     "kid": "The Prophet ﷺ stopped beside Abu Ayyub's house. He asked: {q} Abu Ayyub said: {q} The Prophet ﷺ asked him to get a place ready for them to rest. Then Abu Ayyub said to him and Abu Bakr: {q}",
+     "adult": "Anas tells that the Prophet ﷺ stopped beside Abu Ayyub's house and asked: {q} Banu al-Najjar were relatives of his grandfather. Abu Ayyub answered: {q} The Prophet ﷺ told him to go and prepare a place to rest. Then Abu Ayyub said to him and Abu Bakr: {q}",
      "word": [
-      "Adab",
-      "Good manners and respect, especially towards people who deserve honour."
+      "Guest",
+      "Someone who visits or stays in your home."
      ],
-     "think": "Abu Ayyub would not even walk above the Prophet ﷺ. How do we show respect to people we love?",
+     "think": "What kind words do you say at your door?",
+     "pg": "",
      "from": "abu-ayyub",
-     "fi": 1,
+     "fi": 2,
+     "fname": "Abu Ayyub al-Ansari"
+    },
+    {
+     "v": 1,
+     "when": "At night in the house",
+     "title": "Above his head",
+     "art": "aj_house",
+     "ssrc": "Sahih Muslim 2053",
+     "quotes": [
+      {
+       "ar": "نَمْشِي فَوْقَ رَأْسِ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ",
+       "en": "We are walking above the head of the Messenger of Allah ﷺ!",
+       "by": "Abu Ayyub (Sahih Muslim 2053)"
+      },
+      {
+       "ar": "السُّفْلُ أَرْفَقُ",
+       "en": "Downstairs is easier.",
+       "by": "The Prophet ﷺ (Sahih Muslim 2053)"
+      },
+      {
+       "ar": "لَا أَعْلُو سَقِيفَةً أَنْتَ تَحْتَهَا",
+       "en": "I will not go up on a roof that you are under.",
+       "by": "Abu Ayyub (Sahih Muslim 2053)"
+      }
+     ],
+     "kid": "The Prophet ﷺ stayed downstairs, and Abu Ayyub's family slept upstairs. One night Abu Ayyub woke up and said: {q} They moved over and slept at the side. The Prophet ﷺ told him: {q} But Abu Ayyub said: {q} So they changed places.",
+     "adult": "The Prophet ﷺ took the lower floor and the family the upper one. One night Abu Ayyub woke with a thought: {q} They moved aside and spent the night at one edge. When he spoke of it, the Prophet ﷺ said: {q} Ibn Ishaq adds the reason: many people came to visit him. Abu Ayyub answered: {q} So the Prophet ﷺ moved upstairs and the family came down.",
+     "word": [
+      "Respect",
+      "Showing that someone matters to you."
+     ],
+     "think": "How do you show respect at home?",
+     "pg": "",
+     "from": "abu-ayyub",
+     "fi": 3,
+     "fname": "Abu Ayyub al-Ansari"
+    },
+    {
+     "v": 1,
+     "when": "In the same house",
+     "title": "The spilled water",
+     "art": "ay_jar",
+     "ssrc": "Musnad Ahmad 23570; the Sira of Ibn Hisham 1/499",
+     "quotes": [
+      {
+       "ar": "فَقُمْتُ أَنَا وَأُمُّ أَيُّوبَ بِقَطِيفَةٍ لَنَا نَتْبَعُ الْمَاءَ",
+       "en": "So Umm Ayyub and I got up with a thick cloth of ours, to follow the water.",
+       "by": "Abu Ayyub (Musnad Ahmad 23570, graded sound)"
+      },
+      {
+       "ar": "إِنَّهُ لَيْسَ يَنْبَغِي أَنْ نَكُونَ فَوْقَكَ",
+       "en": "It is not right that we should be above you.",
+       "by": "Abu Ayyub (Musnad Ahmad 23570, graded sound)"
+      }
+     ],
+     "kid": "Once some water spilled upstairs. What if it dripped on the Prophet ﷺ? Abu Ayyub said: {q} Umm Ayyub was his wife. It is told that the cloth was their only blanket! Then he went down and said: {q}",
+     "adult": "Another report tells of water spilled on the upper floor while the Prophet ﷺ was below. Abu Ayyub said: {q} In the telling of Ibn Ishaq a big jar had broken, and the cloth was the only blanket they had. He went down and said: {q} The Prophet ﷺ had his things moved up, and his things were few.",
+     "word": [
+      "Careful",
+      "Trying not to harm anyone."
+     ],
+     "think": "What do you do when you spill something?",
+     "pg": "",
+     "from": "abu-ayyub",
+     "fi": 4,
+     "fname": "Abu Ayyub al-Ansari"
+    },
+    {
+     "v": 1,
+     "when": "At supper",
+     "title": "I dislike what you dislike",
+     "art": "sd_bowl",
+     "ssrc": "Sahih Muslim 2053; Musnad Ahmad 23570",
+     "quotes": [
+      {
+       "ar": "أَحَرَامٌ هُوَ",
+       "en": "Is it forbidden?",
+       "by": "Abu Ayyub (Sahih Muslim 2053)"
+      },
+      {
+       "ar": "لَا. وَلَكِنِّي أَكْرَهُهُ",
+       "en": "No, but I do not like it.",
+       "by": "The Prophet ﷺ (Sahih Muslim 2053)"
+      },
+      {
+       "ar": "فَإِنِّي أَكْرَهُ مَا تَكْرَهُ",
+       "en": "Then I dislike what you dislike.",
+       "by": "Abu Ayyub (Sahih Muslim 2053)"
+      }
+     ],
+     "kid": "Abu Ayyub's family cooked for the Prophet ﷺ. One day the food had garlic in it, and it came back untouched. Abu Ayyub was worried. He asked: {q} The Prophet ﷺ said: {q} Abu Ayyub said: {q}",
+     "adult": "He used to send food to the Prophet ﷺ, and when the dish came back he ate from the place his fingers had touched. One day it held garlic and had not been eaten. Abu Ayyub hurried to him and asked: {q} The answer was: {q} He said: {q} A report in the Musnad, about onions, gives the reason: an angel used to come to the Prophet ﷺ. He told them that they could eat it.",
+     "word": [
+      "Dislike",
+      "Not to like something."
+     ],
+     "think": "What would you cook for a guest you love?",
+     "pg": "",
+     "from": "abu-ayyub",
+     "fi": 5,
      "fname": "Abu Ayyub al-Ansari"
     }
    ],
-   "title": "Where the camel knelt · Upstairs and downstairs",
-   "pg": "64–67"
+   "title": "Let the camel go · This is my door · Above his head · The spilled water · I dislike what you dislike",
+   "pg": ""
+  },
+  {
+   "from": "rubayyi",
+   "fi": 0,
+   "fname": "Ar-Rubayyi' bint Mu'awwidh",
+   "v": 1,
+   "when": "In Madinah, after the Hijra",
+   "art": "um_minaret",
+   "parts": null,
+   "title": "Land for the mosque",
+   "pg": "",
+   "ssrc": "The Sira of Ibn Hisham 1/496",
+   "quotes": [
+    {
+     "ar": "وَهُمَا يَتِيمَانِ لِي، وَسَأُرْضِيهِمَا مِنْهُ، فَاِتَّخِذْهُ مَسْجِدًا",
+     "en": "They are two orphans in my care. I will make them content about it, so take it as a mosque.",
+     "by": "Mu'adh ibn Afra', her uncle, as it is told (Ibn Hisham 1/496)"
+    }
+   ],
+   "kid": "Ar-Rubayyi' had an uncle called Mu'adh. It is told that when the Prophet ﷺ came to Madinah, he asked who owned a piece of land. Mu'adh said that it belonged to two boys, Sahl and Suhayl. {q}",
+   "adult": "Her father Mu'awwidh and her uncles Mu'adh and Awf were known as the sons of Afra', after their mother. Ibn Ishaq tells that when the Prophet ﷺ arrived and asked whose the open ground was, Mu'adh named two boys, Sahl and Suhayl: {q} In al-Bukhari, the two orphans were in the care of As'ad ibn Zurarah.",
+   "word": [
+    "Orphan",
+    "A child whose father has died."
+   ],
+   "think": "What could you give to help your mosque?"
   },
   {
    "from": "suhayb",
@@ -2268,99 +2422,122 @@
    "fi": 1,
    "fname": "Abdullah ibn Salam",
    "v": 1,
-   "when": "About 1 AH (the Hijra)",
-   "art": "sl_palmtop",
+   "when": "Madinah, 1 AH",
+   "art": "su_quba",
    "parts": [
     {
      "v": 1,
-     "when": "About 1 AH (the Hijra)",
-     "pg": "429–430",
-     "title": "Allahu akbar from the top of a palm tree",
-     "art": "sl_palmtop",
+     "when": "Madinah, 1 AH",
+     "title": "Not the face of a liar",
+     "art": "su_quba",
+     "ssrc": "Jami' al-Tirmidhi 2485; Musnad Ahmad 23784",
      "quotes": [
       {
-       "ar": "أي عمة، إنه والله أخو موسى بن عمران، وعلى دينه، وقد بعث بما بعث به",
-       "en": "Aunt, by Allah, he is the brother of Musa son of Imran, and on his religion, and he has been sent with what Musa was sent with.",
-       "by": "Al-Husayn ibn Salam, to his aunt"
+       "ar": "عَرَفْتُ أَنَّ وَجْهَهُ لَيْسَ بِوَجْهِ كَذَّابٍ",
+       "en": "I knew that his face was not the face of a liar.",
+       "by": "Abdullah (al-Tirmidhi 2485, graded sound)"
+      },
+      {
+       "ar": "أَفْشُوا السَّلَامَ، وَأَطْعِمُوا الطَّعَامَ، وَصِلُوا الْأَرْحَامَ، وَصَلُّوا وَالنَّاسُ نِيَامٌ تَدْخُلُوا الْجَنَّةَ بِسَلَامٍ",
+       "en": "Spread the salam, give food, keep family ties, and pray while people are asleep, and you will enter Paradise in peace.",
+       "by": "The Prophet ﷺ (Musnad Ahmad 23784, graded sound)"
       }
      ],
-     "kid": "Allah answered his dua and let him live until the Prophet of guidance and mercy was sent. Al-Husayn told the story of how he became Muslim himself. When he heard the Prophet ﷺ had come, he began quietly finding out about his name, family, looks, time and place, and compared them with what was written in his books. He became sure that this was the Prophet. But he kept it secret from the Jews. Then came the day the Prophet ﷺ left Makkah for Madinah. When he reached Quba, a man came running, calling out to everyone that he had arrived. Al-Husayn was working at the top of one of his palm trees, and his aunt Khalidah was sitting under it. As soon as he heard, he shouted: Allahu akbar! Allahu akbar! His aunt said: May Allah disappoint you! If you had heard that Musa son of Imran was coming, you would not have done more than that! He said: {q} She went quiet, then asked: Is he the prophet you told us would be sent to confirm the prophets before him? He said: Yes. She said: Then that is it.",
-     "adult": "Allah, Majestic and Mighty, answered the dua of al-Husayn ibn Salam and delayed his appointed time until the Prophet of guidance and mercy was sent, and it was written for him to have the honour of meeting him and his company, and of believing in the truth sent down to him. Let us leave the telling to al-Husayn, for he tells best the story of his own Islam. Al-Husayn ibn Salam said: when I heard of the appearance of the Messenger of Allah ﷺ, I began looking into his name, his lineage, his qualities, his time and his place, and comparing them with what was written with us in the books, until I was certain of his prophethood and sure of the truth of his call. Then I hid that from the Jews and held my tongue from speaking about it, until the day came when the Messenger left Makkah heading for Madinah. When he reached Yathrib and stopped at Quba (a village two miles from Madinah), a man came to us calling out among the people, announcing his arrival. I was at that moment at the top of a palm of mine, working in it, and my aunt Khalidah bint al-Harith was sitting under the tree. As soon as I heard the news, I called out: Allahu akbar... Allahu akbar. My aunt said to me when she heard my takbir: may Allah disappoint you... by Allah, if you had heard that Musa son of Imran was coming, you would not have done more than that. I said to her: {q} She fell silent, then said: is he the prophet you used to tell us would be sent to confirm what came before him and complete the messages of his Lord?! I said: yes. She said: then that is it.",
+     "kid": "People hurried to see the Prophet ﷺ, and Abdullah went with them. He looked at his face. He said: {q} Then he heard the Prophet ﷺ speak. The first words he heard were: {q}",
+     "adult": "When the Prophet ﷺ arrived, the people hurried to him, and Abdullah went among them to look. He said: {q} The first thing he heard him say was: {q}",
      "word": [
-      "Takbir",
-      "Saying Allahu akbar: Allah is the greatest."
+      "Salam",
+      "The greeting of peace: as-salamu alaykum."
      ],
-     "think": "Al-Husayn shouted Allahu akbar the moment he heard the news. What made him so happy?",
+     "think": "Which of these four good things can you do today?",
+     "pg": "",
      "from": "ibn-salam",
      "fi": 1,
      "fname": "Abdullah ibn Salam"
     },
     {
      "v": 1,
-     "when": "About 1 AH",
-     "pg": "430–431",
-     "title": "Not the face of a liar",
-     "art": "su_quba",
+     "when": "Madinah, 1 AH",
+     "title": "Three questions",
+     "art": "zt_scrolls",
+     "ssrc": "Sahih al-Bukhari 3938",
      "quotes": [
       {
-       "ar": "أيها الناس، أفشوا السلام، وأطعموا الطعام، وصلوا بالليل والناس نيام، تدخلوا الجنة بسلام",
-       "en": "O people, spread the salam, give food, and pray at night while people are asleep, and you will enter Paradise in peace.",
-       "by": "The Prophet ﷺ (Sunan at-Tirmidhi 2485)"
+       "ar": "إِنِّي سَائِلُكَ عَنْ ثَلَاثٍ لَا يَعْلَمُهُنَّ إِلَّا نَبِيٌّ",
+       "en": "I will ask you about three things that only a prophet knows.",
+       "by": "Abdullah (Sahih al-Bukhari 3938)"
       },
       {
-       "ar": "ما اسمك؟",
-       "en": "What is your name?",
-       "by": "The Prophet ﷺ · from the books of Seerah; no sound hadith found"
-      },
-      {
-       "ar": "بل عبد الله بن سلام",
-       "en": "Rather, Abdullah ibn Salam.",
-       "by": "The Prophet ﷺ · from the books of Seerah; no sound hadith found"
-      },
-      {
-       "ar": "نعم، عبد الله بن سلام، والذي بعثك بالحق ما أحب أن لي به اسماً آخر بعد اليوم",
-       "en": "Yes, Abdullah ibn Salam. By the One who sent you with the truth, I would not love to have any other name after today.",
-       "by": "Abdullah ibn Salam"
+       "ar": "أَشْهَدُ أَنْ لَا إِلَهَ إِلَّا اللهُ وَأَنَّكَ رَسُولُ اللهِ",
+       "en": "I bear witness that there is no god but Allah, and that you are the Messenger of Allah.",
+       "by": "Abdullah (Sahih al-Bukhari 3938)"
       }
      ],
-     "kid": "Then al-Husayn went straight to the Prophet ﷺ. He found people crowding at his door, and he pushed through until he was close to him. The very first words he heard him say were: {q} He looked carefully at the Prophet's ﷺ face, and filled his eyes with it, and became sure that it was not the face of a liar. Then he came close and said: I bear witness that there is no god but Allah, and that Muhammad is the Messenger of Allah. The Prophet ﷺ turned to him and asked: {q} He said: Al-Husayn ibn Salam. The Prophet ﷺ said: {q} He said: {q}",
-     "adult": "Then I went at once to the Messenger of Allah ﷺ, and saw people crowding at his door. I pushed through them until I was close to him. The first thing I heard him say was: {q} I began to study him and fill my eyes with him, and became certain that his face was not the face of a liar. Then I came near him and bore witness that there is no god but Allah and that Muhammad is the Messenger of Allah. He turned to me and said: {q} I said: al-Husayn ibn Salam. He said: {q} I said: {q}",
+     "kid": "Abdullah wanted to be sure. He said: {q} One question was: what is the first food that the people of Paradise will eat? The Prophet ﷺ answered all three. The angel Jibril had just told him. Abdullah said: {q}",
+     "adult": "Abdullah came to the Prophet ﷺ and said: {q} He asked about the first sign of the Last Hour, the first food of the people of Paradise, and why a child looks like its father or its mother. The Prophet ﷺ said that Jibril had just told him, and answered each one. Abdullah said: {q}",
      "word": [
-      "Ifsha' al-salam",
-      "Spreading the salam: greeting everyone with as-salamu alaykum."
+      "Question",
+      "Something you ask in order to learn."
      ],
-     "think": "The Prophet ﷺ gave him the name Abdullah, servant of Allah. Why was he so happy with that name?",
+     "think": "What question would you like to ask about Islam?",
+     "pg": "",
      "from": "ibn-salam",
      "fi": 2,
      "fname": "Abdullah ibn Salam"
     },
     {
      "v": 1,
-     "when": "About 1 AH",
-     "pg": "431–432",
-     "title": "Hide me and ask them",
-     "art": "ah_door",
+     "when": "Madinah, 1 AH",
+     "title": "A new name, a Muslim family",
+     "art": "aj_house",
+     "ssrc": "Siyar 2/414; the Sira of Ibn Hisham 1/517",
      "quotes": [
       {
-       "ar": "يا معشر اليهود، اتقوا الله واقبلوا ما جاءكم به محمد، فوالله إنكم لتعلمون أنه لرسول الله، وتجدونه مكتوباً عندكم في التوراة باسمه وصفته، وإني أشهد أنه رسول الله وأومن به وأصدقه وأعرفه",
-       "en": "People of the Jews, fear Allah and accept what Muhammad has brought you. By Allah, you know that he is the Messenger of Allah, and you find him written with you in the Torah, by his name and his description. And I bear witness that he is the Messenger of Allah; I believe in him, I trust him, and I recognise him.",
-       "by": "Abdullah ibn Salam"
+       "ar": "ثُمَّ رَجَعْتُ إلَى أَهْلِ بَيْتِي، فَأَمَرْتُهُمْ فَأَسْلَمُوا",
+       "en": "Then I went back to my family and told them, and they became Muslim.",
+       "by": "Abdullah, as it is told (Ibn Hisham 1/517)"
       }
      ],
-     "kid": "Abdullah went home and invited his wife, his children and his family to Islam, and they all became Muslim, including his old aunt Khalidah. He told them to keep it secret from the Jews for now. Then he went back to the Prophet ﷺ and said: O Messenger of Allah, if their leaders know I am Muslim, they will say false things about me. I would like you to invite them to you, and hide me behind a curtain in one of your rooms. Ask them what they think of me before they know I am Muslim. So the Prophet ﷺ hid him in a room and called them in. He invited them to Islam, but they argued with him. When he saw they would not believe, he asked them what kind of man Abdullah was. They said: He is our leader and the son of our leader, our rabbi and our scholar, and the son of our rabbi and scholar. The Prophet ﷺ asked what they would think if he became Muslim. They said: Never! He would never become Muslim! Then Abdullah came out and said: {q} They said: You are lying! You are the worst of us and the son of the worst! And they said every bad thing about him. Abdullah said to the Prophet ﷺ: Didn't I tell you they would say false things about me?",
-     "adult": "Then I went back from the Messenger of Allah ﷺ to my house, and called my wife, my children and my family to Islam, and they all became Muslim, and with them my aunt Khalidah, who was an old woman. Then I said to them: hide my Islam and yours from the Jews until I permit you!! They said: yes. Then I went back to the Messenger of Allah ﷺ and said to him: O Messenger of Allah, the Jews are a people of slander and falsehood, and I would like you to call their leading men to you, and to hide me from them in one of your rooms, and then ask them about my standing among them before they know of my Islam, and then call them to Islam. For if they know that I have become Muslim, they will find fault with me, accuse me of every defect and slander me. So the Messenger of Allah ﷺ put me in one of his rooms, then called them to him and began urging them to Islam, making faith beloved to them, and reminding them of what they knew in their books of his affair. They began arguing with him with falsehood and disputing with him about the truth, while I listened. When he despaired of their believing, he asked them what kind of man Abdullah ibn Salam was among them (Sahih al-Bukhari 3911). They said: our master and the son of our master, our rabbi and our scholar, and the son of our rabbi and our scholar. He asked what they would think if he became a Muslim. They said: Allah forbid! He would never become Muslim; Allah protect him from becoming Muslim. So I came out to them and said: {q} They said: you lie. By Allah, you are the worst of us and the son of the worst of us, the most ignorant of us and the son of the most ignorant of us. And they left no fault without accusing me of it. I said to the Messenger of Allah ﷺ: did I not tell you that the Jews are a people of slander and falsehood, and people of treachery and wickedness?",
+     "kid": "His name used to be al-Husayn. The Prophet ﷺ gave him a new name: Abdullah, which means servant of Allah. It is told that he said: {q} His aunt Khalidah became a Muslim too.",
+     "adult": "His name before Islam was al-Husayn, and the Prophet ﷺ changed it to Abdullah, the servant of Allah. Of his family it is told that he said: {q} His aunt Khalidah bint al-Harith also became a Muslim, and a good one.",
      "word": [
-      "Sidq",
-      "Truthfulness: saying what is true, even when it is hard."
+      "Abdullah",
+      "A name that means servant of Allah."
      ],
-     "think": "The leaders praised Abdullah until they heard he was Muslim. What does that show about them?",
+     "think": "What does your name mean?",
+     "pg": "",
      "from": "ibn-salam",
      "fi": 3,
      "fname": "Abdullah ibn Salam"
+    },
+    {
+     "v": 1,
+     "when": "Madinah, 1 AH",
+     "title": "What they said about him",
+     "art": "ah_door",
+     "ssrc": "Sahih al-Bukhari 3938 and 3911",
+     "quotes": [
+      {
+       "ar": "خَيْرُنَا وَابْنُ خَيْرِنَا، وَأَفْضَلُنَا وَابْنُ أَفْضَلِنَا",
+       "en": "He is the best of us and the son of the best of us, the finest of us and the son of the finest of us.",
+       "by": "Men who knew him (Sahih al-Bukhari 3938)"
+      }
+     ],
+     "kid": "Abdullah asked the Prophet ﷺ to find out what people thought of him, before they knew he was a Muslim. Some men from his people said: {q} Then Abdullah came out and told them he was a Muslim. They took back their praise. He had feared this, but he still told the truth.",
+     "adult": "Abdullah asked the Prophet ﷺ to ask about him before his Islam was known. Some men of his people came, and said: {q} Then he came out and said the testimony of faith in front of them. They took back their praise and spoke against him. He said that this was what he had feared. He lost their praise, but he did not hide the truth.",
+     "word": [
+      "Brave",
+      "Doing what is right even when it is hard."
+     ],
+     "think": "When is it hard to tell the truth?",
+     "pg": "",
+     "from": "ibn-salam",
+     "fi": 4,
+     "fname": "Abdullah ibn Salam"
     }
    ],
-   "title": "Allahu akbar from the top of a palm tree · Not the face of a liar · Hide me and ask them",
-   "pg": "429–432"
+   "title": "Not the face of a liar · Three questions · A new name, a Muslim family · What they said about him",
+   "pg": ""
   },
   {
    "from": "thabit-q",
@@ -2513,31 +2690,6 @@
    ],
    "title": "The whole family leaves · A better house",
    "pg": ""
-  },
-  {
-   "from": "muadh",
-   "fi": 2,
-   "fname": "Mu'adh ibn Jabal",
-   "v": 1,
-   "when": "About 1 AH · After the Hijra",
-   "art": "learn",
-   "parts": null,
-   "title": "Learning beside the Prophet ﷺ",
-   "pg": "500–501",
-   "quotes": [
-    {
-     "ar": "أعلم أمتي بالحلال والحرام معاذ بن جبل",
-     "en": "The most knowledgeable of my Ummah in the halal and the haram is Mu'adh ibn Jabal.",
-     "by": "The Prophet ﷺ"
-    }
-   ],
-   "kid": "When the Prophet ﷺ came to live in Madinah, Mu'adh stayed close to him, like a shadow. He listened, he learned the Qur'an, and he learned how to live as a Muslim. He worked so hard that he became one of the best teachers of the Qur'an, and he drank knowledge from the very best spring. The Prophet ﷺ said something wonderful about him: {q} Whenever the Companions talked and Mu'adh was with them, they looked at him with respect, because of how much he knew.",
-   "adult": "When the Prophet ﷺ arrived in Madinah as a migrant, Mu'adh kept to his side like a shadow. He took the Qur'an from him and learned the laws of Islam, until he became one of the best Qur'an teachers among the Companions and among the most knowledgeable of the rulings. The book says it is no wonder: Mu'adh was raised in the Messenger's school from his tender years and was brought up at his hands, so he drank knowledge from its abundant spring, and was the best student of the best teacher. Enough honour for Mu'adh is this testimony of the Prophet ﷺ: {q} And enough excellence that he was one of the four men of the Ansar who gathered the Qur'an in the Prophet's ﷺ lifetime (Sahih al-Bukhari 5003). So when the Companions of the Messenger spoke and Mu'adh was among them, they looked to him with awe and reverence for his knowledge.",
-   "word": [
-    "Halal and haram",
-    "Halal is what Allah allows. Haram is what Allah does not allow."
-   ],
-   "think": "Who could you stay close to, so you can learn from them?"
   },
   {
    "from": "abdurrahman",
@@ -3076,59 +3228,71 @@
    "think": "Whom do you like to help every day?"
   },
   {
-   "from": "rabia",
+   "from": "zayd-t",
    "fi": 0,
-   "fname": "Rabi'ah ibn Ka'b al-Aslami",
+   "fname": "Zayd ibn Thabit",
    "v": 1,
-   "when": "About 1 AH to 10 AH (the book gives no year)",
-   "art": "rb_door",
-   "parts": null,
-   "title": "At the Prophet's ﷺ door",
-   "pg": "361–362",
-   "quotes": [
+   "when": "When the Prophet ﷺ came to Madinah",
+   "art": "zt_tablet",
+   "parts": [
     {
-     "ar": "ويحك يا ربيعة، لم لا تجرد نفسك لخدمة رسول الله ﷺ؟!... اعرض نفسك عليه، فإن رضي بك سعدت بقربه، وفزت بحبه، وحظيت بخيري الدنيا والآخرة",
-     "en": "Come on, Rabi'ah, why not give yourself completely to serving the Messenger of Allah ﷺ?!... Offer yourself to him. If he accepts you, you will be happy to be near him, win his love, and gain the good of this world and the next.",
-     "by": "Rabi'ah, to himself"
+     "v": 1,
+     "when": "When the Prophet ﷺ came to Madinah",
+     "title": "A boy who knew many surahs",
+     "art": "zt_tablet",
+     "ssrc": "Siyar 2/427–428; Musnad Ahmad 21618",
+     "quotes": [
+      {
+       "ar": "هَذَا غُلاَمٌ مِنْ بَنِي النَّجَّارِ، وَقَدْ قَرَأَ مِمَّا أُنْزِلَ عَلَيْكَ سَبْعَ عَشْرَةَ سُوْرَةً",
+       "en": "This is a boy of Banu al-Najjar, and he has read seventeen of the surahs that were sent down to you.",
+       "by": "The people who brought Zayd to the Prophet ﷺ (Siyar 2/428, graded good)"
+      }
+     ],
+     "kid": "Zayd's father died when Zayd was six. When Zayd was eleven, the Prophet ﷺ came to live in Madinah. People took Zayd to him and said: {q} Zayd recited to the Prophet ﷺ, and the Prophet ﷺ was pleased.",
+     "adult": "Zayd had lost his father at Bu'ath, a battle before Islam, and grew up an orphan. He was eleven when the Prophet ﷺ came to Madinah. He was brought to him, and the people said: {q} Zayd recited to him, and this pleased the Prophet ﷺ. Another wording of the report says more than ten surahs.",
+     "word": [
+      "Surah",
+      "A chapter of the Qur'an."
+     ],
+     "think": "Which surahs do you know by heart?",
+     "pg": "",
+     "from": "zayd-t",
+     "fi": 0,
+     "fname": "Zayd ibn Thabit"
     },
     {
-     "ar": "سمع الله لمن حمده",
-     "en": "Allah hears whoever praises Him.",
-     "by": "The Prophet ﷺ, in his night prayer"
+     "v": 1,
+     "when": "In Madinah",
+     "title": "Learning to write the letters",
+     "art": "zt_scrolls",
+     "ssrc": "Sahih al-Bukhari 7195; Jami' al-Tirmidhi 2715; Musnad Ahmad 21587 and 21618",
+     "quotes": [
+      {
+       "ar": "مَا مَرَّتْ بِي خَمْسَ عَشْرَةَ لَيْلَةً حَتَّى حَذَقْتُهُ",
+       "en": "Not even fifteen nights had passed before I had learnt it well.",
+       "by": "Zayd (Musnad Ahmad 21618, graded good)"
+      },
+      {
+       "ar": "كَتَبْتُ لِلنَّبِيِّ ﷺ كُتُبَهُ وَأَقْرَأْتُهُ كُتُبَهُمْ إِذَا كَتَبُوا إِلَيْهِ",
+       "en": "I wrote his letters for the Prophet ﷺ, and I read their letters to him when they wrote to him.",
+       "by": "Zayd (Sahih al-Bukhari 7195, given there without its full chain)"
+      }
+     ],
+     "kid": "The Prophet ﷺ needed someone he could trust with his letters. He asked Zayd to learn the writing of the Jews. He said: {q} After that he had an important job: {q}",
+     "adult": "The Prophet ﷺ sent letters to the Jews and received letters from them, and he wanted someone he trusted to write and read them. He told Zayd to learn their writing. {q} And so, Zayd said, {q} It is also told that letters came in Syriac, and that Zayd learnt it in seventeen days.",
+     "word": [
+      "Trust",
+      "To be sure that someone will do the right thing."
+     ],
+     "think": "What would you like to learn to read or write?",
+     "pg": "",
+     "from": "zayd-t",
+     "fi": 1,
+     "fname": "Zayd ibn Thabit"
     }
    ],
-   "kid": "Rabi'ah said: I was a young boy when my heart lit up with faith. When my eyes first saw the Prophet ﷺ, I loved him with a love that filled every part of me, and I could think of nothing else. One day I said to myself: {q} So I offered myself to the Prophet ﷺ, hoping he would let me serve him, and he did not let me down. He was happy for me to be his servant. From that day I stayed close to him like his shadow, going wherever he went. Whenever he glanced at me, I jumped up to stand in front of him. Whenever he needed something, I was quick to do it. I served him all day, and when the day was over and he had prayed Isha and gone home, I would think about leaving. But then I would say to myself: Where are you going, Rabi'ah? Maybe the Messenger of Allah ﷺ will need something in the night. So I sat at his door and did not leave his doorstep. The Prophet ﷺ spent his nights in prayer. Sometimes I heard him say al-hamdu lillahi Rabbil-'alamin (all praise is for Allah) again and again through a large part of the night, until I got tired and left, or fell asleep. Sometimes I heard him say: {q} and he would repeat it even longer than that.",
-   "adult": "Rabi'ah ibn Ka'b said: I was a young boy when my soul shone with the light of faith and my heart filled with the meanings of Islam. When my eyes were first lined with the sight of the Messenger of Allah ﷺ, I loved him with a love that took hold of every limb of mine, and I became so devoted to him that it turned me from everything else. I said to myself one day: {q} It was not long before I offered myself to the Messenger of Allah ﷺ, hoping he would accept me in his service; he did not disappoint my hope, and was pleased for me to be his servant. From that day I kept closer to the noble Prophet than his shadow, walking with him wherever he walked and turning in his orbit however he turned. He never cast a glance towards me without my rushing to stand before him, and he never looked to a need without finding me hurrying to fulfil it. I used to serve him all his day, and when the day ended and he had prayed the last Isha and gone to his house, I would think of leaving; but before long I would say to myself: where are you going, Rabi'ah?! Perhaps the Messenger of Allah ﷺ will have a need in the night. So I would sit at his door and not move from the threshold of his house. The Messenger of Allah ﷺ used to spend his night standing in prayer. Perhaps I would hear him saying al-hamdu lillahi Rabbil-'alamin (all praise is for Allah, Lord of the worlds), and he would keep repeating it for a portion of the night (a third or a half of it, or part of it), until I grew weary and left him, or my eyes overcame me and I slept. Perhaps I would hear him say: {q} and he would keep repeating it for longer than those words.",
-   "word": [
-    "Khadim",
-    "A helper or servant."
-   ],
-   "think": "Rabi'ah waited at the door in case the Prophet ﷺ needed anything. How can we be helpful without being asked?"
-  },
-  {
-   "from": "rubayyi",
-   "fi": 1,
-   "fname": "Ar-Rubayyi' bint Mu'awwidh",
-   "v": 1,
-   "when": "About 2 AH (worked out: her wedding, soon after Badr)",
-   "art": "ae_dolls",
-   "parts": null,
-   "title": "A song at the wedding",
-   "pg": "",
-   "quotes": [
-    {
-     "ar": "لَا تَقُولِي هَكَذَا، وَقُولِي مَا كُنْتِ تَقُولِينَ",
-     "en": "Do not say that. Say what you were saying before.",
-     "by": "The Prophet ﷺ (Sahih al-Bukhari 4001)"
-    }
-   ],
-   "kid": "On the morning after the wedding of ar-Rubayyi', the Prophet ﷺ came to visit her and sat down. Some little girls were playing the daff, a small drum, and singing songs about their fathers who were martyred at Badr. Then one girl sang: Among us is a Prophet who knows what will happen tomorrow. The Prophet ﷺ said: {q} Only Allah knows what will happen tomorrow!",
-   "adult": "Ar-Rubayyi' related that the Prophet ﷺ came to her on the morning after her marriage and sat on her bed as you are sitting from me, while some girls beat the daff and lamented their fathers killed at Badr, until one girl sang: and among us is a Prophet who knows what will be tomorrow. He said: {q} Knowledge of the unseen belongs to Allah alone.",
-   "word": [
-    "Ghayb",
-    "The unseen: things only Allah knows, like the future."
-   ],
-   "think": "The Prophet ﷺ let the girls sing, but corrected what was untrue. Why is it important that our songs say only what is true?"
+   "title": "A boy who knew many surahs · Learning to write the letters",
+   "pg": ""
   },
   {
    "from": "umm-hisham",
@@ -3353,33 +3517,65 @@
   },
   {
    "from": "umm-waraqah",
-   "fi": 0,
+   "fi": 1,
    "fname": "Umm Waraqah bint Abdullah",
    "v": 2,
-   "when": "About 2 AH (worked out: the Battle of Badr)",
-   "art": "sd_bows",
-   "parts": null,
-   "title": "\"Let me come too!\"",
-   "pg": "",
-   "quotes": [
+   "when": "The time of Badr, 2 AH",
+   "art": "tf_tents",
+   "parts": [
     {
-     "ar": "يَا نَبِيَّ اللَّهِ، أَتَأْذَنُ لِي فَأَخْرُجَ مَعَكَ أُمَرِّضُ مَرْضَاكُمْ، وَأُدَاوِي جَرْحَاكُمْ، لَعَلَّ اللَّهَ يُهْدِي لِي شَهَادَةً؟",
-     "en": "O Prophet of Allah, will you let me come out with you to nurse your sick and treat your wounded? Perhaps Allah will give me martyrdom.",
-     "by": "Umm Waraqah, on the day of Badr (Musnad Ahmad 27282)"
+     "v": 2,
+     "when": "The time of Badr, 2 AH",
+     "title": "Let me come with you",
+     "art": "tf_tents",
+     "ssrc": "Musnad Ahmad 27282; Sunan Abi Dawud 591",
+     "quotes": [
+      {
+       "ar": "أَتَأْذَنُ لِي فَأَخْرُجُ مَعَكَ أُمَرِّضُ مَرْضَاكُمْ، وَأُدَاوِي جَرْحَاكُمْ، لَعَلَّ اللهَ يُهْدِي لِي شَهَادَةً",
+       "en": "Will you let me go out with you, to nurse your sick and treat your wounded? Perhaps Allah will grant me martyrdom.",
+       "by": "Umm Waraqah, as it is told (Musnad Ahmad 27282, scholars differ on its grading)"
+      }
+     ],
+     "kid": "The Muslims were going to Badr. Umm Waraqah wanted to go too, to care for people who were sick or hurt. She asked the Prophet ﷺ: {q}",
+     "adult": "When the Prophet ﷺ was setting out for Badr, it is told that she asked to go as well, to look after the sick and the wounded: {q}",
+     "word": [
+      "Martyrdom",
+      "Dying for the sake of Allah."
+     ],
+     "think": "How can you help someone who is sick?",
+     "pg": "",
+     "from": "umm-waraqah",
+     "fi": 1,
+     "fname": "Umm Waraqah bint Abdullah"
     },
     {
-     "ar": "قِرِّي، فَإِنَّ اللَّهَ عَزَّ وَجَلَّ يُهْدِي لَكِ شَهَادَةً",
-     "en": "Stay where you are, for Allah, Mighty and Majestic, will give you martyrdom.",
-     "by": "The Prophet ﷺ, to Umm Waraqah (Musnad Ahmad 27282) · scholars differ on whether this report is sound"
+     "v": 2,
+     "when": "The same day",
+     "title": "A promise at home",
+     "art": "ah_door",
+     "ssrc": "Musnad Ahmad 27282; Sunan Abi Dawud 591",
+     "quotes": [
+      {
+       "ar": "قَرِّي، فَإِنَّ اللهَ عَزَّ وَجَلَّ يُهْدِي لَكِ شَهَادَةً",
+       "en": "Stay at home, for Allah, Mighty and Majestic, will grant you martyrdom.",
+       "by": "The Prophet ﷺ, as it is told (Musnad Ahmad 27282, scholars differ on its grading)"
+      }
+     ],
+     "kid": "The Prophet ﷺ did not take her with him. He said: {q} So people called her \"the martyr\".",
+     "adult": "He told her to stay, and gave her a promise: {q} After that, the report says, she was called al-shahidah, \"the martyr\".",
+     "word": [
+      "Shahidah",
+      "A woman who is a martyr."
+     ],
+     "think": "Can you do good while staying at home?",
+     "pg": "",
+     "from": "umm-waraqah",
+     "fi": 2,
+     "fname": "Umm Waraqah bint Abdullah"
     }
    ],
-   "kid": "The Prophet ﷺ used to visit Umm Waraqah every Friday. When the Muslims were going out to Badr, she asked: {q} The Prophet ﷺ told her to stay at home, and gave her wonderful news: {q} After that, the Companions called her the shahidah, the martyr!",
-   "adult": "The Prophet ﷺ used to visit Umm Waraqah every Friday. On the day of Badr she said: {q} He said: {q} So she stayed, and the Companions came to call her the shahidah. Abu Dawud adds that she had gathered the Qur'an, and that the Prophet ﷺ gave her a caller to prayer and permitted her to lead the people of her household in prayer.",
-   "word": [
-    "Shahadah",
-    "Martyrdom: dying in the way of Allah."
-   ],
-   "think": "Umm Waraqah wanted to help, even in a battle. What can you do to help people in need?"
+   "title": "Let me come with you · A promise at home",
+   "pg": ""
   },
   {
    "from": "uthman",
@@ -4006,33 +4202,189 @@
   },
   {
    "from": "zayd-t",
-   "fi": 2,
+   "fi": 3,
    "fname": "Zayd ibn Thabit",
    "v": 2,
-   "when": "About 2 AH to 4 AH (the book gives no date)",
-   "art": "zt_scrolls",
+   "when": "In Madinah",
+   "art": "zt_pen",
    "parts": null,
-   "title": "A new language in no time",
-   "pg": "356–357",
+   "title": "Call Zayd for me",
+   "pg": "",
+   "ssrc": "Sahih al-Bukhari 2832 and 4990; Musnad Ahmad 21607",
    "quotes": [
     {
-     "ar": "يا زيد، تعلم لي كتابة اليهود، فإني لا آمنهم على ما أقول",
-     "en": "O Zayd, learn the writing of the Jews for me, for I do not trust them with what I say.",
-     "by": "The Prophet ﷺ"
+     "ar": "ادْعُ لِي زَيْدًا، وَلْيَجِئْ بِاللَّوْحِ وَالدَّوَاةِ وَالْكَتِفِ",
+     "en": "Call Zayd for me, and let him bring the board, the ink pot and the shoulder bone.",
+     "by": "The Prophet ﷺ (Sahih al-Bukhari 4990)"
     },
     {
-     "ar": "لبيك يا رسول الله",
-     "en": "At your service, O Messenger of Allah.",
-     "by": "Zayd ibn Thabit"
+     "ar": "لَّا يَسْتَوِى ٱلْقَٰعِدُونَ مِنَ ٱلْمُؤْمِنِينَ غَيْرُ أُو۟لِى ٱلضَّرَرِ وَٱلْمُجَٰهِدُونَ فِى سَبِيلِ ٱللَّهِ",
+     "en": "Not equal are those believers remaining [at home] - other than the disabled - and the mujahideen [who strive and fight] in the cause of Allah.",
+     "by": "Allah, in the Qur'an: Surat al-Nisa 4:95 (English: Sahih International)"
     }
    ],
-   "kid": "The Prophet ﷺ listened to Zayd recite. His recitation was beautiful and clear. The words of the Qur'an shone on his lips like stars in the sky, and the way he paused showed he understood what he was reciting. The Prophet ﷺ was very happy, and even happier that Zayd could write well. He turned to him and said: {q} Zayd said: {q} He threw himself into learning Hebrew straight away, and learned it well in a short time. After that, he wrote the Prophet's ﷺ letters to the Jews, and read their letters to him. Then, on the Prophet's ﷺ orders, he learned Syriac too. So the young man Zayd ibn Thabit became the Prophet's ﷺ translator.",
-   "adult": "The noble Messenger heard some of what the boy Zayd ibn Thabit had memorised, and found him radiant in his delivery and clear in his speech. The words of the Qur'an sparkled on his lips as the stars sparkle across the sky; his recitation showed that he was moved by what he recited, and his pauses showed his awareness of what he read and his good understanding. The Messenger was pleased with him, for he found him beyond what they had described, and his mastery of writing made him gladder still. The noble Prophet turned to him and said: {q} He said: {q} He devoted himself at once to Hebrew until he mastered it in a short time, and began writing it for the Messenger of Allah ﷺ when he wanted to write to the Jews, and reading it to him when they wrote to him. Then he learned Syriac (one of the Semitic languages, widespread among some groups of people) at his command, as he had learned Hebrew, and the young Zayd ibn Thabit became the translator of the Messenger of Allah ﷺ.",
+   "kid": "When words of the Qur'an came down, Zayd wrote them. People wrote on boards and on wide, flat bones. One day the Prophet ﷺ said: {q} Ibn Umm Maktum, who was blind, was there. He said that he would go out to fight if he could. Then Allah sent down words for people like him: {q}",
+   "adult": "One day a verse came about those who stay at home and those who strive. The Prophet ﷺ said: {q} While it was being written, Ibn Umm Maktum, who was blind, said that he would strive if he were able. Zayd was sitting so close that the Prophet's ﷺ leg was resting on his, and it became so heavy that he feared his own leg would be crushed. Then the heaviness lifted, and Allah had sent down the words about those with a disability. The verse is: {q}",
    "word": [
-    "Tarjuman",
-    "A translator: someone who changes words from one language into another."
+    "Revelation",
+    "The words that Allah sent down to the Prophet ﷺ."
    ],
-   "think": "Zayd learned a new language quickly because the Prophet ﷺ asked him. What language would you like to learn?"
+   "think": "How do you take care of your mushaf?"
+  },
+  {
+   "from": "rubayyi",
+   "fi": 2,
+   "fname": "Ar-Rubayyi' bint Mu'awwidh",
+   "v": 2,
+   "when": "In Madinah, after Badr",
+   "art": "jf_home",
+   "parts": [
+    {
+     "v": 2,
+     "when": "In Madinah, after Badr",
+     "title": "A visit on her wedding morning",
+     "art": "jf_home",
+     "ssrc": "Sahih al-Bukhari 4001 and 5147; al-Tabaqat of Ibn Sa'd 8/329; Siyar 3/198",
+     "quotes": [
+      {
+       "ar": "فَجَلَسَ عَلَى فِرَاشِي كَمَجْلِسِكَ مِنِّي",
+       "en": "He sat on my bedding, just as you are sitting near me.",
+       "by": "Ar-Rubayyi' (Sahih al-Bukhari 4001)"
+      }
+     ],
+     "kid": "Ar-Rubayyi' married Iyas, who had also been at Badr. The next morning a special guest came: the Prophet ﷺ! She told a visitor: {q}",
+     "adult": "Some time after Badr she married Iyas ibn al-Bukayr, one of the Emigrants who had been at Badr. The Prophet ﷺ came the morning after her wedding. Years later she told a visitor: {q} al-Dhahabi says that he came to keep the ties of family.",
+     "word": [
+      "Guest",
+      "Someone who comes to visit."
+     ],
+     "think": "How do you welcome a guest?",
+     "pg": "",
+     "from": "rubayyi",
+     "fi": 2,
+     "fname": "Ar-Rubayyi' bint Mu'awwidh"
+    },
+    {
+     "v": 2,
+     "when": "The same morning",
+     "title": "Say what you were saying before",
+     "art": "rb2_cover",
+     "ssrc": "Sahih al-Bukhari 4001; Sunan Ibn Majah 1897",
+     "quotes": [
+      {
+       "ar": "لَا تَقُولِي هَكَذَا وَقُولِي مَا كُنْتِ تَقُولِينَ",
+       "en": "Do not say that. Say what you were saying before.",
+       "by": "The Prophet ﷺ (Sahih al-Bukhari 4001)"
+      },
+      {
+       "ar": "مَا يَعْلَمُ مَا فِي غَدٍ إِلَّا اللَّهُ",
+       "en": "No one knows what is in tomorrow except Allah.",
+       "by": "The Prophet ﷺ (Sunan Ibn Majah 1897, graded sound)"
+      }
+     ],
+     "kid": "Little girls were playing the daff and singing about the brave men of Badr. Then one sang that the Prophet ﷺ knew what would happen tomorrow. He said: {q} He also said: {q}",
+     "adult": "Young girls were beating the daff and praising their fathers who fell at Badr. Then one of them sang, \"Among us is a prophet who knows what will be tomorrow.\" He let the singing go on, but put that line right: {q} In another report he gave the reason: {q}",
+     "word": [
+      "Daff",
+      "A flat, round hand drum."
+     ],
+     "think": "Why is it good to correct someone kindly?",
+     "pg": "",
+     "from": "rubayyi",
+     "fi": 3,
+     "fname": "Ar-Rubayyi' bint Mu'awwidh"
+    }
+   ],
+   "title": "A visit on her wedding morning · Say what you were saying before",
+   "pg": ""
+  },
+  {
+   "from": "rabia",
+   "fi": 1,
+   "fname": "Rabi'ah ibn Ka'b al-Aslami",
+   "v": 2,
+   "when": "In Madinah (the books give no year)",
+   "art": "rb_door",
+   "parts": null,
+   "title": "At his door by night",
+   "pg": "",
+   "ssrc": "Musnad Ahmad 16574 and 16579; Jami' al-Tirmidhi 3416",
+   "quotes": [
+    {
+     "ar": "كُنْتُ أَخْدُمُ رَسُولَ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ وَأَقُومُ لَهُ فِي حَوَائِجِهِ نَهَارِي",
+     "en": "I used to serve the Messenger of Allah ﷺ and see to his needs during my day.",
+     "by": "Rabi'ah (Musnad Ahmad 16579, graded good)"
+    },
+    {
+     "ar": "سُبْحَانَ اللهِ الْعَظِيمِ وَبِحَمْدِهِ",
+     "en": "Glory be to Allah, the Most Great, and praise be to Him.",
+     "by": "The Prophet ﷺ, in his night prayer (Musnad Ahmad 16574, graded sound)"
+    }
+   ],
+   "kid": "Rabi'ah said: {q} At night he sat by the door, in case the Prophet ﷺ needed something. He brought him water for wudu. In the quiet he heard the Prophet ﷺ praying and saying: {q} Then he fell asleep.",
+   "adult": "He said: {q} After the night prayer he sat at the door, thinking that the Prophet ﷺ might need something, until he grew tired and went back, or fell asleep. He brought the water for wudu. In the night he heard the Prophet ﷺ say for a long while, \"All praise is for Allah, Lord of the worlds,\" and then: {q}",
+   "word": [
+    "Serve",
+    "To help someone with what they need."
+   ],
+   "think": "What can you do at home before anyone asks you?"
+  },
+  {
+   "from": "jamuh",
+   "fi": 6,
+   "fname": "Amr ibn al-Jamuh",
+   "v": 2,
+   "when": "In Madinah (the books do not say when)",
+   "art": "ar_purses",
+   "parts": null,
+   "title": "Your leader is Amr",
+   "pg": "",
+   "ssrc": "al-Adab al-Mufrad 296",
+   "quotes": [
+    {
+     "ar": "وَأَيُّ دَاءٍ أَدْوَى مِنَ الْبُخْلِ؟ بَلْ سَيِّدُكُمْ عَمْرُو بْنُ الْجَمُوحِ",
+     "en": "And what illness is worse than being miserly? No, your leader is Amr ibn al-Jamuh.",
+     "by": "The Prophet ﷺ (al-Adab al-Mufrad 296, graded sound)"
+    }
+   ],
+   "kid": "The Prophet ﷺ asked Amr's people, \"Who is your leader?\" They named a man, but they said that he did not like to give. The Prophet ﷺ said: {q}",
+   "adult": "Jabir, who was of the same clan, tells that the Prophet ﷺ asked Banu Salimah who their leader was. They named another man, but said that they thought him miserly. The Prophet ﷺ said: {q}",
+   "word": [
+    "Miserly",
+    "Not wanting to give or share, even when you have a lot."
+   ],
+   "think": "Why should a leader be generous?"
+  },
+  {
+   "from": "ibn-salam",
+   "fi": 5,
+   "fname": "Abdullah ibn Salam",
+   "v": 2,
+   "when": "In Madinah (the books give no year)",
+   "art": "jf_pot",
+   "parts": null,
+   "title": "The food that was left",
+   "pg": "",
+   "ssrc": "Musnad Ahmad 1591; Sahih al-Bukhari 3812; Sahih Muslim 2483",
+   "quotes": [
+    {
+     "ar": "يَدْخُلُ مِنْ هَذَا الْفَجِّ رَجُلٌ مِنْ أَهْلِ الْجَنَّةِ يَأْكُلُ هَذِهِ الْفَضْلَةَ",
+     "en": "From this path a man of the people of Paradise will come in, and he will eat this food that is left.",
+     "by": "The Prophet ﷺ (Musnad Ahmad 1591, graded good)"
+    },
+    {
+     "ar": "مَا سَمِعْتُ النَّبِيَّ ﷺ يَقُولُ لِأَحَدٍ يَمْشِي عَلَى الْأَرْضِ: إِنَّهُ مِنْ أَهْلِ الْجَنَّةِ، إِلَّا لِعَبْدِ اللهِ بْنِ سَلَامٍ",
+     "en": "I never heard the Prophet ﷺ say about anyone walking on the earth that he is of the people of Paradise, except Abdullah ibn Salam.",
+     "by": "Sa'd ibn Abi Waqqas (Sahih al-Bukhari 3812)"
+    }
+   ],
+   "kid": "One day some food was left in the Prophet's ﷺ dish. He said: {q} Who would it be? Sa'd hoped it would be his own brother. Then Abdullah ibn Salam walked in and ate it! Sa'd also said: {q}",
+   "adult": "The Prophet ﷺ ate from a dish of bread and meat broth, and some was left. He said: {q} Sa'd ibn Abi Waqqas hoped that it would be his brother Umayr, but it was Abdullah ibn Salam who came and ate it. Sa'd also said: {q} Other Companions were promised Paradise too; Sa'd was telling what he himself had heard.",
+   "word": [
+    "Paradise",
+    "The beautiful home Allah has made for the believers."
+   ],
+   "think": "How would you feel if you heard such good news?"
   },
   {
    "from": "hafsah",
@@ -4176,33 +4528,100 @@
   },
   {
    "from": "jamuh",
-   "fi": 4,
+   "fi": 8,
    "fname": "Amr ibn al-Jamuh",
    "v": 3,
-   "when": "About 3 AH (worked out: Uhud)",
-   "art": "ar_uhud",
-   "parts": null,
-   "title": "Into Paradise with my limp",
-   "pg": "77–78",
-   "quotes": [
+   "when": "Madinah, before Uhud",
+   "art": "ah_door",
+   "parts": [
     {
-     "ar": "يا نبي الله، إن أبنائي هؤلاء يريدون أن يحبسوني عن هذا الخير، وهم يتذرعون بأني أعرج، والله إني لأرجو أن أطأ بعرجتي هذه الجنة",
-     "en": "Prophet of Allah, these sons of mine want to keep me away from this good, with the excuse that I am lame. By Allah, I hope to walk into Paradise with this limp of mine.",
-     "by": "Amr ibn al-Jamuh"
+     "v": 3,
+     "when": "Madinah, before Uhud",
+     "title": "Let me go too",
+     "art": "ah_door",
+     "ssrc": "The Sira of Ibn Hisham 2/90–91",
+     "quotes": [
+      {
+       "ar": "إنِّي لَأَرْجُو أَنْ أَطَأَ بِعَرْجَتِي هَذِهِ فِي الْجَنَّةِ",
+       "en": "I hope to walk in Paradise with this limp of mine.",
+       "by": "Amr, as it is told (Ibn Hisham 2/90)"
+      },
+      {
+       "ar": "أَمَّا أَنْتَ فَقَدْ عَذَرَكَ اللَّهُ فَلَا جِهَادَ عَلَيْكَ",
+       "en": "As for you, Allah has excused you, so you do not have to fight.",
+       "by": "The Prophet ﷺ, as it is told (Ibn Hisham 2/90)"
+      },
+      {
+       "ar": "مَا عَلَيْكُمْ أَنْ لَا تَمْنَعُوهُ، لَعَلَّ اللَّهَ أَنْ يَرْزُقَهُ الشَّهَادَةَ",
+       "en": "You do not have to stop him. Perhaps Allah will grant him martyrdom.",
+       "by": "The Prophet ﷺ to his sons, as it is told (Ibn Hisham 2/91)"
+      }
+     ],
+     "kid": "Amr had four sons, as brave as lions. Before the battle of Uhud they asked him to stay at home, because of his leg. Amr went to the Prophet ﷺ and said: {q} The Prophet ﷺ told him: {q} But Amr still wanted to go. The Prophet ﷺ said to his sons: {q}",
+     "adult": "Old men of his clan told that his four sons, who were like lions, wanted to keep him at home before Uhud, since Allah had excused him. He went to the Prophet ﷺ about it and said: {q} The Prophet ﷺ told him: {q} Then he said to his sons: {q} So Amr went out with him.",
+     "word": [
+      "Excused",
+      "Allowed not to do something, for a good reason."
+     ],
+     "think": "How did Amr's sons show that they cared for him?",
+     "pg": "",
+     "from": "jamuh",
+     "fi": 8,
+     "fname": "Amr ibn al-Jamuh"
     },
     {
-     "ar": "دعوه، لعل الله عز وجل يرزقه الشهادة",
-     "en": "Leave him. Perhaps Allah, Mighty and Majestic, will grant him martyrdom.",
-     "by": "The Prophet ﷺ · from the books of Seerah; no sound hadith found"
+     "v": 3,
+     "when": "The time of Uhud",
+     "title": "Will I walk well in Paradise?",
+     "art": "aj_cover",
+     "ssrc": "Musnad Ahmad 22553",
+     "quotes": [
+      {
+       "ar": "أَرَأَيْتَ إِنْ قَاتَلْتُ فِي سَبِيلِ اللهِ حَتَّى أُقْتَلَ أَمْشِي بِرِجْلِي هَذِهِ صَحِيحَةً فِي الْجَنَّةِ",
+       "en": "Tell me: if I fight in the way of Allah until I am killed, will I walk in Paradise with this leg of mine, healthy?",
+       "by": "Amr (Musnad Ahmad 22553, graded good)"
+      }
+     ],
+     "kid": "Amr asked the Prophet ﷺ a question: {q} The Prophet ﷺ said, \"Yes.\"",
+     "adult": "Abu Qatadah was there when Amr came to the Prophet ﷺ and asked: {q} The Prophet ﷺ answered, \"Yes.\"",
+     "word": [
+      "Healthy",
+      "Well and strong, with nothing that hurts."
+     ],
+     "think": "What would you like to ask about Paradise?",
+     "pg": "",
+     "from": "jamuh",
+     "fi": 9,
+     "fname": "Amr ibn al-Jamuh"
+    },
+    {
+     "v": 3,
+     "when": "The day of Uhud",
+     "title": "Gently, Umar",
+     "art": "sd_banner",
+     "ssrc": "Sahih Ibn Hibban 7024",
+     "quotes": [
+      {
+       "ar": "مَهْلًا يَا عُمَرُ، فَإِنَّ مِنْهُمْ مَنْ لَوْ أَقْسَمَ عَلَى اللَّهِ لَأَبَرَّهُ: مِنْهُمْ عَمْرُو بْنُ الْجَمُوحِ",
+       "en": "Gently, Umar! Among them are some who, if they swear by Allah, He makes it come true. One of them is Amr ibn al-Jamuh.",
+       "by": "The Prophet ﷺ (Sahih Ibn Hibban 7024, graded good)"
+      }
+     ],
+     "kid": "On the day of Uhud, Amr swore by Allah that he would not go home until he entered Paradise. Umar told him not to swear about what Allah will do. The Prophet ﷺ said: {q}",
+     "adult": "Jabir tells that on the day of Uhud Amr asked whether those who were killed that day would enter Paradise. The Prophet ﷺ said yes, and Amr swore that he would not go back to his family before he entered it. Umar warned him not to swear about what Allah will do, but the Prophet ﷺ said: {q}",
+     "word": [
+      "Swear by Allah",
+      "To make a very serious promise, using the name of Allah."
+     ],
+     "think": "How can we remind each other gently?",
+     "pg": "",
+     "from": "jamuh",
+     "fi": 10,
+     "fname": "Amr ibn al-Jamuh"
     }
    ],
-   "kid": "Amr tasted the sweetness of faith, and bit his fingers in regret for every moment he had spent worshipping idols. He gave himself, his money and his children to obeying Allah and His Messenger ﷺ. Not long after came the battle of Uhud. Amr saw his three sons getting ready to meet the enemies of Allah, coming and going like lions, longing for martyrdom. He wanted to go out with them to fight under the banner of the Prophet ﷺ. But his sons all agreed to stop him. He was an old man, and he had a bad limp, and Allah had excused people like him. They said: Father, Allah has excused you. Why trouble yourself with something Allah has let you off? The old man was very angry. He went to the Prophet ﷺ to complain about them, and said: {q} The Prophet ﷺ said to his sons: {q} So they let him go, obeying the Prophet ﷺ.",
-   "adult": "Amr ibn al-Jamuh tasted the sweetness of faith, which made him bite his fingertips in regret for every moment he had spent in shirk. He came to the new religion with his body and his soul, and put himself, his wealth and his children in the obedience of Allah and of His Messenger. It was only a little while before Uhud came. Amr ibn al-Jamuh saw his three sons preparing to meet the enemies of Allah, and looked at them coming and going like the lions of the thicket, burning with longing to attain martyrdom and win the pleasure of Allah. The situation stirred his zeal, and he resolved to go out with them to jihad under the banner of the Messenger of Allah ﷺ. But the young men agreed together to stop their father from what he had resolved on. He was a very old man, and besides that badly lame, and Allah, Mighty and Majestic, had excused him among those He excused. They said to him: father, Allah has excused you, so why burden yourself with what Allah has let you off? The old man was furious at their words, and went to the Messenger of Allah ﷺ to complain about them, and said: {q} The Messenger ﷺ said to his sons: {q} So they left him, obeying the command of the Messenger of Allah.",
-   "word": [
-    "Shahada",
-    "Martyrdom: dying for the sake of Allah. (It also means the words of the shahada.)"
-   ],
-   "think": "Amr had a good excuse to stay at home, but he wanted to go. What does that show about his heart?"
+   "title": "Let me go too · Will I walk well in Paradise? · Gently, Umar",
+   "pg": ""
   },
   {
    "from": "musab",
@@ -4410,30 +4829,72 @@
    "fi": 2,
    "fname": "Abu Talhah al-Ansari",
    "v": 3,
-   "when": "About 3 AH (worked out: Uhud)",
-   "art": "sd_bows",
-   "parts": null,
-   "title": "My chest before your chest",
-   "pg": "319–321",
-   "quotes": [
+   "when": "At Uhud",
+   "art": "tl_cover",
+   "parts": [
     {
-     "ar": "انثر سهامك بين يدي أبي طلحة، ولا تمض بها هارباً",
-     "en": "Scatter your arrows in front of Abu Talhah.",
-     "by": "The Prophet ﷺ"
+     "v": 3,
+     "when": "At Uhud",
+     "title": "One shield for two",
+     "art": "tl_cover",
+     "ssrc": "Sahih al-Bukhari 2902 and 3811",
+     "quotes": [
+      {
+       "ar": "كَانَ أَبُو طَلْحَةَ يَتَتَرَّسُ مَعَ النَّبِيِّ ﷺ بِتُرْسٍ وَاحِدٍ وَكَانَ أَبُو طَلْحَةَ حَسَنَ الرَّمْيِ",
+       "en": "Abu Talhah would shelter with the Prophet ﷺ behind one shield, and Abu Talhah was a good archer.",
+       "by": "Anas (Sahih al-Bukhari 2902)"
+      },
+      {
+       "ar": "انْشُرْهَا لِأَبِي طَلْحَةَ",
+       "en": "Spread them out for Abu Talhah!",
+       "by": "Said at Uhud when a man passed with arrows (Sahih al-Bukhari 3811)"
+      }
+     ],
+     "kid": "Abu Talhah was very good with a bow. {q} He pulled so hard that two or three bows broke that day! When a man came by with arrows, he was told: {q}",
+     "adult": "Anas said: {q} He drew the bow with such strength that he broke two or three that day. When a man passed with a quiver of arrows, the words were: {q} When he shot, the Prophet ﷺ would look up to see where the arrow landed.",
+     "word": [
+      "Shield",
+      "Something you hold in front of you to keep safe."
+     ],
+     "think": "What are you good at that can help others?",
+     "pg": "",
+     "from": "abu-talha",
+     "fi": 2,
+     "fname": "Abu Talhah al-Ansari"
     },
     {
-     "ar": "بأبي أنت وأمي، لا تشرف عليهم فيصيبوك، إن نحري دون نحرك، وصدري دون صدرك، وجعلت فداك",
-     "en": "May my father and mother be your ransom! Do not look out at them, or they will hit you. My throat is in front of your throat, and my chest in front of your chest. May I be your ransom.",
-     "by": "Abu Talhah"
+     "v": 3,
+     "when": "At Uhud",
+     "title": "My chest before your chest",
+     "art": "sd_quiver",
+     "ssrc": "Sahih al-Bukhari 3811 and 4562; Sahih Muslim 1811",
+     "quotes": [
+      {
+       "ar": "يَا نَبِيَّ اللهِ، بِأَبِي أَنْتَ وَأُمِّي، لَا تُشْرِفْ يُصِيبُكَ سَهْمٌ مِنْ سِهَامِ الْقَوْمِ، نَحْرِي دُونَ نَحْرِكَ",
+       "en": "Prophet of Allah, may my father and mother be given for you! Do not look over, or one of their arrows may hit you. My chest before your chest!",
+       "by": "Abu Talhah (Sahih al-Bukhari 3811)"
+      },
+      {
+       "ar": "غَشِيَنَا النُّعَاسُ وَنَحْنُ فِي مَصَافِّنَا يَوْمَ أُحُدٍ",
+       "en": "Sleepiness came over us while we stood in our rows on the day of Uhud.",
+       "by": "Abu Talhah (Sahih al-Bukhari 4562)"
+      }
+     ],
+     "kid": "Many people ran back, but Abu Talhah stood in front of the Prophet ﷺ. He said: {q} Allah also sent the Muslims a calm sleepiness. Abu Talhah's sword kept falling from his hand, and he kept picking it up! {q}",
+     "adult": "When people fell back from the Prophet ﷺ, Abu Talhah stood before him and covered him with his leather shield. The Prophet ﷺ raised his head to look at the enemy, and Abu Talhah said: {q} He also told of the calm that came that day, when his sword kept slipping from his hand: {q}",
+     "word": [
+      "Protect",
+      "To keep someone safe from harm."
+     ],
+     "think": "Who keeps you safe?",
+     "pg": "",
+     "from": "abu-talha",
+     "fi": 3,
+     "fname": "Abu Talhah al-Ansari"
     }
    ],
-   "kid": "Abu Talhah loved the Prophet ﷺ with a love that filled every part of his heart. He could never look at him enough, and never get tired of listening to him. When he was alone with him, he would kneel in front of him and say: My life for your life, and my face to protect your face. On the day of Uhud, when the Muslims scattered and the idolaters attacked the Prophet ﷺ from every side, breaking his tooth and wounding his face, and liars shouted that Muhammad had been killed, only a few stayed firm with him, and Abu Talhah was at the front of them. He stood in front of the Prophet ﷺ like a mountain, while the Prophet ﷺ stood behind him, using him as a shield. He strung his bow, which never missed, and shot arrow after arrow at the enemy, defending the Prophet ﷺ. When a Muslim soldier ran past with a bag of arrows, the Prophet ﷺ called out to him: {q} The Prophet ﷺ would lean out from behind Abu Talhah to see where his arrows were landing, and Abu Talhah would push him back, afraid for him, saying: {q} Abu Talhah kept defending the Prophet ﷺ until he had broken three bows. Then the battle was over, and Allah kept His Prophet ﷺ safe.",
-   "adult": "Abu Talhah loved the Messenger of Allah ﷺ with a love that reached the depths of his heart and ran through his veins with the blood. He could never have his fill of looking at him, nor quench his thirst for listening to his sweet talk. If he was alone with him, he would kneel before him and say to him: my life for your life, and my face as a shield for your face. When it was the day of Uhud, and the Muslims fell away from the Messenger of Allah ﷺ, and the idolaters came at him from every side, broke his tooth, split his forehead and wounded his lip, and made the blood flow on his face, until the rumour-mongers spread the false claim that Muhammad had been killed, the Muslims grew weaker still and turned their backs to the enemies of Allah. At that, only a small group remained firm with the Messenger of Allah ﷺ, at their head Abu Talhah. Abu Talhah set himself in front of the Messenger of Allah ﷺ like a firm mountain, while the Prophet ﷺ stood behind him, using him as a shield. Then Abu Talhah strung his bow, which never let him down, set on it his arrows that never missed, and began defending the Messenger of Allah with them and shooting the soldiers of the idolaters one after another. The Prophet ﷺ would lean out from behind Abu Talhah to see where his arrows landed, and he would push him back, out of fear for him, and say to him: {q} One of the Muslim soldiers would pass by the Messenger of Allah ﷺ in flight, with a quiver of arrows with him, and the Prophet would call to him: {q} Abu Talhah kept defending the Messenger of Allah ﷺ until he had broken three bows, and killed of the idolater soldiers as many as Allah willed him to kill. Then the battle cleared, and Allah kept His Prophet safe and protected him with His protection.",
-   "word": [
-    "Fida'",
-    "Giving yourself to protect someone else."
-   ],
-   "think": "Abu Talhah used his own body to shield the Prophet ﷺ. How do we show love for the Prophet ﷺ today?"
+   "title": "One shield for two · My chest before your chest",
+   "pg": ""
   },
   {
    "from": "umm-ammarah",
@@ -4664,38 +5125,70 @@
   },
   {
    "from": "jamuh",
-   "fi": 5,
+   "fi": 11,
    "fname": "Amr ibn al-Jamuh",
    "v": 3,
-   "when": "About 3 AH (worked out: Uhud)",
-   "art": "jh_grave",
-   "parts": null,
-   "title": "Buried with his friend",
-   "pg": "78–79",
-   "quotes": [
+   "when": "Uhud",
+   "art": "ar_uhud",
+   "parts": [
     {
-     "ar": "اللهم ارزقني الشهادة، ولا تردني إلى أهلي خائباً",
-     "en": "O Allah, grant me martyrdom, and do not send me back to my family disappointed.",
-     "by": "Amr ibn al-Jamuh"
+     "v": 3,
+     "when": "Uhud",
+     "title": "I can see you walking",
+     "art": "ar_uhud",
+     "ssrc": "Siyar 1/255; Musnad Ahmad 22553",
+     "quotes": [
+      {
+       "ar": "كَأَنِّي أَنْظُرُ إِلَيْهِ قَدْ أَخَذَ دَرَقَتَهُ، وَهُوَ يَقُوْلُ: اللَّهُمَّ لاَ تَرُدَّنِي",
+       "en": "It is as if I see him now: he had taken his shield, and he was saying, \"O Allah, do not send me back.\"",
+       "by": "His wife Hind, as it is told (Siyar 1/255)"
+      },
+      {
+       "ar": "كَأَنِّي أَنْظُرُ إِلَيْكَ تَمْشِي بِرِجْلِكَ هَذِهِ صَحِيحَةً فِي الْجَنَّةِ",
+       "en": "It is as if I can see you walking in Paradise with this leg of yours, healthy.",
+       "by": "The Prophet ﷺ (Musnad Ahmad 22553, graded good)"
+      }
+     ],
+     "kid": "Amr's wife Hind remembered how he left: {q} Amr and his son Khallad died at Uhud. The Prophet ﷺ passed by Amr and said: {q}",
+     "adult": "It is told that his wife Hind remembered him setting out: {q} Amr was killed at Uhud, and so was his son Khallad. When the Prophet ﷺ passed by him, he said: {q}",
+     "word": [
+      "Shield",
+      "Something a soldier holds to keep himself safe."
+     ],
+     "think": "How do these words of the Prophet ﷺ make you feel?",
+     "pg": "",
+     "from": "jamuh",
+     "fi": 11,
+     "fname": "Amr ibn al-Jamuh"
     },
     {
-     "ar": "خلوهم بدمائهم وجراحهم، فأنا الشهيد عليهم",
-     "en": "Leave them with their blood and their wounds, for I am the witness over them.",
-     "by": "The Prophet ﷺ (Sunan an-Nasa'i 3148 and Sahih al-Bukhari 1343 have this in like words)"
-    },
-    {
-     "ar": "ادفنوا عمرو بن الجموح مع عبد الله بن عمرو؛ فقد كانا متحابين متصافيين في الدنيا",
-     "en": "Bury Amr ibn al-Jamuh with Abdullah ibn Amr, for they loved each other and were true friends in this world.",
-     "by": "The Prophet ﷺ · scholars differ on whether this report is sound"
+     "v": 3,
+     "when": "Uhud, after the battle",
+     "title": "Two friends side by side",
+     "art": "jh_grave",
+     "ssrc": "The Sira of Ibn Hisham 2/98; Sahih al-Bukhari 1351",
+     "quotes": [
+      {
+       "ar": "فَإِنَّهُمَا كَانَا مُتَصَافِيَيْنِ فِي الدُّنْيَا، فَاجْعَلُوهُمَا فِي قَبْرٍ وَاحِدٍ",
+       "en": "They were close friends in this world, so put them in one grave.",
+       "by": "The Prophet ﷺ, as it is told (Ibn Hisham 2/98)"
+      }
+     ],
+     "kid": "Amr had a close friend, Abdullah, the father of Jabir. Abdullah was the brother of Amr's wife, and he died at Uhud too. The Prophet ﷺ said: {q}",
+     "adult": "Abdullah ibn Amr ibn Haram, the father of Jabir, was Amr's friend and the brother of his wife Hind. He too was killed at Uhud. It is told that the Prophet ﷺ asked for the two to be found, and said: {q} Sahih al-Bukhari also tells that another man was buried with Jabir's father, and Ibn Hajar says that this was Amr.",
+     "word": [
+      "Friend",
+      "Someone you love and can trust."
+     ],
+     "think": "What makes someone a true friend?",
+     "pg": "",
+     "from": "jamuh",
+     "fi": 12,
+     "fname": "Amr ibn al-Jamuh"
     }
    ],
-   "kid": "When it was time to set out, Amr said goodbye to his wife like someone who would not come back. Then he faced the qibla, raised his hands to the sky and said: {q} He set off, with his three sons and a large group of his people of Banu Salamah around him. When the battle grew fierce and people scattered away from the Prophet ﷺ, Amr was seen in the very first group, hopping on his good leg and saying: I long for Paradise! I long for Paradise! His son Khallad was right behind him. The old man and his son kept defending the Prophet ﷺ until they both fell as martyrs, only moments apart. When the battle was over, the Prophet ﷺ went to the martyrs of Uhud to bury them. He said to his companions: {q} He also said that whoever is hurt in the way of Allah will come on the Day of Judgement with the wound flowing, the colour of blood and with the smell of musk. Then he said: {q} May Allah be pleased with Amr ibn al-Jamuh and his companions, the martyrs of Uhud, and fill their graves with light.",
-   "adult": "As soon as the time to set out came, Amr ibn al-Jamuh said goodbye to his wife with the farewell of one who would not return. Then he turned to the qibla, raised his palms to the sky and said: {q} Then he set off, his three sons and a large group of his people of Banu Salamah around him. When the battle grew hot and people scattered from around the Messenger of Allah ﷺ, Amr ibn al-Jamuh was seen going in the first group, leaping on his good leg and saying: I long for Paradise, I long for Paradise. Behind him was his son Khallad. The old man and his son kept fighting to defend the Messenger of Allah ﷺ until they fell martyrs on the battlefield, with only moments between the son and his father. As soon as the battle had laid down its burdens, the Messenger of Allah ﷺ rose to the martyrs of Uhud to bury them, and said to his companions: {q} He also said that whoever is wounded in the way of Allah will come on the Day of Judgement with the wound flowing, its colour the colour of blood and its scent the scent of musk (Sahih al-Bukhari 2803). Then he said: {q} May Allah be pleased with Amr ibn al-Jamuh and his companions among the martyrs of Uhud, and fill their graves with light.",
-   "word": [
-    "Shahid",
-    "A martyr: someone who gives his life for the sake of Allah."
-   ],
-   "think": "The Prophet ﷺ had two friends buried together. What does that teach us about true friendship?"
+   "title": "I can see you walking · Two friends side by side",
+   "pg": ""
   },
   {
    "from": "jahsh",
@@ -4992,34 +5485,56 @@
    "think": "Whom could you visit this week?"
   },
   {
-   "from": "rubayyi",
-   "fi": 2,
-   "fname": "Ar-Rubayyi' bint Mu'awwidh",
+   "from": "muadh",
+   "fi": 3,
+   "fname": "Mu'adh ibn Jabal",
    "v": 3,
-   "when": "About 3 AH to 10 AH (worked out: the campaigns; the book gives no year)",
-   "art": "ar_uhud",
+   "when": "At night in Madinah",
+   "art": "ab_mosque",
    "parts": null,
-   "title": "Water and care for the wounded",
+   "title": "Think of the tired people",
    "pg": "",
+   "ssrc": "Sahih al-Bukhari 705",
    "quotes": [
     {
-     "ar": "كُنَّا مَعَ النَّبِيِّ ﷺ نَسْقِي وَنُدَاوِي الجَرْحَى، وَنَرُدُّ القَتْلَى إِلَى المَدِينَةِ",
-     "en": "We used to be with the Prophet ﷺ, giving water, treating the wounded, and bringing the fallen back to Madinah.",
-     "by": "Ar-Rubayyi' bint Mu'awwidh (Sahih al-Bukhari 2882)"
-    },
-    {
-     "ar": "فَكُنَّا نَصُومُهُ بَعْدُ، وَنُصَوِّمُ صِبْيَانَنَا، وَنَجْعَلُ لَهُمُ اللُّعْبَةَ مِنَ العِهْنِ، فَإِذَا بَكَى أَحَدُهُمْ عَلَى الطَّعَامِ أَعْطَيْنَاهُ ذَاكَ حَتَّى يَكُونَ عِنْدَ الإِفْطَارِ",
-     "en": "After that we used to fast it, and have our little children fast. We made them toys out of wool, and if one of them cried for food, we gave him the toy until it was time to break the fast.",
-     "by": "Ar-Rubayyi' (Sahih al-Bukhari 1960)"
+     "ar": "فَإِنَّهُ يُصَلِّي وَرَاءَكَ الْكَبِيرُ وَالضَّعِيفُ وَذُو الْحَاجَةِ",
+     "en": "For behind you pray the old, the weak and the one who has something he needs to do.",
+     "by": "The Prophet ﷺ (Sahih al-Bukhari 705)"
     }
    ],
-   "kid": "When the Muslims went out to defend Madinah, ar-Rubayyi' and other women went with them to help. She said: {q} She also told how the Muslims fasted on the day of Ashura, and even taught their little children to fast: {q}",
-   "adult": "With other women of the Ansar, ar-Rubayyi' went out with the Prophet ﷺ on his campaigns. She said: {q} She also described how, after the Prophet ﷺ sent word on the morning of Ashura that whoever was fasting should complete it, the Ansar fasted that day: {q}",
+   "kid": "Mu'adh led his people in prayer at night, and he read a very long surah. One man had worked all day. He left and prayed by himself. Mu'adh said something hard about him, and the man told the Prophet ﷺ. The Prophet ﷺ told Mu'adh not to make it hard for people, and to read short surahs. He said: {q}",
+   "adult": "Mu'adh led his people in the night prayer and began a very long surah. A man who had come with his two watering camels left and prayed alone. He heard that Mu'adh had spoken hard words about him, and he told the Prophet ﷺ. The Prophet ﷺ corrected Mu'adh firmly, three times, and named shorter surahs to read: {q}",
    "word": [
-    "Ashura",
-    "The tenth day of Muharram, a day of fasting."
+    "Weak",
+    "Not strong, or easily tired."
    ],
-   "think": "The mothers gave their children toys to help them fast. What helps you when you fast?"
+   "think": "How can you make things easier for someone who is tired?"
+  },
+  {
+   "from": "umm-waraqah",
+   "fi": 3,
+   "fname": "Umm Waraqah bint Abdullah",
+   "v": 3,
+   "when": "In Madinah",
+   "art": "home",
+   "parts": null,
+   "title": "Come, let us visit her",
+   "pg": "",
+   "ssrc": "Musnad Ahmad 27282; Sahih Ibn Khuzaymah 1676",
+   "quotes": [
+    {
+     "ar": "انْطَلِقُوا بِنَا نَزُورُ الشَّهِيدَةَ",
+     "en": "Come with us, let us visit the martyr.",
+     "by": "The Prophet ﷺ, as it is told (Sahih Ibn Khuzaymah 1676, scholars differ on its grading)"
+    }
+   ],
+   "kid": "It is told that the Prophet ﷺ visited Umm Waraqah every Friday. He would say to his friends: {q}",
+   "adult": "The Prophet ﷺ used to visit her at home, and one report says it was every Friday. He would say to those with him: {q}",
+   "word": [
+    "Visit",
+    "To go and see someone."
+   ],
+   "think": "Who would be happy if you visited them?"
   },
   {
    "from": "rumaysa",
@@ -5085,104 +5600,140 @@
   },
   {
    "from": "asim",
-   "fi": 1,
+   "fi": 3,
    "fname": "Asim ibn Thabit",
    "v": 4,
-   "when": "About 3 AH (worked out: the Battle of Uhud)",
-   "art": "sd_bows",
+   "when": "About 4 AH (some say 3 AH)",
+   "art": "sd_road",
    "parts": [
     {
      "v": 4,
-     "when": "About 3 AH (worked out: the Battle of Uhud)",
-     "pg": "378–379",
-     "title": "Sulafah's oath",
-     "art": "sd_bows",
+     "when": "About 4 AH (some say 3 AH)",
+     "title": "The leader of ten",
+     "art": "sd_road",
+     "ssrc": "Sahih al-Bukhari 3989 and 4086; Fath al-Bari 7/380",
      "quotes": [
       {
-       "ar": "صرعني عاصم بن ثابت... وصرع أخي مسافعاً",
-       "en": "Asim ibn Thabit struck me down... and he struck down my brother Musafi' too.",
-       "by": "al-Julas, Sulafah's son"
+       "ar": "وَأَمَّرَ عَلَيْهِمْ عَاصِمَ بْنَ ثَابِتٍ",
+       "en": "And he made Asim ibn Thabit their leader.",
+       "by": "Abu Hurayrah (Sahih al-Bukhari 4086)"
       }
      ],
-     "kid": "When Quraysh marched to Uhud, a woman called Sulafah bint Sa'd went with them. She was worried and anxious, waiting for her husband or one of her three sons to come back, so that she could hear their news and share the joy of victory. When they took too long, she went far out onto the battlefield to look for them. There she found her husband, and her sons Musafi' and Kilab, all killed. She found her son al-Julas badly wounded, with only a little life left in him. She held his head in her lap and cried, and asked him: Who struck you down, my son? He wanted to answer, but he was too weak. When she kept asking, he said: {q} Then he died. Sulafah cried out in grief, and in her anger she made a terrible oath by her idols, al-Lat and al-Uzza: that she would give anyone who brought her Asim, alive or dead, as much money as he wanted. The news of her oath spread through Quraysh, and every young man in Makkah wished he could be the one to catch Asim.",
-     "adult": "When Quraysh marched to Uhud, a woman called Sulafah bint Sa'd went with them. She was anxious and troubled, waiting for her husband or one of her three sons to come to her, so that she could learn their news and share with the women the joy of victory. When her waiting grew long, she went deep into the battlefield and began searching the faces of the dead, and there she found her husband thrown down, stained with his blood. She sprang up like a frightened lioness and sent her eyes in every direction looking for her sons, Musafi', Kilab and al-Julas. Before long she saw them stretched out on the slopes of Uhud. As for Musafi' and Kilab, they had already left life; and as for al-Julas, she found him with a last breath of life in him. Sulafah knelt over her son wrestling with the throes of death, put his head in her lap, and began wiping the blood from his forehead and mouth, while the tears had dried in her eyes from the horror of the disaster. Then she turned to him and said: who struck you down, my son? He wanted to answer her, but the death rattle stopped him. When she pressed him with the question, he said: {q} and then he breathed his last. Sulafah went mad with grief; she began to wail and sob, and she swore by al-Lat and al-Uzza that her tears would not stop until Quraysh took revenge for her from Asim ibn Thabit, and she would drink wine from his skull. Then she vowed that whoever captured him or killed him and brought her his head would get whatever wealth he wanted. The news of her vow spread through Quraysh, and every young man of Makkah wished he could get Asim ibn Thabit and bring his head to Sulafah, so that he might win her prize.",
+     "kid": "After Uhud, the Prophet ﷺ sent ten men to find out news. Who would lead them? {q} Khubayb was in the group too.",
+     "adult": "Abu Hurayrah says that the Prophet ﷺ sent ten men to gather news. {q} Ibn Ishaq tells the beginning in another way: some tribes asked for teachers of the Qur'an, and six men were sent, with Marthad ibn Abi Marthad as leader. Ibn Hajar says that what is in al-Bukhari about the leader is sounder.",
      "word": [
-      "Nadhr",
-      "A vow: a solemn promise to do something."
+      "Leader",
+      "Someone who guides a group and takes care of it."
      ],
-     "think": "Sulafah wanted revenge, but Asim had only fought in a battle her people started. Why does revenge never bring peace?",
-     "from": "asim",
-     "fi": 1,
-     "fname": "Asim ibn Thabit"
-    },
-    {
-     "v": 4,
-     "when": "About 4 AH (worked out: the day of al-Raji'; the book gives no year)",
-     "pg": "380–381",
-     "title": "Trapped on the hill",
-     "art": "bs_pass",
-     "quotes": [
-      {
-       "ar": "أما أنا فلا أنزل في ذمة مشرك",
-       "en": "As for me, I will not come down under the protection of an idolater.",
-       "by": "Asim ibn Thabit, to his companions"
-      }
-     ],
-     "kid": "The Muslims went back to Madinah after Uhud, and talked about the battle. They spoke kindly of the martyrs, and praised the brave men who had fought well, and Asim ibn Thabit was among those they remembered. Not long after Uhud, the Prophet ﷺ chose six good Companions for a mission, and made Asim their leader. On the way, not far from Makkah, a group of the tribe of Hudhayl found out about them. They came at them fast and surrounded them, as a ring goes round a neck. Asim and his companions drew their swords, ready to fight. The men of Hudhayl said: You cannot win against us. By Allah, we do not want to hurt you if you give yourselves up, and we promise you this by Allah. The Companions looked at each other, as if asking what to do. Asim turned to them and said: {q} Then he remembered Sulafah's terrible oath. He drew his sword and asked Allah: O Allah, I am protecting Your religion and defending it, so protect my flesh and my bones, and do not let any of Allah's enemies get hold of them. Then he charged at the men of Hudhayl, and two of his companions with him, and they fought until they were martyred. The others gave themselves up, and soon the men of Hudhayl betrayed them in the worst way.",
-     "adult": "The Muslims returned to Madinah after Uhud and began to recall the battle and what happened in it. They asked for mercy for the heroes who were martyred, and praised the brave men who had fought hard. They mentioned Asim ibn Thabit among those they remembered, and wondered how one man could have killed three brothers from one house among those he struck down. Not long after Uhud, the Messenger of Allah ﷺ sent out six of the noble Companions on a mission of his, and made Asim ibn Thabit their leader. The good band went out to carry out what the Prophet ﷺ had ordered them. While they were on part of the road, not far from Makkah, a group of Hudhayl learned of them; they came at them quickly and surrounded them as a collar surrounds a neck. Asim and those with him took hold of their swords and were about to fall on the attackers. The Hudhalis said to them: you have no power against us, and by Allah we do not want to harm you if you surrender to us, and you have the covenant of Allah and His pledge on that. The Companions of the Messenger of Allah ﷺ began to look at one another, as if consulting about what to do. Then Asim turned to his companions and said: {q} Then he remembered the vow of Sulafah that she had made, drew his sword, and said: O Allah, I am protecting Your religion and defending it, so protect my flesh and my bones, and do not let any of the enemies of Allah get hold of them. Then he attacked the Hudhalis, and two of his companions followed him, and they kept fighting until they were struck down one after another. As for the rest of his companions, they surrendered to their captors, and it was not long before they betrayed them in the worst way. (A report in the books of seerah gives his dua in these words. Sahih al-Bukhari tells this story too, with ten men in the group, and gives Asim's words: As for me, by Allah, I will not come down today under the protection of a disbeliever.)",
-     "word": [
-      "Amir",
-      "A leader: the one in charge of a group."
-     ],
-     "think": "Asim trusted Allah to protect him, even after his death. What does it mean to put your trust in Allah?",
-     "from": "asim",
-     "fi": 2,
-     "fname": "Asim ibn Thabit"
-    },
-    {
-     "v": 4,
-     "when": "About 4 AH",
-     "pg": "381–382",
-     "title": "Guarded by bees",
-     "art": "am_bees",
-     "quotes": [
-      {
-       "ar": "دعوه حتى يجن عليه الليل، فإن الزنابير إذا حل الظلام جلت عنه وخلته لكم",
-       "en": "Leave him until night falls on him. When it gets dark, the hornets will go away and leave him to you.",
-       "by": "The men of Hudhayl, to each other"
-      }
-     ],
-     "kid": "At first the men of Hudhayl did not know that one of the men they had fought was Asim ibn Thabit. When they found out, they were very happy, and dreamed of the big reward. Didn't Sulafah promise anyone who brought her Asim, alive or dead, whatever money they wanted?! Soon Quraysh heard that Asim had been killed, because Hudhayl lived quite near Makkah. The leaders of Quraysh sent a messenger to the men of Hudhayl, asking for Asim's head, to cool down Sulafah's anger, keep her oath, and comfort her a little in her sadness for her three sons. They gave the messenger lots of money for Hudhayl. But when the men of Hudhayl went to Asim's body, they found swarms of bees and hornets all around it, covering it from every side. Every time they tried to come near, the insects flew in their faces and stung them on their eyes and foreheads and everywhere else, and drove them away. When they gave up after trying again and again, they said to each other: {q} Then they sat down not far away to wait.",
-     "adult": "The Hudhalis did not know at the start that Asim ibn Thabit was one of those they had killed. When they learned that, they rejoiced greatly, and promised themselves a splendid prize. And why not? Had Sulafah bint Sa'd not vowed, if she got hold of Asim ibn Thabit, to drink wine from his skull? And had she not promised whoever brought him to her, alive or dead, whatever wealth he wanted?! Only a few hours had passed over Asim's death before Quraysh learned of it, for Hudhayl lived near Makkah. The leaders of Quraysh sent a messenger to the killers of Asim asking them for his head, to cool with it the burning anger of Sulafah bint Sa'd, fulfil her oath, and comfort her a little in her grief for her three sons whom Asim had struck down with his own hand. They gave the messenger plenty of money, and ordered him to spend it generously on the Hudhalis in return for Asim's head. The Hudhalis went to the body of Asim ibn Thabit to cut off his head, and they were met by swarms of bees and groups of hornets that had settled on it and surrounded it on every side. Whenever they tried to come near his body, the hornets flew in their faces and stung them on their eyes, their foreheads and every part of their bodies, and drove them away from it. When they despaired of reaching him, after trying again and again, they said to one another: {q} Then they sat down to wait, not far off. (Sahih al-Bukhari also tells that Quraysh sent for part of his body, and that Allah sent something like a cloud of hornets over him, which protected him from their messengers.)",
-     "word": [
-      "Karama",
-      "A wonder from Allah given to one of His good servants."
-     ],
-     "think": "Allah used tiny bees and hornets to protect Asim. What does this teach us about Allah's power?",
+     "think": "What makes a good leader?",
+     "pg": "",
      "from": "asim",
      "fi": 3,
      "fname": "Asim ibn Thabit"
     },
     {
      "v": 4,
-     "when": "About 4 AH",
-     "pg": "382–383",
-     "title": "Carried away by the flood",
-     "art": "sz_flood",
-     "kid": "But before the day was over, as night came, the sky filled with thick dark clouds. There was thunder and lightning, and rain poured down as the oldest people there had never seen in their lives. Soon the streams were flowing, the riverbeds were full, and the valleys were flooded. A great flood swept over the whole area. When morning came, the men of Hudhayl searched everywhere for Asim's body, but they found no trace of it. The flood had carried it far, far away, to a place they did not know. Allah had answered Asim's dua. He protected his pure body from being hurt by his enemies, and did not let them get hold of it. Allah never gives the idolaters a way over the believers. (A report in the books of seerah.)",
-     "adult": "But hardly had the day ended and the night come before the sky was covered with thick dark clouds. The air thundered and flashed with lightning, and the rain poured down as the oldest people had never seen since they had been in that land. Quickly the ravines flowed, the riverbeds filled, and the valleys were flooded, and a flood like the flood of al-Arim swept over the whole area. When morning broke, Hudhayl went searching for the body of Asim everywhere, but they found no trace of it. The flood had taken it far, far away, and carried it off to where they did not know. So Allah, Mighty and Majestic, answered the dua of Asim ibn Thabit: He protected his pure body from being mutilated, kept his noble head from having wine drunk from its skull, and did not give the idolaters a way over the believers. (A report in the books of seerah.)",
-     "word": [
-      "Du'a",
-      "Asking Allah for something. Allah hears every dua."
+     "when": "On the road, near Makkah",
+     "title": "Date stones on the ground",
+     "art": "ub_dates",
+     "ssrc": "Sahih al-Bukhari 3045 and 4086",
+     "quotes": [
+      {
+       "ar": "هَذَا تَمْرُ يَثْرِبَ",
+       "en": "These are the dates of Yathrib.",
+       "by": "The men who were following them (Sahih al-Bukhari 4086)"
+      }
      ],
-     "think": "Allah answered Asim's dua, even after he had died. Why should we never stop making dua?",
+     "kid": "The ten men stopped to eat dates from Madinah. But some enemies were looking for them. They found the date stones on the ground and said: {q} Yathrib is the old name of Madinah. So they followed the trail.",
+     "adult": "Between Usfan and Makkah, Banu Lihyan, a branch of Hudhayl, heard about the group. About a hundred archers went after them in one report of al-Bukhari, and nearly two hundred in another. At a resting place they found date stones, and said: {q} They followed the tracks until they caught up.",
+     "word": [
+      "Trail",
+      "Marks that show where someone has gone."
+     ],
+     "think": "What can small signs tell you?",
+     "pg": "",
      "from": "asim",
      "fi": 4,
      "fname": "Asim ibn Thabit"
+    },
+    {
+     "v": 4,
+     "when": "The day of al-Raji'",
+     "title": "I will not come down",
+     "art": "bs_pass",
+     "ssrc": "Sahih al-Bukhari 4086",
+     "quotes": [
+      {
+       "ar": "أَمَّا أَنَا فَلَا أَنْزِلُ فِي ذِمَّةِ كَافِرٍ",
+       "en": "As for me, I will not come down under the protection of a disbeliever.",
+       "by": "Asim (Sahih al-Bukhari 4086)"
+      }
+     ],
+     "kid": "Asim and his friends climbed to a high place. The enemies stood all around it. They told them to come down, and promised not to kill them. Asim did not trust them. He said: {q}",
+     "adult": "They went up to high ground and were surrounded. The enemy offered a solemn promise that none of them would be killed if they came down. Asim answered for himself: {q} Three of his companions, Khubayb among them, did come down later. The promise was broken.",
+     "word": [
+      "Trust",
+      "To believe that someone will keep their word."
+     ],
+     "think": "How do you know whom you can trust?",
+     "pg": "",
+     "from": "asim",
+     "fi": 5,
+     "fname": "Asim ibn Thabit"
+    },
+    {
+     "v": 4,
+     "when": "The same day",
+     "title": "A prayer on the hill",
+     "art": "um_dawn",
+     "ssrc": "Sahih al-Bukhari 3045 and 4086; Fath al-Bari 7/381",
+     "quotes": [
+      {
+       "ar": "اللَّهُمَّ أَخْبِرْ عَنَّا نَبِيَّكَ",
+       "en": "O Allah, tell Your Prophet about us.",
+       "by": "Asim (Sahih al-Bukhari 4086)"
+      }
+     ],
+     "kid": "Madinah was far away, and nobody there knew what was happening. But Allah knew. Asim prayed: {q} Then the enemies shot their arrows. Asim and six of his friends were killed. They died as martyrs.",
+     "adult": "There was no one to carry a message home, so Asim asked Allah to carry it: {q} The enemy shot at them with arrows, and Asim was killed with six others.",
+     "word": [
+      "Martyr",
+      "Someone who dies for the sake of Allah."
+     ],
+     "think": "What can you ask Allah for when no one else can help?",
+     "pg": "",
+     "from": "asim",
+     "fi": 6,
+     "fname": "Asim ibn Thabit"
+    },
+    {
+     "v": 4,
+     "when": "The same day, in Madinah",
+     "title": "Allah answered him",
+     "art": "pr_cover",
+     "ssrc": "Sahih al-Bukhari 3045",
+     "quotes": [
+      {
+       "ar": "فَاسْتَجَابَ اللهُ لِعَاصِمِ بْنِ ثَابِتٍ يَوْمَ أُصِيبَ",
+       "en": "Allah answered Asim ibn Thabit on the day he was struck.",
+       "by": "Sahih al-Bukhari 3045"
+      }
+     ],
+     "kid": "Did Asim's message reach Madinah? Yes! {q} The Prophet ﷺ told his companions what had happened to them.",
+     "adult": "Al-Bukhari's report says: {q} The Prophet ﷺ told his companions the news of the group and what had happened to them, although they were far away, near Makkah.",
+     "word": [
+      "Answer",
+      "What Allah gives to someone who asks Him."
+     ],
+     "think": "When have you felt that Allah heard you?",
+     "pg": "",
+     "from": "asim",
+     "fi": 7,
+     "fname": "Asim ibn Thabit"
     }
    ],
-   "title": "Sulafah's oath · Trapped on the hill · Guarded by bees · Carried away by the flood",
-   "pg": "378–383"
+   "title": "The leader of ten · Date stones on the ground · I will not come down · A prayer on the hill · Allah answered him",
+   "pg": ""
   },
   {
    "from": "abbad",
@@ -5513,63 +6064,75 @@
   },
   {
    "from": "rabia",
-   "fi": 1,
+   "fi": 2,
    "fname": "Rabi'ah ibn Ka'b al-Aslami",
    "v": 4,
-   "when": "About 1 AH to 10 AH (the book gives no year)",
-   "art": "ms_lamp",
-   "parts": null,
-   "title": "Ask me for something",
-   "pg": "362–364",
-   "quotes": [
+   "when": "In Madinah (the books give no year)",
+   "art": "ab_dusk",
+   "parts": [
     {
-     "ar": "يا ربيعة بن كعب",
-     "en": "Rabi'ah ibn Ka'b!",
-     "by": "The Prophet ﷺ"
+     "v": 4,
+     "when": "In Madinah (the books give no year)",
+     "title": "Time to think",
+     "art": "ab_dusk",
+     "ssrc": "Musnad Ahmad 16579",
+     "quotes": [
+      {
+       "ar": "سَلْنِي يَا رَبِيعَةُ أُعْطِكَ",
+       "en": "Ask me, Rabi'ah, and I will give you.",
+       "by": "The Prophet ﷺ (Musnad Ahmad 16579, graded good)"
+      },
+      {
+       "ar": "فَعَرَفْتُ أَنَّ الدُّنْيَا مُنْقَطِعَةٌ زَائِلَةٌ، وَأَنَّ لِي فِيهَا رِزْقًا سَيَكْفِينِي وَيَأْتِينِي",
+       "en": "I knew that this world ends and passes away, and that I have a share in it that will be enough for me and will come to me.",
+       "by": "Rabi'ah (Musnad Ahmad 16579, graded good)"
+      }
+     ],
+     "kid": "The Prophet ﷺ saw how quick Rabi'ah was to help. He said: {q} Rabi'ah did not hurry. He asked for time to think. He said: {q} So he chose to ask for something that lasts forever.",
+     "adult": "Seeing how ready he was to serve, the Prophet ﷺ said one day: {q} Rabi'ah asked for time to think about it. He said: {q} So he decided to ask for the life to come. When the Prophet ﷺ asked who had told him to do this, he answered that no one had.",
+     "word": [
+      "Forever",
+      "Without any end."
+     ],
+     "think": "If you could ask for one thing, what would it be?",
+     "pg": "",
+     "from": "rabia",
+     "fi": 2,
+     "fname": "Rabi'ah ibn Ka'b al-Aslami"
     },
     {
-     "ar": "سلني شيئاً أعطه لك",
-     "en": "Ask me for something, and I will give it to you.",
-     "by": "The Prophet ﷺ"
-    },
-    {
-     "ar": "لا بأس عليك",
-     "en": "That is fine.",
-     "by": "The Prophet ﷺ"
-    },
-    {
-     "ar": "ما تقول يا ربيعة؟!",
-     "en": "What do you say, Rabi'ah?!",
-     "by": "The Prophet ﷺ"
-    },
-    {
-     "ar": "يا رسول الله، أسألك أن تدعو لي الله تعالى أن يجعلني رفيقاً لك في الجنة",
-     "en": "O Messenger of Allah, I ask you to pray to Allah, the Most High, to make me your companion in Paradise.",
-     "by": "Rabi'ah"
-    },
-    {
-     "ar": "من أوصاك بذلك؟",
-     "en": "Who told you to ask for that?",
-     "by": "The Prophet ﷺ"
-    },
-    {
-     "ar": "أو غير ذلك يا ربيعة؟",
-     "en": "Or something else, Rabi'ah?",
-     "by": "The Prophet ﷺ"
-    },
-    {
-     "ar": "إذن أعني على نفسك بكثرة السجود",
-     "en": "Then help me with yourself, by doing a lot of sujud.",
-     "by": "The Prophet ﷺ"
+     "v": 4,
+     "when": "In Madinah (the books give no year)",
+     "title": "Your company in Paradise",
+     "art": "ms_lamp",
+     "ssrc": "Sahih Muslim 489",
+     "quotes": [
+      {
+       "ar": "أَسْأَلُكَ مُرَافَقَتَكَ فِي الْجَنَّةِ",
+       "en": "I ask you for your company in Paradise.",
+       "by": "Rabi'ah (Sahih Muslim 489)"
+      },
+      {
+       "ar": "فَأَعِنِّي عَلَى نَفْسِكَ بِكَثْرَةِ السُّجُودِ",
+       "en": "Then help me with yourself, by praying with many prostrations.",
+       "by": "The Prophet ﷺ (Sahih Muslim 489)"
+      }
+     ],
+     "kid": "Rabi'ah brought the water for wudu, and the Prophet ﷺ told him to ask. He said: {q} The Prophet ﷺ asked if he wanted something else. No, just that! The Prophet ﷺ said: {q}",
+     "adult": "This is how Sahih Muslim tells of his wish. One night he brought the Prophet ﷺ his water, and was told to ask. He said: {q} \"Or something else?\" \"Just that.\" The Prophet ﷺ said: {q} In the longer telling in Musnad Ahmad, he asks the Prophet ﷺ to speak to Allah for him, so that he is kept safe from the Fire.",
+     "word": [
+      "Prostration",
+      "Putting your forehead on the ground for Allah. In Arabic it is sujud."
+     ],
+     "think": "What can you do to get closer to Paradise?",
+     "pg": "",
+     "from": "rabia",
+     "fi": 3,
+     "fname": "Rabi'ah ibn Ka'b al-Aslami"
     }
    ],
-   "kid": "Whenever someone did the Prophet ﷺ a kindness, he loved to repay it with something better. He wanted to repay me for serving him. One day he came to me and said: {q} I said: Here I am, O Messenger of Allah, at your service. He said: {q} I thought for a moment, and said: Give me time, O Messenger of Allah, to think about what to ask you for, and I will tell you. He said: {q} At that time I was a poor young man, with no family, no money and no home. I stayed in the Suffa of the mosque with other poor Muslims like me. People called us the guests of Islam. When a Muslim brought charity to the Prophet ﷺ, he sent all of it to us. When someone gave him a gift, he took a little and gave us the rest. So I thought I would ask him for something of this world, to make me rich, so that I could have money, a wife and children like other people. But then I said to myself: Shame on you, Rabi'ah! This world will end, and Allah has already promised you your share of food in it. The Prophet ﷺ has a special place with his Lord: no dua of his is turned down. Ask him for something of the Hereafter! I felt at peace with that. I went to the Prophet ﷺ, and he asked: {q} I said: {q} He asked: {q} I said: No, by Allah, no one told me. But when you said 'ask me and I will give it to you', I thought about asking for something of this world, and then I realised I should choose what lasts over what ends. The Prophet ﷺ was silent for a long time. Then he said: {q} I said: No, O Messenger of Allah, nothing is equal to what I asked you for. He said: {q} So I worked as hard as I could at my worship, so that I would be blessed with being with the Prophet ﷺ in Paradise, as I was blessed with serving him and being with him in this world.",
-   "adult": "It was the way of the Messenger of Allah ﷺ that if anyone did him a kindness, he loved to repay him with something better. He wanted to repay me for my service to him, and he came to me one day and said: {q} I said: labbayk, O Messenger of Allah, wa sa'dayk (here I am at your service, and may Allah give you happiness upon happiness). He said: {q} I thought a little, then said: give me time, O Messenger of Allah, to look into what I will ask of you, then I will tell you. He said: {q} At that time I was a poor young man, with no family, no wealth and no home. I used to shelter in the Suffa of the Mosque (a place in the Mosque of the Messenger of Allah where the poor who had no houses sheltered; they were called the people of the Suffa) with others like me among the poor Muslims. People used to call us the guests of Islam. If any Muslim brought charity to the Messenger of Allah ﷺ, he sent all of it to us; and if anyone gave him a gift, he took a little of it and gave us the rest. So my soul told me to ask the Messenger of Allah ﷺ for some good of this world, to make me rich after poverty, so that I would become like others, with wealth, a wife and children. But before long I said: ruin to you, Rabi'ah ibn Ka'b! The world passes and ends, and you have a provision in it that Allah, Mighty and Majestic, has guaranteed, which must come to you. And the Messenger ﷺ has a station with his Lord where no request of his is turned back; so ask him for something of the bounty of the Hereafter. My soul was pleased with that and at rest. Then I came to the Messenger of Allah ﷺ, and he said: {q} I said: {q} He said: {q} I said: no, by Allah, no one advised me to; but when you said to me: ask me and I will give you, my soul told me to ask you for some good of this world, then before long I was guided to prefer what lasts over what passes, and asked you to pray to Allah for me to be your companion in Paradise. The Messenger of Allah ﷺ was silent for a long time, then said: {q} I said: no, O Messenger of Allah, nothing equals what I asked you for. He said: {q} So I strove hard in worship, to be blessed with the companionship of the Messenger of Allah ﷺ in Paradise, as I was blessed with his service and his company in this world.",
-   "word": [
-    "Sujud",
-    "Prostration: putting your forehead on the ground in prayer."
-   ],
-   "think": "Rabi'ah could have asked for money, but he asked to be with the Prophet ﷺ in Paradise. What would you ask for?"
+   "title": "Time to think · Your company in Paradise",
+   "pg": ""
   },
   {
    "from": "barakah",
@@ -5783,28 +6346,34 @@
   },
   {
    "from": "zayd-t",
-   "fi": 3,
+   "fi": 4,
    "fname": "Zayd ibn Thabit",
    "v": 4,
-   "when": "About 2 AH to 10 AH (the book gives no date)",
-   "art": "zt_pen",
+   "when": "One Ramadan in Madinah (the year is not known)",
+   "art": "ub_dates",
    "parts": null,
-   "title": "Write, O Zayd",
-   "pg": "357",
+   "title": "A meal before dawn",
+   "pg": "",
+   "ssrc": "Sahih al-Bukhari 1921",
    "quotes": [
     {
-     "ar": "اكتب يا زيد",
-     "en": "Write, O Zayd.",
-     "by": "The Prophet ﷺ"
+     "ar": "تَسَحَّرْنَا مَعَ النَّبِيِّ ﷺ، ثُمَّ قَامَ إِلَى الصَّلَاةِ",
+     "en": "We ate the meal before dawn with the Prophet ﷺ, then he stood up for the prayer.",
+     "by": "Zayd (Sahih al-Bukhari 1921)"
+    },
+    {
+     "ar": "قَدْرُ خَمْسِينَ آيَةً",
+     "en": "As long as it takes to recite fifty verses.",
+     "by": "Zayd (Sahih al-Bukhari 1921)"
     }
    ],
-   "kid": "When the Prophet ﷺ was sure that Zayd was wise, trustworthy, careful and understanding, he trusted him with the most precious job of all: writing down the revelation from Allah. Whenever some of the Qur'an came down, the Prophet ﷺ sent for him and said: {q} And Zayd wrote it. So Zayd learned the Qur'an from the Prophet ﷺ bit by bit, fresh from his mouth, and knew why each part came down. His heart shone with its guidance, and his mind with the wisdom of its laws.",
-   "adult": "When the Prophet ﷺ was sure of Zayd's steadiness, trustworthiness, precision and understanding, he trusted him with the message of heaven to the earth and made him a writer of the revelation of Allah. When any of the Qur'an came down on his heart, he sent for him, calling him, and said: {q} And he wrote. So Zayd ibn Thabit received the Qur'an from the Messenger of Allah ﷺ little by little, and grew with its verses. He took it fresh from his mouth, joined to the reasons it came down; his soul shone with the lights of its guidance, and his mind was lit by the secrets of its law.",
+   "kid": "Zayd once ate with the Prophet ﷺ before a day of fasting. He said: {q} Anas asked him how long they waited in between. Zayd did not count in minutes. He counted in verses of the Qur'an! {q}",
+   "adult": "Zayd told Anas about a morning he shared with the Prophet ﷺ: {q} Anas asked how long there was between the meal and the call to prayer. Zayd measured the time by the Qur'an: {q}",
    "word": [
-    "Katib al-wahy",
-    "A writer of the revelation: one of the companions who wrote down the Qur'an as it came."
+    "Suhur",
+    "The meal eaten before dawn, before a day of fasting."
    ],
-   "think": "The Prophet ﷺ trusted Zayd with the Qur'an. How can we show we are trustworthy?"
+   "think": "What do you like to eat before a day of fasting?"
   },
   {
    "from": "abu-dharr",
@@ -5831,106 +6400,6 @@
     "Someone who works for another person."
    ],
    "think": "What can you do after you have said something unkind?"
-  },
-  {
-   "from": "abu-ayyub",
-   "fi": 2,
-   "fname": "Abu Ayyub al-Ansari",
-   "v": 4,
-   "when": "About 1 AH to 10 AH (the book gives no date)",
-   "art": "sl_dates",
-   "parts": null,
-   "title": "Bread, meat and dates",
-   "pg": "68–70",
-   "quotes": [
-    {
-     "ar": "ما أخرجكما هذه الساعة؟!",
-     "en": "What brought you both out at this hour?!",
-     "by": "The Prophet ﷺ · a weak report"
-    },
-    {
-     "ar": "وأنا والذي نفسي بيده ما أخرجني غير ذلك، قوما معي",
-     "en": "And I, by the One in whose hand my soul is, nothing brought me out but that. Come with me.",
-     "by": "The Prophet ﷺ · a weak report"
-    },
-    {
-     "ar": "يا نبي الله ليس هذا بالوقت الذي كنت تجيء فيه",
-     "en": "Prophet of Allah, this is not the time you usually come.",
-     "by": "Abu Ayyub"
-    },
-    {
-     "ar": "خبز، ولحم، وتمر، وبسر، ورطب!!!",
-     "en": "Bread, and meat, and dried dates, and unripe dates, and fresh dates!!!",
-     "by": "The Prophet ﷺ · a weak report"
-    },
-    {
-     "ar": "والذي نفسي بيده إن هذا هو النعيم الذي تسألون عنه يوم القيامة، فإذا أصبتم مثل هذا فضربتم بأيديكم فيه فقولوا: بسم الله، فإذا شبعتم فقولوا: الحمد لله الذي هو أشبعنا وأنعم علينا فأفضل",
-     "en": "By the One in whose hand my soul is, this is the blessing you will be asked about on the Day of Judgement. So when you get something like this and put your hands to it, say: Bismillah. And when you are full, say: Praise be to Allah, who has filled us, and blessed us, and been generous to us.",
-     "by": "The Prophet ﷺ · a weak report"
-    }
-   ],
-   "kid": "Ibn Abbas told this story. One very hot midday, Abu Bakr went out to the mosque, and Umar saw him and asked why he was out at that hour. Abu Bakr said: Only because I am so hungry. Umar said: By Allah, that is why I came out too. Then the Prophet ﷺ came out to them and asked: {q} They said: Only hunger. He said: {q} They went to Abu Ayyub's house. Abu Ayyub used to save food for the Prophet ﷺ every day. Umm Ayyub welcomed them, and Abu Ayyub came running from his palm trees nearby, saying: {q} He cut a bunch with dried, unripe and fresh dates on it, and cooked a young goat. When the food was ready, the Prophet ﷺ put some meat in a loaf. When they had eaten and were full, he said: {q} His eyes filled with tears, and he said: {q}",
-   "adult": "Ibn Abbas related: Abu Bakr went out at midday in the great heat to the mosque, and Umar saw him and said: Abu Bakr, what brought you out at this hour?! He said: nothing brought me out but the severity of hunger that I feel. Umar said: and I, by Allah, nothing brought me out but that. While they were like that, the Messenger of Allah ﷺ came out to them and said: {q} They said: by Allah, nothing brought us out but the severity of hunger we find in our stomachs. He said: {q} They set off and came to the door of Abu Ayyub al-Ansari. Abu Ayyub used to save food for the Messenger of Allah ﷺ every day; if he was late and did not come to him in time, he fed it to his family. When they reached the door, Umm Ayyub came out and said: welcome to the Prophet of Allah and whoever is with him. The Prophet said: where is Abu Ayyub? Abu Ayyub heard the Prophet's voice while he was working in palms nearby, and came hurrying, saying: welcome to the Messenger of Allah and whoever is with him. Then he said: {q} He said: you are right. Then he cut a cluster from his palms with dried dates, fresh dates and unripe dates in it (busr is dates not fully ripe). The Prophet said: I did not want you to cut this; why did you not pick some of its dates for us? He said: O Messenger of Allah, I wanted you to eat of its dried dates, fresh dates and unripe dates; and I will slaughter for you too. He said: if you slaughter, do not slaughter one that gives milk. He slaughtered a young goat and said to his wife: make bread for us, for you know baking best. He cooked half of it and grilled the other half. When the food was ready and set before the Prophet and his two companions, the Messenger took a piece of the goat, put it in a loaf. When they had eaten and were full, the Prophet ﷺ said: {q} His eyes filled with tears, and he said: {q} (The report that names Abu Ayyub is weak. Sahih Muslim 2038 tells of a meal like this with another man of the Ansar.)",
-   "word": [
-    "Ni'ma",
-    "A blessing from Allah. We will be asked about how we used our blessings."
-   ],
-   "think": "The Prophet ﷺ taught us to say Bismillah and Alhamdulillah. When will you remember to say them today?"
-  },
-  {
-   "from": "rabia",
-   "fi": 2,
-   "fname": "Rabi'ah ibn Ka'b al-Aslami",
-   "v": 4,
-   "when": "About 1 AH to 10 AH (the book gives no year)",
-   "art": "rb_basket",
-   "parts": null,
-   "title": "Won't you marry, Rabi'ah?",
-   "pg": "364–366",
-   "quotes": [
-    {
-     "ar": "ألا تتزوج يا ربيعة؟!",
-     "en": "Won't you get married, Rabi'ah?!",
-     "by": "The Prophet ﷺ · a weak report"
-    },
-    {
-     "ar": "انطلق إلى آل فلان، وقل لهم: إن رسول الله يأمركم أن تزوجوني فتاتكم فلانة",
-     "en": "Go to such-and-such a family and tell them: the Messenger of Allah tells you to marry your daughter so-and-so to me.",
-     "by": "The Prophet ﷺ · a weak report"
-    },
-    {
-     "ar": "مرحباً برسول الله، ومرحباً برسول رسول الله... والله لا يرجع رسول رسول الله إلا بحاجته",
-     "en": "Welcome to the Messenger of Allah, and welcome to the messenger of the Messenger of Allah... By Allah, the messenger of the Messenger of Allah will not go back without what he came for.",
-     "by": "The bride's family"
-    },
-    {
-     "ar": "يا بريدة، اجمع لربيعة وزن نواة ذهباً",
-     "en": "Buraydah, collect for Rabi'ah gold the weight of a date stone.",
-     "by": "The Prophet ﷺ · a weak report"
-    },
-    {
-     "ar": "اذهب بهذا إليهم، وقل لهم: هذا صداق ابنتكم",
-     "en": "Take this to them and say: this is your daughter's dowry.",
-     "by": "The Prophet ﷺ · a weak report"
-    },
-    {
-     "ar": "اجمعوا لربيعة ثمن كبش",
-     "en": "Collect the price of a ram for Rabi'ah.",
-     "by": "The Prophet ﷺ · a weak report"
-    },
-    {
-     "ar": "اذهب إلى عائشة، وقل لها أن تدفع لك ما عندها من الشعير",
-     "en": "Go to Aishah and tell her to give you the barley she has.",
-     "by": "The Prophet ﷺ · a weak report"
-    }
-   ],
-   "kid": "Not long after, the Prophet ﷺ called me and said: {q} I said: I do not want anything to keep me busy from serving you, O Messenger of Allah. And I have nothing to give a wife as a dowry, or to look after her with. He was quiet. Then he saw me again and asked again, and I gave the same answer. But when I was alone, I was sorry. I said to myself: Rabi'ah, by Allah, the Prophet ﷺ knows better than you what is good for you in your religion and your life. If he asks me again, I will say yes. Soon he asked again, and I said: Yes, O Messenger of Allah, but who would marry their daughter to me, when you know how I am? He said: {q} I went to them, feeling shy, and told them. They said: So-and-so?! I said: Yes. They said: {q} And they married her to me. I went back and said: O Messenger of Allah, I have come from the best of houses. They believed me, welcomed me and married their daughter to me. But where can I get a dowry? The Prophet ﷺ called Buraydah ibn al-Khasib, a leader of my tribe, and said: {q} They collected it. Then he said to me: {q} They accepted it happily and said it was plenty. Then I asked how I could pay for a wedding feast. The Prophet ﷺ said to Buraydah: {q} They bought a big fat ram. Then he said to me: {q} She gave me a basket with seven measures of barley and said: By Allah, we have no other food. I took the ram and the barley to my bride's family. They said: We will cook the barley; let your friends prepare the ram. So we slaughtered it and cooked it, and we had bread and meat. I held the wedding feast and invited the Messenger of Allah ﷺ, and he came.",
-   "adult": "Rabi'ah, a young man who served the Prophet ﷺ, tells it. Not long after that, the Messenger of Allah ﷺ called me and said: {q} I said: I do not want anything to keep me from serving you, O Messenger of Allah; besides, I have nothing to give a wife as a dowry, nor to keep her alive with. He was silent. Then he saw me a second time and said: won't you get married, Rabi'ah?! I answered him with what I had said the first time. But as soon as I was alone with myself, I regretted what I had done, and said: ruin to you, Rabi'ah; by Allah, the Prophet knows better than you what is good for you in your religion and your world, and knows better than you what you have. By Allah, if the Messenger of Allah ﷺ calls me again to marry, I will answer him. Not long after, the Messenger said to me: won't you get married, Rabi'ah?! I said: yes, O Messenger of Allah; but who would marry me, when I am as you know?! He said: {q} I went to them, shy, and said to them: the Messenger of Allah ﷺ has sent me to you so that you marry your daughter so-and-so to me. They said: so-and-so?! I said: yes. They said: {q} And they married her to me. I came to the Prophet ﷺ and said: O Messenger of Allah, I have come from the best of houses; they believed me, welcomed me and married their daughter to me. So where will I get the dowry?! The Messenger of Allah ﷺ called Buraydah ibn al-Khasib, one of the masters of my people of Banu Aslam, and said to him: {q} They gathered it, and the Prophet ﷺ said to me: {q} I came to them and handed it to them, and they accepted it, were pleased with it, and said: plenty, and good. I came to the Messenger of Allah ﷺ and said: I have never seen people more generous than them; they were pleased with what I gave them, little as it was, and said: plenty, and good. So where will I get the wedding feast from, O Messenger of Allah?! The Messenger ﷺ said to Buraydah: {q} They bought me a big fat ram. Then the Messenger of Allah ﷺ said to me: {q} I came to her and she said: take the basket (a basket of palm leaves), with seven measures of barley in it; no, by Allah, we have no other food. I went with the ram and the barley to my wife's family, and they said: as for the barley, we will prepare it; as for the ram, let your companions prepare it for you. So we took the ram, I and some people of Aslam, slaughtered it, skinned it and cooked it, and we had bread and meat. I held the wedding feast and invited the Messenger of Allah ﷺ, and he accepted my invitation.",
-   "word": [
-    "Walima",
-    "A wedding feast."
-   ],
-   "think": "Many people helped Rabi'ah to get married. How can we help our friends when they need it?"
   },
   {
    "from": "numan",
@@ -5980,6 +6449,63 @@
      "by": "The Prophet ﷺ (Musnad Ahmad 17561) · scholars differ on whether this report is sound"
     }
    ]
+  },
+  {
+   "from": "abu-talha",
+   "fi": 5,
+   "fname": "Abu Talhah al-Ansari",
+   "v": 4,
+   "when": "In Madinah (the year is not known)",
+   "art": "ms_lamp",
+   "parts": null,
+   "title": "The lamp went out",
+   "pg": "",
+   "ssrc": "Sahih Muslim 2054; Sahih al-Bukhari 4889",
+   "quotes": [
+    {
+     "ar": "أَلَا رَجُلٌ يُضِيفُ هَذَا، رَحِمَهُ اللَّهُ",
+     "en": "Is there a man who will take this person as his guest? May Allah have mercy on him.",
+     "by": "The Prophet ﷺ (Sahih Muslim 2054)"
+    },
+    {
+     "ar": "وَيُؤْثِرُونَ عَلَى أَنْفُسِهِمْ وَلَوْ كَانَ بِهِمْ خَصَاصَةٌ",
+     "en": "They put others before themselves, even when they are in need.",
+     "by": "The Qur'an, 59:9 (in Sahih al-Bukhari 4889)"
+    }
+   ],
+   "kid": "A hungry man came. The Prophet ﷺ asked: {q} A man called Abu Talhah stood up. He and his wife had only a little food. They gave it to the guest and put out the lamp, so he would think they were eating too. Allah sent down this verse: {q}",
+   "adult": "A hungry man came to the Prophet ﷺ, who asked: {q} A man of the Ansar called Abu Talhah took him home, where there was only the children's food. They put out the lamp so that the guest would not know they were not eating. This verse came down about it: {q} Some scholars think he was another man named Abu Talhah.",
+   "word": [
+    "Guest",
+    "Someone who visits your home."
+   ],
+   "think": "How do you look after a guest?"
+  },
+  {
+   "from": "rubayyi",
+   "fi": 5,
+   "fname": "Ar-Rubayyi' bint Mu'awwidh",
+   "v": 4,
+   "when": "On expeditions; the books give no year",
+   "art": "tf_tents",
+   "parts": null,
+   "title": "Water for the thirsty",
+   "pg": "",
+   "ssrc": "Sahih al-Bukhari 2882 and 2883",
+   "quotes": [
+    {
+     "ar": "كُنَّا مَعَ النَّبِيِّ ﷺ نَسْقِي وَنُدَاوِي الْجَرْحَى",
+     "en": "We were with the Prophet ﷺ, giving water and treating the wounded.",
+     "by": "Ar-Rubayyi' (Sahih al-Bukhari 2882)"
+    }
+   ],
+   "kid": "When the Muslims went out to defend themselves, ar-Rubayyi' went to help. She said: {q}",
+   "adult": "She went out with the army, not to fight but to serve. She said: {q} They also served the people, and brought the wounded and the fallen back to Madinah. She does not name the battles.",
+   "word": [
+    "Wounded",
+    "Hurt in a fight."
+   ],
+   "think": "How can you help someone who is hurt?"
   },
   {
    "from": "zaynab-j",
@@ -7210,6 +7736,192 @@
    "pg": ""
   },
   {
+   "from": "muadh",
+   "fi": 4,
+   "fname": "Mu'adh ibn Jabal",
+   "v": 5,
+   "when": "On a ride with the Prophet ﷺ",
+   "art": "af_mule",
+   "parts": null,
+   "title": "Riding behind the Prophet ﷺ",
+   "pg": "",
+   "ssrc": "Sahih al-Bukhari 2856",
+   "quotes": [
+    {
+     "ar": "فَإِنَّ حَقَّ اللهِ عَلَى الْعِبَادِ أَنْ يَعْبُدُوهُ وَلَا يُشْرِكُوا بِهِ شَيْئًا",
+     "en": "Allah's right over His servants is that they worship Him and do not worship anything else with Him.",
+     "by": "The Prophet ﷺ (Sahih al-Bukhari 2856)"
+    }
+   ],
+   "kid": "One day Mu'adh rode behind the Prophet ﷺ on a donkey called Ufayr. The Prophet ﷺ asked him if he knew what Allah's right is. Mu'adh said that Allah and His Messenger know best. The Prophet ﷺ said: {q} And Allah will not punish the people who do this.",
+   "adult": "Mu'adh was riding behind the Prophet ﷺ on a donkey named Ufayr when he was asked about the right of Allah over people, and their right with Him. He answered that Allah and His Messenger know best. The Prophet ﷺ said: {q} Their right is that He does not punish those who worship nothing else with Him. Mu'adh asked to give people this good news, but the Prophet ﷺ feared that they would rely on it and stop trying.",
+   "word": [
+    "Worship",
+    "To pray to Allah, love Him and obey Him."
+   ],
+   "think": "Why is it good to say \"Allah knows best\"?"
+  },
+  {
+   "from": "abu-talha",
+   "fi": 6,
+   "fname": "Abu Talhah al-Ansari",
+   "v": 5,
+   "when": "In Madinah (the year is not known)",
+   "art": "zk_cover",
+   "parts": [
+    {
+     "v": 5,
+     "when": "In Madinah (the year is not known)",
+     "title": "The slow horse that flew",
+     "art": "zk_cover",
+     "ssrc": "Sahih al-Bukhari 2969; Sahih Muslim 2307",
+     "quotes": [
+      {
+       "ar": "لَمْ تُرَاعُوا إِنَّهُ لَبَحْرٌ",
+       "en": "Do not be afraid. He is a sea!",
+       "by": "The Prophet ﷺ (Sahih al-Bukhari 2969)"
+      }
+     ],
+     "kid": "Abu Talhah had a slow horse called Mandub. One day the people of Madinah were frightened. The Prophet ﷺ rode out on Mandub, all alone, to see. He said: {q} He meant that the horse ran well, like the sea. After that day, no horse ever beat him!",
+     "adult": "When the people of Madinah were alarmed, the Prophet ﷺ borrowed Abu Talhah's horse Mandub, which was slow, and rode out ahead of everyone. He told them: {q} Calling a horse a sea means that it runs strongly and does not tire. Anas said it was never beaten after that day.",
+     "word": [
+      "Borrow",
+      "To use something and then give it back."
+     ],
+     "think": "What do you share with others?",
+     "pg": "",
+     "from": "abu-talha",
+     "fi": 6,
+     "fname": "Abu Talhah al-Ansari"
+    },
+    {
+     "v": 5,
+     "when": "In Madinah (the year is not known)",
+     "title": "The garden he loved most",
+     "art": "sa_garden",
+     "ssrc": "Sahih al-Bukhari 1461; Sahih Muslim 998",
+     "quotes": [
+      {
+       "ar": "لَنْ تَنَالُوا الْبِرَّ حَتَّى تُنْفِقُوا مِمَّا تُحِبُّونَ",
+       "en": "You will never reach true goodness until you give from what you love.",
+       "by": "The Qur'an, 3:92 (in Sahih al-Bukhari 1461)"
+      },
+      {
+       "ar": "إِنَّ أَحَبَّ أَمْوَالِي إِلَيَّ بَيْرُحَاءَ، وَإِنَّهَا صَدَقَةٌ لِلهِ",
+       "en": "The wealth I love most is Bayruha', and it is now charity for Allah.",
+       "by": "Abu Talhah (Sahih al-Bukhari 1461)"
+      },
+      {
+       "ar": "بَخْ، ذَلِكَ مَالٌ رَابِحٌ",
+       "en": "Well done! That is wealth that brings gain.",
+       "by": "The Prophet ﷺ (Sahih al-Bukhari 1461)"
+      }
+     ],
+     "kid": "Abu Talhah had many palm trees. He loved one garden most, Bayruha'. It was near the mosque, and the Prophet ﷺ liked to drink its sweet water. Then Allah said: {q} Abu Talhah stood up and said: {q} The Prophet ﷺ said: {q} He told him to give it to his relatives, and he did.",
+     "adult": "He owned more palms than anyone among the Ansar, and his dearest garden was Bayruha', facing the mosque. The Prophet ﷺ used to go in and drink its good water. When this verse came down: {q} Abu Talhah said: {q} The Prophet ﷺ answered: {q} He advised him to give it to his relatives, and Abu Talhah shared it among them. Hassan ibn Thabit and Ubayy ibn Ka'b were two of them.",
+     "word": [
+      "Charity",
+      "Giving to others for the sake of Allah."
+     ],
+     "think": "What do you love that you could share?",
+     "pg": "",
+     "from": "abu-talha",
+     "fi": 7,
+     "fname": "Abu Talhah al-Ansari"
+    }
+   ],
+   "title": "The slow horse that flew · The garden he loved most",
+   "pg": ""
+  },
+  {
+   "from": "umm-waraqah",
+   "fi": 5,
+   "fname": "Umm Waraqah bint Abdullah",
+   "v": 5,
+   "when": "In Madinah",
+   "art": "um_minaret",
+   "parts": null,
+   "title": "A call to prayer in her home",
+   "pg": "",
+   "ssrc": "Sunan Abi Dawud 591 and 592; Musnad Ahmad 27283",
+   "quotes": [
+    {
+     "ar": "قَدْ أَمَرَهَا أَنْ تَؤُمَّ أَهْلَ دَارِهَا",
+     "en": "He had told her to lead the people of her household in prayer.",
+     "by": "The report about her (Musnad Ahmad 27283, scholars differ on its grading)"
+    }
+   ],
+   "kid": "Umm Waraqah asked if someone could call the adhan at her home. The Prophet ﷺ said yes. An old man used to call it. The report also says of the Prophet ﷺ: {q}",
+   "adult": "It is told that she asked for a caller to prayer in her home, and that the Prophet ﷺ allowed it. A man who passed on the report said that he had seen the caller, a very old man. It also says of the Prophet ﷺ: {q} Scholars differ about how sound this report is, and about what it means for others.",
+   "word": [
+    "Adhan",
+    "The call to prayer."
+   ],
+   "think": "Where does your family pray together?"
+  },
+  {
+   "from": "rabia",
+   "fi": 4,
+   "fname": "Rabi'ah ibn Ka'b al-Aslami",
+   "v": 5,
+   "when": "In Madinah (the books give no year)",
+   "art": "zh_door",
+   "parts": [
+    {
+     "v": 5,
+     "when": "In Madinah (the books give no year)",
+     "title": "Will you not marry, Rabi'ah?",
+     "art": "zh_door",
+     "ssrc": "Musnad Ahmad 16577; al-Mustadrak 2718",
+     "quotes": [
+      {
+       "ar": "مَرْحَبًا بِرَسُولِ اللهِ، وَبِرَسُولِ رَسُولِ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ",
+       "en": "Welcome to the Messenger of Allah, and to the messenger of the Messenger of Allah ﷺ!",
+       "by": "The family, as it is told (Musnad Ahmad 16577; scholars differ on it)"
+      }
+     ],
+     "kid": "It is told that the Prophet ﷺ asked Rabi'ah if he would marry. He said no: he had no money, and he wanted to keep serving. But he was asked again, and at last he said yes. He was sent to a family of the Ansar. They said: {q} And they agreed!",
+     "adult": "It is told that the Prophet ﷺ asked him three times whether he would marry. Twice he said that he had nothing to support a wife, and wanted nothing to take him away from serving. Then he told himself that the Prophet ﷺ knew better what was good for him, and said yes. He was sent to a family of the Ansar, who said: {q} They agreed to the marriage and asked him for no proof.",
+     "word": [
+      "Ansar",
+      "The people of Madinah who helped the Prophet ﷺ."
+     ],
+     "think": "Whose advice do you trust?",
+     "pg": "",
+     "from": "rabia",
+     "fi": 4,
+     "fname": "Rabi'ah ibn Ka'b al-Aslami"
+    },
+    {
+     "v": 5,
+     "when": "In Madinah (the books give no year)",
+     "title": "Everyone helps with the wedding",
+     "art": "rb_basket",
+     "ssrc": "Musnad Ahmad 16577; al-Mustadrak 2718",
+     "quotes": [
+      {
+       "ar": "هَذَا الْمِكْتَلُ فِيهِ تِسْعُ آصُعِ شَعِيرٍ لَا وَاللهِ إِنْ أَصْبَحَ لَنَا طَعَامٌ غَيْرُهُ، خُذْهُ",
+       "en": "This is the basket. In it are nine measures of barley. No, by Allah, we have no other food this morning. Take it.",
+       "by": "Aishah, as it is told (Musnad Ahmad 16577; scholars differ on it)"
+      }
+     ],
+     "kid": "Rabi'ah was sad. He had no gift for his bride, and no food for the wedding. So his people gave some gold and a big ram. Aishah gave a basket of barley. It is told that she said: {q} The family made bread, his friends cooked, and the Prophet ﷺ was invited.",
+     "adult": "It is told that he came back sad, for he had no bridal gift. The Prophet ﷺ asked Buraydah and the people of Aslam to collect a little gold for him, and then a ram for the wedding meal. He also sent him to Aishah, who said: {q} The bride's family baked the bread, the men of Aslam cooked the meat, and Rabi'ah invited the Prophet ﷺ.",
+     "word": [
+      "Share",
+      "To give others some of what you have."
+     ],
+     "think": "When did people come together to help you?",
+     "pg": "",
+     "from": "rabia",
+     "fi": 5,
+     "fname": "Rabi'ah ibn Ka'b al-Aslami"
+    }
+   ],
+   "title": "Will you not marry, Rabi'ah? · Everyone helps with the wedding",
+   "pg": ""
+  },
+  {
    "from": "ibn-hudhafa",
    "fi": 1,
    "fname": "Abdullah ibn Hudhafah as-Sahmi",
@@ -7933,28 +8645,34 @@
   },
   {
    "from": "ibn-salam",
-   "fi": 4,
+   "fi": 8,
    "fname": "Abdullah ibn Salam",
    "v": 6,
-   "when": "About 1 AH to 10 AH (worked out: in the Prophet's ﷺ time; the book gives no year)",
+   "when": "In Madinah, in the time of the Prophet ﷺ",
    "art": "sa_pillar",
    "parts": null,
    "title": "The dream of the green garden",
-   "pg": "433–435",
+   "pg": "",
+   "ssrc": "Sahih al-Bukhari 3813; Sahih Muslim 2484",
    "quotes": [
     {
-     "ar": "أما الطريق التي رأيتها عن شمالك فهي طريق أصحاب الشمال من أهل النار... وأما الطريق التي رأيتها عن يمينك فهي طريق أصحاب اليمين من أهل الجنة... وأما الروضة التي شاقتك بخضرتها ونضرتها فهي الإسلام... وأما العمود الذي في وسطها فهو عمود الدين... وأما الحلقة فهي العروة الوثقى... ولن تزال مستمسكاً بها حتى تموت",
-     "en": "As for the path you saw on your left, it is the path of the people of the left... As for the path you saw on your right, it is the path of the people of the right... As for the garden that delighted you with its greenness and freshness, it is Islam... As for the pillar in its middle, it is the pillar of the religion... As for the ring, it is the firmest handhold... and you will keep holding on to it until you die.",
-     "by": "The Prophet ﷺ"
+     "ar": "تِلْكَ الرَّوْضَةُ الْإِسْلَامُ، وَذَلِكَ الْعَمُودُ عَمُودُ الْإِسْلَامِ، وَتِلْكَ الْعُرْوَةُ عُرْوَةُ الْوُثْقَى، فَأَنْتَ عَلَى الْإِسْلَامِ حَتَّى تَمُوتَ",
+     "en": "That garden is Islam, that pillar is the pillar of Islam, and that handhold is the firmest handhold. You will stay on Islam until you die.",
+     "by": "The Prophet ﷺ (Sahih al-Bukhari 3813)"
+    },
+    {
+     "ar": "وَاللهِ مَا يَنْبَغِي لِأَحَدٍ أَنْ يَقُولَ مَا لَا يَعْلَمُ",
+     "en": "By Allah, nobody should say what he does not know.",
+     "by": "Abdullah (Sahih al-Bukhari 3813)"
     }
    ],
-   "kid": "Abdullah turned to Islam like a thirsty man who finds sweet water. He loved the Qur'an, and his tongue was always moving with its clear verses. He stayed so close to the Prophet ﷺ that he was like his shadow, and he gave himself to working for Paradise. One night, in the time of the Prophet ﷺ, he had a dream. A man came and took his hand. On his left he saw a path, and was about to take it, but the man said: Leave it, it is not for you. On his right was a clear path, and the man said: Take it. It led to a wide garden, very green and beautiful. In the middle stood an iron pillar, with its bottom in the earth and its top in the sky, and at the top a golden ring. The man told him to climb it. He said he could not. A helper came and lifted him up, and he climbed to the very top and held the ring with both hands, and he was still holding it when he woke up. In the morning he told the Prophet ﷺ his dream, and the Prophet ﷺ explained it: {q}",
-   "adult": "Abdullah ibn Salam came to Islam as a thirsty man comes to a delicious spring, devoted himself to the Qur'an so that his tongue was never without moisture from its clear verses, and attached himself to the Prophet ﷺ until he became more constant with him than his shadow, and vowed himself to working for Paradise, until the Messenger of Allah ﷺ gave him glad tidings of it, glad tidings that spread among the noble Companions. He told it later: while I was asleep one night in the time of the Messenger of Allah ﷺ, a man came to me and said: get up. I got up, and he took my hand, and there I was by a path on my left; I was about to take it, and he said: leave it, for it is not for you. I looked, and there was a clear path on my right, and he said: take it. I took it until I came to a lush garden, wide in its sides, very green and wonderfully fresh. In the middle of it was a pillar of iron, its base in the earth and its end in the sky, and at its top a ring of gold. He said to me: climb it. I said: I cannot. Then a servant came and lifted me, and I climbed until I was at the top of the pillar, and took hold of the ring with both hands, and stayed holding it until morning. In the morning I came to the Messenger of Allah ﷺ and told him my dream, and he said: {q}",
+   "kid": "Abdullah had a dream. He was in a wide, green garden. In the middle was a tall pillar that reached the sky, with a handhold at the top. Someone helped him up, and he held on tight! The Prophet ﷺ told him what it meant: {q} Years later, people said he was a man of Paradise. He did not boast. He said: {q} Then he told them about his dream.",
+   "adult": "He dreamed of a wide green garden with an iron pillar in it, its foot in the earth and its top in the sky, and a handhold at the top. He said he could not climb it, but a helper lifted him, and he was told to hold on. He woke up with it still in his hand. The Prophet ﷺ said: {q} Years later, when he heard that people called him a man of Paradise, he said: {q} Then he told of his dream.",
    "word": [
-    "al-'Urwa al-wuthqa",
-    "The firmest handhold: holding on to Islam and faith in Allah, which never breaks."
+    "Handhold",
+    "Something strong to hold on to."
    ],
-   "think": "The Prophet ﷺ said Abdullah would keep holding on to Islam until he died. How can we hold on tight to our faith?"
+   "think": "What helps you to hold on to your faith?"
   },
   {
    "from": "suhayb",
@@ -8359,6 +9077,37 @@
     "A very serious promise to Allah."
    ],
    "think": "Which promise to Allah would you like to keep?"
+  },
+  {
+   "from": "muadh",
+   "fi": 5,
+   "fname": "Mu'adh ibn Jabal",
+   "v": 6,
+   "when": "In Madinah",
+   "art": "ib_mat",
+   "parts": null,
+   "title": "Words to say after prayer",
+   "pg": "",
+   "ssrc": "Siyar 1/450; Sunan Abi Dawud 1522",
+   "quotes": [
+    {
+     "ar": "يَا مُعَاذُ! إِنِّي لأُحِبُّكَ فِي اللهِ",
+     "en": "Mu'adh, I love you for the sake of Allah.",
+     "by": "The Prophet ﷺ (Siyar 1/450, graded sound)"
+    },
+    {
+     "ar": "رَبِّ أَعِنِّي عَلَى ذِكْرِكَ، وَشُكْرِكَ، وَحُسْنِ عِبَادَتِكَ",
+     "en": "My Lord, help me to remember You, to thank You and to worship You well.",
+     "by": "The Prophet ﷺ, teaching Mu'adh (Siyar 1/450, graded sound)"
+    }
+   ],
+   "kid": "The Prophet ﷺ met Mu'adh and said: {q} Mu'adh said that he loved him too! Then the Prophet ﷺ taught him words to say after every prayer: {q}",
+   "adult": "The Prophet ﷺ told him: {q} Mu'adh answered that he too loved the Messenger of Allah for Allah's sake. Then the Prophet ﷺ taught him a dua for after every prayer: {q} In Sunan Abi Dawud the Prophet ﷺ took him by the hand as he told him. Mu'adh passed the dua on to his own student.",
+   "word": [
+    "Dua",
+    "Asking Allah for something."
+   ],
+   "think": "Who do you love for the sake of Allah?"
   },
   {
    "from": "abbad",
@@ -10072,24 +10821,6 @@
    "pg": "117–121"
   },
   {
-   "from": "muadh",
-   "fi": 3,
-   "fname": "Mu'adh ibn Jabal",
-   "v": 8,
-   "when": "8 AH · After the Conquest of Makkah",
-   "art": "makkah",
-   "parts": null,
-   "title": "Left behind to teach",
-   "pg": "501",
-   "kid": "Makkah had opened its doors to the Muslims, and now so many people were becoming Muslim! They had so much to learn. The Prophet ﷺ saw that Mu'adh's knowledge was a special gift that could help Islam and the Muslims. He chose Mu'adh to stay behind and teach them the Qur'an and how to live as Muslims.",
-   "adult": "The Prophet ﷺ, and after him his two companions (Abu Bakr and Umar), put this rare scholarly gift at the service of Islam and the Muslims. After the Conquest, the Prophet ﷺ saw the crowds of Quraysh entering the religion of Allah in groups. He felt the new Muslims' need for a great teacher who could teach them Islam and its rulings. He appointed Attab ibn Usayd over Makkah, and kept Mu'adh with him to teach the people the Qur'an and the understanding of their religion.",
-   "word": [
-    "The Conquest",
-    "The day in 8 AH when the Muslims returned to Makkah and the city opened to Islam."
-   ],
-   "think": "Staying to teach while friends go home is not easy. What would help you stay patient?"
-  },
-  {
    "from": "tufayl",
    "fi": 7,
    "fname": "al-Tufayl ibn Amr ad-Dawsi",
@@ -11015,6 +11746,120 @@
    ]
   },
   {
+   "from": "abu-ayyub",
+   "fi": 7,
+   "fname": "Abu Ayyub al-Ansari",
+   "v": 8,
+   "when": "In Madinah (the year is not told)",
+   "art": "sl_dates",
+   "parts": null,
+   "title": "Bread, meat and dates",
+   "pg": "",
+   "ssrc": "Sahih Ibn Hibban 5216; Sahih Muslim 2038",
+   "quotes": [
+    {
+     "ar": "إِذَا أَصَبْتُمْ مِثْلَ هَذَا, فَضَرَبْتُمْ بِأَيْدِيكُمْ, فَقُولُوا: بِسْمِ اللَّهِ, وَإِذَا شَبِعْتُمْ, فَقُولُوا: الْحَمْدُ لِلَّهِ الَّذِي هُوَ أَشْبَعَنَا, وَأَنْعَمَ عَلَيْنَا وَأَفْضَلَ",
+     "en": "When you are given something like this and reach out your hands, say: In the name of Allah. And when you are full, say: Praise be to Allah, who has filled us, and blessed us and been generous.",
+     "by": "The Prophet ﷺ, as it is told (Ibn Hibban 5216, a weaker report)"
+    }
+   ],
+   "kid": "It is told that one hot day the Prophet ﷺ, Abu Bakr and Umar were all hungry. They went to Abu Ayyub's house. He ran to them from his palm trees and brought three kinds of dates. Then there was bread and meat. The Prophet ﷺ taught them: {q}",
+   "adult": "Ibn Abbas tells that hunger brought Abu Bakr, Umar and then the Prophet ﷺ out at midday, and they went to Abu Ayyub. He cut a bunch with dry, fresh and unripe dates, so that they could choose, and a meal of meat and bread was made. The Prophet ﷺ said: {q} One narrator of this report was called weak. Sahih Muslim has a meal like it, at the house of a man of the Ansar who is not named.",
+   "word": [
+    "Blessing",
+    "A good thing that Allah gives us."
+   ],
+   "think": "What do you say before and after you eat?"
+  },
+  {
+   "from": "abu-talha",
+   "fi": 8,
+   "fname": "Abu Talhah al-Ansari",
+   "v": 8,
+   "when": "In the Prophet's ﷺ army",
+   "art": "sd_banner",
+   "parts": null,
+   "title": "A voice like an army",
+   "pg": "",
+   "ssrc": "Siyar 2/28; Musnad Ahmad 14058",
+   "quotes": [
+    {
+     "ar": "صَوْتُ أَبِي طَلْحَةَ فِي الجَيْشِ خَيْرٌ مِنْ فِئَةٍ",
+     "en": "The voice of Abu Talhah in the army is better than a whole troop.",
+     "by": "The Prophet ﷺ (Siyar 2/28, graded sound)"
+    },
+    {
+     "ar": "إِنِّي جَلْدٌ يَا رَسُولَ اللهِ، فَوَجِّهْنِي فِي حَوَائِجِكَ، وَمُرْنِي بِمَا شِئْتَ",
+     "en": "I am strong, Messenger of Allah. Send me to do what you need, and tell me to do whatever you wish.",
+     "by": "Abu Talhah (Musnad Ahmad 14058, graded sound)"
+    }
+   ],
+   "kid": "Abu Talhah had a very loud voice! The Prophet ﷺ said: {q} Abu Talhah was always ready to help. He would say: {q}",
+   "adult": "Ibn Sa'd says that he had a loud voice. The Prophet ﷺ said of him: {q} Abu Talhah would offer himself for any task, saying: {q}",
+   "word": [
+    "Troop",
+    "A group of soldiers."
+   ],
+   "think": "How can you be ready to help today?"
+  },
+  {
+   "from": "bara",
+   "fi": 3,
+   "fname": "al-Bara ibn Malik al-Ansari",
+   "v": 8,
+   "when": "On a journey (the year is not told)",
+   "art": "us_camel",
+   "parts": null,
+   "title": "Singing for the camels",
+   "pg": "",
+   "ssrc": "Musnad Ahmad 13670; Ma'rifat al-Sahabah 1/381",
+   "quotes": [
+    {
+     "ar": "كَانَ الْبَرَاءُ جَيِّدَ الْحُدَاءِ وَكَانَ حَادِيَ الرِّجَالِ",
+     "en": "Al-Bara was good at singing for the camels, and he was the singer for the men.",
+     "by": "Anas (Ma'rifat al-Sahabah 1/381)"
+    }
+   ],
+   "kid": "Camels walk well when someone sings to them! On journeys with the Prophet ﷺ, al-Bara had a special job. {q}",
+   "adult": "On journeys the Arabs sang to keep the camels moving. Anjashah sang for the camels that carried the women, and al-Bara for those of the men. His brother Anas said: {q}",
+   "word": [
+    "Huda",
+    "Singing that helps camels to walk."
+   ],
+   "think": "What good thing can you do with your voice?"
+  },
+  {
+   "from": "rabia",
+   "fi": 6,
+   "fname": "Rabi'ah ibn Ka'b al-Aslami",
+   "v": 8,
+   "when": "In Madinah (the books give no year)",
+   "art": "sl_palms",
+   "parts": null,
+   "title": "The palm tree",
+   "pg": "",
+   "ssrc": "Musnad Ahmad 16577; al-Mustadrak 2718",
+   "quotes": [
+    {
+     "ar": "لَا وَاللَّهِ مَا أَنَا بِقَائِلٍ لَكَ إِلَّا خَيْرًا",
+     "en": "No, by Allah, I will say nothing to you but good.",
+     "by": "Rabi'ah to Abu Bakr, as it is told (al-Mustadrak 2718; scholars differ on it)"
+    },
+    {
+     "ar": "غَفَرَ اللهُ لَكَ يَا أَبَا بَكْرٍ",
+     "en": "May Allah forgive you, Abu Bakr.",
+     "by": "The words the Prophet ﷺ taught Rabi'ah, as it is told (Musnad Ahmad 16577; scholars differ on it)"
+    }
+   ],
+   "kid": "Rabi'ah and Abu Bakr had land side by side. It is told that each thought a palm tree was his. Abu Bakr said a word he was sorry for at once. He asked Rabi'ah to say the same to him. Rabi'ah said: {q} The Prophet ﷺ told him not to say it back, but to say: {q} Abu Bakr wept.",
+   "adult": "It is told that the Prophet ﷺ gave each of them some land, and they did not agree about one palm tree. Abu Bakr said a word, was sorry at once, and wanted Rabi'ah to say the same back to him, to make it even. Rabi'ah said: {q} They went to the Prophet ﷺ, who told Rabi'ah that he was right not to answer back, and to say instead: {q} Rabi'ah said it, and Abu Bakr went away weeping.",
+   "word": [
+    "Forgive",
+    "To stop being upset with someone who was wrong."
+   ],
+   "think": "What kind words can you say when someone is sorry?"
+  },
+  {
    "from": "salim",
    "fi": 6,
    "fname": "Salim, mawla of Abu Hudhayfah",
@@ -11655,6 +12500,32 @@
    "think": "What are you good at, and what is not for you?"
   },
   {
+   "from": "muadh",
+   "fi": 6,
+   "fname": "Mu'adh ibn Jabal",
+   "v": 9,
+   "when": "At Tabuk, 9 AH",
+   "art": "ar_tabuk",
+   "parts": null,
+   "title": "We know only good of him",
+   "pg": "",
+   "ssrc": "Sahih al-Bukhari 4418",
+   "quotes": [
+    {
+     "ar": "بِئْسَ مَا قُلْتَ، وَاللهِ يَا رَسُولَ اللهِ، مَا عَلِمْنَا عَلَيْهِ إِلَّا خَيْرًا",
+     "en": "What a bad thing you have said! By Allah, Messenger of Allah, we know nothing but good about him.",
+     "by": "Mu'adh (Sahih al-Bukhari 4418)"
+    }
+   ],
+   "kid": "On the journey to Tabuk, the Prophet ﷺ asked about Ka'b ibn Malik, who had not come. A man said something unkind about Ka'b. Mu'adh spoke up: {q}",
+   "adult": "At Tabuk the Prophet ﷺ asked what had happened to Ka'b ibn Malik, who had stayed behind. A man said that Ka'b's fine clothes had kept him. Mu'adh answered him: {q} Ka'b himself told this story, years later.",
+   "word": [
+    "Speak up",
+    "To say something when it matters."
+   ],
+   "think": "What can you say when someone is unkind about a person who is not there?"
+  },
+  {
    "from": "wahshi",
    "fi": 2,
    "fname": "Wahshi ibn Harb",
@@ -11713,41 +12584,6 @@
    ],
    "title": "Nowhere to run · Hide your face from me",
    "pg": "337–338"
-  },
-  {
-   "from": "rabia",
-   "fi": 3,
-   "fname": "Rabi'ah ibn Ka'b al-Aslami",
-   "v": 9,
-   "when": "About 1 AH to 11 AH (the book gives no year)",
-   "art": "sl_palms",
-   "parts": null,
-   "title": "May Allah forgive Abu Bakr",
-   "pg": "367–368",
-   "quotes": [
-    {
-     "ar": "يا ربيعة، مالك وللصديق؟!",
-     "en": "Rabi'ah, what is between you and al-Siddiq?!",
-     "by": "The Prophet ﷺ · scholars differ on whether this report is sound"
-    },
-    {
-     "ar": "نعم، لا تقل له كما قال لك... ولكن قل: غفر الله لأبي بكر",
-     "en": "Yes, do not say to him what he said to you... but say: may Allah forgive Abu Bakr.",
-     "by": "The Prophet ﷺ · scholars differ on whether this report is sound"
-    },
-    {
-     "ar": "جزاك الله عني خيراً يا ربيعة بن كعب... جزاك الله عني خيراً يا ربيعة بن كعب",
-     "en": "May Allah reward you with good on my behalf, Rabi'ah ibn Ka'b... May Allah reward you with good on my behalf, Rabi'ah ibn Ka'b.",
-     "by": "Abu Bakr"
-    }
-   ],
-   "kid": "Then the Prophet ﷺ gave me a piece of land next to Abu Bakr's land. Now I had some of this world, and Abu Bakr and I disagreed about a palm tree. I said: It is on my land. He said: No, it is on mine. We argued, and Abu Bakr said a word to me that I did not like. As soon as he had said it, he was sorry, and said: Rabi'ah, say the same back to me, so we are even. I said: No, by Allah, I will not. He said: Then I will go to the Messenger of Allah ﷺ and complain that you refused to take your due from me. And he set off to the Prophet ﷺ, and I followed him. My people of Aslam followed me and said: He spoke to you first, and now he is going to the Prophet ﷺ to complain about you?! I turned to them and said: Shame on you! Do you know who this is? This is al-Siddiq, the elder of the Muslims. Go back before he turns and sees you, and thinks you have come to help me against him. Then he would be angry, the Prophet ﷺ would be angry because he is angry, and Allah would be angry because they are both angry, and Rabi'ah would be ruined! So they went back. Abu Bakr came to the Prophet ﷺ and told him exactly what had happened. The Prophet ﷺ looked up at me and said: {q} I said: O Messenger of Allah, he wanted me to say back to him what he had said to me, and I did not. He said: {q} So I said: May Allah forgive you, Abu Bakr. And Abu Bakr walked away, his eyes full of tears, saying: {q}",
-   "adult": "Rabi'ah, who served the Prophet ﷺ, tells it. Then the Messenger of Allah ﷺ gave me a piece of land beside a piece of land of Abu Bakr's, and the world came into my life, until I disagreed with Abu Bakr over a palm tree. I said: it is in my land. He said: rather, it is in my land. I disputed with him, and he let slip to me a word I disliked. As soon as the word escaped him, he regretted it and said to me: Rabi'ah, say the like of it back to me, so that it is a fair settling of accounts. I said: no, by Allah, I will not. He said: then I will go to the Messenger of Allah and complain to him of your refusing to take your due from me. And he set off towards the Prophet, and I went after him. My people of Banu Aslam followed me and said: he is the one who started with you and insulted you, and then he goes ahead of you to the Messenger of Allah ﷺ to complain about you?!! I turned to them and said: woe to you, do you know who this is?! This is al-Siddiq, the elder of the Muslims. Go back before he turns and sees you, and thinks you have only come to help me against him, and becomes angry; then he would come to the Messenger of Allah, who would be angry at his anger, and Allah would be angry at their anger, and Rabi'ah would be destroyed. So they went back. Then Abu Bakr came to the Prophet ﷺ and told him the story as it was. The Messenger raised his head to me and said: {q} I said: O Messenger of Allah, he wanted me to say to him what he said to me, and I did not. He said: {q} I said to him: may Allah forgive you, Abu Bakr. He went away, his eyes overflowing with tears, saying: {q}",
-   "word": [
-    "Afw",
-    "Forgiving: letting go of anger when someone has wronged you."
-   ],
-   "think": "The Prophet ﷺ taught Rabi'ah to answer a harsh word with a dua. Why is that better than getting even?"
   },
   {
    "from": "maslamah",
@@ -12554,6 +13390,63 @@
    "pg": ""
   },
   {
+   "from": "habib",
+   "fi": 2,
+   "fname": "Habib ibn Zayd al-Ansari",
+   "v": 9,
+   "when": "In Madinah, about 9 AH",
+   "art": "fy_bracelets",
+   "parts": null,
+   "title": "Musaylimah comes to Madinah",
+   "pg": "",
+   "ssrc": "Sahih al-Bukhari 4373 and 4374",
+   "quotes": [
+    {
+     "ar": "لَوْ سَأَلْتَنِي هَذِهِ الْقِطْعَةَ مَا أَعْطَيْتُكَهَا",
+     "en": "If you asked me for this piece, I would not give it to you.",
+     "by": "The Prophet ﷺ, to Musaylimah (Sahih al-Bukhari 4373)"
+    },
+    {
+     "ar": "فَأُوحِيَ إِلَيَّ فِي الْمَنَامِ: أَنِ انْفُخْهُمَا، فَنَفَخْتُهُمَا فَطَارَا",
+     "en": "It was revealed to me in the dream: Blow on them. So I blew on them, and they flew away.",
+     "by": "The Prophet ﷺ (Sahih al-Bukhari 4374)"
+    }
+   ],
+   "kid": "A man called Musaylimah came to Madinah. He wanted to be the leader after the Prophet ﷺ. The Prophet ﷺ was holding a piece of a palm branch. He said: {q} The Prophet ﷺ had also seen two gold bracelets on his hands in a dream. He said: {q} They meant two liars. One was Musaylimah.",
+   "adult": "Musaylimah came from al-Yamamah with many of his people and said that he would follow the Prophet ﷺ if he were given the leadership after him. The Prophet ﷺ had a piece of palm branch in his hand, and said: {q} He had also dreamt of two gold bracelets on his hands, which troubled him. He said: {q} He explained them as two liars who would appear after him, and Musaylimah was one of them.",
+   "word": [
+    "Liar",
+    "Someone who says things that are not true."
+   ],
+   "think": "How do you find out if something is true?"
+  },
+  {
+   "from": "muadh",
+   "fi": 7,
+   "fname": "Mu'adh ibn Jabal",
+   "v": 9,
+   "when": "In Madinah",
+   "art": "ar_purses",
+   "parts": null,
+   "title": "He could not say no",
+   "pg": "",
+   "ssrc": "Siyar 1/453; al-Mustadrak 3/306",
+   "quotes": [
+    {
+     "ar": "لاَ يُسْأَلُ شَيْئاً إِلاَّ أَعْطَاهُ",
+     "en": "He was not asked for anything without giving it.",
+     "by": "Ibn Ka'b ibn Malik, as it is told (Siyar 1/453)"
+    }
+   ],
+   "kid": "Mu'adh was very generous. {q} He gave so much that he had to borrow. In the end he owed a lot of money. The Prophet ﷺ sold what Mu'adh owned to pay the people back, and Mu'adh had nothing left.",
+   "adult": "It is told that Mu'adh was one of the best young men of his people, and open-handed: {q} He borrowed until his debts were as much as all he owned. The lenders would not let any of it go, so the Prophet ﷺ sold his property and shared the money among them. Then he sent Mu'adh to Yemen, so that his loss could be made good.",
+   "word": [
+    "Generous",
+    "Happy to give."
+   ],
+   "think": "How can we be generous and careful too?"
+  },
+  {
    "from": "usayd",
    "fi": 12,
    "fname": "Usayd ibn Hudayr",
@@ -12762,96 +13655,133 @@
    "think": "Why was it important to tell people the truth that day?"
   },
   {
-   "from": "habib",
-   "fi": 1,
-   "fname": "Habib ibn Zayd al-Ansari",
+   "from": "muadh",
+   "fi": 8,
+   "fname": "Mu'adh ibn Jabal",
    "v": 10,
-   "when": "About 9 AH to 10 AH (worked out: the year of delegations)",
-   "art": "ub_letter",
+   "when": "Before the Farewell Hajj",
+   "art": "yemen",
    "parts": [
     {
      "v": 10,
-     "when": "About 9 AH to 10 AH (worked out: the year of delegations)",
-     "pg": "310–312",
-     "title": "A letter from a liar",
-     "art": "ub_letter",
+     "when": "Before the Farewell Hajj",
+     "title": "Make things easy",
+     "art": "yemen",
+     "ssrc": "Sahih al-Bukhari 3038 and 1496",
      "quotes": [
       {
-       "ar": "من مسيلمة رسول الله إلى محمد رسول الله، سلام عليك، أما بعد، فإني قد أشركت في الأمر معك، وإن لنا نصف الأرض، ولقريش نصف الأرض، ولكن قريشاً قوم يعتدون",
-       "en": "From Musaylimah, messenger of Allah, to Muhammad, Messenger of Allah. Peace be upon you. Now then: I have been made your partner in this matter. Half the land is ours, and half the land is for Quraysh. But Quraysh are a people who go too far.",
-       "by": "Musaylimah the Liar, in his letter · from the books of Seerah; no sound hadith found"
+       "ar": "يَسِّرَا وَلَا تُعَسِّرَا، وَبَشِّرَا وَلَا تُنَفِّرَا، وَتَطَاوَعَا وَلَا تَخْتَلِفَا",
+       "en": "Make things easy and do not make them hard. Give good news and do not drive people away. Agree with each other and do not differ.",
+       "by": "The Prophet ﷺ to Mu'adh and Abu Musa (Sahih al-Bukhari 3038)"
       },
       {
-       "ar": "ما تقولان أنتما؟!",
-       "en": "And what do you two say?!",
-       "by": "The Prophet ﷺ (Sunan Abi Dawud 2761)"
-      },
-      {
-       "ar": "أما والله لولا أن الرسل لا تقتل لضربت أعناقكما",
-       "en": "By Allah, if it were not that messengers are not killed, I would have had your heads cut off.",
-       "by": "The Prophet ﷺ (Sunan Abi Dawud 2761)"
-      },
-      {
-       "ar": "بسم الله الرحمن الرحيم... من محمد رسول الله إلى مسيلمة الكذاب... السلام على من اتبع الهدى، أما بعد، فإن الأرض لله يورثها من يشاء من عباده، والعاقبة للمتقين",
-       "en": "In the name of Allah, the Entirely Merciful, the Especially Merciful... From Muhammad, the Messenger of Allah, to Musaylimah the Liar... Peace be upon whoever follows the guidance. Now then: the earth belongs to Allah; He gives it to whomever He wills of His servants, and the best end is for those who fear Him.",
-       "by": "The Prophet ﷺ, in his letter · from the books of Seerah; no sound hadith found"
+       "ar": "وَاتَّقِ دَعْوَةَ الْمَظْلُومِ، فَإِنَّهُ لَيْسَ بَيْنَهُ وَبَيْنَ اللهِ حِجَابٌ",
+       "en": "Beware of the prayer of a person who has been wronged, for there is nothing between it and Allah to stop it.",
+       "by": "The Prophet ﷺ to Mu'adh (Sahih al-Bukhari 1496)"
       }
      ],
-     "kid": "In the ninth year after the Hijra, Islam had grown strong, and delegations of Arabs came from all over Arabia to Madinah to meet the Prophet ﷺ, declare their Islam and pledge to obey him. One of them was the delegation of Banu Hanifa from Najd. They left their camels on the edge of Madinah with one man to look after them, called Musaylimah ibn Habib al-Hanafi, and went to the Prophet ﷺ and became Muslim. The Prophet ﷺ was generous to them, gave each of them a gift, and gave one for the man they had left behind too. But as soon as the delegation got home, Musaylimah turned away from Islam. He stood up in front of people and claimed that Allah had sent him as a prophet to Banu Hanifa, just as He had sent Muhammad to Quraysh. His people began to gather round him, mostly out of loyalty to their tribe. When Musaylimah became strong, he wrote a letter to the Prophet ﷺ: {q} He sent it with two of his men. When the letter was read to the Prophet ﷺ, he asked the two men: {q} They said: We say what he says. The Prophet ﷺ said: {q} Then he wrote back to Musaylimah: {q}",
-     "adult": "In the ninth year of the Hijra, the stem of Islam had grown hard, its power had grown strong and its pillars firm, and the delegations of the Arabs began to travel from every part of the Peninsula to Yathrib to meet the Messenger of Allah ﷺ, declare their Islam before him and pledge to him to hear and obey. Among these delegations was the delegation of Banu Hanifa, coming from the heights of Najd. The delegation made its camels kneel on the outskirts of Madinah, and left with its baggage a man of theirs called Musaylimah ibn Habib al-Hanafi, and went to the Prophet ﷺ and declared their Islam and the Islam of their people before him. The Messenger ﷺ honoured their coming and ordered for each of them a gift, and ordered for their companion whom they had left in their baggage the like of what he ordered for them. The delegation had hardly reached their homes in Najd before Musaylimah ibn Habib turned back from Islam and stood among people announcing that he was a prophet sent by Allah to Banu Hanifa, as Allah had sent Muhammad ibn Abdullah to Quraysh. His people began to gather round him, driven by various motives, the most important of which was tribal loyalty, until a man of their men said: I bear witness that Muhammad is truthful and that Musaylimah is a liar; but the liar of Rabi'ah is dearer to me than the truthful one of Mudar. When Musaylimah's arm was strengthened and his affair grew serious, he wrote to the Messenger of Allah ﷺ a letter in which was: {q} And he sent the letter with two of his men. When the letter was read to the Prophet ﷺ, he said to the two men: {q} They said: we say as he said. He said to them: {q} Then he wrote to Musaylimah a letter in which was: {q} And he sent the letter with the two men. Sahih al-Bukhari (3621) also tells that Musaylimah came to Madinah and that the Prophet ﷺ went to him himself.",
+     "kid": "The Prophet ﷺ sent Mu'adh and Abu Musa to teach the people of Yemen. He told them: {q} He told Mu'adh to teach step by step, and to be fair: {q}",
+     "adult": "The Prophet ﷺ sent Mu'adh and Abu Musa to Yemen, each to his own part, and told them: {q} He told Mu'adh to teach step by step: first faith, then the five prayers, then zakah, taken from the rich and given to the poor. He was not to take the best of what people owned. And he warned him: {q}",
      "word": [
-      "Kadhdhab",
-      "A great liar. Musaylimah was called the Liar because he falsely claimed to be a prophet."
+      "Wronged",
+      "Treated in an unfair way."
      ],
-     "think": "Musaylimah claimed to be a prophet, but the Prophet ﷺ is the last of the prophets. Why was his claim so serious?",
-     "from": "habib",
-     "fi": 1,
-     "fname": "Habib ibn Zayd al-Ansari"
+     "think": "How can a teacher make learning easy?",
+     "pg": "",
+     "from": "muadh",
+     "fi": 8,
+     "fname": "Mu'adh ibn Jabal"
     },
     {
      "v": 10,
-     "when": "About 10 AH",
-     "pg": "312–313",
-     "title": "The messenger in chains",
-     "art": "hb_chain",
-     "kid": "Musaylimah's evil grew worse and spread further. So the Prophet ﷺ decided to send him a letter to warn him to stop. He chose the hero of our story, Habib ibn Zayd, to carry it. Habib was then a young man in the bloom of his youth, a believer from the top of his head to the soles of his feet. He set off as the Prophet ﷺ had told him, without slowing down or stopping, over high ground and low, until he reached the land of Banu Hanifa in Najd, and handed the letter to Musaylimah. As soon as Musaylimah read what was in it, his chest swelled with hatred and anger, and his ugly face showed his evil and treachery. He ordered Habib ibn Zayd to be tied up in chains, and brought to him the next morning.",
-     "adult": "The evil of Musaylimah the Liar grew and his corruption spread, so the Messenger ﷺ saw fit to send him a letter to stop him from his misguidance, and chose to carry the letter the hero of our story, Habib ibn Zayd. He was then a young man of fresh youth, of complete young manhood, a believer from the top of his head to the soles of his feet. Habib ibn Zayd went to what the Messenger of Allah ﷺ had ordered him, neither slack nor slow, lifted by the high places and lowered by the low, until he reached the homes of Banu Hanifa in the heights of Najd and handed the letter to Musaylimah. Musaylimah had hardly read what was in it before his chest swelled with resentment and hatred, and evil and treachery showed on the features of his ugly, yellow face. He ordered Habib ibn Zayd to be chained, and brought to him in the forenoon of the next day.",
-     "word": [
-      "Rasul",
-      "A messenger: someone sent to carry a message."
-     ],
-     "think": "Habib carried the Prophet's ﷺ letter, knowing it could be dangerous. What gave him courage?",
-     "from": "habib",
-     "fi": 2,
-     "fname": "Habib ibn Zayd al-Ansari"
-    },
-    {
-     "v": 10,
-     "when": "About 10 AH",
-     "pg": "313–314",
-     "title": "Deaf to falsehood",
-     "art": "hd_dawn",
+     "when": "Leaving Madinah",
+     "title": "A long goodbye",
+     "art": "ib_stirrup",
+     "ssrc": "Musnad Ahmad 22052",
      "quotes": [
       {
-       "ar": "إن في أذني صمماً عن سماع ما تقول",
-       "en": "My ears are deaf to hearing what you say.",
-       "by": "Habib ibn Zayd, to Musaylimah"
+       "ar": "يَا مُعَاذُ إِنَّكَ عَسَى أَنْ لَا تَلْقَانِي بَعْدَ عَامِي هَذَا",
+       "en": "Mu'adh, perhaps you will not meet me after this year.",
+       "by": "The Prophet ﷺ (Musnad Ahmad 22052, graded sound)"
+      },
+      {
+       "ar": "إِنَّ أَوْلَى النَّاسِ بِي الْمُتَّقُونَ مَنْ كَانُوا وَحَيْثُ كَانُوا",
+       "en": "The people nearest to me are those who are mindful of Allah, whoever they are and wherever they are.",
+       "by": "The Prophet ﷺ (Musnad Ahmad 22052, graded sound)"
       }
      ],
-     "kid": "The next day, Musaylimah sat at the head of his gathering, with his leading followers on his right and left, and let the common people in. Then Habib was brought in, walking slowly in his chains. He stood in the middle of that hateful crowd, tall, head high, straight as a strong spear. Musaylimah turned to him and asked: Do you bear witness that Muhammad is the Messenger of Allah? Habib said: Yes, I bear witness that Muhammad is the Messenger of Allah. Musaylimah, shaking with anger, asked: And do you bear witness that I am the messenger of Allah? Habib said, mocking him: {q} Musaylimah's face changed colour, and his lips shook with rage. He had Habib hurt, and asked him again, and Habib gave the same answers. Musaylimah went on and on, asking and having him hurt, and every time Habib said: I bear witness that Muhammad is the Messenger of Allah. Habib held on to his faith until he was martyred. When his soul left him, the name of the Prophet ﷺ he had pledged to on the night of al-Aqabah was on his pure lips: the name of Muhammad, the Messenger of Allah.",
-     "adult": "When the next day came, Musaylimah sat at the head of his gathering, put the chief tyrants of his followers on his right and left, permitted the common people to come in to him, then ordered Habib ibn Zayd to be brought; and he was brought, shuffling in his chains. Habib ibn Zayd stood in the middle of these resentful, hateful crowds, straight in stature, head held high, proud-nosed, standing among them like a hard spear that the most skilled straighteners had made perfectly straight. Musaylimah turned to him and said: do you bear witness that Muhammad is the Messenger of Allah? He said: yes, I bear witness that Muhammad is the Messenger of Allah. Musaylimah, bursting with rage, said: and do you bear witness that I am the messenger of Allah? Habib said mockingly: {q} Musaylimah's face changed colour and his lips trembled with fury, and he said to his executioner: cut a piece from his body. The executioner struck Habib with his sword and cut off a piece of his body, which rolled on the ground. Then Musaylimah repeated the same question: do you bear witness that Muhammad is the Messenger of Allah? He said: yes, I bear witness that Muhammad is the Messenger of Allah. He said: and do you bear witness that I am the messenger of Allah? He said: I told you, my ears are deaf to hearing what you say. He ordered another piece of his body to be cut off, and it was cut off and rolled on the ground beside the first, while the people stared at him, amazed at his persistence and his firmness. Musaylimah went on asking and the executioner went on cutting, and Habib saying: I bear witness that Muhammad is the Messenger of Allah, until about half of him had become pieces scattered on the ground, and the other half a mass that still spoke. Then his soul departed, and on his pure lips was the name of the Prophet he had pledged to on the night of al-Aqabah: the name of Muhammad, the Messenger of Allah.",
+     "kid": "Mu'adh rode out, and the Prophet ﷺ walked beside him to give him advice. Then he said: {q} Mu'adh cried, because he did not want to part from him. The Prophet ﷺ said: {q}",
+     "adult": "The Prophet ﷺ went out with him to advise him, walking while Mu'adh rode. When he had finished he said: {q} He added that Mu'adh might pass by his mosque and his grave. Mu'adh wept at parting from him. Then the Prophet ﷺ turned his face toward Madinah and said: {q} Mu'adh was still in Yemen when the Prophet ﷺ passed away.",
      "word": [
-      "Shahid",
-      "A martyr: someone who gives his life for the sake of Allah."
+      "Mindful of Allah",
+      "Remembering Allah, and doing what He loves."
      ],
-     "think": "Habib would not say anything false, whatever happened. What does that teach us about how precious our faith is?",
-     "from": "habib",
-     "fi": 3,
-     "fname": "Habib ibn Zayd al-Ansari"
+     "think": "How can you be near to someone who is far away?",
+     "pg": "",
+     "from": "muadh",
+     "fi": 9,
+     "fname": "Mu'adh ibn Jabal"
     }
    ],
-   "title": "A letter from a liar · The messenger in chains · Deaf to falsehood",
-   "pg": "310–314"
+   "title": "Make things easy · A long goodbye",
+   "pg": ""
+  },
+  {
+   "from": "abu-talha",
+   "fi": 9,
+   "fname": "Abu Talhah al-Ansari",
+   "v": 10,
+   "when": "At Mina, on the Farewell Hajj",
+   "art": "ms_arafa",
+   "parts": null,
+   "title": "Where is Abu Talhah?",
+   "pg": "",
+   "ssrc": "Sahih Muslim 1305",
+   "quotes": [
+    {
+     "ar": "أَيْنَ أَبُو طَلْحَةَ",
+     "en": "Where is Abu Talhah?",
+     "by": "The Prophet ﷺ (Sahih Muslim 1305)"
+    }
+   ],
+   "kid": "On his Hajj, the Prophet ﷺ had his hair shaved. The people near him were given some of it. Then he asked: {q} And he gave Abu Talhah the hair from the other side.",
+   "adult": "After the sacrifice on his Hajj, the Prophet ﷺ had his head shaved. The hair of the right side was shared among those near him. Then he asked: {q} and gave him the hair of the other side. In another report in Muslim, he told Abu Talhah to share it among the people.",
+   "word": [
+    "Hajj",
+    "The journey to Makkah to worship Allah."
+   ],
+   "think": "What gift would you keep with great care?"
+  },
+  {
+   "from": "habib",
+   "fi": 3,
+   "fname": "Habib ibn Zayd al-Ansari",
+   "v": 10,
+   "when": "The end of 10 AH",
+   "art": "ub_letter",
+   "parts": null,
+   "title": "A false letter",
+   "pg": "",
+   "ssrc": "The Sira of Ibn Hisham 2/600–601; Musnad Ahmad 3761",
+   "quotes": [
+    {
+     "ar": "السَّلَامُ عَلَى مَنْ اتَّبَعَ الْهُدَى",
+     "en": "Peace be upon whoever follows the guidance.",
+     "by": "The Prophet ﷺ, in his letter to Musaylimah, as it is told (Ibn Hisham 2/601)"
+    },
+    {
+     "ar": "فَمَضَتِ السُّنَّةُ أَنَّ الرُّسُلَ لَا تُقْتَلُ",
+     "en": "So it became the settled way that messengers are not killed.",
+     "by": "Ibn Mas'ud (Musnad Ahmad 3761, graded sound)"
+    }
+   ],
+   "kid": "Musaylimah said that he was a prophet too. It was not true. He sent a letter asking for half of the land! It is told that the Prophet ﷺ wrote back: {q} Two men had come from Musaylimah. The Prophet ﷺ did not harm them. Ibn Mas'ud said: {q}",
+   "adult": "Back at home, Musaylimah claimed to be a prophet. It is told that he wrote to the Prophet ﷺ that half of the land was his. The answer began: {q} It said that the earth belongs to Allah. Musaylimah's two messengers spoke falsely in front of the Prophet ﷺ, yet he let them go unharmed. Ibn Mas'ud said: {q}",
+   "word": [
+    "Messenger",
+    "Someone who carries a message."
+   ],
+   "think": "Why should a person who carries a message be safe?"
   },
   {
    "from": "saad",

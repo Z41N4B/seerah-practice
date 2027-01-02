@@ -3,229 +3,287 @@
  "name": "Habib ibn Zayd al-Ansari",
  "ar": "حبيب بن زيد الأنصاري",
  "born": -15,
- "died": 10,
+ "died": 11,
  "noAge": true,
  "rad": "رضي الله عنه",
- "pages": "308–315",
+ "src": "From the Sira of Ibn Hisham, al-Tabaqat of Ibn Sa'd, al-Isti'ab, Sahih al-Bukhari and Musnad Ahmad",
+ "tnote": "Written from the classical books, in simple words: the Sira of Ibn Hisham (volume 1, page 466 and volume 2, pages 600–601), al-Tabaqat of Ibn Sa'd (al-Khanji edition, volume 4, pages 334–335), al-Isti'ab (al-Turki edition, volume 2, page 317), al-Bidayah wa al-Nihayah (volume 4, page 418), Sahih al-Bukhari (4072, 4373 and 4374), Musnad Ahmad (3761), the Musannaf of Ibn Abi Shaybah (33718) and Siyar A'lam al-Nubala (volume 2, pages 377–378). Very little is told about Habib, and we found nothing about him by name in Sahih al-Bukhari or Sahih Muslim. The reports about him come from the old histories, and their chains are not complete, so they are told as reports. The words from Uhud come from al-Waqidi, whom the scholars of hadith do not rely on. The books differ about whether he was at al-Aqabah, about how he came to Musaylimah, and about whether he died just before or just after the Prophet ﷺ. They do not say when he was born or how old he was.",
  "cover": {
   "art": "aj_house",
-  "kid": "Meet Habib ibn Zayd al-Ansari! He grew up in a home full of faith. His mother was Nusaybah, Umm Umarah, the first woman to carry weapons to defend the Prophet ﷺ. As a little boy he gave his pledge to the Prophet ﷺ, and as a young man he kept it to the very end, carrying the Prophet's ﷺ letter to Musaylimah the Liar. Come and follow his story, one scene at a time.",
-  "adult": "In a house where the scent of faith spread from every corner, and on the forehead of every one of whose people shone pictures of sacrifice, Habib ibn Zayd al-Ansari grew up. His father was Zayd ibn Asim, one of the first Muslims in Yathrib, and one of the seventy who were present at al-Aqabah and pledged to the Messenger of Allah ﷺ, with his wife and his two sons. His mother was Umm Umarah, Nusaybah al-Maziniyyah, the first woman to carry weapons in defence of the religion of Allah and of Muhammad, the Messenger of Allah. His brother was Abdullah ibn Zayd, who put his own throat in front of the Prophet's throat, and his chest in front of his chest, on the day of Uhud. The book gives no year for his birth, so this story does not show his age.",
+  "quotes": [],
+  "kid": "Meet Habib ibn Zayd! He came from a brave family of Madinah. His mother was Umm Ammarah. When a false prophet asked him to say something untrue, he would not say it. Come and follow his story.",
+  "adult": "Habib ibn Zayd was one of the Ansar, from Banu Mazin, and the son of Umm Ammarah. The books tell only a little about him, but all of them remember how he stayed firm before Musaylimah.",
   "facts": [
-   "Of the Ansar, of Banu Mazin",
-   "Son of Nusaybah, Umm Umarah",
-   "Carried the Prophet's ﷺ letter to Musaylimah",
-   "Book pages 308–315"
-  ],
-  "quotes": []
+   "One of the Ansar of Madinah",
+   "Son of Umm Ammarah",
+   "Brother of Abd Allah ibn Zayd",
+   "Stayed firm to the truth"
+  ]
  },
  "scenes": [
   {
    "v": -1,
-   "when": "About 1 BH (worked out: the second pledge of al-Aqabah)",
-   "pg": "308–310",
-   "title": "A little boy at al-Aqabah",
+   "when": "Around the pledge of al-Aqabah",
+   "title": "A family of believers",
    "art": "aqaba",
-   "kid": "Faith came into Habib's heart while he was still a young boy, and settled there firmly. He went with his mother, his father, his aunt and his brother to Makkah, with the seventy blessed people who made history. Under the cover of night he stretched out his little hand and gave his pledge to the Prophet ﷺ, the pledge of al-Aqabah. From that day the Prophet ﷺ was dearer to him than his own mother and father, and Islam was more precious to him than his own life. Habib was too young to fight at Badr, and still too young to carry weapons at Uhud. But after that he went to every battle with the Prophet ﷺ. Yet all those great battles were really only getting him ready for one huge moment, the moment this story is about.",
-   "adult": "The divine light (faith) entered the heart of Habib ibn Zayd while he was a tender branch, and settled in it and took firm hold. It was written for him to go with his mother, father, aunt and brother to Makkah, to be counted with the seventy blessed and noble ones who made the history of Islam, when he stretched out his small hand and pledged to the Messenger of Allah ﷺ under the wing of darkness, the pledge of al-Aqabah. From that day the Messenger of Allah ﷺ became dearer to him than his mother and his father, and Islam more precious to him than his own self between his two sides. Habib ibn Zayd was not present at Badr, because he was very young then; nor was the honour of a share at Uhud written for him, because he was still too young to carry weapons. But after that he was present at all the battles with the Messenger of Allah ﷺ, and in each of them he had a banner of honour, a page of glory and a stand of sacrifice. But these battles, for all their greatness and dread, were in reality only a great preparation for the great stand we will tell you about, a stand that shook the conscience of millions of Muslims from the age of prophethood to our day, and will shake you as it shook them across the ages.",
-   "word": [
-    "Bay'ah",
-    "A pledge: a promise of loyalty, made by shaking hands."
+   "ssrc": "al-Bidayah wa al-Nihayah 4/418; the Sira of Ibn Hisham 1/466",
+   "quotes": [
+    {
+     "ar": "وَشَهِدَتْ مَعَهَا أُخْتُهَا، وَزَوْجُهَا زَيْدُ بْنُ عَاصِمِ بْنِ كَعْبٍ، وَابْنَاهَا حَبِيبٌ وَعَبْدُ اللَّهِ",
+     "en": "With her were her sister, her husband Zayd ibn Asim ibn Ka'b, and her two sons, Habib and Abd Allah.",
+     "by": "Ibn Ishaq, about Umm Ammarah, as it is told (al-Bidayah 4/418)"
+    }
    ],
-   "think": "Habib made his pledge as a little boy and kept it his whole life. Why is keeping a promise so important?"
+   "kid": "Habib's mother, Umm Ammarah, went to al-Aqabah near Makkah and promised to protect the Prophet ﷺ. An old book says of her: {q} Some books say that Habib was at al-Aqabah too. We are not sure.",
+   "adult": "Habib's mother was one of the two women at the pledge of al-Aqabah. Ibn Ishaq says of her: {q} Several scholars understood from this that Habib was at the pledge as well. Others begin his story later, at Uhud, so we cannot be sure.",
+   "word": [
+    "Family",
+    "People who belong together, like parents and children."
+   ],
+   "think": "What good thing does your family do together?",
+   "pg": ""
+  },
+  {
+   "v": 3,
+   "when": "Uhud, 3 AH",
+   "title": "Side by side at Uhud",
+   "art": "ar_uhud",
+   "ssrc": "al-Tabaqat of Ibn Sa'd 4/335; al-Maghazi of al-Waqidi 1/270 and 1/273",
+   "quotes": [
+    {
+     "ar": "وَأَنَا وَابْنَايَ وَزَوْجِي بَيْنَ يَدَيْهِ نَذُبّ عَنْهُ",
+     "en": "My two sons, my husband and I were in front of him, defending him.",
+     "by": "Umm Ammarah, as it is told (al-Waqidi 1/270)"
+    },
+    {
+     "ar": "اللهُمّ اجْعَلْهُمْ رُفَقَائِي فِي الْجَنّةِ",
+     "en": "O Allah, make them my companions in Paradise.",
+     "by": "The Prophet ﷺ, for the family, as it is told (al-Waqidi 1/273)"
+    }
+   ],
+   "kid": "Habib was at the Battle of Uhud with his mother and his brother. When it was very hard, his mother stood near the Prophet ﷺ. It is told that she said: {q} It is also told that the Prophet ﷺ prayed for her family: {q}",
+   "adult": "Ibn Sa'd writes that Habib was at Uhud, at the Trench and on all the later campaigns with the Prophet ﷺ. About the hardest time at Uhud, it is told that his mother said: {q} It is also told that she asked the Prophet ﷺ to pray for her family, and that he said: {q}",
+   "word": [
+    "Defend",
+    "To keep someone safe from harm."
+   ],
+   "think": "How can you stand up for someone who needs help?",
+   "pg": ""
+  },
+  {
+   "v": 9,
+   "when": "In Madinah, about 9 AH",
+   "title": "Musaylimah comes to Madinah",
+   "art": "fy_bracelets",
+   "ssrc": "Sahih al-Bukhari 4373 and 4374",
+   "quotes": [
+    {
+     "ar": "لَوْ سَأَلْتَنِي هَذِهِ الْقِطْعَةَ مَا أَعْطَيْتُكَهَا",
+     "en": "If you asked me for this piece, I would not give it to you.",
+     "by": "The Prophet ﷺ, to Musaylimah (Sahih al-Bukhari 4373)"
+    },
+    {
+     "ar": "فَأُوحِيَ إِلَيَّ فِي الْمَنَامِ: أَنِ انْفُخْهُمَا، فَنَفَخْتُهُمَا فَطَارَا",
+     "en": "It was revealed to me in the dream: Blow on them. So I blew on them, and they flew away.",
+     "by": "The Prophet ﷺ (Sahih al-Bukhari 4374)"
+    }
+   ],
+   "kid": "A man called Musaylimah came to Madinah. He wanted to be the leader after the Prophet ﷺ. The Prophet ﷺ was holding a piece of a palm branch. He said: {q} The Prophet ﷺ had also seen two gold bracelets on his hands in a dream. He said: {q} They meant two liars. One was Musaylimah.",
+   "adult": "Musaylimah came from al-Yamamah with many of his people and said that he would follow the Prophet ﷺ if he were given the leadership after him. The Prophet ﷺ had a piece of palm branch in his hand, and said: {q} He had also dreamt of two gold bracelets on his hands, which troubled him. He said: {q} He explained them as two liars who would appear after him, and Musaylimah was one of them.",
+   "word": [
+    "Liar",
+    "Someone who says things that are not true."
+   ],
+   "think": "How do you find out if something is true?",
+   "pg": ""
   },
   {
    "v": 10,
-   "when": "About 9 AH to 10 AH (worked out: the year of delegations)",
-   "pg": "310–312",
-   "title": "A letter from a liar",
+   "when": "The end of 10 AH",
+   "title": "A false letter",
    "art": "ub_letter",
+   "ssrc": "The Sira of Ibn Hisham 2/600–601; Musnad Ahmad 3761",
    "quotes": [
     {
-     "ar": "من مسيلمة رسول الله إلى محمد رسول الله، سلام عليك، أما بعد، فإني قد أشركت في الأمر معك، وإن لنا نصف الأرض، ولقريش نصف الأرض، ولكن قريشاً قوم يعتدون",
-     "en": "From Musaylimah, messenger of Allah, to Muhammad, Messenger of Allah. Peace be upon you. Now then: I have been made your partner in this matter. Half the land is ours, and half the land is for Quraysh. But Quraysh are a people who go too far.",
-     "by": "Musaylimah the Liar, in his letter · from the books of Seerah; no sound hadith found"
+     "ar": "السَّلَامُ عَلَى مَنْ اتَّبَعَ الْهُدَى",
+     "en": "Peace be upon whoever follows the guidance.",
+     "by": "The Prophet ﷺ, in his letter to Musaylimah, as it is told (Ibn Hisham 2/601)"
     },
     {
-     "ar": "ما تقولان أنتما؟!",
-     "en": "And what do you two say?!",
-     "by": "The Prophet ﷺ (Sunan Abi Dawud 2761)"
-    },
-    {
-     "ar": "أما والله لولا أن الرسل لا تقتل لضربت أعناقكما",
-     "en": "By Allah, if it were not that messengers are not killed, I would have had your heads cut off.",
-     "by": "The Prophet ﷺ (Sunan Abi Dawud 2761)"
-    },
-    {
-     "ar": "بسم الله الرحمن الرحيم... من محمد رسول الله إلى مسيلمة الكذاب... السلام على من اتبع الهدى، أما بعد، فإن الأرض لله يورثها من يشاء من عباده، والعاقبة للمتقين",
-     "en": "In the name of Allah, the Entirely Merciful, the Especially Merciful... From Muhammad, the Messenger of Allah, to Musaylimah the Liar... Peace be upon whoever follows the guidance. Now then: the earth belongs to Allah; He gives it to whomever He wills of His servants, and the best end is for those who fear Him.",
-     "by": "The Prophet ﷺ, in his letter · from the books of Seerah; no sound hadith found"
+     "ar": "فَمَضَتِ السُّنَّةُ أَنَّ الرُّسُلَ لَا تُقْتَلُ",
+     "en": "So it became the settled way that messengers are not killed.",
+     "by": "Ibn Mas'ud (Musnad Ahmad 3761, graded sound)"
     }
    ],
-   "kid": "In the ninth year after the Hijra, Islam had grown strong, and delegations of Arabs came from all over Arabia to Madinah to meet the Prophet ﷺ, declare their Islam and pledge to obey him. One of them was the delegation of Banu Hanifa from Najd. They left their camels on the edge of Madinah with one man to look after them, called Musaylimah ibn Habib al-Hanafi, and went to the Prophet ﷺ and became Muslim. The Prophet ﷺ was generous to them, gave each of them a gift, and gave one for the man they had left behind too. But as soon as the delegation got home, Musaylimah turned away from Islam. He stood up in front of people and claimed that Allah had sent him as a prophet to Banu Hanifa, just as He had sent Muhammad to Quraysh. His people began to gather round him, mostly out of loyalty to their tribe. When Musaylimah became strong, he wrote a letter to the Prophet ﷺ: {q} He sent it with two of his men. When the letter was read to the Prophet ﷺ, he asked the two men: {q} They said: We say what he says. The Prophet ﷺ said: {q} Then he wrote back to Musaylimah: {q}",
-   "adult": "In the ninth year of the Hijra, the stem of Islam had grown hard, its power had grown strong and its pillars firm, and the delegations of the Arabs began to travel from every part of the Peninsula to Yathrib to meet the Messenger of Allah ﷺ, declare their Islam before him and pledge to him to hear and obey. Among these delegations was the delegation of Banu Hanifa, coming from the heights of Najd. The delegation made its camels kneel on the outskirts of Madinah, and left with its baggage a man of theirs called Musaylimah ibn Habib al-Hanafi, and went to the Prophet ﷺ and declared their Islam and the Islam of their people before him. The Messenger ﷺ honoured their coming and ordered for each of them a gift, and ordered for their companion whom they had left in their baggage the like of what he ordered for them. The delegation had hardly reached their homes in Najd before Musaylimah ibn Habib turned back from Islam and stood among people announcing that he was a prophet sent by Allah to Banu Hanifa, as Allah had sent Muhammad ibn Abdullah to Quraysh. His people began to gather round him, driven by various motives, the most important of which was tribal loyalty, until a man of their men said: I bear witness that Muhammad is truthful and that Musaylimah is a liar; but the liar of Rabi'ah is dearer to me than the truthful one of Mudar. When Musaylimah's arm was strengthened and his affair grew serious, he wrote to the Messenger of Allah ﷺ a letter in which was: {q} And he sent the letter with two of his men. When the letter was read to the Prophet ﷺ, he said to the two men: {q} They said: we say as he said. He said to them: {q} Then he wrote to Musaylimah a letter in which was: {q} And he sent the letter with the two men. Sahih al-Bukhari (3621) also tells that Musaylimah came to Madinah and that the Prophet ﷺ went to him himself.",
+   "kid": "Musaylimah said that he was a prophet too. It was not true. He sent a letter asking for half of the land! It is told that the Prophet ﷺ wrote back: {q} Two men had come from Musaylimah. The Prophet ﷺ did not harm them. Ibn Mas'ud said: {q}",
+   "adult": "Back at home, Musaylimah claimed to be a prophet. It is told that he wrote to the Prophet ﷺ that half of the land was his. The answer began: {q} It said that the earth belongs to Allah. Musaylimah's two messengers spoke falsely in front of the Prophet ﷺ, yet he let them go unharmed. Ibn Mas'ud said: {q}",
    "word": [
-    "Kadhdhab",
-    "A great liar. Musaylimah was called the Liar because he falsely claimed to be a prophet."
+    "Messenger",
+    "Someone who carries a message."
    ],
-   "think": "Musaylimah claimed to be a prophet, but the Prophet ﷺ is the last of the prophets. Why was his claim so serious?"
+   "think": "Why should a person who carries a message be safe?",
+   "pg": ""
   },
   {
-   "v": 10,
-   "when": "About 10 AH",
-   "pg": "312–313",
-   "title": "The messenger in chains",
-   "art": "hb_chain",
-   "kid": "Musaylimah's evil grew worse and spread further. So the Prophet ﷺ decided to send him a letter to warn him to stop. He chose the hero of our story, Habib ibn Zayd, to carry it. Habib was then a young man in the bloom of his youth, a believer from the top of his head to the soles of his feet. He set off as the Prophet ﷺ had told him, without slowing down or stopping, over high ground and low, until he reached the land of Banu Hanifa in Najd, and handed the letter to Musaylimah. As soon as Musaylimah read what was in it, his chest swelled with hatred and anger, and his ugly face showed his evil and treachery. He ordered Habib ibn Zayd to be tied up in chains, and brought to him the next morning.",
-   "adult": "The evil of Musaylimah the Liar grew and his corruption spread, so the Messenger ﷺ saw fit to send him a letter to stop him from his misguidance, and chose to carry the letter the hero of our story, Habib ibn Zayd. He was then a young man of fresh youth, of complete young manhood, a believer from the top of his head to the soles of his feet. Habib ibn Zayd went to what the Messenger of Allah ﷺ had ordered him, neither slack nor slow, lifted by the high places and lowered by the low, until he reached the homes of Banu Hanifa in the heights of Najd and handed the letter to Musaylimah. Musaylimah had hardly read what was in it before his chest swelled with resentment and hatred, and evil and treachery showed on the features of his ugly, yellow face. He ordered Habib ibn Zayd to be chained, and brought to him in the forenoon of the next day.",
+   "v": 11,
+   "when": "About 11 AH",
+   "title": "On the road",
+   "art": "sd_road",
+   "ssrc": "al-Isti'ab 2/317; al-Tabaqat of Ibn Sa'd 4/335",
+   "quotes": [],
+   "kid": "How did Habib come to Musaylimah? The books tell it in two ways. Some say that the Prophet ﷺ sent him there with a letter. Others say that Habib was coming home from Oman, far away, and Musaylimah stopped him on the road. Allah knows best.",
+   "adult": "The books differ here. Ibn Sa'd and Ibn Abd al-Barr write that the Prophet ﷺ sent Habib to Musaylimah; Ibn Sa'd says that he brought a letter. But al-Zuhri used to say that Habib was travelling back from Oman with Amr ibn al-As, after they heard that the Prophet ﷺ had died, and that Musaylimah stopped them on the way. The others got away, but Habib and Abd Allah ibn Wahb were caught.",
    "word": [
-    "Rasul",
-    "A messenger: someone sent to carry a message."
+    "Oman",
+    "A land by the sea, far to the east of Madinah."
    ],
-   "think": "Habib carried the Prophet's ﷺ letter, knowing it could be dangerous. What gave him courage?"
+   "think": "What would you do if two books told a story in different ways?",
+   "pg": ""
   },
   {
-   "v": 10,
-   "when": "About 10 AH",
-   "pg": "313–314",
-   "title": "Deaf to falsehood",
+   "v": 11,
+   "when": "With Musaylimah",
+   "title": "I do not hear",
    "art": "hd_dawn",
+   "ssrc": "The Sira of Ibn Hisham 1/466",
    "quotes": [
     {
-     "ar": "إن في أذني صمماً عن سماع ما تقول",
-     "en": "My ears are deaf to hearing what you say.",
-     "by": "Habib ibn Zayd, to Musaylimah"
+     "ar": "أَتَشْهَدُ أَنَّ مُحَمَّدًا رَسُولُ اللَّهِ؟ فَيَقُولُ: نَعَمْ، فَيَقُولُ: أَفَتَشْهَدُ أَنِّي رَسُولُ اللَّهِ؟ فَيَقُولُ: لَا أَسْمَعُ",
+     "en": "'Do you bear witness that Muhammad is the Messenger of Allah?' Habib said: 'Yes.' 'Do you bear witness that I am the messenger of Allah?' He said: 'I do not hear.'",
+     "by": "Musaylimah and Habib, as it is told (Ibn Hisham 1/466)"
     }
    ],
-   "kid": "The next day, Musaylimah sat at the head of his gathering, with his leading followers on his right and left, and let the common people in. Then Habib was brought in, walking slowly in his chains. He stood in the middle of that hateful crowd, tall, head high, straight as a strong spear. Musaylimah turned to him and asked: Do you bear witness that Muhammad is the Messenger of Allah? Habib said: Yes, I bear witness that Muhammad is the Messenger of Allah. Musaylimah, shaking with anger, asked: And do you bear witness that I am the messenger of Allah? Habib said, mocking him: {q} Musaylimah's face changed colour, and his lips shook with rage. He had Habib hurt, and asked him again, and Habib gave the same answers. Musaylimah went on and on, asking and having him hurt, and every time Habib said: I bear witness that Muhammad is the Messenger of Allah. Habib held on to his faith until he was martyred. When his soul left him, the name of the Prophet ﷺ he had pledged to on the night of al-Aqabah was on his pure lips: the name of Muhammad, the Messenger of Allah.",
-   "adult": "When the next day came, Musaylimah sat at the head of his gathering, put the chief tyrants of his followers on his right and left, permitted the common people to come in to him, then ordered Habib ibn Zayd to be brought; and he was brought, shuffling in his chains. Habib ibn Zayd stood in the middle of these resentful, hateful crowds, straight in stature, head held high, proud-nosed, standing among them like a hard spear that the most skilled straighteners had made perfectly straight. Musaylimah turned to him and said: do you bear witness that Muhammad is the Messenger of Allah? He said: yes, I bear witness that Muhammad is the Messenger of Allah. Musaylimah, bursting with rage, said: and do you bear witness that I am the messenger of Allah? Habib said mockingly: {q} Musaylimah's face changed colour and his lips trembled with fury, and he said to his executioner: cut a piece from his body. The executioner struck Habib with his sword and cut off a piece of his body, which rolled on the ground. Then Musaylimah repeated the same question: do you bear witness that Muhammad is the Messenger of Allah? He said: yes, I bear witness that Muhammad is the Messenger of Allah. He said: and do you bear witness that I am the messenger of Allah? He said: I told you, my ears are deaf to hearing what you say. He ordered another piece of his body to be cut off, and it was cut off and rolled on the ground beside the first, while the people stared at him, amazed at his persistence and his firmness. Musaylimah went on asking and the executioner went on cutting, and Habib saying: I bear witness that Muhammad is the Messenger of Allah, until about half of him had become pieces scattered on the ground, and the other half a mass that still spoke. Then his soul departed, and on his pure lips was the name of the Prophet he had pledged to on the night of al-Aqabah: the name of Muhammad, the Messenger of Allah.",
+   "kid": "Musaylimah wanted Habib to call him a prophet. He asked him: {q} Habib stayed firm. He would not say it, and Musaylimah killed him.",
+   "adult": "Musaylimah held Habib and questioned him. It is told that he asked again and again: {q} Habib did not give him the words he wanted. He held firm to the truth, and Musaylimah killed him.",
    "word": [
-    "Shahid",
-    "A martyr: someone who gives his life for the sake of Allah."
+    "Firm",
+    "Not changing, even when it is hard."
    ],
-   "think": "Habib would not say anything false, whatever happened. What does that teach us about how precious our faith is?"
+   "think": "When is it hard to tell the truth?",
+   "pg": ""
   },
   {
    "v": 12,
-   "when": "About 11 AH to 12 AH (worked out: al-Yamamah)",
-   "pg": "314–315",
-   "title": "His mother's answer",
+   "when": "Al-Yamamah, 12 AH",
+   "title": "His mother and his brother",
    "art": "br_wall",
+   "ssrc": "The Musannaf of Ibn Abi Shaybah 33718; Siyar 2/378; Sahih al-Bukhari 4072",
    "quotes": [
     {
-     "ar": "من أجل مثل هذا الموقف أعددته، وعند الله احتسبته... لقد بايع الرسول ﷺ ليلة العقبة صغيراً، ووفى له اليوم كبيراً",
-     "en": "It was for a stand like this that I raised him, and I hope for my reward from Allah for him... He pledged to the Messenger ﷺ as a little boy on the night of al-Aqabah, and today, as a grown man, he has kept that pledge.",
-     "by": "Nusaybah, Umm Umarah, his mother"
+     "ar": "فَلَمَّا كَانَ يَوْمُ الْيَمَامَةِ خَرَجَ أَخُوهُ عَبْدُ اللَّهِ بْنُ زَيْدٍ وَأُمُّهُ",
+     "en": "When the day of al-Yamamah came, his brother Abd Allah ibn Zayd and his mother went out.",
+     "by": "Abu Bakr ibn Muhammad, as it is told (Ibn Abi Shaybah 33718)"
     }
    ],
-   "kid": "When the news of Habib's death reached his mother, Nusaybah, all she said was: {q} She hoped Allah would let her face Musaylimah. That day came. When Abu Bakr's caller called the Muslims to fight Musaylimah the Liar, they marched out, and Nusaybah went with the army, together with her son Abdullah ibn Zayd. At the great battle of al-Yamamah she was seen pushing through the rows like a lioness, calling out: Where is the enemy of Allah? Show me the enemy of Allah! When she reached him, she found him already lying dead on the ground, struck down by the Muslims' swords. Her heart was at peace. Allah had taken revenge for the good, God-fearing young man from his cruel killer. Each of them has gone to his Lord: one to Paradise, and one to the Blazing Fire.",
-   "adult": "The news of Habib ibn Zayd's death reached his mother, Nusaybah al-Maziniyyah, and she added nothing more than to say: {q} And she said that if Allah gave her power over Musaylimah, she would make his daughters strike their cheeks over him. The day Nusaybah had wished for so much did not delay long: Abu Bakr's caller called in Madinah to the fight against the false prophet Musaylimah, and the Muslims went out marching to meet him. In the army was Nusaybah al-Maziniyyah, and her son Abdullah ibn Zayd. On the great day of al-Yamamah, Nusaybah was seen splitting the ranks like a raging lioness, calling out: where is the enemy of Allah? Show me the enemy of Allah... When she reached him, she found him thrown to the ground, with the swords of the Muslims drinking his blood. Her soul was at peace and her eye was cooled; and why not? Had not Allah, Mighty and Majestic, taken revenge for her good, God-fearing young son from his wretched, unjust killer? Yes... each of them has gone to his Lord; but one group is in Paradise, and one group is in the Blaze.",
+   "kid": "Abu Bakr was now the leader. The Muslims went to al-Yamamah to stop Musaylimah. {q} Musaylimah was defeated and he died there. Later, Habib's brother Abd Allah taught people how the Prophet ﷺ made wudu.",
+   "adult": "In the time of Abu Bakr the Muslims marched against Musaylimah. It is told: {q} Musaylimah died in that battle. Al-Bukhari tells that Wahshi threw his spear at him and that a man of the Ansar struck him too. Many scholars say that this man was Habib's brother Abd Allah, and others name someone else. Abd Allah lived on for many years, and is known for showing people how the Prophet ﷺ made wudu.",
    "word": [
-    "Ihtisab",
-    "Hoping for reward from Allah when you are patient through something hard."
+    "Wudu",
+    "Washing before prayer."
    ],
-   "think": "Nusaybah was patient when she lost her son, and hoped for her reward from Allah. Where did her strength come from?"
+   "think": "What good thing could you teach someone?",
+   "pg": ""
   }
  ],
  "lessons": [
   {
-   "t": "Keep your promises",
-   "d": "He pledged as a little boy and kept it to the end."
+   "t": "Hold on to the truth",
+   "d": "He would not say what was false."
   },
   {
-   "t": "The Prophet ﷺ is the last prophet",
-   "d": "Musaylimah lied when he claimed to be one."
+   "t": "Be a family that helps",
+   "d": "They stood together at Uhud."
   },
   {
-   "t": "Be brave for the truth",
-   "d": "Habib carried the letter to a dangerous man."
+   "t": "Keep messengers safe",
+   "d": "The Prophet ﷺ let Musaylimah's men go."
   },
   {
-   "t": "Hold on to your faith",
-   "d": "\"My ears are deaf to hearing what you say.\""
+   "t": "Do not ask for what is not yours",
+   "d": "Musaylimah wanted half of the land."
   },
   {
-   "t": "Hope for reward from Allah",
-   "d": "His mother was patient and strong."
+   "t": "Say when you are not sure",
+   "d": "The books differ about his journey."
   }
  ],
  "quiz": [
   {
    "q": "Who was Habib's mother?",
    "o": [
-    "Asma",
-    "Nusaybah, Umm Umarah",
-    "Khadijah",
-    "Umm Salamah"
+    "Umm Sulaym",
+    "Umm Ammarah",
+    "Umm Haram",
+    "Asma bint Yazid"
    ],
    "a": 1,
-   "why": "She was the first woman to carry weapons to defend the Prophet ﷺ."
+   "why": "She was Nusaybah bint Ka'b."
   },
   {
-   "q": "Where did Habib give his pledge as a little boy?",
+   "q": "What flew away in the dream of the Prophet ﷺ?",
    "o": [
-    "At al-Aqabah",
-    "At Badr",
-    "In Madinah",
-    "In Yemen"
+    "Two birds",
+    "Two letters",
+    "Two palm leaves",
+    "Two gold bracelets"
+   ],
+   "a": 3,
+   "why": "Al-Bukhari tells it."
+  },
+  {
+   "q": "What did Musaylimah ask for in his letter?",
+   "o": [
+    "Half of the land",
+    "A horse",
+    "A house in Madinah",
+    "Some dates"
    ],
    "a": 0,
-   "why": "With the seventy, under the cover of night."
+   "why": "It is told by Ibn Ishaq."
   },
   {
-   "q": "What did Musaylimah claim?",
-   "o": [
-    "To be a king",
-    "To be rich",
-    "To be a prophet",
-    "To be a poet"
-   ],
-   "a": 2,
-   "why": "He was called Musaylimah the Liar."
-  },
-  {
-   "q": "What did Habib say when asked if Musaylimah was a messenger?",
+   "q": "What did Habib say when Musaylimah asked him to call him a prophet?",
    "o": [
     "Yes",
     "Maybe",
-    "I do not know",
-    "My ears are deaf to what you say"
+    "I do not hear",
+    "Ask my brother"
    ],
-   "a": 3,
-   "why": "He only bore witness that Muhammad is the Messenger of Allah."
+   "a": 2,
+   "why": "He would not say what was false."
   },
   {
-   "q": "Where did the Muslims finally fight Musaylimah?",
+   "q": "What is Habib's brother Abd Allah known for teaching?",
    "o": [
-    "At al-Yamamah",
-    "At Badr",
-    "At Uhud",
-    "At Tabuk"
+    "How to ride a horse",
+    "How the Prophet ﷺ made wudu",
+    "How to write",
+    "How to plant dates"
    ],
-   "a": 0,
-   "why": "Habib's mother Nusaybah fought there too."
+   "a": 1,
+   "why": "He showed people how it was done."
   }
  ],
  "order": [
   {
-   "t": "A little boy at al-Aqabah",
-   "y": "About 1 BH"
+   "t": "Side by side at Uhud",
+   "y": "3 AH"
   },
   {
-   "t": "A letter from a liar",
-   "y": "About 10 AH"
+   "t": "Musaylimah comes to Madinah",
+   "y": "About 9 AH"
   },
   {
-   "t": "The messenger in chains",
-   "y": "About 10 AH"
+   "t": "A false letter",
+   "y": "The end of 10 AH"
   },
   {
-   "t": "Deaf to falsehood",
-   "y": "About 10 AH"
+   "t": "I do not hear",
+   "y": "About 11 AH"
   },
   {
-   "t": "His mother's answer",
-   "y": "About 12 AH"
+   "t": "His mother and his brother",
+   "y": "12 AH"
   }
  ],
  "orderShow": [

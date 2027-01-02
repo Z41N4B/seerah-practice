@@ -6,290 +6,322 @@
  "died": 63,
  "noAge": true,
  "rad": "رضي الله عنه",
- "pages": "361–368",
+ "src": "From Sahih Muslim, Musnad Ahmad, Jami' al-Tirmidhi, al-Mustadrak of al-Hakim and al-Tabaqat of Ibn Sa'd",
+ "tnote": "Written from the classical books, in simple words: Sahih Muslim (489), Sahih al-Bukhari (6452, on the people of the Suffah), Jami' al-Tirmidhi (3416), Musnad Ahmad (16574 to 16579), al-Mustadrak (2718 and 6216) and al-Tabaqat of Ibn Sa'd (volume 4, page 234). The long report of his marriage and of the palm tree (Musnad Ahmad 16577) is disputed: al-Hakim called it sound, al-Haythami called its narrator good, and al-Albani accepted the part about the palm tree, but the editors of the Musnad call its chain very weak. So those three scenes are told as \"it is told\". What he did after the Prophet ﷺ died comes from the historian al-Waqidi. The books do not say when he was born or how old he was, and they give no years for the scenes in Madinah.",
  "cover": {
   "art": "rb_door",
-  "kid": "Meet Rabi'ah ibn Ka'b! He was a poor young man from the tribe of Aslam, with no family nearby, no money and no home. He loved the Prophet ﷺ so much that he became his servant, and followed him like his shadow. When the Prophet ﷺ offered him anything he wished for, he asked for something no money can buy. The Prophet ﷺ told him: {q} Come and follow his story, one scene at a time.",
-  "adult": "Rabi'ah ibn Ka'b tells his own story in this chapter. At its heart are the Prophet's ﷺ words to him: {q} The book gives no year for his birth or his death, so this story does not show his age.",
+  "quotes": [],
+  "kid": "Meet Rabi'ah ibn Ka'b! He was poor, and he loved to help the Prophet ﷺ. One night he was told to ask for anything. What would he choose? Come and follow his story.",
+  "adult": "Rabi'ah ibn Ka'b, of the tribe of Aslam, was one of the poor people of the Suffah. He served the Prophet ﷺ by day, slept near his door at night, and asked him for one great thing.",
   "facts": [
    "Of the tribe of Aslam",
+   "One of the people of the Suffah",
    "Served the Prophet ﷺ",
-   "Lived at the Suffa of the mosque",
-   "Book pages 361–368"
-  ],
-  "quotes": [
-   {
-    "ar": "أعني على نفسك بكثرة السجود",
-    "en": "Then help me with yourself, by doing a lot of sujud.",
-    "by": "The Prophet ﷺ"
-   }
+   "Died in 63 AH"
   ]
  },
  "scenes": [
   {
-   "v": 2,
-   "when": "About 1 AH to 10 AH (the book gives no year)",
-   "pg": "361–362",
-   "title": "At the Prophet's ﷺ door",
-   "art": "rb_door",
+   "v": 1,
+   "when": "In Madinah (the books give no year)",
+   "title": "A guest of the mosque",
+   "art": "ab_mosque",
+   "ssrc": "Sahih al-Bukhari 6452; al-Tabaqat of Ibn Sa'd 4/234",
    "quotes": [
     {
-     "ar": "ويحك يا ربيعة، لم لا تجرد نفسك لخدمة رسول الله ﷺ؟!... اعرض نفسك عليه، فإن رضي بك سعدت بقربه، وفزت بحبه، وحظيت بخيري الدنيا والآخرة",
-     "en": "Come on, Rabi'ah, why not give yourself completely to serving the Messenger of Allah ﷺ?!... Offer yourself to him. If he accepts you, you will be happy to be near him, win his love, and gain the good of this world and the next.",
-     "by": "Rabi'ah, to himself"
-    },
-    {
-     "ar": "سمع الله لمن حمده",
-     "en": "Allah hears whoever praises Him.",
-     "by": "The Prophet ﷺ, in his night prayer"
+     "ar": "وَأَهْلُ الصُّفَّةِ أَضْيَافُ الْإِسْلَامِ، لَا يَأْوُونَ إِلَى أَهْلٍ وَلَا مَالٍ",
+     "en": "The people of the Suffah were the guests of Islam. They had no family or property to go to.",
+     "by": "Abu Hurayrah (Sahih al-Bukhari 6452)"
     }
    ],
-   "kid": "Rabi'ah said: I was a young boy when my heart lit up with faith. When my eyes first saw the Prophet ﷺ, I loved him with a love that filled every part of me, and I could think of nothing else. One day I said to myself: {q} So I offered myself to the Prophet ﷺ, hoping he would let me serve him, and he did not let me down. He was happy for me to be his servant. From that day I stayed close to him like his shadow, going wherever he went. Whenever he glanced at me, I jumped up to stand in front of him. Whenever he needed something, I was quick to do it. I served him all day, and when the day was over and he had prayed Isha and gone home, I would think about leaving. But then I would say to myself: Where are you going, Rabi'ah? Maybe the Messenger of Allah ﷺ will need something in the night. So I sat at his door and did not leave his doorstep. The Prophet ﷺ spent his nights in prayer. Sometimes I heard him say al-hamdu lillahi Rabbil-'alamin (all praise is for Allah) again and again through a large part of the night, until I got tired and left, or fell asleep. Sometimes I heard him say: {q} and he would repeat it even longer than that.",
-   "adult": "Rabi'ah ibn Ka'b said: I was a young boy when my soul shone with the light of faith and my heart filled with the meanings of Islam. When my eyes were first lined with the sight of the Messenger of Allah ﷺ, I loved him with a love that took hold of every limb of mine, and I became so devoted to him that it turned me from everything else. I said to myself one day: {q} It was not long before I offered myself to the Messenger of Allah ﷺ, hoping he would accept me in his service; he did not disappoint my hope, and was pleased for me to be his servant. From that day I kept closer to the noble Prophet than his shadow, walking with him wherever he walked and turning in his orbit however he turned. He never cast a glance towards me without my rushing to stand before him, and he never looked to a need without finding me hurrying to fulfil it. I used to serve him all his day, and when the day ended and he had prayed the last Isha and gone to his house, I would think of leaving; but before long I would say to myself: where are you going, Rabi'ah?! Perhaps the Messenger of Allah ﷺ will have a need in the night. So I would sit at his door and not move from the threshold of his house. The Messenger of Allah ﷺ used to spend his night standing in prayer. Perhaps I would hear him saying al-hamdu lillahi Rabbil-'alamin (all praise is for Allah, Lord of the worlds), and he would keep repeating it for a portion of the night (a third or a half of it, or part of it), until I grew weary and left him, or my eyes overcame me and I slept. Perhaps I would hear him say: {q} and he would keep repeating it for longer than those words.",
+   "kid": "Rabi'ah was poor. He was one of the people of the Suffah, a place at the Prophet's ﷺ mosque for people with no home. Abu Hurayrah, who was there too, said: {q} The Prophet ﷺ shared his gifts with them.",
+   "adult": "Ibn Sa'd says that Rabi'ah became Muslim early, was in need, and was one of the people of the Suffah, at the Prophet's ﷺ mosque. Abu Hurayrah said of them all: {q} When charity came, the Prophet ﷺ sent it to them, and when a gift came, he shared it with them.",
    "word": [
-    "Khadim",
-    "A helper or servant."
+    "Suffah",
+    "A place at the mosque in Madinah where poor Muslims stayed."
    ],
-   "think": "Rabi'ah waited at the door in case the Prophet ﷺ needed anything. How can we be helpful without being asked?"
+   "think": "How can we welcome someone who has no home?",
+   "pg": ""
+  },
+  {
+   "v": 2,
+   "when": "In Madinah (the books give no year)",
+   "title": "At his door by night",
+   "art": "rb_door",
+   "ssrc": "Musnad Ahmad 16574 and 16579; Jami' al-Tirmidhi 3416",
+   "quotes": [
+    {
+     "ar": "كُنْتُ أَخْدُمُ رَسُولَ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ وَأَقُومُ لَهُ فِي حَوَائِجِهِ نَهَارِي",
+     "en": "I used to serve the Messenger of Allah ﷺ and see to his needs during my day.",
+     "by": "Rabi'ah (Musnad Ahmad 16579, graded good)"
+    },
+    {
+     "ar": "سُبْحَانَ اللهِ الْعَظِيمِ وَبِحَمْدِهِ",
+     "en": "Glory be to Allah, the Most Great, and praise be to Him.",
+     "by": "The Prophet ﷺ, in his night prayer (Musnad Ahmad 16574, graded sound)"
+    }
+   ],
+   "kid": "Rabi'ah said: {q} At night he sat by the door, in case the Prophet ﷺ needed something. He brought him water for wudu. In the quiet he heard the Prophet ﷺ praying and saying: {q} Then he fell asleep.",
+   "adult": "He said: {q} After the night prayer he sat at the door, thinking that the Prophet ﷺ might need something, until he grew tired and went back, or fell asleep. He brought the water for wudu. In the night he heard the Prophet ﷺ say for a long while, \"All praise is for Allah, Lord of the worlds,\" and then: {q}",
+   "word": [
+    "Serve",
+    "To help someone with what they need."
+   ],
+   "think": "What can you do at home before anyone asks you?",
+   "pg": ""
+  },
+  {
+   "v": 3,
+   "when": "In Madinah (the books give no year)",
+   "title": "Time to think",
+   "art": "ab_dusk",
+   "ssrc": "Musnad Ahmad 16579",
+   "quotes": [
+    {
+     "ar": "سَلْنِي يَا رَبِيعَةُ أُعْطِكَ",
+     "en": "Ask me, Rabi'ah, and I will give you.",
+     "by": "The Prophet ﷺ (Musnad Ahmad 16579, graded good)"
+    },
+    {
+     "ar": "فَعَرَفْتُ أَنَّ الدُّنْيَا مُنْقَطِعَةٌ زَائِلَةٌ، وَأَنَّ لِي فِيهَا رِزْقًا سَيَكْفِينِي وَيَأْتِينِي",
+     "en": "I knew that this world ends and passes away, and that I have a share in it that will be enough for me and will come to me.",
+     "by": "Rabi'ah (Musnad Ahmad 16579, graded good)"
+    }
+   ],
+   "kid": "The Prophet ﷺ saw how quick Rabi'ah was to help. He said: {q} Rabi'ah did not hurry. He asked for time to think. He said: {q} So he chose to ask for something that lasts forever.",
+   "adult": "Seeing how ready he was to serve, the Prophet ﷺ said one day: {q} Rabi'ah asked for time to think about it. He said: {q} So he decided to ask for the life to come. When the Prophet ﷺ asked who had told him to do this, he answered that no one had.",
+   "word": [
+    "Forever",
+    "Without any end."
+   ],
+   "think": "If you could ask for one thing, what would it be?",
+   "pg": ""
   },
   {
    "v": 4,
-   "when": "About 1 AH to 10 AH (the book gives no year)",
-   "pg": "362–364",
-   "title": "Ask me for something",
+   "when": "In Madinah (the books give no year)",
+   "title": "Your company in Paradise",
    "art": "ms_lamp",
+   "ssrc": "Sahih Muslim 489",
    "quotes": [
     {
-     "ar": "يا ربيعة بن كعب",
-     "en": "Rabi'ah ibn Ka'b!",
-     "by": "The Prophet ﷺ"
+     "ar": "أَسْأَلُكَ مُرَافَقَتَكَ فِي الْجَنَّةِ",
+     "en": "I ask you for your company in Paradise.",
+     "by": "Rabi'ah (Sahih Muslim 489)"
     },
     {
-     "ar": "سلني شيئاً أعطه لك",
-     "en": "Ask me for something, and I will give it to you.",
-     "by": "The Prophet ﷺ"
-    },
-    {
-     "ar": "لا بأس عليك",
-     "en": "That is fine.",
-     "by": "The Prophet ﷺ"
-    },
-    {
-     "ar": "ما تقول يا ربيعة؟!",
-     "en": "What do you say, Rabi'ah?!",
-     "by": "The Prophet ﷺ"
-    },
-    {
-     "ar": "يا رسول الله، أسألك أن تدعو لي الله تعالى أن يجعلني رفيقاً لك في الجنة",
-     "en": "O Messenger of Allah, I ask you to pray to Allah, the Most High, to make me your companion in Paradise.",
-     "by": "Rabi'ah"
-    },
-    {
-     "ar": "من أوصاك بذلك؟",
-     "en": "Who told you to ask for that?",
-     "by": "The Prophet ﷺ"
-    },
-    {
-     "ar": "أو غير ذلك يا ربيعة؟",
-     "en": "Or something else, Rabi'ah?",
-     "by": "The Prophet ﷺ"
-    },
-    {
-     "ar": "إذن أعني على نفسك بكثرة السجود",
-     "en": "Then help me with yourself, by doing a lot of sujud.",
-     "by": "The Prophet ﷺ"
+     "ar": "فَأَعِنِّي عَلَى نَفْسِكَ بِكَثْرَةِ السُّجُودِ",
+     "en": "Then help me with yourself, by praying with many prostrations.",
+     "by": "The Prophet ﷺ (Sahih Muslim 489)"
     }
    ],
-   "kid": "Whenever someone did the Prophet ﷺ a kindness, he loved to repay it with something better. He wanted to repay me for serving him. One day he came to me and said: {q} I said: Here I am, O Messenger of Allah, at your service. He said: {q} I thought for a moment, and said: Give me time, O Messenger of Allah, to think about what to ask you for, and I will tell you. He said: {q} At that time I was a poor young man, with no family, no money and no home. I stayed in the Suffa of the mosque with other poor Muslims like me. People called us the guests of Islam. When a Muslim brought charity to the Prophet ﷺ, he sent all of it to us. When someone gave him a gift, he took a little and gave us the rest. So I thought I would ask him for something of this world, to make me rich, so that I could have money, a wife and children like other people. But then I said to myself: Shame on you, Rabi'ah! This world will end, and Allah has already promised you your share of food in it. The Prophet ﷺ has a special place with his Lord: no dua of his is turned down. Ask him for something of the Hereafter! I felt at peace with that. I went to the Prophet ﷺ, and he asked: {q} I said: {q} He asked: {q} I said: No, by Allah, no one told me. But when you said 'ask me and I will give it to you', I thought about asking for something of this world, and then I realised I should choose what lasts over what ends. The Prophet ﷺ was silent for a long time. Then he said: {q} I said: No, O Messenger of Allah, nothing is equal to what I asked you for. He said: {q} So I worked as hard as I could at my worship, so that I would be blessed with being with the Prophet ﷺ in Paradise, as I was blessed with serving him and being with him in this world.",
-   "adult": "It was the way of the Messenger of Allah ﷺ that if anyone did him a kindness, he loved to repay him with something better. He wanted to repay me for my service to him, and he came to me one day and said: {q} I said: labbayk, O Messenger of Allah, wa sa'dayk (here I am at your service, and may Allah give you happiness upon happiness). He said: {q} I thought a little, then said: give me time, O Messenger of Allah, to look into what I will ask of you, then I will tell you. He said: {q} At that time I was a poor young man, with no family, no wealth and no home. I used to shelter in the Suffa of the Mosque (a place in the Mosque of the Messenger of Allah where the poor who had no houses sheltered; they were called the people of the Suffa) with others like me among the poor Muslims. People used to call us the guests of Islam. If any Muslim brought charity to the Messenger of Allah ﷺ, he sent all of it to us; and if anyone gave him a gift, he took a little of it and gave us the rest. So my soul told me to ask the Messenger of Allah ﷺ for some good of this world, to make me rich after poverty, so that I would become like others, with wealth, a wife and children. But before long I said: ruin to you, Rabi'ah ibn Ka'b! The world passes and ends, and you have a provision in it that Allah, Mighty and Majestic, has guaranteed, which must come to you. And the Messenger ﷺ has a station with his Lord where no request of his is turned back; so ask him for something of the bounty of the Hereafter. My soul was pleased with that and at rest. Then I came to the Messenger of Allah ﷺ, and he said: {q} I said: {q} He said: {q} I said: no, by Allah, no one advised me to; but when you said to me: ask me and I will give you, my soul told me to ask you for some good of this world, then before long I was guided to prefer what lasts over what passes, and asked you to pray to Allah for me to be your companion in Paradise. The Messenger of Allah ﷺ was silent for a long time, then said: {q} I said: no, O Messenger of Allah, nothing equals what I asked you for. He said: {q} So I strove hard in worship, to be blessed with the companionship of the Messenger of Allah ﷺ in Paradise, as I was blessed with his service and his company in this world.",
+   "kid": "Rabi'ah brought the water for wudu, and the Prophet ﷺ told him to ask. He said: {q} The Prophet ﷺ asked if he wanted something else. No, just that! The Prophet ﷺ said: {q}",
+   "adult": "This is how Sahih Muslim tells of his wish. One night he brought the Prophet ﷺ his water, and was told to ask. He said: {q} \"Or something else?\" \"Just that.\" The Prophet ﷺ said: {q} In the longer telling in Musnad Ahmad, he asks the Prophet ﷺ to speak to Allah for him, so that he is kept safe from the Fire.",
    "word": [
-    "Sujud",
-    "Prostration: putting your forehead on the ground in prayer."
+    "Prostration",
+    "Putting your forehead on the ground for Allah. In Arabic it is sujud."
    ],
-   "think": "Rabi'ah could have asked for money, but he asked to be with the Prophet ﷺ in Paradise. What would you ask for?"
+   "think": "What can you do to get closer to Paradise?",
+   "pg": ""
   },
   {
    "v": 5,
-   "when": "About 1 AH to 10 AH (the book gives no year)",
-   "pg": "364–366",
-   "title": "Won't you marry, Rabi'ah?",
-   "art": "rb_basket",
+   "when": "In Madinah (the books give no year)",
+   "title": "Will you not marry, Rabi'ah?",
+   "art": "zh_door",
+   "ssrc": "Musnad Ahmad 16577; al-Mustadrak 2718",
    "quotes": [
     {
-     "ar": "ألا تتزوج يا ربيعة؟!",
-     "en": "Won't you get married, Rabi'ah?!",
-     "by": "The Prophet ﷺ · a weak report"
-    },
-    {
-     "ar": "انطلق إلى آل فلان، وقل لهم: إن رسول الله يأمركم أن تزوجوني فتاتكم فلانة",
-     "en": "Go to such-and-such a family and tell them: the Messenger of Allah tells you to marry your daughter so-and-so to me.",
-     "by": "The Prophet ﷺ · a weak report"
-    },
-    {
-     "ar": "مرحباً برسول الله، ومرحباً برسول رسول الله... والله لا يرجع رسول رسول الله إلا بحاجته",
-     "en": "Welcome to the Messenger of Allah, and welcome to the messenger of the Messenger of Allah... By Allah, the messenger of the Messenger of Allah will not go back without what he came for.",
-     "by": "The bride's family"
-    },
-    {
-     "ar": "يا بريدة، اجمع لربيعة وزن نواة ذهباً",
-     "en": "Buraydah, collect for Rabi'ah gold the weight of a date stone.",
-     "by": "The Prophet ﷺ · a weak report"
-    },
-    {
-     "ar": "اذهب بهذا إليهم، وقل لهم: هذا صداق ابنتكم",
-     "en": "Take this to them and say: this is your daughter's dowry.",
-     "by": "The Prophet ﷺ · a weak report"
-    },
-    {
-     "ar": "اجمعوا لربيعة ثمن كبش",
-     "en": "Collect the price of a ram for Rabi'ah.",
-     "by": "The Prophet ﷺ · a weak report"
-    },
-    {
-     "ar": "اذهب إلى عائشة، وقل لها أن تدفع لك ما عندها من الشعير",
-     "en": "Go to Aishah and tell her to give you the barley she has.",
-     "by": "The Prophet ﷺ · a weak report"
+     "ar": "مَرْحَبًا بِرَسُولِ اللهِ، وَبِرَسُولِ رَسُولِ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ",
+     "en": "Welcome to the Messenger of Allah, and to the messenger of the Messenger of Allah ﷺ!",
+     "by": "The family, as it is told (Musnad Ahmad 16577; scholars differ on it)"
     }
    ],
-   "kid": "Not long after, the Prophet ﷺ called me and said: {q} I said: I do not want anything to keep me busy from serving you, O Messenger of Allah. And I have nothing to give a wife as a dowry, or to look after her with. He was quiet. Then he saw me again and asked again, and I gave the same answer. But when I was alone, I was sorry. I said to myself: Rabi'ah, by Allah, the Prophet ﷺ knows better than you what is good for you in your religion and your life. If he asks me again, I will say yes. Soon he asked again, and I said: Yes, O Messenger of Allah, but who would marry their daughter to me, when you know how I am? He said: {q} I went to them, feeling shy, and told them. They said: So-and-so?! I said: Yes. They said: {q} And they married her to me. I went back and said: O Messenger of Allah, I have come from the best of houses. They believed me, welcomed me and married their daughter to me. But where can I get a dowry? The Prophet ﷺ called Buraydah ibn al-Khasib, a leader of my tribe, and said: {q} They collected it. Then he said to me: {q} They accepted it happily and said it was plenty. Then I asked how I could pay for a wedding feast. The Prophet ﷺ said to Buraydah: {q} They bought a big fat ram. Then he said to me: {q} She gave me a basket with seven measures of barley and said: By Allah, we have no other food. I took the ram and the barley to my bride's family. They said: We will cook the barley; let your friends prepare the ram. So we slaughtered it and cooked it, and we had bread and meat. I held the wedding feast and invited the Messenger of Allah ﷺ, and he came.",
-   "adult": "Rabi'ah, a young man who served the Prophet ﷺ, tells it. Not long after that, the Messenger of Allah ﷺ called me and said: {q} I said: I do not want anything to keep me from serving you, O Messenger of Allah; besides, I have nothing to give a wife as a dowry, nor to keep her alive with. He was silent. Then he saw me a second time and said: won't you get married, Rabi'ah?! I answered him with what I had said the first time. But as soon as I was alone with myself, I regretted what I had done, and said: ruin to you, Rabi'ah; by Allah, the Prophet knows better than you what is good for you in your religion and your world, and knows better than you what you have. By Allah, if the Messenger of Allah ﷺ calls me again to marry, I will answer him. Not long after, the Messenger said to me: won't you get married, Rabi'ah?! I said: yes, O Messenger of Allah; but who would marry me, when I am as you know?! He said: {q} I went to them, shy, and said to them: the Messenger of Allah ﷺ has sent me to you so that you marry your daughter so-and-so to me. They said: so-and-so?! I said: yes. They said: {q} And they married her to me. I came to the Prophet ﷺ and said: O Messenger of Allah, I have come from the best of houses; they believed me, welcomed me and married their daughter to me. So where will I get the dowry?! The Messenger of Allah ﷺ called Buraydah ibn al-Khasib, one of the masters of my people of Banu Aslam, and said to him: {q} They gathered it, and the Prophet ﷺ said to me: {q} I came to them and handed it to them, and they accepted it, were pleased with it, and said: plenty, and good. I came to the Messenger of Allah ﷺ and said: I have never seen people more generous than them; they were pleased with what I gave them, little as it was, and said: plenty, and good. So where will I get the wedding feast from, O Messenger of Allah?! The Messenger ﷺ said to Buraydah: {q} They bought me a big fat ram. Then the Messenger of Allah ﷺ said to me: {q} I came to her and she said: take the basket (a basket of palm leaves), with seven measures of barley in it; no, by Allah, we have no other food. I went with the ram and the barley to my wife's family, and they said: as for the barley, we will prepare it; as for the ram, let your companions prepare it for you. So we took the ram, I and some people of Aslam, slaughtered it, skinned it and cooked it, and we had bread and meat. I held the wedding feast and invited the Messenger of Allah ﷺ, and he accepted my invitation.",
+   "kid": "It is told that the Prophet ﷺ asked Rabi'ah if he would marry. He said no: he had no money, and he wanted to keep serving. But he was asked again, and at last he said yes. He was sent to a family of the Ansar. They said: {q} And they agreed!",
+   "adult": "It is told that the Prophet ﷺ asked him three times whether he would marry. Twice he said that he had nothing to support a wife, and wanted nothing to take him away from serving. Then he told himself that the Prophet ﷺ knew better what was good for him, and said yes. He was sent to a family of the Ansar, who said: {q} They agreed to the marriage and asked him for no proof.",
    "word": [
-    "Walima",
-    "A wedding feast."
+    "Ansar",
+    "The people of Madinah who helped the Prophet ﷺ."
    ],
-   "think": "Many people helped Rabi'ah to get married. How can we help our friends when they need it?"
+   "think": "Whose advice do you trust?",
+   "pg": ""
   },
   {
-   "v": 9,
-   "when": "About 1 AH to 11 AH (the book gives no year)",
-   "pg": "367–368",
-   "title": "May Allah forgive Abu Bakr",
-   "art": "sl_palms",
+   "v": 6,
+   "when": "In Madinah (the books give no year)",
+   "title": "Everyone helps with the wedding",
+   "art": "rb_basket",
+   "ssrc": "Musnad Ahmad 16577; al-Mustadrak 2718",
    "quotes": [
     {
-     "ar": "يا ربيعة، مالك وللصديق؟!",
-     "en": "Rabi'ah, what is between you and al-Siddiq?!",
-     "by": "The Prophet ﷺ · scholars differ on whether this report is sound"
-    },
-    {
-     "ar": "نعم، لا تقل له كما قال لك... ولكن قل: غفر الله لأبي بكر",
-     "en": "Yes, do not say to him what he said to you... but say: may Allah forgive Abu Bakr.",
-     "by": "The Prophet ﷺ · scholars differ on whether this report is sound"
-    },
-    {
-     "ar": "جزاك الله عني خيراً يا ربيعة بن كعب... جزاك الله عني خيراً يا ربيعة بن كعب",
-     "en": "May Allah reward you with good on my behalf, Rabi'ah ibn Ka'b... May Allah reward you with good on my behalf, Rabi'ah ibn Ka'b.",
-     "by": "Abu Bakr"
+     "ar": "هَذَا الْمِكْتَلُ فِيهِ تِسْعُ آصُعِ شَعِيرٍ لَا وَاللهِ إِنْ أَصْبَحَ لَنَا طَعَامٌ غَيْرُهُ، خُذْهُ",
+     "en": "This is the basket. In it are nine measures of barley. No, by Allah, we have no other food this morning. Take it.",
+     "by": "Aishah, as it is told (Musnad Ahmad 16577; scholars differ on it)"
     }
    ],
-   "kid": "Then the Prophet ﷺ gave me a piece of land next to Abu Bakr's land. Now I had some of this world, and Abu Bakr and I disagreed about a palm tree. I said: It is on my land. He said: No, it is on mine. We argued, and Abu Bakr said a word to me that I did not like. As soon as he had said it, he was sorry, and said: Rabi'ah, say the same back to me, so we are even. I said: No, by Allah, I will not. He said: Then I will go to the Messenger of Allah ﷺ and complain that you refused to take your due from me. And he set off to the Prophet ﷺ, and I followed him. My people of Aslam followed me and said: He spoke to you first, and now he is going to the Prophet ﷺ to complain about you?! I turned to them and said: Shame on you! Do you know who this is? This is al-Siddiq, the elder of the Muslims. Go back before he turns and sees you, and thinks you have come to help me against him. Then he would be angry, the Prophet ﷺ would be angry because he is angry, and Allah would be angry because they are both angry, and Rabi'ah would be ruined! So they went back. Abu Bakr came to the Prophet ﷺ and told him exactly what had happened. The Prophet ﷺ looked up at me and said: {q} I said: O Messenger of Allah, he wanted me to say back to him what he had said to me, and I did not. He said: {q} So I said: May Allah forgive you, Abu Bakr. And Abu Bakr walked away, his eyes full of tears, saying: {q}",
-   "adult": "Rabi'ah, who served the Prophet ﷺ, tells it. Then the Messenger of Allah ﷺ gave me a piece of land beside a piece of land of Abu Bakr's, and the world came into my life, until I disagreed with Abu Bakr over a palm tree. I said: it is in my land. He said: rather, it is in my land. I disputed with him, and he let slip to me a word I disliked. As soon as the word escaped him, he regretted it and said to me: Rabi'ah, say the like of it back to me, so that it is a fair settling of accounts. I said: no, by Allah, I will not. He said: then I will go to the Messenger of Allah and complain to him of your refusing to take your due from me. And he set off towards the Prophet, and I went after him. My people of Banu Aslam followed me and said: he is the one who started with you and insulted you, and then he goes ahead of you to the Messenger of Allah ﷺ to complain about you?!! I turned to them and said: woe to you, do you know who this is?! This is al-Siddiq, the elder of the Muslims. Go back before he turns and sees you, and thinks you have only come to help me against him, and becomes angry; then he would come to the Messenger of Allah, who would be angry at his anger, and Allah would be angry at their anger, and Rabi'ah would be destroyed. So they went back. Then Abu Bakr came to the Prophet ﷺ and told him the story as it was. The Messenger raised his head to me and said: {q} I said: O Messenger of Allah, he wanted me to say to him what he said to me, and I did not. He said: {q} I said to him: may Allah forgive you, Abu Bakr. He went away, his eyes overflowing with tears, saying: {q}",
+   "kid": "Rabi'ah was sad. He had no gift for his bride, and no food for the wedding. So his people gave some gold and a big ram. Aishah gave a basket of barley. It is told that she said: {q} The family made bread, his friends cooked, and the Prophet ﷺ was invited.",
+   "adult": "It is told that he came back sad, for he had no bridal gift. The Prophet ﷺ asked Buraydah and the people of Aslam to collect a little gold for him, and then a ram for the wedding meal. He also sent him to Aishah, who said: {q} The bride's family baked the bread, the men of Aslam cooked the meat, and Rabi'ah invited the Prophet ﷺ.",
    "word": [
-    "Afw",
-    "Forgiving: letting go of anger when someone has wronged you."
+    "Share",
+    "To give others some of what you have."
    ],
-   "think": "The Prophet ﷺ taught Rabi'ah to answer a harsh word with a dua. Why is that better than getting even?"
+   "think": "When did people come together to help you?",
+   "pg": ""
+  },
+  {
+   "v": 8,
+   "when": "In Madinah (the books give no year)",
+   "title": "The palm tree",
+   "art": "sl_palms",
+   "ssrc": "Musnad Ahmad 16577; al-Mustadrak 2718",
+   "quotes": [
+    {
+     "ar": "لَا وَاللَّهِ مَا أَنَا بِقَائِلٍ لَكَ إِلَّا خَيْرًا",
+     "en": "No, by Allah, I will say nothing to you but good.",
+     "by": "Rabi'ah to Abu Bakr, as it is told (al-Mustadrak 2718; scholars differ on it)"
+    },
+    {
+     "ar": "غَفَرَ اللهُ لَكَ يَا أَبَا بَكْرٍ",
+     "en": "May Allah forgive you, Abu Bakr.",
+     "by": "The words the Prophet ﷺ taught Rabi'ah, as it is told (Musnad Ahmad 16577; scholars differ on it)"
+    }
+   ],
+   "kid": "Rabi'ah and Abu Bakr had land side by side. It is told that each thought a palm tree was his. Abu Bakr said a word he was sorry for at once. He asked Rabi'ah to say the same to him. Rabi'ah said: {q} The Prophet ﷺ told him not to say it back, but to say: {q} Abu Bakr wept.",
+   "adult": "It is told that the Prophet ﷺ gave each of them some land, and they did not agree about one palm tree. Abu Bakr said a word, was sorry at once, and wanted Rabi'ah to say the same back to him, to make it even. Rabi'ah said: {q} They went to the Prophet ﷺ, who told Rabi'ah that he was right not to answer back, and to say instead: {q} Rabi'ah said it, and Abu Bakr went away weeping.",
+   "word": [
+    "Forgive",
+    "To stop being upset with someone who was wrong."
+   ],
+   "think": "What kind words can you say when someone is sorry?",
+   "pg": ""
+  },
+  {
+   "v": 63,
+   "when": "After the Prophet ﷺ died, until 63 AH",
+   "title": "Back to the land of Aslam",
+   "art": "sd_road",
+   "ssrc": "al-Mustadrak 6216; al-Tabaqat of Ibn Sa'd 4/234",
+   "quotes": [
+    {
+     "ar": "وَلَمْ يَزَلْ رَبِيعَةُ بْنُ كَعْبٍ يَلْزَمُ النَّبِيَّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ بِالْمَدِينَةِ وَيَغْزُو مَعَهُ حَتَّى قُبِضَ",
+     "en": "Rabi'ah ibn Ka'b stayed close to the Prophet ﷺ in Madinah, and went out on his expeditions with him, until the Prophet ﷺ died.",
+     "by": "al-Waqidi, the historian (al-Mustadrak 6216)"
+    }
+   ],
+   "kid": "The old books say: {q} Then Rabi'ah went to live in the land of his tribe, not far from Madinah. He lived many more years, and died in the year 63. His hadith still teaches us to pray with many prostrations.",
+   "adult": "al-Waqidi writes: {q} After that Rabi'ah left Madinah and lived in the land of Aslam, a short journey away. He died in 63 AH. Muslim and the four Sunan books all keep his hadith about the nights at the Prophet's ﷺ door.",
+   "word": [
+    "Hadith",
+    "A report of what the Prophet ﷺ said or did."
+   ],
+   "think": "What will you remember from Rabi'ah's story?",
+   "pg": ""
   }
  ],
  "lessons": [
   {
-   "t": "Serve with love",
-   "d": "Rabi'ah waited at the Prophet's ﷺ door in case he needed anything."
+   "t": "Help before you are asked",
+   "d": "He sat by the door in case he was needed."
   },
   {
-   "t": "Choose what lasts",
-   "d": "He asked to be with the Prophet ﷺ in Paradise, not for money."
+   "t": "Think before you choose",
+   "d": "He asked for time before he made his wish."
   },
   {
-   "t": "Pray a lot",
-   "d": "\"Help me with yourself, by doing a lot of sujud.\""
+   "t": "Ask for what lasts",
+   "d": "He asked for Paradise, not for money."
   },
   {
-   "t": "Help each other",
-   "d": "The Prophet ﷺ, Buraydah and Aishah all helped Rabi'ah to marry."
+   "t": "Pray with many prostrations",
+   "d": "That was the way the Prophet ﷺ showed him."
   },
   {
-   "t": "Answer harsh words with dua",
-   "d": "\"May Allah forgive Abu Bakr.\""
+   "t": "Answer with good words",
+   "d": "It is told that he would say only good to Abu Bakr."
   }
  ],
  "quiz": [
   {
-   "q": "Where did Rabi'ah sit at night?",
+   "q": "Where did Rabi'ah wait at night?",
    "o": [
     "In the market",
-    "At the Prophet's ﷺ door",
-    "At home",
-    "On a hill"
-   ],
-   "a": 1,
-   "why": "In case the Prophet ﷺ needed something in the night."
-  },
-  {
-   "q": "What did Rabi'ah ask the Prophet ﷺ for?",
-   "o": [
-    "To be with him in Paradise",
-    "Money",
-    "A house",
-    "A horse"
-   ],
-   "a": 0,
-   "why": "He chose what lasts over what ends."
-  },
-  {
-   "q": "How did the Prophet ﷺ say Rabi'ah could help him?",
-   "o": [
-    "By fighting",
-    "By giving money",
-    "By doing a lot of sujud",
-    "By running errands"
+    "On a hill",
+    "By the Prophet's ﷺ door",
+    "In a garden"
    ],
    "a": 2,
-   "why": "\"Help me with yourself, by doing a lot of sujud.\""
+   "why": "He waited in case he was needed."
   },
   {
-   "q": "What did Aishah give for the wedding feast?",
+   "q": "What did Rabi'ah ask for?",
    "o": [
-    "A ram",
-    "Dates",
-    "Honey",
-    "A basket of barley"
-   ],
-   "a": 3,
-   "why": "It was all the food they had."
-  },
-  {
-   "q": "What did the Prophet ﷺ tell Rabi'ah to say to Abu Bakr?",
-   "o": [
-    "May Allah forgive Abu Bakr",
-    "I am sorry",
-    "Give me the tree",
-    "Nothing"
+    "The Prophet's ﷺ company in Paradise",
+    "A house",
+    "A horse",
+    "A bag of gold"
    ],
    "a": 0,
-   "why": "Abu Bakr walked away in tears, praying for him."
+   "why": "Sahih Muslim tells it."
+  },
+  {
+   "q": "What did the Prophet ﷺ tell him to do?",
+   "o": [
+    "Travel far",
+    "Pray with many prostrations",
+    "Build a wall",
+    "Learn to write"
+   ],
+   "a": 1,
+   "why": "This was how he could help with his wish."
+  },
+  {
+   "q": "Who gave a basket of barley for his wedding, as it is told?",
+   "o": [
+    "Hafsah",
+    "Asma",
+    "Umm Sulaym",
+    "Aishah"
+   ],
+   "a": 3,
+   "why": "It was the only food in the house."
+  },
+  {
+   "q": "What did Rabi'ah say to Abu Bakr at the end, as it is told?",
+   "o": [
+    "The tree is mine",
+    "May Allah forgive you",
+    "Go away",
+    "Nothing at all"
+   ],
+   "a": 1,
+   "why": "The Prophet ﷺ taught him these words."
   }
  ],
  "order": [
   {
-   "t": "At the Prophet's ﷺ door",
+   "t": "At his door by night",
    "y": "In Madinah"
   },
   {
-   "t": "Ask me for something",
-   "y": "Later"
+   "t": "Will you not marry, Rabi'ah?",
+   "y": "While he was serving"
   },
   {
-   "t": "Won't you marry, Rabi'ah?",
-   "y": "Later"
+   "t": "Everyone helps with the wedding",
+   "y": "For his marriage"
   },
   {
-   "t": "May Allah forgive Abu Bakr",
-   "y": "Later still"
+   "t": "The palm tree",
+   "y": "After his wedding"
+  },
+  {
+   "t": "Back to the land of Aslam",
+   "y": "After the Prophet ﷺ died"
   }
  ],
  "orderShow": [
   2,
+  4,
   0,
   3,
   1

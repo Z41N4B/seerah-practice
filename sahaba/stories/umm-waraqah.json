@@ -6,148 +6,297 @@
  "died": 20,
  "noAge": true,
  "rad": "رضي الله عنها",
+ "src": "From Musnad Ahmad, Sunan Abi Dawud, Sahih Ibn Khuzaymah, al-Tabaqat of Ibn Sa'd and al-Isabah",
+ "tnote": "Written from the classical books, in simple words: Musnad Ahmad (27282 and 27283), Sunan Abi Dawud (591 and 592), Sahih Ibn Khuzaymah (1676), Dala'il al-Nubuwwah of al-Bayhaqi (volume 6, page 381), al-Tabaqat of Ibn Sa'd (volume 8, pages 334–335), al-Isabah (volume 8, page 489) and al-Itqan of al-Suyuti (volume 1, page 250). Almost all we know about her comes from one report, and scholars differ about it. Ibn Khuzaymah put it in his Sahih, and al-Albani graded its chain good. Ibn al-Qattan, and the modern editors of Musnad Ahmad and Abu Dawud, called it weak, because little is known about the two people who passed it on from her. Scholars also differ about what her leading the prayer at home means for others. This story only tells what the report says and does not give a ruling. The books do not say when she was born. They say she died in the time of Umar, and Ibn al-Jawzi lists her under 20 AH.",
  "cover": {
   "art": "uw2_cover",
-  "kid": "Meet Umm Waraqah, a lady of the Ansar who knew the Qur'an by heart! The Prophet ﷺ visited her every Friday, and he called her the shahidah, the martyr, even while she was alive, because he had told her: {q} Many years later, his words came true. Come and follow her story, one scene at a time.",
-  "adult": "Umm Waraqah bint Abdullah ibn al-Harith of the Ansar accepted Islam, gave the pledge and narrated from the Prophet ﷺ, who used to visit her every Friday. She had gathered the Qur'an by heart, and he gave her the glad tidings of martyrdom, so that the Companions called her the shahidah. He told her: {q}",
+  "quotes": [],
+  "kid": "Meet Umm Waraqah! It is told that she knew the Qur'an, and the Prophet ﷺ used to visit her at home. He gave her a special name and a promise. Come and follow her story.",
+  "adult": "Umm Waraqah bint Abdullah was a woman of the Ansar in Madinah. It is told that she had gathered the Qur'an, that the Prophet ﷺ used to visit her, and that he called her \"the martyr\" while she was still alive.",
   "facts": [
-   "A lady of the Ansar",
-   "She knew the Qur'an by heart",
-   "The Prophet ﷺ visited her every Friday",
-   "Called the shahidah, the martyr"
-  ],
-  "quotes": [
-   {
-    "ar": "قِرِّي، فَإِنَّ اللَّهَ عَزَّ وَجَلَّ يُهْدِي لَكِ شَهَادَةً",
-    "en": "Stay where you are, for Allah, Mighty and Majestic, will give you martyrdom.",
-    "by": "The Prophet ﷺ, to Umm Waraqah (Musnad Ahmad 27282)"
-   }
+   "A woman of the Ansar",
+   "It is told that she had gathered the Qur'an",
+   "The Prophet ﷺ used to visit her",
+   "Called \"the martyr\" in her lifetime"
   ]
  },
  "scenes": [
   {
-   "v": 2,
-   "when": "About 2 AH (worked out: the Battle of Badr)",
-   "title": "\"Let me come too!\"",
-   "art": "sd_bows",
-   "quotes": [
-    {
-     "ar": "يَا نَبِيَّ اللَّهِ، أَتَأْذَنُ لِي فَأَخْرُجَ مَعَكَ أُمَرِّضُ مَرْضَاكُمْ، وَأُدَاوِي جَرْحَاكُمْ، لَعَلَّ اللَّهَ يُهْدِي لِي شَهَادَةً؟",
-     "en": "O Prophet of Allah, will you let me come out with you to nurse your sick and treat your wounded? Perhaps Allah will give me martyrdom.",
-     "by": "Umm Waraqah, on the day of Badr (Musnad Ahmad 27282)"
-    },
-    {
-     "ar": "قِرِّي، فَإِنَّ اللَّهَ عَزَّ وَجَلَّ يُهْدِي لَكِ شَهَادَةً",
-     "en": "Stay where you are, for Allah, Mighty and Majestic, will give you martyrdom.",
-     "by": "The Prophet ﷺ, to Umm Waraqah (Musnad Ahmad 27282) · scholars differ on whether this report is sound"
-    }
-   ],
-   "kid": "The Prophet ﷺ used to visit Umm Waraqah every Friday. When the Muslims were going out to Badr, she asked: {q} The Prophet ﷺ told her to stay at home, and gave her wonderful news: {q} After that, the Companions called her the shahidah, the martyr!",
-   "adult": "The Prophet ﷺ used to visit Umm Waraqah every Friday. On the day of Badr she said: {q} He said: {q} So she stayed, and the Companions came to call her the shahidah. Abu Dawud adds that she had gathered the Qur'an, and that the Prophet ﷺ gave her a caller to prayer and permitted her to lead the people of her household in prayer.",
+   "v": 1,
+   "when": "In Madinah (the books do not say when)",
+   "title": "A woman of Madinah",
+   "art": "sa_garden",
+   "ssrc": "al-Tabaqat of Ibn Sa'd 8/334; al-Isabah 8/489",
+   "quotes": [],
+   "kid": "Umm Waraqah lived in Madinah. She was one of the Ansar, the helpers. She became Muslim and made her promise to the Prophet ﷺ.",
+   "adult": "Umm Waraqah was the daughter of Abdullah ibn al-Harith, of the Ansar. Some called her the daughter of Nawfal, after an older grandfather. Ibn Sa'd says that she became Muslim, gave her pledge to the Prophet ﷺ and passed on his words.",
    "word": [
-    "Shahadah",
-    "Martyrdom: dying in the way of Allah."
+    "Ansar",
+    "The Muslims of Madinah who helped the Prophet ﷺ."
    ],
-   "think": "Umm Waraqah wanted to help, even in a battle. What can you do to help people in need?",
+   "think": "How can you be a helper today?",
    "pg": ""
   },
   {
-   "v": 10,
-   "when": "About 2 AH to 11 AH (worked out: in the Prophet's ﷺ lifetime)",
-   "title": "A home full of Qur'an",
-   "art": "jh_book",
-   "kid": "Umm Waraqah knew the whole Qur'an by heart, which was very special in those days. Her home was full of prayer and Qur'an. The Prophet ﷺ cared about her and made sure the women of her house could pray together. She kept on worshipping Allah for many years after he passed away.",
-   "adult": "Umm Waraqah was one of the few who had gathered the whole Qur'an in the Prophet's ﷺ lifetime. Her house was a place of prayer and recitation; Abu Dawud reports that the Prophet ﷺ appointed a muezzin to call the adhan for her household. She lived on after him, devoted to worship, and promised freedom after her death to a slave woman and a slave man of hers.",
-   "word": [
-    "Hafizah",
-    "A woman who knows the Qur'an by heart."
+   "v": 2,
+   "when": "The time of Badr, 2 AH",
+   "title": "Let me come with you",
+   "art": "tf_tents",
+   "ssrc": "Musnad Ahmad 27282; Sunan Abi Dawud 591",
+   "quotes": [
+    {
+     "ar": "أَتَأْذَنُ لِي فَأَخْرُجُ مَعَكَ أُمَرِّضُ مَرْضَاكُمْ، وَأُدَاوِي جَرْحَاكُمْ، لَعَلَّ اللهَ يُهْدِي لِي شَهَادَةً",
+     "en": "Will you let me go out with you, to nurse your sick and treat your wounded? Perhaps Allah will grant me martyrdom.",
+     "by": "Umm Waraqah, as it is told (Musnad Ahmad 27282, scholars differ on its grading)"
+    }
    ],
-   "think": "Umm Waraqah filled her home with the Qur'an. How could you bring more Qur'an into your home?",
+   "kid": "The Muslims were going to Badr. Umm Waraqah wanted to go too, to care for people who were sick or hurt. She asked the Prophet ﷺ: {q}",
+   "adult": "When the Prophet ﷺ was setting out for Badr, it is told that she asked to go as well, to look after the sick and the wounded: {q}",
+   "word": [
+    "Martyrdom",
+    "Dying for the sake of Allah."
+   ],
+   "think": "How can you help someone who is sick?",
+   "pg": ""
+  },
+  {
+   "v": 2,
+   "when": "The same day",
+   "title": "A promise at home",
+   "art": "ah_door",
+   "ssrc": "Musnad Ahmad 27282; Sunan Abi Dawud 591",
+   "quotes": [
+    {
+     "ar": "قَرِّي، فَإِنَّ اللهَ عَزَّ وَجَلَّ يُهْدِي لَكِ شَهَادَةً",
+     "en": "Stay at home, for Allah, Mighty and Majestic, will grant you martyrdom.",
+     "by": "The Prophet ﷺ, as it is told (Musnad Ahmad 27282, scholars differ on its grading)"
+    }
+   ],
+   "kid": "The Prophet ﷺ did not take her with him. He said: {q} So people called her \"the martyr\".",
+   "adult": "He told her to stay, and gave her a promise: {q} After that, the report says, she was called al-shahidah, \"the martyr\".",
+   "word": [
+    "Shahidah",
+    "A woman who is a martyr."
+   ],
+   "think": "Can you do good while staying at home?",
+   "pg": ""
+  },
+  {
+   "v": 3,
+   "when": "In Madinah",
+   "title": "Come, let us visit her",
+   "art": "home",
+   "ssrc": "Musnad Ahmad 27282; Sahih Ibn Khuzaymah 1676",
+   "quotes": [
+    {
+     "ar": "انْطَلِقُوا بِنَا نَزُورُ الشَّهِيدَةَ",
+     "en": "Come with us, let us visit the martyr.",
+     "by": "The Prophet ﷺ, as it is told (Sahih Ibn Khuzaymah 1676, scholars differ on its grading)"
+    }
+   ],
+   "kid": "It is told that the Prophet ﷺ visited Umm Waraqah every Friday. He would say to his friends: {q}",
+   "adult": "The Prophet ﷺ used to visit her at home, and one report says it was every Friday. He would say to those with him: {q}",
+   "word": [
+    "Visit",
+    "To go and see someone."
+   ],
+   "think": "Who would be happy if you visited them?",
+   "pg": ""
+  },
+  {
+   "v": 4,
+   "when": "In Madinah",
+   "title": "She gathered the Qur'an",
+   "art": "jh_book",
+   "ssrc": "Musnad Ahmad 27283; al-Itqan 1/250",
+   "quotes": [
+    {
+     "ar": "وَكَانَتْ قَدْ جَمَعَتِ الْقُرْآنَ",
+     "en": "She had gathered the Qur'an.",
+     "by": "The report about her (Musnad Ahmad 27283, scholars differ on its grading)"
+    },
+    {
+     "ar": "ظَفِرْتُ بِامْرَأَةٍ مِنَ الصَّحَابِيَّاتِ جَمَعَتِ الْقُرْآنَ",
+     "en": "I have found a woman among the Companions who gathered the Qur'an.",
+     "by": "al-Suyuti, writing about her (al-Itqan 1/250)"
+    }
+   ],
+   "kid": "The report about Umm Waraqah says: {q} People understand this to mean that she knew it by heart. Long after, a scholar found her story and wrote: {q}",
+   "adult": "The report says of her: {q} This is usually understood to mean that she knew it by heart. Centuries later al-Suyuti noticed that writers had not counted her among those who gathered it, and wrote: {q}",
+   "word": [
+    "Gather",
+    "To bring together and keep."
+   ],
+   "think": "Which surah would you like to learn next?",
+   "pg": ""
+  },
+  {
+   "v": 5,
+   "when": "In Madinah",
+   "title": "A call to prayer in her home",
+   "art": "um_minaret",
+   "ssrc": "Sunan Abi Dawud 591 and 592; Musnad Ahmad 27283",
+   "quotes": [
+    {
+     "ar": "قَدْ أَمَرَهَا أَنْ تَؤُمَّ أَهْلَ دَارِهَا",
+     "en": "He had told her to lead the people of her household in prayer.",
+     "by": "The report about her (Musnad Ahmad 27283, scholars differ on its grading)"
+    }
+   ],
+   "kid": "Umm Waraqah asked if someone could call the adhan at her home. The Prophet ﷺ said yes. An old man used to call it. The report also says of the Prophet ﷺ: {q}",
+   "adult": "It is told that she asked for a caller to prayer in her home, and that the Prophet ﷺ allowed it. A man who passed on the report said that he had seen the caller, a very old man. It also says of the Prophet ﷺ: {q} Scholars differ about how sound this report is, and about what it means for others.",
+   "word": [
+    "Adhan",
+    "The call to prayer."
+   ],
+   "think": "Where does your family pray together?",
    "pg": ""
   },
   {
    "v": 20,
-   "when": "About 13 AH to 23 AH (worked out: Umar's caliphate)",
-   "title": "The promise came true",
-   "art": "ad_dusk",
-   "kid": "Many years later, in the time of the caliph Umar, two servants in Umm Waraqah's house wanted their freedom too soon, and they harmed her, and she passed away. The two ran away but were caught. Umar remembered the Prophet's ﷺ words and said that he had spoken the truth: Umm Waraqah had died a martyr, just as he had promised.",
-   "adult": "In the caliphate of Umar, the two whom she had promised freedom after her death grew impatient and smothered her with a blanket at night, then fled. They were caught and punished. Umar stood among the people and recalled that the Messenger of Allah ﷺ used to say: let us go and visit the martyr. (Musnad Ahmad 27282.) His promise to her had come true.",
+   "when": "Under Umar, about 20 AH",
+   "title": "A quiet night",
+   "art": "us_night",
+   "ssrc": "al-Isabah 8/489",
+   "quotes": [],
+   "kid": "Years went by, and Umar was now the leader. It is told that Umm Waraqah's voice could be heard reading the Qur'an at night. One morning Umar said that he had not heard her in the night.",
+   "adult": "She lived on into the time of Umar. In one telling, kept in al-Isabah, Umar said one morning that he had not heard \"my aunt Umm Waraqah\" reading the night before. It seems he was used to hearing her.",
    "word": [
-    "Sidq",
-    "Truth: the Prophet's ﷺ words always come true."
+    "Recite",
+    "To read the Qur'an aloud."
    ],
-   "think": "The Prophet's ﷺ promise came true many years later. How does that make you trust his words?",
+   "think": "Whose voice do you love to hear reading the Qur'an?",
+   "pg": ""
+  },
+  {
+   "v": 20,
+   "when": "Under Umar, about 20 AH",
+   "title": "The promise came true",
+   "art": "ms_dusk",
+   "ssrc": "Musnad Ahmad 27282; Dala'il al-Nubuwwah 6/381",
+   "quotes": [
+    {
+     "ar": "صَدَقَ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ",
+     "en": "The Messenger of Allah ﷺ told the truth.",
+     "by": "Umar, as it is told (al-Bayhaqi, Dala'il al-Nubuwwah 6/381, scholars differ on its grading)"
+    }
+   ],
+   "kid": "Umm Waraqah had died at home. Two of her servants had done her a great wrong. Umar was told, and he remembered the promise made long ago. He said: {q} She was a martyr, just as he had said.",
+   "adult": "Two of her servants, whom she had promised their freedom after her death, wronged her and took her life in her own home. When Umar was told, he spoke to the people and remembered how the Prophet ﷺ used to visit \"the martyr\". He said: {q} The promise made at the time of Badr had come true.",
+   "word": [
+    "Promise",
+    "Saying that something will surely happen."
+   ],
+   "think": "Why do we trust what the Prophet ﷺ said?",
    "pg": ""
   }
  ],
  "lessons": [
   {
-   "t": "Want to help",
-   "d": "She asked to nurse the wounded."
+   "t": "Offer to help",
+   "d": "She asked to care for the sick and wounded."
   },
   {
-   "t": "Fill your home with Qur'an",
-   "d": "She knew it by heart."
+   "t": "Good can be done at home",
+   "d": "She was told to stay, and her home was a place of prayer."
   },
   {
-   "t": "The Prophet's ﷺ words are true",
-   "d": "His promise to her came true."
+   "t": "Keep the Qur'an close",
+   "d": "It is told that she had gathered it."
+  },
+  {
+   "t": "Visit one another",
+   "d": "The Prophet ﷺ used to visit her."
+  },
+  {
+   "t": "The Prophet ﷺ told the truth",
+   "d": "Umar remembered his promise to her."
   }
  ],
  "quiz": [
   {
-   "q": "How often did the Prophet ﷺ visit Umm Waraqah?",
+   "q": "Why did Umm Waraqah ask to go out at the time of Badr?",
    "o": [
-    "Once a year",
-    "Every Friday",
-    "Never",
-    "Every Ramadan"
-   ],
-   "a": 1,
-   "why": "He cared about her."
-  },
-  {
-   "q": "What did the Companions call Umm Waraqah?",
-   "o": [
-    "The shahidah, the martyr",
-    "The teacher",
-    "The trader",
-    "The traveller"
-   ],
-   "a": 0,
-   "why": "The Prophet ﷺ promised her martyrdom."
-  },
-  {
-   "q": "What special thing did Umm Waraqah know?",
-   "o": [
-    "How to sail",
-    "How to fight",
-    "The whole Qur'an by heart",
-    "Many languages"
+    "To buy and sell",
+    "To see Makkah",
+    "To care for the sick and wounded",
+    "To visit her family"
    ],
    "a": 2,
-   "why": "She was a hafizah."
+   "why": "She wanted to nurse the sick and treat the wounded."
+  },
+  {
+   "q": "What did the Prophet ﷺ tell her?",
+   "o": [
+    "To stay at home",
+    "To travel to Makkah",
+    "To ask Umar",
+    "To wait for a year"
+   ],
+   "a": 0,
+   "why": "He also gave her a promise."
+  },
+  {
+   "q": "What name was she given?",
+   "o": [
+    "The teacher",
+    "The traveller",
+    "The neighbour",
+    "The martyr"
+   ],
+   "a": 3,
+   "why": "She was called al-shahidah while she was alive."
+  },
+  {
+   "q": "What does the report say she had gathered?",
+   "o": [
+    "Dates",
+    "The Qur'an",
+    "Poems",
+    "Coins"
+   ],
+   "a": 1,
+   "why": "This is usually understood to mean she knew it by heart."
+  },
+  {
+   "q": "Who said, \"The Messenger of Allah ﷺ told the truth\"?",
+   "o": [
+    "Bilal",
+    "Anas",
+    "Umar",
+    "Ali"
+   ],
+   "a": 2,
+   "why": "He remembered the promise made to her."
   }
  ],
  "order": [
   {
-   "t": "\"Let me come too!\"",
-   "y": "About 2 AH"
-  },
-  {
-   "t": "A home full of Qur'an",
+   "t": "A woman of Madinah",
    "y": "In Madinah"
   },
   {
+   "t": "Let me come with you",
+   "y": "2 AH"
+  },
+  {
+   "t": "Come, let us visit her",
+   "y": "After Badr"
+  },
+  {
+   "t": "A quiet night",
+   "y": "Under Umar"
+  },
+  {
    "t": "The promise came true",
-   "y": "Umar's time"
+   "y": "About 20 AH"
   }
  ],
  "orderShow": [
-  1,
   2,
-  0
- ],
- "src": "Great Women of Islam",
- "tnote": "Retold in simple words from Mahmood Ahmad Ghadanfar's English book Great Women of Islam. Where the Arabic words were found in the books of hadith and seerah, they are shown too."
+  4,
+  0,
+  3,
+  1
+ ]
 }
