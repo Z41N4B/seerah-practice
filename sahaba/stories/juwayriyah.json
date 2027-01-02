@@ -6,220 +6,442 @@
  "died": 50,
  "noAge": true,
  "rad": "رضي الله عنها",
+ "src": "From Sahih al-Bukhari, Sahih Muslim, Musnad Ahmad, Sunan Abi Dawud, the Sira of Ibn Hisham, al-Tabaqat of Ibn Sa'd, al-Bidayah wa al-Nihayah and Siyar A'lam al-Nubala",
+ "tnote": "Written from the classical books, in simple words: Sahih al-Bukhari (1985, 1986, 2541 and 2739), Sahih Muslim (1073, 1730, 2140 and 2726), Musnad Ahmad (26365 and 27420), Sunan Abi Dawud (1503 and 3931), the Sira of Ibn Hisham (volume 2, pages 290–295 and 645–646), al-Tabaqat of Ibn Sa'd (volume 3, pages 225 and 231, and volume 8, pages 92–95), al-Bidayah wa al-Nihayah (volume 6, page 191) and Siyar A'lam al-Nubala (volume 2, pages 261–265), with al-Mustadrak (volume 1, page 580 and volume 4, page 9). The books differ on the year of the campaign, 5 or 6 AH; Ibn Hajar prefers 5 AH. They also differ on the year she died, 50 or 56 AH. The dream of the moon comes only from al-Waqidi, who is weak. The story of her choice has a break in its chain, and the story of the two camels has no chain. Her age comes from al-Waqidi too.",
  "cover": {
   "art": "jw_cover",
-  "kid": "Meet Juwayriyah, the daughter of a chief and a Mother of the Believers! She came to the Prophet ﷺ as a captive, and left as his wife, and because of her, a hundred families of her people were set free. She loved to remember Allah for hours. Aishah said: {q} Come and follow her story, one scene at a time.",
-  "adult": "Juwayriyah, daughter of al-Harith ibn Abi Dirar, chief of Banu al-Mustaliq, was brought up with all the refinements of a chief's daughter. Taken captive in the campaign against her tribe, she became a wife of the Prophet ﷺ, and her marriage brought freedom to her people. She was devoted to remembering Allah. Aishah said: {q}",
+  "quotes": [],
+  "kid": "Meet Juwayriyah, a chief's daughter who became a Mother of the Believers! Because of her, a hundred families went free. She loved to remember Allah. Come and follow her story.",
+  "adult": "Juwayriyah bint al-Harith was the daughter of the chief of Banu al-Mustaliq. She lost her freedom in one day, asked for help to win it back, and became a wife of the Prophet ﷺ. Her marriage brought freedom to her people, and Muslims still say the words of praise he taught her.",
   "facts": [
    "Daughter of the chief of Banu al-Mustaliq",
    "A Mother of the Believers",
-   "Her marriage freed a hundred families",
-   "Passed away in about 50 AH, or 56 AH in other reports"
-  ],
-  "quotes": [
-   {
-    "ar": "فَلَقَدْ أُعْتِقَ بِتَزْوِيجِهِ إِيَّاهَا مِائَةُ أَهْلِ بَيْتٍ مِنْ بَنِي المُصْطَلِقِ، فَمَا أَعْلَمُ امْرَأَةً كَانَتْ أَعْظَمَ بَرَكَةً عَلَى قَوْمِهَا مِنْهَا",
-    "en": "Because he married her, a hundred families of Banu al-Mustaliq were set free. I know of no woman who was a greater blessing for her people than she was.",
-    "by": "Aishah (Musnad Ahmad 26365)"
-   }
+   "A hundred families were freed because of her",
+   "Her first name was Barrah"
   ]
  },
  "scenes": [
   {
    "v": 5,
-   "when": "About 5 AH to 6 AH (worked out: the campaign of Banu al-Mustaliq)",
-   "title": "A chief's daughter, a captive",
-   "art": "ad_tents",
-   "kid": "Juwayriyah was the daughter of al-Harith, the chief of a tribe called Banu al-Mustaliq. Her father gathered an army to attack Madinah. But the Prophet ﷺ and the Muslims went out to meet them first, at a well called al-Muraysi', and the Muslims won. Many people of the tribe were taken captive, and Juwayriyah was one of them. She went from being a princess to being a captive in one day.",
-   "adult": "Juwayriyah's father, al-Harith ibn Abi Dirar, chief of Banu al-Mustaliq, a branch of Khuza'ah, was preparing to attack Madinah. The Prophet ﷺ marched out and met them at the well of al-Muraysi', and the tribe was defeated; many were taken captive, Juwayriyah among them (Sahih al-Bukhari 2541 tells of the captives; the army that al-Harith gathered is from the books of Seerah). She fell to the share of Thabit ibn Qays (or a cousin of his), and she made an agreement with him to buy her freedom.",
-   "word": [
-    "Asir",
-    "A captive: someone taken in war."
+   "when": "At home with her people",
+   "title": "A dream of the moon",
+   "art": "sd_moon",
+   "ssrc": "Siyar 2/261; al-Bidayah wa al-Nihayah 6/191",
+   "quotes": [
+    {
+     "ar": "وَكَانَ أَبُوْهَا سَيِّداً مُطَاعاً",
+     "en": "Her father was a chief whom people obeyed.",
+     "by": "al-Dhahabi (Siyar 2/261)"
+    },
+    {
+     "ar": "كَأَنَّ الْقَمَرَ يَسِيرُ مِنْ يَثْرِبَ، حَتَّى وَقَعَ فِي حِجْرِي",
+     "en": "It was as if the moon was travelling from Yathrib, until it came down into my lap.",
+     "by": "Juwayriyah, as it is told by al-Waqidi (al-Bidayah 6/191)"
+    }
    ],
-   "think": "Juwayriyah's life changed in one day. How can we stay strong when everything changes suddenly?",
+   "kid": "Juwayriyah's father was al-Harith, the chief of a tribe called Banu al-Mustaliq. {q} It is told that one night she had a dream: {q} Yathrib is the old name of Madinah. She told nobody.",
+   "adult": "Juwayriyah grew up among Banu al-Mustaliq, a branch of Khuza'ah. {q} It is told that three nights before the Prophet ﷺ came to their land she had a dream: {q} She did not want to tell anyone about it.",
+   "word": [
+    "Chief",
+    "The leader of a tribe."
+   ],
+   "think": "Who do you tell when you have a special dream?",
    "pg": ""
   },
   {
    "v": 5,
-   "when": "About 5 AH to 6 AH (worked out: after the campaign)",
-   "title": "Something better",
+   "when": "Sha'ban, 5 AH (some say 6 AH)",
+   "title": "The day at the well",
+   "art": "sz_well",
+   "ssrc": "Sahih al-Bukhari 2541; Sahih Muslim 1730; the Sira of Ibn Hisham 2/290",
+   "quotes": [],
+   "kid": "News came to Madinah that her father was gathering men to fight the Muslims. So the Prophet ﷺ went out with his army. They reached the tribe at their well, al-Muraysi', and the Muslims won. Many families became captives, and Juwayriyah was one of them.",
+   "adult": "Ibn Ishaq tells that news came of al-Harith gathering his people against the Prophet ﷺ, who marched out to their water, al-Muraysi'. Ibn Umar, who was there, said that the tribe was taken by surprise while its animals were drinking. The Muslims won, and many families were taken captive, as happened in the wars of that time. Juwayriyah was among them.",
+   "word": [
+    "Captive",
+    "A person taken in a war, who is not free to leave."
+   ],
+   "think": "How can we help someone whose life has changed in one day?",
+   "pg": ""
+  },
+  {
+   "v": 5,
+   "when": "Soon after",
+   "title": "She asks for help",
    "art": "ib_doorstep",
+   "ssrc": "Musnad Ahmad 26365; Sunan Abi Dawud 3931",
    "quotes": [
     {
-     "ar": "فَهَلْ لَكِ فِي خَيْرٍ مِنْ ذَلِكَ؟ … أَقْضِي كِتَابَتَكِ وَأَتَزَوَّجُكِ",
-     "en": "Would you like something better than that? … I will pay what you owe for your freedom, and marry you.",
-     "by": "The Prophet ﷺ, to Juwayriyah (Musnad Ahmad 26365)"
+     "ar": "وَقَدْ أَصَابَنِي مِنَ الْبَلَاءِ مَا لَمْ يَخْفَ عَلَيْكَ",
+     "en": "What has happened to me is not hidden from you.",
+     "by": "Juwayriyah (Musnad Ahmad 26365, graded good)"
     },
     {
-     "ar": "فَلَقَدْ أُعْتِقَ بِتَزْوِيجِهِ إِيَّاهَا مِائَةُ أَهْلِ بَيْتٍ مِنْ بَنِي المُصْطَلِقِ، فَمَا أَعْلَمُ امْرَأَةً كَانَتْ أَعْظَمَ بَرَكَةً عَلَى قَوْمِهَا مِنْهَا",
-     "en": "Because he married her, a hundred families of Banu al-Mustaliq were set free. I know of no woman who was a greater blessing for her people than she was.",
-     "by": "Aishah (Musnad Ahmad 26365)"
+     "ar": "فَجِئْتُكَ أَسْتَعِينُكَ عَلَى كِتَابَتِي",
+     "en": "I have come to ask you to help me with my agreement.",
+     "by": "Juwayriyah (Musnad Ahmad 26365, graded good)"
     }
    ],
-   "kid": "Juwayriyah came to the Prophet ﷺ and asked him to help her pay for her freedom. He said: {q} She said yes! When the Muslims heard that the Prophet ﷺ had married her, they said: Her people are now the Prophet's ﷺ family, and they set free all the captives of her tribe. Aishah said: {q} Many of her people became Muslim.",
-   "adult": "Juwayriyah came to the Prophet ﷺ at Aishah's door and said: I am Juwayriyah, daughter of al-Harith, chief of his people; you know the misfortune that has befallen me; I have made an agreement to buy my freedom, and have come to ask your help. He said: {q} She agreed. When the news spread, the people said: they are now the in-laws of the Messenger of Allah ﷺ, and released the captives in their hands. Aishah said: {q} Her people accepted Islam, and her father too is reported to have come and embraced it.",
+   "kid": "Juwayriyah wanted to be free. She made an agreement to pay for her freedom, but she needed help to pay. So she went to the Prophet ﷺ. She told him who she was and said: {q} {q}",
+   "adult": "She had come into the share of Thabit ibn Qays, or a cousin of his, and she made a written agreement with him to buy her freedom. Then she went to the Prophet ﷺ, told him that she was the daughter of al-Harith, chief of his people, and said: {q} {q}",
    "word": [
-    "Barakah",
-    "Blessing: good that comes from Allah and spreads."
+    "Agreement",
+    "A promise between two people about what each will do."
    ],
-   "think": "One kind act set a hundred families free. How can one good deed spread to many people?",
+   "think": "When is it brave to ask for help?",
+   "pg": ""
+  },
+  {
+   "v": 5,
+   "when": "The same day",
+   "title": "Something better",
+   "art": "ae_lamp",
+   "ssrc": "Musnad Ahmad 26365",
+   "quotes": [
+    {
+     "ar": "فَهَلْ لَكِ فِي خَيْرٍ مِنْ ذَلِكَ",
+     "en": "Would you like something better than that?",
+     "by": "The Prophet ﷺ (Musnad Ahmad 26365, graded good)"
+    },
+    {
+     "ar": "أَقْضِي كِتَابَتَكِ وَأَتَزَوَّجُكِ",
+     "en": "I will pay what you owe for your freedom, and marry you.",
+     "by": "The Prophet ﷺ (Musnad Ahmad 26365, graded good)"
+    },
+    {
+     "ar": "نَعَمْ يَا رَسُولَ اللهِ",
+     "en": "Yes, Messenger of Allah.",
+     "by": "Juwayriyah (Musnad Ahmad 26365, graded good)"
+    }
+   ],
+   "kid": "The Prophet ﷺ asked her: {q} She asked what it was. He said: {q} She answered: {q} Now she was free, and a Mother of the Believers!",
+   "adult": "He did not only offer to help with the payment. He asked: {q} She asked what that was, and he said: {q} She answered: {q} He said that it was done. She was a captive no longer, but one of the Mothers of the Believers.",
+   "word": [
+    "Mother of the Believers",
+    "A title of honour for each wife of the Prophet ﷺ."
+   ],
+   "think": "What would you say to someone who helped you more than you asked?",
+   "pg": ""
+  },
+  {
+   "v": 5,
+   "when": "When the news spread",
+   "title": "A hundred families go free",
+   "art": "ad_tents",
+   "ssrc": "Musnad Ahmad 26365",
+   "quotes": [
+    {
+     "ar": "فَلَقَدْ أَعْتَقَ بِتَزْوِيجِهِ إِيَّاهَا مِائَةَ أَهْلِ بَيْتٍ مِنْ بَنِي الْمُصْطَلِقِ، فَمَا أَعْلَمُ امْرَأَةً كَانَتْ أَعْظَمَ بَرَكَةً عَلَى قَوْمِهَا مِنْهَا",
+     "en": "By marrying her he freed a hundred families of Banu al-Mustaliq. I know of no woman who was a greater blessing to her people than she was.",
+     "by": "Aishah (Musnad Ahmad 26365, graded good)"
+    }
+   ],
+   "kid": "The news spread quickly. People said: these are now the family of the Prophet's ﷺ wife! So they let their captives go. Aishah said: {q}",
+   "adult": "When people heard of the marriage, they said that the tribe were now the in-laws of the Messenger of Allah ﷺ, and they let go those whom they held. Aishah, who tells this story, said: {q}",
+   "word": [
+    "Blessing",
+    "Good that comes from Allah and spreads to others."
+   ],
+   "think": "How can one good thing help many people?",
+   "pg": ""
+  },
+  {
+   "v": 5,
+   "when": "Her father comes",
+   "title": "\"I have chosen him\"",
+   "art": "ar_caravan",
+   "ssrc": "Siyar 2/263; al-Tabaqat of Ibn Sa'd 8/93; the Sira of Ibn Hisham 2/295 and 645–646",
+   "quotes": [
+    {
+     "ar": "أَرَأَيْتَ إِنْ خَيَّرْنَاهَا",
+     "en": "What if we let her choose?",
+     "by": "The Prophet ﷺ, as it is told (Siyar 2/263)"
+    },
+    {
+     "ar": "فَإِنِّي قَدِ اخْتَرْتُهُ",
+     "en": "I have chosen him.",
+     "by": "Juwayriyah, as it is told (Siyar 2/263)"
+    }
+   ],
+   "kid": "It is told that her father came and wanted to take her home. The Prophet ﷺ said: {q} She could go or stay. Juwayriyah said: {q} Later her father became a Muslim too.",
+   "adult": "It is told that al-Harith came and asked for his daughter to be let go. The Prophet ﷺ said: {q} Her father put the choice to her, and she said: {q} al-Dhahabi writes that al-Harith came and became Muslim. In another telling, without a chain, he had hidden two of the camels he was bringing for her ransom; the Prophet ﷺ asked him where they were, and he said that only Allah could have made that known.",
+   "word": [
+    "Choose",
+    "To decide what you want."
+   ],
+   "think": "What is an important choice you have made?",
    "pg": ""
   },
   {
    "v": 6,
-   "when": "About 6 AH to 11 AH (worked out: in the Prophet's ﷺ lifetime)",
+   "when": "In Madinah",
    "title": "A new name",
-   "art": "ae_lamp",
+   "art": "zh_door",
+   "ssrc": "Sahih Muslim 2140",
    "quotes": [
     {
-     "ar": "كَانَتْ جُوَيْرِيَةُ اسْمُهَا بَرَّةُ، فَحَوَّلَ رَسُولُ اللَّهِ ﷺ اسْمَهَا جُوَيْرِيَةَ",
+     "ar": "كَانَتْ جُوَيْرِيَةُ اسْمُهَا بَرَّةُ. فَحَوَّلَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ اسْمَهَا جُوَيْرِيَةَ",
      "en": "Juwayriyah's name was Barrah, and the Messenger of Allah ﷺ changed her name to Juwayriyah.",
      "by": "Ibn Abbas (Sahih Muslim 2140)"
     }
    ],
-   "kid": "Juwayriyah's name used to be Barrah, which means very good and pure. The Prophet ﷺ did not like people to call themselves so good and pure, because only Allah knows who is truly good. Ibn Abbas said: {q}",
-   "adult": "Ibn Abbas related: {q} He disliked that it should be said he had gone out from Barrah's house, Barrah meaning the righteous one, for it is not for people to praise themselves, Allah knowing best who is truly righteous (Surat an-Najm 53:32).",
+   "kid": "Juwayriyah used to have another name. It was Barrah, which means a very good person. {q} He did not like people to say, \"He has left Barrah,\" because it sounds like leaving what is good.",
+   "adult": "Her first name, Barrah, means good and righteous. {q} Ibn Abbas adds that he disliked it to be said that he had gone out from Barrah, which sounds like leaving goodness.",
    "word": [
-    "Ism",
-    "A name: Muslims choose good names."
+    "Barrah",
+    "A name that means good and righteous."
    ],
-   "think": "The Prophet ﷺ cared about names. What does your name mean?",
+   "think": "What does your name mean?",
+   "pg": ""
+  },
+  {
+   "v": 7,
+   "when": "One morning in Madinah",
+   "title": "Four phrases, three times",
+   "art": "ib_mat",
+   "ssrc": "Sahih Muslim 2726; Sunan Abi Dawud 1503",
+   "quotes": [
+    {
+     "ar": "لَمْ تَزَالِي فِي مُصَلَّاكِ هَذَا",
+     "en": "Have you been in this place of prayer of yours all this time?",
+     "by": "The Prophet ﷺ (Sunan Abi Dawud 1503, graded sound)"
+    },
+    {
+     "ar": "سُبْحَانَ اللَّهِ وَبِحَمْدِهِ عَدَدَ خَلْقِهِ، وَرِضَا نَفْسِهِ، وَزِنَةَ عَرْشِهِ، وَمِدَادَ كَلِمَاتِهِ",
+     "en": "Glory and praise be to Allah, as many times as the number of His creation, as much as pleases Him, as heavy as His Throne, and as much as the ink of His words.",
+     "by": "The Prophet ﷺ (Sunan Abi Dawud 1503, graded sound; also Sahih Muslim 2726)"
+    }
+   ],
+   "kid": "Early one morning the Prophet ﷺ left Juwayriyah in her place of prayer. When he came back, the sun was high, and she was still there! He asked: {q} She said yes. He told her that he had said four phrases three times, and they would weigh more than all she had said: {q}",
+   "adult": "The Prophet ﷺ went out after the dawn prayer while she was in her place of prayer, and came back late in the morning to find her still there. He asked: {q} She said yes. He told her that since leaving her he had said four phrases, three times, which would outweigh all that she had said: {q}",
+   "word": [
+    "Dhikr",
+    "Remembering Allah with words of praise."
+   ],
+   "think": "Can you learn these words and say them three times?",
    "pg": ""
   },
   {
    "v": 8,
-   "when": "About 6 AH to 11 AH (in the Prophet's ﷺ lifetime)",
-   "title": "Four words, three times",
-   "art": "ib_mat",
+   "when": "A Friday in Madinah",
+   "title": "Not only on Friday",
+   "art": "sd_bowl",
+   "ssrc": "Sahih al-Bukhari 1985 and 1986",
    "quotes": [
     {
-     "ar": "مَا زِلْتِ عَلَى الحَالِ الَّتِي فَارَقْتُكِ عَلَيْهَا؟",
-     "en": "Are you still as you were when I left you?",
-     "by": "The Prophet ﷺ (Sahih Muslim 2726)"
+     "ar": "أَصُمْتِ أَمْسِ",
+     "en": "Did you fast yesterday?",
+     "by": "The Prophet ﷺ, to Juwayriyah (Sahih al-Bukhari 1986)"
     },
     {
-     "ar": "سُبْحَانَ اللَّهِ وَبِحَمْدِهِ، عَدَدَ خَلْقِهِ وَرِضَا نَفْسِهِ وَزِنَةَ عَرْشِهِ وَمِدَادَ كَلِمَاتِهِ",
-     "en": "Glory be to Allah, and praise be to Him, as many times as the number of His creation, as much as pleases Him, as heavy as His Throne, and as much as the ink of His words.",
-     "by": "The Prophet ﷺ (Sahih Muslim 2726)"
+     "ar": "لَا يَصُومَنَّ أَحَدُكُمْ يَوْمَ الْجُمُعَةِ إِلَّا يَوْمًا قَبْلَهُ أَوْ بَعْدَهُ",
+     "en": "None of you should fast on Friday, unless with a day before it or after it.",
+     "by": "The Prophet ﷺ (Sahih al-Bukhari 1985)"
     }
    ],
-   "kid": "One morning, after the Fajr prayer, the Prophet ﷺ left Juwayriyah sitting in her prayer place, remembering Allah. When he came back late in the morning, she was still there! He asked: {q} She said yes. He said that after leaving her he had said four phrases three times, and they would weigh more than everything she had said since morning: {q}",
-   "adult": "The Prophet ﷺ left Juwayriyah early one morning after Fajr while she sat at her place of prayer, and came back after the sun was well up to find her still sitting there. He said: {q} She said yes. He said: after leaving you I said four phrases three times which, if weighed against all you have said since this morning, would outweigh it: {q}",
+   "kid": "One Friday Juwayriyah was fasting. The Prophet ﷺ asked: {q} She said no. Would she fast the next day? No again. So he told her to stop her fast and eat. He taught the Muslims: {q}",
+   "adult": "The Prophet ﷺ came to her on a Friday when she was fasting. He asked: {q} She said no. He asked if she wanted to fast the next day, and she said no, so he told her to break her fast. Abu Hurayrah heard him give the rule: {q}",
    "word": [
-    "Dhikr",
-    "Remembering Allah with words like SubhanAllah."
+    "Fast",
+    "To stop eating and drinking from dawn to sunset, for Allah."
    ],
-   "think": "Short words of dhikr can be very heavy with reward. Can you learn the four phrases the Prophet ﷺ taught?",
+   "think": "What do you like to do on Fridays?",
+   "pg": ""
+  },
+  {
+   "v": 9,
+   "when": "A day with little food",
+   "title": "The gift of meat",
+   "art": "ar_food",
+   "ssrc": "Sahih Muslim 1073; Musnad Ahmad 27420",
+   "quotes": [
+    {
+     "ar": "هَلْ مِنْ طَعَامٍ",
+     "en": "Is there any food?",
+     "by": "The Prophet ﷺ (Sahih Muslim 1073)"
+    },
+    {
+     "ar": "فَقَرِّبِيهِ فَقَدْ بَلَغَتْ مَحِلَّهَا",
+     "en": "Then bring it near, for it has reached its place.",
+     "by": "The Prophet ﷺ (Musnad Ahmad 27420, graded sound; also Sahih Muslim 1073)"
+    }
+   ],
+   "kid": "The Prophet ﷺ came home and asked: {q} There was only a piece of meat on a bone. It had been given as charity to a woman of her house, and the Prophet ﷺ did not eat charity. But he said: {q} The charity had reached the woman, and now it was her gift!",
+   "adult": "The Prophet ﷺ asked her: {q} She said that there was only a bone with meat, which a freed woman of hers had been given as charity. The Prophet ﷺ did not eat charity, but he said: {q} Once it had reached the one it was meant for, it was hers, and what she shared of it was a gift.",
+   "word": [
+    "Charity",
+    "What we give to people in need, for Allah."
+   ],
+   "think": "What gift could you share with your family?",
+   "pg": ""
+  },
+  {
+   "v": 11,
+   "when": "When the Prophet ﷺ died",
+   "title": "What he left behind",
+   "art": "af_mule",
+   "ssrc": "Sahih al-Bukhari 2739; al-Mustadrak 1/580",
+   "quotes": [
+    {
+     "ar": "إِلَّا بَغْلَتَهُ الْبَيْضَاءَ وَسِلَاحَهُ وَأَرْضًا جَعَلَهَا صَدَقَةً",
+     "en": "Only his white mule, his weapons, and some land that he had made charity.",
+     "by": "Amr ibn al-Harith, her brother (Sahih al-Bukhari 2739)"
+    }
+   ],
+   "kid": "Juwayriyah's brother Amr became a Muslim too. He told people what the Prophet ﷺ left when he died. He left no gold or silver coins. What did he leave? {q}",
+   "adult": "Her brother Amr ibn al-Harith was also a Companion, and al-Bukhari has this report from him. He said that when the Prophet ﷺ died he left no dirham, no dinar and no slave. {q} In al-Mustadrak, Amr tells the same from Juwayriyah herself.",
+   "word": [
+    "Dinar",
+    "A gold coin."
+   ],
+   "think": "What good things can we leave behind that are not money?",
+   "pg": ""
+  },
+  {
+   "v": 20,
+   "when": "Under Umar, 20 AH",
+   "title": "A share every year",
+   "art": "ar_purses",
+   "ssrc": "al-Tabaqat of Ibn Sa'd 3/225 and 231; al-Mustadrak 4/9",
+   "quotes": [],
+   "kid": "When Umar was the leader of the Muslims, he gave people a share of money every year. Juwayriyah had her share too, as a Mother of the Believers.",
+   "adult": "When Umar set up the list of yearly payments, the wives of the Prophet ﷺ were given large shares, and Juwayriyah had hers. The books differ on how much: some say twelve thousand dirhams, as the others had, and some say six or seven thousand.",
+   "word": [
+    "Share",
+    "The part that is given to each person."
+   ],
+   "think": "How do you share things fairly?",
    "pg": ""
   },
   {
    "v": 50,
-   "when": "About 50 AH (worked out: Mu'awiyah's time; sources differ)",
-   "title": "A long life of worship",
+   "when": "50 AH (some say 56 AH)",
+   "title": "Her last years",
    "art": "ad_dusk",
-   "kid": "Juwayriyah lived for many years after the Prophet ﷺ, in Madinah. She kept praying, fasting and remembering Allah, and she taught people some of the hadith she had heard from him. She passed away in about 50 AH, and was buried in al-Baqi'.",
-   "adult": "Juwayriyah lived on in Madinah for many years after the Prophet ﷺ, devoted to worship, and narrated a number of hadith from him. She died in about 50 AH in the time of Mu'awiyah (some say 56 AH), at about sixty-five, and was buried in al-Baqi'.",
-   "word": [
-    "Ibadah",
-    "Worship: everything we do to please Allah."
+   "ssrc": "Siyar 2/261–263; al-Tabaqat of Ibn Sa'd 8/95",
+   "quotes": [
+    {
+     "ar": "جَاءَ لَهَا سَبْعَةُ أَحَادِيْثَ، مِنْهَا عِنْدَ البُخَارِيِّ حَدِيْثٌ، وَعِنْدَ مُسْلِمٍ حَدِيْثَانِ",
+     "en": "Seven hadith have come from her: one of them is in al-Bukhari and two are in Muslim.",
+     "by": "al-Dhahabi (Siyar 2/263)"
+    }
    ],
-   "think": "Juwayriyah spent her life remembering Allah. What small act of worship could you do every day?",
+   "kid": "Juwayriyah lived for many years after the Prophet ﷺ. She told people what she had learned from him. {q} She died in Madinah. Muslims all over the world still say the words of praise that he taught her.",
+   "adult": "She lived on for about forty years after the Prophet ﷺ, and Ibn Abbas and others learned from her. {q} She died in Madinah in the time of Mu'awiyah, and Marwan, the governor, led the prayer for her. One report says that she was sixty-five.",
+   "word": [
+    "Hadith",
+    "A report of what the Prophet ﷺ said or did."
+   ],
+   "think": "What would you like to teach others?",
    "pg": ""
   }
  ],
  "lessons": [
   {
+   "t": "Ask for help when you need it",
+   "d": "She went to the Prophet ﷺ and told him her need."
+  },
+  {
    "t": "Be a blessing to others",
-   "d": "Her marriage freed a hundred families."
-  },
-  {
-   "t": "Kindness changes hearts",
-   "d": "Her people became Muslim."
-  },
-  {
-   "t": "Choose good names",
-   "d": "Only Allah knows who is truly good."
+   "d": "A hundred families were freed because of her."
   },
   {
    "t": "Remember Allah",
-   "d": "A few words of dhikr can weigh a lot."
+   "d": "She stayed in her place of prayer all morning."
+  },
+  {
+   "t": "Be ready to learn",
+   "d": "She kept what the Prophet ﷺ taught her, and told others."
+  },
+  {
+   "t": "Share what you have",
+   "d": "A small piece of meat became a gift."
   }
  ],
  "quiz": [
   {
-   "q": "Whose daughter was Juwayriyah?",
+   "q": "Who was Juwayriyah's father?",
    "o": [
     "A trader of Makkah",
+    "A farmer of Madinah",
     "The chief of Banu al-Mustaliq",
-    "A king of Yemen",
-    "A farmer of Madinah"
-   ],
-   "a": 1,
-   "why": "Her father was al-Harith ibn Abi Dirar."
-  },
-  {
-   "q": "What happened when the Prophet ﷺ married her?",
-   "o": [
-    "A hundred families were set free",
-    "There was a war",
-    "She moved to Syria",
-    "Nothing changed"
-   ],
-   "a": 0,
-   "why": "The Muslims freed the captives of her tribe."
-  },
-  {
-   "q": "What was Juwayriyah's name before?",
-   "o": [
-    "Zaynab",
-    "Fatimah",
-    "Barrah",
-    "Maryam"
+    "A king of Yemen"
    ],
    "a": 2,
-   "why": "The Prophet ﷺ changed it."
+   "why": "His name was al-Harith."
   },
   {
-   "q": "What was Juwayriyah doing all morning?",
+   "q": "What happened when people heard of her marriage?",
    "o": [
-    "Cooking",
-    "Sleeping",
-    "Shopping",
-    "Remembering Allah"
+    "A hundred families were freed",
+    "They built a house",
+    "They went on a journey",
+    "They held a race"
+   ],
+   "a": 0,
+   "why": "Aishah tells it."
+  },
+  {
+   "q": "What was her name before?",
+   "o": [
+    "Maryam",
+    "Barrah",
+    "Zaynab",
+    "Hind"
+   ],
+   "a": 1,
+   "why": "Ibn Abbas tells it in Sahih Muslim."
+  },
+  {
+   "q": "How many times did the Prophet ﷺ say the four phrases?",
+   "o": [
+    "Once",
+    "Ten times",
+    "A hundred times",
+    "Three times"
    ],
    "a": 3,
-   "why": "The Prophet ﷺ taught her four phrases of dhikr."
+   "why": "They were heavier than all she had said that morning."
+  },
+  {
+   "q": "What should we do if we want to fast on a Friday?",
+   "o": [
+    "Fast at night",
+    "Fast a day before or after it too",
+    "Tell nobody",
+    "Eat only dates"
+   ],
+   "a": 1,
+   "why": "The Prophet ﷺ said so, in Sahih al-Bukhari."
   }
  ],
  "order": [
   {
-   "t": "A chief's daughter, a captive",
-   "y": "About 5 AH"
+   "t": "A dream of the moon",
+   "y": "At home"
   },
   {
-   "t": "Something better",
+   "t": "The day at the well",
+   "y": "5 or 6 AH"
+  },
+  {
+   "t": "A hundred families go free",
    "y": "Soon after"
   },
   {
-   "t": "A new name",
-   "y": "In Madinah"
+   "t": "What he left behind",
+   "y": "11 AH"
   },
   {
-   "t": "Four words, three times",
-   "y": "In Madinah"
-  },
-  {
-   "t": "A long life of worship",
-   "y": "About 50 AH"
+   "t": "A share every year",
+   "y": "20 AH"
   }
  ],
  "orderShow": [
-  1,
-  3,
-  0,
+  2,
   4,
-  2
- ],
- "src": "Great Women of Islam",
- "tnote": "Retold in simple words from Mahmood Ahmad Ghadanfar's English book Great Women of Islam. Where the Arabic words were found in the books of hadith and seerah, they are shown too."
+  0,
+  3,
+  1
+ ]
 }

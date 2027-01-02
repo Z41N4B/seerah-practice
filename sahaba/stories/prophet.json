@@ -11,7 +11,7 @@
   "kid": "This is the story of the Prophet ﷺ, told through the Companions who were with him. In each scene you meet one of them: a boy who looked after sheep, a young archer, a mother waiting for news, a soldier holding a banner. Put together, their stories follow the life of the Prophet ﷺ from Makkah to Madinah. Come and follow it, one scene at a time.",
   "adult": "These are the scenes from the Companions' stories in which they are with the Prophet ﷺ, set in time order. Together they tell the Seerah through the people who lived it beside him: in Makkah before and after the revelation, on the Hijra, and in Madinah up to his last years. Each scene is retold from that Companion's story, and its date is worked out from what the story tells, so the dates are approximate.",
   "facts": [
-   "521 scenes",
+   "527 scenes",
    "From 118 Companions' stories",
    "In time order"
   ],
@@ -3932,63 +3932,29 @@
   },
   {
    "from": "abu-al-as",
-   "fi": 2,
+   "fi": 3,
    "fname": "Abu al-As ibn al-Rabi'",
    "v": 2,
-   "when": "About 2 AH (worked out: after Badr)",
+   "when": "2 AH, after Badr",
    "art": "al_necklace",
-   "parts": [
+   "parts": null,
+   "title": "Zaynab's necklace",
+   "pg": "",
+   "ssrc": "Musnad Ahmad 26362; Sunan Abi Dawud 2692",
+   "quotes": [
     {
-     "v": 2,
-     "when": "About 2 AH (worked out: after Badr)",
-     "pg": "372–373",
-     "title": "Zaynab's necklace",
-     "art": "al_necklace",
-     "quotes": [
-      {
-       "ar": "إن زينب بعثت بهذا المال لافتداء أبي العاص، فإن رأيتم أن تطلقوا لها أسيرها، وتردوا عليها مالها، فافعلوا",
-       "en": "Zaynab has sent this money to free Abu al-As. If you think it right to set her prisoner free and give her money back to her, then do it.",
-       "by": "The Prophet ﷺ"
-      }
-     ],
-     "kid": "When the Prophet ﷺ moved to Madinah and Islam grew strong there, Quraysh marched out to fight him at Badr, and Abu al-As had to go with them. He had no wish to fight the Muslims, but his people expected it of him. Badr ended in a terrible defeat for Quraysh: some were killed, some were taken prisoner, and some ran away. Among the prisoners was Abu al-As, the husband of the Prophet's ﷺ daughter Zaynab. The Prophet ﷺ set ransoms for the prisoners to free themselves, from a thousand to four thousand dirhams. Messengers went back and forth between Makkah and Madinah carrying money for the prisoners. Zaynab sent her messenger to Madinah with the ransom for her husband, and in it she put a necklace her mother Khadijah had given her on her wedding day. When the Prophet ﷺ saw the necklace, a deep sadness came over his face, and he felt great tenderness for his daughter. He turned to his companions and said: {q} They said: Yes, gladly, O Messenger of Allah.",
-     "adult": "When the Messenger ﷺ emigrated to Madinah and his affair grew strong there, and Quraysh went out to fight him at Badr, Abu al-As was forced to go out with them. He had no wish to fight the Muslims, nor any desire to be with the attackers among them; but his standing among his people made him go along with them. Badr ended in a shameful defeat for Quraysh that humbled the noses of shirk and broke the backs of its tyrants: one group was killed, one group captured, and one group saved by flight. Among the captives was Abu al-As, the husband of Zaynab, daughter of Muhammad ﷺ. The Prophet ﷺ set ransoms for the captives to free themselves from captivity, ranging between a thousand and four thousand dirhams according to the captive's standing among his people and his wealth. Messengers went back and forth between Makkah and Madinah carrying the money with which to ransom their captives. Zaynab sent her messenger to Madinah carrying the ransom of her husband Abu al-As, and put in it a necklace that her mother Khadijah bint Khuwaylid had given her on the day she was brought to him as a bride. When the Messenger saw the necklace, a veil of deep sadness covered his noble face, and he felt the tenderest pity for his daughter. Then he turned to his companions and said: {q} They said: yes, and gladly, O Messenger of Allah.",
-     "word": [
-      "Fidya",
-      "A ransom: something paid to set a prisoner free."
-     ],
-     "think": "The Prophet ﷺ felt sad when he saw his wife Khadijah's necklace. What does that teach us about how he loved his family?",
-     "from": "abu-al-as",
-     "fi": 2,
-     "fname": "Abu al-As ibn al-Rabi'"
-    },
-    {
-     "v": 2,
-     "when": "About 2 AH",
-     "pg": "373–374",
-     "title": "Zaynab's journey",
-     "art": "ar_howdah",
-     "quotes": [
-      {
-       "ar": "والله لا يدنو رجل منها إلا وضعت سهماً في نحره",
-       "en": "By Allah, any man who comes near her, I will put an arrow in his throat.",
-       "by": "Amr ibn al-Rabi', Abu al-As's brother"
-      }
-     ],
-     "kid": "But before setting Abu al-As free, the Prophet ﷺ made him promise to send his daughter Zaynab to him without delay. As soon as Abu al-As reached Makkah, he hurried to keep his promise. He told his wife to get ready to travel, because her father's messengers were waiting for her not far from Makkah. He prepared her food and her camel, and sent his brother Amr ibn al-Rabi' with her, to hand her over to her escorts himself. Amr put his bow on his shoulder and his quiver of arrows with him, put Zaynab in a howdah on a camel, and set off with her in broad daylight, in front of everyone in Quraysh. The people were furious and went after them, until they caught up not far away and frightened Zaynab. Amr strung his bow and spread his arrows in front of him, and said: {q} He was a fine archer who never missed. Then Abu Sufyan came up and said: Nephew, put your arrows away so I can talk to you. He explained: You brought her out openly, in front of everyone. The whole of Arabia knows what happened to us at Badr at the hands of her father. If you take his daughter out openly like this, people will say we are weak and humiliated. Take her back to her husband's house for a few days, and when people say we brought her back, take her quietly and let her go to her father. We do not need to keep her. Amr agreed and brought Zaynab back to Makkah. A few days later he took her out at night, and handed her over to her father's messengers, just as his brother had told him.",
-     "adult": "But the Prophet ﷺ made a condition on Abu al-As before releasing him: that he send to him his daughter Zaynab without delay. Hardly had Abu al-As reached Makkah before he hurried to keep his promise. He told his wife to prepare to travel, and told her that her father's messengers were waiting for her not far from Makkah. He prepared her provisions and her mount, and appointed his brother Amr ibn al-Rabi' to go with her and hand her over to her escorts himself. Amr ibn al-Rabi' put his bow on his shoulder, carried his quiver, put Zaynab in her howdah, and went out with her from Makkah openly in the daytime, in sight of Quraysh. The people were stirred up and surged, and caught up with them not far off and frightened Zaynab. At that Amr strung his bow and scattered his arrows before him, and said: {q} He was an archer who did not miss. Abu Sufyan ibn Harb, who had caught up with the people, came to him and said: nephew, hold your arrows back from us so that I can speak to you; and he held them back. He said to him: you have not done right in what you did. You brought Zaynab out openly over people's heads, with our eyes watching; and all the Arabs know our disaster at Badr, and what befell us at the hands of her father Muhammad. If you bring his daughter out openly, as you have done, the tribes will accuse us of cowardice and describe us as weak and humiliated. So go back with her, and keep her in her husband's house for some days; then when people say that we brought her back, take her out secretly from among us and join her to her father, for we have no need of keeping her. Amr agreed to that and brought Zaynab back to Makkah. Then before long he took her out of it by night after a few days, and handed her to her father's messengers hand to hand, as his brother had told him.",
-     "word": [
-      "Wa'd",
-      "A promise. Abu al-As kept his promise to send Zaynab."
-     ],
-     "think": "Abu al-As kept his promise, even though it meant losing his wife. Why is keeping your word so important?",
-     "from": "abu-al-as",
-     "fi": 3,
-     "fname": "Abu al-As ibn al-Rabi'"
+     "ar": "إِنْ رَأَيْتُمْ أَنْ تُطْلِقُوا لَهَا أَسِيرَهَا، وَتَرُدُّوا عَلَيْهَا الَّذِي لَهَا، فَافْعَلُوا",
+     "en": "If you think it right to free her prisoner for her, and give back to her what is hers, then do so.",
+     "by": "The Prophet ﷺ (Musnad Ahmad 26362, graded good)"
     }
    ],
-   "title": "Zaynab's necklace · Zaynab's journey",
-   "pg": "372–374"
+   "kid": "The families in Makkah sent money to free their men. Zaynab sent money for Abu al-As, and her own necklace too. Her mother Khadijah had given it to her for her wedding. When the Prophet ﷺ saw it, his heart became very soft. He asked his Companions: {q} They said: Yes, Messenger of Allah! So Abu al-As was free, and the necklace went back to Zaynab.",
+   "adult": "Zaynab sent some money for her husband, and with it a necklace that had been Khadijah's, a gift from the day she went to Abu al-As as a bride. Aishah said that the Prophet ﷺ was moved with great tenderness when he saw it. He did not give an order, but left it to his Companions: {q} They agreed, freed Abu al-As, and returned what Zaynab had sent.",
+   "word": [
+    "Ransom",
+    "Money paid to set a prisoner free."
+   ],
+   "think": "What would you give to help someone in your family?"
   },
   {
    "from": "fatimah",
@@ -6534,31 +6500,6 @@
    "think": "What can you do after you have said something unkind?"
   },
   {
-   "from": "numan",
-   "fi": 0,
-   "fname": "al-Nu'man ibn Muqarrin al-Muzani",
-   "v": 4,
-   "when": "About 1 AH to 8 AH (worked out: after the Hijra; the book gives no year)",
-   "art": "nm_sheep",
-   "parts": null,
-   "title": "Ten brothers",
-   "pg": "187–188",
-   "quotes": [
-    {
-     "ar": "يا قوم، والله ما علمنا عن محمد إلا خيراً، ولا سمعنا من دعوته إلا مرحمة وإحساناً وعدلاً، فما بالنا نبطئ عنه والناس إليه يسرعون؟!... أما أنا فقد عزمت على أن أغدو عليه إذا أصبحت، فمن شاء منكم أن يكون معي فليتجهز",
-     "en": "My people, by Allah, we have known nothing but good about Muhammad, and heard nothing from his call but mercy, kindness and justice. So why are we slow to go to him, when people are rushing to him?!... As for me, I have decided to go to him tomorrow morning. Whoever of you wants to come with me, get ready.",
-     "by": "al-Nu'man ibn Muqarrin, to his people"
-    }
-   ],
-   "kid": "The tribe of Muzaynah lived near Madinah, on the road between Madinah and Makkah. After the Prophet ﷺ moved to Madinah, news of him kept reaching them from travellers, and it was always good. One evening, al-Nu'man, the leader of Muzaynah, sat with his brothers and the elders of the tribe and said: {q} His words touched their hearts. In the morning he found his ten brothers and four hundred horsemen of Muzaynah ready to go with him to meet the Prophet ﷺ and enter the religion of Allah. But al-Nu'man was too shy to come with such a big group without bringing a gift for the Prophet ﷺ and the Muslims, and it had been a year of drought that had killed their animals and crops. So he went round his house and his brothers' houses, collected the few sheep the drought had left, and brought them to the Prophet ﷺ. He and his people declared their Islam in front of him. Madinah was overjoyed: no Arab family had ever before had eleven brothers from one father become Muslim together, with four hundred horsemen! The Prophet ﷺ was delighted, and Allah accepted their gift and sent down a verse of the Qur'an about it (Surat at-Tawbah 9:99).",
-   "adult": "The tribe of Muzaynah had its homes near Yathrib, on the road between Madinah and Makkah. The Messenger ﷺ had emigrated to Madinah, and his news kept reaching Muzaynah with those coming and going, and they heard only good about him. One evening the master of the people, al-Nu'man ibn Muqarrin al-Muzani, sat in his gathering with his brothers and the elders of his tribe, and said to them: {q} It was as if al-Nu'man's words touched a sensitive string in the souls of the people. As soon as morning came, he found his ten brothers and four hundred horsemen of Muzaynah had prepared themselves to go with him to Yathrib to meet the Prophet ﷺ and enter the religion of Allah. But al-Nu'man was shy to come with this crowd to the Prophet ﷺ without bringing anything for him and the Muslims. The year of drought that Muzaynah had passed through had left them no udder and no crop. So al-Nu'man went round his house and his brothers' houses, gathered all the few sheep the drought had left them, drove them before him, came with them to the Messenger of Allah ﷺ, and declared his Islam and the Islam of those with him before him. Yathrib shook from one end to the other with joy at al-Nu'man ibn Muqarrin and his companions, for no house of the Arabs before had had eleven brothers of one father become Muslim, with four hundred horsemen with them. The noble Messenger was delighted with al-Nu'man's Islam, and Allah, Majestic and Mighty, accepted his sheep, and sent down about it Qur'an (Surat at-Tawbah 9:99).",
-   "word": [
-    "Hadiyya",
-    "A gift: something you give to show love and respect."
-   ],
-   "think": "Al-Nu'man brought a gift even in a year of drought, when he had very little. What does that show about him?"
-  },
-  {
    "from": "husayn",
    "fi": 0,
    "fname": "Al-Husayn ibn Ali",
@@ -6982,199 +6923,168 @@
    "think": "When did an idea from far away help you?"
   },
   {
-   "from": "nuaym",
-   "fi": 1,
-   "fname": "Nu'aym ibn Mas'ud",
+   "from": "numan",
+   "fi": 0,
+   "fname": "al-Nu'man ibn Muqarrin al-Muzani",
    "v": 5,
-   "when": "About 5 AH (worked out: the Battle of the Trench)",
-   "art": "nu_trench",
+   "when": "Madinah, about 5 AH",
+   "art": "nm_sheep",
    "parts": [
     {
      "v": 5,
-     "when": "About 5 AH (worked out: the Battle of the Trench)",
-     "pg": "401–403",
-     "title": "The armies gather",
-     "art": "nu_trench",
+     "when": "Madinah, about 5 AH",
+     "title": "Four hundred from Muzaynah",
+     "art": "nm_sheep",
+     "ssrc": "Musnad Ahmad 23746; al-Bidayah wa al-Nihayah 7/234; al-Isabah 6/354",
      "quotes": [
       {
-       "ar": "لقد دعوتمونا إلى ما نحب ونبغي، ولكنكم تعلمون أن بيننا وبين محمد ميثاقاً على أن نسالمه ونوادعه لقاء أن نعيش في المدينة آمنين مطمئنين، وأنتم تدرون أن مداد ميثاقنا معه لم يجف بعد",
-       "en": "You have called us to what we love and want. But you know that we have an agreement with Muhammad to keep peace with him, in return for living in Madinah safe and secure, and you know the ink of our agreement with him has not even dried yet.",
-       "by": "The leaders of Banu Qurayzah"
+       "ar": "قَدِمْنَا عَلَى رَسُولِ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ فِي أَرْبَعِ مِائَةٍ مِنْ مُزَيْنَةَ",
+       "en": "We came to the Messenger of Allah ﷺ, four hundred of us from Muzaynah.",
+       "by": "al-Nu'man (Musnad Ahmad 23746, sound through other reports)"
       }
      ],
-     "kid": "A little before the Battle of the Trench, some leaders of the Jewish tribe of Banu al-Nadir set out to gather tribes to fight the Prophet ﷺ. They went to Quraysh in Makkah and stirred them up, and Quraysh promised to join. Then they went to Ghatafan in Najd and did the same. Quraysh marched out with all their men, led by Abu Sufyan ibn Harb, and Ghatafan marched out led by Uyaynah ibn Hisn. Nu'aym ibn Mas'ud, the hero of our story, was among the front riders of Ghatafan. When the Prophet ﷺ heard they were coming, he gathered his companions and asked their advice. They decided to dig a trench around Madinah, to hold back this huge army. Then the leaders of Banu al-Nadir went to the leaders of Banu Qurayzah, who lived inside Madinah, and urged them to join the war. They said: {q} But the leaders of Banu al-Nadir kept on, until Banu Qurayzah gave in. They broke their promise with the Prophet ﷺ, tore up the agreement, and joined the armies against him. The news hit the Muslims like a thunderbolt.",
-     "adult": "A little before the Battle of the Confederates, a group of the leaders of the Jews of Banu al-Nadir in Yathrib set out and began gathering the Confederates to fight the Messenger ﷺ and finish off his religion. They came to Quraysh in Makkah, urged them to fight the Muslims, and made an agreement with them to join them when they reached Madinah, and set them a date they would not break. Then they left them and went to Ghatafan in Najd, stirred them up against Islam and its Prophet, and called them to uproot the new religion. They told them secretly of what had been agreed with Quraysh, made a pact with them on the same terms, and told them the agreed date. Quraysh went out from Makkah, all of them, with their horses and men on foot, led by their chief Abu Sufyan ibn Harb, heading for Madinah. Ghatafan also went out from Najd, in full numbers, led by Uyaynah ibn Hisn al-Ghatafani, and in Ghatafan's vanguard was the hero of our story, Nu'aym ibn Mas'ud. When the news of their coming reached the Messenger ﷺ, he gathered his companions and consulted them, and they decided to dig a trench around Madinah, to defend it from this great march they could not withstand, and so that the trench would stand in the face of the dense attacking army. Hardly had the two armies from Makkah and Najd come near the heights of Madinah before the leaders of the Jews of Banu al-Nadir went to the leaders of the Jews of Banu Qurayzah living in Madinah, and began urging them to join the war against the Prophet and to help the two armies coming from Makkah and Najd. The leaders of Qurayzah said to them: {q} And we fear that if Muhammad wins this war, he will strike us with crushing force and drive us out of Madinah, as punishment for our betrayal. But the leaders of Banu al-Nadir kept tempting them to break the agreement and making betrayal of Muhammad look attractive to them, and assuring them that disaster would without doubt turn against him this time, and that the coming of the two great armies would strengthen them. Before long the Jews of Banu Qurayzah gave in, broke their agreement with the Messenger ﷺ, tore up the document between them and him, and announced they were joining the Confederates in his war. The news fell on the Muslims like a thunderbolt.",
+     "kid": "al-Nu'man and his brothers were from a tribe called Muzaynah. He said: {q} It is told that he also brought some sheep as a gift.",
+     "adult": "Muzaynah lived outside Madinah. al-Nu'man said: {q} al-Waqidi puts their coming in Rajab of 5 AH. It is also told, in a weak report, that when some men of Muzaynah had nothing to give, al-Nu'man came driving sheep as a gift, and that verse 99 of Surat at-Tawbah came down about him. Others said it was about all the sons of Muqarrin.",
      "word": [
-      "Khandaq",
-      "A trench: a long, deep ditch dug to stop an enemy."
+      "Tribe",
+      "A very large family group."
      ],
-     "think": "Banu Qurayzah broke their promise to the Prophet ﷺ. Why is breaking a promise so serious?",
-     "from": "nuaym",
-     "fi": 1,
-     "fname": "Nu'aym ibn Mas'ud"
+     "think": "What would you bring as a gift?",
+     "pg": "",
+     "from": "numan",
+     "fi": 0,
+     "fname": "al-Nu'man ibn Muqarrin al-Muzani"
     },
     {
      "v": 5,
-     "when": "About 5 AH",
-     "pg": "403–404",
-     "title": "Surrounded",
-     "art": "night",
+     "when": "In Madinah, on that visit",
+     "title": "Dates that did not run out",
+     "art": "sl_dates",
+     "ssrc": "Musnad Ahmad 23746",
      "quotes": [
       {
-       "ar": "كان محمد يعدنا بأن نملك كنوز كسرى وقيصر، وها نحن اليوم لا يأمن الواحد منا على نفسه أن يذهب إلى بيت الخلاء لقضاء الحاجة!!",
-       "en": "Muhammad used to promise us that we would own the treasures of Kisra and Caesar, and here we are today, not one of us is safe even going out to the toilet!!",
-       "by": "The hypocrites"
+       "ar": "انْطَلِقْ فَزَوِّدْهُمْ",
+       "en": "Go and give them food for the road.",
+       "by": "The Prophet ﷺ, to Umar (Musnad Ahmad 23746, sound through other reports)"
+      },
+      {
+       "ar": "فَالْتَفَتُّ وَمَا أَفْقِدُ مَوْضِعَ تَمْرَةٍ وَقَدْ احْتَمَلَ مِنْهُ أَرْبَعُ مِائَةِ رَجُلٍ",
+       "en": "I looked back, and I could not see even one date missing, though four hundred men had carried some away.",
+       "by": "al-Nu'man (Musnad Ahmad 23746, sound through other reports)"
       }
      ],
-     "kid": "The armies surrounded Madinah and cut off its food. The Prophet ﷺ felt that he was caught between the enemy's two jaws: Quraysh and Ghatafan camped outside the city, and Banu Qurayzah waiting behind the Muslims inside it. Then the hypocrites, whose hearts were sick, showed what was hidden inside them, and said: {q} One group after another left the Prophet ﷺ, saying they were afraid for their wives, children and homes if Banu Qurayzah attacked once the fighting started. In the end only a few hundred true believers were left with him. One night, after the siege had lasted nearly twenty nights, the Prophet ﷺ turned to his Lord and made dua again and again, like someone in great need, asking Allah for the help He had promised.",
-     "adult": "The armies of the Confederates besieged Madinah and cut it off from its food and supplies. The Messenger ﷺ felt that he had fallen between the enemy's two jaws: Quraysh and Ghatafan camped facing the Muslims outside the city, and Banu Qurayzah lying in wait behind the Muslims inside it. Then the hypocrites, in whose hearts was a disease, began uncovering what was hidden in their souls, and saying: {q} Then group after group began to leave the Prophet, claiming that they feared for their wives, children and houses from an attack by Banu Qurayzah if the fighting broke out, until only a few hundred of the true believers remained with the Messenger. On one night of the siege, which lasted nearly twenty days, the Messenger ﷺ took refuge in his Lord, and began calling on Him with the dua of one in desperate need, asking Him again and again for the victory He had promised him.",
+     "kid": "The visitors had no food for the way home. Umar said he had only a few dates left, not enough. The Prophet ﷺ said: {q} Umar took them to his upstairs room, and there was a big heap of dates! Everyone took what they needed. al-Nu'man was one of the last. He said: {q}",
+     "adult": "They had no food for their journey. Umar said that he had only some leftover dates, which he did not think would be of any use to so many. The Prophet ﷺ said: {q} In Umar's upstairs room they found a heap of dates as big as a young camel. All of them took what they needed, and al-Nu'man was among the last. {q}",
      "word": [
-      "Munafiq",
-      "A hypocrite: someone who pretends to be a believer but is not."
+      "Blessing",
+      "When Allah puts much good in a small thing."
      ],
-     "think": "When things got hard, the hypocrites gave up, but the true believers stayed. What shows a person's true faith?",
+     "think": "When did a little turn out to be enough?",
+     "pg": "",
+     "from": "numan",
+     "fi": 1,
+     "fname": "al-Nu'man ibn Muqarrin al-Muzani"
+    }
+   ],
+   "title": "Four hundred from Muzaynah · Dates that did not run out",
+   "pg": ""
+  },
+  {
+   "from": "nuaym",
+   "fi": 2,
+   "fname": "Nu'aym ibn Mas'ud",
+   "v": 5,
+   "when": "The Trench, 5 AH",
+   "art": "hd_night",
+   "parts": [
+    {
+     "v": 5,
+     "when": "The Trench, 5 AH",
+     "title": "A Muslim in secret",
+     "art": "hd_night",
+     "ssrc": "The Sira of Ibn Hisham 2/215 and 2/229; al-Maghazi of al-Waqidi 2/480",
+     "quotes": [
+      {
+       "ar": "وَقَذَفَ اللهُ عَزّ وَجَلّ فِي قَلْبِي الْإِسْلَامَ",
+       "en": "And Allah, the Mighty and Majestic, put Islam in my heart.",
+       "by": "Nu'aym, as it is told (al-Maghazi of al-Waqidi; a weak chain)"
+      },
+      {
+       "ar": "يَا رَسُولَ اللَّهِ، إنِّي قَدْ أَسْلَمْتُ، وَإِنَّ قَوْمِي لَمْ يَعْلَمُوا بِإِسْلَامِي",
+       "en": "Messenger of Allah, I have become a Muslim, and my people do not know of it.",
+       "by": "Nu'aym, as Ibn Ishaq tells it, with no chain (the Sira of Ibn Hisham)"
+      }
+     ],
+     "kid": "Great armies came to attack Madinah. The Muslims had dug a long trench to keep them out. Nu'aym came with the armies. But it is told that he said: {q} One evening he went quietly to the Prophet ﷺ and said: {q} He asked what he could do to help.",
+     "adult": "Quraysh came with Abu Sufyan, and Ghatafan came too, with Nu'aym's own people among them. The Muslims were behind their trench. It is told that Nu'aym said: {q} He hid this from his people. Between Maghrib and Isha he came to the Prophet ﷺ and found him praying. He said: {q} And he asked the Prophet ﷺ to tell him what to do.",
+     "word": [
+      "Secret",
+      "Something that only a few people know."
+     ],
+     "think": "Why might it have been hard for Nu'aym to tell his people?",
+     "pg": "",
      "from": "nuaym",
      "fi": 2,
      "fname": "Nu'aym ibn Mas'ud"
     },
     {
      "v": 5,
-     "when": "About 5 AH",
-     "pg": "404–405",
-     "title": "Nu'aym's sleepless night",
-     "art": "tf_tents",
+     "when": "The same night",
+     "title": "One man can help",
+     "art": "ub_tents",
+     "ssrc": "The Sira of Ibn Hisham 2/229; Sahih Muslim 1740; Sharh Sahih Muslim of al-Nawawi 12/45",
      "quotes": [
       {
-       "ar": "ويحك يا نعيم!! ما الذي جاء بك من تلك الأماكن البعيدة في نجد لحرب هذا الرجل ومن معه؟!! إنك لا تحاربه انتصاراً لحق مسلوب، أو حمية لعرض مغصوب، وإنما جئت تحاربه لغير سبب معروف... أيليق برجل له عقل مثل عقلك أن يقاتل فيقتل أو يقتل لغير سبب؟!! ويحك يا نعيم... ما الذي يجعلك تشهر سيفك في وجه هذا الرجل الصالح الذي يأمر أتباعه بالعدل والإحسان وإيتاء ذي القربى؟!! وما الذي يحملك على أن تغمس رمحك في دماء أصحابه الذين اتبعوا ما جاءهم به من الهدى والحق؟!!",
-       "en": "Shame on you, Nu'aym!! What brought you from those faraway places in Najd to fight this man and the people with him?!! You are not fighting him to win back a right that was taken, or to defend honour that was attacked. You came to fight him for no known reason... Is it right for a man with a mind like yours to fight, and kill or be killed, for no reason?!! Shame on you, Nu'aym... What makes you draw your sword against this good man, who tells his followers to be just, to do good, and to give to their relatives?!! And what makes you plunge your spear into the blood of his companions, who followed the guidance and truth he brought them?!!",
-       "by": "Nu'aym ibn Mas'ud, to himself"
+       "ar": "فَإِنَّ الْحَرْبَ خُدْعَةٌ",
+       "en": "For war is a trick.",
+       "by": "The Prophet ﷺ, as Ibn Ishaq tells it, with no chain (the Sira of Ibn Hisham). The words \"War is a trick\" are also in Sahih Muslim 1740, without this story"
       }
      ],
-     "kid": "That same night, Nu'aym ibn Mas'ud lay on his bed, tossing and turning, unable to sleep, as if his eyelids were nailed open. He gazed at the stars moving across the clear sky, and thought and thought. Suddenly he found himself asking: {q} That strong talk between Nu'aym and himself ended with only one firm decision, and he got up straight away to carry it out.",
-     "adult": "Nu'aym ibn Mas'ud spent that night tossing on his bed, sleepless, as if his eyelids were nailed open so that they would not close in sleep. He began sending his gaze beyond the stars swimming across the clear surface of the sky, and he thought long. Then suddenly he found himself asking himself: {q} This fierce debate between Nu'aym and himself was settled by nothing but the firm decision he rose at once to carry out.",
+     "kid": "It is told that the Prophet ﷺ said Nu'aym was only one man, but he could help turn the armies away. He said: {q} This means that a clever plan can win in war. But even in war, a Muslim must never break a promise.",
+     "adult": "It is told that the Prophet ﷺ answered that Nu'aym was only one man among them, and asked him to turn the armies away if he could. He said: {q} The hadith about war is sound, but the sound reports do not say when it was said or to whom. Al-Nawawi explains that scholars agree on its limit: a plan to trick an enemy in war is allowed, but breaking a treaty or a promise of safety is never allowed.",
      "word": [
-      "Hidaya",
-      "Guidance: Allah showing someone the right way."
+      "Plan",
+      "Thinking about what to do before you do it."
      ],
-     "think": "Nu'aym asked himself honest questions, and found the truth. Why is it good to stop and think about what we are doing?",
+     "think": "How can one person make a big difference?",
+     "pg": "",
      "from": "nuaym",
      "fi": 3,
      "fname": "Nu'aym ibn Mas'ud"
     },
     {
      "v": 5,
-     "when": "About 5 AH",
-     "pg": "405–406",
-     "title": "A secret Muslim",
-     "art": "ms_lamp",
+     "when": "The last night of the siege",
+     "title": "The cold wind",
+     "art": "nu_wind",
+     "ssrc": "Sahih Muslim 1788; Sahih al-Bukhari 4105 and 4110; the Sira of Ibn Hisham 2/231",
      "quotes": [
       {
-       "ar": "نعيم بن مسعود؟!",
-       "en": "Nu'aym ibn Mas'ud?!",
-       "by": "The Prophet ﷺ · from the books of Seerah; no sound hadith found"
+       "ar": "وَأَخَذَتْنَا رِيحٌ شَدِيدَةٌ وَقُرٌّ",
+       "en": "A strong wind and bitter cold took hold of us.",
+       "by": "Hudhayfah (Sahih Muslim 1788)"
       },
       {
-       "ar": "ما الذي جاء بك في هذه الساعة؟!",
-       "en": "What has brought you at this hour?!",
-       "by": "The Prophet ﷺ · from the books of Seerah; no sound hadith found"
-      },
-      {
-       "ar": "جئت لأشهد أن لا إله إلا الله، وأنك عبد الله ورسوله، وأن ما جئت به حق... لقد أسلمت يا رسول الله، وإن قومي لم يعلموا بإسلامي... فمرني بما شئت",
-       "en": "I have come to bear witness that there is no god but Allah, that you are the servant of Allah and His Messenger, and that what you have brought is the truth... I have become Muslim, O Messenger of Allah, and my people do not know that I am Muslim... so order me to do whatever you wish.",
-       "by": "Nu'aym ibn Mas'ud"
-      },
-      {
-       "ar": "إنما أنت فينا رجل واحد، فاذهب إلى قومك وخذل عنا إن استطعت؛ فإن الحرب خدعة",
-       "en": "You are only one man among us. So go to your people and hold them back from us if you can, for war is deception.",
-       "by": "The Prophet ﷺ · from the books of Seerah; no sound hadith found"
+       "ar": "نُصِرْتُ بِالصَّبَا",
+       "en": "I was helped by the east wind.",
+       "by": "The Prophet ﷺ (Sahih al-Bukhari 4105)"
       }
      ],
-     "kid": "Nu'aym slipped out of his people's camp under the cover of darkness, and hurried to the Messenger of Allah ﷺ. When the Prophet ﷺ saw him standing in front of him, he said: {q} He said: Yes, O Messenger of Allah. He asked: {q} Nu'aym said: {q} The Prophet ﷺ said: {q} Nu'aym said: Yes, O Messenger of Allah, and you will see what pleases you, if Allah wills.",
-     "adult": "Nu'aym ibn Mas'ud slipped out of his people's camp under the wing of darkness, and went quickly to the Messenger of Allah ﷺ. When the Prophet saw him standing before him, he said: {q} He said: yes, O Messenger of Allah. He said: {q} He said: {q} The Prophet ﷺ said: {q} He said: yes, O Messenger of Allah, and you will see what pleases you, if Allah wills.",
+     "kid": "Then Allah sent a very cold wind. Hudhayfah was there. He said: {q} It is told that the wind tipped over the enemy's pots and blew down their tents. The armies went home. The Prophet ﷺ said: {q} Madinah was safe.",
+     "adult": "Hudhayfah, whom the Prophet ﷺ sent that night to bring news of the enemy, said: {q} Ibn Ishaq tells that the wind tipped over the armies' cooking pots and threw down their tents. They left, and the siege was over. The Prophet ﷺ said: {q} When the armies had gone, he said that from now on they would not march against the Muslims again (Sahih al-Bukhari 4110).",
      "word": [
-      "Shahada",
-      "Bearing witness that there is no god but Allah, and that Muhammad ﷺ is His Messenger."
+      "Siege",
+      "When an army surrounds a town so that no one can go in or out."
      ],
-     "think": "Nu'aym asked the Prophet ﷺ how he could help right away. How can we help others as soon as we can?",
-     "from": "nuaym",
-     "fi": 4,
-     "fname": "Nu'aym ibn Mas'ud"
-    },
-    {
-     "v": 5,
-     "when": "About 5 AH",
-     "pg": "406–408",
-     "title": "Advice for Banu Qurayzah",
-     "art": "ub_tents",
-     "quotes": [
-      {
-       "ar": "الرأي عندي ألا تقاتلوا معهم حتى تأخذوا طائفة من أشرافهم، وتجعلوهم رهائن عندكم، وبذلك تحملونهم على قتال محمد معكم إلى أن تنتصروا عليه أو يفنى آخر رجل منكم ومنهم",
-       "en": "My advice is: do not fight with them until you take some of their leaders and keep them with you as hostages. That way, you will make them fight Muhammad with you until you beat him, or until the last man among you and them has died.",
-       "by": "Nu'aym ibn Mas'ud, to Banu Qurayzah"
-      }
-     ],
-     "kid": "Nu'aym went straight to Banu Qurayzah, who had been his friends for a long time. He said: People of Qurayzah, you know how much I love you and how honest my advice is. They said: Yes, we do not doubt you at all. He said: Quraysh and Ghatafan are not like you in this war. This land is your land. Your money, your children and your wives are here, and you cannot move them anywhere else. But the land, money, children and wives of Quraysh and Ghatafan are far away. They came to fight Muhammad, and asked you to break your promise and help them, and you agreed. If they win, they will take the spoils. If they fail, they will go back home safely and leave you to face him alone, and you know you cannot beat him on your own. They said: You are right. What do you advise? He said: {q} They said: That is good advice.",
-     "adult": "Nu'aym ibn Mas'ud went at once to Banu Qurayzah, who had been his companions and drinking friends before. He said to them: Banu Qurayzah, you know my love for you and the honesty of my advice. They said: yes, and you are not suspected by us. He said: Quraysh and Ghatafan are not in the same position as you in this war. They said: how? He said: you, this land is your land, in it are your wealth, your sons and your women, and you cannot leave it for another. As for Quraysh and Ghatafan, their land, their wealth, their sons and their women are elsewhere. They have come to fight Muhammad, and called you to break your agreement with him and help them against him, and you answered them. If they succeed in fighting him, they will take the spoils; and if they fail to defeat him, they will go back to their lands safe and leave you to him, and he will take the worst revenge on you, and you know you have no power against him if he is left alone with you. They said: you are right; so what is your advice? He said: {q} They said: you have advised well, and given good counsel.",
-     "word": [
-      "Nasiha",
-      "Advice. Nu'aym used advice as part of his plan."
-     ],
-     "think": "Nu'aym used his friendship and cleverness to protect the Muslims. How can one person make a big difference?",
-     "from": "nuaym",
-     "fi": 5,
-     "fname": "Nu'aym ibn Mas'ud"
-    },
-    {
-     "v": 5,
-     "when": "About 5 AH",
-     "pg": "407–408",
-     "title": "Advice for Abu Sufyan",
-     "art": "sd_banner",
-     "quotes": [
-      {
-       "ar": "إن بني قريظة قد ندموا على مخاصمتهم لمحمد، فأرسلوا إليه يقولون: إنا قد ندمنا على ما فعلنا... وعزمنا أن نعود إلى معاهدتك ومسالمتك، فهل يرضيك أن نأخذ لك من قريش وغطفان رجالاً كثيراً من أشرافهم ونسلمهم إليك...؟ ثم ننضم إليك في محاربتهم حتى تقضي عليهم. فأرسل إليهم يقول: نعم... فإن بعثت اليهود تطلب منكم رهائن من رجالكم فلا تدفعوا إليهم أحداً",
-       "en": "Banu Qurayzah are sorry they turned against Muhammad, and they have sent him a message saying: We are sorry for what we did... and we have decided to go back to our agreement and peace with you. Would it please you if we took many leading men of Quraysh and Ghatafan and handed them over to you...? Then we will join you in fighting them until you finish them. And he sent back to them: Yes... So if the Jews send asking you for some of your men as hostages, do not give them a single one.",
-       "by": "Nu'aym ibn Mas'ud, to Abu Sufyan"
-      }
-     ],
-     "kid": "Then Nu'aym left them and went to Abu Sufyan ibn Harb, the leader of Quraysh, and said to him and the men with him: People of Quraysh, you know how much I love you, and how much I hate Muhammad. I have heard some news, and I think it is my duty to tell you, as advice, but you must keep it secret and not say it came from me. They said: We promise. He said: {q} Abu Sufyan said: What a good friend you are! May you be rewarded with good. Then Nu'aym left Abu Sufyan and went to his own people, Ghatafan, and told them the same thing, and warned them the same way.",
-     "adult": "Then he went out from them and came to Abu Sufyan ibn Harb, the leader of Quraysh, and said to him and those with him: people of Quraysh, you know my love for you and my enmity to Muhammad. News has reached me, and I see it as my duty to tell you of it, as advice to you, on condition that you keep it secret and do not spread it from me. They said: you have that from us. He said: {q} Abu Sufyan said: what a good ally you are; may you be rewarded with good. Then Nu'aym went out from Abu Sufyan and went on until he came to his own people, Ghatafan, and told them the like of what he had told Abu Sufyan, and warned them of what he had warned him.",
-     "word": [
-      "Khud'a",
-      "A trick used in war to confuse the enemy."
-     ],
-     "think": "Nu'aym made each side stop trusting the other. Why is trust so important for people who work together?",
+     "think": "Who do you thank when a hard time is over?",
+     "pg": "",
      "from": "nuaym",
      "fi": 6,
      "fname": "Nu'aym ibn Mas'ud"
-    },
-    {
-     "v": 5,
-     "when": "About 5 AH",
-     "pg": "408–409",
-     "title": "The wind",
-     "art": "nu_wind",
-     "quotes": [
-      {
-       "ar": "إن اليوم يوم سبت، ونحن لا نعمل فيه شيئاً، ثم إننا لا نقاتل معكم حتى تعطونا سبعين من أشرافكم وأشراف غطفان ليكونوا رهائن عندنا، فإننا نخشى إن اشتد عليكم القتال أن تسرعوا إلى بلادكم وتتركونا لمحمد وحدنا... وأنتم تعلمون أنه لا طاقة لنا به",
-       "en": "Today is the Sabbath, and we do no work on it. And we will not fight with you until you give us seventy of your leading men and the leading men of Ghatafan, to stay with us as hostages. We are afraid that if the fighting gets hard, you will rush back to your lands and leave us alone with Muhammad... and you know we cannot stand against him.",
-       "by": "Banu Qurayzah, to the son of Abu Sufyan"
-      }
-     ],
-     "kid": "Abu Sufyan wanted to test Banu Qurayzah, so he sent his son to them, saying: My father sends you his salam, and says: We have surrounded Muhammad and his companions for so long that we are tired of it. We have decided to fight Muhammad and finish him, and my father has sent me to call you to fight him tomorrow. They said: {q} When Abu Sufyan's son went back and told his people what Banu Qurayzah had said, Quraysh and Ghatafan said: They lie! By Allah, if they asked us for even a sheep as a hostage, we would not give it to them. So Nu'aym's plan worked: the armies stopped trusting each other and split apart. Then Allah sent a fierce, freezing wind against Quraysh and its friends. It pulled up their tents, turned over their cooking pots, put out their fires, beat against their faces and filled their eyes with dust. They could find no way out but to leave, and they slipped away in the dark of night. In the morning, the Muslims found that the enemies of Allah had gone, and they praised Allah, who had helped His servant, made His army strong, and beaten the armies alone.",
-     "adult": "Abu Sufyan wanted to test Banu Qurayzah, so he sent his son to them and he said to them: my father greets you with salam, and says to you: our siege of Muhammad and his companions has gone on so long that we are weary of it, and we have resolved to fight Muhammad and be finished with him, and my father has sent me to you to call you to fight him tomorrow. They said to him: {q} When Abu Sufyan's son returned to his people and told them what he had heard from Banu Qurayzah, they said with one voice: they lie! By Allah, if they asked us for a sheep as a hostage, we would not hand it to them. Nu'aym ibn Mas'ud had succeeded in tearing apart the ranks of the Confederates and breaking up their unity. And Allah sent against Quraysh and its allies a fierce, icy wind, which tore up their tents, overturned their pots, put out their fires, struck their faces and filled their eyes with dust. They found no escape but departure, and they set off under the wing of darkness. When the Muslims woke and found that the enemies of Allah had turned and fled, they began calling out: praise be to Allah, who helped His servant, strengthened His army, and defeated the Confederates alone.",
-     "word": [
-      "Ahzab",
-      "The Confederates: the many tribes who joined together against the Muslims at the Trench."
-     ],
-     "think": "Allah sent a wind to send the armies away. Why should we always trust that Allah's help will come?",
-     "from": "nuaym",
-     "fi": 7,
-     "fname": "Nu'aym ibn Mas'ud"
     }
    ],
-   "title": "The armies gather · Surrounded · Nu'aym's sleepless night · A secret Muslim · Advice for Banu Qurayzah · Advice for Abu Sufyan · The wind",
-   "pg": "401–409"
+   "title": "A Muslim in secret · One man can help · The cold wind",
+   "pg": ""
   },
   {
    "from": "ubayy",
@@ -7605,60 +7515,128 @@
   },
   {
    "from": "juwayriyah",
-   "fi": 0,
+   "fi": 1,
    "fname": "Juwayriyah bint al-Harith",
    "v": 5,
-   "when": "About 5 AH to 6 AH (worked out: the campaign of Banu al-Mustaliq)",
-   "art": "ad_tents",
+   "when": "Sha'ban, 5 AH (some say 6 AH)",
+   "art": "sz_well",
    "parts": [
     {
      "v": 5,
-     "when": "About 5 AH to 6 AH (worked out: the campaign of Banu al-Mustaliq)",
-     "title": "A chief's daughter, a captive",
-     "art": "ad_tents",
-     "kid": "Juwayriyah was the daughter of al-Harith, the chief of a tribe called Banu al-Mustaliq. Her father gathered an army to attack Madinah. But the Prophet ﷺ and the Muslims went out to meet them first, at a well called al-Muraysi', and the Muslims won. Many people of the tribe were taken captive, and Juwayriyah was one of them. She went from being a princess to being a captive in one day.",
-     "adult": "Juwayriyah's father, al-Harith ibn Abi Dirar, chief of Banu al-Mustaliq, a branch of Khuza'ah, was preparing to attack Madinah. The Prophet ﷺ marched out and met them at the well of al-Muraysi', and the tribe was defeated; many were taken captive, Juwayriyah among them (Sahih al-Bukhari 2541 tells of the captives; the army that al-Harith gathered is from the books of Seerah). She fell to the share of Thabit ibn Qays (or a cousin of his), and she made an agreement with him to buy her freedom.",
+     "when": "Sha'ban, 5 AH (some say 6 AH)",
+     "title": "The day at the well",
+     "art": "sz_well",
+     "ssrc": "Sahih al-Bukhari 2541; Sahih Muslim 1730; the Sira of Ibn Hisham 2/290",
+     "quotes": [],
+     "kid": "News came to Madinah that her father was gathering men to fight the Muslims. So the Prophet ﷺ went out with his army. They reached the tribe at their well, al-Muraysi', and the Muslims won. Many families became captives, and Juwayriyah was one of them.",
+     "adult": "Ibn Ishaq tells that news came of al-Harith gathering his people against the Prophet ﷺ, who marched out to their water, al-Muraysi'. Ibn Umar, who was there, said that the tribe was taken by surprise while its animals were drinking. The Muslims won, and many families were taken captive, as happened in the wars of that time. Juwayriyah was among them.",
      "word": [
-      "Asir",
-      "A captive: someone taken in war."
+      "Captive",
+      "A person taken in a war, who is not free to leave."
      ],
-     "think": "Juwayriyah's life changed in one day. How can we stay strong when everything changes suddenly?",
-     "pg": "",
-     "from": "juwayriyah",
-     "fi": 0,
-     "fname": "Juwayriyah bint al-Harith"
-    },
-    {
-     "v": 5,
-     "when": "About 5 AH to 6 AH (worked out: after the campaign)",
-     "title": "Something better",
-     "art": "ib_doorstep",
-     "quotes": [
-      {
-       "ar": "فَهَلْ لَكِ فِي خَيْرٍ مِنْ ذَلِكَ؟ … أَقْضِي كِتَابَتَكِ وَأَتَزَوَّجُكِ",
-       "en": "Would you like something better than that? … I will pay what you owe for your freedom, and marry you.",
-       "by": "The Prophet ﷺ, to Juwayriyah (Musnad Ahmad 26365)"
-      },
-      {
-       "ar": "فَلَقَدْ أُعْتِقَ بِتَزْوِيجِهِ إِيَّاهَا مِائَةُ أَهْلِ بَيْتٍ مِنْ بَنِي المُصْطَلِقِ، فَمَا أَعْلَمُ امْرَأَةً كَانَتْ أَعْظَمَ بَرَكَةً عَلَى قَوْمِهَا مِنْهَا",
-       "en": "Because he married her, a hundred families of Banu al-Mustaliq were set free. I know of no woman who was a greater blessing for her people than she was.",
-       "by": "Aishah (Musnad Ahmad 26365)"
-      }
-     ],
-     "kid": "Juwayriyah came to the Prophet ﷺ and asked him to help her pay for her freedom. He said: {q} She said yes! When the Muslims heard that the Prophet ﷺ had married her, they said: Her people are now the Prophet's ﷺ family, and they set free all the captives of her tribe. Aishah said: {q} Many of her people became Muslim.",
-     "adult": "Juwayriyah came to the Prophet ﷺ at Aishah's door and said: I am Juwayriyah, daughter of al-Harith, chief of his people; you know the misfortune that has befallen me; I have made an agreement to buy my freedom, and have come to ask your help. He said: {q} She agreed. When the news spread, the people said: they are now the in-laws of the Messenger of Allah ﷺ, and released the captives in their hands. Aishah said: {q} Her people accepted Islam, and her father too is reported to have come and embraced it.",
-     "word": [
-      "Barakah",
-      "Blessing: good that comes from Allah and spreads."
-     ],
-     "think": "One kind act set a hundred families free. How can one good deed spread to many people?",
+     "think": "How can we help someone whose life has changed in one day?",
      "pg": "",
      "from": "juwayriyah",
      "fi": 1,
      "fname": "Juwayriyah bint al-Harith"
+    },
+    {
+     "v": 5,
+     "when": "Soon after",
+     "title": "She asks for help",
+     "art": "ib_doorstep",
+     "ssrc": "Musnad Ahmad 26365; Sunan Abi Dawud 3931",
+     "quotes": [
+      {
+       "ar": "وَقَدْ أَصَابَنِي مِنَ الْبَلَاءِ مَا لَمْ يَخْفَ عَلَيْكَ",
+       "en": "What has happened to me is not hidden from you.",
+       "by": "Juwayriyah (Musnad Ahmad 26365, graded good)"
+      },
+      {
+       "ar": "فَجِئْتُكَ أَسْتَعِينُكَ عَلَى كِتَابَتِي",
+       "en": "I have come to ask you to help me with my agreement.",
+       "by": "Juwayriyah (Musnad Ahmad 26365, graded good)"
+      }
+     ],
+     "kid": "Juwayriyah wanted to be free. She made an agreement to pay for her freedom, but she needed help to pay. So she went to the Prophet ﷺ. She told him who she was and said: {q} {q}",
+     "adult": "She had come into the share of Thabit ibn Qays, or a cousin of his, and she made a written agreement with him to buy her freedom. Then she went to the Prophet ﷺ, told him that she was the daughter of al-Harith, chief of his people, and said: {q} {q}",
+     "word": [
+      "Agreement",
+      "A promise between two people about what each will do."
+     ],
+     "think": "When is it brave to ask for help?",
+     "pg": "",
+     "from": "juwayriyah",
+     "fi": 2,
+     "fname": "Juwayriyah bint al-Harith"
+    },
+    {
+     "v": 5,
+     "when": "The same day",
+     "title": "Something better",
+     "art": "ae_lamp",
+     "ssrc": "Musnad Ahmad 26365",
+     "quotes": [
+      {
+       "ar": "فَهَلْ لَكِ فِي خَيْرٍ مِنْ ذَلِكَ",
+       "en": "Would you like something better than that?",
+       "by": "The Prophet ﷺ (Musnad Ahmad 26365, graded good)"
+      },
+      {
+       "ar": "أَقْضِي كِتَابَتَكِ وَأَتَزَوَّجُكِ",
+       "en": "I will pay what you owe for your freedom, and marry you.",
+       "by": "The Prophet ﷺ (Musnad Ahmad 26365, graded good)"
+      },
+      {
+       "ar": "نَعَمْ يَا رَسُولَ اللهِ",
+       "en": "Yes, Messenger of Allah.",
+       "by": "Juwayriyah (Musnad Ahmad 26365, graded good)"
+      }
+     ],
+     "kid": "The Prophet ﷺ asked her: {q} She asked what it was. He said: {q} She answered: {q} Now she was free, and a Mother of the Believers!",
+     "adult": "He did not only offer to help with the payment. He asked: {q} She asked what that was, and he said: {q} She answered: {q} He said that it was done. She was a captive no longer, but one of the Mothers of the Believers.",
+     "word": [
+      "Mother of the Believers",
+      "A title of honour for each wife of the Prophet ﷺ."
+     ],
+     "think": "What would you say to someone who helped you more than you asked?",
+     "pg": "",
+     "from": "juwayriyah",
+     "fi": 3,
+     "fname": "Juwayriyah bint al-Harith"
+    },
+    {
+     "v": 5,
+     "when": "Her father comes",
+     "title": "\"I have chosen him\"",
+     "art": "ar_caravan",
+     "ssrc": "Siyar 2/263; al-Tabaqat of Ibn Sa'd 8/93; the Sira of Ibn Hisham 2/295 and 645–646",
+     "quotes": [
+      {
+       "ar": "أَرَأَيْتَ إِنْ خَيَّرْنَاهَا",
+       "en": "What if we let her choose?",
+       "by": "The Prophet ﷺ, as it is told (Siyar 2/263)"
+      },
+      {
+       "ar": "فَإِنِّي قَدِ اخْتَرْتُهُ",
+       "en": "I have chosen him.",
+       "by": "Juwayriyah, as it is told (Siyar 2/263)"
+      }
+     ],
+     "kid": "It is told that her father came and wanted to take her home. The Prophet ﷺ said: {q} She could go or stay. Juwayriyah said: {q} Later her father became a Muslim too.",
+     "adult": "It is told that al-Harith came and asked for his daughter to be let go. The Prophet ﷺ said: {q} Her father put the choice to her, and she said: {q} al-Dhahabi writes that al-Harith came and became Muslim. In another telling, without a chain, he had hidden two of the camels he was bringing for her ransom; the Prophet ﷺ asked him where they were, and he said that only Allah could have made that known.",
+     "word": [
+      "Choose",
+      "To decide what you want."
+     ],
+     "think": "What is an important choice you have made?",
+     "pg": "",
+     "from": "juwayriyah",
+     "fi": 5,
+     "fname": "Juwayriyah bint al-Harith"
     }
    ],
-   "title": "A chief's daughter, a captive · Something better",
+   "title": "The day at the well · She asks for help · Something better · \"I have chosen him\"",
    "pg": ""
   },
   {
@@ -8505,190 +8483,6 @@
    "think": "When did help come to you just when you needed it?"
   },
   {
-   "from": "thumama",
-   "fi": 0,
-   "fname": "Thumamah ibn Uthal",
-   "v": 6,
-   "when": "About 6 AH",
-   "art": "ub_letter",
-   "parts": [
-    {
-     "v": 6,
-     "when": "About 6 AH",
-     "pg": "56–57",
-     "title": "A letter from the Prophet ﷺ",
-     "art": "ub_letter",
-     "kid": "In the sixth year after the Hijra, the Prophet ﷺ wrote eight letters to kings, inviting them to Islam. One of them went to Thumamah, a king of al-Yamamah. But Thumamah looked down on the letter and turned away from it. He was proud, and would not listen to the call to truth and goodness. He even became an enemy of the Prophet ﷺ, and hurt some of his companions. So the Prophet ﷺ warned the Muslims about him.",
-     "adult": "Thumamah received the letter of the Prophet ﷺ with contempt and turned away from it. Pride in sin took hold of him, so he made his ears deaf to hearing the call of truth and goodness. Then his devil rode him and tempted him to kill the Messenger of Allah ﷺ and bury his call with him. He kept waiting for the chance to strike the Prophet until he caught him off guard, and the dreadful crime was nearly done, had not one of Thumamah's uncles turned him from his intention at the last moment; so Allah saved His Prophet from his evil. But if Thumamah held back from the Messenger of Allah, he did not hold back from his companions: he lay in wait for them until he caught a number of them and killed them in the worst way. So the Prophet ﷺ declared his blood lawful, and announced that to his companions. Not long after, Thumamah resolved to perform umra, and set out from the land of al-Yamamah heading towards Makkah, dreaming of circling the Ka'bah and sacrificing to its idols.",
-     "word": [
-      "Risala",
-      "A letter. It also means a message, like the message of a prophet."
-     ],
-     "think": "Thumamah was proud and would not listen. How can pride stop someone from seeing the truth?",
-     "from": "thumama",
-     "fi": 0,
-     "fname": "Thumamah ibn Uthal"
-    },
-    {
-     "v": 6,
-     "when": "About 6 AH",
-     "pg": "57–58",
-     "title": "Tied to a pillar",
-     "art": "th_pillar",
-     "quotes": [
-      {
-       "ar": "أتدرون من أخذتم؟",
-       "en": "Do you know whom you have taken?",
-       "by": "The Prophet ﷺ · from the books of Seerah; no sound hadith found"
-      },
-      {
-       "ar": "هذا ثمامة بن أثال الحنفي، فأحسنوا إساره",
-       "en": "This is Thumamah ibn Uthal al-Hanafi, so treat your captive well.",
-       "by": "The Prophet ﷺ · from the books of Seerah; no sound hadith found"
-      },
-      {
-       "ar": "اجمعوا ما كان عندكم من طعام وابعثوا به إلى ثمامة بن أثال",
-       "en": "Gather whatever food you have, and send it to Thumamah ibn Uthal.",
-       "by": "The Prophet ﷺ · from the books of Seerah; no sound hadith found"
-      },
-      {
-       "ar": "ما عندك يا ثمامة؟",
-       "en": "What do you have to say, Thumamah?",
-       "by": "The Prophet ﷺ (Sahih al-Bukhari 4372)"
-      },
-      {
-       "ar": "عندي يا محمد خير... فإن تقتل تقتل ذا دم... وإن تنعم تنعم على شاكر... وإن كنت تريد المال فسل تعط منه ما شئت",
-       "en": "I have good, Muhammad... If you kill, you kill a man who has shed blood... If you are kind, you are kind to a man who will be thankful... And if you want wealth, ask, and you will be given as much of it as you wish.",
-       "by": "Thumamah"
-      }
-     ],
-     "kid": "On his way to Makkah for umra, near Madinah, Thumamah was caught by a group of Muslim horsemen guarding the city at night. They did not know who he was. They brought him to Madinah and tied him to one of the pillars of the mosque, waiting for the Prophet ﷺ to decide. When the Prophet ﷺ came to the mosque and saw him, he asked his companions: {q} They said no. He said: {q} Then he went home and said: {q} He told them to milk his own camel for him every morning and evening. Then he went to Thumamah, hoping to gently bring him to Islam, and asked: {q} Thumamah said: {q}",
-     "adult": "While Thumamah was on part of his way, near Madinah, a misfortune he had not reckoned with befell him. A troop of the Messenger's ﷺ horsemen was patrolling the area, for fear that some intruder or attacker would come at Madinah by night. The troop captured Thumamah, not knowing him, came with him to Madinah and tied him to one of the pillars of the mosque, waiting for the noble Prophet to see the captive himself and give his order about him. When the Prophet ﷺ came out to the mosque and was about to enter, he saw Thumamah tied to the pillar and said to his companions: {q} They said: no, O Messenger of Allah. He said: {q}. Then he went back to his family and said: {q} Then he ordered that his she-camel be milked for him morning and evening and its milk brought to him; all that before the Messenger ﷺ met him or spoke to him. Then the Prophet ﷺ came to Thumamah, wanting to draw him gently to Islam, and said: {q} He said: {q} ('A man who has shed blood' means a man who has spilled blood among you, and 'if you are kind' means if you are kind with pardon.)",
-     "word": [
-      "Asir",
-      "A prisoner or captive."
-     ],
-     "think": "The Prophet ﷺ sent his own food and milk to a man who had hurt his companions. Why do you think he did that?",
-     "from": "thumama",
-     "fi": 1,
-     "fname": "Thumamah ibn Uthal"
-    },
-    {
-     "v": 6,
-     "when": "About 6 AH",
-     "pg": "58–59",
-     "title": "Set him free",
-     "art": "sl_palms",
-     "quotes": [
-      {
-       "ar": "أطلقوا ثمامة",
-       "en": "Set Thumamah free.",
-       "by": "The Prophet ﷺ"
-      },
-      {
-       "ar": "يا محمد، والله ما كان على ظهر الأرض وجه أبغض إلي من وجهك... وقد أصبح وجهك أحب الوجوه كلها إلي. والله ما كان دين أبغض إلي من دينك؛ فأصبح دينك أحب الدين كله إلي. ووالله ما كان بلد أبغض إلي من بلدك؛ فأصبح بلدك أحب البلاد كلها إلي",
-       "en": "Muhammad, by Allah, there was no face on the face of the earth more hateful to me than your face... and now your face has become the most beloved of all faces to me. By Allah, there was no religion more hateful to me than your religion; and now your religion has become the most beloved of all religions to me. And by Allah, there was no land more hateful to me than your land; and now your land has become the most beloved of all lands to me.",
-       "by": "Thumamah"
-      }
-     ],
-     "kid": "The Prophet ﷺ left him for two days, with food and drink and milk brought to him. Each day he asked Thumamah the same question, and each day Thumamah gave the same answer. On the third day, the Prophet ﷺ turned to his companions and said: {q} They untied him and let him go. Thumamah left the mosque and went to some palm trees at the edge of Madinah, near al-Baqi', where there was water. He made his camel kneel, washed himself well, and then came back to the mosque. He stood in front of a group of Muslims and said: I bear witness that there is no god but Allah, and I bear witness that Muhammad is His servant and Messenger. Then he went to the Prophet ﷺ and said: {q}",
-     "adult": "The Messenger of Allah ﷺ left him for two days as he was, food and drink brought to him and the milk of the she-camel carried to him. Then he came to him and said: what do you have to say, Thumamah? He said: I have only what I told you before: if you are kind, you are kind to a man who will be thankful; if you kill, you kill a man who has shed blood; and if you want wealth, ask and you will be given as much as you wish. The Messenger of Allah ﷺ left him until, when the next day came, he came to him and said: what do you have to say, Thumamah? He said: I have what I told you: if you are kind, you are kind to one who will be thankful; if you kill, you kill one who has shed blood; and if you want wealth, I will give you of it what you wish. The Messenger of Allah ﷺ turned to his companions and said: {q} They undid his bonds and set him free. Thumamah left the mosque of the Messenger of Allah ﷺ and went on until he reached palm trees on the outskirts of Madinah, near al-Baqi' (a place on the edge of Madinah with many trees, which became a graveyard where many of the Companions were buried), where there was water. He made his camel kneel there, purified himself with its water and did it well, then went back to the mosque. As soon as he reached it, he stood before a gathering of the Muslims and said: I bear witness that there is no god but Allah, and I bear witness that Muhammad is His servant and Messenger. Then he turned to the Messenger of Allah ﷺ and said: {q}",
-     "word": [
-      "Ihsan",
-      "Doing good, more than what you have to."
-     ],
-     "think": "Thumamah went from hating the Prophet ﷺ most to loving him most, in only three days. What changed his heart?",
-     "from": "thumama",
-     "fi": 2,
-     "fname": "Thumamah ibn Uthal"
-    },
-    {
-     "v": 6,
-     "when": "About 6 AH",
-     "pg": "60",
-     "title": "No blame on you",
-     "art": "zh_kaaba",
-     "quotes": [
-      {
-       "ar": "لا تثريب عليك يا ثمامة... فإن الإسلام يجب ما قبله",
-       "en": "There is no blame on you, Thumamah... for Islam wipes out what came before it.",
-       "by": "The Prophet ﷺ · from the books of Seerah; no sound hadith found"
-      },
-      {
-       "ar": "امض لأداء عمرتك ولكن على شريعة الله ورسوله",
-       "en": "Go on and perform your umra, but by the law of Allah and His Messenger.",
-       "by": "The Prophet ﷺ · from the books of Seerah; no sound hadith found"
-      },
-      {
-       "ar": "والله لأصيبن من المشركين أضعاف ما أصبت من أصحابك، ولأضعن نفسي وسيفي ومن معي في نصرتك ونصرة دينك",
-       "en": "By Allah, I will strike the idolaters many times over what I struck of your companions, and I will put myself, my sword and those with me at the service of helping you and helping your religion.",
-       "by": "Thumamah"
-      }
-     ],
-     "kid": "Then Thumamah said: I hurt some of your companions. What must I do now? The Prophet ﷺ said: {q} He gave him the good news of all the good Allah had written for him by his Islam. Thumamah's face lit up with joy, and he said: {q} Then he said: Your horsemen caught me while I was going for umra. What do you think I should do? The Prophet ﷺ said: {q} And he taught him how to do it.",
-     "adult": "Then he added: I had shed blood among your companions (I had killed men of them), so what do you require of me? The Prophet ﷺ said: {q} And he gave him the good news of the good Allah had written for him by his Islam. Thumamah's face brightened and he said: {q} Then he said: O Messenger of Allah, your horsemen took me while I wanted to do umra; so what do you think I should do? The Prophet ﷺ said: {q} and he taught him the rites he should perform.",
-     "word": [
-      "Umra",
-      "A visit to the Ka'bah to worship Allah, which can be done at any time of the year."
-     ],
-     "think": "Islam wipes out the wrongs that came before it. What does that show about Allah's mercy?",
-     "from": "thumama",
-     "fi": 3,
-     "fname": "Thumamah ibn Uthal"
-    },
-    {
-     "v": 6,
-     "when": "About 6 AH",
-     "pg": "60–61",
-     "title": "Labbayk in Makkah",
-     "art": "th_wheat",
-     "quotes": [
-      {
-       "ar": "أقسم برب هذا البيت، إنه لا يصل إليكم بعد عودتي إلى اليمامة حبة من قمحها أو شيء من خيراتها حتى تتبعوا محمداً عن آخركم",
-       "en": "I swear by the Lord of this House: after I return to al-Yamamah, not one grain of its wheat or any of its good things will reach you, until you follow Muhammad, every last one of you.",
-       "by": "Thumamah"
-      }
-     ],
-     "kid": "Thumamah went on to Makkah. In the middle of the city he stood and called out loudly: Labbayka Allahumma labbayk! Here I am, O Allah, here I am! He was the first Muslim on earth to enter Makkah calling out the talbiya. Quraysh heard it and were furious. They pulled out their swords and rushed towards the voice. Thumamah kept calling out and looked at them proudly. A young man of Quraysh was about to shoot him with an arrow, but the others grabbed his hands and said: Don't you know who this is? This is Thumamah ibn Uthal, the king of al-Yamamah! If you hurt him, his people will stop our food and we will starve! They asked him: Have you left your religion and your fathers' religion? He said: I have not left anything bad. I have followed the best religion, the religion of Muhammad. Then he said: {q}",
-     "adult": "Thumamah went on to his goal, until when he reached the heart of Makkah he stood and called out in his high voice: Labbayka Allahumma labbayk, labbayka la sharika laka labbayk, inna al-hamda wa al-ni'mata laka wa al-mulk, la sharika lak. He was the first Muslim on the face of the earth to enter Makkah calling the talbiya. Quraysh heard the sound of the talbiya and rose up in anger and alarm. Swords slid from their sheaths, and they headed towards the voice to strike the one who had attacked their den. When the people came at Thumamah, he raised his voice with the talbiya and looked at them with pride. A young man of Quraysh was about to shoot him with an arrow, but they took hold of his hands and said: woe to you, do you know who this is? This is Thumamah ibn Uthal, king of al-Yamamah. By Allah, if you hurt him, his people will cut off our supplies and make us die of hunger. Then the people came up to Thumamah, after returning their swords to their sheaths, and said: what is wrong with you, Thumamah? Have you changed your faith and left your religion and the religion of your fathers?! He said: I have not changed my faith; rather, I have followed the best religion. I have followed the religion of Muhammad. Then he added: {q}",
-     "word": [
-      "Talbiya",
-      "The words pilgrims call out: Labbayk Allahumma labbayk, which means here I am, O Allah, here I am."
-     ],
-     "think": "Thumamah was the first to call out the talbiya in Makkah, even though Quraysh were angry. Where did his courage come from?",
-     "from": "thumama",
-     "fi": 4,
-     "fname": "Thumamah ibn Uthal"
-    },
-    {
-     "v": 6,
-     "when": "About 6 AH to 8 AH (worked out: before Makkah was opened; the book gives no year)",
-     "pg": "61–62",
-     "title": "No more wheat",
-     "art": "th_letter",
-     "quotes": [
-      {
-       "ar": "إن عهدنا بك أنك تصل الرحم وتحض على ذلك... وها أنت قد قطعت أرحامنا",
-       "en": "What we know of you is that you keep the ties of kinship and urge others to do so... And here you are, you have cut our ties of kinship.",
-       "by": "Quraysh, in a letter to the Prophet ﷺ"
-      }
-     ],
-     "kid": "Thumamah did his umra the way the Prophet ﷺ had taught him, and sacrificed for Allah alone, not for the idols. Then he went home and told his people to stop sending food to Quraysh. They listened and stopped the wheat. As time went on, food in Makkah ran out, prices went up, and hunger spread. The people of Quraysh became afraid that they and their children would starve. So they wrote to the Prophet ﷺ: {q} They begged him to write to Thumamah to send them the food they needed. And the Prophet ﷺ, full of mercy, wrote to Thumamah to let the food go to them, and he did.",
-     "adult": "Thumamah ibn Uthal performed umra in sight of Quraysh as the Messenger ﷺ had told him to, and sacrificed to draw near to Allah, not to the stone idols. He went on to his land and ordered his people to hold back the supplies from Quraysh. They complied with his order, obeyed him, and held back their good things from the people of Makkah. The blockade Thumamah imposed on Quraysh grew tighter and tighter. Prices rose, hunger spread among people and their distress grew, until they feared for themselves and their children that they would die of hunger. At that they wrote to the Messenger of Allah ﷺ: {q} You have killed the fathers by the sword and made the sons die of hunger. And Thumamah ibn Uthal has cut off our supplies and harmed us; so if you see fit to write to him to send us what we need, then do it. So the Prophet ﷺ wrote to Thumamah to release their supplies to them, and he released them. (Sahih al-Bukhari 4372 tells that Thumamah stopped the wheat from reaching Makkah. The letter from Quraysh is from the books of Seerah.)",
-     "word": [
-      "Silat al-rahim",
-      "Keeping good ties with your relatives."
-     ],
-     "think": "Quraysh had fought the Prophet ﷺ for years, but he still helped them when they were hungry. What does that teach us?",
-     "from": "thumama",
-     "fi": 5,
-     "fname": "Thumamah ibn Uthal"
-    }
-   ],
-   "title": "A letter from the Prophet ﷺ · Tied to a pillar · Set him free · No blame on you · Labbayk in Makkah · No more wheat",
-   "pg": "56–62"
-  },
-  {
    "from": "khawlah",
    "fi": 1,
    "fname": "Khawlah bint Tha'labah",
@@ -9098,28 +8892,96 @@
   },
   {
    "from": "juwayriyah",
-   "fi": 2,
+   "fi": 6,
    "fname": "Juwayriyah bint al-Harith",
    "v": 6,
-   "when": "About 6 AH to 11 AH (worked out: in the Prophet's ﷺ lifetime)",
-   "art": "ae_lamp",
+   "when": "In Madinah",
+   "art": "zh_door",
    "parts": null,
    "title": "A new name",
    "pg": "",
+   "ssrc": "Sahih Muslim 2140",
    "quotes": [
     {
-     "ar": "كَانَتْ جُوَيْرِيَةُ اسْمُهَا بَرَّةُ، فَحَوَّلَ رَسُولُ اللَّهِ ﷺ اسْمَهَا جُوَيْرِيَةَ",
+     "ar": "كَانَتْ جُوَيْرِيَةُ اسْمُهَا بَرَّةُ. فَحَوَّلَ رَسُولُ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ اسْمَهَا جُوَيْرِيَةَ",
      "en": "Juwayriyah's name was Barrah, and the Messenger of Allah ﷺ changed her name to Juwayriyah.",
      "by": "Ibn Abbas (Sahih Muslim 2140)"
     }
    ],
-   "kid": "Juwayriyah's name used to be Barrah, which means very good and pure. The Prophet ﷺ did not like people to call themselves so good and pure, because only Allah knows who is truly good. Ibn Abbas said: {q}",
-   "adult": "Ibn Abbas related: {q} He disliked that it should be said he had gone out from Barrah's house, Barrah meaning the righteous one, for it is not for people to praise themselves, Allah knowing best who is truly righteous (Surat an-Najm 53:32).",
+   "kid": "Juwayriyah used to have another name. It was Barrah, which means a very good person. {q} He did not like people to say, \"He has left Barrah,\" because it sounds like leaving what is good.",
+   "adult": "Her first name, Barrah, means good and righteous. {q} Ibn Abbas adds that he disliked it to be said that he had gone out from Barrah, which sounds like leaving goodness.",
    "word": [
-    "Ism",
-    "A name: Muslims choose good names."
+    "Barrah",
+    "A name that means good and righteous."
    ],
-   "think": "The Prophet ﷺ cared about names. What does your name mean?"
+   "think": "What does your name mean?"
+  },
+  {
+   "from": "abu-al-as",
+   "fi": 5,
+   "fname": "Abu al-As ibn al-Rabi'",
+   "v": 6,
+   "when": "6 AH (some say a little before Makkah was opened)",
+   "art": "ms_lamp",
+   "parts": [
+    {
+     "v": 6,
+     "when": "6 AH (some say a little before Makkah was opened)",
+     "title": "A knock in the night",
+     "art": "ms_lamp",
+     "ssrc": "Ibn Hisham's Sirah 1/657–658",
+     "quotes": [
+      {
+       "ar": "وَكَانَ رَجُلًا مَأْمُونًا",
+       "en": "He was a man people trusted.",
+       "by": "Ibn Ishaq (Ibn Hisham's Sirah 1/657)"
+      },
+      {
+       "ar": "أَيْ بُنَيَّةُ، أَكْرِمِي مَثْوَاهُ",
+       "en": "My dear daughter, be good to him while he stays.",
+       "by": "The Prophet ﷺ, to Zaynab, as it is told (Ibn Hisham's Sirah 1/658)"
+      }
+     ],
+     "kid": "Years went by. Abu al-As was coming back from Sham with goods for many people of Makkah. {q} But the Muslims captured the caravan! He got away, and in the night he came to Zaynab and asked her to keep him safe. She said yes. At the dawn prayer she called out to everyone that she had given him her protection. The Prophet ﷺ told her: {q}",
+     "adult": "Islam had separated them: she lived in Madinah and he in Makkah. He went to Sham to trade with his own money and the money of men of Quraysh. {q} On his way back a Muslim force took the goods. He escaped, came to Zaynab by night, and she gave him protection. She said so aloud at the dawn prayer. The Prophet ﷺ had not known, but he told the people that even the least of the Muslims can give protection in the name of them all. Then he told his daughter: {q} He also told her that they could not live as husband and wife, as he was not a Muslim.",
+     "word": [
+      "Protection",
+      "A promise to keep someone safe."
+     ],
+     "think": "Who would you go to if you needed help?",
+     "pg": "",
+     "from": "abu-al-as",
+     "fi": 5,
+     "fname": "Abu al-As ibn al-Rabi'"
+    },
+    {
+     "v": 6,
+     "when": "6 AH, in Madinah",
+     "title": "Even an old water skin",
+     "art": "ab_sacks",
+     "ssrc": "Ibn Hisham's Sirah 1/658",
+     "quotes": [
+      {
+       "ar": "إنَّ هَذَا الرَّجُلَ مِنَّا حَيْثُ قَدْ عَلِمْتُمْ، وَقَدْ أَصَبْتُمْ لَهُ مَالًا، فَإِنْ تُحْسِنُوا وَتَرُدُّوا عَلَيْهِ الَّذِي لَهُ، فَإِنَّا نُحِبُّ ذَلِكَ",
+       "en": "This man is one of us, as you know, and you have taken goods of his. If you do good and give back to him what is his, we would love that.",
+       "by": "The Prophet ﷺ, as it is told (Ibn Hisham's Sirah 1/658)"
+      }
+     ],
+     "kid": "The Prophet ﷺ spoke to the men who had taken the goods: {q} They could say no. But they said: We will give it back! One man brought a bucket. One brought an old water skin. One even brought a little wooden pin. Nothing was missing.",
+     "adult": "The Prophet ﷺ sent for the men who had taken the goods: {q} He added that if they did not want to, the goods were theirs by right. They chose to return everything. People came with a bucket, an old water skin, a small leather bottle, even the wooden pin that holds a load, until he had lost nothing.",
+     "word": [
+      "Water skin",
+      "A leather bag for carrying water."
+     ],
+     "think": "How does it feel when someone gives back something you lost?",
+     "pg": "",
+     "from": "abu-al-as",
+     "fi": 6,
+     "fname": "Abu al-As ibn al-Rabi'"
+    }
+   ],
+   "title": "A knock in the night · Even an old water skin",
+   "pg": ""
   },
   {
    "from": "umm-mundhir",
@@ -9929,91 +9791,96 @@
   },
   {
    "from": "abu-hurayra",
-   "fi": 0,
+   "fi": 1,
    "fname": "Abu Hurayrah",
    "v": 7,
-   "when": "About 7 AH (the book says six years after the Hijra)",
+   "when": "On the road to the Prophet ﷺ, 7 AH",
    "art": "ah_hills",
    "parts": null,
-   "title": "From the land of Daws",
-   "pg": "480",
-   "kid": "Abu Hurayrah became Muslim through al-Tufayl ibn Amr al-Dawsi, in the land of his tribe, Daws. He stayed there until about six years after the Hijra, when he came to Madinah with a group of his people to see the Prophet ﷺ. From then on, this young man of Daws gave himself completely to serving the Prophet ﷺ and being with him. He lived in the mosque, learning from the Prophet ﷺ and praying behind him. He had no wife and no children, only an old mother who still worshipped idols.",
-   "adult": "Abu Hurayrah became Muslim at the hands of al-Tufayl ibn Amr al-Dawsi (whose story is on page 15 of the book), and he stayed in the land of his people, Daws, until six years after the Hijra, when he came with a delegation of his people to the Messenger of Allah ﷺ in Madinah. The young man of Daws devoted himself to serving and accompanying the Messenger of Allah ﷺ: he took the Mosque as his home, the Prophet as his teacher and imam, for in the Prophet's lifetime he had neither wife nor child. He only had an old mother who persisted in shirk.",
-   "word": [
-    "Wafd",
-    "A delegation: a group of people sent together to meet someone."
+   "title": "The long night on the road",
+   "pg": "",
+   "ssrc": "Sahih al-Bukhari 2530, 2531 and 2827",
+   "quotes": [
+    {
+     "ar": "يَا لَيْلَةً مِنْ طُولِهَا وَعَنَائِهَا … عَلَى أَنَّهَا مِنْ دَارَةِ الْكُفْرِ نَجَّتِ",
+     "en": "What a long and weary night! Yet it brought me out of the land of unbelief.",
+     "by": "Abu Hurayrah (Sahih al-Bukhari 2531)"
+    },
+    {
+     "ar": "هُوَ حُرٌّ لِوَجْهِ اللهِ",
+     "en": "He is free, for the sake of Allah.",
+     "by": "Abu Hurayrah (Sahih al-Bukhari 2531)"
+    }
    ],
-   "think": "Abu Hurayrah chose to live in the mosque near the Prophet ﷺ. Why do you think he did that?"
+   "kid": "Abu Hurayrah left his land to become a Muslim. The road was long, and he said: {q} His servant was parted from him on the way. Abu Hurayrah gave his promise to the Prophet ﷺ, and then the servant came! Abu Hurayrah said: {q}",
+   "adult": "He set out wishing for Islam, and came to the Prophet ﷺ at Khaybar after it had been opened. On the road he said: {q} He and his slave had been parted on the way. He had given his pledge and was with the Prophet ﷺ when the man appeared, and the Prophet ﷺ said: here is your servant. He answered: {q}",
+   "word": [
+    "Free",
+    "Not owned by anyone."
+   ],
+   "think": "What long journey was worth it for you?"
   },
   {
    "from": "abu-al-as",
-   "fi": 4,
+   "fi": 9,
    "fname": "Abu al-As ibn al-Rabi'",
    "v": 7,
-   "when": "About 6 AH (the book says: a little before Makkah was opened)",
-   "art": "ms_lamp",
+   "when": "7 AH, in Madinah",
+   "art": "home",
    "parts": [
     {
      "v": 7,
-     "when": "About 6 AH (the book says: a little before Makkah was opened)",
-     "pg": "374–376",
-     "title": "A new religion, not a betrayal",
-     "art": "ms_lamp",
+     "when": "7 AH, in Madinah",
+     "title": "Together again",
+     "art": "home",
+     "ssrc": "Musnad Ahmad 1876; al-Tabaqat of Ibn Sa'd 8/27",
      "quotes": [
       {
-       "ar": "هل سمعتم ما سمعت؟!",
-       "en": "Did you hear what I heard?!",
-       "by": "The Prophet ﷺ"
-      },
-      {
-       "ar": "والذي نفسي بيده ما علمت بشيء من ذلك حتى سمعت ما سمعتم، وإنه يجير من المسلمين أدناهم",
-       "en": "By the One in whose hand my soul is, I knew nothing about this until I heard what you heard. And even the least of the Muslims can give someone protection.",
-       "by": "The Prophet ﷺ (a report in the books of seerah)"
-      },
-      {
-       "ar": "بئس ما دعوتموني إليه: أن أبدأ ديني الجديد بغدرة",
-       "en": "What a terrible thing you invite me to: to begin my new religion with a betrayal!",
-       "by": "Abu al-As ibn al-Rabi'"
+       "ar": "رَدَّ رَسُولُ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ زَيْنَبَ ابْنَتَهُ عَلَى زَوْجِهَا أَبِي الْعَاصِ بْنِ الرَّبِيعِ بِالنِّكَاحِ الْأَوَّلِ، وَلَمْ يُحْدِثْ شَيْئًا",
+       "en": "The Messenger of Allah ﷺ returned his daughter Zaynab to her husband Abu al-As ibn al-Rabi' by the first marriage, and did nothing new.",
+       "by": "Ibn Abbas (Musnad Ahmad 1876, graded good)"
       }
      ],
-     "kid": "Abu al-As stayed in Makkah for some time after Zaynab left. Then, a little before Makkah was opened, he went to Sham to trade. On his way home he had a hundred camels and a hundred and seventy men, carrying people's money. Near Madinah, a group of the Prophet's ﷺ riders came out and took the caravan and the men prisoner, but Abu al-As got away. When night fell, he slipped into Madinah, frightened and watchful, until he reached Zaynab and asked for her protection, and she gave it. When the Prophet ﷺ came out to lead the dawn prayer and said Allahu akbar, Zaynab called out from where the women prayed: People, I am Zaynab, daughter of Muhammad, and I have given my protection to Abu al-As, so protect him too. When the Prophet ﷺ finished the prayer, he turned to the people and asked: {q} They said: Yes, O Messenger of Allah. He said: {q} Then he went home and told his daughter to look after Abu al-As as a guest, but that she was no longer allowed to be his wife while he was not Muslim. Then he called the men who had taken the caravan and told them they could give back his money if they wished, as a kindness, or keep it as their right. They said: We will give him his money back, O Messenger of Allah. When Abu al-As came to take it, they said: Abu al-As, you are a noble man of Quraysh, and the cousin and son-in-law of the Messenger of Allah ﷺ. Why not become Muslim, and keep all this money for yourself, and stay with us in Madinah? He said: {q}",
-     "adult": "Abu al-As remained in Makkah after his wife left for some time, until a little before the Opening he went out to Sham trading. When he was on his way back to Makkah with his camels, which numbered about a hundred, and his men, about a hundred and seventy, a troop of the Messenger of Allah's riders came out to him near Madinah, took the camels and captured the men; but Abu al-As escaped them, and they did not get him. When night let down its curtains, Abu al-As hid under the wing of darkness and entered Madinah fearful and watchful, and went on until he reached Zaynab and asked for her protection, and she gave it. When the Messenger ﷺ went out for the dawn prayer and stood in the prayer niche and said Allahu akbar to begin, and the people said it, Zaynab cried out from the women's row: people, I am Zaynab, daughter of Muhammad, and I have given protection to Abu al-As, so protect him. When the Prophet ﷺ finished the prayer, he turned to the people and said: {q} They said: yes, O Messenger of Allah. He said: {q} Then he went to his house and said to his daughter: treat Abu al-As as an honoured guest, and know that you are not lawful for him. Then he called the men of the troop who had taken the caravan and captured the men, and said to them: this man is related to us as you know, and you have taken his wealth; if you do good and return to him what is his, that is what we would like; and if you refuse, it is Allah's spoils, which He has given you, and you have more right to it. They said: rather, we will return his wealth to him, O Messenger of Allah. When he came to take it, they said to him: Abu al-As, you are of the nobility of Quraysh, and you are the cousin of the Messenger of Allah and his son-in-law; will you not become Muslim, and we will give up all this wealth to you, and you can enjoy what you have of the wealth of the people of Makkah, and stay with us in Madinah? He said: {q}",
+     "kid": "Abu al-As left Makkah and came to Madinah as a Muslim. Now he and Zaynab could be a family again! Ibn Abbas said: {q}",
+     "adult": "Al-Waqidi says that he came to Madinah in Muharram, the first month of 7 AH. Ibn Abbas said: {q} Another report says that there was a new marriage and a new marriage gift, but Ahmad ibn Hanbal called it weak, and al-Bukhari thought the report of Ibn Abbas was sounder. Scholars have discussed how the two fit together.",
      "word": [
-      "Ghadr",
-      "Betrayal: breaking someone's trust."
+      "Hijra",
+      "Moving to Madinah for the sake of Allah."
      ],
-     "think": "Abu al-As would not become Muslim in a way that cheated people of their money. Why did he care so much about doing it honestly?",
+     "think": "What makes a family happy to be together again?",
+     "pg": "",
      "from": "abu-al-as",
-     "fi": 4,
+     "fi": 9,
      "fname": "Abu al-As ibn al-Rabi'"
     },
     {
      "v": 7,
-     "when": "About 6 AH to 7 AH",
-     "pg": "376",
-     "title": "Everyone paid back",
-     "art": "ar_coins",
+     "when": "In Madinah (the year is not given)",
+     "title": "He kept his promise to me",
+     "art": "pr_cover",
+     "ssrc": "Sahih al-Bukhari 3729; Sahih Muslim 2449",
      "quotes": [
       {
-       "ar": "أما وإني قد وفيت لكم حقوقكم، فأنا أشهد أن لا إله إلا الله، وأن محمداً رسول الله... والله ما منعني من الإسلام عند محمد في المدينة إلا خوفي أن تظنوا أني إنما أردت أن آكل أموالكم",
-       "en": "Now that I have given you all your rights, I bear witness that there is no god but Allah, and that Muhammad is the Messenger of Allah... By Allah, the only thing that stopped me becoming Muslim in front of Muhammad in Madinah was that I was afraid you would think I only wanted to keep your money.",
-       "by": "Abu al-As ibn al-Rabi', to Quraysh"
+       "ar": "حَدَّثَنِي فَصَدَقَنِي، وَوَعَدَنِي فَوَفَى لِي",
+       "en": "He spoke to me and told me the truth, and he made me a promise and kept it.",
+       "by": "The Prophet ﷺ, about Abu al-As (Sahih al-Bukhari 3729)"
       }
      ],
-     "kid": "Abu al-As took the caravan and everything on it back to Makkah. When he arrived, he gave every person exactly what was theirs. Then he asked: People of Quraysh, does anyone still have money with me that he has not taken? They said: No. May Allah reward you with good for us; we have found you faithful and generous. He said: {q} Then he set off and came to the Prophet ﷺ in Madinah. The Prophet ﷺ welcomed him warmly and gave his wife Zaynab back to him. And the Prophet ﷺ used to say about him: He spoke to me and told me the truth, and he made me a promise and kept it.",
-     "adult": "Abu al-As went on with the camels and what was on them until he reached Makkah. When he arrived, he gave every person with a right his right, then said: people of Quraysh, is there anyone of you who still has wealth with me that he has not taken? They said: no; may Allah reward you with good for us; we have found you faithful and generous. He said: {q} When Allah had given it back to you, and my responsibility for it was finished, I became Muslim. Then he went out until he came to the Messenger of Allah ﷺ, who honoured his coming, and returned his wife to him; and he used to say of him: he spoke to me and told me the truth, and he made me a promise and kept it.",
+     "kid": "One day the Prophet ﷺ was speaking to the people. He talked about his daughter's husband and praised him. He said: {q} What a beautiful thing to hear from the Prophet ﷺ!",
+     "adult": "Al-Miswar ibn Makhramah heard the Prophet ﷺ speak about a son-in-law of his from the clan of Abd Shams, and praise him for how good he had been. He said: {q} The scholars say that this was Abu al-As. The promise, they explain, was the one he made after Badr, to send Zaynab to her father.",
      "word": [
-      "Sidq",
-      "Truthfulness: saying what is true."
+      "Son-in-law",
+      "The husband of someone's daughter."
      ],
-     "think": "The Prophet ﷺ praised Abu al-As for being truthful and keeping his word. Would people say that about you?",
+     "think": "What would you like people to say about you?",
+     "pg": "",
      "from": "abu-al-as",
-     "fi": 5,
+     "fi": 10,
      "fname": "Abu al-As ibn al-Rabi'"
     }
    ],
-   "title": "A new religion, not a betrayal · Everyone paid back",
-   "pg": "374–376"
+   "title": "Together again · He kept his promise to me",
+   "pg": ""
   },
   {
    "from": "maymunah",
@@ -10520,6 +10387,240 @@
    "think": "What do you do when something is left over?"
   },
   {
+   "from": "numan",
+   "fi": 2,
+   "fname": "al-Nu'man ibn Muqarrin al-Muzani",
+   "v": 7,
+   "when": "In Madinah (the year is not told)",
+   "art": "us_cover",
+   "parts": null,
+   "title": "Set her free",
+   "pg": "",
+   "ssrc": "Sahih Muslim 1658",
+   "quotes": [
+    {
+     "ar": "وَإِنِّي لَسَابِعُ إِخْوَةٍ لِي، مَعَ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ. وَمَا لَنَا خَادِمٌ غَيْرُ وَاحِدٍ",
+     "en": "I was the seventh of my brothers, with the Messenger of Allah ﷺ, and we had only one servant.",
+     "by": "Suwayd, al-Nu'man's brother (Sahih Muslim 1658)"
+    },
+    {
+     "ar": "أَعْتِقُوهَا",
+     "en": "Set her free.",
+     "by": "The Prophet ﷺ (Sahih Muslim 1658)"
+    }
+   ],
+   "kid": "al-Nu'man's brother Suwayd said: {q} One day one of the brothers slapped her on the face. The Prophet ﷺ heard about it and said: {q}",
+   "adult": "His brother Suwayd remembered: {q} One of the brothers slapped her, and the Prophet ﷺ heard of it. He said: {q} They said that they had no other servant, so he let her work for them until they could manage without her, and then they had to let her go. Years later, when Suwayd saw someone slap a servant, he was angry and told this story.",
+   "word": [
+    "Servant",
+    "Someone who works in another person's home."
+   ],
+   "think": "How should we treat people who help us?"
+  },
+  {
+   "from": "juwayriyah",
+   "fi": 7,
+   "fname": "Juwayriyah bint al-Harith",
+   "v": 7,
+   "when": "One morning in Madinah",
+   "art": "ib_mat",
+   "parts": null,
+   "title": "Four phrases, three times",
+   "pg": "",
+   "ssrc": "Sahih Muslim 2726; Sunan Abi Dawud 1503",
+   "quotes": [
+    {
+     "ar": "لَمْ تَزَالِي فِي مُصَلَّاكِ هَذَا",
+     "en": "Have you been in this place of prayer of yours all this time?",
+     "by": "The Prophet ﷺ (Sunan Abi Dawud 1503, graded sound)"
+    },
+    {
+     "ar": "سُبْحَانَ اللَّهِ وَبِحَمْدِهِ عَدَدَ خَلْقِهِ، وَرِضَا نَفْسِهِ، وَزِنَةَ عَرْشِهِ، وَمِدَادَ كَلِمَاتِهِ",
+     "en": "Glory and praise be to Allah, as many times as the number of His creation, as much as pleases Him, as heavy as His Throne, and as much as the ink of His words.",
+     "by": "The Prophet ﷺ (Sunan Abi Dawud 1503, graded sound; also Sahih Muslim 2726)"
+    }
+   ],
+   "kid": "Early one morning the Prophet ﷺ left Juwayriyah in her place of prayer. When he came back, the sun was high, and she was still there! He asked: {q} She said yes. He told her that he had said four phrases three times, and they would weigh more than all she had said: {q}",
+   "adult": "The Prophet ﷺ went out after the dawn prayer while she was in her place of prayer, and came back late in the morning to find her still there. He asked: {q} She said yes. He told her that since leaving her he had said four phrases, three times, which would outweigh all that she had said: {q}",
+   "word": [
+    "Dhikr",
+    "Remembering Allah with words of praise."
+   ],
+   "think": "Can you learn these words and say them three times?"
+  },
+  {
+   "from": "thumama",
+   "fi": 1,
+   "fname": "Thumamah ibn Uthal",
+   "v": 7,
+   "when": "In Madinah, about 7 AH",
+   "art": "th_pillar",
+   "parts": [
+    {
+     "v": 7,
+     "when": "In Madinah, about 7 AH",
+     "title": "Tied to a pillar",
+     "art": "th_pillar",
+     "ssrc": "Sahih al-Bukhari 4372; Ibn Hisham 2/638",
+     "quotes": [
+      {
+       "ar": "أَتَدْرُونَ مَنْ أَخَذْتُمْ، هَذَا ثُمَامَةُ بْنُ أُثَالٍ الْحَنَفِيُّ",
+       "en": "Do you know whom you have taken? This is Thumamah ibn Uthal al-Hanafi.",
+       "by": "The Prophet ﷺ, as it is told (Ibn Hisham 2/638)"
+      },
+      {
+       "ar": "اجْمَعُوا مَا كَانَ عِنْدَكُمْ مِنْ طَعَامٍ، فَابْعَثُوا بِهِ إلَيْهِ",
+       "en": "Gather the food that you have, and send it to him.",
+       "by": "The Prophet ﷺ, to his family, as it is told (Ibn Hisham 2/638)"
+      }
+     ],
+     "kid": "Muslim horsemen caught a man on the road. They tied him to a pillar in the mosque. It is told that they did not know who he was. The Prophet ﷺ said: {q} He told them to treat him well. Then he told his family: {q} He sent him camel's milk too, morning and evening.",
+     "adult": "The Prophet ﷺ had sent horsemen towards Najd. They came back with a man of Banu Hanifah and tied him to one of the pillars of the mosque. That much is in al-Bukhari. Ibn Hisham tells more. The horsemen did not know their prisoner, and the Prophet ﷺ said: {q} He told them to treat their prisoner well. Then he went home and said: {q} He also gave orders for the milk of his own camel to be brought to Thumamah in the morning and the evening.",
+     "word": [
+      "Prisoner",
+      "Someone who has been caught and is not free to go."
+     ],
+     "think": "How can you be kind to someone who is not your friend?",
+     "pg": "",
+     "from": "thumama",
+     "fi": 1,
+     "fname": "Thumamah ibn Uthal"
+    },
+    {
+     "v": 7,
+     "when": "The same days",
+     "title": "The same question, three times",
+     "art": "ms_lamp",
+     "ssrc": "Sahih al-Bukhari 4372",
+     "quotes": [
+      {
+       "ar": "مَا عِنْدَكَ يَا ثُمَامَةُ",
+       "en": "What do you have to say, Thumamah?",
+       "by": "The Prophet ﷺ (Sahih al-Bukhari 4372)"
+      },
+      {
+       "ar": "وَإِنْ تُنْعِمْ تُنْعِمْ عَلَى شَاكِرٍ",
+       "en": "And if you are kind, you are kind to someone who is thankful.",
+       "by": "Thumamah (Sahih al-Bukhari 4372)"
+      }
+     ],
+     "kid": "The Prophet ﷺ came to him and asked: {q} Thumamah said he hoped for good. He said: {q} He also said that he could pay money. The next day the Prophet ﷺ asked again. The day after, he asked again!",
+     "adult": "The Prophet ﷺ came out to him and asked: {q} Thumamah answered that he expected good. He said that if he was put to death, his was blood that counted. {q} And if the Prophet ﷺ wanted money, he could ask for what he liked. The Prophet ﷺ left him until the next day and asked again, and then once more the day after. Ibn Hajar says that by the third day Thumamah simply left it to the Prophet's ﷺ beautiful character.",
+     "word": [
+      "Thankful",
+      "Happy for a kindness, and ready to show it."
+     ],
+     "think": "Why do you think the Prophet ﷺ gave him time?",
+     "pg": "",
+     "from": "thumama",
+     "fi": 2,
+     "fname": "Thumamah ibn Uthal"
+    },
+    {
+     "v": 7,
+     "when": "The third day",
+     "title": "Set Thumamah free",
+     "art": "sa_garden",
+     "ssrc": "Sahih al-Bukhari 4372; Sahih Muslim 1764; Sahih Ibn Hibban 1238",
+     "quotes": [
+      {
+       "ar": "أَطْلِقُوا ثُمَامَةَ",
+       "en": "Set Thumamah free.",
+       "by": "The Prophet ﷺ (Sahih al-Bukhari 4372)"
+      },
+      {
+       "ar": "أَشْهَدُ أَنْ لَا إِلَهَ إِلَّا اللهُ، وَأَشْهَدُ أَنَّ مُحَمَّدًا رَسُولُ اللهِ",
+       "en": "I bear witness that there is no god but Allah, and I bear witness that Muhammad is the Messenger of Allah.",
+       "by": "Thumamah (Sahih al-Bukhari 4372)"
+      }
+     ],
+     "kid": "On the third day the Prophet ﷺ said: {q} He did not have to pay anything. He could go home! But Thumamah went to some palm trees near the mosque and washed. Then he came back in and said: {q}",
+     "adult": "On the third day the Prophet ﷺ said: {q} No money was taken and nothing was asked of him. Thumamah went to some palm trees near the mosque, washed his whole body, came back into the mosque and said: {q} Another sound report, in Ibn Hibban, says that the Prophet ﷺ sent him to the garden of Abu Talhah to wash, and that he prayed two rak'ahs.",
+     "word": [
+      "Shahadah",
+      "The words that a person says to become Muslim."
+     ],
+     "think": "He was free to leave. Why do you think he came back?",
+     "pg": "",
+     "from": "thumama",
+     "fi": 3,
+     "fname": "Thumamah ibn Uthal"
+    },
+    {
+     "v": 7,
+     "when": "The same day, in the mosque",
+     "title": "From hate to love",
+     "art": "pr_cover",
+     "ssrc": "Sahih al-Bukhari 4372; Sahih Muslim 1764",
+     "quotes": [
+      {
+       "ar": "وَاللهِ مَا كَانَ عَلَى الْأَرْضِ وَجْهٌ أَبْغَضَ إِلَيَّ مِنْ وَجْهِكَ، فَقَدْ أَصْبَحَ وَجْهُكَ أَحَبَّ الْوُجُوهِ إِلَيَّ",
+       "en": "By Allah, there was no face on earth that I hated more than your face, and now your face is the one I love most of all.",
+       "by": "Thumamah (Sahih al-Bukhari 4372)"
+      },
+      {
+       "ar": "وَاللَّهِ! مَا كَانَ مِنْ دِينٍ أَبْغَضَ إِلَيَّ مِنْ دِينِكَ. فَأَصْبَحَ دِينُكَ أَحَبَّ الدِّينِ كُلِّهِ إِلَيَّ",
+       "en": "By Allah, there was no religion that I hated more than your religion, and now your religion is the one I love most of all.",
+       "by": "Thumamah (Sahih Muslim 1764)"
+      },
+      {
+       "ar": "وَاللهِ مَا كَانَ مِنْ بَلَدٍ أَبْغَضُ إِلَيَّ مِنْ بَلَدِكَ، فَأَصْبَحَ بَلَدُكَ أَحَبَّ الْبِلَادِ إِلَيَّ",
+       "en": "By Allah, there was no town that I hated more than your town, and now your town is the one I love most of all.",
+       "by": "Thumamah (Sahih al-Bukhari 4372)"
+      }
+     ],
+     "kid": "Thumamah told the Prophet ﷺ what was in his heart. {q} Then he said: {q} And then: {q} Three days of kindness had changed him.",
+     "adult": "He turned to the Prophet ﷺ and said three things, one after another. {q} {q} {q} Ibn Hajar says that his hatred turned to love in a single hour, because the Prophet ﷺ had pardoned him and asked for nothing in return. Kindness, he says, takes hatred away and makes love firm.",
+     "word": [
+      "To pardon",
+      "To forgive someone and not punish them."
+     ],
+     "think": "Has kindness ever changed how you feel about someone?",
+     "pg": "",
+     "from": "thumama",
+     "fi": 4,
+     "fname": "Thumamah ibn Uthal"
+    },
+    {
+     "v": 7,
+     "when": "In Makkah",
+     "title": "Not one grain of wheat",
+     "art": "zh_kaaba",
+     "ssrc": "Sahih al-Bukhari 4372; Ibn Hisham 2/639",
+     "quotes": [
+      {
+       "ar": "وَأَنَا أُرِيدُ الْعُمْرَةَ، فَمَاذَا تَرَى",
+       "en": "I was on my way to do umrah. What do you think I should do?",
+       "by": "Thumamah (Sahih al-Bukhari 4372)"
+      },
+      {
+       "ar": "وَلَكِنْ أَسْلَمْتُ مَعَ مُحَمَّدٍ رَسُولِ اللهِ",
+       "en": "But I have become Muslim with Muhammad, the Messenger of Allah.",
+       "by": "Thumamah, in Makkah (Sahih al-Bukhari 4372)"
+      },
+      {
+       "ar": "لَا يَأْتِيكُمْ مِنَ الْيَمَامَةِ حَبَّةُ حِنْطَةٍ حَتَّى يَأْذَنَ فِيهَا النَّبِيُّ",
+       "en": "Not one grain of wheat will come to you from al-Yamamah until the Prophet allows it.",
+       "by": "Thumamah, in Makkah (Sahih al-Bukhari 4372)"
+      }
+     ],
+     "kid": "Thumamah said: {q} The Prophet ﷺ gave him good news and told him to go. In Makkah a man said that he had left his religion. \"No,\" said Thumamah. {q} The people of Makkah were still against the Prophet ﷺ, and they ate the wheat of his land. He said: {q}",
+     "adult": "When the horsemen took him, he had been travelling. He said: {q} The Prophet ﷺ gave him good news and told him to do his umrah. In Makkah someone said to him that he had left his religion. He answered: no. {q} Then he swore by Allah: {q} It is told that Quraysh took hold of him, until one of them said: leave him, for you need al-Yamamah for your food.",
+     "word": [
+      "Umrah",
+      "A visit to the Ka'bah to worship Allah. It can be done at any time of the year."
+     ],
+     "think": "When is it hard to say what you believe?",
+     "pg": "",
+     "from": "thumama",
+     "fi": 5,
+     "fname": "Thumamah ibn Uthal"
+    }
+   ],
+   "title": "Tied to a pillar · The same question, three times · Set Thumamah free · From hate to love · Not one grain of wheat",
+   "pg": ""
+  },
+  {
    "from": "usama",
    "fi": 4,
    "fname": "Usamah ibn Zayd",
@@ -10538,6 +10639,37 @@
     "Helping someone who is sad feel better."
    ],
    "think": "How can you comfort a friend who is sad?"
+  },
+  {
+   "from": "numan",
+   "fi": 3,
+   "fname": "al-Nu'man ibn Muqarrin al-Muzani",
+   "v": 8,
+   "when": "From the Trench to Makkah, 5 to 8 AH",
+   "art": "sd_banner",
+   "parts": null,
+   "title": "A banner for Muzaynah",
+   "pg": "",
+   "ssrc": "Siyar 1/403; al-Maghazi of al-Waqidi 2/800",
+   "quotes": [
+    {
+     "ar": "أَوَّلُ مَشَاهِدِهِ الأَحْزَابُ، وَشَهِدَ بَيْعَةَ الرِّضْوَانِ",
+     "en": "The first battle he was at was the Trench, and he was there at the pledge of al-Ridwan.",
+     "by": "al-Dhahabi (Siyar 1/403)"
+    },
+    {
+     "ar": "لِوَاءٌ مَعَ النّعْمَانِ بْنِ مُقَرّنٍ، وَلِوَاءٌ مَعَ بِلَالِ بْنِ الْحَارِثِ، وَلِوَاءٌ مَعَ عَبْدِ اللهِ بْنِ عَمْرٍو",
+     "en": "One banner with al-Nu'man ibn Muqarrin, one banner with Bilal ibn al-Harith, and one banner with Abdullah ibn Amr.",
+     "by": "al-Waqidi, as it is told (al-Maghazi 2/800)"
+    }
+   ],
+   "kid": "{q} When the Prophet ﷺ went to Makkah in the year 8, a thousand people of Muzaynah went too. It is told that they had three banners: {q}",
+   "adult": "{q} The pledge was the promise made to the Prophet ﷺ under a tree at al-Hudaybiyah. At the conquest of Makkah, al-Waqidi says, Muzaynah came with a thousand men and three banners: {q} Another report gives the banner to a man called Khuza'i.",
+   "word": [
+    "Banner",
+    "A flag that shows a group where to go."
+   ],
+   "think": "What is it like to carry something for your whole team?"
   },
   {
    "from": "abbas",
@@ -11765,63 +11897,80 @@
   },
   {
    "from": "abu-hurayra",
-   "fi": 2,
+   "fi": 3,
    "fname": "Abu Hurayrah",
    "v": 8,
-   "when": "About 7 AH to 10 AH (the book gives no date)",
-   "art": "ah_door",
+   "when": "In Madinah, in the time of the Prophet ﷺ",
+   "art": "ah_milk",
    "parts": [
     {
      "v": 8,
-     "when": "About 7 AH to 10 AH (the book gives no date)",
-     "pg": "480–481",
-     "title": "A dua for his mother",
-     "art": "ah_door",
+     "when": "In Madinah, in the time of the Prophet ﷺ",
+     "title": "A cup of milk for everyone",
+     "art": "ah_milk",
+     "ssrc": "Sahih al-Bukhari 6452",
      "quotes": [
       {
-       "ar": "أبشر يا رسول الله... فقد استجاب الله دعوتك وهدى أم أبي هريرة إلى الإسلام...",
-       "en": "Good news, O Messenger of Allah... Allah has answered your dua, and guided the mother of Abu Hurayrah to Islam...",
-       "by": "Abu Hurayrah"
+       "ar": "الْحَقْ إِلَى أَهْلِ الصُّفَّةِ فَادْعُهُمْ لِي",
+       "en": "Go to the people of the Suffah and call them to me.",
+       "by": "The Prophet ﷺ (Sahih al-Bukhari 6452)"
+      },
+      {
+       "ar": "بَقِيتُ أَنَا وَأَنْتَ",
+       "en": "Only you and I are left.",
+       "by": "The Prophet ﷺ (Sahih al-Bukhari 6452)"
+      },
+      {
+       "ar": "لَا وَالَّذِي بَعَثَكَ بِالْحَقِّ مَا أَجِدُ لَهُ مَسْلَكًا",
+       "en": "No, by the One who sent you with the truth, I have no more room for it!",
+       "by": "Abu Hurayrah (Sahih al-Bukhari 6452)"
       }
      ],
-     "kid": "Abu Hurayrah kept inviting his mother to Islam, because he loved her and wanted good for her, but she ran away from it and turned him away. He would leave her with his heart breaking. One day, when he invited her, she said something terrible about the Prophet ﷺ that hurt him. He went to the Prophet ﷺ crying. He told him what had happened, and asked him to make dua that Allah would turn his mother's heart to Islam. The Prophet ﷺ made dua for her. Abu Hurayrah went home and found the door closed, and heard water splashing. His mother called: Stay where you are, Abu Hurayrah! Then she got dressed and told him to come in, and she said: I bear witness that there is no god but Allah, and that Muhammad is His servant and messenger. Abu Hurayrah ran back to the Prophet ﷺ, crying with joy now, and said: {q}",
-     "adult": "He kept calling her to Islam out of tenderness and kindness to her, and she ran from him and blocked him, and he left her with grief tearing at his heart. One day he called her to faith in Allah and His Messenger, and she said things about the Prophet ﷺ that saddened and pained him. He went to the Messenger of Allah ﷺ weeping. He told him that he had never stopped calling his mother to Islam and she refused him; he had called her today and she had said things about him that he hated to hear; so would he pray to Allah, Mighty and Majestic, to turn the heart of the mother of Abu Hurayrah to Islam. The Prophet ﷺ prayed for her. Abu Hurayrah said that he went home and found the door closed and heard water splashing. When he was about to go in, his mother said: stay where you are, Abu Hurayrah. Then she put on her clothes and told him to come in; he went in and she said: I bear witness that there is no god but Allah, and I bear witness that Muhammad is His servant and His messenger. He went back to the Messenger of Allah ﷺ, weeping now for joy as he had wept an hour before from grief, and said: {q}",
+     "kid": "The Prophet ﷺ saw that Abu Hurayrah was hungry, and smiled. He had one cup of milk. He said: {q} Abu Hurayrah wondered if any would be left for him! But everyone drank until they were full. Then the Prophet ﷺ said: {q} He told him to drink, again and again, until Abu Hurayrah said: {q}",
+     "adult": "The Prophet ﷺ saw in his face what he needed, smiled and took him in. A cup of milk had come as a gift. He said: {q} Abu Hurayrah was troubled, for he had hoped for a drink to give him strength, but he obeyed. He passed the cup from man to man until all had drunk their fill. The Prophet ﷺ smiled: {q} He kept telling him to drink, until he said: {q} Then the Prophet ﷺ praised Allah, said His name and drank what was left.",
      "word": [
-      "Birr",
-      "Being good and kind to your parents."
+      "Share",
+      "To give others some of what you have."
      ],
-     "think": "Abu Hurayrah never gave up on his mother. Who could you make dua for today?",
+     "think": "What could you share, even if you have only a little?",
+     "pg": "",
      "from": "abu-hurayra",
-     "fi": 2,
+     "fi": 3,
      "fname": "Abu Hurayrah"
     },
     {
      "v": 8,
-     "when": "About 7 AH to 10 AH (the book gives no date)",
-     "pg": "481",
-     "title": "Like the sun in his face",
-     "art": "ah_sun",
+     "when": "In Madinah, in the time of the Prophet ﷺ",
+     "title": "A du'a for his mother",
+     "art": "ah_door",
+     "ssrc": "Sahih Muslim 2491; Siyar 2/593",
      "quotes": [
       {
-       "ar": "ما رأيت شيئاً أملح ولا أصبح من رسول الله ﷺ حتى لكأن الشمس تجري في وجهه...",
-       "en": "I have never seen anything more handsome or more radiant than the Messenger of Allah ﷺ. It was as if the sun was moving in his face...",
-       "by": "Abu Hurayrah"
+       "ar": "اللَّهُمَّ! اهْدِ أُمَّ أَبِي هُرَيْرَةَ",
+       "en": "O Allah, guide the mother of Abu Hurayrah.",
+       "by": "The Prophet ﷺ (Sahih Muslim 2491)"
+      },
+      {
+       "ar": "اللَّهُمَّ حَبِّبْ عُبَيْدَكَ هَذَا وَأُمَّهُ إِلَى عِبَادِكَ المُؤْمِنِيْنَ، وَحَبِّبْهُمْ إِلَيْهِمَا",
+       "en": "O Allah, make this little servant of Yours and his mother loved by Your believing servants, and make them loved by the two of them.",
+       "by": "The Prophet ﷺ (Siyar 2/593, graded good)"
       }
      ],
-     "kid": "Abu Hurayrah loved the Prophet ﷺ with a love that filled every part of him. He could never look at him enough. He said: {q} He always thanked Allah for letting him be the Prophet's ﷺ companion. He used to say: Praise be to Allah who guided Abu Hurayrah to Islam. Praise be to Allah who taught Abu Hurayrah the Qur'an. Praise be to Allah who blessed Abu Hurayrah with the company of Muhammad ﷺ.",
-     "adult": "Abu Hurayrah loved the Messenger ﷺ with a love that mixed with his flesh and blood. He could not have enough of looking at him, and said: {q} (Amlah means more handsome; asbah, brighter and more radiant.) He used to praise Allah, blessed and exalted, for the favour of the company of His Prophet and following his religion, saying: praise be to Allah who guided Abu Hurayrah to Islam; praise be to Allah who taught Abu Hurayrah the Qur'an; praise be to Allah who favoured Abu Hurayrah with the company of Muhammad ﷺ.",
+     "kid": "Abu Hurayrah asked his mother to become a Muslim, but she said no. One day he came to the Prophet ﷺ in tears. The Prophet ﷺ prayed: {q} Abu Hurayrah went home. His mother had washed, and she said that she believed! This time he cried because he was so happy. Then the Prophet ﷺ prayed: {q}",
+     "adult": "His mother kept refusing Islam, and one day she said something about the Prophet ﷺ that hurt him. He came weeping and asked for a prayer for her: {q} He went home glad and heard the sound of water behind the door. She had washed and dressed, and she opened the door and said the testimony of faith. He went back weeping for joy, and asked that the believers should love them both. The Prophet ﷺ prayed: {q}",
      "word": [
-      "Hamd",
-      "Praise: thanking Allah for His gifts, as in alhamdulillah."
+      "Guide",
+      "To show the right way."
      ],
-     "think": "Abu Hurayrah thanked Allah for three special gifts. What three gifts would you thank Allah for?",
+     "think": "Who would you like to pray for today?",
+     "pg": "",
      "from": "abu-hurayra",
-     "fi": 3,
+     "fi": 4,
      "fname": "Abu Hurayrah"
     }
    ],
-   "title": "A dua for his mother · Like the sun in his face",
-   "pg": "480–481"
+   "title": "A cup of milk for everyone · A du'a for his mother",
+   "pg": ""
   },
   {
    "from": "ibn-umar",
@@ -11934,33 +12083,34 @@
   },
   {
    "from": "juwayriyah",
-   "fi": 3,
+   "fi": 8,
    "fname": "Juwayriyah bint al-Harith",
    "v": 8,
-   "when": "About 6 AH to 11 AH (in the Prophet's ﷺ lifetime)",
-   "art": "ib_mat",
+   "when": "A Friday in Madinah",
+   "art": "sd_bowl",
    "parts": null,
-   "title": "Four words, three times",
+   "title": "Not only on Friday",
    "pg": "",
+   "ssrc": "Sahih al-Bukhari 1985 and 1986",
    "quotes": [
     {
-     "ar": "مَا زِلْتِ عَلَى الحَالِ الَّتِي فَارَقْتُكِ عَلَيْهَا؟",
-     "en": "Are you still as you were when I left you?",
-     "by": "The Prophet ﷺ (Sahih Muslim 2726)"
+     "ar": "أَصُمْتِ أَمْسِ",
+     "en": "Did you fast yesterday?",
+     "by": "The Prophet ﷺ, to Juwayriyah (Sahih al-Bukhari 1986)"
     },
     {
-     "ar": "سُبْحَانَ اللَّهِ وَبِحَمْدِهِ، عَدَدَ خَلْقِهِ وَرِضَا نَفْسِهِ وَزِنَةَ عَرْشِهِ وَمِدَادَ كَلِمَاتِهِ",
-     "en": "Glory be to Allah, and praise be to Him, as many times as the number of His creation, as much as pleases Him, as heavy as His Throne, and as much as the ink of His words.",
-     "by": "The Prophet ﷺ (Sahih Muslim 2726)"
+     "ar": "لَا يَصُومَنَّ أَحَدُكُمْ يَوْمَ الْجُمُعَةِ إِلَّا يَوْمًا قَبْلَهُ أَوْ بَعْدَهُ",
+     "en": "None of you should fast on Friday, unless with a day before it or after it.",
+     "by": "The Prophet ﷺ (Sahih al-Bukhari 1985)"
     }
    ],
-   "kid": "One morning, after the Fajr prayer, the Prophet ﷺ left Juwayriyah sitting in her prayer place, remembering Allah. When he came back late in the morning, she was still there! He asked: {q} She said yes. He said that after leaving her he had said four phrases three times, and they would weigh more than everything she had said since morning: {q}",
-   "adult": "The Prophet ﷺ left Juwayriyah early one morning after Fajr while she sat at her place of prayer, and came back after the sun was well up to find her still sitting there. He said: {q} She said yes. He said: after leaving you I said four phrases three times which, if weighed against all you have said since this morning, would outweigh it: {q}",
+   "kid": "One Friday Juwayriyah was fasting. The Prophet ﷺ asked: {q} She said no. Would she fast the next day? No again. So he told her to stop her fast and eat. He taught the Muslims: {q}",
+   "adult": "The Prophet ﷺ came to her on a Friday when she was fasting. He asked: {q} She said no. He asked if she wanted to fast the next day, and she said no, so he told her to break her fast. Abu Hurayrah heard him give the rule: {q}",
    "word": [
-    "Dhikr",
-    "Remembering Allah with words like SubhanAllah."
+    "Fast",
+    "To stop eating and drinking from dawn to sunset, for Allah."
    ],
-   "think": "Short words of dhikr can be very heavy with reward. Can you learn the four phrases the Prophet ﷺ taught?"
+   "think": "What do you like to do on Fridays?"
   },
   {
    "from": "safiyyah-h",
@@ -12777,53 +12927,106 @@
   },
   {
    "from": "abu-hurayra",
-   "fi": 4,
+   "fi": 5,
    "fname": "Abu Hurayrah",
    "v": 9,
-   "when": "About 7 AH to 10 AH (the book gives no date)",
-   "art": "ah_milk",
-   "parts": null,
-   "title": "A cup of milk for everyone",
-   "pg": "483–484",
-   "quotes": [
+   "when": "In Madinah, in the time of the Prophet ﷺ",
+   "art": "sd_jubba",
+   "parts": [
     {
-     "ar": "أبو هريرة؟!",
-     "en": "Abu Hurayrah?!",
-     "by": "The Prophet ﷺ"
+     "v": 9,
+     "when": "In Madinah, in the time of the Prophet ﷺ",
+     "title": "Spread out your cloak",
+     "art": "sd_jubba",
+     "ssrc": "Sahih al-Bukhari 119",
+     "quotes": [
+      {
+       "ar": "ابْسُطْ رِدَاءَكَ",
+       "en": "Spread out your cloak.",
+       "by": "The Prophet ﷺ (Sahih al-Bukhari 119)"
+      },
+      {
+       "ar": "فَمَا نَسِيتُ شَيْئًا بَعْدَهُ",
+       "en": "I have not forgotten anything since then.",
+       "by": "Abu Hurayrah (Sahih al-Bukhari 119)"
+      }
+     ],
+     "kid": "Abu Hurayrah told the Prophet ﷺ that he heard many things from him, but forgot them. The Prophet ﷺ said: {q} He moved his hands as if he was putting something in it. Then he told him to gather it up. Abu Hurayrah said: {q}",
+     "adult": "He said that he heard many hadith and forgot them. The Prophet ﷺ said: {q} He made a scooping movement with his hands and told him to gather the cloak to himself. Abu Hurayrah said: {q}",
+     "word": [
+      "Hadith",
+      "A report of what the Prophet ﷺ said or did."
+     ],
+     "think": "What helps you to remember what you learn?",
+     "pg": "",
+     "from": "abu-hurayra",
+     "fi": 5,
+     "fname": "Abu Hurayrah"
     },
     {
-     "ar": "يا أبا هريرة انطلق إلى أهل الصفة، فادعهم",
-     "en": "Abu Hurayrah, go to the people of the Suffa, and invite them.",
-     "by": "The Prophet ﷺ"
-    },
-    {
-     "ar": "خذ يا أبا هريرة فأعطهم",
-     "en": "Take it, Abu Hurayrah, and give it to them.",
-     "by": "The Prophet ﷺ"
-    },
-    {
-     "ar": "بقيت أنا وأنت",
-     "en": "Only you and I are left.",
-     "by": "The Prophet ﷺ"
-    },
-    {
-     "ar": "فاشرب",
-     "en": "Then drink.",
-     "by": "The Prophet ﷺ"
-    },
-    {
-     "ar": "والذي بعثك بالحق لا أجد له مساغاً...",
-     "en": "By the One who sent you with the truth, I can find no more room for it...",
-     "by": "Abu Hurayrah"
+     "v": 9,
+     "when": "Ramadan, in the time of the Prophet ﷺ",
+     "title": "A visitor in the night",
+     "art": "ab_sacks",
+     "ssrc": "Sahih al-Bukhari 2311",
+     "quotes": [
+      {
+       "ar": "إِذَا أَوَيْتَ إِلَى فِرَاشِكَ فَاقْرَأْ آيَةَ الْكُرْسِيِّ",
+       "en": "When you go to your bed, recite Ayat al-Kursi.",
+       "by": "The night visitor (Sahih al-Bukhari 2311)"
+      },
+      {
+       "ar": "أَمَا إِنَّهُ قَدْ صَدَقَكَ وَهُوَ كَذُوبٌ",
+       "en": "This time he told you the truth, though he is a great liar.",
+       "by": "The Prophet ﷺ (Sahih al-Bukhari 2311)"
+      }
+     ],
+     "kid": "Abu Hurayrah guarded the food given as zakah. At night someone came to take some! Abu Hurayrah caught him, but he said he was poor, so Abu Hurayrah let him go. He came back again and again. The third time he said: {q} He said that Allah would keep him safe until morning. The Prophet ﷺ said: {q} The visitor was a shaytan!",
+     "adult": "The Prophet ﷺ put him in charge of the zakah of Ramadan. A visitor came at night to take food, pleaded that he was poor, and was let go. Each morning the Prophet ﷺ told him that the man had lied and would return. The third time the visitor offered some useful words in return for his freedom: {q} With it, he said, a guardian from Allah would stay until morning and no shaytan would come near. The Prophet ﷺ said: {q} Then he told him that the visitor had been a shaytan.",
+     "word": [
+      "Ayat al-Kursi",
+      "The Verse of the Throne, in Surat al-Baqarah."
+     ],
+     "think": "What do you recite before you sleep?",
+     "pg": "",
+     "from": "abu-hurayra",
+     "fi": 6,
+     "fname": "Abu Hurayrah"
     }
    ],
-   "kid": "Because Abu Hurayrah spent all his time learning, he was often very, very hungry. Sometimes he even asked a companion about a verse of the Qur'an that he already knew, hoping they would take him home and feed him. One day he was so hungry that he tied a stone to his tummy and sat by the road. Abu Bakr passed, and Abu Hurayrah asked him about a verse, but he did not invite him. Then Umar passed, and the same thing happened. Then the Prophet ﷺ passed, and he knew at once how hungry Abu Hurayrah was. He called him: {q} He took him home, where there was a cup of milk that someone had sent. He said: {q} Abu Hurayrah worried: what will one cup do for all the people of the Suffa? He had hoped for a drink himself! But he invited them, and the Prophet ﷺ said: {q} He passed the cup to each man, and each drank until he was full, until they had all drunk. Then the Prophet ﷺ smiled and said: {q} He said: {q} Abu Hurayrah drank. Drink, the Prophet ﷺ kept saying, and he kept drinking, until he said: {q} Then the Prophet ﷺ took the cup and drank what was left.",
-   "adult": "Because he gave himself to knowledge and to the gatherings of the Messenger of Allah, Abu Hurayrah suffered hunger and hardship such as no one else suffered. He said of himself that hunger grew so hard on him that he would ask one of the Companions about a verse of the Qur'an that he knew better than they did, so that he would take him home with him and feed him. One day his hunger was so severe that he tied a stone to his stomach and sat on the Companions' road. Abu Bakr passed, and he asked him about a verse of the Book of Allah, asking only so that he would invite him, and he did not invite him. Then Umar ibn al-Khattab passed and he asked him about a verse, and he did not invite him either. Then the Messenger of Allah ﷺ passed, recognised his hunger, and said: {q} He said: at your service, O Messenger of Allah, and followed him. He went into the house with him, and the Prophet found a cup of milk and asked his family where it had come from; they said so-and-so had sent it to him. He said: {q} (The people of the Suffa were guests of Allah, poor Muslims with no family, children or wealth, who sat on the Suffa, a shaded place in the Mosque of the Messenger ﷺ.) Abu Hurayrah was troubled that he was sent to invite them, and said to himself: what will this milk do among the people of the Suffa? He had hoped to have a drink from it to strengthen himself before going to them. He went and invited them, and they came; when they sat with the Messenger of Allah he said: {q} He began giving it to a man who drank until he was satisfied, until they had all drunk. He passed the cup to the Messenger of Allah ﷺ, who raised his head to him smiling and said: {q} He said: you speak the truth, O Messenger of Allah. He said: {q} and he drank. Then he said drink, and he drank, and he kept saying drink, until he said: {q} He took the cup and drank what was left.",
-   "word": [
-    "Ahl al-Suffa",
-    "The people of the Suffa: poor Muslims who lived in a shaded part of the Prophet's ﷺ mosque."
+   "title": "Spread out your cloak · A visitor in the night",
+   "pg": ""
+  },
+  {
+   "from": "juwayriyah",
+   "fi": 9,
+   "fname": "Juwayriyah bint al-Harith",
+   "v": 9,
+   "when": "A day with little food",
+   "art": "ar_food",
+   "parts": null,
+   "title": "The gift of meat",
+   "pg": "",
+   "ssrc": "Sahih Muslim 1073; Musnad Ahmad 27420",
+   "quotes": [
+    {
+     "ar": "هَلْ مِنْ طَعَامٍ",
+     "en": "Is there any food?",
+     "by": "The Prophet ﷺ (Sahih Muslim 1073)"
+    },
+    {
+     "ar": "فَقَرِّبِيهِ فَقَدْ بَلَغَتْ مَحِلَّهَا",
+     "en": "Then bring it near, for it has reached its place.",
+     "by": "The Prophet ﷺ (Musnad Ahmad 27420, graded sound; also Sahih Muslim 1073)"
+    }
    ],
-   "think": "Abu Hurayrah was hungry, but he still did as he was asked and served the others first. What happened in the end?"
+   "kid": "The Prophet ﷺ came home and asked: {q} There was only a piece of meat on a bone. It had been given as charity to a woman of her house, and the Prophet ﷺ did not eat charity. But he said: {q} The charity had reached the woman, and now it was her gift!",
+   "adult": "The Prophet ﷺ asked her: {q} She said that there was only a bone with meat, which a freed woman of hers had been given as charity. The Prophet ﷺ did not eat charity, but he said: {q} Once it had reached the one it was meant for, it was hers, and what she shared of it was a gift.",
+   "word": [
+    "Charity",
+    "What we give to people in need, for Allah."
+   ],
+   "think": "What gift could you share with your family?"
   },
   {
    "from": "abu-ubayda",
@@ -14566,6 +14769,58 @@
    ],
    "title": "Three liars · The Abna' of Yemen · The Prophet's ﷺ letters · Fayruz's cousin Azad · Azad's plan · The night",
    "pg": "448–453"
+  },
+  {
+   "from": "numan",
+   "fi": 4,
+   "fname": "al-Nu'man ibn Muqarrin al-Muzani",
+   "v": 10,
+   "when": "In Madinah (the year is not told)",
+   "art": "ub_tents",
+   "parts": null,
+   "title": "Be fair, even in war",
+   "pg": "",
+   "ssrc": "Sahih Muslim 1731",
+   "quotes": [
+    {
+     "ar": "اغْزُوا وَلَا تَغُلُّوا وَلَا تَغْدِرُوا وَلَا تَمْثُلُوا وَلَا تَقْتُلُوا وَلِيدًا",
+     "en": "Fight, but do not steal from what is won, do not break your word, do not cut up the bodies of the dead, and do not kill a child.",
+     "by": "The Prophet ﷺ (Sahih Muslim 1731)"
+    }
+   ],
+   "kid": "When the Prophet ﷺ sent out an army, he gave its leader rules, so that they would be fair. al-Nu'man learned these rules and taught them to others. {q}",
+   "adult": "The Prophet ﷺ used to tell every leader of an army to fear Allah and to be good to those with him. Then he said: {q} These words are from the Companion Buraydah, and Muslim says that al-Nu'man passed on the like of them too. One day he would be a leader himself.",
+   "word": [
+    "Fair",
+    "Doing what is right for everyone, even for an enemy."
+   ],
+   "think": "Why are rules needed even when people fight?"
+  },
+  {
+   "from": "nuaym",
+   "fi": 8,
+   "fname": "Nu'aym ibn Mas'ud",
+   "v": 10,
+   "when": "Madinah, about 10 AH, and after",
+   "art": "ub_letter",
+   "parts": null,
+   "title": "Messengers are kept safe",
+   "pg": "",
+   "ssrc": "Musnad Ahmad 15989; Sunan Abi Dawud 2761; al-Isti'ab 4/1509; al-Isabah 6/363",
+   "quotes": [
+    {
+     "ar": "أَنَّ الرُّسُلَ لَا تُقْتَلُ",
+     "en": "that messengers are not killed",
+     "by": "The Prophet ﷺ (Musnad Ahmad 15989, graded sound; also in Sunan Abi Dawud 2761)"
+    }
+   ],
+   "kid": "A man called Musaylimah falsely said that he was a prophet. He sent two men with a letter. Nu'aym heard what the Prophet ﷺ said to them. They had said something very wrong, but the Prophet ﷺ kept to the rule {q}. So they were safe. Nu'aym told this to his son Salamah, and we still learn from it today.",
+   "adult": "Musaylimah falsely claimed to be a prophet, and two men brought his letter. The Prophet ﷺ asked what they themselves said, and they answered that they said the same as he did. Nu'aym heard the Prophet ﷺ tell them that they would have been put to death, were it not for the rule {q}. So they were not harmed. Nu'aym passed this hadith on to his son Salamah. He lived in Madinah after that. Some books say he died in the time of Uthman, and others say at the start of the time of Ali.",
+   "word": [
+    "Messenger",
+    "Someone who carries a message from one person to another."
+   ],
+   "think": "Why should a messenger be kept safe?"
   },
   {
    "from": "uqbah",

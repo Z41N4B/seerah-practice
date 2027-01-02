@@ -5,439 +5,474 @@
  "born": -21,
  "died": 58,
  "rad": "رضي الله عنه",
- "pages": "479–488",
+ "src": "From Sahih al-Bukhari, Sahih Muslim, Jami' al-Tirmidhi, al-Adab al-Mufrad and Siyar A'lam al-Nubala",
+ "tnote": "Written from the classical books, in simple words: Sahih al-Bukhari (118, 119, 1178, 2311, 2530, 2531, 2827, 5441 and 6452), Sahih Muslim (877, 1665 and 2491), Jami' al-Tirmidhi (3836 and 3840, both graded good), al-Adab al-Mufrad of al-Bukhari (14, graded good), al-Mu'jam al-Awsat of al-Tabarani (1429, graded good), Siyar A'lam al-Nubala (volume 2, pages 578–632), al-Tabaqat of Ibn Sa'd (volume 4, pages 242–254) and al-Isabah of Ibn Hajar. The test that Marwan set him, and his weeping in his last illness, have gaps or unknown people in their chains, so they are told as they have been passed down. The books disagree about his own name and his father's; many scholars prefer Abd al-Rahman ibn Sakhr. They give 57, 58 or 59 AH for his death, and Ibn Hajar prefers 57. His age, 78, comes from later historians, so his year of birth is worked out. Most of the scenes in Madinah have no date in the books, so their order is a guess.",
  "cover": {
   "art": "ah_cover",
-  "kid": "Meet Abu Hurayrah! Everyone in the Muslim world knows his name, because he remembered more hadiths of the Prophet ﷺ than anyone. He came from the tribe of Daws, he was poor and often very hungry, and he loved the Prophet ﷺ with all his heart. The historians said: {q} Come and follow his story, one scene at a time.",
-  "adult": "There is no doubt that you know this shining star among the Companions of the Messenger of Allah ﷺ; is there anyone in the Ummah of Islam who does not know Abu Hurayrah? At the head of the chapter are the words of the historians: {q}",
+  "quotes": [],
+  "kid": "Meet Abu Hurayrah! His name means father of the little cat. He was poor and often hungry, but he stayed close to the Prophet ﷺ and remembered his words for all of us. Come and follow his story.",
+  "adult": "Abu Hurayrah came from the tribe of Daws, in the south of Arabia, and reached the Prophet ﷺ at Khaybar in 7 AH. He lived among the poor in the mosque, kept close to the Prophet ﷺ, and passed on more hadith than any other Companion.",
   "facts": [
    "From the tribe of Daws",
-   "Called Abu Hurayrah, \"father of the kitten\"",
-   "Remembered over 1,600 hadiths",
-   "Book pages 479–488"
-  ],
-  "quotes": [
-   {
-    "ar": "حفظ أبو هريرة لأمة الإسلام ما يزيد على ألف وستمائة حديث من أحاديث رسول الله",
-    "en": "Abu Hurayrah preserved for the Ummah of Islam more than one thousand six hundred hadiths of the Messenger of Allah.",
-    "by": "The historians (at the head of the chapter)"
-   }
+   "Named after a little cat",
+   "Lived among the poor in the mosque",
+   "Passed on the most hadith"
   ]
  },
  "scenes": [
   {
-   "v": 7,
-   "when": "About 7 AH (the book says six years after the Hijra)",
-   "pg": "480",
-   "title": "From the land of Daws",
-   "art": "ah_hills",
-   "kid": "Abu Hurayrah became Muslim through al-Tufayl ibn Amr al-Dawsi, in the land of his tribe, Daws. He stayed there until about six years after the Hijra, when he came to Madinah with a group of his people to see the Prophet ﷺ. From then on, this young man of Daws gave himself completely to serving the Prophet ﷺ and being with him. He lived in the mosque, learning from the Prophet ﷺ and praying behind him. He had no wife and no children, only an old mother who still worshipped idols.",
-   "adult": "Abu Hurayrah became Muslim at the hands of al-Tufayl ibn Amr al-Dawsi (whose story is on page 15 of the book), and he stayed in the land of his people, Daws, until six years after the Hijra, when he came with a delegation of his people to the Messenger of Allah ﷺ in Madinah. The young man of Daws devoted himself to serving and accompanying the Messenger of Allah ﷺ: he took the Mosque as his home, the Prophet as his teacher and imam, for in the Prophet's lifetime he had neither wife nor child. He only had an old mother who persisted in shirk.",
-   "word": [
-    "Wafd",
-    "A delegation: a group of people sent together to meet someone."
-   ],
-   "think": "Abu Hurayrah chose to live in the mosque near the Prophet ﷺ. Why do you think he did that?"
-  },
-  {
-   "v": 7,
-   "when": "About 7 AH (worked out)",
-   "pg": "479–480",
-   "title": "The father of the kitten",
+   "v": -10,
+   "when": "In the land of Daws, before Islam",
+   "title": "The little cat",
    "art": "ah_kitten",
-   "quotes": [],
-   "kid": "Why was he called Abu Hurayrah, the father of the kitten? When he was a boy he had a little kitten that he played with, so his friends called him Abu Hurayrah, and the name stuck. When he grew close to the Prophet ﷺ, the Prophet ﷺ often called him Abu Hirr, father of the cat, to be friendly and kind. Abu Hurayrah loved that name best, because his beloved, the Messenger of Allah ﷺ, called him by it.",
-   "adult": "His kunya was Abu Hurayrah because as a child he had a small kitten he played with, so his friends called him Abu Hurayrah, and it spread and became known until it outweighed his name. When his ties with the Messenger of Allah ﷺ grew strong, he often called him Abu Hirr, out of friendliness and affection, and he came to prefer Abu Hirr to Abu Hurayrah, saying that his beloved, the Messenger of Allah, called him by it.",
-   "word": [
-    "Kunya",
-    "A name like Abu Hurayrah or Umm Salamah, \"father of\" or \"mother of\" someone or something."
+   "ssrc": "Jami' al-Tirmidhi 3840",
+   "quotes": [
+    {
+     "ar": "كُنْتُ أَرْعَى غَنَمَ أَهْلِي، فَكَانَتْ لِي هُرَيْرَةٌ صَغِيرَةٌ فَكُنْتُ أَضَعُهَا بِاللَّيْلِ فِي شَجَرَةٍ، فَإِذَا كَانَ النَّهَارُ ذَهَبْتُ بِهَا مَعِي فَلَعِبْتُ بِهَا فَكَنَّوْنِي أَبَا هُرَيْرَةَ",
+     "en": "I used to look after my family's sheep, and I had a little cat. At night I put her in a tree, and by day I took her with me and played with her. So they called me Abu Hurayrah.",
+     "by": "Abu Hurayrah (al-Tirmidhi 3840, graded good)"
+    }
    ],
-   "think": "The Prophet ﷺ gave Abu Hurayrah a friendly nickname. How do kind nicknames make people feel?"
+   "kid": "Abu Hurayrah looked after sheep for his family. Someone asked him how he got his name. He said: {q}",
+   "adult": "His own name is disputed, for everyone knew him by his nickname, father of the little cat. Asked how he came by it, he said: {q} The Prophet ﷺ also called him Abu Hirr, father of the cat.",
+   "word": [
+    "Nickname",
+    "A name that friends or family give you."
+   ],
+   "think": "How would you look after a little animal?",
+   "pg": ""
+  },
+  {
+   "v": 7,
+   "when": "On the road to the Prophet ﷺ, 7 AH",
+   "title": "The long night on the road",
+   "art": "ah_hills",
+   "ssrc": "Sahih al-Bukhari 2530, 2531 and 2827",
+   "quotes": [
+    {
+     "ar": "يَا لَيْلَةً مِنْ طُولِهَا وَعَنَائِهَا … عَلَى أَنَّهَا مِنْ دَارَةِ الْكُفْرِ نَجَّتِ",
+     "en": "What a long and weary night! Yet it brought me out of the land of unbelief.",
+     "by": "Abu Hurayrah (Sahih al-Bukhari 2531)"
+    },
+    {
+     "ar": "هُوَ حُرٌّ لِوَجْهِ اللهِ",
+     "en": "He is free, for the sake of Allah.",
+     "by": "Abu Hurayrah (Sahih al-Bukhari 2531)"
+    }
+   ],
+   "kid": "Abu Hurayrah left his land to become a Muslim. The road was long, and he said: {q} His servant was parted from him on the way. Abu Hurayrah gave his promise to the Prophet ﷺ, and then the servant came! Abu Hurayrah said: {q}",
+   "adult": "He set out wishing for Islam, and came to the Prophet ﷺ at Khaybar after it had been opened. On the road he said: {q} He and his slave had been parted on the way. He had given his pledge and was with the Prophet ﷺ when the man appeared, and the Prophet ﷺ said: here is your servant. He answered: {q}",
+   "word": [
+    "Free",
+    "Not owned by anyone."
+   ],
+   "think": "What long journey was worth it for you?",
+   "pg": ""
+  },
+  {
+   "v": 7,
+   "when": "In the mosque in Madinah",
+   "title": "Hungry in the mosque",
+   "art": "ab_mosque",
+   "ssrc": "Sahih al-Bukhari 6452",
+   "quotes": [
+    {
+     "ar": "وَأَهْلُ الصُّفَّةِ أَضْيَافُ الْإِسْلَامِ",
+     "en": "The people of the Suffah were the guests of Islam.",
+     "by": "Abu Hurayrah (Sahih al-Bukhari 6452)"
+    },
+    {
+     "ar": "وَإِنْ كُنْتُ لَأَشُدُّ الْحَجَرَ عَلَى بَطْنِي مِنَ الْجُوعِ",
+     "en": "I used to tie a stone on my stomach because of hunger.",
+     "by": "Abu Hurayrah (Sahih al-Bukhari 6452)"
+    }
+   ],
+   "kid": "Some poor Muslims had no home and no family near. They stayed in a part of the mosque called the Suffah. {q} Abu Hurayrah stayed with them, and he was often very hungry. He said: {q}",
+   "adult": "In Madinah he lived among the poor in the Prophet's ﷺ mosque. He said of them: {q} They had no family, no wealth and no one to go to. When charity came, the Prophet ﷺ sent it all to them, and when a gift came he shared it with them. Of his own hunger he said: {q}",
+   "word": [
+    "Suffah",
+    "A place in the Prophet's ﷺ mosque where poor Muslims stayed."
+   ],
+   "think": "How can you help someone who is hungry?",
+   "pg": ""
   },
   {
    "v": 8,
-   "when": "About 7 AH to 10 AH (the book gives no date)",
-   "pg": "480–481",
-   "title": "A dua for his mother",
+   "when": "In Madinah, in the time of the Prophet ﷺ",
+   "title": "A cup of milk for everyone",
+   "art": "ah_milk",
+   "ssrc": "Sahih al-Bukhari 6452",
+   "quotes": [
+    {
+     "ar": "الْحَقْ إِلَى أَهْلِ الصُّفَّةِ فَادْعُهُمْ لِي",
+     "en": "Go to the people of the Suffah and call them to me.",
+     "by": "The Prophet ﷺ (Sahih al-Bukhari 6452)"
+    },
+    {
+     "ar": "بَقِيتُ أَنَا وَأَنْتَ",
+     "en": "Only you and I are left.",
+     "by": "The Prophet ﷺ (Sahih al-Bukhari 6452)"
+    },
+    {
+     "ar": "لَا وَالَّذِي بَعَثَكَ بِالْحَقِّ مَا أَجِدُ لَهُ مَسْلَكًا",
+     "en": "No, by the One who sent you with the truth, I have no more room for it!",
+     "by": "Abu Hurayrah (Sahih al-Bukhari 6452)"
+    }
+   ],
+   "kid": "The Prophet ﷺ saw that Abu Hurayrah was hungry, and smiled. He had one cup of milk. He said: {q} Abu Hurayrah wondered if any would be left for him! But everyone drank until they were full. Then the Prophet ﷺ said: {q} He told him to drink, again and again, until Abu Hurayrah said: {q}",
+   "adult": "The Prophet ﷺ saw in his face what he needed, smiled and took him in. A cup of milk had come as a gift. He said: {q} Abu Hurayrah was troubled, for he had hoped for a drink to give him strength, but he obeyed. He passed the cup from man to man until all had drunk their fill. The Prophet ﷺ smiled: {q} He kept telling him to drink, until he said: {q} Then the Prophet ﷺ praised Allah, said His name and drank what was left.",
+   "word": [
+    "Share",
+    "To give others some of what you have."
+   ],
+   "think": "What could you share, even if you have only a little?",
+   "pg": ""
+  },
+  {
+   "v": 8,
+   "when": "In Madinah, in the time of the Prophet ﷺ",
+   "title": "A du'a for his mother",
    "art": "ah_door",
+   "ssrc": "Sahih Muslim 2491; Siyar 2/593",
    "quotes": [
     {
-     "ar": "أبشر يا رسول الله... فقد استجاب الله دعوتك وهدى أم أبي هريرة إلى الإسلام...",
-     "en": "Good news, O Messenger of Allah... Allah has answered your dua, and guided the mother of Abu Hurayrah to Islam...",
-     "by": "Abu Hurayrah"
-    }
-   ],
-   "kid": "Abu Hurayrah kept inviting his mother to Islam, because he loved her and wanted good for her, but she ran away from it and turned him away. He would leave her with his heart breaking. One day, when he invited her, she said something terrible about the Prophet ﷺ that hurt him. He went to the Prophet ﷺ crying. He told him what had happened, and asked him to make dua that Allah would turn his mother's heart to Islam. The Prophet ﷺ made dua for her. Abu Hurayrah went home and found the door closed, and heard water splashing. His mother called: Stay where you are, Abu Hurayrah! Then she got dressed and told him to come in, and she said: I bear witness that there is no god but Allah, and that Muhammad is His servant and messenger. Abu Hurayrah ran back to the Prophet ﷺ, crying with joy now, and said: {q}",
-   "adult": "He kept calling her to Islam out of tenderness and kindness to her, and she ran from him and blocked him, and he left her with grief tearing at his heart. One day he called her to faith in Allah and His Messenger, and she said things about the Prophet ﷺ that saddened and pained him. He went to the Messenger of Allah ﷺ weeping. He told him that he had never stopped calling his mother to Islam and she refused him; he had called her today and she had said things about him that he hated to hear; so would he pray to Allah, Mighty and Majestic, to turn the heart of the mother of Abu Hurayrah to Islam. The Prophet ﷺ prayed for her. Abu Hurayrah said that he went home and found the door closed and heard water splashing. When he was about to go in, his mother said: stay where you are, Abu Hurayrah. Then she put on her clothes and told him to come in; he went in and she said: I bear witness that there is no god but Allah, and I bear witness that Muhammad is His servant and His messenger. He went back to the Messenger of Allah ﷺ, weeping now for joy as he had wept an hour before from grief, and said: {q}",
-   "word": [
-    "Birr",
-    "Being good and kind to your parents."
-   ],
-   "think": "Abu Hurayrah never gave up on his mother. Who could you make dua for today?"
-  },
-  {
-   "v": 8,
-   "when": "About 7 AH to 10 AH (the book gives no date)",
-   "pg": "481",
-   "title": "Like the sun in his face",
-   "art": "ah_sun",
-   "quotes": [
+     "ar": "اللَّهُمَّ! اهْدِ أُمَّ أَبِي هُرَيْرَةَ",
+     "en": "O Allah, guide the mother of Abu Hurayrah.",
+     "by": "The Prophet ﷺ (Sahih Muslim 2491)"
+    },
     {
-     "ar": "ما رأيت شيئاً أملح ولا أصبح من رسول الله ﷺ حتى لكأن الشمس تجري في وجهه...",
-     "en": "I have never seen anything more handsome or more radiant than the Messenger of Allah ﷺ. It was as if the sun was moving in his face...",
-     "by": "Abu Hurayrah"
+     "ar": "اللَّهُمَّ حَبِّبْ عُبَيْدَكَ هَذَا وَأُمَّهُ إِلَى عِبَادِكَ المُؤْمِنِيْنَ، وَحَبِّبْهُمْ إِلَيْهِمَا",
+     "en": "O Allah, make this little servant of Yours and his mother loved by Your believing servants, and make them loved by the two of them.",
+     "by": "The Prophet ﷺ (Siyar 2/593, graded good)"
     }
    ],
-   "kid": "Abu Hurayrah loved the Prophet ﷺ with a love that filled every part of him. He could never look at him enough. He said: {q} He always thanked Allah for letting him be the Prophet's ﷺ companion. He used to say: Praise be to Allah who guided Abu Hurayrah to Islam. Praise be to Allah who taught Abu Hurayrah the Qur'an. Praise be to Allah who blessed Abu Hurayrah with the company of Muhammad ﷺ.",
-   "adult": "Abu Hurayrah loved the Messenger ﷺ with a love that mixed with his flesh and blood. He could not have enough of looking at him, and said: {q} (Amlah means more handsome; asbah, brighter and more radiant.) He used to praise Allah, blessed and exalted, for the favour of the company of His Prophet and following his religion, saying: praise be to Allah who guided Abu Hurayrah to Islam; praise be to Allah who taught Abu Hurayrah the Qur'an; praise be to Allah who favoured Abu Hurayrah with the company of Muhammad ﷺ.",
+   "kid": "Abu Hurayrah asked his mother to become a Muslim, but she said no. One day he came to the Prophet ﷺ in tears. The Prophet ﷺ prayed: {q} Abu Hurayrah went home. His mother had washed, and she said that she believed! This time he cried because he was so happy. Then the Prophet ﷺ prayed: {q}",
+   "adult": "His mother kept refusing Islam, and one day she said something about the Prophet ﷺ that hurt him. He came weeping and asked for a prayer for her: {q} He went home glad and heard the sound of water behind the door. She had washed and dressed, and she opened the door and said the testimony of faith. He went back weeping for joy, and asked that the believers should love them both. The Prophet ﷺ prayed: {q}",
    "word": [
-    "Hamd",
-    "Praise: thanking Allah for His gifts, as in alhamdulillah."
+    "Guide",
+    "To show the right way."
    ],
-   "think": "Abu Hurayrah thanked Allah for three special gifts. What three gifts would you thank Allah for?"
+   "think": "Who would you like to pray for today?",
+   "pg": ""
   },
   {
    "v": 9,
-   "when": "About 7 AH to 10 AH (the book gives no date)",
-   "pg": "483–484",
-   "title": "A cup of milk for everyone",
-   "art": "ah_milk",
+   "when": "In Madinah, in the time of the Prophet ﷺ",
+   "title": "Spread out your cloak",
+   "art": "sd_jubba",
+   "ssrc": "Sahih al-Bukhari 119",
    "quotes": [
     {
-     "ar": "أبو هريرة؟!",
-     "en": "Abu Hurayrah?!",
-     "by": "The Prophet ﷺ"
+     "ar": "ابْسُطْ رِدَاءَكَ",
+     "en": "Spread out your cloak.",
+     "by": "The Prophet ﷺ (Sahih al-Bukhari 119)"
     },
     {
-     "ar": "يا أبا هريرة انطلق إلى أهل الصفة، فادعهم",
-     "en": "Abu Hurayrah, go to the people of the Suffa, and invite them.",
-     "by": "The Prophet ﷺ"
-    },
-    {
-     "ar": "خذ يا أبا هريرة فأعطهم",
-     "en": "Take it, Abu Hurayrah, and give it to them.",
-     "by": "The Prophet ﷺ"
-    },
-    {
-     "ar": "بقيت أنا وأنت",
-     "en": "Only you and I are left.",
-     "by": "The Prophet ﷺ"
-    },
-    {
-     "ar": "فاشرب",
-     "en": "Then drink.",
-     "by": "The Prophet ﷺ"
-    },
-    {
-     "ar": "والذي بعثك بالحق لا أجد له مساغاً...",
-     "en": "By the One who sent you with the truth, I can find no more room for it...",
-     "by": "Abu Hurayrah"
+     "ar": "فَمَا نَسِيتُ شَيْئًا بَعْدَهُ",
+     "en": "I have not forgotten anything since then.",
+     "by": "Abu Hurayrah (Sahih al-Bukhari 119)"
     }
    ],
-   "kid": "Because Abu Hurayrah spent all his time learning, he was often very, very hungry. Sometimes he even asked a companion about a verse of the Qur'an that he already knew, hoping they would take him home and feed him. One day he was so hungry that he tied a stone to his tummy and sat by the road. Abu Bakr passed, and Abu Hurayrah asked him about a verse, but he did not invite him. Then Umar passed, and the same thing happened. Then the Prophet ﷺ passed, and he knew at once how hungry Abu Hurayrah was. He called him: {q} He took him home, where there was a cup of milk that someone had sent. He said: {q} Abu Hurayrah worried: what will one cup do for all the people of the Suffa? He had hoped for a drink himself! But he invited them, and the Prophet ﷺ said: {q} He passed the cup to each man, and each drank until he was full, until they had all drunk. Then the Prophet ﷺ smiled and said: {q} He said: {q} Abu Hurayrah drank. Drink, the Prophet ﷺ kept saying, and he kept drinking, until he said: {q} Then the Prophet ﷺ took the cup and drank what was left.",
-   "adult": "Because he gave himself to knowledge and to the gatherings of the Messenger of Allah, Abu Hurayrah suffered hunger and hardship such as no one else suffered. He said of himself that hunger grew so hard on him that he would ask one of the Companions about a verse of the Qur'an that he knew better than they did, so that he would take him home with him and feed him. One day his hunger was so severe that he tied a stone to his stomach and sat on the Companions' road. Abu Bakr passed, and he asked him about a verse of the Book of Allah, asking only so that he would invite him, and he did not invite him. Then Umar ibn al-Khattab passed and he asked him about a verse, and he did not invite him either. Then the Messenger of Allah ﷺ passed, recognised his hunger, and said: {q} He said: at your service, O Messenger of Allah, and followed him. He went into the house with him, and the Prophet found a cup of milk and asked his family where it had come from; they said so-and-so had sent it to him. He said: {q} (The people of the Suffa were guests of Allah, poor Muslims with no family, children or wealth, who sat on the Suffa, a shaded place in the Mosque of the Messenger ﷺ.) Abu Hurayrah was troubled that he was sent to invite them, and said to himself: what will this milk do among the people of the Suffa? He had hoped to have a drink from it to strengthen himself before going to them. He went and invited them, and they came; when they sat with the Messenger of Allah he said: {q} He began giving it to a man who drank until he was satisfied, until they had all drunk. He passed the cup to the Messenger of Allah ﷺ, who raised his head to him smiling and said: {q} He said: you speak the truth, O Messenger of Allah. He said: {q} and he drank. Then he said drink, and he drank, and he kept saying drink, until he said: {q} He took the cup and drank what was left.",
+   "kid": "Abu Hurayrah told the Prophet ﷺ that he heard many things from him, but forgot them. The Prophet ﷺ said: {q} He moved his hands as if he was putting something in it. Then he told him to gather it up. Abu Hurayrah said: {q}",
+   "adult": "He said that he heard many hadith and forgot them. The Prophet ﷺ said: {q} He made a scooping movement with his hands and told him to gather the cloak to himself. Abu Hurayrah said: {q}",
    "word": [
-    "Ahl al-Suffa",
-    "The people of the Suffa: poor Muslims who lived in a shaded part of the Prophet's ﷺ mosque."
+    "Hadith",
+    "A report of what the Prophet ﷺ said or did."
    ],
-   "think": "Abu Hurayrah was hungry, but he still did as he was asked and served the others first. What happened in the end?"
+   "think": "What helps you to remember what you learn?",
+   "pg": ""
+  },
+  {
+   "v": 9,
+   "when": "Ramadan, in the time of the Prophet ﷺ",
+   "title": "A visitor in the night",
+   "art": "ab_sacks",
+   "ssrc": "Sahih al-Bukhari 2311",
+   "quotes": [
+    {
+     "ar": "إِذَا أَوَيْتَ إِلَى فِرَاشِكَ فَاقْرَأْ آيَةَ الْكُرْسِيِّ",
+     "en": "When you go to your bed, recite Ayat al-Kursi.",
+     "by": "The night visitor (Sahih al-Bukhari 2311)"
+    },
+    {
+     "ar": "أَمَا إِنَّهُ قَدْ صَدَقَكَ وَهُوَ كَذُوبٌ",
+     "en": "This time he told you the truth, though he is a great liar.",
+     "by": "The Prophet ﷺ (Sahih al-Bukhari 2311)"
+    }
+   ],
+   "kid": "Abu Hurayrah guarded the food given as zakah. At night someone came to take some! Abu Hurayrah caught him, but he said he was poor, so Abu Hurayrah let him go. He came back again and again. The third time he said: {q} He said that Allah would keep him safe until morning. The Prophet ﷺ said: {q} The visitor was a shaytan!",
+   "adult": "The Prophet ﷺ put him in charge of the zakah of Ramadan. A visitor came at night to take food, pleaded that he was poor, and was let go. Each morning the Prophet ﷺ told him that the man had lied and would return. The third time the visitor offered some useful words in return for his freedom: {q} With it, he said, a guardian from Allah would stay until morning and no shaytan would come near. The Prophet ﷺ said: {q} Then he told him that the visitor had been a shaytan.",
+   "word": [
+    "Ayat al-Kursi",
+    "The Verse of the Throne, in Surat al-Baqarah."
+   ],
+   "think": "What do you recite before you sleep?",
+   "pg": ""
   },
   {
    "v": 20,
-   "when": "About 11 AH to 58 AH (the book gives no date; after the Prophet ﷺ)",
-   "pg": "482–483",
-   "title": "The inheritance of Muhammad ﷺ",
+   "when": "In Madinah, after the Prophet ﷺ",
+   "title": "A share for everyone",
    "art": "ar_market",
+   "ssrc": "al-Mu'jam al-Awsat of al-Tabarani 1429",
    "quotes": [
     {
-     "ar": "ويحكم... ذلك ميراث محمد ﷺ",
-     "en": "Woe to you... that is the inheritance of Muhammad ﷺ.",
-     "by": "Abu Hurayrah"
+     "ar": "يَا أَهْلَ السُّوقِ، مَا أَعْجَزَكُمْ",
+     "en": "People of the market, how slow you are!",
+     "by": "Abu Hurayrah (al-Tabarani, al-Awsat 1429, graded good)"
+    },
+    {
+     "ar": "فَذَاكَ مِيرَاثُ مُحَمَّدٍ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ",
+     "en": "That is the inheritance of Muhammad ﷺ.",
+     "by": "Abu Hurayrah (al-Tabarani, al-Awsat 1429, graded good)"
     }
    ],
-   "kid": "Abu Hurayrah wanted other people to love knowledge too. Once he walked through the market of Madinah and saw everyone busy buying and selling. He stopped and said: People of Madinah, how weak you are! They asked: What do you mean? He said: The inheritance of the Messenger of Allah ﷺ is being shared out, and you are here! Won't you go and take your share? Where is it? they asked. In the mosque, he said. They rushed off, while Abu Hurayrah waited. When they came back they said: We went into the mosque and saw nothing being shared out. He asked: Didn't you see anyone in the mosque? They said: Yes, we saw some people praying, some reciting the Qur'an, and some learning about halal and haram. He said: {q}",
-   "adult": "Just as Abu Hurayrah loved knowledge for himself, he loved it for others. One day he passed through the market of Madinah, and it alarmed him to see people busy with the world, absorbed in buying, selling, taking and giving. He stopped by them and asked how helpless they were, people of Madinah! They asked what helplessness he saw in them. He said: the inheritance of the Messenger of Allah ﷺ is being shared out and you are here! Will you not go and take your share? They asked where it was. He said: in the Mosque. They went out quickly, and Abu Hurayrah waited for them until they came back. When they saw him they said that they had come to the Mosque and gone in, and had seen nothing being shared out. He asked: did you not see anyone in the Mosque? They said: yes, we saw people praying, people reciting the Qur'an, and people studying what is lawful and unlawful. He said: {q}",
+   "kid": "Abu Hurayrah stood in the market and called out: {q} He said that the inheritance of the Prophet ﷺ was being shared out in the mosque! People ran there. They came back and said they saw only people praying, reading the Qur'an and learning. He said: {q}",
+   "adult": "He stopped in the market of Madinah: {q} The inheritance of the Messenger of Allah ﷺ was being shared out, he said, and they were still here. They hurried to the mosque and came back puzzled. They had seen nothing shared out, only people praying, reading the Qur'an and studying what is allowed and what is not. He said: {q}",
    "word": [
-    "Mirath",
-    "An inheritance: what someone leaves behind for others."
+    "Inheritance",
+    "What someone leaves for others after they die."
    ],
-   "think": "Abu Hurayrah said knowledge is the Prophet's ﷺ inheritance. How can you take your share?"
+   "think": "What can you learn at the mosque?",
+   "pg": ""
   },
   {
    "v": 30,
-   "when": "About 11 AH to 58 AH (the book gives no date)",
-   "pg": "484–485",
-   "title": "From hired helper to leader",
-   "art": "ah_camel",
+   "when": "At his home",
+   "title": "Three who shared the night",
+   "art": "ah_night",
+   "ssrc": "Sahih al-Bukhari 1178 and 5441; Siyar 2/609",
    "quotes": [
     {
-     "ar": "نشأت يتيماً، وهاجرت مسكيناً، وكنت أجيراً لبسرة بنت غزوان بطعام بطني، فكنت أخدم القوم إذا نزلوا، وأحدو لهم إذا ركبوا؛ فزوجنيها الله... فالحمد لله الذي جعل الدين قواماً وصير أبا هريرة إماماً",
-     "en": "I grew up an orphan, I emigrated a poor man, and I worked for Busra bint Ghazwan for the food in my stomach. I served the travellers when they stopped, and sang to drive their camels when they rode. Then Allah married me to her... So praise be to Allah, who made the religion the backbone of everything, and made Abu Hurayrah a leader.",
-     "by": "Abu Hurayrah"
+     "ar": "أَوْصَانِي خَلِيلِي بِثَلَاثٍ لَا أَدَعُهُنَّ حَتَّى أَمُوتَ؛ صَوْمِ ثَلَاثَةِ أَيَّامٍ مِنْ كُلِّ شَهْرٍ، وَصَلَاةِ الضُّحَى، وَنَوْمٍ عَلَى وِتْرٍ",
+     "en": "My close friend advised me to do three things, and I will not leave them until I die: to fast three days of every month, to pray the Duha prayer, and to pray witr before I sleep.",
+     "by": "Abu Hurayrah (Sahih al-Bukhari 1178)"
+    },
+    {
+     "ar": "فَكَانَ هُوَ وَامْرَأَتُهُ وَخَادِمُهُ يَعْتَقِبُونَ اللَّيْلَ أَثْلَاثًا، يُصَلِّي هَذَا، ثُمَّ يُوقِظُ هَذَا",
+     "en": "He, his wife and his servant took turns through the night in three parts. One would pray, then wake the next.",
+     "by": "Abu Uthman, his guest (Sahih al-Bukhari 5441)"
     }
    ],
-   "kid": "Not long after, Allah opened lands to the Muslims and blessed them with wealth. Abu Hurayrah came to have money, a house and things of his own, a wife and children. But none of it changed his kind heart, and he never forgot his old days. He often said: {q}",
-   "adult": "Not long after that, good things flowed over the Muslims and the spoils of the conquests poured in upon them, and Abu Hurayrah came to have wealth, a house, belongings, a wife and children. But none of that changed anything of his noble self, nor made him forget his past days, and he often used to say: {q} (Ahdu means I drive their camels with song; and 'Allah married me to her' refers to his marrying Busra, whom he had served.)",
+   "kid": "The Prophet ﷺ gave Abu Hurayrah some good advice. He never forgot it: {q} Later, a guest stayed with him for seven nights. The guest said: {q}",
+   "adult": "He spoke of the Prophet ﷺ as his close friend: {q} Abu Uthman al-Nahdi was his guest for seven nights, and told how the family worshipped: {q} When he asked Abu Hurayrah how he fasted, he said that he fasted three days from the start of the month.",
    "word": [
-    "Yatim",
-    "An orphan: a child whose father has died."
+    "Witr",
+    "The last prayer of the night, with an odd number of rak'ahs."
    ],
-   "think": "Abu Hurayrah never forgot when he was poor. Why is it good to remember where we came from?"
+   "think": "What good thing could your family do together?",
+   "pg": ""
+  },
+  {
+   "v": 40,
+   "when": "On his land at al-Aqiq, near Madinah",
+   "title": "Peace be upon you, mother",
+   "art": "sl_palms",
+   "ssrc": "al-Adab al-Mufrad 14; Sahih Muslim 1665",
+   "quotes": [
+    {
+     "ar": "رَحِمَكِ اللَّهُ رَبَّيْتِنِي صَغِيرًا",
+     "en": "May Allah have mercy on you. You brought me up when I was small.",
+     "by": "Abu Hurayrah, to his mother (al-Adab al-Mufrad 14, graded good)"
+    },
+    {
+     "ar": "يَا بُنَيَّ، وَأَنْتَ فَجَزَاكَ اللَّهُ خَيْرًا وَرَضِيَ عَنْكَ كَمَا بَرَرْتَنِي كَبِيرًا",
+     "en": "My son, and you too! May Allah reward you with good and be pleased with you, as you were good to me when I was old.",
+     "by": "His mother (al-Adab al-Mufrad 14, graded good)"
+    }
+   ],
+   "kid": "Abu Hurayrah loved his mother. When he came to his land, he called out in a loud voice: peace be upon you, mother! She answered him with peace. He said: {q} She said: {q}",
+   "adult": "A man who rode with him to his land at al-Aqiq heard him call out greetings of peace to his mother at the top of his voice. She returned them. He said: {q} She answered: {q} It was also passed on that he did not go for Hajj until she had died, so that he could stay with her.",
+   "word": [
+    "Kindness",
+    "Being gentle and helpful to others."
+   ],
+   "think": "What kind words can you say to your mother or father?",
+   "pg": ""
   },
   {
    "v": 45,
-   "when": "About 41 AH to 58 AH (worked out: in Mu'awiyah's time)",
-   "pg": "485",
+   "when": "In Madinah, in the time of Mu'awiyah",
    "title": "Make way for the governor",
    "art": "ah_wood",
+   "ssrc": "Siyar 2/614; Sahih Muslim 877",
    "quotes": [
     {
-     "ar": "أوسع الطريق للأمير، وللحزمة التي على ظهره",
-     "en": "Make way for the governor, and for the bundle on his back!",
-     "by": "Abu Hurayrah"
+     "ar": "أَوْسِعِ الطَّرِيْقَ لِلأَمِيْرِ",
+     "en": "Make way for the governor!",
+     "by": "Abu Hurayrah (Siyar 2/614, with trustworthy narrators)"
     }
    ],
-   "kid": "Abu Hurayrah was made governor of Madinah more than once by Mu'awiyah ibn Abi Sufyan, but being in charge did not change his easy-going, kind nature. One day, while he was governor, he was walking down a street carrying a bundle of firewood on his back for his family. He passed Tha'laba ibn Malik and said: Make way for the governor, Ibn Malik! Tha'laba said: May Allah have mercy on you, isn't all this space enough for you?! Abu Hurayrah laughed and said: {q}",
-   "adult": "Abu Hurayrah governed Madinah on behalf of Mu'awiyah ibn Abi Sufyan more than once, and governing did not change anything of his generous nature or his lightness of spirit. He once passed along one of the roads of Madinah, while he was its governor, carrying firewood on his back for his family. He passed Tha'laba ibn Malik and said to him: make way for the governor, Ibn Malik. He said: may Allah have mercy on you, is not all this space enough for you?! He said: {q}",
+   "kid": "Sometimes the governor of Madinah went away, and Abu Hurayrah was governor in his place. One day he walked through the market carrying a bundle of firewood on his own! He called out: {q}",
+   "adult": "When Marwan, the governor of Madinah, was away, he would leave Abu Hurayrah in charge, and he led the people in the Friday prayer. He was good-natured and did not become proud. He came through the market carrying a bundle of firewood himself, calling out: {q} It is also told that he joked with children at their games, and that his governor's dinner was only bread in oil.",
    "word": [
-    "Amir",
-    "A leader or governor."
+    "Humble",
+    "Not thinking you are better than others."
    ],
-   "think": "The governor carried his own firewood. What does that tell you about him?"
+   "think": "What work could you do yourself, without being asked?",
+   "pg": ""
   },
   {
    "v": 46,
-   "when": "About 11 AH to 58 AH (the book gives no date)",
-   "pg": "485–486",
-   "title": "A night of worship, and a free servant",
-   "art": "ah_night",
+   "when": "In Madinah, in the time of Mu'awiyah",
+   "title": "He remembered for us",
+   "art": "zt_pen",
+   "ssrc": "Sahih al-Bukhari 118; Jami' al-Tirmidhi 3836; Siyar 2/598",
    "quotes": [
     {
-     "ar": "لولا القصاص يوم القيامة لأوجعتك كما آذيتنا، ولكن سأبيعك ممن يوفيني ثمنك وأنا أحوج ما أكون إليه... اذهبي فأنت حرة لله عز وجل",
-     "en": "If it were not for the settling of wrongs on the Day of Judgement, I would have hurt you as you hurt us. But I will sell you to the One who will pay me your price when I need it most... Go, you are free, for the sake of Allah, Mighty and Majestic.",
-     "by": "Abu Hurayrah, to his servant girl"
-    }
-   ],
-   "kid": "Abu Hurayrah had a lot of knowledge, and also a lot of taqwa. He fasted in the day and stood in prayer for a third of the night. Then he woke his wife, and she prayed the second third. Then she woke their daughter, and she prayed the last third. So worship never stopped in his house all night long. Once his servant girl did something wrong that upset him and his family. He lifted the whip to hit her, then stopped, and said: {q}",
-   "adult": "Abu Hurayrah combined abundant knowledge with generosity of spirit, taqwa and scrupulousness. He fasted the day and stood a third of the night, then woke his wife, who stood the second third, then she woke his daughter, who stood the last third, so worship did not stop in his house all night. He had a servant girl, who wronged him and grieved his family. He raised the whip over her to hit her, then stopped and said: {q}",
-   "word": [
-    "Qisas",
-    "Paying back fairly: on the Day of Judgement, every wrong will be paid back."
-   ],
-   "think": "Abu Hurayrah chose to forgive and set his servant free. What made him change his mind?"
-  },
-  {
-   "v": 47,
-   "when": "About 11 AH to 58 AH (the book gives no date)",
-   "pg": "486",
-   "title": "No gold for my daughter",
-   "art": "ah_gold",
-   "quotes": [
+     "ar": "وَإِنَّ أَبَا هُرَيْرَةَ كَانَ يَلْزَمُ رَسُولَ اللهِ ﷺ بِشِبَعِ بَطْنِهِ، وَيَحْضُرُ مَا لَا يَحْضُرُونَ، وَيَحْفَظُ مَا لَا يَحْفَظُونَ",
+     "en": "Abu Hurayrah kept close to the Messenger of Allah ﷺ for just enough to fill his stomach. He was there when they were not, and he remembered what they did not.",
+     "by": "Abu Hurayrah, about himself (Sahih al-Bukhari 118)"
+    },
     {
-     "ar": "يا بنية، قولي لهن: إن أبي يخشى علي حر اللهب",
-     "en": "My little daughter, tell them: my father fears the heat of the flame for me.",
-     "by": "Abu Hurayrah, to his daughter (the heat of the flame of Hellfire)"
+     "ar": "يَا أَبَا هُرَيْرَةَ أَنْتَ كُنْتَ أَلْزَمَنَا لِرَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ وَأَحْفَظَنَا لِحَدِيثِهِ",
+     "en": "Abu Hurayrah, of us all you kept closest to the Messenger of Allah ﷺ and best remembered his hadith.",
+     "by": "Ibn Umar (al-Tirmidhi 3836, graded good)"
     }
    ],
-   "kid": "His daughter said to him: Father, the other girls tease me. They say: why doesn't your father put gold jewellery on you?! He said: {q} He did not hold back from giving her gold because he was mean. He was very generous and gave a lot for the sake of Allah.",
-   "adult": "His daughter used to say to him: father, the girls tease me, saying, why does your father not adorn you with gold?! He would say: {q} Abu Hurayrah's refusal to adorn his daughter was not miserliness with money or greed for it, for he was generous and open-handed in the way of Allah.",
+   "kid": "How did Abu Hurayrah know so many hadith? Others were busy with their shops and farms. He said: {q} Ibn Umar told him: {q} It is told that Marwan once had his words written down in secret. A year later he asked him again, and nothing had changed!",
+   "adult": "He explained why he passed on so much. The Emigrants were busy with trade and the Ansar with their land. {q} Ibn Umar said to him: {q} It is told that Marwan questioned him while a hidden clerk wrote, and asked him again a year later. He added nothing, left out nothing, and moved nothing. About eight hundred people are said to have learnt from him.",
    "word": [
-    "Karam",
-    "Generosity: giving freely."
+    "Memory",
+    "Being able to keep things in your mind."
    ],
-   "think": "Abu Hurayrah cared more about the next life than about jewellery. What do you think his daughter learned?"
-  },
-  {
-   "v": 48,
-   "when": "About 41 AH to 58 AH (worked out: Marwan was governor)",
-   "pg": "486–487",
-   "title": "Marwan's test",
-   "art": "ar_purses",
-   "quotes": [
-    {
-     "ar": "أخرجتها في سبيل الله ولم يبت عندي منها دينار؛ فإذا خرج عطائي فخذها منه",
-     "en": "I gave it away in the way of Allah, and not one dinar of it stayed the night with me. When my share from the treasury comes, take it from that.",
-     "by": "Abu Hurayrah"
-    }
-   ],
-   "kid": "Marwan ibn al-Hakam once sent Abu Hurayrah a hundred gold dinars. The next day he sent a message saying: My servant made a mistake and gave you the dinars. I did not mean them for you, I meant them for someone else. Abu Hurayrah was very surprised, and said: {q} Marwan had only done it to test him, and he found out that he really was that generous.",
-   "adult": "Marwan ibn al-Hakam sent him a hundred dinars of gold. The next day he sent to him saying that his servant had made a mistake and given him the dinars; he had not meant them for him, but someone else. Abu Hurayrah was taken aback and said: {q} Marwan had only done it to test him, and when he looked into the matter he found it true.",
-   "word": [
-    "Fi sabil Allah",
-    "\"In the way of Allah\": for the sake of Allah."
-   ],
-   "think": "Abu Hurayrah gave away all the money in one night. What does that tell you about him?"
-  },
-  {
-   "v": 50,
-   "when": "About 11 AH to 58 AH (the book gives no date)",
-   "pg": "487",
-   "title": "Goodbye, mother",
-   "art": "ah_door",
-   "quotes": [
-    {
-     "ar": "السلام عليك يا أمتاه ورحمة الله وبركاته... - وعليك السلام يا بني ورحمة الله وبركاته... - رحمك الله كما ربيتني صغيراً... - ورحمك الله كما بررتني كبيراً",
-     "en": "\"Peace be upon you, mother, and the mercy of Allah and His blessings.\" \"And upon you be peace, my son, and the mercy of Allah and His blessings.\" \"May Allah have mercy on you, as you raised me when I was small.\" \"And may Allah have mercy on you, as you have been good to me now that I am old.\"",
-     "by": "Abu Hurayrah and his mother"
-    }
-   ],
-   "kid": "Abu Hurayrah was good to his mother all his life. Every time he wanted to go out, he stood at the door of her room, and they said to each other: {q} And when he came home, they said the same again.",
-   "adult": "Abu Hurayrah remained, as long as his life lasted, dutiful to his mother. Whenever he wanted to go out of the house he stood at the door of her room, and they said: {q} Then when he came back home he did the same.",
-   "word": [
-    "Birr al-walidayn",
-    "Being good and kind to your parents."
-   ],
-   "think": "What could you say to your mother or father every day?"
-  },
-  {
-   "v": 51,
-   "when": "About 11 AH to 58 AH (the book gives no date)",
-   "pg": "487",
-   "title": "Honour your father",
-   "art": "ah_road",
-   "quotes": [
-    {
-     "ar": "لا تسمه باسمه... ولا تمش أمامه... ولا تجلس قبله",
-     "en": "Do not call him by his name... and do not walk in front of him... and do not sit down before he does.",
-     "by": "Abu Hurayrah, to a young man"
-    }
-   ],
-   "kid": "Abu Hurayrah wanted everyone to be good to their parents and their relatives. One day he saw two men walking together, one older than the other. He asked the younger one: Who is this man to you? He said: My father. Abu Hurayrah told him: {q}",
-   "adult": "Abu Hurayrah was very eager to call people to be dutiful to their parents and to keep ties of kinship. One day he saw two men walking together, one older than the other, and asked the younger what this man was to him. He said: my father. He said to him: {q}",
-   "word": [
-    "Adab",
-    "Good manners and respect, especially towards parents and elders."
-   ],
-   "think": "Abu Hurayrah gave three pieces of advice. Which one can you do today?"
+   "think": "What would you like to learn by heart?",
+   "pg": ""
   },
   {
    "v": 58,
-   "when": "About 58 AH (the timeline's date; the book gives no year)",
-   "pg": "487–488",
-   "title": "A long journey, and little food for it",
-   "art": "ah_dusk",
+   "when": "Near Madinah, about 58 AH",
+   "title": "A long journey",
+   "art": "sl_cloak",
+   "ssrc": "Siyar 2/625–627; al-Isabah 7/362",
    "quotes": [
     {
-     "ar": "اللهم إني أحب لقاءك فأحب لقائي وعجل لي فيه",
-     "en": "O Allah, I love to meet You, so love to meet me, and hasten it for me.",
-     "by": "Abu Hurayrah"
+     "ar": "مَا أَبْكِي عَلَى دُنْيَاكُمْ هَذِهِ، وَلَكِنْ عَلَى بُعْدِ سَفَرِي، وَقِلَّةِ زَادِي",
+     "en": "I do not weep for this world of yours, but for how far I have to travel and how little I have packed.",
+     "by": "Abu Hurayrah, as it is told (Siyar 2/625)"
+    },
+    {
+     "ar": "اللَّهُمَّ إِنِّي أُحِبُّ لِقَاءكَ، فَأَحِبَّ لِقَائِي",
+     "en": "O Allah, I love to meet You, so love to meet me.",
+     "by": "Abu Hurayrah, as it is told (Siyar 2/625)"
     }
    ],
-   "kid": "When Abu Hurayrah was very ill, near the end of his life, he cried. Someone asked him why. He said he was not crying about this world. He was crying because the journey ahead was long and he had so little to take on it, and he had come to the end of a road that would lead him either to Paradise or to the Fire, and he did not know which. Marwan ibn al-Hakam came to visit him and said: May Allah make you well, Abu Hurayrah. He said: {q} Marwan had hardly left his house before Abu Hurayrah passed away. May Allah have great mercy on Abu Hurayrah, who kept more than one thousand six hundred and nine hadiths of the Prophet ﷺ for the Muslims.",
-   "adult": "When Abu Hurayrah fell ill with his final illness, he wept. He was asked what made him weep. He said that he was not weeping over this world of theirs, but weeping for the length of the journey and the smallness of the provision; he had stood at the end of a road that would lead him to Paradise or to the Fire, and he did not know in which of them he would be. Marwan ibn al-Hakam visited him and said: may Allah heal you, Abu Hurayrah. He said: {q} Marwan had hardly left his house before he left this life. May Allah have wide mercy on Abu Hurayrah, for he preserved for the Muslims more than one thousand six hundred and nine hadiths of the Messenger of Allah ﷺ, and may He reward him well on behalf of Islam and the Muslims.",
+   "kid": "Abu Hurayrah became old and ill. It is told that he cried, and people asked him why. He said: {q} He meant the journey to the next life. And he prayed: {q} He died soon after. People still learn from what he remembered.",
+   "adult": "In his last illness it is told that he wept, and when asked why, said: {q} When Marwan visited him and prayed for him to be healed, he said: {q} He died soon after Marwan had left. The books say 57, 58 or 59 AH, and that he was about seventy-eight. He was carried to Madinah and, it is said, buried at al-Baqi'.",
    "word": [
-    "Zad",
-    "Provision: what you take with you on a journey. Good deeds are provision for the next life."
+    "The next life",
+    "The life after this one, which never ends."
    ],
-   "think": "Abu Hurayrah worried about having enough good deeds. What good deeds can we \"pack\" for our journey?"
+   "think": "What good deed could you do today for the long journey?",
+   "pg": ""
   }
  ],
  "lessons": [
   {
-   "t": "Love knowledge",
-   "d": "Abu Hurayrah kept over 1,600 hadiths for us."
+   "t": "Stay close to good teachers",
+   "d": "He kept near the Prophet ﷺ and learnt."
   },
   {
-   "t": "Never give up on your family",
-   "d": "He kept inviting his mother, and the Prophet ﷺ made dua for her."
+   "t": "Keep making du'a for your family",
+   "d": "His mother became Muslim."
   },
   {
-   "t": "Patience brings blessing",
-   "d": "Hungry, he served others first, and in the end he drank until he was full."
+   "t": "Share, and trust Allah",
+   "d": "One cup of milk was enough for all."
   },
   {
    "t": "Stay humble",
-   "d": "As governor he carried his own firewood and laughed about it."
+   "d": "The governor carried his own firewood."
   },
   {
-   "t": "Honour your parents",
-   "d": "He greeted his mother with salam every time he went out and came in."
+   "t": "Thank those who raised you",
+   "d": "He prayed for his mother out loud."
   }
  ],
  "quiz": [
   {
-   "q": "What does \"Abu Hurayrah\" mean?",
+   "q": "What does the name Abu Hurayrah mean?",
    "o": [
-    "Father of the kitten",
     "Father of the lion",
-    "Father of the book",
-    "Father of the camel"
-   ],
-   "a": 0,
-   "why": "As a boy he played with a little kitten, so his friends called him Abu Hurayrah."
-  },
-  {
-   "q": "What did the Prophet ﷺ often call him, to be kind?",
-   "o": [
-    "Abu Bakr",
-    "Abu Hirr, father of the cat",
-    "Abu Talib",
-    "Abu Sufyan"
+    "Father of the little cat",
+    "Father of the camel",
+    "Father of the book"
    ],
    "a": 1,
-   "why": "Abu Hurayrah loved that name best."
+   "why": "He used to play with a little cat."
   },
   {
-   "q": "Who did Abu Hurayrah keep inviting to Islam?",
+   "q": "Who drank from the one cup of milk?",
    "o": [
-    "His father",
-    "His brother",
-    "His mother",
-    "His teacher"
-   ],
-   "a": 2,
-   "why": "The Prophet ﷺ made dua for his mother, and she became Muslim."
-  },
-  {
-   "q": "What did Abu Hurayrah call \"the inheritance of Muhammad ﷺ\"?",
-   "o": [
-    "Gold and silver",
-    "Land in Madinah",
-    "Camels",
-    "Knowledge being learned in the mosque"
+    "Only the Prophet ﷺ",
+    "Only Abu Hurayrah",
+    "Nobody",
+    "Everyone, until they were full"
    ],
    "a": 3,
-   "why": "He sent the people to the mosque, where others were praying and learning."
+   "why": "Then the Prophet ﷺ drank what was left."
   },
   {
-   "q": "What was he carrying when he said \"Make way for the governor\"?",
+   "q": "What did the Prophet ﷺ tell him to spread out?",
    "o": [
-    "A bundle of firewood",
-    "A sword",
-    "A sack of gold",
-    "A baby"
+    "His cloak",
+    "A map",
+    "A prayer mat",
+    "A tent"
    ],
    "a": 0,
-   "why": "He was carrying firewood on his back for his family."
+   "why": "After that he did not forget."
+  },
+  {
+   "q": "What did the night visitor tell him to recite before sleep?",
+   "o": [
+    "Surat al-Fil",
+    "Surat Maryam",
+    "Ayat al-Kursi",
+    "Surat al-Kahf"
+   ],
+   "a": 2,
+   "why": "The Prophet ﷺ said that this was true."
+  },
+  {
+   "q": "What did he carry through the market when he was governor?",
+   "o": [
+    "A sword",
+    "A bundle of firewood",
+    "A bag of gold",
+    "A box of books"
+   ],
+   "a": 1,
+   "why": "He did his own work."
   }
  ],
  "order": [
   {
-   "t": "From the land of Daws",
-   "y": "About 7 AH"
+   "t": "The little cat",
+   "y": "Before Islam"
   },
   {
-   "t": "A dua for his mother",
-   "y": "About 7 AH to 10 AH"
+   "t": "The long night on the road",
+   "y": "7 AH"
   },
   {
-   "t": "The inheritance of Muhammad ﷺ",
-   "y": "After 11 AH"
+   "t": "A cup of milk for everyone",
+   "y": "In the time of the Prophet ﷺ"
   },
   {
    "t": "Make way for the governor",
    "y": "In Mu'awiyah's time"
   },
   {
-   "t": "A long journey, and little food for it",
+   "t": "A long journey",
    "y": "About 58 AH"
   }
  ],
  "orderShow": [
-  3,
-  1,
+  2,
   4,
   0,
-  2
+  3,
+  1
  ]
 }
