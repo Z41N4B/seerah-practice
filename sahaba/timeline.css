@@ -352,6 +352,8 @@ html.pblue #prow .row{--c:var(--navy)!important}
 .story{width:100vw;height:100dvh;max-width:none;max-height:none;margin:0;padding:env(safe-area-inset-top,0px) 0 0;border:0;background:var(--paper)}
 .story[open]{display:flex;flex-direction:column}
 .story>.wrap{max-width:760px;margin-inline:auto}
+#smark[aria-pressed="true"]{color:var(--accent)}
+#smark[aria-pressed="true"] .i{fill:currentColor}
 .story-body{outline:none}
 .story .levels button{min-height:44px;font-size:.88rem;font-weight:700}
 .nbtn{min-height:48px;min-width:88px;border-radius:14px}

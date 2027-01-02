@@ -71,6 +71,13 @@
       for (const [k, v] of Object.entries(z2.q)) if (/^[a-z0-9-]+:\d$/.test(k) && Array.isArray(v) && Number.isInteger(v[0]) && v[0] >= 0 && v[0] < 6 && DAY.test(v[1]) && !quiz.q[k]) quiz.q[k] = [v[0], v[1]];
       put('sahabaQuiz', quiz);
     }
+    const marks = read('sahabaMarks', []), m2 = get('sahabaMarks'), same = (a, b) => a.id === b.id && a.page === b.page && a.title === b.title;
+    if (Array.isArray(m2)) {
+      const mine = Array.isArray(marks) ? marks.filter(isObj) : [];
+      for (const m of m2) if (isObj(m) && /^[a-z0-9-]+$/.test(m.id) && /^[a-z0-9-]+$/.test(m.slug) && Number.isInteger(m.page) && m.page >= 0 && m.page < 1000 && !mine.some(x => same(x, m)))
+        mine.push({ id: m.id, slug: m.slug, name: String(m.name || ''), page: m.page, title: String(m.title || ''), at: Number(m.at) || 0 });
+      put('sahabaMarks', mine.slice(0, 50));
+    }
     const path = get('sahabaPath');
     if (!localStorage.getItem('sahabaPath') && /^[a-z-]+$/.test(path || '')) put('sahabaPath', path);
     const plan = get('seerahPlan');

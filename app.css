@@ -53,6 +53,14 @@ a.card:hover{border-color:var(--ink-soft);transform:translateY(-2px)}
 .day .fire{display:inline-flex;align-items:center;gap:5px;color:var(--gold-text)}
 @media(max-width:640px){.card.day{flex-direction:column}.day .pic{width:100%;aspect-ratio:320/150;overflow:hidden}.day .txt{min-height:210px;justify-content:flex-start}}
 
+/* Bookmarks */
+.marks{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:10px;margin:0;padding:0;list-style:none}
+.marks li{position:relative;min-width:0}
+.marks .sec{height:100%;padding-right:56px}
+.marks .num{background:var(--accent-soft);color:var(--accent)}
+.marks .iconbtn{position:absolute;right:6px;top:50%;transform:translateY(-50%)}
+.allmarks{margin:12px 0 0}
+
 /* Learning paths */
 .paths{grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr))}
 .paths .sec{align-items:flex-start}

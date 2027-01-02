@@ -5,315 +5,608 @@
  "born": -50,
  "died": 13,
  "rad": "رضي الله عنه",
- "src": "Hadith and seerah",
- "tnote": "Retold from the books of hadith and seerah. The quotes are checked against the full Arabic of the hadith. The dates, and the stories of Bilal's freeing and Abu Bakr's burial, come from the general biographies. All dates are approximate.",
+ "src": "From Sahih al-Bukhari, Sahih Muslim, Jami' al-Tirmidhi, Musnad Ahmad, the Sira of Ibn Hisham and other classical books",
+ "tnote": "Written from the classical books, in simple words. Most scenes come from Sahih al-Bukhari (369, 466, 664, 1387, 1400, 1457, 1622, 1897, 2070, 2915, 3652, 3653, 3661, 3667–3668, 3678, 3686, 3754, 3857, 3905, 4141, 4986, 6679 and 7219) and Sahih Muslim (1028, 1763 and 2352). Others are from al-Tirmidhi (3675), Musnad Ahmad (7446), al-Mustadrak (4407) and the Sira of Ibn Hisham (1/250–252, 1/317–319 and 2/661). Some stories are told with weak or broken chains, and we say \"it is told\" for them: the Prophet's ﷺ words that he did not hesitate, the day he was hurt at the Ka'bah (Ibn Kathir, al-Bidayah 4/75–77), the milking and his words about Umar (al-Tabari 3/432–433), and his advice to the army (al-Muwatta). The books give no year for some events, so their places here are a guess. He died in 13 AH, aged 63.",
  "cover": {
   "art": "ab_cover",
-  "kid": "Meet Abu Bakr! He lived in Makkah a very long time ago. He was kind and gentle, and he was the Prophet's ﷺ closest friend. He was one of the very first to believe in him. He loved to help people who were hurt, and he was always one of the first to give. People called him al-Siddiq, which means \"the one who always believes and tells the truth\". Follow his story, one scene at a time.",
-  "adult": "Abu Bakr, Abdullah ibn Uthman, was a merchant of Quraysh in Makkah and the closest friend of the Prophet ﷺ. He was among the first to accept Islam, spent his wealth to free believers who were being tortured, went with the Prophet ﷺ on the Hijra, and became the first caliph after his death. He was given the title al-Siddiq. His caliphate lasted a little over two years.",
+  "quotes": [],
+  "kid": "Meet Abu Bakr! He was the Prophet's ﷺ closest friend. He believed him straight away, hid in a cave with him, and gave away all he had. People called him al-Siddiq, the one who always believes the truth. Come and follow his story.",
+  "adult": "Abu Bakr, Abd Allah ibn Uthman, was a merchant of Quraysh and the closest friend of the Prophet ﷺ. He was among the very first to believe, spent his wealth to free people who were being hurt, went with the Prophet ﷺ on the Hijra, and became the first caliph. He led the Muslims for a little over two years.",
   "facts": [
-   "Son of Uthman (Abu Quhafa)",
-   "From Makkah",
-   "Lived about 63 years",
-   "One of the ten promised Paradise"
-  ],
-  "quotes": []
+   "A merchant of Quraysh, from Makkah",
+   "The Prophet's ﷺ companion in the cave",
+   "The first caliph",
+   "Lived 63 years"
+  ]
  },
  "scenes": [
   {
    "v": -13,
-   "when": "About 13 BH (Makkah)",
-   "title": "\"He is telling the truth\"",
-   "art": "ab_cover",
-   "pg": "",
+   "when": "In Makkah, about 13 years before the Hijra",
+   "title": "A friend who believed at once",
+   "art": "zh_market",
+   "ssrc": "The Sira of Ibn Hisham 1/250–252; al-Isabah 4/145; Sahih al-Bukhari 3857",
    "quotes": [
     {
-     "ar": "إِنَّ اللَّهَ بَعَثَنِي إِلَيْكُمْ فَقُلْتُمْ كَذَبْتَ، وَقَالَ أَبُو بَكْرٍ صَدَقَ، وَوَاسَانِي بِنَفْسِهِ وَمَالِهِ",
-     "en": "Allah sent me to you, and you said: You are lying. But Abu Bakr said: He is telling the truth. And he supported me with himself and his wealth.",
-     "by": "The Prophet ﷺ (Sahih al-Bukhari 3661, narrated by Abu al-Darda)"
+     "ar": "وَكَانَ رَجُلًا تَاجِرًا، ذَا خُلُقٍ وَمَعْرُوفٍ",
+     "en": "He was a merchant, a man of good character and kindness.",
+     "by": "Ibn Ishaq (Ibn Hisham 1/250)"
+    },
+    {
+     "ar": "مَا عَكَمَ عَنْهُ حِينَ ذَكَرْتُهُ لَهُ، وَمَا تَرَدَّدَ فِيهِ",
+     "en": "He did not delay when I told him about it, and he did not hesitate.",
+     "by": "The Prophet ﷺ, as it is told (Ibn Hisham 1/252)"
     }
    ],
-   "kid": "When the Prophet ﷺ first told the people of Makkah that Allah had sent him, many of them said he was lying. But his friend Abu Bakr believed him straight away. Years later, the Prophet ﷺ reminded everyone: {q}",
-   "adult": "Abu Bakr accepted Islam at once when the Prophet ﷺ called him, and began calling others; through him came Uthman, az-Zubayr, Abd al-Rahman ibn Awf, Sa'd and Talhah. Years later, when there was a quarrel between Umar and Abu Bakr, the Prophet ﷺ said: {q} and asked: will you not leave my companion alone for me?",
+   "kid": "Abu Bakr sold goods in Makkah, and everyone liked him. {q} He was already a friend of the Prophet ﷺ. When the Prophet ﷺ told him about Islam, he believed straight away! It is told that the Prophet ﷺ said about him: {q} Then Abu Bakr told his own friends.",
+   "adult": "People loved his company and came to him for his knowledge. Ibn Ishaq says: {q} He was a companion of the Prophet ﷺ even before the message came, and was among the very first to believe. It is told that the Prophet ﷺ said that everyone he invited to Islam held back at first, except Abu Bakr: {q} Abu Bakr then invited the people he trusted. Ibn Ishaq names five who became Muslim through him: Uthman, al-Zubayr, Abd al-Rahman ibn Awf, Sa'd ibn Abi Waqqas and Talhah.",
    "word": [
-    "Tasdiq",
-    "Believing someone and saying they are telling the truth."
-   ]
+    "Hesitate",
+    "To wait because you are not sure."
+   ],
+   "think": "Who do you trust to tell you the truth?",
+   "pg": ""
   },
   {
-   "v": -10,
-   "when": "About 13 BH to 1 BH (Makkah)",
+   "v": -9,
+   "when": "In Makkah, in the hard years",
    "title": "Standing up for the Prophet ﷺ",
    "art": "zh_kaaba",
-   "pg": "",
+   "ssrc": "Sahih al-Bukhari 3678; al-Bidayah wa al-Nihayah 4/75–77",
    "quotes": [
     {
-     "ar": "أَتَقْتُلُونَ رَجُلًا أَن يَقُولَ رَبِّيَ اللَّهُ وَقَدْ جَاءَكُم بِالْبَيِّنَاتِ مِن رَّبِّكُمْ",
+     "ar": "أَتَقْتُلُونَ رَجُلا أَنْ يَقُولَ رَبِّيَ اللهُ وَقَدْ جَاءَكُمْ بِالْبَيِّنَاتِ مِنْ رَبِّكُمْ",
      "en": "Do you kill a man [merely] because he says, 'My Lord is Allah' while he has brought you clear proofs from your Lord?",
      "by": "Abu Bakr, reciting Surat Ghafir 40:28 (Sahih al-Bukhari 3678; English: Sahih International)"
+    },
+    {
+     "ar": "مَا فَعَلَ رَسُولُ اللَّهِ",
+     "en": "How is the Messenger of Allah ﷺ?",
+     "by": "Abu Bakr, as it is told (al-Bidayah wa al-Nihayah 4/76)"
     }
    ],
-   "kid": "One day the Prophet ﷺ was praying at the Ka'bah. A cruel man called Uqbah ibn Abi Mu'ayt came and twisted his cloak round the Prophet's ﷺ neck to hurt him. Abu Bakr rushed over and pushed him away, saying words that are in the Qur'an: {q}",
-   "adult": "Abdullah ibn Amr was asked about the worst thing the idolaters did to the Prophet ﷺ. He said: I saw Uqbah ibn Abi Mu'ayt come while the Prophet ﷺ was praying, put his cloak round his neck and choke him violently. Abu Bakr came and pushed him off, saying: {q}",
+   "kid": "One day a cruel man called Uqbah tried to hurt the Prophet ﷺ while he was praying. Abu Bakr ran and pushed him away. He said words that are in the Qur'an: {q} It is also told that Abu Bakr was once badly hurt at the Ka'bah for telling people about Islam. When he could speak again, he did not ask about himself. He asked: {q}",
+   "adult": "Abd Allah ibn Amr saw Uqbah ibn Abi Mu'ayt twist his cloak round the Prophet's ﷺ neck while he prayed. Abu Bakr pushed him off and said: {q} It is also told, through a chain that is not strong, that Abu Bakr was the first to call people to Islam openly at the Ka'bah, and that he was beaten for it until he could not speak. At the end of the day his first words were: {q} He would not eat or drink until he had seen him safe. It is told that his mother, Umm al-Khayr, became Muslim that day.",
    "word": [
-    "Nusrah",
-    "Helping and defending someone who is in the right."
-   ]
+    "Defend",
+    "To keep someone safe from harm."
+   ],
+   "think": "How can you help someone who is being treated badly?",
+   "pg": ""
   },
   {
    "v": -7,
-   "when": "About 7 BH (Makkah)",
+   "when": "In Makkah",
    "title": "Setting Bilal free",
    "art": "ab_chain",
+   "ssrc": "Sahih al-Bukhari 3754; the Sira of Ibn Hisham 1/317–319",
    "quotes": [
     {
-     "ar": "أَبُو بَكْرٍ سَيِّدُنَا، وَأَعْتَقَ سَيِّدَنَا",
+     "ar": "أَبُو بَكْرٍ سَيِّدُنَا، وَأَعْتَقَ سَيِّدَنَا",
      "en": "Abu Bakr is our master, and he freed our master. (He meant Bilal.)",
-     "by": "Umar ibn al-Khattab (Sahih al-Bukhari 3754, narrated by Jabir)"
+     "by": "Umar ibn al-Khattab (Sahih al-Bukhari 3754)"
+    },
+    {
+     "ar": "يَا أَبَتْ، إنِّي إنَّمَا أُرِيدُ مَا أُرِيدُ",
+     "en": "Father, I only want what I want. (He meant: to please Allah.)",
+     "by": "Abu Bakr, as it is told (Ibn Hisham 1/319)"
     }
    ],
-   "kid": "In Makkah, a man called Bilal believed in Allah, and the people who owned him were cruel to him because of it. Abu Bakr heard about it. He bought Bilal and set him free, so that Bilal could pray and live as a free man. Years later, Umar loved to talk about it: {q}",
-   "adult": "Bilal ibn Rabah was a slave who was tortured for believing. Abu Bakr bought him and set him free. He freed other believers in the same way, spending his wealth to save them from harm. Years later, Umar used to say: {q}",
+   "kid": "Bilal was a slave, and his owner hurt him because he believed in Allah. Abu Bakr set him free! Years later, Umar said: {q} Abu Bakr freed other weak people too. His father said, \"Why not free strong men who can protect you?\" He answered: {q}",
+   "adult": "Bilal was being tortured for his faith when Abu Bakr gained him from his owner and set him free. Umar used to say: {q} Ibn Ishaq says that Abu Bakr freed six others before the Hijra, both men and women. It is told that his father advised him to free strong men who could defend him, and he answered: {q} He was doing it for Allah.",
    "word": [
-    "Sayyid",
-    "A respected leader. Umar used it for both Abu Bakr and Bilal."
+    "Master",
+    "Here: a leader whom people respect."
    ],
+   "think": "Who could you help without wanting anything back?",
+   "pg": ""
+  },
+  {
+   "v": -5,
+   "when": "In Makkah, before the Hijra",
+   "title": "A small mosque by his house",
+   "art": "jh_book",
+   "ssrc": "Sahih al-Bukhari 3905",
+   "quotes": [
+    {
+     "ar": "إِنَّكَ تَكْسِبُ الْمَعْدُومَ، وَتَصِلُ الرَّحِمَ، وَتَحْمِلُ الْكَلَّ، وَتَقْرِي الضَّيْفَ، وَتُعِينُ عَلَى نَوَائِبِ الْحَقِّ",
+     "en": "You help the poor, keep family ties, carry the weak, feed the guest and help people in real trouble.",
+     "by": "Ibn al-Dughunnah (Sahih al-Bukhari 3905)"
+    },
+    {
+     "ar": "فَإِنِّي أَرُدُّ إِلَيْكَ جِوَارَكَ، وَأَرْضَى بِجِوَارِ اللهِ",
+     "en": "I give you back your protection, and I am happy with the protection of Allah.",
+     "by": "Abu Bakr (Sahih al-Bukhari 3905)"
+    }
+   ],
+   "kid": "Life in Makkah was so hard that Abu Bakr set out to leave. On the way he met a leader, Ibn al-Dughunnah, who said that a man like him should not have to go: {q} He promised to keep him safe, so Abu Bakr went home. He built a little mosque by his house. When he read the Qur'an there he cried, and women and children came to listen. The leaders of Makkah did not like it. Abu Bakr would not stop. He told Ibn al-Dughunnah: {q}",
+   "adult": "When the Muslims were being hurt, Abu Bakr set out for Abyssinia. Ibn al-Dughunnah, leader of the tribe of al-Qarah, met him and said that a man like him should not be made to leave: {q} He took him back under his protection, as long as Abu Bakr worshipped inside his house. Later Abu Bakr built a small mosque in his courtyard. He could not hold back his tears when he read the Qur'an, and women and children crowded round in wonder. The leaders complained, and Ibn al-Dughunnah asked him to stop or to give back the protection. He said: {q}",
+   "word": [
+    "Protection",
+    "Keeping someone safe."
+   ],
+   "think": "What makes you feel safe?",
+   "pg": ""
+  },
+  {
+   "v": -1,
+   "when": "In Makkah, after the Night Journey",
+   "title": "Why he is called al-Siddiq",
+   "art": "as_night",
+   "ssrc": "al-Mustadrak 4407; Sahih al-Bukhari 3686",
+   "quotes": [
+    {
+     "ar": "لَئِنْ كَانَ قَالَ ذَلِكَ لَقَدْ صَدَقَ",
+     "en": "If he said that, then he has told the truth.",
+     "by": "Abu Bakr (al-Mustadrak 4407, graded sound by al-Hakim)"
+    },
+    {
+     "ar": "اثْبُتْ أُحُدُ، فَمَا عَلَيْكَ إِلَّا نَبِيٌّ، أَوْ صِدِّيقٌ، أَوْ شَهِيدَانِ",
+     "en": "Be firm, Uhud! On you there are only a Prophet, a siddiq and two martyrs.",
+     "by": "The Prophet ﷺ (Sahih al-Bukhari 3686)"
+    }
+   ],
+   "kid": "In one night, Allah took the Prophet ﷺ to Jerusalem and back. Some people did not believe it. They ran to tell Abu Bakr. He said: {q} So he was called al-Siddiq. Years later he stood on Mount Uhud with the Prophet ﷺ, Umar and Uthman, and the mountain shook! The Prophet ﷺ said: {q}",
+   "adult": "After the Night Journey some people came to Abu Bakr, sure that he would doubt it. He said: {q} He explained that he already believed the Prophet ﷺ about something greater, the news that came to him from heaven morning and evening. Aishah said that this is why he was called al-Siddiq. Years later Mount Uhud shook under the Prophet ﷺ, Abu Bakr, Umar and Uthman, and the Prophet ﷺ said: {q}",
+   "word": [
+    "Siddiq",
+    "Someone who believes the truth and always tells it."
+   ],
+   "think": "Why is it good to be known as truthful?",
    "pg": ""
   },
   {
    "v": 0,
-   "when": "About year 0 (the Hijra)",
-   "title": "In the cave",
+   "when": "The Hijra",
+   "title": "Two camels and a cave",
    "art": "ab_cave",
+   "ssrc": "Sahih al-Bukhari 3905 and 3653",
    "quotes": [
     {
-     "ar": "مَا ظَنُّكَ يَا أَبَا بَكْرٍ بِاثْنَيْنِ اللَّهُ ثَالِثُهُمَا",
-     "en": "What do you think, O Abu Bakr, of two whose third is Allah?",
-     "by": "The Prophet ﷺ (Sahih al-Bukhari 3653, narrated by Anas from Abu Bakr)"
+     "ar": "عَلَى رِسْلِكَ، فَإِنِّي أَرْجُو أَنْ يُؤْذَنَ لِي",
+     "en": "Wait a little, for I hope that I will be given permission.",
+     "by": "The Prophet ﷺ (Sahih al-Bukhari 3905)"
+    },
+    {
+     "ar": "مَا ظَنُّكَ يَا أَبَا بَكْرٍ بِاثْنَيْنِ اللهُ ثَالِثُهُمَا",
+     "en": "What do you think, Abu Bakr, of two whose third is Allah?",
+     "by": "The Prophet ﷺ (Sahih al-Bukhari 3653)"
     }
    ],
-   "kid": "The people of Makkah wanted to hurt the Prophet ﷺ, so he left for Madinah, and Abu Bakr went with him. They hid in a cave. The people searching for them came very close. Abu Bakr whispered that if one of them looked down at his own feet, he would see them! The Prophet ﷺ was calm. He said something that helped Abu Bakr stop worrying: {q}",
-   "adult": "When the Prophet ﷺ left Makkah, Abu Bakr was his companion on the road. They hid in a cave. Abu Bakr said to the Prophet ﷺ, \"If any of them looked down at his feet, he would see us.\" The Prophet ﷺ answered: {q}",
+   "kid": "Abu Bakr wanted to move to Madinah. The Prophet ﷺ told him: {q} So he waited, and fed two camels for four months. Then they left together! They hid in a cave, and the people looking for them came very near. Abu Bakr was worried: if they looked down at their feet, they would see them. The Prophet ﷺ said: {q}",
+   "adult": "When Abu Bakr got ready to leave for Madinah, the Prophet ﷺ said: {q} He held back to be his companion, and fed two camels for four months. When permission came, they left and stayed three nights in the cave of Thawr. His whole house helped: Asma tied the food bag with a piece of her belt, Abd Allah brought news by night, and Amir ibn Fuhayrah brought milk. Abu Bakr said that if one of the searchers looked under his feet, he would see them. The Prophet ﷺ answered: {q}",
    "word": [
     "Hijra",
-    "Leaving your home for the sake of Allah. Here it means the Prophet's ﷺ move from Makkah to Madinah."
+    "Leaving your home for the sake of Allah. Here: the move from Makkah to Madinah."
    ],
+   "think": "What helps you when you are afraid?",
+   "pg": ""
+  },
+  {
+   "v": 0,
+   "when": "On the road to Madinah",
+   "title": "Cool milk on the road",
+   "art": "ms_sheep",
+   "ssrc": "Sahih al-Bukhari 3652",
+   "quotes": [
+    {
+     "ar": "فَشَرِبَ حَتَّى رَضِيتُ",
+     "en": "He drank until I was pleased.",
+     "by": "Abu Bakr (Sahih al-Bukhari 3652)"
+    },
+    {
+     "ar": "لا تَحْزَنْ إِنَّ اللهَ مَعَنَا",
+     "en": "Do not be sad. Allah is with us.",
+     "by": "The Prophet ﷺ (Sahih al-Bukhari 3652; the words are also in the Qur'an, 9:40)"
+    }
+   ],
+   "kid": "It was very hot. Abu Bakr found some shade by a big rock and made a smooth place for the Prophet ﷺ to sleep. He got milk from a shepherd and cooled it with water. He said: {q} Then a man on a horse came after them. The Prophet ﷺ said: {q}",
+   "adult": "At midday Abu Bakr found shade beside a rock, levelled the ground, spread something for the Prophet ﷺ and kept watch while he slept. He met a shepherd, asked him to clean the sheep's udder and his hands, and cooled the milk with water. He said: {q} They set off again, and Suraqah came close on his horse. Abu Bakr said that they had been caught. The Prophet ﷺ said: {q}",
+   "word": [
+    "Shade",
+    "A cool place out of the sun."
+   ],
+   "think": "What kind thing can you do for a friend who is tired?",
+   "pg": ""
+  },
+  {
+   "v": 2,
+   "when": "At Badr, 2 AH",
+   "title": "At the Prophet's ﷺ side",
+   "art": "ub_badr",
+   "ssrc": "Sahih al-Bukhari 2915; Sahih Muslim 1763; the Sira of Ibn Hisham 1/627",
+   "quotes": [
+    {
+     "ar": "حَسْبُكَ يَا رَسُولَ اللهِ فَقَدْ أَلْحَحْتَ عَلَى رَبِّكَ",
+     "en": "That is enough for you, Messenger of Allah. You have asked your Lord again and again.",
+     "by": "Abu Bakr (Sahih al-Bukhari 2915)"
+    }
+   ],
+   "kid": "Before the battle of Badr, the Prophet ﷺ asked Allah for help for so long that his cloak fell off. Abu Bakr put it back on his shoulders and held him. He said: {q} He was sure that Allah would help.",
+   "adult": "The Muslims at Badr were few. The Prophet ﷺ raised his hands and called on his Lord until his cloak fell from his shoulders. Abu Bakr picked it up, put it back and held him from behind. He took his hand and said: {q} In Muslim's report he added that Allah would surely give him what He had promised. Ibn Ishaq says that no one else was with the Prophet ﷺ in his shelter.",
+   "word": [
+    "Dua",
+    "Asking Allah for what you need."
+   ],
+   "think": "What do you ask Allah for?",
+   "pg": ""
+  },
+  {
+   "v": 6,
+   "when": "In Madinah",
+   "title": "Forgiving Mistah",
+   "art": "ar_purses",
+   "ssrc": "Sahih al-Bukhari 6679 and 4141",
+   "quotes": [
+    {
+     "ar": "بَلَى وَاللهِ إِنِّي لَأُحِبُّ أَنْ يَغْفِرَ اللهُ لِي",
+     "en": "Yes, by Allah! I love that Allah should forgive me.",
+     "by": "Abu Bakr (Sahih al-Bukhari 6679)"
+    }
+   ],
+   "kid": "Abu Bakr gave money to Mistah, a poor man in his family. Then some people told a lie about Abu Bakr's daughter Aishah, and Mistah repeated it. Allah showed that it was not true. Abu Bakr was so hurt that he said he would never help Mistah again. Then Allah sent a verse about forgiving. Abu Bakr said: {q} He gave Mistah the money again.",
+   "adult": "Mistah was a relative whom Abu Bakr supported. When a false story was spread about Aishah, he was one of those who repeated it. Allah declared her innocent in the Qur'an, and Abu Bakr swore never to spend on him again. Then a verse came down (24:22) telling people who have plenty not to stop giving to their relatives, and asking if they would not love Allah to forgive them. He said: {q} He began giving again and said that he would never stop.",
+   "word": [
+    "Forgive",
+    "To stop being angry with someone who hurt you."
+   ],
+   "think": "Is there someone you could forgive?",
+   "pg": ""
+  },
+  {
+   "v": 7,
+   "when": "In Madinah (the year is not known)",
+   "title": "Two friends make up",
+   "art": "zh_door",
+   "ssrc": "Sahih al-Bukhari 3661 and 3662",
+   "quotes": [
+    {
+     "ar": "يَغْفِرُ اللهُ لَكَ يَا أَبَا بَكْرٍ",
+     "en": "Allah forgives you, Abu Bakr.",
+     "by": "The Prophet ﷺ, three times (Sahih al-Bukhari 3661)"
+    },
+    {
+     "ar": "إِنَّ اللهَ بَعَثَنِي إِلَيْكُمْ فَقُلْتُمْ: كَذَبْتَ، وَقَالَ أَبُو بَكْرٍ: صَدَقَ. وَوَاسَانِي بِنَفْسِهِ وَمَالِهِ، فَهَلْ أَنْتُمْ تَارِكُو لِي صَاحِبِي",
+     "en": "Allah sent me to you, and you said: You are lying. But Abu Bakr said: He is telling the truth. And he helped me with himself and his wealth. So will you leave my companion alone for me?",
+     "by": "The Prophet ﷺ (Sahih al-Bukhari 3661)"
+    }
+   ],
+   "kid": "Abu Bakr and Umar had a quarrel. Abu Bakr was sorry and asked Umar to forgive him, but Umar was still upset. So he went to the Prophet ﷺ, who said: {q} Soon Umar was sorry too, and came looking for him! Abu Bakr said, \"It was more my fault.\" The Prophet ﷺ said to everyone: {q}",
+   "adult": "Abu Bakr had been quick with Umar, was sorry, and asked him for forgiveness, but Umar did not give it. He came to the Prophet ﷺ, who said: {q} Umar too was sorry, and went to Abu Bakr's house and then to the Prophet ﷺ. Abu Bakr knelt and said that he himself had been more in the wrong. The Prophet ﷺ said: {q} No one hurt him after that. When Amr ibn al-As asked the Prophet ﷺ which man was dearest to him, he named Abu Bakr.",
+   "word": [
+    "Sorry",
+    "What we say and feel when we have done wrong."
+   ],
+   "think": "Who says sorry first after a quarrel?",
+   "pg": ""
+  },
+  {
+   "v": 8,
+   "when": "In Madinah (the year is not known)",
+   "title": "Four good deeds in one day",
+   "art": "ar_food",
+   "ssrc": "Sahih Muslim 1028; Sahih al-Bukhari 1897",
+   "quotes": [
+    {
+     "ar": "مَا اجْتَمَعْنَ فِي امْرِئٍ إِلَّا دَخَلَ الْجَنَّةَ",
+     "en": "These do not come together in a person without that person entering Paradise.",
+     "by": "The Prophet ﷺ (Sahih Muslim 1028)"
+    },
+    {
+     "ar": "نَعَمْ، وَأَرْجُو أَنْ تَكُونَ مِنْهُمْ",
+     "en": "Yes, and I hope that you will be one of them.",
+     "by": "The Prophet ﷺ (Sahih al-Bukhari 1897)"
+    }
+   ],
+   "kid": "One day the Prophet ﷺ asked: Who is fasting today? Who went to a funeral? Who fed a poor person? Who visited someone ill? Each time Abu Bakr said, \"I did.\" The Prophet ﷺ said: {q} Another time, the Prophet ﷺ spoke about the doors of Paradise. Abu Bakr asked if anyone would be called from all of them. He said: {q}",
+   "adult": "The Prophet ﷺ asked who was fasting that day, who had followed a funeral, who had fed a poor person and who had visited a sick person. Each time it was Abu Bakr. He said: {q} Another day he said that people will be called into Paradise from the door of prayer, of jihad, of fasting or of charity. Abu Bakr asked if anyone would be called from all the doors, and he said: {q}",
+   "word": [
+    "Paradise",
+    "The beautiful home Allah has made for good people."
+   ],
+   "think": "How many good deeds can you do today?",
    "pg": ""
   },
   {
    "v": 9,
-   "when": "About 9 AH (the Tabuk expedition)",
+   "when": "In Madinah, about 9 AH",
    "title": "Giving everything",
    "art": "ab_sacks",
+   "ssrc": "Jami' al-Tirmidhi 3675; Musnad Ahmad 7446",
    "quotes": [
     {
      "ar": "أَبْقَيْتُ لَهُمُ اللَّهَ وَرَسُولَهُ",
      "en": "I left for them Allah and His Messenger.",
-     "by": "Abu Bakr (Sunan al-Tirmidhi 3675, narrated by Umar ibn al-Khattab, graded hasan sahih by al-Tirmidhi)"
+     "by": "Abu Bakr (al-Tirmidhi 3675, graded good and sound by al-Tirmidhi)"
+    },
+    {
+     "ar": "مَا نَفَعَنِي مَالٌ قَطُّ، مَا نَفَعَنِي مَالُ أَبِي بَكْرٍ",
+     "en": "No wealth has ever helped me as Abu Bakr's wealth has helped me.",
+     "by": "The Prophet ﷺ (Musnad Ahmad 7446, graded sound by its editors)"
     }
    ],
-   "kid": "The Muslims were getting ready for a long journey and needed to give money to help. Umar thought, \"Today I will give more than Abu Bakr!\" He brought half of everything he had. Abu Bakr brought everything he had! The Prophet ﷺ asked each of them what they had left for their family. Abu Bakr answered: {q} Umar said he could never beat Abu Bakr at giving.",
-   "adult": "The Prophet ﷺ told the Muslims to give charity, and Umar happened to have some wealth. He said to himself, \"Today I will outdo Abu Bakr, if I ever outdo him.\" He brought half of his wealth, and the Prophet ﷺ asked what he had left for his family. Umar answered that he had left the same amount. Then Abu Bakr arrived with everything he owned. The Prophet ﷺ asked him the same question, and he answered: {q} Umar said, \"By Allah, I will never outdo him in anything.\"",
+   "kid": "The Prophet ﷺ asked everyone to give charity. Umar thought, \"Today I will give more than Abu Bakr!\" and brought half of what he had. Then Abu Bakr came with everything he had! The Prophet ﷺ asked what he had left for his family. He said: {q} The Prophet ﷺ once said: {q} Abu Bakr cried when he heard it.",
+   "adult": "Umar brought half of his wealth, hoping to do better than Abu Bakr for once. Then Abu Bakr brought all that he had. Asked what he had left for his family, he answered: {q} Umar said that he would never outdo him in anything. Many link this with the journey to Tabuk, though the hadith itself does not name it. The Prophet ﷺ also said: {q} Abu Bakr wept and said that he and his wealth were only for him.",
    "word": [
     "Sadaqa",
-    "Charity, given for Allah's sake."
+    "Charity, given for the sake of Allah."
    ],
+   "think": "What could you share today?",
    "pg": ""
   },
   {
-   "v": 10.5,
-   "when": "About 11 AH (the Prophet's ﷺ last illness)",
-   "title": "\"Let Abu Bakr lead the prayer\"",
+   "v": 10.9,
+   "when": "9 to 11 AH",
+   "title": "\"Tell Abu Bakr to lead the prayer\"",
    "art": "ab_mosque",
-   "pg": "",
+   "ssrc": "Sahih al-Bukhari 1622, 369, 664 and 466",
    "quotes": [
     {
-     "ar": "مُرُوا أَبَا بَكْرٍ فَلْيُصَلِّ بِالنَّاسِ",
+     "ar": "مُرُوا أَبَا بَكْرٍ فَلْيُصَلِّ بِالنَّاسِ",
      "en": "Tell Abu Bakr to lead the people in prayer.",
-     "by": "The Prophet ﷺ (Sahih al-Bukhari 664, narrated by Aisha)"
+     "by": "The Prophet ﷺ (Sahih al-Bukhari 664)"
     },
     {
-     "ar": "يَا أَبَا بَكْرٍ لَا تَبْكِ، إِنَّ أَمَنَّ النَّاسِ عَلَيَّ فِي صُحْبَتِهِ وَمَالِهِ أَبُو بَكْرٍ، وَلَوْ كُنْتُ مُتَّخِذًا خَلِيلًا مِنْ أُمَّتِي لَاتَّخَذْتُ أَبَا بَكْرٍ",
-     "en": "Abu Bakr, do not cry. The person who has done the most for me with his company and his wealth is Abu Bakr. If I were to take a khalil, a closest friend, from my Ummah, I would take Abu Bakr.",
-     "by": "The Prophet ﷺ (Sahih al-Bukhari 466, narrated by Abu Sa'id al-Khudri)"
+     "ar": "وَلَوْ كُنْتُ مُتَّخِذًا خَلِيلًا مِنْ أُمَّتِي، لَاتَّخَذْتُ أَبَا بَكْرٍ، وَلَكِنْ أُخُوَّةُ الْإِسْلَامِ وَمَوَدَّتُهُ",
+     "en": "If I were to take a khalil, a closest friend, from my Ummah, I would take Abu Bakr. But there is the brotherhood and love of Islam.",
+     "by": "The Prophet ﷺ (Sahih al-Bukhari 466)"
     }
    ],
-   "kid": "When the Prophet ﷺ became very ill, he could not lead the prayer in the mosque. He said: {q} In one of his last talks, he said that Allah had given a servant the choice between this world and what is with Allah, and he had chosen what is with Allah. Abu Bakr understood that the Prophet ﷺ meant himself, and he cried. The Prophet ﷺ said: {q}",
-   "adult": "In his final illness the Prophet ﷺ said: {q} They told him Abu Bakr was a tender-hearted man who would weep and could not lead the people in his place, but he repeated it, and Abu Bakr led the prayers. In one of his last sermons the Prophet ﷺ said that Allah had given a servant the choice between this world and what is with Him, and he had chosen what is with Allah. Abu Bakr wept, understanding before anyone else that the servant was the Prophet ﷺ himself. He said: {q}",
+   "kid": "The Prophet ﷺ chose Abu Bakr to lead the Hajj in the ninth year. Later, when the Prophet ﷺ was very ill, he said: {q} In one of his last talks, he said that Allah had let a servant choose between this world and what is with Allah, and the servant chose what is with Allah. Abu Bakr cried. He knew that the servant was the Prophet ﷺ. The Prophet ﷺ told him not to cry, and said: {q}",
+   "adult": "In 9 AH the Prophet ﷺ put Abu Bakr in charge of the Hajj, and sent Ali to join him and read out the new verses. In his last illness he said: {q} They told him that Abu Bakr was soft-hearted and would not manage it, but he said it again and again, and Abu Bakr led the prayer. He also told the people that Allah had given a servant the choice between this world and what is with Him, and that he had chosen what is with Allah. Abu Bakr wept, for he understood first who the servant was. The Prophet ﷺ comforted him and said: {q}",
    "word": [
-    "Imam",
-    "The one who leads the prayer."
-   ]
+    "Khalil",
+    "The very closest friend of all."
+   ],
+   "think": "What makes someone a close friend?",
+   "pg": ""
   },
   {
    "v": 11,
-   "when": "About 11 AH",
+   "when": "In Madinah, 11 AH",
    "title": "When the Prophet ﷺ passed away",
-   "art": "ab_mosque",
+   "art": "zh_home",
+   "ssrc": "Sahih al-Bukhari 3667–3668",
    "quotes": [
     {
-     "ar": "أَلَا مَنْ كَانَ يَعْبُدُ مُحَمَّدًا ﷺ فَإِنَّ مُحَمَّدًا قَدْ مَاتَ، وَمَنْ كَانَ يَعْبُدُ اللَّهَ فَإِنَّ اللَّهَ حَيٌّ لَا يَمُوتُ",
-     "en": "Whoever worshipped Muhammad, then Muhammad has died; and whoever worshipped Allah, then Allah is Living and does not die.",
-     "by": "Abu Bakr (Sahih al-Bukhari 3667–3668, narrated by Aisha)"
+     "ar": "طِبْتَ حَيًّا وَمَيِّتًا",
+     "en": "You are good in life and in death.",
+     "by": "Abu Bakr (Sahih al-Bukhari 3667)"
+    },
+    {
+     "ar": "أَلَا مَنْ كَانَ يَعْبُدُ مُحَمَّدًا ﷺ فَإِنَّ مُحَمَّدًا قَدْ مَاتَ، وَمَنْ كَانَ يَعْبُدُ اللهَ فَإِنَّ اللهَ حَيٌّ لَا يَمُوتُ",
+     "en": "Whoever worshipped Muhammad ﷺ, Muhammad has died. And whoever worshipped Allah, Allah is Living and does not die.",
+     "by": "Abu Bakr (Sahih al-Bukhari 3668)"
     }
    ],
-   "kid": "One of the saddest days came. The Prophet ﷺ had passed away. Some people were so sad that they could not believe it, and Umar even said it was not true. Abu Bakr went in, kissed the Prophet ﷺ, and said goodbye to his friend. Then he came out to the people and told them the truth, calmly and clearly. His words reminded everyone who they truly worshipped: {q} The people wept.",
-   "adult": "When the Prophet ﷺ died, Umar stood up and declared that he had not died. Abu Bakr came from the outskirts of Madinah, uncovered the Prophet's ﷺ face, kissed him, and said, \"You are good in life and in death.\" Then he went out, praised Allah, and spoke to the people: {q} He recited from the Qur'an (39:30, then 3:144), reminding them that the Messenger ﷺ would die as others had. The people wept aloud.",
+   "kid": "It was the saddest day. The Prophet ﷺ had died. Umar could not believe it. Abu Bakr came in, kissed the Prophet ﷺ and said: {q} Then he went out and spoke to the people calmly: {q} Everyone cried.",
+   "adult": "Umar stood up and said that the Messenger of Allah ﷺ had not died. Abu Bakr came, uncovered his face, kissed him and said: {q} He went out and asked Umar to be calm, praised Allah and said: {q} He recited two verses of the Qur'an (39:30 and 3:144), and the people wept aloud.",
+   "word": [
+    "Calm",
+    "Quiet and steady, even when things are hard."
+   ],
+   "think": "What helps you when you are very sad?",
+   "pg": ""
+  },
+  {
+   "v": 11.1,
+   "when": "In Madinah, 11 AH",
+   "title": "A leader who milked the goats",
+   "art": "ah_milk",
+   "ssrc": "The Sira of Ibn Hisham 2/661; Sahih al-Bukhari 7219 and 2070; Tarikh al-Tabari 3/432",
+   "quotes": [
+    {
+     "ar": "فَإِنِّي قَدْ وُلِّيتُ عَلَيْكُمْ وَلَسْتُ بِخَيْرِكُمْ، فَإِنْ أَحْسَنْتُ فَأَعِينُونِي، وَإِنْ أَسَأْتُ فَقَوِّمُونِي",
+     "en": "I have been put in charge of you, and I am not the best of you. If I do well, help me. If I do wrong, put me right.",
+     "by": "Abu Bakr (Ibn Hisham 2/661, with a chain Ibn Kathir called sound)"
+    },
+    {
+     "ar": "وَإِنِّي لأَرْجُو أَلا يُغَيِّرَنِي مَا دَخَلْتُ فِيهِ عَنْ خُلُقٍ كُنْتُ عَلَيْهِ",
+     "en": "I hope that what I have taken on will not change me from the way I used to be.",
+     "by": "Abu Bakr, as it is told (al-Tabari 3/432)"
+    }
+   ],
+   "kid": "The people chose Abu Bakr to lead them. He told them: {q} It is told that he used to milk the goats for his neighbours. A girl said, \"Now he will not milk them for us.\" But he said that he would! {q}",
+   "adult": "Umar told the people that Abu Bakr had the most right to lead them, and they gave him their promise. In his first speech he said: {q} He promised to stand by the weak until they had their rights. It is told that he used to milk his neighbours' animals, and a girl was afraid that this would stop. He said that he would go on: {q} He had lived by trade. Now the work of the Muslims filled his time, so his family was given a wage from the public money.",
    "word": [
     "Caliph",
     "The leader of the Muslims after the Prophet ﷺ. Abu Bakr was the first."
    ],
+   "think": "How can a leader help others?",
    "pg": ""
   },
   {
    "v": 11.5,
-   "when": "About 11 AH to 12 AH (the start of his caliphate)",
+   "when": "11 to 13 AH",
    "title": "Standing firm",
    "art": "ub_tents",
-   "pg": "",
+   "ssrc": "Sahih al-Bukhari 1400 and 1457; Siyar A'lam al-Nubala (the Caliphs, pages 32–33); al-Muwatta 2/447",
    "quotes": [
     {
-     "ar": "وَاللَّهِ لَأُقَاتِلَنَّ مَنْ فَرَّقَ بَيْنَ الصَّلَاةِ وَالزَّكَاةِ، فَإِنَّ الزَّكَاةَ حَقُّ المَالِ",
+     "ar": "وَاللهِ لَأُقَاتِلَنَّ مَنْ فَرَّقَ بَيْنَ الصَّلَاةِ وَالزَّكَاةِ، فَإِنَّ الزَّكَاةَ حَقُّ الْمَالِ",
      "en": "By Allah, I will fight anyone who separates the prayer from the zakah, for zakah is what is due on wealth.",
-     "by": "Abu Bakr (Sahih al-Bukhari 1400, narrated by Abu Hurayrah)"
+     "by": "Abu Bakr (Sahih al-Bukhari 1400)"
+    },
+    {
+     "ar": "وَلَا تَقْطَعَنَّ شَجَرًا مُثْمِرًا",
+     "en": "Do not cut down any fruit tree.",
+     "by": "Abu Bakr, as it is told (al-Muwatta 2/447)"
     }
    ],
-   "kid": "After the Prophet ﷺ passed away, some tribes said they would still pray but would not pay zakah anymore, and others left Islam. Some Companions thought it was better to wait. But Abu Bakr was firm: the Muslims must keep all of Islam, not just the parts they liked. He said: {q} Umar later said that Allah had opened Abu Bakr's heart to the right decision. Abu Bakr also sent out Usamah's army, just as the Prophet ﷺ had planned.",
-   "adult": "When the Prophet ﷺ died, many Arab tribes apostatised, and some refused to pay zakah while still praying. Umar asked how he could fight people who said la ilaha illallah. Abu Bakr answered: {q} and said that if they withheld even a young goat they used to give to the Messenger of Allah ﷺ, he would fight them over it. Umar said: by Allah, I saw that Allah had opened Abu Bakr's chest to fighting, and I knew it was right. He also sent out the army of Usamah that the Prophet ﷺ had prepared, as al-Suyuti relates.",
+   "kid": "Some people said they would pray but not pay zakah, which helps the poor. Abu Bakr said no. All of Islam matters! {q} He also sent out Usamah's army, because the Prophet ﷺ had wanted it to go. It is told that he walked beside an army leader and told him not to hurt women, children or old people. He also said: {q}",
+   "adult": "After the Prophet ﷺ died, some tribes left Islam, and some refused to pay zakah. Umar asked how he could fight people who said that there is no god but Allah. He answered: {q} Umar said that he then saw that Allah had opened Abu Bakr's heart to it, and knew that it was right. It is told that people also asked him to keep back Usamah's army, and he would not hold back an army the Prophet ﷺ had sent. When he sent men to Syria, it is told that he walked beside a commander who was riding, and told him to spare women, children and the very old. He added: {q}",
    "word": [
     "Zakah",
-    "The yearly charity every Muslim with enough wealth must pay."
-   ]
+    "The charity that Muslims who have enough must give each year."
+   ],
+   "think": "When is it hard to do the right thing?",
+   "pg": ""
   },
   {
    "v": 12,
-   "when": "About 12 AH",
-   "title": "Saving the Qur'an",
+   "when": "In Madinah, about 12 AH",
+   "title": "Gathering the Qur'an",
    "art": "ab_pages",
+   "ssrc": "Sahih al-Bukhari 4986",
    "quotes": [
     {
-     "ar": "فَوَاللَّهِ لَوْ كَلَّفُونِي نَقْلَ جَبَلٍ مِنَ الجِبَالِ مَا كَانَ أَثْقَلَ عَلَيَّ مِمَّا أَمَرَنِي بِهِ مِنْ جَمْعِ القُرْآنِ",
-     "en": "By Allah, if they had ordered me to move one of the mountains, it would not have been heavier on me than what he ordered me, of the collecting of the Qur'an.",
+     "ar": "إِنَّكَ رَجُلٌ شَابٌّ عَاقِلٌ لَا نَتَّهِمُكَ",
+     "en": "You are a young man of good sense, and we have no doubts about you.",
+     "by": "Abu Bakr, to Zayd ibn Thabit (Sahih al-Bukhari 4986)"
+    },
+    {
+     "ar": "فَوَاللهِ لَوْ كَلَّفُونِي نَقْلَ جَبَلٍ مِنَ الْجِبَالِ مَا كَانَ أَثْقَلَ عَلَيَّ مِمَّا أَمَرَنِي بِهِ مِنْ جَمْعِ الْقُرْآنِ",
+     "en": "By Allah, if they had told me to move a mountain, it would not have been heavier for me than what he told me to do: gathering the Qur'an.",
      "by": "Zayd ibn Thabit (Sahih al-Bukhari 4986)"
     }
    ],
-   "kid": "In a big battle called Yamama, many people who knew the Qur'an by heart had died. Umar worried that part of the Qur'an might be lost, so he asked Abu Bakr to have it gathered into one place. At first Abu Bakr asked, \"How can we do something the Prophet ﷺ did not do?\" But Umar kept explaining until Abu Bakr saw how good the idea was. Abu Bakr chose Zayd, a clever young man who had written down the Qur'an for the Prophet ﷺ. Zayd was worried too: {q} But in the end he agreed. He looked for the Qur'an on palm stalks and thin stones, and he listened to people who knew it by heart. Then he put it all together.",
-   "adult": "After the battle of Yamama, many reciters had been killed. Umar feared that much of the Qur'an would be lost and urged Abu Bakr to order that it be collected. Abu Bakr asked how they could do something the Prophet ﷺ had not done. Umar answered that it was good, and kept at it until Allah opened Abu Bakr's chest to it. Abu Bakr then sent for Zayd ibn Thabit, telling him, \"You are a wise young man and we do not suspect you, and you used to write down the revelation for the Messenger of Allah ﷺ.\" Zayd said: {q} He had the same doubt, and Abu Bakr gave the same answer. Zayd then searched for the Qur'an on palm stalks, thin stones and in men's chests. He found the last verses of Surat al-Tawba only with Abu Khuzayma al-Ansari. The sheets stayed with Abu Bakr until his death, then with Umar, then with Hafsa, Umar's daughter.",
+   "kid": "Many people who knew the Qur'an by heart died in a battle. Umar was worried, and asked Abu Bakr to have the Qur'an gathered in one place. At first Abu Bakr was not sure, because the Prophet ﷺ had not done it. Then he saw that it was good. He called Zayd and said: {q} Zayd said: {q} But he did it! He gathered it from palm stalks, thin stones and people who knew it by heart.",
+   "adult": "After many reciters were killed at Yamamah, Umar urged Abu Bakr to have the Qur'an gathered. Abu Bakr asked how they could do something that the Messenger of Allah ﷺ had not done. Umar kept saying that it was good, until Allah opened Abu Bakr's heart to it. He sent for Zayd ibn Thabit, who used to write down the revelation, and said: {q} Zayd said: {q} He searched for it on palm stalks and thin stones and in people's hearts. The pages stayed with Abu Bakr until he died, then with Umar, then with Hafsah.",
    "word": [
     "Hafiz",
     "Someone who knows the whole Qur'an by heart."
    ],
+   "think": "What would you take great care of?",
    "pg": ""
   },
   {
    "v": 13,
-   "when": "About 13 AH",
+   "when": "In Madinah, 13 AH",
    "title": "Next to his friend",
    "art": "ab_dusk",
-   "kid": "Abu Bakr was the leader of the Muslims for a little over two years. Then he became ill and returned to Allah. He was buried next to his dearest friend, the Prophet ﷺ.",
-   "adult": "Abu Bakr's caliphate lasted about two years and a few months. He died in Madinah around 13 AH, at about sixty-three, and was buried beside the Prophet ﷺ.",
-   "word": [
-    "Siddiq",
-    "One who believes and tells the truth. It was Abu Bakr's title."
+   "ssrc": "Tarikh al-Tabari 3/433; Siyar al-Salaf al-Salihin 1/49; al-Tabaqat of Ibn Sa'd 3/143; Sahih al-Bukhari 1387; Sahih Muslim 2352",
+   "quotes": [
+    {
+     "ar": "اسْتَخْلَفْتُ عَلَى أَهْلِكَ خَيْرَ أَهْلِكَ",
+     "en": "I have put the best of Your people in charge of Your people.",
+     "by": "Abu Bakr, on what he would say to Allah, as it is told (al-Tabari 3/433)"
+    },
+    {
+     "ar": "انْظُرُوا مَا زَادَ فِي مُلْكِي مُنْذُ دَخَلْتُ الْإِمَارَةَ فَابْعَثُوا بِهِ إِلَى الْخَلِيفَةِ مِنْ بَعْدِي",
+     "en": "See what has been added to what I own since I became the leader, and send it to the caliph after me.",
+     "by": "Abu Bakr (Siyar al-Salaf al-Salihin 1/49; Ibn Abi Shaybah 35120 has nearly the same words with a sound chain)"
+    }
    ],
+   "kid": "Abu Bakr became ill. He chose Umar to be the next leader. Some people thought Umar was too strict. It is told that Abu Bakr said he would tell Allah: {q} He also wanted to give back anything extra he had. He said: {q} He died when he was 63, and was buried next to his dearest friend, the Prophet ﷺ.",
+   "adult": "In his last illness, it is told, he asked leading Companions about Umar, and he chose him. When someone spoke of Umar's strictness, it is told that he said he would answer his Lord: {q} Aishah said that he also told them: {q} They found one servant and one camel for carrying water, and sent them to Umar, who wept and said that Abu Bakr had made it very hard for those who came after him. He died at night in 13 AH, aged 63, and was buried before morning beside the Prophet ﷺ.",
+   "word": [
+    "Trust",
+    "Something you look after for others."
+   ],
+   "think": "What would you like people to remember about you?",
    "pg": ""
   }
  ],
  "lessons": [
   {
-   "t": "Give freely",
-   "d": "He gave his wealth to free others and to help the Muslims, and he trusted Allah to look after his family."
+   "t": "Believe the truth",
+   "d": "When others doubted the Prophet ﷺ, he said that he had told the truth."
   },
   {
-   "t": "Stay calm",
-   "d": "In the cave and on the day the Prophet ﷺ died, his calm helped everyone around him."
+   "t": "Give freely",
+   "d": "He spent his wealth to free people and to help the Muslims."
   },
   {
    "t": "Be a true friend",
-   "d": "He stayed beside the Prophet ﷺ in hard times and in good."
+   "d": "He stayed beside the Prophet ﷺ in the cave, on the road and at Badr."
   },
   {
-   "t": "Protect what matters",
-   "d": "He made sure the Qur'an was written down and kept safe."
+   "t": "Forgive",
+   "d": "He helped Mistah again, because he wanted Allah to forgive him."
+  },
+  {
+   "t": "Stay humble",
+   "d": "He told the people to put him right if he did wrong."
   }
  ],
  "quiz": [
   {
+   "q": "Why was Abu Bakr called al-Siddiq?",
+   "o": [
+    "He was very rich",
+    "He believed the Prophet ﷺ when others doubted",
+    "He was the tallest man in Makkah",
+    "He wrote many books"
+   ],
+   "a": 1,
+   "why": "He said: \"If he said that, then he has told the truth.\""
+  },
+  {
    "q": "Where did Abu Bakr and the Prophet ﷺ hide on the way to Madinah?",
    "o": [
-    "A well",
-    "A cave",
-    "A tent",
-    "A ship"
-   ],
-   "a": 1,
-   "why": "Allah was with them."
-  },
-  {
-   "q": "What did Abu Bakr say he left for his family?",
-   "o": [
-    "A camel",
-    "A house",
-    "A garden",
-    "Allah and His Messenger"
+    "In a well",
+    "On a ship",
+    "In a tent",
+    "In a cave"
    ],
    "a": 3,
-   "why": "He gave everything he had."
+   "why": "They stayed three nights in the cave of Thawr."
   },
   {
-   "q": "Who did Abu Bakr buy and set free?",
+   "q": "What did Abu Bakr do for Mistah in the end?",
    "o": [
-    "Bilal",
-    "Zayd",
-    "Salman",
-    "Anas"
+    "He gave him money again",
+    "He sent him away",
+    "He sold him a camel",
+    "He forgot about him"
    ],
    "a": 0,
-   "why": "Umar called Bilal \"our master\"."
+   "why": "He said: \"I love that Allah should forgive me.\""
   },
   {
-   "q": "What did Abu Bakr remind people on the day the Prophet ﷺ died?",
+   "q": "What did Abu Bakr say he had left for his family?",
    "o": [
-    "A story about the cave",
-    "A prayer for rain",
-    "That Muhammad has died but Allah is Living and never dies",
-    "How to build houses"
+    "A garden",
+    "Half of his money",
+    "Allah and His Messenger",
+    "Two camels"
    ],
    "a": 2,
-   "why": "Then he recited from the Qur'an."
+   "why": "He had brought everything he had."
   },
   {
-   "q": "What did Zayd collect the Qur'an from?",
+   "q": "What did he say when he became the leader?",
    "o": [
-    "Only one big book",
-    "Palm stalks, thin stones and what people knew by heart",
-    "A library in Syria",
-    "A map"
+    "\"If I do wrong, put me right\"",
+    "\"No one may speak to me\"",
+    "\"I am the best of you\"",
+    "\"Bring me gold\""
    ],
-   "a": 1,
-   "why": "Then he put it all together."
+   "a": 0,
+   "why": "He said that he was not the best of them."
+  },
+  {
+   "q": "Who gathered the Qur'an when Abu Bakr asked him?",
+   "o": [
+    "Bilal",
+    "Usamah",
+    "Mistah",
+    "Zayd ibn Thabit"
+   ],
+   "a": 3,
+   "why": "He had written down the revelation for the Prophet ﷺ."
   }
  ],
  "order": [
   {
    "t": "Setting Bilal free",
-   "y": "About 7 BH"
+   "y": "In Makkah"
   },
   {
-   "t": "In the cave",
-   "y": "Year 0"
+   "t": "Two camels and a cave",
+   "y": "The Hijra"
+  },
+  {
+   "t": "At the Prophet's ﷺ side",
+   "y": "2 AH"
   },
   {
    "t": "Giving everything",
-   "y": "9 AH"
+   "y": "About 9 AH"
   },
   {
-   "t": "When the Prophet ﷺ passed away",
-   "y": "11 AH"
-  },
-  {
-   "t": "Saving the Qur'an",
-   "y": "12 AH"
+   "t": "Gathering the Qur'an",
+   "y": "About 12 AH"
   }
  ],
  "orderShow": [

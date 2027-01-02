@@ -9,6 +9,7 @@ A free app for learning the life of the Prophet, peace be upon him, at https://s
 - **Sahaba Timeline**: 212 lives on one timeline, each drawn beside the person's name. Search, sort, zoom in on the years, see who was alive in any year and how old they were (on a phone, arrows move from event to event and each life has its own bar), or see someone with their teachers and students. The Companions go in the order they became Muslim (the year in `ISLAM`, then `ORDER`, both in `sahaba/people.js`). Tap a person to see their story's scenes along their line. The "Wavy timeline" button shows everyone, in the same order and with the same names, as wavy lines on one sheet that you swipe sideways, with no menus (`/sahaba/?view=wavy`). Each has a story for little ones and one for grown-ups, with a quiz.
 - **Today's story**: one story each day from those not read yet, with the days in a row.
 - **Learning paths**: 12 short sets of stories to read in order (`sahaba/paths.js`). `build.mjs` checks the ids in them.
+- **Bookmarks**: a button in each story keeps your place. The bookmarks are on the home page.
 - **Do you remember?**: up to 5 quiz questions a day from stories already read. A right answer waits longer before it comes back (3, 7, 16, 35, then 90 days), and a wrong one comes back the next day.
 - Works offline, can be installed like an app, and has light and dark looks.
 
@@ -50,6 +51,7 @@ Changing a person's `en` name changes the address of their page.
 | `seerahPlayer`, `seerahTheme` | Player choices, and light or dark |
 | `sahabaRead`, `sahabaLevel` | Stories read, and reading level |
 | `sahabaToday`, `sahabaDays` | Today's story, and the stories finished each day |
+| `sahabaMarks` | Bookmarked pages of stories |
 | `sahabaPath` | The learning path opened last |
 | `sahabaQuiz` | When each question comes back (`q`: step and day), and how many were answered today (`day`, `n`) |
 | `sahabaView`, `sahabaPane`, `sahabaProphetBlue` | How the timeline is shown (`sahabaPane` is from the older two-part page and is no longer read) |

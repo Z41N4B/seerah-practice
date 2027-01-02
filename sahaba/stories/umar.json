@@ -5,204 +5,684 @@
  "born": -40,
  "died": 23,
  "rad": "رضي الله عنه",
+ "src": "From Sahih al-Bukhari, Jami' al-Tirmidhi, al-Mustadrak of al-Hakim, Imam Ahmad's Fada'il al-Sahabah and al-Zuhd, the Sira of Ibn Hisham and al-Bidayah wa al-Nihayah",
+ "tnote": "Written from the classical books, in simple words: Sahih al-Bukhari (402, 1010, 1890, 3182, 3294, 3680, 3681, 3684, 3685, 3691, 3700, 3862, 3864, 3865, 3867, 3925, 3934, 4160, 4294, 4454, 4642, 4986, 5729, 6632 and 7219), al-Tirmidhi (3675 and 3681), al-Mustadrak (207 and 208), Imam Ahmad's Fada'il al-Sahabah (382) and al-Zuhd (608 and 658), Ibn Hisham (volume 1, pages 342–349 and 474), Ibn Sa'd (volume 3) and al-Bidayah wa al-Nihayah. Al-Bukhari tells of the day the people of Makkah gathered at his house, but not how his heart changed. The story of his sister and Surat Ta-Ha, and the one about the Ka'bah, are famous but have weak chains. So do the story of him leaving Makkah openly and the story of the Egyptian. They are marked \"it is told\". The books do not agree on the year he became Muslim. All early dates are approximate.",
  "cover": {
   "art": "um3_cover",
-  "kid": "Meet Umar ibn al-Khattab! He was big, strong and brave, and at first he was against Islam. But when he became Muslim, everything changed for the Muslims. Later he became the second caliph, famous for being fair and for caring about everyone he looked after. Ibn Mas'ud said: {q} Come and follow his story, one scene at a time.",
-  "adult": "Umar ibn al-Khattab of Banu Adi of Quraysh, al-Faruq, was at first a fierce opponent of Islam. His conversion in about the sixth year of the mission gave the Muslims new strength. He was one of the ten promised Paradise, the second caliph, under whom Iraq, Syria and Egypt were opened, and a byword for justice and fear of Allah. Ibn Mas'ud said: {q}",
+  "quotes": [],
+  "kid": "Meet Umar ibn al-Khattab! He was strong and strict, and at first he was against Islam. Then the Qur'an reached his heart. He became a dear friend of the Prophet ﷺ, and later a leader who carried food to hungry children at night. Come and follow his story.",
+  "adult": "Umar ibn al-Khattab began as a hard opponent of Islam and became one of its strongest helpers. He was the close companion of the Prophet ﷺ and of Abu Bakr, and then the second caliph for about ten years. He is remembered for his justice, his simple life and his fear of Allah.",
   "facts": [
    "The second caliph",
    "Called al-Faruq",
-   "One of the ten promised Paradise",
+   "From Banu Adi, a clan of Quraysh",
    "Father of Hafsah and Abdullah ibn Umar"
-  ],
-  "quotes": [
-   {
-    "ar": "مَا زِلْنَا أَعِزَّةً مُنْذُ أَسْلَمَ عُمَرُ",
-    "en": "We have been strong ever since Umar became Muslim.",
-    "by": "Abdullah ibn Mas'ud (Sahih al-Bukhari 3684)"
-   }
   ]
  },
  "scenes": [
   {
    "v": -7,
-   "when": "About 7 BH (worked out: the sixth year of the mission)",
-   "title": "An answer to a dua",
-   "art": "zh_kaaba",
+   "when": "Makkah, before he was a Muslim",
+   "title": "A dua for Umar",
+   "art": "ai_camels",
+   "ssrc": "Ibn Sa'd 3/202; Sahih al-Bukhari 3862 and 3867; Jami' al-Tirmidhi 3681",
    "quotes": [
     {
-     "ar": "اللَّهُمَّ أَعِزَّ الإِسْلَامَ بِأَحَبِّ هَذَيْنِ الرَّجُلَيْنِ إِلَيْكَ: بِعُمَرَ بْنِ الخَطَّابِ، أَوْ بِأَبِي جَهْلِ بْنِ هِشَامٍ",
-     "en": "O Allah, strengthen Islam through whichever of these two men is dearer to You: Umar ibn al-Khattab or Abu Jahl ibn Hisham.",
-     "by": "The Prophet ﷺ (Sunan al-Tirmidhi 3681, as quoted by al-Suyuti)"
+     "ar": "وَاللهِ لَقَدْ رَأَيْتُنِي، وَإِنَّ عُمَرَ لَمُوثِقِي عَلَى الْإِسْلَامِ، قَبْلَ أَنْ يُسْلِمَ عُمَرُ",
+     "en": "By Allah, I remember when Umar had tied me up because of Islam, before Umar became Muslim.",
+     "by": "Sa'id ibn Zayd (Sahih al-Bukhari 3862)"
     },
     {
-     "ar": "مَا زِلْنَا أَعِزَّةً مُنْذُ أَسْلَمَ عُمَرُ",
+     "ar": "اللَّهُمَّ أَعِزَّ الإِسْلَامَ بِأَحَبِّ هَذَيْنِ الرَّجُلَيْنِ إِلَيْكَ بِأَبِي جَهْلٍ أَوْ بِعُمَرَ بْنِ الخَطَّابِ",
+     "en": "O Allah, give strength to Islam through the one of these two men who is dearer to You: Abu Jahl or Umar ibn al-Khattab.",
+     "by": "The Prophet ﷺ (al-Tirmidhi 3681, graded sound)"
+    }
+   ],
+   "kid": "When Umar was young, he looked after his father's camels in the dry hills near Makkah. He grew up strong and strict. When Islam came, he was against it! His cousin Sa'id, who was married to Umar's sister, said: {q} But the Prophet ﷺ did not give up hope. He made this dua: {q}",
+   "adult": "Years later, as caliph, Umar stopped at a place near Makkah and remembered how he had herded his father's camels there and carried wood, under a harsh father. He grew into a strong man whom people feared, and he was hard on the first Muslims, even in his own family. His brother-in-law said: {q} It is told that when one Muslim woman was leaving for Abyssinia, Umar stopped and gently said, \"May Allah be with you.\" She hoped that he would become Muslim, but her husband thought it could never happen. The Prophet ﷺ prayed: {q}",
+   "word": [
+    "Dua",
+    "Asking Allah for something."
+   ],
+   "think": "Who would you like to make dua for?",
+   "pg": ""
+  },
+  {
+   "v": -7,
+   "when": "At his sister's house in Makkah",
+   "title": "The words of Ta-Ha",
+   "art": "zt_tablet",
+   "ssrc": "The Sira of Ibn Hisham 1/343–345",
+   "quotes": [
+    {
+     "ar": "نَعَمْ قَدْ أَسْلَمْنَا وَآمَنَّا باللَّه وَرَسُولِهِ، فَاصْنَعْ مَا بَدَا لَكَ",
+     "en": "Yes, we have become Muslim, and we believe in Allah and His Messenger. So do what you like!",
+     "by": "His sister and her husband, as it is told (Ibn Hisham 1/344)"
+    },
+    {
+     "ar": "مَا أَحْسَنَ هَذَا الْكَلَامَ وَأَكْرَمَهُ",
+     "en": "How beautiful and how noble these words are!",
+     "by": "Umar, as it is told (Ibn Hisham 1/345)"
+    }
+   ],
+   "kid": "It is told that one day Umar took his sword and set out, very angry with the Prophet ﷺ. On the way a man said: look at your own family first! Your sister Fatimah is a Muslim. Umar hurried to her house and heard someone reading. He was so angry that he hurt her and her husband. But she was brave. They said: {q} Umar saw what he had done, and he was sorry. He asked to see what they were reading. Fatimah told him to wash first. Then he read the start of Surat Ta-Ha. He said: {q}",
+   "adult": "This is the most famous story of how Umar became Muslim. Ibn Ishaq tells it without naming who told him, and the other chains for it are weak. It is told that Umar set out with his sword, meaning to do the Prophet ﷺ great harm. Nu'aym ibn Abdullah, who was secretly a Muslim, sent him to his own family instead. In the house of his sister Fatimah and Sa'id ibn Zayd, Khabbab was teaching them Surat Ta-Ha from a written page. Khabbab hid. Umar struck Sa'id, and then his sister when she came between them. They said: {q} When he saw her hurt, he was sorry. She would not let him touch the page until he had washed. He read, and said: {q} Khabbab came out and told him about the dua of the Prophet ﷺ.",
+   "word": [
+    "Surah",
+    "A chapter of the Qur'an."
+   ],
+   "think": "Have you ever changed your mind after really listening?",
+   "pg": ""
+  },
+  {
+   "v": -7,
+   "when": "A house near the hill of al-Safa",
+   "title": "A knock at the door",
+   "art": "hk_house",
+   "ssrc": "The Sira of Ibn Hisham 1/345–348",
+   "quotes": [
+    {
+     "ar": "يَا رَسُولَ اللَّهِ، جِئْتُكَ لِأُومِنَ باللَّه وَبِرَسُولِهِ، وَبِمَا جَاءَ مِنْ عِنْدِ اللَّهِ",
+     "en": "O Messenger of Allah, I have come to you to believe in Allah and His Messenger, and in what has come from Allah.",
+     "by": "Umar, as it is told (Ibn Hisham 1/346)"
+    },
+    {
+     "ar": "فَلَمَّا سَمِعْتُ الْقُرْآنَ رَقَّ لَهُ قَلْبِي، فَبَكَيْتُ وَدَخَلَنِي الْإِسْلَامُ",
+     "en": "When I heard the Qur'an, my heart became soft. I wept, and Islam entered me.",
+     "by": "Umar, in another story, as it is told (Ibn Hisham 1/347)"
+    }
+   ],
+   "kid": "It is told that Umar went straight to the house where the Prophet ﷺ was, and knocked. Someone looked out and saw his sword! Hamzah said: let him in. The Prophet ﷺ came up to Umar and asked why he had come. Umar said: {q} The Prophet ﷺ said \"Allahu akbar!\" so loudly that everyone in the house knew. Another story says that Umar hid behind the cloth of the Ka'bah one night, while the Prophet ﷺ was praying. He said: {q} Allah knows best which one happened.",
+   "adult": "It is told that the Muslims inside were worried when they saw him with his sword, but Hamzah said to let him in. The Prophet ﷺ came up to him and asked what had brought him. Umar said: {q} The Prophet ﷺ said \"Allahu akbar\", and everyone understood. Ibn Ishaq then gives a different story, from scholars who did not meet Umar. One night he slipped behind the cloth of the Ka'bah to listen to the Prophet ﷺ reciting in prayer. He said: {q} He followed the Prophet ﷺ and told him that he believed. Ibn Ishaq ends by saying that Allah knows best which of them it was. In all of these stories, it was the Qur'an that changed him.",
+   "word": [
+    "Allahu akbar",
+    "Allah is the Greatest."
+   ],
+   "think": "Which ayah of the Qur'an touches your heart?",
+   "pg": ""
+  },
+  {
+   "v": -7,
+   "when": "The day he became Muslim",
+   "title": "A crowd at his house",
+   "art": "zh_kaaba",
+   "ssrc": "Sahih al-Bukhari 3684, 3864 and 3865; the Sira of Ibn Hisham 1/348–349",
+   "quotes": [
+    {
+     "ar": "لَمَّا أَسْلَمَ عُمَرُ، اجْتَمَعَ النَّاسُ عِنْدَ دَارِهِ، وَقَالُوا: صَبَا عُمَرُ، وَأَنَا غُلَامٌ فَوْقَ ظَهْرِ بَيْتِي",
+     "en": "When Umar became Muslim, the people gathered at his house and said: Umar has left his religion! I was a boy, up on the roof of my house.",
+     "by": "Abdullah ibn Umar (Sahih al-Bukhari 3865)"
+    },
+    {
+     "ar": "مَا زِلْنَا أَعِزَّةً مُنْذُ أَسْلَمَ عُمَرُ",
      "en": "We have been strong ever since Umar became Muslim.",
      "by": "Abdullah ibn Mas'ud (Sahih al-Bukhari 3684)"
     }
    ],
-   "kid": "At first, Umar was very angry with the Muslims. The Prophet ﷺ made a special dua: {q} Allah answered his dua: Umar became Muslim! After that, the Muslims felt strong and brave enough to pray at the Ka'bah. Ibn Mas'ud said: {q}",
-   "adult": "Al-Suyuti cites from at-Tirmidhi that the Prophet ﷺ prayed: {q} Umar was the answer. He became Muslim in about the sixth year of the mission, and from then on the Muslims could worship openly at the Ka'bah. Ibn Mas'ud said: {q}",
+   "kid": "Umar did not hide his Islam. The people of Makkah were furious! His little son Abdullah was watching from the roof. He said: {q} There were so many people that they filled the valley. Then a leader called al-As ibn Wa'il came. He said that he would protect Umar, and everyone went home. Now the Muslims felt stronger. Ibn Mas'ud said: {q}",
+   "adult": "This part is in Sahih al-Bukhari. Umar was at home, afraid that his people would kill him. His son remembered: {q} A chief named al-As ibn Wa'il, whose clan were allies of Umar's clan, came in fine clothes and said that no one would reach him. Then he went out to the crowd and sent them away. Ibn Ishaq tells, with a good chain, that Umar himself had sent the news around Makkah, and that he called out before everyone that there is no god but Allah and that Muhammad is His servant and Messenger. Ibn Mas'ud said: {q}",
    "word": [
-    "Izzah",
-    "Strength and honour that come from Allah."
+    "Protect",
+    "To keep someone safe from harm."
    ],
+   "think": "When is it hard to say what you believe?",
+   "pg": ""
+  },
+  {
+   "v": 1,
+   "when": "From Makkah to Madinah",
+   "title": "The road to Madinah",
+   "art": "us_camel",
+   "ssrc": "Sahih al-Bukhari 3925; the Sira of Ibn Hisham 1/474",
+   "quotes": [
+    {
+     "ar": "ثُمَّ قَدِمَ عُمَرُ بْنُ الْخَطَّابِ فِي عِشْرِينَ مِنْ أَصْحَابِ النَّبِيِّ ﷺ",
+     "en": "Then Umar ibn al-Khattab came, with twenty of the Companions of the Prophet ﷺ.",
+     "by": "Al-Bara ibn Azib (Sahih al-Bukhari 3925)"
+    }
+   ],
+   "kid": "The Muslims began to move to Madinah. Umar and two friends made a plan to meet outside Makkah in the morning. One friend was caught and could not come, so Umar and Ayyash went on. A boy in Madinah remembered the day they came: {q} Soon after, the Prophet ﷺ came too!",
+   "adult": "Umar told his son how he planned it with Ayyash and Hisham ibn al-As: they would meet outside Makkah, and if one did not come by morning, the other two would go on. Hisham was held back. Al-Bara, who lived in Madinah, remembered: {q} There is also a famous story that Umar put on his sword, prayed at the Ka'bah in front of the chiefs, and dared them to follow him. It has a weak chain, with people in it who are not known.",
+   "word": [
+    "Hijra",
+    "The move from Makkah to Madinah for the sake of Allah."
+   ],
+   "think": "What makes a good plan for a journey?",
    "pg": ""
   },
   {
    "v": 2,
-   "when": "About 1 AH to 10 AH (in the Prophet's ﷺ lifetime)",
-   "title": "Knowledge and strength",
-   "art": "ah_milk",
+   "when": "In Madinah",
+   "title": "The Qur'an agrees",
+   "art": "jh_book",
+   "ssrc": "Sahih al-Bukhari 402",
    "quotes": [
     {
-     "ar": "بَيْنَا أَنَا نَائِمٌ أُتِيتُ بِقَدَحِ لَبَنٍ، فَشَرِبْتُ حَتَّى إِنِّي لَأَرَى الرِّيَّ يَخْرُجُ فِي أَظْفَارِي، ثُمَّ أَعْطَيْتُ فَضْلِي عُمَرَ بْنَ الخَطَّابِ",
-     "en": "While I was asleep, I was given a cup of milk, and I drank until I could see the fullness coming out of my nails. Then I gave what was left to Umar ibn al-Khattab.",
-     "by": "The Prophet ﷺ (Sahih al-Bukhari 82). Asked what it meant, he said: knowledge."
+     "ar": "وَافَقْتُ رَبِّي فِي ثَلَاثٍ",
+     "en": "I agreed with my Lord in three things.",
+     "by": "Umar (Sahih al-Bukhari 402)"
     },
     {
-     "ar": "وَالَّذِي نَفْسِي بِيَدِهِ، مَا لَقِيَكَ الشَّيْطَانُ قَطُّ سَالِكًا فَجًّا إِلَّا سَلَكَ فَجًّا غَيْرَ فَجِّكَ",
-     "en": "By the One in whose hand is my soul, Shaytan never meets you walking along a path without taking a different path from yours.",
-     "by": "The Prophet ﷺ, to Umar (Sahih al-Bukhari 3294)"
+     "ar": "يَا رَسُولَ اللهِ، لَوِ اتَّخَذْنَا مِنْ مَقَامِ إِبْرَاهِيمَ مُصَلًّى",
+     "en": "O Messenger of Allah, what if we took the place where Ibrahim stood as a place of prayer?",
+     "by": "Umar (Sahih al-Bukhari 402)"
     }
    ],
-   "kid": "The Prophet ﷺ told his Companions about a dream: {q} They asked what it meant, and he said: knowledge. Umar was given lots of knowledge! He was so strong in his faith that the Prophet ﷺ once told him: {q}",
-   "adult": "The Prophet ﷺ said: {q} He was asked how he interpreted it, and said: knowledge. Several times the Qur'an came down agreeing with Umar's opinion. The Prophet ﷺ once said to him: {q}",
+   "kid": "Umar thought hard about what was right. Sometimes he told the Prophet ﷺ an idea, and then Allah sent down an ayah that said the same! Umar said: {q} One day he said: {q} Then an ayah came down telling the Muslims to pray there. People still pray there today, near the Ka'bah.",
+   "adult": "Umar spoke up when he thought that something would be good, and then he left it to Allah and His Messenger ﷺ. He said: {q} The first was about the place where Ibrahim عليه السلام stood by the Ka'bah. He had said: {q} The ayah about it is in Surat al-Baqarah (2:125). The second was the ayah of hijab. These were not new rules made by Umar. His opinion was the same as what Allah then sent down.",
    "word": [
-    "Ilm",
-    "Knowledge, especially of the religion."
+    "Ayah",
+    "A verse of the Qur'an."
    ],
+   "think": "Whom do you ask when you have an idea?",
+   "pg": ""
+  },
+  {
+   "v": 5,
+   "when": "In the time of the Prophet ﷺ",
+   "title": "Three dreams",
+   "art": "ah_milk",
+   "ssrc": "Sahih al-Bukhari 3680, 3681 and 3691",
+   "quotes": [
+    {
+     "ar": "بَيْنَا أَنَا نَائِمٌ رَأَيْتُنِي فِي الْجَنَّةِ، فَإِذَا امْرَأَةٌ تَتَوَضَّأُ إِلَى جَانِبِ قَصْرٍ، فَقُلْتُ: لِمَنْ هَذَا الْقَصْرُ؟ قَالُوا: لِعُمَرَ",
+     "en": "While I was asleep, I saw myself in Paradise, and there was a woman making wudu beside a palace. I asked: Whose palace is this? They said: Umar's.",
+     "by": "The Prophet ﷺ (Sahih al-Bukhari 3680)"
+    },
+    {
+     "ar": "فَمَا أَوَّلْتَهُ؟ قَالَ: الْعِلْمَ",
+     "en": "They asked: What do you say it means? He said: Knowledge.",
+     "by": "About the milk in the dream (Sahih al-Bukhari 3681)"
+    }
+   ],
+   "kid": "The dreams of the Prophet ﷺ were true. He told his Companions: {q} When Umar heard this, he wept! In another dream the Prophet ﷺ drank milk, and gave what was left to Umar. {q} In a third dream he saw people in shirts. Some shirts were short, but Umar's was so long that it trailed behind him. The Prophet ﷺ said that the shirt meant religion.",
+   "adult": "The Prophet ﷺ told them of three dreams about Umar. The first was: {q} He said that he remembered how protective Umar was, and turned away. Umar wept and said, \"Would I feel like that about you, O Messenger of Allah?\" In the second he drank milk until he could see it flowing in his nails, and passed the rest to Umar. {q} In the third, people were shown to him in shirts of different lengths, and Umar was pulling his along. He said that it meant religion.",
+   "word": [
+    "Paradise",
+    "The beautiful home that Allah has made ready for good people."
+   ],
+   "think": "What would you like to know more about?",
+   "pg": ""
+  },
+  {
+   "v": 5,
+   "when": "In Madinah",
+   "title": "Dearer than myself",
+   "art": "ah_road",
+   "ssrc": "Sahih al-Bukhari 3294 and 6632",
+   "quotes": [
+    {
+     "ar": "وَالَّذِي نَفْسِي بِيَدِهِ مَا لَقِيَكَ الشَّيْطَانُ قَطُّ سَالِكًا فَجًّا إِلَّا سَلَكَ فَجًّا غَيْرَ فَجِّكَ",
+     "en": "By the One in whose hand is my soul, whenever Shaytan meets you on a path, he takes a different path from yours.",
+     "by": "The Prophet ﷺ, to Umar (Sahih al-Bukhari 3294)"
+    },
+    {
+     "ar": "فَإِنَّهُ الْآنَ وَاللهِ لَأَنْتَ أَحَبُّ إِلَيَّ مِنْ نَفْسِي",
+     "en": "Now, by Allah, you are dearer to me than myself.",
+     "by": "Umar (Sahih al-Bukhari 6632)"
+    },
+    {
+     "ar": "الْآنَ يَا عُمَرُ",
+     "en": "Now, Umar!",
+     "by": "The Prophet ﷺ (Sahih al-Bukhari 6632)"
+    }
+   ],
+   "kid": "The Prophet ﷺ told Umar: {q} One day the Prophet ﷺ was holding Umar's hand. Umar said: you are dearer to me than everything, except myself. The Prophet ﷺ said: no, not until I am dearer to you than yourself. Umar thought about it. He said: {q} The Prophet ﷺ said: {q}",
+   "adult": "Umar was firm in what was right, and the Prophet ﷺ said to him: {q} He was also honest about his own heart. Once the Prophet ﷺ was holding his hand, and Umar said that he loved him more than everything except himself. The Prophet ﷺ told him that this was not yet enough. Umar answered: {q} The Prophet ﷺ said: {q} Scholars explain that this is when faith is complete.",
+   "word": [
+    "Dear",
+    "Loved very much."
+   ],
+   "think": "How can we show that we love the Prophet ﷺ?",
+   "pg": ""
+  },
+  {
+   "v": 6,
+   "when": "Al-Hudaybiyyah, 6 AH",
+   "title": "So many questions",
+   "art": "zt_scrolls",
+   "ssrc": "Sahih al-Bukhari 2731 and 3182",
+   "quotes": [
+    {
+     "ar": "أَلَسْنَا عَلَى الْحَقِّ وَهُمْ عَلَى الْبَاطِلِ",
+     "en": "Are we not on the side of truth, and they on the side of falsehood?",
+     "by": "Umar (Sahih al-Bukhari 3182)"
+    },
+    {
+     "ar": "إِنِّي رَسُولُ اللهِ وَلَنْ يُضَيِّعَنِي اللهُ أَبَدًا",
+     "en": "I am the Messenger of Allah, and Allah will never let me down.",
+     "by": "The Prophet ﷺ (Sahih al-Bukhari 3182)"
+    }
+   ],
+   "kid": "The Muslims wanted to visit the Ka'bah, but Quraysh stopped them. The Prophet ﷺ made a peace agreement with them. It looked unfair, and Umar was upset. He asked: {q} The Prophet ﷺ said yes, and told him: {q} Umar asked Abu Bakr too, and Abu Bakr gave him the same answer! Then Allah sent down Surat al-Fath, which says that this was a great victory.",
+   "adult": "The agreement at al-Hudaybiyyah sent the Muslims home without visiting the Ka'bah that year. Umar found it very hard. He asked: {q} The Prophet ﷺ said: {q} Umar then went to Abu Bakr, who gave him the same answer without having heard the first. When Surat al-Fath came down, the Prophet ﷺ read it all to him. Umar asked, \"Is it a victory?\" and he said, \"Yes.\" It is told that Umar did many good deeds afterwards, because he was sorry for how he had spoken.",
+   "word": [
+    "Agreement",
+    "A promise that two sides make to each other."
+   ],
+   "think": "What can you do when you do not understand something?",
+   "pg": ""
+  },
+  {
+   "v": 9,
+   "when": "In Madinah, perhaps 9 AH",
+   "title": "Half of everything",
+   "art": "ar_purses",
+   "ssrc": "Jami' al-Tirmidhi 3675",
+   "quotes": [
+    {
+     "ar": "اليَوْمَ أَسْبِقُ أَبَا بَكْرٍ إِنْ سَبَقْتُهُ يَوْمًا",
+     "en": "Today I will get ahead of Abu Bakr, if I ever can!",
+     "by": "Umar (al-Tirmidhi 3675, graded good)"
+    },
+    {
+     "ar": "لَا أَسْبِقُهُ إِلَى شَيْءٍ أَبَدًا",
+     "en": "I will never get ahead of him in anything.",
+     "by": "Umar (al-Tirmidhi 3675, graded good)"
+    }
+   ],
+   "kid": "The Prophet ﷺ asked the people to give charity. Umar had some money that day. He thought: {q} He brought half of all he had! Then Abu Bakr came with everything he had. He had left Allah and His Messenger for his family. Umar said: {q}",
+   "adult": "Umar loved to compete in doing good. When the Prophet ﷺ asked for charity, he said to himself: {q} He brought half of his wealth, and the Prophet ﷺ asked what he had left for his family. \"The same again,\" he said. Then Abu Bakr came with all that he owned, and said that he had left them Allah and His Messenger. Umar said: {q} The hadith does not say when this was. Many link it to the journey to Tabuk.",
+   "word": [
+    "Charity",
+    "Giving to help others, for the sake of Allah."
+   ],
+   "think": "What good thing could you race to do?",
+   "pg": ""
+  },
+  {
+   "v": 11,
+   "when": "Madinah, 11 AH",
+   "title": "The hardest day",
+   "art": "ab_mosque",
+   "ssrc": "Sahih al-Bukhari 4454 and 7219",
+   "quotes": [
+    {
+     "ar": "مَنْ كَانَ مِنْكُمْ يَعْبُدُ مُحَمَّدًا ﷺ فَإِنَّ مُحَمَّدًا قَدْ مَاتَ، وَمَنْ كَانَ مِنْكُمْ يَعْبُدُ اللهَ، فَإِنَّ اللهَ حَيٌّ لَا يَمُوتُ",
+     "en": "Whoever among you worshipped Muhammad ﷺ, Muhammad has died. And whoever among you worshipped Allah, Allah is living and never dies.",
+     "by": "Abu Bakr (Sahih al-Bukhari 4454)"
+    },
+    {
+     "ar": "وَاللهِ مَا هُوَ إِلَّا أَنْ سَمِعْتُ أَبَا بَكْرٍ تَلَاهَا فَعَقِرْتُ، حَتَّى مَا تُقِلُّنِي رِجْلَايَ، وَحَتَّى أَهْوَيْتُ إِلَى الْأَرْضِ",
+     "en": "By Allah, as soon as I heard Abu Bakr recite it, I could not move. My legs could not hold me, and I fell to the ground.",
+     "by": "Umar (Sahih al-Bukhari 4454)"
+    }
+   ],
+   "kid": "The Prophet ﷺ died. Umar loved him so much that he could not believe it. He stood up and spoke to the people. Then Abu Bakr came. He said: {q} He recited an ayah of the Qur'an. Umar said: {q} Now he knew that it was true.",
+   "adult": "Umar was speaking to the people, and could not accept that the Prophet ﷺ had died. Abu Bakr asked him to sit down, and then said: {q} He recited the ayah that says Muhammad is only a Messenger, and that messengers passed away before him (Surat Al Imran 3:144). It was as if the people had never heard it before. Umar said: {q} The next day he stood up, said that he had hoped the Prophet ﷺ would outlive them all, and told the people to give their pledge to Abu Bakr.",
+   "word": [
+    "Worship",
+    "To pray to and obey Allah alone."
+   ],
+   "think": "What helps you when you are very sad?",
+   "pg": ""
+  },
+  {
+   "v": 12,
+   "when": "Madinah, about 12 AH",
+   "title": "Save the Qur'an",
+   "art": "ab_pages",
+   "ssrc": "Sahih al-Bukhari 4986",
+   "quotes": [
+    {
+     "ar": "وَإِنِّي أَرَى أَنْ تَأْمُرَ بِجَمْعِ الْقُرْآنِ",
+     "en": "I think that you should give the order to collect the Qur'an.",
+     "by": "Umar, to Abu Bakr (Sahih al-Bukhari 4986)"
+    },
+    {
+     "ar": "هَذَا وَاللهِ خَيْرٌ",
+     "en": "By Allah, this is good.",
+     "by": "Umar (Sahih al-Bukhari 4986)"
+    }
+   ],
+   "kid": "Many people knew the whole Qur'an by heart. But in one battle, a lot of them died. Umar was worried. He told Abu Bakr: {q} Abu Bakr said: how can I do something that the Prophet ﷺ did not do? Umar said: {q} He kept on asking until Abu Bakr agreed. So Zayd ibn Thabit gathered all of the Qur'an together on pages.",
+   "adult": "At the battle of al-Yamamah many reciters of the Qur'an were killed. Umar feared that more would be lost in other battles, and said to Abu Bakr: {q} Abu Bakr was unsure, because the Prophet ﷺ had not done this. Umar answered: {q} He kept coming back to it until Allah opened Abu Bakr's heart to the idea. They gave the work to Zayd ibn Thabit, who had written down the Qur'an for the Prophet ﷺ.",
+   "word": [
+    "Reciter",
+    "Someone who reads the Qur'an aloud, often from memory."
+   ],
+   "think": "Which surah would you like to learn next?",
    "pg": ""
   },
   {
    "v": 13,
-   "when": "About 13 AH to 23 AH (his caliphate)",
-   "title": "A fair caliph",
-   "art": "ub_tents",
+   "when": "Madinah, from 13 AH",
+   "title": "Chosen to lead",
+   "art": "ub_letter",
+   "ssrc": "Tarikh al-Islam 3/116; Ibn Sa'd 3/207; al-Bidayah 4/510 and 9/574; Sahih al-Bukhari 3934",
    "quotes": [
     {
-     "ar": "اللَّهُمَّ ارْزُقْنِي شَهَادَةً فِي سَبِيلِكَ، وَاجْعَلْ مَوْتِي فِي بَلَدِ رَسُولِكَ ﷺ",
-     "en": "O Allah, grant me martyrdom in Your way, and make my death in the city of Your Messenger ﷺ.",
-     "by": "Umar (Sahih al-Bukhari 1890)"
+     "ar": "اسْتَخْلَفْتُ عَلَيْهِمْ خَيْرَ أَهْلِكَ",
+     "en": "I have put in charge of them the best of Your people.",
+     "by": "Abu Bakr, as it is told (Tarikh al-Islam 3/116)"
+    },
+    {
+     "ar": "مَا عَدُّوا مِنْ مَبْعَثِ النَّبِيِّ ﷺ، وَلَا مِنْ وَفَاتِهِ، مَا عَدُّوا إِلَّا مِنْ مَقْدَمِهِ الْمَدِينَةَ",
+     "en": "They did not count from when the Prophet ﷺ was sent, nor from his death. They counted only from when he came to Madinah.",
+     "by": "Sahl ibn Sa'd (Sahih al-Bukhari 3934)"
     }
    ],
-   "kid": "Before Abu Bakr passed away, he chose Umar to be the next leader. Umar was the first to be called Amir al-Mu'minin, the Commander of the Believers. In his time Islam spread to Iraq, Syria, Egypt and Jerusalem. Umar lived simply, worked hard to be fair to everyone, and was afraid of being unfair to anyone, even an animal. He often made this dua: {q}",
-   "adult": "Abu Bakr appointed Umar as his successor, and he was the first to be called Amir al-Mu'minin. During his ten years Iraq, Syria, Egypt and Jerusalem were opened, and he organised the state, set up the diwan of stipends and began the Islamic calendar from the Hijrah. Al-Suyuti gathers many reports of his simple life, his fear of Allah and his care for his people. He used to pray: {q}",
+   "kid": "Abu Bakr became very ill. He asked wise people about Umar, and then he chose him to be the next leader. Some were worried, because Umar was so strict. It is told that Abu Bakr said he would tell Allah: {q} People called Umar the Commander of the Believers. He had many good ideas. One was the Islamic calendar! When should year 1 be? They chose the year of the Hijra. {q}",
+   "adult": "In his last illness Abu Bakr asked others about Umar, and Uthman wrote down his choice. It was read to the people, and they agreed. When someone said that Umar was strict, and asked what Abu Bakr would tell his Lord, it is told that he answered: {q} Umar was called Amir al-Mu'minin, Commander of the Believers. A few years later a paper came to him with the month on it but not the year. He asked the Companions how to count the years. Some said from the birth of the Prophet ﷺ, some from when he was sent, and some from his death. Umar chose the Hijra. {q}",
    "word": [
-    "Adl",
-    "Justice: being fair to everyone."
+    "Caliph",
+    "The leader of the Muslims after the Prophet ﷺ."
    ],
+   "think": "What Islamic year is it now?",
+   "pg": ""
+  },
+  {
+   "v": 16,
+   "when": "On the way to Jerusalem, about 15 or 16 AH",
+   "title": "No need to look grand",
+   "art": "sl_road",
+   "ssrc": "al-Mustadrak 207 and 208; al-Bidayah 9/662 and 10/184",
+   "quotes": [
+    {
+     "ar": "إِنَّا قَوْمٌ أَعَزَّنَا اللَّهُ بِالْإِسْلَامِ، فَلَنْ نَبْتَغِيَ الْعِزَّةَ بِغَيْرِهِ",
+     "en": "We are a people to whom Allah has given honour through Islam, and we will not look for honour in anything else.",
+     "by": "Umar (al-Mustadrak 208; no. 207, on the same event, is graded sound)"
+    },
+    {
+     "ar": "لَا وَلَكِنْ أُصَلِّي حَيْثُ صَلَّى رَسُولُ اللَّهِ ﷺ. فَتَقَدَّمَ إِلَى الْقِبْلَةِ فَصَلَّى",
+     "en": "\"No, I will pray where the Messenger of Allah ﷺ prayed.\" Then he went forward to the qiblah and prayed.",
+     "by": "Umar in Jerusalem, told by Ubayd ibn Adam (al-Bidayah 9/662, graded good)"
+    }
+   ],
+   "kid": "Umar went to Sham, where the people of Jerusalem were making peace with the Muslims. The army came to meet him. There was their leader, walking through the water and holding his camel by the rope! Someone said: will you let the great men of this land see you like this? Umar said: {q} In Jerusalem he was asked where he would pray. {q} Then he swept the dirt off the holy place with his own cloak.",
+   "adult": "Ibn Kathir tells that the people of Jerusalem would make peace only if Umar came himself. He came in simple clothes, led his camel through a stream with his own hands, and carried his shoes. Abu Ubaydah and others thought that the people there would expect a ruler to look grand. He said: {q} In Jerusalem he asked where he should pray, and when a place was suggested, he answered: {q} The old holy place had been used for rubbish, so he spread out his cloak, gathered the dirt in it, and the people helped him. It is also told that he wore a torn shirt on that journey and had it washed and mended.",
+   "word": [
+    "Honour",
+    "Being respected for what is good."
+   ],
+   "think": "What makes a person truly great?",
+   "pg": ""
+  },
+  {
+   "v": 17,
+   "when": "On the road to Sham, about 17 or 18 AH",
+   "title": "Turn back!",
+   "art": "ub_sham",
+   "ssrc": "Sahih al-Bukhari 5729",
+   "quotes": [
+    {
+     "ar": "نَعَمْ، نَفِرُّ مِنْ قَدَرِ اللهِ إِلَى قَدَرِ اللهِ",
+     "en": "Yes. We are running from the decree of Allah to the decree of Allah.",
+     "by": "Umar (Sahih al-Bukhari 5729)"
+    },
+    {
+     "ar": "إِذَا سَمِعْتُمْ بِهِ بِأَرْضٍ فَلَا تَقْدَمُوا عَلَيْهِ، وَإِذَا وَقَعَ بِأَرْضٍ وَأَنْتُمْ بِهَا فَلَا تَخْرُجُوا فِرَارًا مِنْهُ",
+     "en": "If you hear of it in a land, do not go there. And if it comes to a land while you are in it, do not leave to run away from it.",
+     "by": "The Prophet ﷺ, told by Abd al-Rahman ibn Awf (Sahih al-Bukhari 5729)"
+    }
+   ],
+   "kid": "Umar was travelling to Sham when he heard bad news: a terrible sickness was spreading there. He asked many people what to do. Then he decided to turn back. His friend Abu Ubaydah asked: are you running away from what Allah has decreed? Umar said: {q} Then Abd al-Rahman ibn Awf came. He had heard the Prophet ﷺ say about such a sickness: {q} Umar praised Allah. He had chosen well!",
+   "adult": "The plague that the books call the plague of Amwas had begun in Sham. Umar asked the first Muhajirun, then the Ansar, then the elders of Quraysh, and decided to take the people home. Abu Ubaydah asked whether this was running from the decree of Allah. Umar said: {q} He gave an example: if your camels came to a valley with a green side and a dry side, you would graze them by Allah's decree on either one. Then Abd al-Rahman ibn Awf, who had been away, told them what the Prophet ﷺ had said about it: {q} Umar praised Allah and turned back.",
+   "word": [
+    "Decree",
+    "What Allah has planned and decided."
+   ],
+   "think": "How can you trust Allah and still be careful?",
+   "pg": ""
+  },
+  {
+   "v": 18,
+   "when": "Madinah, about 18 AH",
+   "title": "The year of ashes",
+   "art": "jf_drought",
+   "ssrc": "Imam Ahmad's al-Zuhd 608; al-Bidayah 10/68–69; Sahih al-Bukhari 1010",
+   "quotes": [
+    {
+     "ar": "تَقَرْقَرْ إِنَّهُ لَيْسَ لَكَ عِنْدَنَا غَيْرُهُ حَتَّى يَحْيَى النَّاسُ",
+     "en": "Rumble! You will get nothing else from us until the people have enough to live.",
+     "by": "Umar, to his stomach (al-Zuhd 608, graded sound)"
+    },
+    {
+     "ar": "اللَّهُمَّ إِنَّا كُنَّا نَتَوَسَّلُ إِلَيْكَ بِنَبِيِّنَا فَتَسْقِينَا، وَإِنَّا نَتَوَسَّلُ إِلَيْكَ بِعَمِّ نَبِيِّنَا فَاسْقِنَا",
+     "en": "O Allah, we used to ask You through our Prophet and You gave us rain. Now we ask You through the uncle of our Prophet, so give us rain.",
+     "by": "Umar (Sahih al-Bukhari 1010)"
+    }
+   ],
+   "kid": "For nine months there was no rain. The ground turned grey like ash, and people were hungry. Umar gave them all the food he had in the public stores. He would not eat butter while others had none. He ate bread and oil, and his stomach rumbled! He tapped it and said: {q} When there was no rain, Umar would ask al-Abbas, the Prophet's uncle, to pray with them. Umar said: {q} And the rain came!",
+   "adult": "It was called the year of al-Ramadah, the year of ashes. Hungry families came to Madinah from all around, and Umar gave out the food and money of the treasury until it was gone. He gave up ghee and meat, until his skin changed colour and people feared for him. Anas heard him tell his stomach: {q} He wrote to Basra for help, and a great caravan of food arrived. Anas also tells that in times of drought Umar would bring al-Abbas ibn Abd al-Muttalib to pray for rain, and say: {q} And they were given rain.",
+   "word": [
+    "Drought",
+    "A long time without rain."
+   ],
+   "think": "What could you share with someone who is hungry?",
+   "pg": ""
+  },
+  {
+   "v": 19,
+   "when": "Outside Madinah, on a cold night",
+   "title": "The pot on the fire",
+   "art": "hf_pot",
+   "ssrc": "Imam Ahmad's Fada'il al-Sahabah 382; Sahih al-Bukhari 4160",
+   "quotes": [
+    {
+     "ar": "أَنْتَ تَحْمِلُ عَنِّي وِزْرِي يَوْمَ الْقِيَامَةِ",
+     "en": "Will you carry my burden for me on the Day of Judgement?",
+     "by": "Umar, to Aslam (Fada'il al-Sahabah 382, graded good)"
+    },
+    {
+     "ar": "جَزَاكَ اللَّهُ خَيْرًا، كُنْتَ أَوْلَى بِهَذَا الْأَمْرِ مِنْ أَمِيرِ الْمُؤْمِنِينَ",
+     "en": "May Allah reward you well! You should be in charge, and not the Commander of the Believers.",
+     "by": "The mother, who did not know him (Fada'il al-Sahabah 382, graded good)"
+    }
+   ],
+   "kid": "One cold night, Umar and his helper Aslam saw a fire far away. A mother sat there with crying children. They were hungry, but there was no food in her pot! She was only trying to keep them quiet until they slept. Umar ran to the food store and took flour and fat. Aslam wanted to carry it. Umar said: {q} He carried it himself. He blew on the fire and cooked for them. The mother said: {q} She did not know that it was him! He did not leave until the children had played and fallen asleep.",
+   "adult": "Aslam tells that they met a traveller and her children outside Madinah. The pot on the fire was only to calm them until they fell asleep. \"Allah will judge between us and Umar,\" she said, not knowing who he was. He asked how Umar could know about her. She answered that he was in charge of them and had forgotten them. They ran back to the flour store. When Aslam offered to carry the load, Umar said: {q} He cooked the food himself, served it, and stayed until the children had eaten and were playing. She told him: {q} In Sahih al-Bukhari, Aslam tells of another day, when a young widow stopped Umar in the market. He loaded a camel with food, money and clothes, put the rope in her hand, and told her that it would not run out before Allah sent her something good.",
+   "word": [
+    "Burden",
+    "Something heavy that you have to carry, or a duty that you must answer for."
+   ],
+   "think": "Who near you might need help, without saying so?",
+   "pg": ""
+  },
+  {
+   "v": 20,
+   "when": "With his advisers in Madinah",
+   "title": "Young and old",
+   "art": "ib_council",
+   "ssrc": "Sahih al-Bukhari 4294 and 4642; Ibn Sa'd 3/249; Futuh Misr, page 195",
+   "quotes": [
+    {
+     "ar": "مَا أَعْلَمُ مِنْهَا إِلَّا مَا تَعْلَمُ",
+     "en": "I know nothing about it except what you know.",
+     "by": "Umar, to young Ibn Abbas (Sahih al-Bukhari 4294)"
+    },
+    {
+     "ar": "وَاللهِ مَا جَاوَزَهَا عُمَرُ حِينَ تَلَاهَا عَلَيْهِ، وَكَانَ وَقَّافًا عِنْدَ كِتَابِ اللهِ",
+     "en": "By Allah, Umar did not go past it when it was recited to him. He always stopped at the Book of Allah.",
+     "by": "Ibn Abbas (Sahih al-Bukhari 4642)"
+    }
+   ],
+   "kid": "Umar loved people who knew the Qur'an, young or old. He let young Ibn Abbas sit with the elders. Some asked why. So Umar asked them all what Surat al-Nasr means. Ibn Abbas gave the best answer! Umar said: {q} Another day a man was very rude to Umar. Umar became angry. Then someone recited an ayah about forgiving and turning away from rude people. Umar stopped at once! {q}",
+   "adult": "His advisers were the people who knew the Qur'an, whatever their age. When some elders of Badr asked why Ibn Abbas sat with them, Umar asked them all about Surat al-Nasr. Ibn Abbas said that it told the Prophet ﷺ that his life was nearly over. Umar said: {q} When Uyaynah ibn Hisn accused him of being unfair, Umar was about to punish him. Al-Hurr ibn Qays recited Surat al-A'raf 7:199, which says to forgive and to turn away from those who act foolishly. {q} This powerful man wore clothes with patches. There is also a famous story that he gave justice to a poor man of Egypt against a governor's son, and said that people are born free. Its chain is weak.",
+   "word": [
+    "Adviser",
+    "A person you ask to help you decide."
+   ],
+   "think": "What helps you to stop when you are angry?",
    "pg": ""
   },
   {
    "v": 23,
-   "when": "About 23 AH",
-   "title": "Beside his two companions",
-   "art": "ab_dusk",
+   "when": "Madinah, 23 AH",
+   "title": "A dua that was answered",
+   "art": "um_minaret",
+   "ssrc": "Sahih al-Bukhari 1890 and 3700; al-Bidayah 10/188–189",
    "quotes": [
     {
-     "ar": "كُنْتُ أُرِيدُهُ لِنَفْسِي، وَلَأُوثِرَنَّ بِهِ اليَوْمَ عَلَى نَفْسِي",
-     "en": "I wanted it for myself, but today I will give it to him rather than keep it for myself.",
-     "by": "Aishah (Sahih al-Bukhari 3700)"
+     "ar": "لَئِنْ سَلَّمَنِي اللهُ، لَأَدَعَنَّ أَرَامِلَ أَهْلِ الْعِرَاقِ لَا يَحْتَجْنَ إِلَى رَجُلٍ بَعْدِي أَبَدًا",
+     "en": "If Allah keeps me safe, I will leave the widows of Iraq so that they never need a man after me.",
+     "by": "Umar, a few days before (Sahih al-Bukhari 3700)"
+    },
+    {
+     "ar": "اللَّهُمَّ ارْزُقْنِي شَهَادَةً فِي سَبِيلِكَ، وَاجْعَلْ مَوْتِي فِي بَلَدِ رَسُولِكَ ﷺ",
+     "en": "O Allah, grant me martyrdom in Your way, and let my death be in the city of Your Messenger ﷺ.",
+     "by": "Umar (Sahih al-Bukhari 1890)"
     }
    ],
-   "kid": "Umar's dua was answered. While he was leading the Fajr prayer in Madinah, a man attacked him, and he was badly hurt. Before he passed away, he sent his son Abdullah to Aishah, to ask humbly if he could be buried beside the Prophet ﷺ and Abu Bakr, in her room. Aishah said: {q} So Umar was buried beside his two dear companions.",
-   "adult": "In 23 AH, as he led the dawn prayer, Umar was stabbed by Abu Lu'lu'ah, a slave of al-Mughirah. As he lay dying, he sent his son Abdullah to Aishah, telling him not to say 'the Commander of the Believers', and to ask leave for Umar ibn al-Khattab to be buried with his two companions. She was weeping, and said: {q} He named six men to choose the next caliph, and was buried beside the Prophet ﷺ and Abu Bakr.",
+   "kid": "Umar was getting old, but he still wanted to help everyone. He said: {q} He used to make a special dua: {q} How could both things happen in Madinah, where there was no battle? But Allah can do all things. One morning, as Umar began to lead the Fajr prayer, a man attacked him and hurt him badly. Abd al-Rahman ibn Awf finished the prayer for the people.",
+   "adult": "In his last days Umar was still asking his officers whether the taxes were too heavy for the people, and he said: {q} For years he had prayed: {q} After his last Hajj, it is told, he asked Allah to take him before he became too weak for his duty. At the end of 23 AH, as he started the Fajr prayer, a man who was not a Muslim attacked him with a knife and wounded others too. Umar took the hand of Abd al-Rahman ibn Awf and put him forward to finish the prayer. He thanked Allah that the one who had done it did not claim to be a Muslim.",
    "word": [
-    "Shahid",
-    "A martyr."
+    "Martyr",
+    "Someone who dies for the sake of Allah."
    ],
+   "think": "What dua do you make again and again?",
+   "pg": ""
+  },
+  {
+   "v": 23,
+   "when": "Madinah, at the end of 23 AH",
+   "title": "Beside his two companions",
+   "art": "ab_dusk",
+   "ssrc": "Sahih al-Bukhari 3685 and 3700",
+   "quotes": [
+    {
+     "ar": "يَسْتَأْذِنُ عُمَرُ بْنُ الْخَطَّابِ أَنْ يُدْفَنَ مَعَ صَاحِبَيْهِ",
+     "en": "Umar ibn al-Khattab asks permission to be buried with his two companions.",
+     "by": "Umar's message to Aishah (Sahih al-Bukhari 3700)"
+    },
+    {
+     "ar": "كُنْتُ أُرِيدُهُ لِنَفْسِي، وَلَأُوثِرَنَّ بِهِ الْيَوْمَ عَلَى نَفْسِي",
+     "en": "I wanted it for myself, but today I will surely put him before myself.",
+     "by": "Aishah (Sahih al-Bukhari 3700)"
+    },
+    {
+     "ar": "مَا خَلَّفْتَ أَحَدًا أَحَبَّ إِلَيَّ أَنْ أَلْقَى اللهَ بِمِثْلِ عَمَلِهِ مِنْكَ",
+     "en": "You have left no one whose deeds I would love more to have when I meet Allah than yours.",
+     "by": "Ali, beside him when he had died (Sahih al-Bukhari 3685)"
+    }
+   ],
+   "kid": "Umar was dying. He asked his son to pay back all the money he owed. Then he sent him to Aishah. He told him not to say \"the Commander of the Believers\", but only: {q} Aishah was weeping. She said: {q} Umar said that nothing had mattered more to him. So he was buried in her room, beside the Prophet ﷺ and Abu Bakr. Ali said: {q}",
+   "adult": "Even then he was teaching. He saw a young man whose clothes touched the ground, and kindly told him to lift them. He asked for his debts to be paid. He sent his son Abdullah to Aishah, and told him to give his name without his title, because he was no longer their commander that day. The message was: {q} She said: {q} He told them to ask her again after his death, in case she had said yes only out of respect. He named six men with whom the Prophet ﷺ had been pleased, to choose the next caliph from among them. He asked the next caliph to be good to all, and to keep the promises made to people of other religions. Ali stood by him and said: {q} He added that he had often heard the Prophet ﷺ say, \"I and Abu Bakr and Umar\".",
+   "word": [
+    "Debt",
+    "Money that you owe to someone."
+   ],
+   "think": "What good deeds would you like to be remembered for?",
    "pg": ""
   }
  ],
  "lessons": [
   {
-   "t": "Allah answers dua",
-   "d": "The Prophet's ﷺ dua for Umar was answered."
+   "t": "Never give up hope in people",
+   "d": "The Prophet ﷺ made dua for a man who was against him."
   },
   {
-   "t": "Seek knowledge",
-   "d": "Umar was given knowledge."
+   "t": "Listen to the Qur'an",
+   "d": "It softened a hard heart."
   },
   {
-   "t": "Be fair",
-   "d": "He was famous for his justice."
+   "t": "Say sorry and do better",
+   "d": "Umar did good deeds to make up for his words."
   },
   {
-   "t": "Be humble",
-   "d": "He asked Aishah, not as a ruler but as Umar."
+   "t": "Look after those in your care",
+   "d": "He carried the flour and cooked it himself."
+  },
+  {
+   "t": "Stop at the Book of Allah",
+   "d": "One ayah was enough to calm his anger."
   }
  ],
  "quiz": [
   {
-   "q": "What did the Prophet ﷺ make dua for?",
+   "q": "What did the Prophet ﷺ do when Umar was against Islam?",
    "o": [
-    "Rain",
-    "That Allah strengthen Islam with Umar or Abu Jahl",
-    "A big house",
-    "Gold"
+    "He sent him away",
+    "He made dua",
+    "He wrote him a letter",
+    "He gave him a camel"
    ],
    "a": 1,
-   "why": "Umar became Muslim."
+   "why": "He asked Allah to give strength to Islam through Umar or Abu Jahl."
   },
   {
-   "q": "What did the milk in the Prophet's ﷺ dream mean?",
+   "q": "In the famous story, which surah did Umar read at his sister's house?",
    "o": [
-    "Knowledge",
-    "Wealth",
-    "Food",
-    "Strength"
-   ],
-   "a": 0,
-   "why": "He gave what was left to Umar."
-  },
-  {
-   "q": "What title was Umar the first to have?",
-   "o": [
-    "Siddiq",
-    "Sayyid",
-    "Amir al-Mu'minin, Commander of the Believers",
-    "Abu Turab"
-   ],
-   "a": 2,
-   "why": "He was the second caliph."
-  },
-  {
-   "q": "Where was Umar buried?",
-   "o": [
-    "In Makkah",
-    "In Syria",
-    "In Jerusalem",
-    "Beside the Prophet ﷺ and Abu Bakr"
+    "Surat al-Fil",
+    "Surat al-Nasr",
+    "Surat Yusuf",
+    "Surat Ta-Ha"
    ],
    "a": 3,
-   "why": "Aishah gave him the place."
+   "why": "It is told that he said: how beautiful and how noble these words are!"
+  },
+  {
+   "q": "What did the milk in the dream of the Prophet ﷺ mean?",
+   "o": [
+    "Knowledge",
+    "Money",
+    "Rain",
+    "A long journey"
+   ],
+   "a": 0,
+   "why": "He gave what was left of it to Umar."
+  },
+  {
+   "q": "Why did Umar turn back from Sham?",
+   "o": [
+    "He had lost his camel",
+    "It was too cold",
+    "There was a terrible sickness there",
+    "He had no food"
+   ],
+   "a": 2,
+   "why": "The Prophet ﷺ had taught them not to enter a land where such a sickness is."
+  },
+  {
+   "q": "From which event does the Islamic calendar count its years?",
+   "o": [
+    "The battle of Badr",
+    "The Hijra",
+    "The birth of Umar",
+    "The opening of Makkah"
+   ],
+   "a": 1,
+   "why": "Umar asked the Companions, and they agreed on the Hijra."
+  },
+  {
+   "q": "What did Umar do for the hungry children at night?",
+   "o": [
+    "He sent a servant",
+    "He told them a story",
+    "He gave them a tent",
+    "He carried the flour and cooked for them"
+   ],
+   "a": 3,
+   "why": "He said that no one else could carry his burden on the Day of Judgement."
   }
  ],
  "order": [
   {
-   "t": "An answer to a dua",
+   "t": "A crowd at his house",
    "y": "About 7 BH"
   },
   {
-   "t": "Knowledge and strength",
-   "y": "In Madinah"
+   "t": "So many questions",
+   "y": "6 AH"
   },
   {
-   "t": "A fair caliph",
-   "y": "From 13 AH"
+   "t": "Chosen to lead",
+   "y": "13 AH"
+  },
+  {
+   "t": "The year of ashes",
+   "y": "About 18 AH"
   },
   {
    "t": "Beside his two companions",
-   "y": "About 23 AH"
+   "y": "23 AH"
   }
  ],
  "orderShow": [
   2,
+  4,
   0,
   3,
   1
- ],
- "src": "Tarikh al-Khulafa",
- "tnote": "Retold in simple words from Jalal al-Din al-Suyuti's book تاريخ الخلفاء (Tarikh al-Khulafa, The History of the Caliphs). The Arabic quotations are checked against the books of hadith; reports from the history books are marked. All dates are approximate."
+ ]
 }

@@ -6,128 +6,417 @@
  "died": 49,
  "noAge": true,
  "rad": "رضي الله عنهما",
+ "src": "From Sahih al-Bukhari, Sahih Muslim, Jami' al-Tirmidhi, Sunan Abi Dawud, Sunan al-Nasa'i, Musnad Ahmad, al-Mustadrak of al-Hakim, Siyar A'lam al-Nubala and al-Bidayah wa al-Nihayah",
+ "tnote": "Written from the classical books, in simple words: Sahih al-Bukhari (1491, 2704, 3371, 3542, 3749, 3752, 3753, 5884, 5997), Sahih Muslim (2422, 2423), Jami' al-Tirmidhi (464, 1514, 1519, 2518, 3768, 3774), Sunan Abi Dawud (1109, 1425, 2841), Sunan al-Nasa'i (1141), Musnad Ahmad (769, 1727, 16033), al-Mustadrak (4795), Siyar A'lam al-Nubala (volume 3, pages 245–279) and al-Bidayah wa al-Nihayah (volume 11, pages 148 and 192–212). Scholars differ about the adhan in his ear, and the chain about the silver is broken. In the report of the long sujud, the narrator was not sure which of the two brothers it was. The number of times he walked to Hajj, the garden, his words about helping a brother and his wish about his grave are given as they are told, because their chains are weak or missing. The books say he was born in 3 AH and died in 49, 50 or 51 AH. Most childhood scenes have no date, so those years are only a guess.",
  "cover": {
   "art": "hs_cover",
-  "kid": "Meet al-Hasan, the Prophet's ﷺ grandson, the son of Ali and Fatimah! The Prophet ﷺ loved him very much and often carried him on his shoulders. When al-Hasan grew up, he gave up being caliph to stop Muslims fighting each other, just as the Prophet ﷺ had said: {q} Come and follow his story, one scene at a time.",
-  "adult": "Al-Hasan ibn Ali, the Prophet's ﷺ elder grandson through Fatimah, was born in Madinah in about 3 AH. The Prophet ﷺ loved him dearly. After his father's death he was given the pledge as caliph, and after some months gave it up to Mu'awiyah to end the fighting among the Muslims, fulfilling the Prophet's ﷺ words: {q}",
+  "quotes": [
+   {
+    "ar": "إِنَّ ابْنِي هَذَا سَيِّدٌ، وَلَعَلَّ اللهَ أَنْ يُصْلِحَ بِهِ بَيْنَ فِئَتَيْنِ عَظِيمَتَيْنِ مِنَ الْمُسْلِمِينَ",
+    "en": "This son of mine is a leader, and perhaps Allah will make peace through him between two great groups of Muslims.",
+    "by": "The Prophet ﷺ, on the minbar (Sahih al-Bukhari 2704)"
+   }
+  ],
+  "kid": "Meet al-Hasan, the grandson of the Prophet ﷺ! The Prophet ﷺ carried him, kissed him and prayed for him. One day he ﷺ said about him: {q} Did it come true? Come and see!",
+  "adult": "Al-Hasan was the first son of Ali and Fatimah, and a grandson of the Prophet ﷺ. He grew up close to him in Madinah. After his father died he was caliph for about six months, and then he gave up rule so that the Muslims would stop fighting. The Prophet ﷺ had said of him: {q}",
   "facts": [
    "Grandson of the Prophet ﷺ",
    "Son of Ali and Fatimah",
-   "A caliph for about six months",
+   "Caliph for about six months",
    "Made peace among the Muslims"
-  ],
-  "quotes": [
-   {
-    "ar": "إِنَّ ابْنِي هَذَا سَيِّدٌ، وَلَعَلَّ اللَّهَ أَنْ يُصْلِحَ بِهِ بَيْنَ فِئَتَيْنِ عَظِيمَتَيْنِ مِنَ المُسْلِمِينَ",
-    "en": "This son of mine is a sayyid, a noble leader, and perhaps Allah will make peace through him between two great groups of Muslims.",
-    "by": "The Prophet ﷺ, on the minbar (Sahih al-Bukhari 2704)"
-   }
   ]
  },
  "scenes": [
   {
-   "v": 4,
-   "when": "About 3 AH to 11 AH (worked out: his childhood)",
-   "title": "On the Prophet's ﷺ shoulders",
-   "art": "ae_dolls",
+   "v": 3,
+   "when": "In Madinah, 3 AH",
+   "title": "No, he is Hasan",
+   "art": "ib_cradle",
+   "ssrc": "Musnad Ahmad 769; Sunan Abi Dawud 2841; Jami' al-Tirmidhi 1514 and 1519; Siyar 3/246–248",
    "quotes": [
     {
-     "ar": "اللَّهُمَّ إِنِّي أُحِبُّهُ فَأَحِبَّهُ",
-     "en": "O Allah, I love him, so love him.",
-     "by": "The Prophet ﷺ, carrying al-Hasan on his shoulder (Sahih al-Bukhari 3749)"
+     "ar": "بَلْ هُوَ حَسَنٌ",
+     "en": "No, he is Hasan.",
+     "by": "The Prophet ﷺ, to Ali (Musnad Ahmad 769, graded hasan)"
     },
     {
-     "ar": "هُمَا رَيْحَانَتَايَ مِنَ الدُّنْيَا",
+     "ar": "يَا فَاطِمَةُ، احْلِقِي رَأْسَهُ، وَتَصَدَّقِي بِزِنَةِ شَعْرِهِ فِضَّةً",
+     "en": "Fatimah, shave his head, and give the weight of his hair in silver as charity.",
+     "by": "The Prophet ﷺ, as it is told (Jami' al-Tirmidhi 1519; its chain is broken, and al-Albani graded it hasan)"
+    }
+   ],
+   "kid": "A baby boy was born to Ali and Fatimah! Ali named him Harb, which means war. The Prophet ﷺ came and asked to see the baby and hear his name. Then he said: {q} Hasan means good and beautiful. It is told that the Prophet ﷺ said: {q} His hair weighed about one small silver coin!",
+   "adult": "Al-Hasan was born in Madinah in 3 AH, in Sha'ban or in the middle of Ramadan. His father Ali had named him Harb, which means war. The Prophet ﷺ came, asked to see his son, and said: {q} He offered a ram for him, the aqiqah. It is told that he called the adhan in the baby's ear; al-Tirmidhi accepted this report, and other scholars found its chain weak. It is also told that he said: {q} The hair weighed a dirham or part of a dirham.",
+   "word": [
+    "Aqiqah",
+    "A sheep offered to thank Allah for a new baby."
+   ],
+   "think": "What does your name mean?",
+   "pg": ""
+  },
+  {
+   "v": 7,
+   "when": "In Madinah, when he was small",
+   "title": "Where is the little one?",
+   "art": "ar_market",
+   "ssrc": "Sahih al-Bukhari 3749, 5884, 3753 and 3371; Sahih Muslim 2422 and 2423",
+   "quotes": [
+    {
+     "ar": "اللَّهُمَّ إِنِّي أُحِبُّهُ فَأَحِبَّهُ، وَأَحِبَّ مَنْ يُحِبُّهُ",
+     "en": "O Allah, I love him, so love him, and love whoever loves him.",
+     "by": "The Prophet ﷺ, about al-Hasan (Sahih al-Bukhari 5884)"
+    },
+    {
+     "ar": "هُمَا رَيْحَانَتَايَ مِنَ الدُّنْيَا",
      "en": "They are my two sweet-smelling flowers of this world.",
      "by": "The Prophet ﷺ, about al-Hasan and al-Husayn (Sahih al-Bukhari 3753)"
     }
    ],
-   "kid": "Al-Hasan was born in Madinah, and the Prophet ﷺ loved his little grandson dearly. Al-Bara' saw the Prophet ﷺ carrying al-Hasan on his shoulder and saying: {q} He also said about al-Hasan and his little brother al-Husayn: {q}",
-   "adult": "Al-Hasan was born in Madinah in about 3 AH, and named by the Prophet ﷺ. Al-Bara' ibn Azib saw the Prophet ﷺ with al-Hasan on his shoulder, saying: {q} And he said of al-Hasan and al-Husayn: {q} Al-Suyuti notes that al-Hasan most resembled the Prophet ﷺ of all people.",
+   "kid": "The Prophet ﷺ came back from the market. \"Where is the little one?\" he asked, three times! Little al-Hasan came walking, with a necklace of beads. The Prophet ﷺ opened his arms. Al-Hasan opened his arms too! The Prophet ﷺ hugged him and said: {q} He also said about al-Hasan and his little brother al-Husayn: {q}",
+   "adult": "Al-Bara' saw the Prophet ﷺ with al-Hasan on his shoulder, asking Allah to love him. Abu Hurayrah was with the Prophet ﷺ when he came back from a market in Madinah and asked three times for the little one. Al-Hasan came walking, with a children's necklace on. Each held out his arms to the other, and the Prophet ﷺ hugged him and said: {q} Abu Hurayrah said that after this no one was dearer to him than al-Hasan. Of the two brothers the Prophet ﷺ said: {q} Salamah once led his grey mule with one boy riding in front of him and one behind, and Ibn Abbas said that he used to ask Allah to protect them both.",
    "word": [
     "Rayhanah",
-    "A sweet-smelling flower or herb."
+    "A sweet-smelling flower or plant."
    ],
+   "think": "Who opens their arms when they see you?",
+   "pg": ""
+  },
+  {
+   "v": 7,
+   "when": "In the mosque of Madinah",
+   "title": "A rider in the prayer",
+   "art": "ib_mat",
+   "ssrc": "Musnad Ahmad 16033; Sunan al-Nasa'i 1141",
+   "quotes": [
+    {
+     "ar": "ابْنِي ارْتَحَلَنِي، فَكَرِهْتُ أَنْ أُعَجِّلَهُ حَتَّى يَقْضِيَ حَاجَتَهُ",
+     "en": "My son was riding on me, and I did not like to hurry him before he had finished.",
+     "by": "The Prophet ﷺ (Musnad Ahmad 16033, graded sahih; also in Sunan al-Nasa'i 1141)"
+    }
+   ],
+   "kid": "The Prophet ﷺ came to lead the prayer, carrying one of his grandsons. He went down in sujud and stayed there a long, long time. Was something wrong? One man looked up. The little boy was sitting on his back! After the prayer the people asked about it. He said: {q}",
+   "adult": "Shaddad ibn al-Had told this. At Zuhr or Asr the Prophet ﷺ came out carrying al-Hasan or al-Husayn; Shaddad was not sure which. He put the boy down and began the prayer. One sujud was so long that Shaddad raised his head, and he saw the child on the back of the Prophet ﷺ. Afterwards the people said that they had feared something had happened, or that revelation was coming to him. He said that it was none of this: {q}",
+   "word": [
+    "Sujud",
+    "Bowing down to Allah with the forehead on the ground."
+   ],
+   "think": "How can we be kind to small children in the mosque?",
+   "pg": ""
+  },
+  {
+   "v": 7,
+   "when": "In the mosque of Madinah",
+   "title": "Two red shirts",
+   "art": "pr_cover",
+   "ssrc": "Jami' al-Tirmidhi 3774; Sunan Abi Dawud 1109",
+   "quotes": [
+    {
+     "ar": "نَظَرْتُ إِلَى هَذَيْنِ الصَّبِيَّيْنِ يَمْشِيَانِ وَيَعْثُرَانِ فَلَمْ أَصْبِرْ حَتَّى قَطَعْتُ حَدِيثِي وَرَفَعْتُهُمَا",
+     "en": "I looked at these two boys walking and stumbling, and I could not wait until I had stopped my talk and lifted them up.",
+     "by": "The Prophet ﷺ (Jami' al-Tirmidhi 3774, graded hasan; al-Albani: sahih)"
+    }
+   ],
+   "kid": "The Prophet ﷺ was speaking to the people from the minbar. In came al-Hasan and al-Husayn in red shirts! They were so small that they walked and tripped, walked and tripped. The Prophet ﷺ stopped, came down and picked them up. He said: {q} Then he went on with his talk.",
+   "adult": "Buraydah said that the Prophet ﷺ was giving a talk when his two grandsons came in, wearing red shirts, walking and stumbling. He came down from the minbar, carried them and set them in front of him. He recited the verse which says that wealth and children are a test (64:15). Then he said: {q} And he went back to his talk.",
+   "word": [
+    "Minbar",
+    "The steps the imam stands on to speak."
+   ],
+   "think": "When did someone stop their work to help you?",
    "pg": ""
   },
   {
    "v": 8,
-   "when": "About 8 AH to 10 AH (worked out: his childhood)",
-   "title": "A leader of peace",
-   "art": "ib_council",
+   "when": "In Madinah, when he was small",
+   "title": "The date he could not eat",
+   "art": "sl_dates",
+   "ssrc": "Sahih al-Bukhari 1491; Musnad Ahmad 1727",
    "quotes": [
     {
-     "ar": "إِنَّ ابْنِي هَذَا سَيِّدٌ، وَلَعَلَّ اللَّهَ أَنْ يُصْلِحَ بِهِ بَيْنَ فِئَتَيْنِ عَظِيمَتَيْنِ مِنَ المُسْلِمِينَ",
-     "en": "This son of mine is a sayyid, a noble leader, and perhaps Allah will make peace through him between two great groups of Muslims.",
-     "by": "The Prophet ﷺ, on the minbar (Sahih al-Bukhari 2704)"
+     "ar": "أَمَا شَعَرْتَ أَنَّا لَا نَأْكُلُ الصَّدَقَةَ",
+     "en": "Do you not know that we do not eat charity?",
+     "by": "The Prophet ﷺ, to al-Hasan (Sahih al-Bukhari 1491)"
     }
    ],
-   "kid": "One day the Prophet ﷺ was speaking to the people from the minbar in the mosque, with little al-Hasan sitting beside him. He looked at the people, then at al-Hasan, and said: {q} Many years later, this came true.",
-   "adult": "Abu Bakrah related that he saw the Prophet ﷺ on the minbar with al-Hasan ibn Ali beside him, turning now to the people and now to him, saying: {q}",
+   "kid": "There was a heap of dates for the poor. Al-Hasan took one and popped it into his mouth! \"Kikh, kikh!\" said the Prophet ﷺ, so that he would spit it out. Then he said: {q} That food was for people in need. Al-Hasan never forgot it.",
+   "adult": "Dates had been brought as charity. Al-Hasan took one and put it in his mouth. The Prophet ﷺ said \"Kikh, kikh\", a sound used with little children, so that he would throw it out. Then he said: {q} Charity was not allowed for the Prophet ﷺ and his family. Years later someone asked al-Hasan what he remembered of the Prophet ﷺ, and he told this story himself. He said that the Prophet ﷺ took the date out and put it back with the others.",
    "word": [
-    "Sulh",
-    "Making peace between people."
+    "Charity",
+    "What is given to people in need, for the sake of Allah."
    ],
+   "think": "Why is it important to ask before we take something?",
+   "pg": ""
+  },
+  {
+   "v": 9,
+   "when": "In Madinah, about 9 AH",
+   "title": "A kiss",
+   "art": "ae_cover",
+   "ssrc": "Sahih al-Bukhari 5997",
+   "quotes": [
+    {
+     "ar": "إِنَّ لِي عَشَرَةً مِنَ الْوَلَدِ مَا قَبَّلْتُ مِنْهُمْ أَحَدًا",
+     "en": "I have ten children, and I have never kissed one of them.",
+     "by": "Al-Aqra' ibn Habis (Sahih al-Bukhari 5997)"
+    },
+    {
+     "ar": "مَنْ لَا يَرْحَمُ لَا يُرْحَمُ",
+     "en": "Whoever does not show mercy will not be shown mercy.",
+     "by": "The Prophet ﷺ (Sahih al-Bukhari 5997)"
+    }
+   ],
+   "kid": "The Prophet ﷺ kissed al-Hasan. A man called al-Aqra' was sitting there. He was surprised! He said: {q} The Prophet ﷺ looked at him and said: {q}",
+   "adult": "Abu Hurayrah said that the Prophet ﷺ kissed al-Hasan while al-Aqra' ibn Habis, of the tribe of Tamim, was sitting with him. Al-Aqra' said: {q} The Prophet ﷺ looked at him, and then he said: {q}",
+   "word": [
+    "Mercy",
+    "Being kind and gentle to others."
+   ],
+   "think": "How do you show love to someone smaller than you?",
+   "pg": ""
+  },
+  {
+   "v": 9,
+   "when": "In Madinah, when he was a boy",
+   "title": "Words he kept",
+   "art": "io_cover",
+   "ssrc": "Jami' al-Tirmidhi 2518 and 464; Sunan Abi Dawud 1425; Musnad Ahmad 1727",
+   "quotes": [
+    {
+     "ar": "دَعْ مَا يَرِيبُكَ إِلَى مَا لَا يَرِيبُكَ، فَإِنَّ الصِّدْقَ طُمَأْنِينَةٌ، وَإِنَّ الكَذِبَ رِيبَةٌ",
+     "en": "Leave what makes you doubt for what does not make you doubt. Truth is peace of mind, and lying is doubt.",
+     "by": "The Prophet ﷺ, as al-Hasan remembered it (Jami' al-Tirmidhi 2518, graded sahih)"
+    },
+    {
+     "ar": "اللَّهُمَّ اهْدِنِي فِيمَنْ هَدَيْتَ، وَعَافِنِي فِيمَنْ عَافَيْتَ، وَتَوَلَّنِي فِيمَنْ تَوَلَّيْتَ، وَبَارِكْ لِي فِيمَا أَعْطَيْتَ، وَقِنِي شَرَّ مَا قَضَيْتَ، فَإِنَّكَ تَقْضِي وَلَا يُقْضَى عَلَيْكَ، وَإِنَّهُ لَا يَذِلُّ مَنْ وَالَيْتَ، تَبَارَكْتَ رَبَّنَا وَتَعَالَيْتَ",
+     "en": "O Allah, guide me among those You have guided, give me well-being among those You have given well-being, and take care of me among those You have taken care of. Bless me in what You have given me, and protect me from the harm of what You have decreed. You decree, and no one decrees over You. No one You befriend is ever humbled. Blessed are You, our Lord, and high above all.",
+     "by": "The dua the Prophet ﷺ taught al-Hasan for Witr (Jami' al-Tirmidhi 464, graded hasan; Sunan Abi Dawud 1425)"
+    }
+   ],
+   "kid": "Al-Hasan was still young when the Prophet ﷺ passed away. But he kept what he had learnt! He remembered these words: {q} The Prophet ﷺ also taught him a dua to say in the Witr prayer: {q} Many Muslims still say this dua today.",
+   "adult": "Al-Hasan was only about seven or eight when the Prophet ﷺ passed away. A man called Abu al-Hawra' later asked him what he had learnt from him by heart. He answered: {q} He also said that the Prophet ﷺ had taught him words to say in Witr: {q} Al-Tirmidhi said that he knew nothing better than this from the Prophet ﷺ for the qunut of Witr.",
+   "word": [
+    "Qunut",
+    "A dua said while standing in the prayer."
+   ],
+   "think": "Which dua would you like to learn by heart?",
+   "pg": ""
+  },
+  {
+   "v": 9,
+   "when": "In the mosque of Madinah",
+   "title": "This son of mine is a leader",
+   "art": "ib_council",
+   "ssrc": "Sahih al-Bukhari 2704; Jami' al-Tirmidhi 3768",
+   "quotes": [
+    {
+     "ar": "إِنَّ ابْنِي هَذَا سَيِّدٌ، وَلَعَلَّ اللهَ أَنْ يُصْلِحَ بِهِ بَيْنَ فِئَتَيْنِ عَظِيمَتَيْنِ مِنَ الْمُسْلِمِينَ",
+     "en": "This son of mine is a leader, and perhaps Allah will make peace through him between two great groups of Muslims.",
+     "by": "The Prophet ﷺ, on the minbar (Sahih al-Bukhari 2704)"
+    },
+    {
+     "ar": "الحَسَنُ وَالحُسَيْنُ سَيِّدَا شَبَابِ أَهْلِ الجَنَّةِ",
+     "en": "Al-Hasan and al-Husayn are the two leaders of the young people of Paradise.",
+     "by": "The Prophet ﷺ (Jami' al-Tirmidhi 3768, graded sahih)"
+    }
+   ],
+   "kid": "The Prophet ﷺ was on the minbar, and little al-Hasan was beside him. He looked at the people, then at al-Hasan, then at the people again. He said: {q} He also gave wonderful news about the two brothers: {q} Remember these words. Al-Hasan will grow up!",
+   "adult": "Abu Bakrah saw the Prophet ﷺ on the minbar with al-Hasan at his side, turning to the people one time and to him another. He said: {q} At that time the Muslims were one group, and al-Hasan was a small boy. Of the two brothers the Prophet ﷺ also said: {q} This came to us from several Companions.",
+   "word": [
+    "Sayyid",
+    "A leader; a noble person whom people respect."
+   ],
+   "think": "What makes a good leader?",
+   "pg": ""
+  },
+  {
+   "v": 11,
+   "when": "In Madinah, when Abu Bakr was caliph",
+   "title": "Like the Prophet ﷺ!",
+   "art": "ae_dolls",
+   "ssrc": "Sahih al-Bukhari 3542 and 3752",
+   "quotes": [
+    {
+     "ar": "بِأَبِي شَبِيهٌ بِالنَّبِيِّ لَا شَبِيهٌ بِعَلِيٍّ",
+     "en": "May my father be given for him! He is like the Prophet, not like Ali!",
+     "by": "Abu Bakr (Sahih al-Bukhari 3542)"
+    },
+    {
+     "ar": "لَمْ يَكُنْ أَحَدٌ أَشْبَهَ بِالنَّبِيِّ ﷺ مِنَ الْحَسَنِ بْنِ عَلِيٍّ",
+     "en": "No one looked more like the Prophet ﷺ than al-Hasan ibn Ali.",
+     "by": "Anas ibn Malik (Sahih al-Bukhari 3752)"
+    }
+   ],
+   "kid": "The Prophet ﷺ had passed away. One afternoon Abu Bakr prayed Asr and went for a walk. He saw al-Hasan playing with the other boys. He lifted him onto his shoulder and said: {q} And Ali laughed! Anas said too: {q}",
+   "adult": "After the Prophet ﷺ passed away, Abu Bakr led the Muslims. One day he came out from the Asr prayer and saw al-Hasan playing with the boys. He put him on his shoulder and said: {q} Ali was there, and he laughed. Anas, who had served the Prophet ﷺ for years, said: {q}",
+   "word": [
+    "Asr",
+    "The afternoon prayer."
+   ],
+   "think": "Who in your family do you look like?",
    "pg": ""
   },
   {
    "v": 41,
-   "when": "About 40 AH to 41 AH (worked out: after his father's death)",
-   "title": "Giving up power for peace",
+   "when": "In Iraq, 40 to 41 AH",
+   "title": "He gave it up for peace",
    "art": "ar_dusk",
-   "kid": "After his father Ali passed away, the people of Kufa chose al-Hasan as caliph. But the Muslims were divided, and two big armies faced each other. Al-Hasan did not want Muslims to fight Muslims. So he made peace with Mu'awiyah and let him be the leader. The Muslims were united again, and that year was called the Year of Unity. Al-Hasan lived quietly in Madinah and passed away there in about 49 AH.",
-   "adult": "On Ali's death in 40 AH the people of Kufa gave al-Hasan the pledge. After some six months, with the armies of Iraq and Syria facing one another, he made peace with Mu'awiyah and handed over the caliphate, sparing Muslim blood, so that 41 AH was called the Year of Unity. Al-Suyuti cites the Prophet's ﷺ words about him as fulfilled in this. He lived in Madinah and died there in about 49 or 50 AH, and was buried in al-Baqi'.",
-   "word": [
-    "Jama'ah",
-    "Unity: Muslims standing together."
+   "ssrc": "Sahih al-Bukhari 2704; al-Mustadrak 4795; Siyar 3/263–272; al-Bidayah wa al-Nihayah 11/148",
+   "quotes": [
+    {
+     "ar": "مَنْ لِي بِأُمُورِ النَّاسِ، مَنْ لِي بِنِسَائِهِمْ، مَنْ لِي بِضَيْعَتِهِمْ",
+     "en": "Who would I have to look after the people? Who would look after their women? Who would look after their children and what they own?",
+     "by": "Mu'awiyah (Sahih al-Bukhari 2704)"
+    },
+    {
+     "ar": "تَرَكْتُهَا ابْتِغَاءَ وَجْهِ اللَّهِ تَعَالَى، وَحَقْنَ دِمَاءِ أُمَّةِ مُحَمَّدٍ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ",
+     "en": "I left it, seeking the face of Allah, and to keep the blood of the nation of Muhammad ﷺ from being spilled.",
+     "by": "Al-Hasan (al-Mustadrak 4795, graded sahih by al-Hakim and al-Dhahabi)"
+    }
    ],
+   "kid": "Al-Hasan grew up. When his father Ali died, the people of Kufa made him caliph. Mu'awiyah led the people of al-Sham. Two huge armies came close to each other! Mu'awiyah was worried: {q} He sent two men to ask for peace, and al-Hasan said yes. He gave up being caliph! Later he said: {q} The words of the Prophet ﷺ had come true.",
+   "adult": "Ali died in Ramadan of 40 AH, and the people of Kufa gave al-Hasan their pledge. He was caliph for six or seven months. The armies of Iraq and al-Sham then faced each other, and al-Bukhari's report says that they were like mountains. Mu'awiyah thought of what would happen if they killed each other, and said: {q} He sent two men of Quraysh to ask for peace. Al-Hasan accepted and handed the rule to him in 41 AH. People called it the Year of Unity, because the Muslims had one leader again. When someone later said that he wanted to be caliph, al-Hasan answered: {q} So Allah made peace through him between two great groups of Muslims, as the Prophet ﷺ had said. May Allah be pleased with all the Companions.",
+   "word": [
+    "Sulh",
+    "Making peace between people."
+   ],
+   "think": "When is it strong to give something up?",
+   "pg": ""
+  },
+  {
+   "v": 45,
+   "when": "In Madinah, after 41 AH",
+   "title": "The garden and the loaf",
+   "art": "sa_garden",
+   "ssrc": "Siyar 3/260; al-Bidayah wa al-Nihayah 11/193–197",
+   "quotes": [
+    {
+     "ar": "وَلَقَدْ حَجَّ الحَسَنُ بنُ عَلِيٍّ خَمْساً وَعِشْرِيْنَ حَجَّةً مَاشِياً، وَإِنَّ النَّجَائِبَ لَتُقَادُ مَعَهُ",
+     "en": "Al-Hasan ibn Ali made Hajj twenty-five times on foot, while the fine camels were led along with him.",
+     "by": "Ibn Abbas, as it is told (Siyar 3/260, with a weak chain)"
+    },
+    {
+     "ar": "لَقَضَاءُ حَاجَةِ أَخٍ لِي فِي اللَّهِ أَحَبُّ إِلَيَّ مِنِ اعْتِكَافِ شَهْرٍ",
+     "en": "To help a brother for the sake of Allah with what he needs is dearer to me than a month of i'tikaf.",
+     "by": "Al-Hasan, as it is told (al-Bidayah wa al-Nihayah 11/197)"
+    }
+   ],
+   "kid": "Al-Hasan went home to Madinah. It is told that he saw a boy, a servant, eating a loaf in a garden. One bite for the boy, one bite for a dog! The boy said that he was shy to eat and not feed it. Al-Hasan bought the garden, set the boy free and gave him the garden! It is told that he walked to Hajj: {q} It is also told that he said: {q}",
+   "adult": "Al-Hasan went back to live in Madinah, and the books of history are full of his giving. It is told that three times he shared what he owned, half given away for Allah and half kept. It is told that he heard a man asking Allah for ten thousand dirhams, went home and sent them to him. It is told that he saw a young servant share a loaf with a dog, bite by bite, because he was shy to eat and not feed it. Al-Hasan bought his freedom and the garden he worked in, and gave him the garden. The young man then gave it away for the sake of Allah. Of his Hajj it is told: {q} Other reports say fifteen times. And when he had helped a man who needed him, he said: {q}",
+   "word": [
+    "I'tikaf",
+    "Staying in the mosque for some days to worship Allah."
+   ],
+   "think": "What could you share, bite by bite?",
+   "pg": ""
+  },
+  {
+   "v": 49,
+   "when": "In Madinah, about 49 or 50 AH",
+   "title": "Madinah weeps",
+   "art": "sl_cloak",
+   "ssrc": "Siyar 3/275–277; al-Bidayah wa al-Nihayah 11/211–212",
+   "quotes": [
+    {
+     "ar": "يَا أَيُّهَا النَّاسُ، مَاتَ الْيَوْمَ حِبُّ رَسُولِ اللَّهِ ﷺ فَابْكُوا",
+     "en": "O people! Today the one whom the Messenger of Allah ﷺ loved has died, so weep!",
+     "by": "Abu Hurayrah, as it is told (al-Bidayah wa al-Nihayah 11/211)"
+    }
+   ],
+   "kid": "Al-Hasan became ill and died in Madinah. He was about forty-seven. Abu Hurayrah had seen the Prophet ﷺ hug him when he was little. Now it is told that he stood at the mosque and called out: {q} So many people came that al-Baqi' was full. He was buried there, near his mother Fatimah.",
+   "adult": "Al-Hasan died in Madinah after an illness, at about forty-seven. Many books say that it was in 49 AH, others say 50 or 51 AH. It is told that he asked his brother al-Husayn to let no blood be spilled over his burial, and that he wished to lie beside his mother. A man saw Abu Hurayrah standing at the mosque of the Prophet ﷺ that day, weeping and calling out: {q} It is told that the crowd was so big that there was no more room in al-Baqi'. He was buried there, near Fatimah.",
+   "word": [
+    "Al-Baqi'",
+    "The burial ground of Madinah, near the mosque of the Prophet ﷺ."
+   ],
+   "think": "What would you like people to remember about you?",
    "pg": ""
   }
  ],
  "lessons": [
   {
-   "t": "Love children",
-   "d": "The Prophet ﷺ carried his grandson on his shoulder."
+   "t": "Show love to children",
+   "d": "The Prophet ﷺ hugged him, kissed him and carried him."
   },
   {
-   "t": "Peace is better",
-   "d": "Al-Hasan gave up power to stop Muslims fighting."
+   "t": "Take only what is yours",
+   "d": "The date was for people in need, so he could not eat it."
   },
   {
-   "t": "The Prophet's ﷺ words come true",
-   "d": "He said al-Hasan would make peace."
+   "t": "Leave what makes you doubt",
+   "d": "Truth is peace of mind."
+  },
+  {
+   "t": "Making peace is strong",
+   "d": "He gave up being caliph so that Muslims would not fight."
+  },
+  {
+   "t": "Share what you have",
+   "d": "He loved to help people in need."
   }
  ],
  "quiz": [
   {
-   "q": "Who were al-Hasan's parents?",
+   "q": "What did the Prophet ﷺ name the baby?",
    "o": [
-    "Abu Bakr and Umm Ruman",
-    "Ali and Fatimah",
-    "Umar and Zaynab",
-    "Uthman and Ruqayyah"
+    "Harb",
+    "Hasan",
+    "Hamzah",
+    "Harun"
    ],
    "a": 1,
-   "why": "He was the Prophet's ﷺ grandson."
+   "why": "Ali had named him Harb, and the Prophet ﷺ changed it."
   },
   {
-   "q": "What did the Prophet ﷺ say while carrying al-Hasan?",
+   "q": "Why was one sujud so long?",
    "o": [
-    "O Allah, I love him, so love him",
-    "Go and play",
-    "You are heavy",
-    "Be quiet"
+    "It was night",
+    "The Prophet ﷺ was ill",
+    "It was raining",
+    "A little boy was on his back"
+   ],
+   "a": 3,
+   "why": "The Prophet ﷺ did not want to hurry his grandson."
+  },
+  {
+   "q": "Why could al-Hasan not eat the date?",
+   "o": [
+    "It was charity",
+    "It was not ripe",
+    "It was too big",
+    "It was his brother's"
    ],
    "a": 0,
-   "why": "He loved him dearly."
+   "why": "The Prophet ﷺ and his family did not eat charity."
+  },
+  {
+   "q": "What did the Prophet ﷺ tell al-Aqra'?",
+   "o": [
+    "Go home to your family",
+    "Bring your ten children",
+    "Whoever does not show mercy will not be shown mercy",
+    "Give each child a gift"
+   ],
+   "a": 2,
+   "why": "Al-Aqra' had never kissed any of his ten children."
+  },
+  {
+   "q": "Who carried al-Hasan and said that he looked like the Prophet ﷺ?",
+   "o": [
+    "Umar",
+    "Abu Bakr",
+    "Bilal",
+    "Abu Hurayrah"
+   ],
+   "a": 1,
+   "why": "Ali was there, and he laughed."
   },
   {
    "q": "Why did al-Hasan give up being caliph?",
    "o": [
-    "He was tired",
     "He wanted to travel",
-    "To stop Muslims fighting each other",
-    "He was ill"
+    "He was too old",
+    "So that Muslims would not fight each other",
+    "He wanted a garden"
    ],
    "a": 2,
    "why": "The year was called the Year of Unity."
@@ -135,23 +424,31 @@
  ],
  "order": [
   {
-   "t": "On the Prophet's ﷺ shoulders",
-   "y": "Childhood"
+   "t": "No, he is Hasan",
+   "y": "3 AH"
   },
   {
-   "t": "A leader of peace",
-   "y": "Childhood"
+   "t": "A kiss",
+   "y": "When he was a boy, about 9 AH"
   },
   {
-   "t": "Giving up power for peace",
-   "y": "About 41 AH"
+   "t": "Like the Prophet ﷺ!",
+   "y": "When Abu Bakr was caliph, about 11 AH"
+  },
+  {
+   "t": "He gave it up for peace",
+   "y": "41 AH"
+  },
+  {
+   "t": "Madinah weeps",
+   "y": "About 49 or 50 AH"
   }
  ],
  "orderShow": [
-  2,
+  3,
   0,
+  4,
+  2,
   1
- ],
- "src": "Tarikh al-Khulafa",
- "tnote": "Retold in simple words from Jalal al-Din al-Suyuti's book تاريخ الخلفاء (Tarikh al-Khulafa, The History of the Caliphs). The Arabic quotations are checked against the books of hadith; reports from the history books are marked. All dates are approximate."
+ ]
 }

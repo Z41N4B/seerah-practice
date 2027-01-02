@@ -139,7 +139,7 @@ function wordsHtml(key, plain) {
 function setWords(w) { words = w; peeked = new Set(); refresh(); paintNp(true); }
 
 // ---------- pages ----------
-const PAGES = { '': renderHome, '#seerah-song': renderSongHub, '#today': renderToday, '#song': renderSong, '#paths': renderPaths, '#questions': renderQuestions };
+const PAGES = { '': renderHome, '#seerah-song': renderSongHub, '#today': renderToday, '#song': renderSong, '#paths': renderPaths, '#questions': renderQuestions, '#bookmarks': renderMarks };
 const TITLE = 'Learn the Seerah';
 const homeTitle = document.title;
 const currentPath = () => pathOf(location.hash.match(/^#path-([a-z-]+)$/)?.[1]);
@@ -157,7 +157,7 @@ function route(first) {
   const h1 = app.querySelector('h1');
   const home = i < 0 && !currentPath() && !(location.hash && Object.hasOwn(PAGES, location.hash));
   document.title = home ? homeTitle : `${h1.textContent.trim()} – ${TITLE}`;
-  const nav = home ? 'home' : location.hash === '#today' ? 'today' : currentPath() || /^#(paths|questions)$/.test(location.hash) ? 'sahaba' : 'song';
+  const nav = home ? 'home' : location.hash === '#today' ? 'today' : currentPath() || /^#(paths|questions|bookmarks)$/.test(location.hash) ? 'sahaba' : 'song';
   document.querySelectorAll('.menu a').forEach(a => a.dataset.nav === nav ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
   if (first !== true) { window.scrollTo(0, 0); app.focus({ preventScroll: true }); }
 }
@@ -206,6 +206,7 @@ function renderHome() {
       ${todayCard()}
       ${questionCard()}
     </div>
+    ${homeMarks()}
     <h2 class="label">Learn</h2>
     <div class="cards two">
       <a class="card" href="#seerah-song" style="--c:var(--gold)"><span class="ic">${icon('music')}</span>

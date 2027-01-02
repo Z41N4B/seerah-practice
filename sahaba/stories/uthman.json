@@ -5,196 +5,509 @@
  "born": -47,
  "died": 35,
  "rad": "رضي الله عنه",
+ "src": "From Sahih al-Bukhari, Sahih Muslim, Jami' al-Tirmidhi, Musnad Ahmad, Ibn Hisham's Seerah, al-Tabaqat of Ibn Sa'd and al-Bidayah wa al-Nihayah",
+ "tnote": "Written from the classical books, in simple words: Sahih al-Bukhari (159, 446, 450, 695, 2778, 2799, 3130, 3693, 3695–3700, 4987, 5027, 7207), Sahih Muslim (2401, 2402), Jami' al-Tirmidhi (2308, 3699–3703), Musnad Ahmad (407, 420, 434), Musnad Abi Ya'la (4815), al-Zuhd of Ahmad (674, 684), Fada'il al-Khulafa of Abu Nu'aym (213), the Seerah of Ibn Hisham, al-Tabaqat of Ibn Sa'd (volume 3), al-Isabah (volume 4) and al-Bidayah wa al-Nihayah (volume 10). The hadith are sound or good. Some reports are weak, or no grading was found, so they are told as \"it is told\": his trade, his uncle's anger, the three hundred camels, what the Companions said about his two marriages, his words about the Qur'an and about his servants, his simple food, and his dream. Well-known sayings with very weak chains are left out. Most books say he was eighty-two; some give other ages. Many years here are only close guesses. The quarrels of his last years are told briefly, and no Companion is blamed.",
  "cover": {
   "art": "ut2_cover",
-  "kid": "Meet Uthman ibn Affan! He was a rich trader of Makkah who became Muslim early, and he was very generous and very shy and modest. He married two of the Prophet's ﷺ daughters, one after the other. Later he became the third caliph. The Prophet ﷺ said about him: {q} Come and follow his story, one scene at a time.",
-  "adult": "Uthman ibn Affan of Banu Umayyah was a wealthy merchant who accepted Islam early through Abu Bakr. He married the Prophet's ﷺ daughter Ruqayyah and, after her death, Umm Kulthum, and so was called Dhun-Nurayn, the man of the two lights. Famed for his modesty and his generosity, he was one of the ten promised Paradise, and the third caliph. The Prophet ﷺ said: {q}",
+  "quotes": [],
+  "kid": "Meet Uthman ibn Affan! He was rich, but he loved to give. He was so shy and modest that even the angels were shy before him. He married two daughters of the Prophet ﷺ, and he became the third caliph. Come and follow his story.",
+  "adult": "Uthman ibn Affan of Quraysh was one of the very first Muslims. He spent his wealth for the sake of Allah, made the hijrah twice, and married two daughters of the Prophet ﷺ, one after the other. The Prophet ﷺ gave him the good news of Paradise. As the third caliph he sent copies of the Qur'an to all the Muslim lands.",
   "facts": [
    "The third caliph",
-   "Called Dhun-Nurayn",
-   "One of the ten promised Paradise",
-   "Married two of the Prophet's ﷺ daughters"
-  ],
-  "quotes": [
-   {
-    "ar": "أَلَا أَسْتَحِي مِنْ رَجُلٍ تَسْتَحِي مِنْهُ المَلَائِكَةُ",
-    "en": "Should I not feel shy before a man whom even the angels feel shy before?",
-    "by": "The Prophet ﷺ, about Uthman (Sahih Muslim 2401)"
-   }
+   "Married two daughters of the Prophet ﷺ",
+   "Gave a well to the Muslims",
+   "Sent copies of the Qur'an to many lands"
   ]
  },
  "scenes": [
   {
    "v": -13,
-   "when": "About 13 BH to 5 BH (worked out: the early years; the book gives no year)",
-   "title": "An early believer",
-   "art": "jf_court",
-   "kid": "Uthman was a gentle, rich trader in Makkah. His friend Abu Bakr told him about Islam, and Uthman became Muslim in the very first days. He married the Prophet's ﷺ daughter Ruqayyah. When the Muslims in Makkah were being hurt, Uthman and Ruqayyah were among the first to make the hijrah to Abyssinia.",
-   "adult": "Uthman, of Banu Umayyah, was a prosperous merchant, known for his gentleness and modesty. He accepted Islam early at the invitation of Abu Bakr, and married Ruqayyah, the Prophet's ﷺ daughter. When persecution grew, the two of them were among the first to emigrate to Abyssinia, and later made the hijrah to Madinah.",
-   "word": [
-    "Haya'",
-    "Modesty and shyness: a beautiful part of faith."
+   "when": "In Makkah, in the first days of Islam",
+   "title": "The trader who said yes",
+   "art": "zh_market",
+   "ssrc": "Sahih al-Bukhari 3696; Seerah of Ibn Hisham 1/250; al-Tabaqat of Ibn Sa'd 3/40 and 3/44; al-Bidayah 10/352",
+   "quotes": [
+    {
+     "ar": "فَكُنْتُ مِمَّنِ اسْتَجَابَ لِلهِ وَلِرَسُولِهِ، وَآمَنْتُ بِمَا بُعِثَ بِهِ",
+     "en": "I was one of those who answered Allah and His Messenger, and I believed in what he was sent with.",
+     "by": "Uthman ibn Affan (Sahih al-Bukhari 3696)"
+    }
    ],
+   "kid": "Uthman came from a great family of Quraysh in Makkah. It is told that he was a trader. He was handsome, kind, shy and generous. His friend Abu Bakr told him about Islam, and he said yes! It is told that his uncle was angry and tied him up. But Uthman would not leave Islam, so his uncle let him go. Years later Uthman said: {q}",
+   "adult": "Uthman belonged to Banu Umayyah, a strong family of Quraysh. His grandmother was an aunt of the Prophet ﷺ. Abu Bakr used to speak about Islam to the people he trusted, and Uthman was one of the first to accept. It is told that his uncle al-Hakam tied him up and said that he would not free him until he left this religion. Uthman said that he would never leave it. When his uncle saw how firm he was, he let him go. Uthman later said: {q}",
+   "word": [
+    "Firm",
+    "Not giving up what you know is right."
+   ],
+   "think": "Who has told you about something good?",
+   "pg": ""
+  },
+  {
+   "v": -8,
+   "when": "About 8 years before the Hijra",
+   "title": "Across the sea with Ruqayyah",
+   "art": "ar_sea",
+   "ssrc": "al-Bidayah 10/350; Seerah of Ibn Hisham 1/322; Sahih al-Bukhari 3696",
+   "quotes": [
+    {
+     "ar": "ثُمَّ هَاجَرَ إِلَى الْحَبَشَةِ أَوَّلَ النَّاسِ وَمَعَهُ زَوْجَتُهُ رُقَيَّةُ",
+     "en": "Then he made the hijrah to Abyssinia, the first of the people to do so, and with him was his wife Ruqayyah.",
+     "by": "Ibn Kathir (al-Bidayah wa al-Nihayah 10/350)"
+    }
+   ],
+   "kid": "Uthman married Ruqayyah, a daughter of the Prophet ﷺ. In Makkah the Muslims were being hurt because of their faith. So some of them left their homes and went across the sea to Abyssinia, where they could worship Allah in safety. {q} Later they came back to Makkah. Then they made another hijrah, to Madinah.",
+   "adult": "The Prophet ﷺ gave his daughter Ruqayyah to Uthman in marriage. When life became very hard for the Muslims in Makkah, a small group left for Abyssinia to keep their faith safe. This was the first hijrah in Islam. {q} Afterwards they returned to Makkah, and then they moved to Madinah. So Uthman was one of those who made the hijrah twice.",
+   "word": [
+    "Hijrah",
+    "Leaving your home for the sake of Allah."
+   ],
+   "think": "What would be hard about leaving your home?",
+   "pg": ""
+  },
+  {
+   "v": 1,
+   "when": "In Madinah, after the Hijra",
+   "title": "A well for everyone",
+   "art": "sz_well",
+   "ssrc": "Sahih al-Bukhari 2778; Jami' al-Tirmidhi 3699 and 3703; Musnad Ahmad 420",
+   "quotes": [
+    {
+     "ar": "مَنْ حَفَرَ رُومَةَ فَلَهُ الْجَنَّةُ",
+     "en": "Whoever digs the well of Rumah will have Paradise.",
+     "by": "The Prophet ﷺ, as Uthman told it (Sahih al-Bukhari 2778)"
+    },
+    {
+     "ar": "مَنْ يُوَسِّعُ لَنَا بِهَذَا الْبَيْتِ فِي الْمَسْجِدِ بِبَيْتٍ فِي الْجَنَّةِ",
+     "en": "Who will make the mosque wider for us with this house, in return for a house in Paradise?",
+     "by": "The Prophet ﷺ, as Uthman told it (Musnad Ahmad 420, graded sound)"
+    }
+   ],
+   "kid": "In Madinah there was a well of sweet water called Rumah. But people had to pay to drink from it! The Prophet ﷺ said: {q} Uthman bought the well with his own money. Now the rich, the poor and the traveller could all drink for free. Then the mosque became too small. The Prophet ﷺ asked: {q} Uthman bought that place too, and gave it to the mosque.",
+   "adult": "When the Muslims came to Madinah, the well of Rumah had the sweet water, and nobody drank from it without paying. The Prophet ﷺ said: {q} Other reports say that Uthman bought it, and he let the rich, the poor and the traveller drink from it. The mosque also became too small for the people. The Prophet ﷺ asked: {q} Uthman bought that house with his own money and made the mosque wider with it.",
+   "word": [
+    "Sadaqah",
+    "Giving to others to please Allah."
+   ],
+   "think": "What could you share with everyone?",
    "pg": ""
   },
   {
    "v": 2,
-   "when": "About 2 AH (worked out: the Battle of Badr)",
-   "title": "The man of two lights",
-   "art": "ae_lamp",
+   "when": "2 AH, at the time of the Battle of Badr",
+   "title": "Caring for Ruqayyah",
+   "art": "ah_door",
+   "ssrc": "Sahih al-Bukhari 3130 and 3698; al-Tabaqat of Ibn Sa'd 3/41",
    "quotes": [
     {
-     "ar": "إِنَّ لَكَ أَجْرَ رَجُلٍ مِمَّنْ شَهِدَ بَدْرًا، وَسَهْمَهُ",
+     "ar": "إِنَّ لَكَ أَجْرَ رَجُلٍ مِمَّنْ شَهِدَ بَدْرًا وَسَهْمَهُ",
      "en": "You will have the reward of a man who was at Badr, and his share.",
      "by": "The Prophet ﷺ, to Uthman (Sahih al-Bukhari 3130)"
     }
    ],
-   "kid": "When the Muslims went out to Badr, Ruqayyah was very ill, so the Prophet ﷺ told Uthman to stay and look after her. He said: {q} Sadly, Ruqayyah passed away. Later the Prophet ﷺ married Uthman to his other daughter, Umm Kulthum. That is why Uthman was called Dhun-Nurayn, the man of two lights!",
-   "adult": "Uthman stayed behind from Badr because Ruqayyah was gravely ill, at the Prophet's ﷺ instruction, and he told him: {q} Ruqayyah died while the army was away. The Prophet ﷺ then married him to his daughter Umm Kulthum, and he came to be known as Dhun-Nurayn, the possessor of the two lights.",
+   "kid": "The Muslims were going out to Badr. But Ruqayyah was very ill, and she needed someone to look after her. So Uthman stayed at home with her. The Prophet ﷺ told him: {q} Ruqayyah died while the army was away. May Allah be pleased with her. Caring for his sick wife was a good deed too, and Allah does not forget any good deed.",
+   "adult": "Years later a man asked Abdullah ibn Umar why Uthman had not been at Badr. Ibn Umar explained it to him: the Prophet's ﷺ daughter was Uthman's wife, and she was ill. The Prophet ﷺ had said to him: {q} The books of history say that Ruqayyah died before the army came home. So Uthman is counted with the people of Badr, although he was at the side of his sick wife.",
    "word": [
-    "Nur",
-    "Light."
+    "Reward",
+    "The good that Allah gives for a good deed."
    ],
+   "think": "How can you help someone who is ill?",
+   "pg": ""
+  },
+  {
+   "v": 3,
+   "when": "3 AH, in Madinah",
+   "title": "The man of two lights",
+   "art": "ae_lamp",
+   "ssrc": "Fada'il al-Khulafa of Abu Nu'aym 213; al-Isabah 4/377; Siyar 2/252",
+   "quotes": [
+    {
+     "ar": "لَا نَعْلَمُ أَحَدًا تَزَوَّجَ بِنْتَيْ نَبِيٍّ غَيْرَ عُثْمَانَ",
+     "en": "We know of no one who married two daughters of a prophet except Uthman.",
+     "by": "Companions of the Prophet ﷺ, as it is told (Fada'il al-Khulafa of Abu Nu'aym 213)"
+    }
+   ],
+   "kid": "Ruqayyah had a sister called Umm Kulthum. After Ruqayyah died, the Prophet ﷺ gave Umm Kulthum to Uthman in marriage. People called him Dhun-Nurayn, which means \"the man of two lights\". It is told that the Companions were asked about him. They said: {q}",
+   "adult": "In the year 3 AH the Prophet ﷺ married Uthman to his daughter Umm Kulthum, the sister of Ruqayyah. Ibn Hajar says that this is why he was called Dhun-Nurayn, the man of two lights. It is told that some Companions were asked why people praised him so much, and they said: {q} It shows how much the Prophet ﷺ trusted him. Umm Kulthum also died before her father ﷺ. May Allah be pleased with them all.",
+   "word": [
+    "Dhun-Nurayn",
+    "The man of two lights."
+   ],
+   "think": "Who trusts you, and how do you look after that trust?",
+   "pg": ""
+  },
+  {
+   "v": 5,
+   "when": "In Madinah; the year is not told",
+   "title": "Even the angels are shy",
+   "art": "ai_cushion",
+   "ssrc": "Sahih Muslim 2401 and 2402; Musnad Abi Ya'la 4815",
+   "quotes": [
+    {
+     "ar": "أَلَا أَسْتَحِي مِنْ رَجُلٍ تَسْتَحِي مِنْهُ الْمَلَائِكَةُ",
+     "en": "Should I not be shy before a man before whom the angels are shy?",
+     "by": "The Prophet ﷺ, about Uthman (Sahih Muslim 2401; this copy is from Musnad Abi Ya'la 4815)"
+    }
+   ],
+   "kid": "The Prophet ﷺ was resting at home. Abu Bakr came in, and then Umar came in, and they talked. Then Uthman asked to come in. The Prophet ﷺ sat up and put his clothes straight. Afterwards Aishah asked him why he did this only for Uthman. He said: {q}",
+   "adult": "Aishah said that the Prophet ﷺ was resting in her home when Abu Bakr came, and then Umar, and he stayed as he was. When Uthman asked to come in, he sat up and put his clothes straight. She asked him about it, and he said: {q} In another report he explained that Uthman was a shy man, and might not have said what he needed if he had come in while the Prophet ﷺ was lying down. This shyness is called haya', and it is a beautiful part of faith.",
+   "word": [
+    "Haya'",
+    "Good shyness that keeps us away from wrong things."
+   ],
+   "think": "How can you make a shy person feel welcome?",
    "pg": ""
   },
   {
    "v": 6,
-   "when": "About 6 AH (worked out: al-Hudaybiyyah)",
+   "when": "6 AH, at al-Hudaybiyyah",
    "title": "\"This is Uthman's hand\"",
    "art": "zk_tent",
+   "ssrc": "Seerah of Ibn Hisham 2/315; Sahih al-Bukhari 3698",
    "quotes": [
+    {
+     "ar": "مَا كُنْتُ لِأَفْعَلَ حَتَّى يَطُوفَ بِهِ رَسُولُ اللَّهِ",
+     "en": "I would not do that until the Messenger of Allah goes round it.",
+     "by": "Uthman, to Quraysh (Ibn Ishaq, in the Seerah of Ibn Hisham 2/315)"
+    },
     {
      "ar": "هَذِهِ يَدُ عُثْمَانَ",
      "en": "This is Uthman's hand.",
-     "by": "The Prophet ﷺ, at the pledge of ar-Ridwan (Sahih al-Bukhari 3698)"
+     "by": "The Prophet ﷺ (Sahih al-Bukhari 3698)"
     }
    ],
-   "kid": "At al-Hudaybiyyah, the Prophet ﷺ sent Uthman into Makkah to talk to Quraysh, because Uthman was respected there. While he was away, the Muslims made a promise under a tree to stand by the Prophet ﷺ. Uthman was not there, so the Prophet ﷺ held up his own right hand and said: {q} Then he struck it on his other hand, making the pledge for Uthman himself!",
-   "adult": "At al-Hudaybiyyah the Prophet ﷺ sent Uthman, who had the strongest standing in Makkah, as his envoy to Quraysh. The pledge of ar-Ridwan was taken after he had gone. Ibn Umar related that the Prophet ﷺ raised his right hand and said: {q} and struck it upon his other hand, saying: this is for Uthman.",
+   "kid": "The Muslims came to visit the Ka'bah, but Quraysh stopped them. The Prophet ﷺ sent Uthman to talk to them. They told Uthman that he could go round the Ka'bah. He said: {q} He was away for a long time, and people said that he had been killed! So the Muslims made a promise under a tree to stand with the Prophet ﷺ. Uthman was not there. The Prophet ﷺ held up his own right hand and said: {q} Then he put it on his other hand, for Uthman.",
+   "adult": "The Prophet ﷺ sent Uthman to tell Quraysh that the Muslims had come only to visit the House of Allah. He was chosen because he was so respected in Makkah. Quraysh offered to let him go round the Ka'bah. He said: {q} They kept him, and the news came that he had been killed. Then the Muslims gave the Prophet ﷺ their pledge under the tree. The Prophet ﷺ said of his own right hand: {q} He struck it on his other hand, and he said that this was for Uthman. The news was not true, and Uthman was alive.",
    "word": [
-    "Bay'ah",
-    "A pledge: a solemn promise."
+    "Pledge",
+    "A very serious promise."
    ],
+   "think": "When is it good to wait for others?",
    "pg": ""
   },
   {
    "v": 9,
-   "when": "About 1 AH to 9 AH (in Madinah)",
-   "title": "A well and an army",
-   "art": "sz_well",
+   "when": "9 AH, before the journey to Tabuk",
+   "title": "A thousand coins",
+   "art": "ar_coins",
+   "ssrc": "Jami' al-Tirmidhi 3700 and 3701; Sahih al-Bukhari 2778; Musnad Ahmad 420",
    "quotes": [
     {
-     "ar": "مَنْ حَفَرَ رُومَةَ فَلَهُ الجَنَّةُ … مَنْ جَهَّزَ جَيْشَ العُسْرَةِ فَلَهُ الجَنَّةُ",
-     "en": "Whoever digs the well of Rumah will have Paradise … Whoever equips the army of hardship will have Paradise.",
-     "by": "The Prophet ﷺ, as Uthman reminded the Companions (Sahih al-Bukhari 2778)"
+     "ar": "مَا ضَرَّ عُثْمَانَ مَا عَمِلَ بَعْدَ اليَوْمِ",
+     "en": "Nothing that Uthman does after today will harm him.",
+     "by": "The Prophet ﷺ, said twice (Jami' al-Tirmidhi 3701, graded good)"
     }
    ],
-   "kid": "In Madinah, there was a well called Rumah, and the Muslims needed water. The Prophet ﷺ said Paradise was for whoever made it free for everyone, and Uthman did it! Later, before the long journey to Tabuk, the army needed camels and supplies, and the Prophet ﷺ said: {q} Uthman gave so much that he equipped a huge part of the army.",
-   "adult": "Uthman's wealth was spent for Allah. Years later, when he was besieged, he reminded the Companions: do you not know that the Messenger of Allah ﷺ said: {q} and that he had done both, and they confirmed it. Al-Suyuti reports that for the Tabuk expedition he gave hundreds of camels with their saddles and a thousand dinars.",
+   "kid": "It was a very hot and hard time. The Muslims had to go far away to Tabuk, but many of them had no camels and no food for the road. The Prophet ﷺ asked people to help. Uthman came with a thousand gold coins and poured them out in front of him! The Prophet ﷺ turned them over with his hand and said: {q} It is told that Uthman gave three hundred camels too.",
+   "adult": "This army was called the army of hardship. The Prophet ﷺ promised Paradise to whoever would equip it, and Uthman did. He brought a thousand gold dinars and poured them into the lap of the Prophet ﷺ, who turned them over and said: {q} This was happy news that Allah had accepted him. It did not mean that he could do wrong, and he worshipped Allah carefully all his life. It is told that he also stood up three times and promised camels with all their gear: a hundred, then two hundred, then three hundred.",
    "word": [
-    "Infaq",
-    "Spending your money for the sake of Allah."
+    "Generous",
+    "Happy to give, even a lot."
    ],
+   "think": "What could you give when someone needs help?",
+   "pg": ""
+  },
+  {
+   "v": 10,
+   "when": "In Madinah, after 7 AH; the year is not told",
+   "title": "Good news at the garden gate",
+   "art": "jh_garden",
+   "ssrc": "Sahih al-Bukhari 3693, 3695 and 3699",
+   "quotes": [
+    {
+     "ar": "ائْذَنْ لَهُ وَبَشِّرْهُ بِالْجَنَّةِ عَلَى بَلْوَى سَتُصِيبُهُ",
+     "en": "Let him in, and give him the good news of Paradise, with a trial that will come to him.",
+     "by": "The Prophet ﷺ, about Uthman (Sahih al-Bukhari 3695)"
+    }
+   ],
+   "kid": "One day the Prophet ﷺ was in a garden, and Abu Musa was at the gate. Abu Bakr came, and then Umar. The Prophet ﷺ gave them both the good news of Paradise. Then someone else asked to come in. The Prophet ﷺ was quiet for a moment. Then he said: {q} It was Uthman! He thanked Allah for the good news, and he asked Allah to help him with the hard time.",
+   "adult": "Abu Musa was looking after the gate of a garden where the Prophet ﷺ was sitting. First Abu Bakr and then Umar was given the good news of Paradise. When a third man asked to come in, the Prophet ﷺ was silent for a little while. Then he said: {q} It was Uthman. He praised Allah, and he said that Allah is the One whose help we ask. Another time the Prophet ﷺ went up Mount Uhud with these same three friends, and the mountain shook. He told it to be still, and he said that two martyrs were on it. They were Umar and Uthman.",
+   "word": [
+    "Trial",
+    "A hard time that tests us."
+   ],
+   "think": "Whom do you ask for help when something is hard?",
+   "pg": ""
+  },
+  {
+   "v": 24,
+   "when": "24 AH, in Madinah",
+   "title": "The third caliph",
+   "art": "ib_council",
+   "ssrc": "Sahih al-Bukhari 3700 and 7207; al-Bidayah 10/211–214",
+   "quotes": [
+    {
+     "ar": "إِنِّي قَدْ نَظَرْتُ فِي أَمْرِ النَّاسِ، فَلَمْ أَرَهُمْ يَعْدِلُونَ بِعُثْمَانَ",
+     "en": "I have looked into the matter of the people, and I did not see them put anyone equal to Uthman.",
+     "by": "Abd al-Rahman ibn Awf (Sahih al-Bukhari 7207)"
+    }
+   ],
+   "kid": "Before he died, Umar chose six of the best Companions. One of them would be the next leader. Uthman was one of the six, and so was Ali. Abd al-Rahman ibn Awf went to ask the people, and he hardly slept for nights. Then, after the dawn prayer, he said: {q} He gave his promise to Uthman. Ali gave his promise too, and so did everyone else.",
+   "adult": "Umar left the choice of the next caliph to six men with whom the Prophet ﷺ had been pleased when he died. They asked one of them, Abd al-Rahman ibn Awf, to choose between Uthman and Ali. He spent his nights asking the people what they thought. After the dawn prayer, in front of everyone, he said: {q} Then he gave his pledge to Uthman. Ali gave his pledge, and so did the Muhajirun, the Ansar and the leaders of the army. So Uthman became the third caliph, when he was about seventy years old.",
+   "word": [
+    "Shura",
+    "Asking others before making a choice."
+   ],
+   "think": "When is it good to ask other people what they think?",
+   "pg": ""
+  },
+  {
+   "v": 25,
+   "when": "About 25 AH",
+   "title": "One Qur'an for all lands",
+   "art": "zt_scrolls",
+   "ssrc": "Sahih al-Bukhari 4987; al-Bidayah 10/394",
+   "quotes": [
+    {
+     "ar": "أَدْرِكْ هَذِهِ الْأُمَّةَ قَبْلَ أَنْ يَخْتَلِفُوا فِي الْكِتَابِ",
+     "en": "Save this Ummah before they differ about the Book!",
+     "by": "Hudhayfah, to Uthman (Sahih al-Bukhari 4987)"
+    }
+   ],
+   "kid": "Islam had now reached many lands. Hudhayfah came back from far away, and he was worried. He had heard Muslims read the Qur'an in different ways and disagree about it. He said to Uthman: {q} Hafsah had the pages that were collected in the time of Abu Bakr. Uthman asked Zayd ibn Thabit and three others to copy them with great care. Then he sent a copy to every land.",
+   "adult": "Hudhayfah had been with soldiers from al-Sham and Iraq, and their differences in reading the Qur'an alarmed him. He said to Uthman: {q} Uthman borrowed the pages that were kept with Hafsah. He asked Zayd ibn Thabit, Abdullah ibn al-Zubayr, Sa'id ibn al-As and Abd al-Rahman ibn al-Harith to copy them. Then he gave the pages back to her, and he sent a copy to each region. He had the other written pages burned, so that nobody would be confused. The way of writing in our copies today still follows those copies.",
+   "word": [
+    "Mushaf",
+    "A written copy of the Qur'an."
+   ],
+   "think": "How do you take care of your copy of the Qur'an?",
+   "pg": ""
+  },
+  {
+   "v": 28,
+   "when": "About 28 AH",
+   "title": "The first Muslim ships",
+   "art": "am2_ship",
+   "ssrc": "Sahih al-Bukhari 2799; al-Bidayah 10/228–229",
+   "quotes": [
+    {
+     "ar": "أُنَاسٌ مِنْ أُمَّتِي عُرِضُوا عَلَيَّ يَرْكَبُونَ هَذَا الْبَحْرَ الْأَخْضَرَ كَالْمُلُوكِ عَلَى الْأَسِرَّةِ",
+     "en": "Some people of my Ummah were shown to me, riding this green sea like kings on thrones.",
+     "by": "The Prophet ﷺ, about a dream (Sahih al-Bukhari 2799)"
+    }
+   ],
+   "kid": "Long before, the Prophet ﷺ had woken up smiling in the home of Umm Haram. He told her about his dream: {q} She asked him to pray that she would be one of them. Many years passed. When Uthman was caliph, he let the Muslims sail on the sea for the first time. And Umm Haram was on one of the ships! What the Prophet ﷺ had said came true.",
+   "adult": "The Prophet ﷺ once slept in the home of Umm Haram and woke up smiling. He told her: {q} She asked him to make dua that she would be one of them, and he did. Mu'awiyah, the governor of al-Sham, had asked Umar if the Muslims could go by sea. Umar had said no, because he was afraid for their lives. Mu'awiyah asked Uthman again and again, and at last Uthman agreed. They sailed to the island of Cyprus, and Umm Haram went with her husband, Ubadah ibn al-Samit. She died on that journey. May Allah have mercy on her.",
+   "word": [
+    "Ummah",
+    "All the Muslims together."
+   ],
+   "think": "What would you feel if you sailed on the sea for the first time?",
+   "pg": ""
+  },
+  {
+   "v": 29,
+   "when": "26 AH in Makkah and 29 AH in Madinah",
+   "title": "Room for more people",
+   "art": "um_minaret",
+   "ssrc": "Sahih al-Bukhari 446 and 450; Musnad Ahmad 434; al-Bidayah 10/224 and 10/230",
+   "quotes": [
+    {
+     "ar": "مَنْ بَنَى مَسْجِدًا لِلَّهِ عَزَّ وَجَلَّ، بَنَى اللهُ لَهُ مِثْلَهُ فِي الْجَنَّةِ",
+     "en": "Whoever builds a mosque for Allah, the Mighty and Majestic, Allah will build for him one like it in Paradise.",
+     "by": "The Prophet ﷺ, as Uthman told it (Musnad Ahmad 434, graded sound; a similar hadith is in Sahih al-Bukhari 450)"
+    }
+   ],
+   "kid": "More and more people were coming to pray. So Uthman made the Sacred Mosque in Makkah bigger. Then he made the Prophet's ﷺ mosque in Madinah much bigger too. It used to have walls of mud brick and a roof of palm branches. Uthman built it with cut stone and strong wood. Some people talked about it. He told them what he had heard the Prophet ﷺ say: {q}",
+   "adult": "The books of history say that Uthman widened the Sacred Mosque in Makkah in 26 AH. In 29 AH he began to widen the Prophet's ﷺ mosque. Ibn Umar said that in the time of the Prophet ﷺ it was made of mud brick, with a roof of palm branches and pillars of palm wood. Uthman added a great deal to it. He built the walls and pillars with carved stone, and made the roof of teak. When people talked about what he was doing, he told them that he had heard the Prophet ﷺ say: {q}",
+   "word": [
+    "Masjid",
+    "A mosque: a place where Muslims pray."
+   ],
+   "think": "How can you help to look after your mosque?",
+   "pg": ""
+  },
+  {
+   "v": 30,
+   "when": "In Madinah; the year is not told",
+   "title": "Watch how I make wudu",
+   "art": "ib_jug",
+   "ssrc": "Sahih al-Bukhari 159 and 5027",
+   "quotes": [
+    {
+     "ar": "مَنْ تَوَضَّأَ نَحْوَ وُضُوئِي هَذَا ثُمَّ صَلَّى رَكْعَتَيْنِ لَا يُحَدِّثُ فِيهِمَا نَفْسَهُ، غُفِرَ لَهُ مَا تَقَدَّمَ مِنْ ذَنْبِهِ",
+     "en": "Whoever makes wudu like this wudu of mine, then prays two rak'ahs without letting his mind wander in them, his past sins will be forgiven.",
+     "by": "The Prophet ﷺ, as Uthman told it (Sahih al-Bukhari 159)"
+    },
+    {
+     "ar": "خَيْرُكُمْ مَنْ تَعَلَّمَ الْقُرْآنَ وَعَلَّمَهُ",
+     "en": "The best of you are those who learn the Qur'an and teach it.",
+     "by": "The Prophet ﷺ, as Uthman told it (Sahih al-Bukhari 5027)"
+    }
+   ],
+   "kid": "Uthman was the caliph, but he was a teacher too. One day he asked for some water. He showed people how to make wudu, step by step: his hands, his mouth and nose, his face, his arms, his head and his feet. Then he told them that the Prophet ﷺ had said: {q} He also taught them these words of the Prophet ﷺ: {q}",
+   "adult": "Humran, whom Uthman had set free, saw him ask for a jar of water. He washed his hands three times, rinsed his mouth and nose, and washed his face three times and his arms to the elbows three times. He wiped his head, and he washed his feet to the ankles three times. Then he said that the Messenger of Allah ﷺ had said: {q} Another hadith that we know from Uthman is about the Qur'an: {q} A man called Abu Abd al-Rahman heard it, and he taught the Qur'an to people for many years because of it.",
+   "word": [
+    "Wudu",
+    "Washing before prayer."
+   ],
+   "think": "Can you show someone the steps of wudu?",
+   "pg": ""
+  },
+  {
+   "v": 32,
+   "when": "In Madinah; the year is not told",
+   "title": "Long nights with the Qur'an",
+   "art": "ah_night",
+   "ssrc": "al-Bidayah 10/387–389; al-Zuhd of Ahmad 674 and 684; Jami' al-Tirmidhi 2308; al-Tabaqat of Ibn Sa'd 3/44",
+   "quotes": [
+    {
+     "ar": "لَوْ أَنَّ قُلُوبَنَا طَهُرَتْ مَا شَبِعْنَا مِنْ كَلَامِ رَبِّنَا",
+     "en": "If our hearts were pure, we would never have enough of the words of our Lord.",
+     "by": "Uthman, as it is told (al-Bidayah 10/388)"
+    },
+    {
+     "ar": "اللَّيْلُ لَهُمْ يَسْتَرِيحُونَ فِيهِ",
+     "en": "The night is for them, to rest in.",
+     "by": "Uthman, about his servants, as it is told (al-Bidayah 10/389)"
+    }
+   ],
+   "kid": "Uthman loved the Qur'an. He read it and read it, and he prayed for a long time at night. It is told that he said: {q} He did not wake his servants to bring him water for wudu. It is told that he said: {q} He was the leader of many lands, but he lived simply. Al-Hasan saw him asleep in the mosque, wrapped in a sheet, with no guards at all.",
+   "adult": "A man once saw Uthman praying at night near the Ka'bah until it was almost dawn. It is told that he said: {q} When he got up at night, he got his own water for wudu. People asked why he did not wake a servant, and it is told that he said: {q} It is told too that he gave people fine food, and then went home and ate vinegar and oil. When he stood by a grave he wept, because he remembered the life after this one. And al-Hasan saw him asleep in the mosque in a sheet, with no one around him, while he was the leader of the Believers.",
+   "word": [
+    "Night prayer",
+    "Extra prayer at night, when others are asleep."
+   ],
+   "think": "Which part of the Qur'an do you love to hear?",
    "pg": ""
   },
   {
    "v": 35,
-   "when": "About 24 AH to 35 AH (his caliphate)",
+   "when": "35 AH, in Madinah",
    "title": "Patient to the end",
-   "art": "zt_pen",
-   "kid": "After Umar, Uthman became the third caliph. In his time Islam spread even further, and he had copies of the Qur'an written and sent to all the Muslim lands, so everyone read it the same way. At the end of his life, rebels surrounded his house. Uthman did not want any Muslim to fight or be hurt because of him, so he told his friends to go home. He was killed while reading the Qur'an, patient to the end.",
-   "adult": "After Umar's death the council chose Uthman as caliph in 24 AH. In his twelve years the lands of Islam grew further, and he had the Qur'an copied from the sheets kept by Hafsah and sent to the regions. In 35 AH rebels besieged him in his house; he forbade the Companions to fight on his behalf, unwilling that Muslim blood be shed for him, and he was killed in his house, reportedly while reading the Qur'an. (Reports in the books of history.)",
-   "word": [
-    "Sabr",
-    "Patience."
+   "art": "ab_dusk",
+   "ssrc": "Musnad Ahmad 407; Sahih al-Bukhari 695; al-Tabaqat of Ibn Sa'd 3/51; al-Bidayah 10/298–303; al-Isabah 4/379",
+   "quotes": [
+    {
+     "ar": "الصَّلَاةُ أَحْسَنُ مَا يَعْمَلُ النَّاسُ، فَإِذَا أَحْسَنَ النَّاسُ فَأَحْسِنْ مَعَهُمْ، وَإِذَا أَسَاءُوا فَاجْتَنِبْ إِسَاءَتَهُمْ",
+     "en": "Prayer is the best thing that people do. So when people do good, do good with them. And when they do wrong, keep away from their wrong.",
+     "by": "Uthman, when his house was surrounded (Sahih al-Bukhari 695)"
+    },
+    {
+     "ar": "إِنَّ رَسُولَ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ عَهِدَ إِلَيَّ، فَأَنَا صَابِرٌ عَلَيْهِ",
+     "en": "The Messenger of Allah ﷺ gave me something to keep to, and I will be patient with it.",
+     "by": "Uthman (Musnad Ahmad 407, graded good)"
+    }
    ],
+   "kid": "When Uthman was more than eighty, the hard time came. Some angry people came to Madinah and stood around his house. Even then he gave good advice: {q} His friends wanted to fight for him. He told them to put down their swords and go home, because he did not want Muslims to be hurt. He said: {q} He fasted, and he read the Qur'an. Then those people came in, and he died as a martyr. He was buried beside al-Baqi'. May Allah be pleased with him.",
+   "adult": "Some people from other towns had complaints, and they surrounded Uthman's house in Madinah for many days. A man asked him about praying behind the leader of those people. He said: {q} Many Companions and their sons came to protect him, and al-Hasan and al-Husayn were with them. He asked them all to go home, because he did not want Muslims to fight because of him. He said: {q} It is told that he saw the Prophet ﷺ in a dream, inviting him to break his fast with him. He was fasting that day, with the Qur'an open in front of him, when he was killed. He was about eighty-two. He was buried in land that he had bought himself, and it is now part of al-Baqi'. The trial had come, and so had the promise of Paradise. May Allah be pleased with him.",
+   "word": [
+    "Martyr",
+    "Someone who dies for the sake of Allah, or is killed unjustly."
+   ],
+   "think": "When is it strong to stay calm and not fight?",
    "pg": ""
   }
  ],
  "lessons": [
   {
+   "t": "Give what people need",
+   "d": "He bought a well, and everyone could drink from it."
+  },
+  {
    "t": "Modesty is beautiful",
-   "d": "Even the angels were shy before Uthman."
+   "d": "Even the angels were shy before him."
   },
   {
-   "t": "Spend for Allah",
-   "d": "He gave a well and an army."
+   "t": "Look after your family",
+   "d": "He stayed with Ruqayyah when she was ill."
   },
   {
-   "t": "Care for your family",
-   "d": "He stayed to look after Ruqayyah."
+   "t": "Love the Qur'an",
+   "d": "He read it day and night, and he sent copies to every land."
   },
   {
-   "t": "Protect others",
-   "d": "He would not let Muslims fight for him."
+   "t": "Be patient and protect others",
+   "d": "He did not let anyone fight for him."
   }
  ],
  "quiz": [
   {
-   "q": "Why was Uthman called Dhun-Nurayn?",
+   "q": "What did Uthman do with the well of Rumah?",
    "o": [
-    "He was very tall",
-    "He married two of the Prophet's ﷺ daughters",
-    "He lit lamps",
-    "He was a poet"
+    "He closed it",
+    "He let everyone drink from it for free",
+    "He sold its water",
+    "He gave it to his uncle"
    ],
    "a": 1,
-   "why": "Ruqayyah, then Umm Kulthum."
+   "why": "He bought it with his own money for the rich, the poor and the traveller."
   },
   {
-   "q": "What did the Prophet ﷺ say about Uthman's modesty?",
+   "q": "Why was Uthman not at Badr?",
    "o": [
-    "Even the angels feel shy before him",
-    "He is too quiet",
-    "He should speak more",
-    "He is rich"
+    "He was on a trading journey",
+    "He did not hear about it",
+    "He was in Abyssinia",
+    "He was looking after his sick wife Ruqayyah"
+   ],
+   "a": 3,
+   "why": "The Prophet ﷺ told him that he would have the reward of a man who was there."
+  },
+  {
+   "q": "Why was he called Dhun-Nurayn, the man of two lights?",
+   "o": [
+    "He married two daughters of the Prophet ﷺ",
+    "He had two lamps",
+    "He lived in two cities",
+    "He had two horses"
    ],
    "a": 0,
-   "why": "Uthman was known for his haya'."
+   "why": "He married Ruqayyah, and after she died he married her sister Umm Kulthum."
   },
   {
    "q": "What did the Prophet ﷺ do for Uthman at the pledge under the tree?",
    "o": [
-    "He waited",
-    "He sent a letter",
-    "He pledged with his own hand for him",
-    "He went to Makkah"
+    "He sent him a letter",
+    "He gave him a sword",
+    "He used his own hand as Uthman's hand",
+    "He asked Ali to go and find him"
    ],
    "a": 2,
-   "why": "He said: This is Uthman's hand."
+   "why": "He said, \"This is Uthman's hand.\""
   },
   {
-   "q": "What did Uthman buy for the Muslims in Madinah?",
+   "q": "Why did Uthman send copies of the Qur'an to the Muslim lands?",
    "o": [
-    "A horse",
-    "A palace",
-    "A garden",
-    "The well of Rumah"
+    "To sell them",
+    "So that Muslims would not differ about it",
+    "Because nobody knew it by heart",
+    "To fill the mosques with books"
+   ],
+   "a": 1,
+   "why": "Hudhayfah had heard people disagree about how to read it."
+  },
+  {
+   "q": "What did Uthman say when his friends wanted to fight for him?",
+   "o": [
+    "He asked them to hurry",
+    "He asked for more swords",
+    "He said nothing",
+    "He told them to go home"
    ],
    "a": 3,
-   "why": "The Prophet ﷺ promised Paradise for it."
+   "why": "He did not want Muslims to be hurt because of him."
   }
  ],
  "order": [
   {
-   "t": "An early believer",
+   "t": "The trader who said yes",
    "y": "In Makkah"
   },
   {
-   "t": "The man of two lights",
-   "y": "About 2 AH"
+   "t": "Caring for Ruqayyah",
+   "y": "2 AH"
   },
   {
-   "t": "\"This is Uthman's hand\"",
-   "y": "About 6 AH"
+   "t": "A thousand coins",
+   "y": "9 AH"
   },
   {
-   "t": "A well and an army",
-   "y": "In Madinah"
+   "t": "One Qur'an for all lands",
+   "y": "About 25 AH"
   },
   {
    "t": "Patient to the end",
-   "y": "His caliphate"
+   "y": "35 AH"
   }
  ],
  "orderShow": [
@@ -203,7 +516,5 @@
   0,
   3,
   1
- ],
- "src": "Tarikh al-Khulafa",
- "tnote": "Retold in simple words from Jalal al-Din al-Suyuti's book تاريخ الخلفاء (Tarikh al-Khulafa, The History of the Caliphs). The Arabic quotations are checked against the books of hadith; reports from the history books are marked. All dates are approximate."
+ ]
 }

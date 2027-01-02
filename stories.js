@@ -1,4 +1,4 @@
-/* Home-page parts for the stories: today's story, learning paths, and questions that come back.
+/* Home-page parts for the stories: today's story, bookmarks, learning paths, and questions that come back.
    The paths are in sahaba/paths.js. The stories are in sahaba/stories/. Loaded before app.js, which draws the pages. */
 'use strict';
 const PATHS = window.SAHABA_PATHS || [];
@@ -65,6 +65,27 @@ async function paintDay() {
     if (el.isConnected) el.querySelector('.pic').innerHTML = art[d.cover.art || 'cover']();
   } catch {}
 }
+
+// ---------- bookmarks ----------
+// sahabaMarks: [{ id, slug, name, page, title, at }], saved with the bookmark button in a story (sahaba/timeline.js)
+const bookmarks = () => { const m = load('sahabaMarks', []); return Array.isArray(m) ? m.filter(x => x && /^[a-z0-9-]+$/.test(x.slug || '') && Number.isInteger(x.page)) : []; };
+const markRow = m => `<li><a class="sec" href="/sahaba/?from=bookmarks&page=${m.page}#${m.slug}"><span class="num">${icon('bookmark')}</span>
+    <span><span class="t">${esc(m.title || 'Page ' + (m.page + 1))}</span><span class="n">${esc(m.name || '')}</span></span></a><button type="button" class="iconbtn" data-unmark="${esc(m.id + '|' + m.page + '|' + m.title)}" aria-label="Remove the bookmark: ${esc(m.title || '')}">${icon('close')}</button></li>`;
+function homeMarks() {
+  const m = bookmarks();
+  return m.length ? `<h2 class="label">Your bookmarks</h2><ul class="marks">${m.slice(0, 3).map(markRow).join('')}</ul>${m.length > 3 ? `<p class="allmarks"><a class="btn quiet" href="#bookmarks">${icon('bookmark')}See all ${m.length} bookmarks</a></p>` : ''}` : '';
+}
+function renderMarks() {
+  const m = bookmarks();
+  page(`<a class="backlink" href="#">${icon('left')}Home</a>
+    <div class="pagehead"><h1>Your bookmarks</h1></div>
+    ${m.length ? `<ul class="marks">${m.map(markRow).join('')}</ul>` : `<section class="box ask end"><h2>No bookmarks yet</h2><p>When you read a story, tap the bookmark at the top to keep your place.</p><div class="actions"><a class="btn" href="/sahaba/">Choose a story</a></div></section>`}`);
+}
+document.addEventListener('click', e => {
+  const b = e.target.closest('[data-unmark]'); if (!b) return;
+  store('sahabaMarks', bookmarks().filter(m => m.id + '|' + m.page + '|' + m.title !== b.dataset.unmark));
+  toast('Bookmark removed'); refresh(); $('app').focus({ preventScroll: true });
+});
 
 // ---------- learning paths ----------
 // sahabaPath: the path opened last. What is finished comes from the stories marked as read.

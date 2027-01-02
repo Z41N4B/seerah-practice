@@ -466,7 +466,7 @@
     if(!CAN_SPEAK){return}
     try{
       window.speechSynthesis.cancel();
-      var u=new SpeechSynthesisUtterance(text.replace(/ﷺ/g,' peace be upon him'));
+      var u=new SpeechSynthesisUtterance(text.replace(/ﷺ|عليه السلام/g,' peace be upon him'));
       u.lang='en-GB'; u.rate=0.9;
       window.speechSynthesis.speak(u);
     }catch(e){}
@@ -500,7 +500,7 @@
   }
   var pageTitle=document.title;
   /* A story opened from the home page, a learning path or the questions (?from=…) goes back there when it is closed. */
-  function cameFrom(){var m=/[?&]from=(today|questions|path-[a-z-]+)(&|$)/.exec(location.search);return m&&m[1]}
+  function cameFrom(){var m=/[?&]from=(today|questions|bookmarks|path-[a-z-]+)(&|$)/.exec(location.search);return m&&m[1]}
   function goBack(){
     var f=cameFrom();
     if(!history.state&&history.length>1&&document.referrer.indexOf(location.origin+'/')===0){history.back()}
@@ -518,10 +518,41 @@
     if(!p){if(!slug){closeStory()}return}
     if(storyEl.open&&ST.id===p.id){return}
     var last=null; try{last=JSON.parse(localStorage.getItem('sahabaLast')||'null')}catch(e){}
+    var at=/[?&]page=(\d{1,3})(&|$)/.exec(location.search);
+    if(at){loadStory(p.id).then(function(){openStory(p.id,markPage(p.id,Number(at[1])),true)},function(){openStory(p.id,0,true)});return}
     openStory(p.id,last&&last.id===p.id&&last.page+1<last.of?last.page:0,true);
   }
   window.addEventListener('popstate',fromAddress);
   window.addEventListener('pageshow',function(e){if(e.persisted){fromAddress()}});
+  /* Bookmarks (sahabaMarks): pages of stories to come back to, newest first. The scene's title is kept too,
+     so a bookmark still finds its scene if scenes are added to the story later. */
+  var markBtn=document.getElementById('smark');
+  function marks(){try{var m=JSON.parse(localStorage.getItem('sahabaMarks')||'[]');return Array.isArray(m)?m.filter(function(x){return x&&x.id}):[]}catch(e){return []}}
+  function pageName(){
+    var pg=ST.pages[ST.page];
+    return pg.t==='scene'?STORY[ST.id].scenes[pg.i].title:{cover:'The start',lessons:'What can we learn?',quiz:'Quiz time',order:'Put the story in order'}[pg.t];
+  }
+  // where a bookmark points now: its page if the title still matches, else the scene with that title
+  function markPlace(m){
+    var s=STORY[m.id].scenes;
+    if(s[m.page-1]&&s[m.page-1].title===m.title){return m.page}
+    for(var i=0;i<s.length;i++){if(s[i].title===m.title){return i+1}}
+    return m.page;
+  }
+  function markPage(id,page){
+    var m=marks().filter(function(x){return x.id===id&&x.page===page})[0];
+    return m?markPlace(m):page;
+  }
+  // two scenes of a long story can share a title, so the place must match too
+  function isHere(x){return x.id===ST.id&&x.title===pageName()&&(ST.pages[ST.page].t!=='scene'||markPlace(x)===ST.page)}
+  function markAt(){return marks().filter(isHere)[0]}
+  function paintMark(){var on=!!markAt();markBtn.setAttribute('aria-pressed',String(on));markBtn.title=on?'Remove this bookmark':'Bookmark this page'}
+  markBtn.addEventListener('click',function(){
+    var t=pageName(), had=markAt(), m=marks().filter(function(x){return !isHere(x)});
+    if(!had){m.unshift({id:ST.id,slug:PBY[ST.id].slug,name:STORY[ST.id].name,page:ST.page,title:t,at:Date.now()})}
+    save('sahabaMarks',m.slice(0,50)); paintMark();
+    toast(had?'Bookmark removed':'Bookmark saved. Find it on the home page.');
+  });
   function lvlButtons(){
     var b=storyEl.querySelectorAll('[data-lvl]');
     for(var i=0;i<b.length;i++){b[i].setAttribute('aria-pressed',String(b[i].getAttribute('data-lvl')===ST.level))}
@@ -549,7 +580,7 @@
     var d=STORY[ST.id], pg=ST.pages[ST.page], h='';
     var keep=sBody.scrollTop;
     sTitle.textContent=d.name;
-    lvlButtons();
+    lvlButtons(); paintMark();
     if(pg.t==='cover'){
       h+='<div class="art">'+ART[d.cover.art||'cover']()+'</div><h2 class="sh">'+d.name+'</h2><div class="ar big" lang="ar" dir="rtl">'+d.ar+' <span class="rad">'+(d.rad||'رضي الله عنه')+'</span></div>';
       h+=withQuotes(d.cover[ST.level],d.cover.quotes);

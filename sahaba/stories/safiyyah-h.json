@@ -11,10 +11,10 @@
  "cover": {
   "art": "sf2_cover",
   "quotes": [],
-  "kid": "Meet Safiyyah, a Mother of the Believers! Her family came from Prophet Harun, the brother of Prophet Musa. She lost a lot, and then she found kindness and a new home in Islam. Come and follow her story.",
-  "adult": "Safiyyah bint Huyayy was the daughter of a chief of Banu an-Nadir, a Jewish tribe of Madinah, and came from the family of the Prophet Harun. She became Muslim at Khaybar in 7 AH and married the Prophet ﷺ. al-Dhahabi calls her forbearing and dignified.",
+  "kid": "Meet Safiyyah, a Mother of the Believers! Her family came from Prophet Harun عليه السلام, the brother of Prophet Musa عليه السلام. She lost a lot, and then she found kindness and a new home in Islam. Come and follow her story.",
+  "adult": "Safiyyah bint Huyayy was the daughter of a chief of Banu an-Nadir, a Jewish tribe of Madinah, and came from the family of the Prophet Harun عليه السلام. She became Muslim at Khaybar in 7 AH and married the Prophet ﷺ. al-Dhahabi calls her forbearing and dignified.",
   "facts": [
-   "From the family of Prophet Harun",
+   "From the family of Prophet Harun عليه السلام",
    "A Mother of the Believers",
    "Set free at Khaybar",
    "Kept ties with her relatives"
@@ -35,7 +35,7 @@
     }
    ],
    "kid": "Safiyyah's father was a chief in Madinah, and he loved her very much. She said: {q} When the Prophet ﷺ came to Madinah, her father went to see him. That evening he came home tired and sad. Safiyyah ran to him, but he did not even look at her.",
-   "adult": "Her father Huyayy was a chief of Banu an-Nadir, and the family came from the Prophet Harun. It is told that she said: {q} On the day the Prophet ﷺ reached Quba, her father and uncle went to see him at dawn and came home at sunset, tired and sad. She ran to them as she always did, but neither turned to her. She heard her father say that this was truly the one they knew of, and that he would still be against him.",
+   "adult": "Her father Huyayy was a chief of Banu an-Nadir, and the family came from the Prophet Harun عليه السلام. It is told that she said: {q} On the day the Prophet ﷺ reached Quba, her father and uncle went to see him at dawn and came home at sunset, tired and sad. She ran to them as she always did, but neither turned to her. She heard her father say that this was truly the one they knew of, and that he would still be against him.",
    "word": [
     "Chief",
     "The leader of a tribe."
@@ -181,8 +181,8 @@
      "by": "The Prophet ﷺ (Musnad Ahmad 12392, graded sound; also al-Tirmidhi 3894)"
     }
    ],
-   "kid": "One day the Prophet ﷺ found Safiyyah crying. Someone had said something unkind about her family. He told her: {q} He meant Prophet Harun, from long ago, and his brother, Prophet Musa.",
-   "adult": "The Prophet ﷺ came in and found her crying, because of an unkind word about her being from a Jewish family. He said: {q} The \"father\" was Harun, from whom her family came, and the \"uncle\" was his brother Musa. He also told the one who had said it to fear Allah.",
+   "kid": "One day the Prophet ﷺ found Safiyyah crying. Someone had said something unkind about her family. He told her: {q} He meant Prophet Harun عليه السلام, from long ago, and his brother, Prophet Musa عليه السلام.",
+   "adult": "The Prophet ﷺ came in and found her crying, because of an unkind word about her being from a Jewish family. He said: {q} The \"father\" was Harun عليه السلام, from whom her family came, and the \"uncle\" was his brother Musa عليه السلام. He also told the one who had said it to fear Allah.",
    "word": [
     "Boast",
     "To say that you are better than others."
@@ -397,13 +397,13 @@
   {
    "q": "Which Prophet did her family come from?",
    "o": [
-    "Nuh",
-    "Harun",
-    "Yusuf",
-    "Yunus"
+    "Nuh عليه السلام",
+    "Harun عليه السلام",
+    "Yusuf عليه السلام",
+    "Yunus عليه السلام"
    ],
    "a": 1,
-   "why": "He was the brother of Prophet Musa."
+   "why": "He was the brother of Prophet Musa عليه السلام."
   },
   {
    "q": "How did she get food and water to Uthman?",
