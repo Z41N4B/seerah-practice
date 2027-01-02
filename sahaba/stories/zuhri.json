@@ -1,169 +1,427 @@
 {
  "short": "al-Zuhri",
+ "name": "Ibn Shihab al-Zuhri",
+ "ar": "محمد بن مسلم ابن شهاب الزهري",
+ "born": 51,
+ "died": 124,
+ "noAge": true,
+ "rad": "رحمه الله",
+ "src": "From Sahih al-Bukhari, al-Tabaqat of Ibn Sa'd, al-Ma'rifah wa al-Tarikh of al-Fasawi, al-Muhaddith al-Fasil of al-Ramahurmuzi, Jami' Bayan al-Ilm of Ibn Abd al-Barr, Siyar A'lam al-Nubala and Tarikh al-Islam",
+ "tnote": "Written from the classical books, in simple words: Sahih al-Bukhari (530, 4142, 6065, and Umar's letter just before hadith 100), al-Tabaqat of Ibn Sa'd (volume 5, pages 348–357), al-Ma'rifah wa al-Tarikh of al-Fasawi (volume 1, pages 560 and 620–643), al-Muhaddith al-Fasil of al-Ramahurmuzi (359 and 459), Jami' Bayan al-Ilm of Ibn Abd al-Barr (438, 443, 506, 535 and 652), Siyar A'lam al-Nubala (volume 5, pages 326–350), Tarikh al-Islam (volume 8, pages 227–249), Tahdhib al-Kamal (volume 26, pages 419–443) and Fath al-Bari (volume 7, page 437). Most of the sayings are his own words, not hadith. These reports have a weak or broken chain, or one we could not check in full: his words about his childhood, the help he got in Damascus and the advice to ask the Ansar (all from al-Waqidi), the visits from house to house, his words to the caliph Hisham, the order of Umar ibn Abd al-Aziz, the turban, and the test of the four hundred hadith. His answer to the caliph al-Walid is in al-Bukhari. Some books call him the first person to write down knowledge. The chain of that saying is very weak, and some Companions had written hadith before him, so we say that he was among the first to gather them. The books do not agree on when he was born: 50, 51, 56 or 58 AH. Most say that he died in Ramadan 124 AH; others say 123 or 125. The years of most of the scenes are a guess.",
  "cover": {
   "art": "tb_zh",
-  "quotes": [
-   {
-    "ar": "عَلَيْكُمْ بِابْنِ شِهَابٍ هَذَا، فَإِنَّكُمْ لَا تَلْقَوْنَ أَحَدًا أَعْلَمَ بِالسُّنَّةِ المَاضِيَةِ مِنْهُ",
-    "en": "Stick to this Ibn Shihab, for you will not meet anyone who knows the Sunnah better than he does.",
-    "by": "Umar ibn Abd al-Aziz (a report in al-Dhahabi's Siyar A'lam al-Nubala)"
-   }
-  ],
-  "kid": "Meet Ibn Shihab al-Zuhri! He was from Quraysh and lived in Madinah and Syria. He was one of the very first people to write down the hadith of the Prophet ﷺ in books, so that they would never be lost. Umar ibn Abd al-Aziz said: {q}",
-  "adult": "Muhammad ibn Muslim ibn Shihab al-Zuhri of Quraysh, born in 51 AH, saw Ibn Umar and others, sat with Sa'id ibn al-Musayyib for eight years, and learnt from Urwah, Salim, al-Qasim, Ali ibn al-Husayn and many more. Al-Darawardi said he was the first to record knowledge in writing. Makhul, asked who was the most learned he had met, said three times: Ibn Shihab. Umar ibn Abd al-Aziz said: {q}",
+  "quotes": [],
+  "kid": "Meet Ibn Shihab al-Zuhri! He never met the Prophet ﷺ, but he learned from people who had. He asked questions, he wrote, and he remembered. Many of the hadith we read today came to us through him. Come and follow his story.",
+  "adult": "Muhammad ibn Muslim ibn Shihab al-Zuhri was a scholar of Madinah, from Zuhrah, a clan of Quraysh. He did not meet the Prophet ﷺ. He learned from Anas and a few other Companions, and from the great scholars of Madinah. Malik, al-Layth and Sufyan ibn Uyaynah were among his students. About two thousand hadith are told from him.",
   "facts": [
-   "One of the first to write down hadith",
-   "Learnt from Sa'id ibn al-Musayyib for eight years",
-   "Very generous",
-   "Died 124 AH"
+   "Learned from Anas, a Companion",
+   "Among the first to gather the hadith in books",
+   "A teacher of Malik",
+   "Very generous"
   ]
  },
  "scenes": [
   {
-   "v": 75,
-   "when": "About 70 AH to 94 AH (worked out: his years of learning)",
-   "title": "A sea that never runs dry",
-   "art": "ae_cover",
-   "kid": "Al-Zuhri loved learning so much. The scholar al-Qasim told him: Go to Amrah bint Abd al-Rahman, she grew up with Aishah! Al-Zuhri went to her and found her like a sea that never runs dry. He learnt from many teachers, and even woke up his sleepy servant girl at night to tell her the new hadith he had heard, just so he could remember it! She said: What do I need this for? He said: I know it won't help you, but I just heard it and want to remember it.",
-   "adult": "Al-Qasim ibn Muhammad said to him: I see you eager for knowledge; shall I show you its vessel? Go to Amrah bint Abd al-Rahman, who grew up in the care of Aishah. He went, and found her a sea that could not be drained. Ya'qub ibn Abd al-Rahman said that when al-Zuhri learnt from Urwah and others, he would wake a servant girl of his and tell her: so-and-so told me this; she would say: what is this to me? and he would say: I know it is no use to you, but I have just heard it and want to fix it in my mind.",
-   "word": [
-    "Hifz",
-    "Learning by heart."
+   "v": 66,
+   "when": "In Madinah, when he was young (the year is not known)",
+   "title": "A hard question",
+   "art": "tb_qs",
+   "ssrc": "Siyar 5/330; al-Tabaqat of Ibn Sa'd 5/348",
+   "quotes": [
+    {
+     "ar": "نَشَأتُ وَأَنَا غُلاَمٌ، لاَ مَالَ لِي",
+     "en": "I grew up as a boy with no money.",
+     "by": "al-Zuhri, as it is told (Siyar 5/330)"
+    }
    ],
+   "kid": "Al-Zuhri's family was poor. It is told that he said: {q} He was learning the names of the families of his people from an old teacher. One day a man asked the teacher a hard question. The teacher did not know the answer, so he sent the man to Sa'id ibn al-Musayyib. Al-Zuhri went along too. He wanted to know the answer!",
+   "adult": "He was from Zuhrah, a clan of Quraysh. It is told that he said of his early years: {q} He was learning the family lines of his people from Abdullah ibn Tha'labah, who as a child had met the Prophet ﷺ. A man came with a question of law that this teacher could not answer, and he pointed him to Sa'id ibn al-Musayyib. The young al-Zuhri went with the man, and from then on he sat with Sa'id. (This report comes from al-Waqidi, and its chain is weak.)",
+   "word": [
+    "Curious",
+    "Wanting to know and to learn."
+   ],
+   "think": "What question would you like to find the answer to?",
+   "pg": ""
+  },
+  {
+   "v": 72,
+   "when": "In Madinah, over many years",
+   "title": "Knee to knee",
+   "art": "halaqa",
+   "ssrc": "Siyar 5/332; al-Ma'rifah wa al-Tarikh 1/560, 1/631 and 1/638",
+   "quotes": [
+    {
+     "ar": "مَسَّتْ رُكبَتِي رُكبَةَ سَعِيْدِ بنِ المُسَيِّبِ ثَمَانِيَ سِنِيْنَ",
+     "en": "My knee touched the knee of Sa'id ibn al-Musayyib for eight years.",
+     "by": "al-Zuhri (Siyar 5/332)"
+    },
+    {
+     "ar": "إِنْ كُنْتُ لَآتِي بَابَ عُرْوَةَ فَأَرْجِعُ إِعْظَامًا لَهُ، وَلَوْ شِئْتُ أَنْ أَدْخُلَ عَلَيْهِ لَدَخَلْتُ",
+     "en": "I would come to Urwah's door and go back, out of respect for him. If I had wished to go in to him, I would have gone in.",
+     "by": "al-Zuhri (al-Fasawi, al-Ma'rifah 1/638)"
+    }
+   ],
+   "kid": "Al-Zuhri sat very close to his teacher Sa'id, year after year. He said: {q} He had other teachers too. He helped his teacher Ubaydullah and even drew water for him. And he was very polite at Urwah's door. He said: {q}",
+   "adult": "He said of his main teacher: {q} Other reports say six, seven or ten years. Malik tells that he used to serve another teacher, Ubaydullah ibn Abdullah ibn Utbah, handing him things and even drawing water for him. And he said of Urwah, the nephew of Aishah: {q}",
+   "word": [
+    "Respect",
+    "Treating someone as important."
+   ],
+   "think": "How can you show respect to your teacher?",
+   "pg": ""
+  },
+  {
+   "v": 76,
+   "when": "In Madinah",
+   "title": "They laughed at his pages",
+   "art": "zt_tablet",
+   "ssrc": "al-Ma'rifah wa al-Tarikh 1/633, 1/637 and 1/639; Siyar 5/332 and 5/334; Jami' Bayan al-Ilm 652",
+   "quotes": [
+    {
+     "ar": "مَا اسْتَودَعتُ قَلْبِي شَيْئاً قَطُّ فَنَسِيْتُهُ",
+     "en": "I never put anything into my heart and then forgot it.",
+     "by": "al-Zuhri (Siyar 5/332)"
+    },
+    {
+     "ar": "خُذْهُ مَعَ الْأَيَّامِ وَاللَّيَالِي",
+     "en": "Take it with the days and the nights.",
+     "by": "al-Zuhri, about knowledge, to his student Yunus (Jami' Bayan al-Ilm 652)"
+    }
+   ],
+   "kid": "Al-Zuhri carried boards and pages everywhere and wrote down all that he heard. His friends laughed at him! Later they saw that he knew more than any of them. He would write a long hadith, read it until he knew it, and then rub it out. At home he said it aloud again. He said: {q} When he was a teacher, he told a student not to learn everything at once: {q} That means a little every day.",
+   "adult": "Abu al-Zinad said that they used to go round the scholars together, and that al-Zuhri had boards and pages with him and they laughed at him. Later, when people needed his knowledge, Abu al-Zinad knew that he was the most learned of them. His friend Salih ibn Kaysan would not write down the words of the Companions, but al-Zuhri did. Salih said afterwards that al-Zuhri had succeeded and that he himself had lost it. It is told that he wrote long hadith, learned them and rubbed them out, and that at home he would repeat what he had heard to a servant who had no interest in it, only to fix it in his mind. He said: {q} And he advised his student Yunus not to wrestle with knowledge: {q}",
+   "word": [
+    "Repeat",
+    "To say or do something again."
+   ],
+   "think": "What could you learn a little of every day?",
+   "pg": ""
+  },
+  {
+   "v": 82,
+   "when": "From Madinah to Damascus, 82 AH",
+   "title": "A hungry year",
+   "art": "sz_damascus",
+   "ssrc": "Siyar 5/328–331; al-Ma'rifah wa al-Tarikh 1/626–629",
+   "quotes": [
+    {
+     "ar": "إِنَّ الرِّزقَ بِيَدِ اللهِ",
+     "en": "Provision is in the hand of Allah.",
+     "by": "al-Zuhri, as it is told (Siyar 5/328)"
+    }
+   ],
+   "kid": "A hard time came to Madinah. People had little, and al-Zuhri's family had even less. He could not think of anyone to ask for help. It is told that he said: {q} Then he set off on the long road to Damascus. In the mosque there he sat down in the biggest circle. The caliph wanted to know a ruling of Umar ibn al-Khattab. Nobody knew it, but al-Zuhri did! So he was taken to the caliph, and he was given help for his family.",
+   "adult": "It is told that need struck the people of Madinah, and that it seemed to him to strike his own household harder than any other. He could think of no relative or friend to turn to, and said: {q} He went to Damascus and sat in the largest circle in the mosque. The caliph Abd al-Malik was looking for a ruling of Umar ibn al-Khattab that no one there could tell him. Al-Zuhri had learned it from Sa'id ibn al-Musayyib. He was taken in to the caliph and told it, and he was given support. Al-Layth, his student, gives the year as 82 AH.",
+   "word": [
+    "Provision",
+    "What Allah gives us to live on, such as food."
+   ],
+   "think": "How did what he had learned help him?",
+   "pg": ""
+  },
+  {
+   "v": 83,
+   "when": "Back in Madinah (the year is a guess)",
+   "title": "He asked everyone",
+   "art": "ah_road",
+   "ssrc": "Siyar 5/331; al-Muhaddith al-Fasil 359; Jami' Bayan al-Ilm 535",
+   "quotes": [
+    {
+     "ar": "إِنَّ الْعِلْمَ خَزَائِنُ وَتَفْتَحُهَا الْمَسْأَلَةُ",
+     "en": "Knowledge is treasure stores, and asking opens them.",
+     "by": "al-Zuhri (Jami' Bayan al-Ilm 535)"
+    }
+   ],
+   "kid": "It is told that the caliph said to him: Ask the Ansar, for they have knowledge. The Ansar were the people of Madinah who had helped the Prophet ﷺ. So al-Zuhri went from house to house. He asked the young men and the old men. He asked the boys and the old women too! He said: {q}",
+   "adult": "It is told that Abd al-Malik asked him whom he had learned from, and told him that he would also find knowledge with the Ansar. He went back to Madinah and asked them. His friend Sa'd ibn Ibrahim was once asked how al-Zuhri had gone ahead of them all. It is told that he said: he came to the front of a gathering, not the back, and questioned everyone in it, and then he went to the houses of the Ansar and asked young and old, men and women. Al-Zuhri himself said: {q}",
+   "word": [
+    "Ansar",
+    "The people of Madinah who helped the Prophet ﷺ."
+   ],
+   "think": "Who in your family could you ask about the past?",
+   "pg": ""
+  },
+  {
+   "v": 90,
+   "when": "In Damascus, before about 93 AH",
+   "title": "Anas was weeping",
+   "art": "tb_mk",
+   "ssrc": "Sahih al-Bukhari 530 and 6065",
+   "quotes": [
+    {
+     "ar": "لَا أَعْرِفُ شَيْئًا مِمَّا أَدْرَكْتُ إِلَّا هَذِهِ الصَّلَاةَ، وَهَذِهِ الصَّلَاةُ قَدْ ضُيِّعَتْ",
+     "en": "I do not recognise anything of what I knew, except this prayer, and this prayer has been lost.",
+     "by": "Anas ibn Malik (Sahih al-Bukhari 530)"
+    },
+    {
+     "ar": "لَا تَبَاغَضُوا، وَلَا تَحَاسَدُوا، وَلَا تَدَابَرُوا، وَكُونُوا عِبَادَ اللهِ إِخْوَانًا",
+     "en": "Do not hate one another, do not envy one another, and do not turn your backs on one another. Servants of Allah, be brothers.",
+     "by": "The Prophet ﷺ, passed on by al-Zuhri from Anas (Sahih al-Bukhari 6065)"
+    }
+   ],
+   "kid": "Anas had served the Prophet ﷺ when he was a boy. Now he was very old. Al-Zuhri came to see him in Damascus and found him weeping. Why are you weeping? he asked. Anas said: {q} He was sad that people no longer prayed on time. Al-Zuhri learned hadith from Anas and taught them to others. That is how this one came to us: {q}",
+   "adult": "Anas ibn Malik, the Companion who had served the Prophet ﷺ, was a very old man when al-Zuhri came in to him in Damascus and found him in tears. Asked why, he said: {q} Al-Bukhari puts this in a chapter about letting the prayer go past its time. Among the hadith that al-Zuhri heard from Anas himself and passed on is: {q}",
+   "word": [
+    "Companion",
+    "A Muslim who met the Prophet ﷺ."
+   ],
+   "think": "What helps you to pray on time?",
+   "pg": ""
+  },
+  {
+   "v": 92,
+   "when": "At the palace of the caliph",
+   "title": "He would not lie",
+   "art": "jf_court",
+   "ssrc": "Sahih al-Bukhari 4142; Siyar 5/339; Fath al-Bari 7/437",
+   "quotes": [
+    {
+     "ar": "فَوَاللهِ لَوْ نَادَى مُنَادٍ مِنَ السَّمَاءِ: إِنَّ اللهَ أَحَلَّ الكَذِبَ، مَا كَذَبتُ",
+     "en": "By Allah, if a caller called out from the sky that Allah had made lying lawful, I would not lie.",
+     "by": "al-Zuhri, as it is told (Siyar 5/339)"
+    }
+   ],
+   "kid": "Long before, some people had told a terrible lie about Aishah, the wife of the Prophet ﷺ. Allah sent down verses to show that she had done nothing wrong. Now the caliph al-Walid asked al-Zuhri: Have you heard that Ali was one of those who told that lie? It is not easy to say no to a caliph! But al-Zuhri said: No. It is told that another caliph, Hisham, said the same thing later. Al-Zuhri told him the truth too. He said: {q}",
+   "adult": "In al-Bukhari, al-Zuhri tells that the caliph al-Walid ibn Abd al-Malik asked him whether he had heard that Ali was among those who had slandered Aishah, whom Allah declared innocent in Surat al-Nur. He said: No. In another report he says that he was afraid of what the caliph might do, but told himself that Allah had always given him good from telling the truth. It is told that the caliph Hisham later said the same about Ali, and that al-Zuhri answered that the one who led the slander was Abdullah ibn Ubayy. When Hisham said that he was lying, he replied: {q} And he named the teachers who had told him this from Aishah herself.",
+   "word": [
+    "Truthful",
+    "Always saying what is true."
+   ],
+   "think": "When is it hard to tell the truth?",
    "pg": ""
   },
   {
    "v": 100,
-   "when": "About 99 AH to 124 AH (worked out: from the time of Umar ibn Abd al-Aziz)",
-   "title": "Writing it down",
-   "art": "ab_pages",
+   "when": "In the time of Umar ibn Abd al-Aziz, 99–101 AH",
+   "title": "Notebook by notebook",
+   "art": "ib_books",
+   "ssrc": "Jami' Bayan al-Ilm 438 and 443; Sahih al-Bukhari, before hadith 100; al-Ma'rifah wa al-Tarikh 1/633",
    "quotes": [
     {
-     "ar": "أَتَرْقَى السَّطْحَ بِلَا سُلَّمٍ؟",
-     "en": "Would you climb onto the roof without a ladder?",
-     "by": "al-Zuhri, when asked to tell a hadith without its chain of narrators (a report in al-Dhahabi's Siyar A'lam al-Nubala)"
+     "ar": "أَمَرَنَا عُمَرُ بْنُ عَبْدِ الْعَزِيزِ بِجَمْعِ السُّنَنِ فَكَتَبْنَاهَا دَفْتَرًا دَفْتَرًا",
+     "en": "Umar ibn Abd al-Aziz ordered us to gather the sunnahs, so we wrote them, notebook by notebook.",
+     "by": "al-Zuhri, as it is told (Jami' Bayan al-Ilm 438)"
+    },
+    {
+     "ar": "فَرَأَيْتُ أَنْ لَا نَمْنَعَهُ أَحَدًا مِنَ الْمُسْلِمِينَ",
+     "en": "I thought that we should not keep it from any of the Muslims.",
+     "by": "al-Zuhri (Jami' Bayan al-Ilm 443)"
     }
    ],
-   "kid": "Al-Zuhri wrote down so much knowledge that after one caliph died, books of his knowledge were carried out of the palace on animals! When someone asked him to tell a hadith without saying who passed it on, he said: {q} He meant: the chain of people is the ladder that takes us safely back to the Prophet ﷺ.",
-   "adult": "Ma'mar said: we thought we had taken a great deal from al-Zuhri, until al-Walid was killed and notebooks were carried out of his stores on beasts, of al-Zuhri's knowledge. When Sufyan ibn Uyaynah asked him to give a hadith without its isnad, he said: {q} He said: I travelled between the Hijaz and Syria for forty-five years and never found a hadith that was new to me.",
+   "kid": "Umar ibn Abd al-Aziz was now the caliph, and he was worried. The old scholars were dying. What if the hadith were lost? So he asked scholars to write them down. It is told that al-Zuhri said: {q} Then Umar sent a notebook to each of his lands. At first al-Zuhri had not liked to write books for people. Then he changed his mind. He said: {q}",
+   "adult": "Al-Bukhari gives a letter in which Umar ibn Abd al-Aziz told Abu Bakr ibn Hazm of Madinah to write down the hadith, because he feared that knowledge would fade and the scholars would be gone. It is told that al-Zuhri was given this work too: {q} Umar then sent a notebook to every land he ruled. Al-Zuhri said that they had disliked writing knowledge down until the rulers made them do it: {q} Some Companions had written hadith before this, but his student Ibrahim ibn Sa'd said that the first to set these hadith down for the people was Ibn Shihab.",
    "word": [
-    "Isnad",
-    "The chain of people who passed on a hadith, back to the Prophet ﷺ."
+    "Sunnah",
+    "What the Prophet ﷺ said, did and taught."
    ],
+   "think": "What would you write down so that it is not lost?",
    "pg": ""
   },
   {
-   "v": 110,
-   "when": "About 90 AH to 124 AH (the book gives no single date)",
-   "title": "The turban",
-   "art": "ar_purses",
-   "kid": "Al-Zuhri was one of the most generous people ever. Once a poor Bedouin came to him when he had nothing left, so he took his friend Uqayl's turban and gave it to the man, saying: Uqayl, I'll give you a better one! Another time, he heard of eighteen old women who had no one to help them, so he borrowed money and bought each of them a helper.",
-   "adult": "Al-Layth said he was the most generous man he had seen; when he ran out he would borrow from his own slaves. Uqayl said a Bedouin came when he had nothing left, so al-Zuhri took Uqayl's turban, gave it to him, and said: I will give you better. When the people at a watering place complained of eighteen very old women with no servant, he borrowed eighteen thousand and gave each a servant. When warned to keep his money, he said: the generous man is not changed by experience.",
-   "word": [
-    "Karam",
-    "Generosity."
+   "v": 108,
+   "when": "In al-Sham and the desert (the year is not known)",
+   "title": "Take my friend's turban",
+   "art": "us_cover",
+   "ssrc": "al-Ma'rifah wa al-Tarikh 1/624 and 1/630–631; Tarikh al-Islam 8/247; Siyar 5/342",
+   "quotes": [
+    {
+     "ar": "أَبْشِرْ فَسَوْفَ يَأْتِي اللَّهُ بِخَيْرٍ",
+     "en": "Be glad, for Allah will bring good.",
+     "by": "al-Zuhri, to people who asked him for help (al-Fasawi, al-Ma'rifah 1/624)"
+    },
+    {
+     "ar": "يَا عُقَيْلُ أُعْطِيكَ خَيْرًا مِنْهَا",
+     "en": "Uqayl, I will give you a better one.",
+     "by": "al-Zuhri, as it is told (Tarikh al-Islam 8/247)"
+    }
    ],
+   "kid": "Al-Zuhri fed people tharid, which is bread in meat soup, and gave them honey to drink. He gave to everyone who asked. When he had nothing left, his face became sad and he said: {q} He also went out to teach the people of the desert. It is told that a man came there and asked for help, but al-Zuhri had already given everything away. So he took the turban from his friend Uqayl's head and gave it to the man! Then he said: {q}",
+   "adult": "Al-Layth, his student, said that he was one of the most generous people he had seen. He fed people tharid and gave them honey, and he gave to all who asked. When he found nothing to give, his face would change and he would say: {q} It is told that he used to go out to the desert Arabs to teach them, and that once, when his hands were empty, he took the turban of his student Uqayl, gave it away, and said: {q} He gave so much that he fell into heavy debt. The caliph Hisham paid a large part of it, his friend Sa'd scolded him, and he still borrowed again. But he had land, and after he died some of it was sold to pay what he owed.",
+   "word": [
+    "Generous",
+    "Happy to give and to share."
+   ],
+   "think": "How can you be generous and careful at the same time?",
+   "pg": ""
+  },
+  {
+   "v": 112,
+   "when": "At the court of Hisham, after 105 AH",
+   "title": "Four hundred hadith",
+   "art": "zt_pen",
+   "ssrc": "al-Ma'rifah wa al-Tarikh 1/632, 1/639–640 and 1/642; Siyar 5/339; al-Muhaddith al-Fasil 459",
+   "quotes": [
+    {
+     "ar": "فَإِذَا هُوَ لَا يُغَادِرُ حَرْفًا وَاحِدًا",
+     "en": "And he had not left out a single letter.",
+     "by": "Sa'id ibn Abd al-Aziz, his student, as it is told (al-Fasawi, al-Ma'rifah 1/640)"
+    }
+   ],
+   "kid": "The caliph Hisham asked al-Zuhri to teach his sons. It is told that al-Zuhri said four hundred hadith from memory, and a writer wrote them all down. Then he went out and taught the same hadith to the other students. A month later the caliph told him: That book is lost! Never mind, said al-Zuhri, and he said all four hundred again. Then the caliph took out the first book and compared the two. {q}",
+   "adult": "Al-Zuhri tells that Hisham asked him to write hadith for his sons, and that a scribe came to him for a year. It is told that he once dictated four hundred hadith for one of them, then went out and taught the same ones to the students. About a month later Hisham said that the book was lost, and he dictated them again. Hisham compared the new book with the first: {q} Not everyone liked his place at court. Makhul, who praised his knowledge, said that he had spoiled himself by keeping company with kings. Al-Dhahabi answers that he is still a firm and trusted narrator, and it is told that al-Awza'i said he never flattered a king.",
+   "word": [
+    "Memory",
+    "Keeping things in your mind."
+   ],
+   "think": "What do you know by heart?",
+   "pg": ""
+  },
+  {
+   "v": 118,
+   "when": "With his students",
+   "title": "Do not think little of yourselves",
+   "art": "ib_school",
+   "ssrc": "Jami' Bayan al-Ilm 506; Siyar 5/346–347",
+   "quotes": [
+    {
+     "ar": "لَا تَحْقِرُوا أَنْفُسَكُمْ لِحَدَاثَةِ أَسْنَانِكُمْ",
+     "en": "Do not think little of yourselves because you are young.",
+     "by": "al-Zuhri, to three boys (Jami' Bayan al-Ilm 506)"
+    },
+    {
+     "ar": "أَتَرْقَى السَّطحَ بِلاَ سُلَّمٍ",
+     "en": "Would you climb to the roof without a ladder?",
+     "by": "al-Zuhri, to Sufyan ibn Uyaynah (Siyar 5/347)"
+    }
+   ],
+   "kid": "Three boys came to ask al-Zuhri about what he knew. He told them: {q} He said that when Umar ibn al-Khattab had a hard problem, he asked young men what they thought, because their minds were sharp. Another student, Sufyan, asked for a hadith without the names of the people who had passed it on. Al-Zuhri said: {q} The names are like the steps of a ladder. They go back, one by one, to the Prophet ﷺ.",
+   "adult": "Yusuf ibn al-Majishun remembered coming to him with a brother and a cousin when they were boys. He said: {q} And he told them that Umar ibn al-Khattab used to call young men and ask their advice in hard matters, for the sharpness of their minds. Sufyan ibn Uyaynah, who was also very young when he met him, once asked him to give a hadith without its chain of narrators. He answered: {q}",
+   "word": [
+    "Isnad",
+    "The names of the people who passed on a hadith, one from another."
+   ],
+   "think": "What good idea could a young person give?",
    "pg": ""
   },
   {
    "v": 124,
-   "when": "About 124 AH",
-   "title": "A truthful man",
-   "art": "ad_dusk",
+   "when": "Near Shaghb, between the Hijaz and Palestine, Ramadan 124 AH",
+   "title": "A grave by the road",
+   "art": "ah_dusk",
+   "ssrc": "al-Tabaqat of Ibn Sa'd 5/356; Siyar 5/334–337 and 5/349–350; al-Ma'rifah wa al-Tarikh 1/635",
    "quotes": [
     {
-     "ar": "وَاللهِ لَوْ نَادَى مُنَادٍ مِنَ السَّمَاءِ: إِنَّ اللهَ أَحَلَّ الكَذِبَ، مَا كَذَبْتُ",
-     "en": "By Allah, even if someone called from the sky that Allah had allowed lying, I still would not lie.",
-     "by": "al-Zuhri (a report in al-Dhahabi's Siyar A'lam al-Nubala)"
+     "ar": "اللَّهُمَّ أَسْأَلُكَ مِنْ كُلِّ خَيْرٍ أَحَاطَ بِهِ عِلْمُكَ فِي الدُّنْيَا وَالآخِرَةِ",
+     "en": "O Allah, I ask You for all the good that Your knowledge covers, in this world and the next.",
+     "by": "al-Zuhri's own dua at the end of his lessons (Siyar 5/335)"
     }
    ],
-   "kid": "Al-Zuhri said: {q} He passed away in Ramadan, in about 124 AH, at over seventy years old.",
-   "adult": "He said: {q} On a journey he fasted the day of Ashura though he did not fast Ramadan while travelling, saying: Ramadan can be made up on other days, but Ashura passes. He died in Ramadan 124 AH, aged about seventy-two.",
+   "kid": "When al-Zuhri was old, people said: Come and teach in the mosque of the Prophet ﷺ! He said that he was not good enough for that yet. In Ramadan he fell ill on his land, far from Madinah, and he died there. It is told that he asked to be buried beside the road. He used to end his lessons with a dua: {q} Today, people all over the world still read the hadith he passed on.",
+   "adult": "Late in his life he was asked to live in Madinah and teach in the mosque of the Prophet ﷺ. He said that he should not do so until he cared less for this world and longed more for the next. He died on his land near Shaghb in Ramadan 124 AH, aged about seventy or a little more. It is told that he asked to be buried by the side of the road, and a traveller later described seeing his grave there. Sufyan ibn Uyaynah said that on the day he died no one knew the Sunnah better. His student Ma'mar had thought that he had learned a great deal from him, until he saw how many notebooks of his knowledge were carried out of the caliph's stores on the backs of animals. He used to close his lessons with a dua that begins: {q}",
    "word": [
-    "Sidq",
-    "Truthfulness."
+    "Dua",
+    "Asking Allah for something."
    ],
+   "think": "What dua would you like to say after you learn something?",
    "pg": ""
   }
  ],
  "lessons": [
   {
-   "t": "Write down what you learn",
-   "d": "Al-Zuhri kept the hadith safe in books."
+   "t": "Ask questions",
+   "d": "He asked the young and the old, men and women."
   },
   {
-   "t": "Check where knowledge comes from",
-   "d": "The isnad is the ladder."
+   "t": "Write it and repeat it",
+   "d": "His friends laughed at his pages, but he remembered."
   },
   {
-   "t": "Be generous",
-   "d": "He gave even when he had little."
+   "t": "Learn a little every day",
+   "d": "He told his student not to take it all at once."
   },
   {
-   "t": "Never lie",
-   "d": "Not even if it were allowed!"
+   "t": "Tell the truth to everyone",
+   "d": "He said no to a caliph."
+  },
+  {
+   "t": "Share what you have",
+   "d": "He shared his food, his money and his knowledge."
   }
  ],
  "quiz": [
   {
-   "q": "What was al-Zuhri one of the first to do?",
+   "q": "Why did his friends laugh at him?",
    "o": [
-    "Write down the hadith",
-    "Build a ship",
-    "Make a map",
-    "Grow dates"
-   ],
-   "a": 0,
-   "why": "So they would not be lost."
-  },
-  {
-   "q": "What did al-Zuhri compare the isnad to?",
-   "o": [
-    "A river",
-    "A ladder to the roof",
-    "A tree",
-    "A door"
-   ],
-   "a": 1,
-   "why": "It takes us safely back to the Prophet ﷺ."
-  },
-  {
-   "q": "What did al-Zuhri give the poor Bedouin?",
-   "o": [
-    "His horse",
-    "A book",
-    "His friend's turban",
-    "A sword"
+    "He wore a big hat",
+    "He was always late",
+    "He wrote down everything he heard",
+    "He sang loudly"
    ],
    "a": 2,
-   "why": "He had nothing else left!"
+   "why": "Later they saw how much he knew."
+  },
+  {
+   "q": "What did he say opens the treasure stores of knowledge?",
+   "o": [
+    "Asking",
+    "A gold key",
+    "Running",
+    "Sleeping"
+   ],
+   "a": 0,
+   "why": "He asked people from house to house."
+  },
+  {
+   "q": "Whom did he find weeping in Damascus?",
+   "o": [
+    "Bilal",
+    "Hamzah",
+    "Umar",
+    "Anas"
+   ],
+   "a": 3,
+   "why": "Anas was sad about the prayer."
+  },
+  {
+   "q": "What did he say when the caliph asked him about Ali?",
+   "o": [
+    "Yes",
+    "No",
+    "Maybe",
+    "Nothing at all"
+   ],
+   "a": 1,
+   "why": "He told the truth. It is in al-Bukhari."
+  },
+  {
+   "q": "What did he compare the names in a hadith to?",
+   "o": [
+    "A river",
+    "A tree",
+    "A ladder",
+    "A tent"
+   ],
+   "a": 2,
+   "why": "They go back, step by step, to the Prophet ﷺ."
   }
  ],
  "order": [
   {
-   "t": "A sea that never runs dry",
-   "y": "Young"
+   "t": "A hard question",
+   "y": "When he was young"
   },
   {
-   "t": "Writing it down",
-   "y": "From 99 AH"
+   "t": "A hungry year",
+   "y": "82 AH"
   },
   {
-   "t": "A truthful man",
-   "y": "About 124 AH"
+   "t": "He would not lie",
+   "y": "At the palace"
+  },
+  {
+   "t": "Notebook by notebook",
+   "y": "About 100 AH"
+  },
+  {
+   "t": "A grave by the road",
+   "y": "124 AH"
   }
  ],
  "orderShow": [
-  2,
+  3,
+  1,
+  4,
   0,
-  1
- ],
- "src": "Hayat al-Tabi'in",
- "tnote": "Retold in simple words from the book حياة التابعين (Hayat al-Tabi'in), Yasir al-Hamadani's selection from Imam al-Dhahabi's سير أعلام النبلاء (Siyar A'lam al-Nubala). These are reports in the books of history, and the Arabic is as the book gives it. All dates are approximate.",
- "born": 51,
- "died": 124,
- "noAge": true,
- "rad": "رحمه الله",
- "name": "Ibn Shihab al-Zuhri",
- "ar": "محمد بن مسلم ابن شهاب الزهري"
+  2
+ ]
 }

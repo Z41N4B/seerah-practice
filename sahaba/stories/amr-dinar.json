@@ -1,133 +1,362 @@
 {
  "short": "Amr",
+ "name": "Amr ibn Dinar",
+ "ar": "عمرو بن دينار",
+ "born": 46,
+ "died": 126,
+ "noAge": true,
+ "rad": "رحمه الله",
+ "src": "From Sahih al-Bukhari, Jami' al-Tirmidhi, al-Tabaqat of Ibn Sa'd, al-Ma'rifah wa al-Tarikh of al-Fasawi, al-Tarikh of Abu Zur'ah, al-Madkhal of al-Bayhaqi, Hilyat al-Awliya, Tahdhib al-Kamal and Siyar A'lam al-Nubala",
+ "tnote": "Written from the classical books, in simple words: Sahih al-Bukhari (4154 and 6558), Jami' al-Tirmidhi (1924), Siyar A'lam al-Nubala (volume 5, pages 300–307), al-Tabaqat of Ibn Sa'd (volume 6, pages 29–30), al-Ma'rifah wa al-Tarikh of al-Fasawi (volume 2, pages 18–20), al-Tarikh of Abu Zur'ah (pages 451 and 523), al-Madkhal of al-Bayhaqi (pages 99 and 437), al-Mujalasah of al-Dinawari (volume 2, page 34), Hilyat al-Awliya (volume 3, pages 348–349), Tarikh al-Islam (volume 8, page 187), al-Jami' of al-Khatib al-Baghdadi (volume 2, page 264) and Tahdhib al-Kamal (volume 22, pages 9–12). This is Amr ibn Dinar of Makkah, not the man of the same name from Basra. The words of Tawus about his ear come through weak chains, and the words of Ata have a gap in the chain, so both are given as they are told. The books say he was born in 45 or 46 AH, and that he died in 125 or 126 AH, at about eighty. Most scenes have no date in the books, so the years shown are only a guide.",
  "cover": {
   "art": "tb_ad",
   "quotes": [
    {
-    "ar": "مَا كَانَ عِنْدَنَا أَحَدٌ أَفْقَهُ مِنْ عَمْرِو بْنِ دِينَارٍ وَلَا أَعْلَمُ وَلَا أَحْفَظُ مِنْهُ",
-    "en": "There was no one among us with more understanding than Amr ibn Dinar, nor more knowledge, nor a better memory.",
-    "by": "Sufyan ibn Uyaynah (a report in al-Dhahabi's Siyar A'lam al-Nubala)"
+    "ar": "مَا كَانَ بِأَرْضِنَا أَحَدٌ أَعْلَمَ مِنْ عَمْرِو بْنِ دِينَارٍ",
+    "en": "There was no one in our land with more knowledge than Amr ibn Dinar.",
+    "by": "Ibn Abi Najih, a scholar of Makkah (al-Tarikh of Abu Zur'ah, page 451)"
    }
   ],
-  "kid": "Meet Amr ibn Dinar of Makkah! He was born in the time of Mu'awiyah, and learnt from Ibn Abbas, Jabir, Ibn Umar and Anas. He answered people's questions about Islam in Makkah for thirty years. His student said: {q}",
-  "adult": "Amr ibn Dinar al-Jumahi, of Persian descent, was born in 45 or 46 AH and heard from Ibn Abbas, Jabir, Ibn Umar, Anas, Abu Sa'id and others. Ali ibn al-Madini said he was older than al-Zuhri and heard from Jabir, whom al-Zuhri did not. Al-Dhahabi said he was a vessel of knowledge and gave fatwa in Makkah for thirty years. Sufyan ibn Uyaynah said: {q}",
+  "kid": "Meet Amr ibn Dinar of Makkah! He learnt from the Prophet's ﷺ Companions and taught near the Ka'bah until he was very old. Another scholar of Makkah said: {q}",
+  "adult": "Amr ibn Dinar was one of the great teachers of Makkah in the generation after the Companions. He never met the Prophet ﷺ, but he learnt from Companions who had. Ibn Abi Najih, who answered people's questions in Makkah after him, said: {q}",
   "facts": [
-   "Learnt from Ibn Abbas and Jabir",
-   "Gave fatwa in Makkah for thirty years",
-   "Very careful with hadith",
-   "Died about 126 AH"
+   "A scholar of Makkah",
+   "Learnt from Ibn Abbas, Jabir and Ibn Umar",
+   "Divided his night into three parts",
+   "Died about 126 AH, about eighty years old"
   ]
  },
  "scenes": [
   {
-   "v": 90,
-   "when": "About 80 AH to 126 AH (the book gives no single date)",
-   "title": "Three parts of the night",
-   "art": "ah_night",
-   "kid": "Amr ibn Dinar split his night into three parts: one part to sleep, one part to go over the hadith he knew, and one part to pray. That way he rested, learnt and worshipped every single night!",
-   "adult": "Sufyan al-Thawri said: Amr ibn Dinar divided the night into three parts: a third he slept, a third he studied his hadith, and a third he prayed.",
-   "word": [
-    "Nizam",
-    "Having a good plan for your time."
+   "v": 65,
+   "when": "In Makkah, when he was young",
+   "title": "An ear like a funnel",
+   "art": "ib_school",
+   "ssrc": "Siyar 5/300–307; Tarikh al-Islam 8/187; al-Mujalasah 2/34; al-Tabaqat of Ibn Sa'd 6/29",
+   "quotes": [
+    {
+     "ar": "جَالَستُ جَابِراً، وَابْنَ عُمَرَ، وَابْنَ عَبَّاسٍ",
+     "en": "I sat with Jabir, Ibn Umar and Ibn Abbas.",
+     "by": "Amr ibn Dinar (Siyar 5/307)"
+    },
+    {
+     "ar": "يَا بُنَيَّ! إِذَا قَدِمْتَ مَكَّةَ؛ فَجَالِسْ عَمْرَو بْنَ دِينَارٍ، فَإِنَّ أُذُنَهُ كَانَتْ قِمَعاً لِلْعُلَمَاءِ",
+     "en": "My son, when you come to Makkah, sit with Amr ibn Dinar, for his ear was a funnel for the scholars.",
+     "by": "Tawus, to his son, as it is told (al-Mujalasah 2/34)"
+    }
    ],
+   "kid": "Amr's family were Persians. He lived in Makkah, and he loved to learn. He said: {q} They were Companions of the Prophet ﷺ! A funnel helps you pour water into a bottle without losing any. The scholar Tawus said Amr's ear was like that: {q}",
+   "adult": "Amr was born in 45 or 46 AH. He came from the children of the Persians who lived in Makkah and Yemen, and belonged to a freed family tied to the clan of Jumah. He said of his teachers: {q} It is told that Tawus, a scholar of Yemen, sent his own son to him: {q} He meant that whatever the scholars said went straight in.",
+   "word": [
+    "Funnel",
+    "A cone that helps you pour into a small opening."
+   ],
+   "think": "How can you listen so that nothing is lost?",
    "pg": ""
   },
   {
-   "v": 105,
-   "when": "About 80 AH to 114 AH (worked out: before Ata died)",
-   "title": "Follow Amr",
-   "art": "um_kaaba",
-   "kid": "When people asked the great scholar Ata of Makkah: Who should we learn from? he said: Amr ibn Dinar! Muhammad al-Baqir, the great-grandson of Ali, said that meeting Amr ibn Dinar made him love going on Hajj even more!",
-   "adult": "They asked Ata: whom do you direct us to? He said: to Amr ibn Dinar. Muhammad al-Baqir said: what adds to my desire for Hajj is meeting Amr ibn Dinar. Shu'bah said: I have not seen anyone firmer in hadith than Amr ibn Dinar, and Ibn Uyaynah called him trustworthy three times over.",
-   "word": [
-    "Thiqah",
-    "Trustworthy."
+   "v": 74,
+   "when": "With Jabir, in his old age",
+   "title": "The place of the tree",
+   "art": "fr_cover",
+   "ssrc": "Sahih al-Bukhari 4154",
+   "quotes": [
+    {
+     "ar": "أَنْتُمْ خَيْرُ أَهْلِ الْأَرْضِ",
+     "en": "You are the best people on earth.",
+     "by": "The Prophet ﷺ, to those at al-Hudaybiyyah (Sahih al-Bukhari 4154)"
+    },
+    {
+     "ar": "وَلَوْ كُنْتُ أُبْصِرُ الْيَوْمَ لَأَرَيْتُكُمْ مَكَانَ الشَّجَرَةِ",
+     "en": "If I could see today, I would show you the place of the tree.",
+     "by": "Jabir (Sahih al-Bukhari 4154)"
+    }
    ],
+   "kid": "Jabir was old and could not see any more. But he remembered the day at al-Hudaybiyyah, long ago, when the Muslims made a promise under a tree. He told Amr what the Prophet ﷺ said to them that day: {q} Then Jabir said: {q} Amr remembered it and taught it to others.",
+   "adult": "Amr heard this from Jabir ibn Abd Allah himself, who had been at al-Hudaybiyyah with one thousand four hundred others. The Prophet ﷺ told them: {q} By then Jabir had lost his sight, and he added: {q} Amr passed it on to his students, and so it reached Sahih al-Bukhari.",
+   "word": [
+    "Companion",
+    "Someone who met the Prophet ﷺ and believed in him."
+   ],
+   "think": "What do your grandparents remember from long ago?",
+   "pg": ""
+  },
+  {
+   "v": 90,
+   "when": "At night in Makkah",
+   "title": "Three parts of the night",
+   "art": "ah_night",
+   "ssrc": "Siyar 5/302; al-Jami' of al-Khatib 2/264",
+   "quotes": [
+    {
+     "ar": "جَزَّأَ اللَّيْلَ ثَلاَثَةَ أَجزَاءٍ: ثُلُثاً يَنَامُ، وَثُلُثاً يُدَرِّسُ حَدِيْثَه، وَثُلُثاً يُصَلِّي",
+     "en": "He divided the night into three parts: a third he slept, a third he studied his hadith, and a third he prayed.",
+     "by": "Sufyan ibn Uyaynah (Siyar 5/302)"
+    }
+   ],
+   "kid": "Amr had a plan for his night. His student Sufyan said: {q} So he had time to rest, time to learn and time to pray.",
+   "adult": "Sufyan ibn Uyaynah, his best-known student, told how he spent his nights: {q} Another copy of the report shows that Sufyan heard it from Sadaqah ibn Yasar.",
+   "word": [
+    "Hadith",
+    "A report of what the Prophet ﷺ said or did."
+   ],
+   "think": "How could you plan your evening?",
+   "pg": ""
+  },
+  {
+   "v": 100,
+   "when": "Teaching in Makkah",
+   "title": "Be kind to everyone on earth",
+   "art": "ah_kitten",
+   "ssrc": "Jami' al-Tirmidhi 1924",
+   "quotes": [
+    {
+     "ar": "الرَّاحِمُونَ يَرْحَمُهُمُ الرَّحْمَنُ، ارْحَمُوا مَنْ فِي الأَرْضِ يَرْحَمْكُمْ مَنْ فِي السَّمَاءِ",
+     "en": "The merciful are shown mercy by the Most Merciful. Be merciful to those on the earth, and the One in heaven will be merciful to you.",
+     "by": "The Prophet ﷺ (Jami' al-Tirmidhi 1924, graded good and sound)"
+    }
+   ],
+   "kid": "Amr taught his students many hadith. One of them is about being kind. The Prophet ﷺ said: {q}",
+   "adult": "One of the hadith that Amr passed on goes back to the Companion Abd Allah ibn Amr. In it the Prophet ﷺ said: {q} Sufyan learnt it from Amr, and it is in the books of al-Tirmidhi, Abu Dawud and Ahmad.",
+   "word": [
+    "Merciful",
+    "Kind and gentle to those who need it."
+   ],
+   "think": "Who can you be kind to today?",
+   "pg": ""
+  },
+  {
+   "v": 114,
+   "when": "When Ata died, about 114 AH",
+   "title": "He did not want the pay",
+   "art": "ar_coins",
+   "ssrc": "Siyar 5/303; Hilyat al-Awliya 3/348; al-Fasawi 2/18–19",
+   "quotes": [
+    {
+     "ar": "بِعَمْرِو بنِ دِيْنَارٍ",
+     "en": "To Amr ibn Dinar.",
+     "by": "Ata, as it is told (Siyar 5/303)"
+    },
+    {
+     "ar": "لَيْسَ هَذَا مِنْ حَاجَتِي",
+     "en": "This is not something I need.",
+     "by": "Amr ibn Dinar (al-Fasawi 2/19)"
+    }
+   ],
+   "kid": "Ata was the great teacher of Makkah. When he was dying, people asked him who they should go to next. He said: {q} Then a ruler offered Amr money to sit and answer people's questions. Amr said: {q} He went on teaching, but he did not take the job.",
+   "adult": "It is told that people asked Ata ibn Abi Rabah, near his death, whom they should turn to. He said: {q} After Ata died, Ibn Hisham, a man in power, asked Amr to sit and answer the people, and offered to pay him for it. Amr himself told Sufyan his reply: {q} He still taught and answered questions in Makkah, for thirty years according to al-Hakim.",
+   "word": [
+    "Pay",
+    "Money given for work."
+   ],
+   "think": "What good thing would you do without being paid?",
+   "pg": ""
+  },
+  {
+   "v": 116,
+   "when": "In Makkah",
+   "title": "As big as a mountain",
+   "art": "um_dawn",
+   "ssrc": "al-Madkhal of al-Bayhaqi, page 437; al-Tabaqat of Ibn Sa'd 6/29",
+   "quotes": [
+    {
+     "ar": "إِنَّ فِي نَفْسِي مِنْهَا شَيْئًا فَأَجِبْنِي",
+     "en": "There is something in my heart about it, so answer me.",
+     "by": "A man, to Amr ibn Dinar (al-Madkhal, page 437)"
+    }
+   ],
+   "kid": "A man asked Amr a question, but Amr did not answer. The man said: {q} Abu Qubays is a mountain next to the Ka'bah. Amr said he would rather leave the man with a worry as big as that mountain than give an answer he himself had a doubt about, even one as small as a hair!",
+   "adult": "When Amr was not sure, he kept silent. Once a man pressed him: {q} Amr swore by Allah that he would rather the man had something as big as Abu Qubays, the mountain beside the Ka'bah, left in his heart than have something as small as a hair in his own heart about the answer.",
+   "word": [
+    "Doubt",
+    "Not being sure."
+   ],
+   "think": "Is it hard to say \"I do not know\"?",
+   "pg": ""
+  },
+  {
+   "v": 122,
+   "when": "In the Sacred Mosque",
+   "title": "Please do not write it down",
+   "art": "zt_tablet",
+   "ssrc": "Siyar 5/302; al-Fasawi 2/19; al-Tabaqat of Ibn Sa'd 6/29",
+   "quotes": [
+    {
+     "ar": "فَمَا كَتَبْتُ عَنْ أَحَدٍ شَيْئاً، كُنْتُ أَتَحَفَّظُ",
+     "en": "I never wrote anything from anyone. I used to memorise.",
+     "by": "Amr ibn Dinar (Siyar 5/302)"
+    },
+    {
+     "ar": "يَا غُلَامُ أَنَا حِينَ كُنْتُ مِثْلَكَ لَا أَنْسَى شَيْئًا أَسْمَعُهُ",
+     "en": "Boy, when I was like you, I never forgot anything I heard.",
+     "by": "Amr ibn Dinar, to Sufyan (al-Fasawi 2/19)"
+    }
+   ],
+   "kid": "Someone told Amr that young Sufyan was writing down his words. Amr lay down and cried! He was afraid that his mistakes would be written too. He said: {q} And he told Sufyan: {q} So Sufyan learnt it all by heart.",
+   "adult": "Amr did not let his students write from him. He said: {q} He was afraid for his own opinions: people write them as if they were carved in stone, he said, and tomorrow he might change his mind. When he heard that Sufyan was writing, he wept, and told him: {q} When he taught a hadith he gave its meaning, not always the exact words, and Sufyan said he had deep understanding. Other scholars did write hadith down, and that is how they reached us.",
+   "word": [
+    "Memorise",
+    "To learn by heart."
+   ],
+   "think": "What do you know by heart?",
+   "pg": ""
+  },
+  {
+   "v": 123,
+   "when": "On the way to the mosque",
+   "title": "The boy who carried his teacher",
+   "art": "um_kaaba",
+   "ssrc": "al-Tarikh of Abu Zur'ah, page 523; Hilyat al-Awliya 3/348–349",
+   "quotes": [
+    {
+     "ar": "كَانَ عَمْرٌو لَا يَدَعُ إِتْيَانَ الْمَسْجِدِ",
+     "en": "Amr never stopped coming to the mosque.",
+     "by": "Sufyan ibn Uyaynah (al-Tarikh of Abu Zur'ah, page 523)"
+    },
+    {
+     "ar": "فَكُنْتُ لَا أَسْتَطِيعُ أَنْ أَحْمِلَهُ مِنَ الصِّغَرِ، ثُمَّ قَوِيتُ عَلَى حَمْلِهِ",
+     "en": "I was not able to carry him, because I was small. Then I grew strong enough to carry him.",
+     "by": "Sufyan ibn Uyaynah (al-Tarikh of Abu Zur'ah, page 523)"
+    }
+   ],
+   "kid": "Amr grew so old that he could not walk, and his house was far away. Did he stay at home? No! Sufyan said: {q} He came on a donkey, and people carried him. Sufyan wanted to help too: {q}",
+   "adult": "In his last years Amr could no longer walk, and he lived far from the mosque. Sufyan said: {q} He came on a donkey and had to be carried. Sufyan first knew him as a boy: {q} He also said that he sat with Amr for years and never heard a word from him that hurt him.",
+   "word": [
+    "Carry",
+    "To hold something and take it somewhere."
+   ],
+   "think": "How can you help an older person?",
    "pg": ""
   },
   {
    "v": 126,
-   "when": "About 126 AH",
-   "title": "One tooth left",
-   "art": "ad_dusk",
-   "kid": "When Amr was very old, he had lost almost all his teeth, and only one was left! It was hard to understand him, but his students listened very carefully, because what he said was so precious. He passed away in Makkah in about 126 AH.",
-   "adult": "Abd al-Warith said he sat with him and could not understand his speech; Sufyan ibn Uyaynah said: he is right; we met Amr when his teeth had fallen out and only one canine remained, and had we not sat with him long we would not have understood him. Al-Dhahabi said the report is sound. He died in 126 AH.",
-   "word": [
-    "Sabr",
-    "Patience."
+   "when": "About 126 AH, in Makkah",
+   "title": "Only one tooth left",
+   "art": "ib_dusk",
+   "ssrc": "Sahih al-Bukhari 6558; Siyar 5/303–304; al-Madkhal of al-Bayhaqi, page 99; Tahdhib al-Kamal 22/12",
+   "quotes": [
+    {
+     "ar": "أَدْرَكْنَا عَمْراً وَقَدْ سَقَطَتْ أَسْنَانُه مَا هِيَ إِلاَّ نَابٌ، فَلَوْلاَ أَنَّا أَطَلنَا مُجَالَسَتَهُ، لَمْ نَفْهَمْ كَلاَمَه",
+     "en": "We reached Amr when his teeth had fallen out, and only one was left. If we had not sat with him for so long, we would not have understood what he said.",
+     "by": "Sufyan ibn Uyaynah (Siyar 5/303)"
+    }
    ],
+   "kid": "When Amr was very old, his words were hard to understand. Sufyan told us why: {q} The students said his words back to him until they were sure. Amr liked people who joked and chatted with him. He died in about 126 AH, when he was about eighty.",
+   "adult": "Sahih al-Bukhari also mentions, in the middle of a hadith, that Amr had lost his teeth. Sufyan said: {q} The students would repeat his words back to him until they understood. He could be short with people who came only to question him, but Ma'mar said that he opened up to those who joked and talked with him. He died in 125 or at the start of 126 AH, about eighty years old.",
+   "word": [
+    "Patient",
+    "Able to wait and keep trying."
+   ],
+   "think": "When did you listen carefully to someone who was hard to understand?",
    "pg": ""
   }
  ],
  "lessons": [
   {
+   "t": "Listen well",
+   "d": "Tawus said his ear was like a funnel."
+  },
+  {
    "t": "Plan your time",
-   "d": "Sleep, study and pray."
+   "d": "He had time to sleep, to study and to pray."
   },
   {
-   "t": "Point people to good teachers",
-   "d": "Ata sent people to Amr."
+   "t": "Do good without asking for pay",
+   "d": "He said no to a paid post, and still taught."
   },
   {
-   "t": "Listen carefully",
-   "d": "Knowledge is worth the effort."
+   "t": "Stay silent when you are not sure",
+   "d": "He would not give an answer he doubted."
+  },
+  {
+   "t": "Help your teachers",
+   "d": "Sufyan carried him when he could not walk."
   }
  ],
  "quiz": [
   {
-   "q": "Into how many parts did Amr split his night?",
+   "q": "What did Tawus say Amr's ear was like?",
    "o": [
-    "Three",
-    "Two",
-    "Five",
-    "Ten"
-   ],
-   "a": 0,
-   "why": "Sleep, study and prayer."
-  },
-  {
-   "q": "Where did Amr give fatwa for thirty years?",
-   "o": [
-    "Basra",
-    "Makkah",
-    "Kufa",
-    "Damascus"
+    "A shell",
+    "A funnel",
+    "A door",
+    "A leaf"
    ],
    "a": 1,
-   "why": "By the Ka'bah."
+   "why": "Everything the scholars said went in."
   },
   {
-   "q": "How many teeth did Amr have left when he was old?",
+   "q": "Into how many parts did Amr divide the night?",
    "o": [
-    "All of them",
-    "Ten",
-    "One",
-    "None"
+    "Two",
+    "Four",
+    "Five",
+    "Three"
+   ],
+   "a": 3,
+   "why": "To sleep, to study and to pray."
+  },
+  {
+   "q": "What did Amr say when he was offered pay?",
+   "o": [
+    "This is not something I need",
+    "Give me more",
+    "Ask me tomorrow",
+    "Give it to Sufyan"
+   ],
+   "a": 0,
+   "why": "He told Sufyan this himself."
+  },
+  {
+   "q": "What is Abu Qubays?",
+   "o": [
+    "A well",
+    "A book",
+    "A mountain",
+    "A market"
    ],
    "a": 2,
-   "why": "But his students still listened!"
+   "why": "It is next to the Ka'bah."
+  },
+  {
+   "q": "Who grew strong enough to carry Amr?",
+   "o": [
+    "Ata",
+    "Sufyan",
+    "Tawus",
+    "Jabir"
+   ],
+   "a": 1,
+   "why": "He was only a boy when he first knew Amr."
   }
  ],
  "order": [
   {
-   "t": "Three parts of the night",
-   "y": "In Makkah"
+   "t": "An ear like a funnel",
+   "y": "When he was young"
   },
   {
-   "t": "One tooth left",
+   "t": "The place of the tree",
+   "y": "With old Jabir"
+  },
+  {
+   "t": "He did not want the pay",
+   "y": "About 114 AH"
+  },
+  {
+   "t": "Please do not write it down",
+   "y": "When he was old"
+  },
+  {
+   "t": "Only one tooth left",
    "y": "About 126 AH"
   }
  ],
  "orderShow": [
-  1,
-  0
- ],
- "src": "Hayat al-Tabi'in",
- "tnote": "Retold in simple words from the book حياة التابعين (Hayat al-Tabi'in), Yasir al-Hamadani's selection from Imam al-Dhahabi's سير أعلام النبلاء (Siyar A'lam al-Nubala). These are reports in the books of history, and the Arabic is as the book gives it. All dates are approximate.",
- "born": 46,
- "died": 126,
- "noAge": true,
- "rad": "رحمه الله",
- "name": "Amr ibn Dinar",
- "ar": "عمرو بن دينار"
+  3,
+  0,
+  4,
+  2,
+  1
+ ]
 }

@@ -1,136 +1,351 @@
 {
  "short": "Makhul",
+ "name": "Makhul of Damascus",
+ "ar": "مكحول الدمشقي",
+ "born": 40,
+ "died": 113,
+ "noAge": true,
+ "rad": "رحمه الله",
+ "src": "From Sunan Abi Dawud, Jami' al-Tirmidhi, al-Zuhd of Ahmad, al-Sunan al-Kubra of al-Bayhaqi, al-Tabaqat of Ibn Sa'd, the Tarikh of Abu Zur'ah and Siyar A'lam al-Nubala",
+ "tnote": "Written from the classical books, in simple words: Sunan Abi Dawud (2750), Jami' al-Tirmidhi (3537), al-Zuhd of Ahmad (2283), al-Riqqah wa al-Buka' of Ibn Abi al-Dunya (66), al-Sunan al-Kubra of al-Bayhaqi (1471), al-Tabaqat of Ibn Sa'd (volume 7, pages 315–316), the Tarikh of Abu Zur'ah al-Dimashqi (pages 326–331), al-Ma'rifah wa al-Tarikh of al-Fasawi (volume 1, page 588, and volume 2, pages 278 and 399–401), al-Amali of Ibn Sam'un (327), Ibn Asakir's Tarikh Dimashq (volume 60, pages 197–231), Hilyat al-Awliya (volume 5, page 184), Tahdhib al-Kamal (volume 28, pages 464–475), Tarikh al-Islam (volume 7, page 480) and Siyar A'lam al-Nubala (volume 5, pages 145 and 155–164). He did not meet the Prophet ﷺ. The books do not agree about where he came from: Kabul, Herat, Nubia, Egypt or Persia. They do not tell when he was born. The story of his long search is sound. Some reports are weak or less certain, so they are told here as \"it is told\": the words of al-Zuhri about the four scholars, how he said the word \"qul\", the prince who came to his circle, the gold, the rooster, and the man who wept in prayer. One book says that he went to the house of Umar ibn Abd al-Aziz, but the older book that it copied from says the grave. Al-Zuhri is also reported, with a better chain, to have said that Qatadah knew more than Makhul. Some people said that Makhul had a wrong belief about qadar (what Allah has decreed). Al-Awza'i looked into this and said it was not true, and Ibn Ma'in said that he had held it and then left it. The books differ about the year he died (112, 113, 114, 116 or 118 AH). Most scenes have no year in the books, so their order here is only a guess.",
  "cover": {
   "art": "tb_mk",
-  "quotes": [
-   {
-    "ar": "طُفْتُ الأَرْضَ كُلَّهَا فِي طَلَبِ العِلْمِ",
-    "en": "I went all around the earth looking for knowledge.",
-    "by": "Makhul (a report in al-Dhahabi's Siyar A'lam al-Nubala)"
-   }
-  ],
-  "kid": "Meet Makhul! He started life as a slave, and was set free in Egypt. Then he travelled everywhere to learn: Egypt, Iraq, Madinah and Syria. He said: {q} He became the great scholar of Syria.",
-  "adult": "Makhul, the scholar of the people of Syria, narrated from the Companions Wathilah ibn al-Asqa', Abu Umamah al-Bahili and Anas ibn Malik, and from Sa'id ibn al-Musayyib and others. He said: {q} Abu Hatim said: there is no one in Syria with more fiqh than Makhul.",
+  "quotes": [],
+  "kid": "Meet Makhul! He was once a slave. He was set free in Egypt, and then he travelled from land to land to learn. He became the great scholar of Damascus. But he was never too proud to say: I do not know. Come and follow his story.",
+  "adult": "Makhul came to Egypt as a slave and was set free there. He gathered knowledge in Egypt, Iraq, Madinah and al-Sham, and became the leading scholar of Damascus. He was known for his careful answers and his good manner in worship.",
   "facts": [
-   "A freed slave who became a great scholar",
-   "Travelled the lands for knowledge",
-   "The scholar of Syria",
-   "Died about 113 AH"
+   "A slave who was set free in Egypt",
+   "Travelled through many lands to learn",
+   "Met Anas ibn Malik, a Companion",
+   "The great scholar of Damascus"
   ]
  },
  "scenes": [
   {
-   "v": 70,
-   "when": "About 60 AH to 90 AH (worked out: his years of travel)",
-   "title": "Every land, one question",
-   "art": "ad_road",
-   "kid": "After he was set free in Egypt, Makhul learnt everything he could find there. Then he went to Iraq, then Madinah, then Syria, learning all the knowledge in each place. In every land he kept asking one question about how the Prophet ﷺ shared out extra prizes after a battle. No one could tell him, until at last he found an old man who knew the answer!",
-   "adult": "He said: I was freed in Egypt, and I left no knowledge there that I did not take, as far as I could see; then I went to Iraq and did the same, then Madinah, then Syria, which I sifted through, all the while asking about the nafal (the extra share the Prophet ﷺ gave from the fifth), and I found no one to tell me, until I came upon an old man of Banu Tamim, Ziyad ibn Jariyah, who told me.",
-   "word": [
-    "Rihlah",
-    "Travelling to learn."
+   "v": 60,
+   "when": "In Egypt; the year is not told",
+   "title": "Set free in Egypt",
+   "art": "uq_nile",
+   "ssrc": "Tarikh of Abu Zur'ah 328; al-Tabaqat of Ibn Sa'd 7/315; Siyar 5/157",
+   "quotes": [
+    {
+     "ar": "كُنْتُ عَبْدًا لِسَعِيدِ بْنِ الْعَاصِ فَوَهَبَنِي لِامْرَأَةٍ مِنْ هُذَيْلٍ، فَأَنْعَمَ اللَّهُ عَلَيَّ بِهَا",
+     "en": "I was a slave of Sa'id ibn al-As. He gave me to a woman of Hudhayl, and Allah was good to me through her.",
+     "by": "Makhul (Tarikh of Abu Zur'ah 328)"
+    }
    ],
+   "kid": "When Makhul was young, he was a slave. Many say that he came from a land far away. He was given to a woman in Egypt, and she set him free! He said: {q} Now he could go where he wanted. What did he do first? He learned! He stayed in Egypt until he thought he had heard all the knowledge there.",
+   "adult": "The books do not agree about where he came from. Many say that he was taken captive from Kabul; others say that he was from Nubia, Persia or Egypt. He said about himself: {q} He meant that this was in Egypt, and there he was set free. He did not leave Egypt until he thought that there was no knowledge in it that he had not heard.",
+   "word": [
+    "Slave",
+    "Someone who was owned by another person and was not free."
+   ],
+   "think": "What would you do first if you had been set free?",
    "pg": ""
   },
   {
-   "v": 101,
-   "when": "About 101 AH (worked out: after Umar ibn Abd al-Aziz died)",
-   "title": "A visit to Umar's grave",
-   "art": "ub_dusk",
+   "v": 75,
+   "when": "From Egypt to Iraq, Madinah and al-Sham",
+   "title": "One question in every land",
+   "art": "ad_road",
+   "ssrc": "Sunan Abi Dawud 2750; Siyar 5/158 and 161; Tarikh of Abu Zur'ah 328–329",
    "quotes": [
     {
-     "ar": "مَا كَانَ فِي زَمَانِهِ أَحَدٌ أَخْوَفَ للهِ عَزَّ وَجَلَّ وَلَا أَزْهَدَ فِي الدُّنْيَا مِنْهُ",
-     "en": "In his time, no one feared Allah more, or cared less for this world, than he did.",
-     "by": "Makhul, about Umar ibn Abd al-Aziz (a report in al-Dhahabi's Siyar A'lam al-Nubala)"
+     "ar": "ثُمَّ أَتَيْتُ الشَّامَ، فَغَرْبَلْتُهَا",
+     "en": "Then I came to al-Sham, and I sifted it.",
+     "by": "Makhul (Siyar 5/158; also in Sunan Abi Dawud 2750, sound)"
+    },
+    {
+     "ar": "مَا اسْتَوْدَعْتُ صَدْرِي شَيْئاً سَمِعْتُهُ، إِلاَّ وَجَدْتُهُ حِيْنَ أُرِيْدُ",
+     "en": "I never stored in my heart anything that I heard, but I found it there when I wanted it.",
+     "by": "Makhul (Siyar 5/161)"
     }
    ],
-   "kid": "Makhul loved Umar ibn Abd al-Aziz. Once, when he was travelling with friends, he went off on his own. They wondered where he had gone. He came back and said he had visited Umar ibn Abd al-Aziz's grave, five miles away, to make dua for him. He said: {q}",
-   "adult": "Hisham ibn al-Ghaz said that on the way back from Dabiq, Makhul left the camp and was gone a long time; when he returned he said: I went to the grave of Umar ibn Abd al-Aziz, five miles from here, and prayed for him. Then he said: if I swore, I would make no exception: {q}",
+   "kid": "Makhul had a question about something the Prophet ﷺ used to do. He asked in Egypt. He asked in Iraq. He asked in Madinah. Nobody could tell him! {q} That means he looked everywhere, like someone who sifts flour. At last he met an old man sitting on a chair, called Ziyad. Ziyad knew the answer! Makhul also had a very good memory. He said: {q}",
+   "adult": "His question was about nafal: the extra share that was given to some of those who went out to defend the Muslims. He asked about it in Egypt, Iraq and Madinah, and found no one who could tell him. {q} At last he came to an old man sitting on a chair, Ziyad ibn Jariyah. Ziyad had heard from the Companion Habib ibn Maslamah, who had seen the Prophet ﷺ give a quarter on the way out and a third on the way back. On his journeys Makhul also learned from great scholars such as al-Sha'bi in Kufa. He remembered what he heard: {q}",
    "word": [
-    "Du'a",
-    "Praying for others."
+    "To sift",
+    "To shake flour through a net, to find what is mixed in it."
    ],
+   "think": "What question would you like to keep asking until you find the answer?",
+   "pg": ""
+  },
+  {
+   "v": 90,
+   "when": "In the mosque of Damascus; the year is not told",
+   "title": "A Companion in the mosque!",
+   "art": "sz_damascus",
+   "ssrc": "al-Tabaqat of Ibn Sa'd 7/315; al-Sunan al-Kubra of al-Bayhaqi 1471",
+   "quotes": [
+    {
+     "ar": "إِنَّمَا كُنَّا فِي صَلَاةٍ وَرَجَعْنَا إِلَى صَلَاةٍ فَلَا وُضُوءَ",
+     "en": "We were only in a prayer, and we went back to a prayer, so there is no wudu.",
+     "by": "Anas ibn Malik, a Companion, to Makhul (al-Sunan al-Kubra of al-Bayhaqi 1471)"
+    }
+   ],
+   "kid": "One day Makhul saw an old man in the mosque of Damascus. It was Anas ibn Malik, who had served the Prophet ﷺ! Makhul thought: here is a Companion of the Prophet ﷺ. How can I not greet him and ask him something? So he went to him and gave him salam. He asked: must we make wudu again after a funeral? Anas said: {q}",
+   "adult": "He said that he saw Anas ibn Malik in the mosque of Damascus, and told himself: this is a man of the Companions of the Prophet ﷺ; shall I not greet him and ask him? So he greeted him, and asked whether people have to make wudu because they have been at a funeral. Anas answered: {q} He meant that the funeral prayer is a prayer too, and that it does not break your wudu.",
+   "word": [
+    "Companion",
+    "Someone who met the Prophet ﷺ and believed in him."
+   ],
+   "think": "If you met a great teacher, what would you ask?",
+   "pg": ""
+  },
+  {
+   "v": 95,
+   "when": "In Damascus; the year is not told",
+   "title": "The scholar of al-Sham",
+   "art": "ib_school",
+   "ssrc": "Siyar 5/158–159; Tarikh of Abu Zur'ah 326; al-Tabaqat of Ibn Sa'd 7/316",
+   "quotes": [
+    {
+     "ar": "العُلَمَاءُ أَرْبَعَةٌ: سَعِيْدُ بنُ المُسَيِّبِ بِالمَدِيْنَةِ، وَالشَّعْبِيُّ بِالكُوْفَةِ، وَالحَسَنُ بِالبَصْرَةِ، وَمَكْحُوْلٌ بِالشَّامِ",
+     "en": "The scholars are four: Sa'id ibn al-Musayyib in Madinah, al-Sha'bi in Kufa, al-Hasan in Basra, and Makhul in al-Sham.",
+     "by": "al-Zuhri, as it is told (Siyar 5/158)"
+    },
+    {
+     "ar": "مَا بِالشَّامِ أَحَدٌ أَفْقَهُ مِنْ مَكْحُوْلٍ",
+     "en": "There is no one in al-Sham with more understanding than Makhul.",
+     "by": "Abu Hatim, a later scholar (Siyar 5/159)"
+    }
+   ],
+   "kid": "Makhul made his home in Damascus and began to teach. Arabic was not his first language. It is told that he could not say the word \"qul\". He said \"kul\"! But people did not mind. They trusted what he taught. It is told that the great scholar al-Zuhri said: {q} Another scholar said: {q} Makhul knew who had helped him. He once wrote in a letter: Praise be to Allah, who raised Makhul.",
+   "adult": "He settled in Damascus, in the land called al-Sham, and people came to him with their questions. He spoke Arabic with a foreign accent. It is told that he said \"kul\" in place of \"qul\", and that people still accepted all that he taught. It is told that al-Zuhri said: {q} Later Abu Hatim said: {q} Makhul did not forget that this was a gift. He began a letter to an official with praise to Allah, \"who raised Makhul\".",
+   "word": [
+    "Accent",
+    "The way you say words, which can show where you come from."
+   ],
+   "think": "How can we be kind to someone who speaks with an accent?",
+   "pg": ""
+  },
+  {
+   "v": 97,
+   "when": "In Damascus",
+   "title": "I do not know",
+   "art": "ms_books",
+   "ssrc": "Siyar 5/161; Tarikh of Abu Zur'ah 326 and 331; al-Ma'rifah wa al-Tarikh 2/399–400",
+   "quotes": [
+    {
+     "ar": "لاَ حَوْلَ وَلاَ قُوَّةَ إِلاَّ بِاللهِ، هَذَا رَأْيٌ، وَالرَّأْيُ يُخْطِئُ وَيُصِيْبُ",
+     "en": "There is no power and no strength except with Allah. This is an opinion, and an opinion may be wrong or right.",
+     "by": "Makhul, before he gave an answer (Siyar 5/161)"
+    }
+   ],
+   "kid": "People asked Makhul many questions. Did he always have an answer? No! Often he said one word in Persian: nadanam. It means: I do not know. And when he did answer with what he thought, he first said: {q} He did not want people to think that he was always right.",
+   "adult": "His student Sa'id said that no one in his time saw more clearly how to answer questions of religion. Yet he would not give his own view until he had said: {q} Another student often heard him asked about something, and he answered in Persian: nadanam, I do not know. About one question he said that he had not given an answer on it for thirty years.",
+   "word": [
+    "Opinion",
+    "What someone thinks, which may be right or wrong."
+   ],
+   "think": "When is it good to say: I do not know?",
+   "pg": ""
+  },
+  {
+   "v": 99,
+   "when": "In his circle; the year is not told",
+   "title": "Let him sit where he finds a place",
+   "art": "ib_council",
+   "ssrc": "Siyar 5/162; Hilyat al-Awliya 5/184",
+   "quotes": [
+    {
+     "ar": "دَعُوْهُ يَجْلِسْ حَيْثُ أَدْرَكَ، يَتَعَلَّمِ التَّوَاضُعَ",
+     "en": "Let him sit where he finds a place. He will learn to be humble.",
+     "by": "Makhul, as it is told (Siyar 5/162)"
+    }
+   ],
+   "kid": "It is told that one day Makhul was sitting with his students. A man from the ruler's family came to join them. His name was Yazid. The students began to move, to give him a special place. But Makhul said: {q} In a circle of learning, everyone is the same.",
+   "adult": "It is told that Yazid, the son of the caliph Abd al-Malik, came to Makhul while he was sitting with his companions. They wanted to make room for him because of who he was. Makhul told them: {q} In his circle, a prince sat where there was space, just like everyone else.",
+   "word": [
+    "Humble",
+    "Not thinking that you are better than others."
+   ],
+   "think": "Where do you sit when you come late to a lesson?",
+   "pg": ""
+  },
+  {
+   "v": 102,
+   "when": "On the way back from Dabiq, after 101 AH",
+   "title": "A dua for a good man",
+   "art": "ub_dusk",
+   "ssrc": "Siyar 5/145; al-Ma'rifah wa al-Tarikh 1/588",
+   "quotes": [
+    {
+     "ar": "مَا كَانَ فِي زَمَانِهِ أَحَدٌ أَخَوْفَ للهِ وَلاَ أَزْهَدَ فِي الدُّنْيَا مِنْهُ",
+     "en": "No one in his time feared Allah more than him, or cared less for the things of this world.",
+     "by": "Makhul, about Umar ibn Abd al-Aziz (Siyar 5/145)"
+    }
+   ],
+   "kid": "Makhul was travelling with some friends. When they left their camp, he went away and did not say where. They went on for a long time before they saw him again. Where had he been? He had gone to the grave of Umar ibn Abd al-Aziz, the good and fair ruler, and made dua to Allah for him. He said about Umar: {q}",
+   "adult": "His friend Hisham ibn al-Ghaz told this story. They were on their way home from Dabiq. When they set off from their camp, Makhul left them without telling them where he was going, and they had gone a long way before they saw him again. The grave of Umar ibn Abd al-Aziz was five miles from the camp, and he had gone there and made dua to Allah for him. Then he said: {q}",
+   "word": [
+    "Dua",
+    "Asking Allah for something."
+   ],
+   "think": "Whom can you make dua for today?",
+   "pg": ""
+  },
+  {
+   "v": 105,
+   "when": "In al-Sham; the year is not told",
+   "title": "Gold for his friends",
+   "art": "ar_purses",
+   "ssrc": "Siyar 5/162; Tarikh al-Islam 7/480",
+   "quotes": [
+    {
+     "ar": "أَنَّ مَكْحُوْلاً أُعْطِيَ مَرَّةً عَشْرَةَ آلاَفِ دِيْنَارٍ، فَكَانَ يُعْطِي الرَّجُلَ مِنْ أَصْحَابِهِ خَمْسِيْنَ دِيْنَاراً ثَمَنَ الفَرَسِ",
+     "en": "Makhul was once given ten thousand gold coins, and he would give each man of his companions fifty gold coins, the price of a horse.",
+     "by": "Sa'id ibn Abd al-Aziz, his student, as it is told (Siyar 5/162)"
+    }
+   ],
+   "kid": "Once Makhul was given a lot of gold. What did he do with it? It is told: {q} He shared it with his friends! It is also told that on his journeys he took a rooster with him, and it never left him.",
+   "adult": "His student Sa'id told how he used a large gift: {q} A horse was a great help to a man who had to travel or to guard the land. Another friend, who went on many journeys with him, told a small thing that he remembered: Makhul used to carry a rooster with him, and it never left him.",
+   "word": [
+    "Companions",
+    "Here: the friends and students who were with him."
+   ],
+   "think": "What would you share if you were given a big gift?",
    "pg": ""
   },
   {
    "v": 113,
-   "when": "About 113 AH",
-   "title": "The scholar of Syria",
-   "art": "ad_dusk",
-   "kid": "Makhul taught the people of Syria for many years. He passed away in about 113 AH.",
-   "adult": "He died in about 113 AH; others said 112, 114, 116 or 118.",
-   "word": [
-    "Faqih",
-    "A scholar of Islamic law."
+   "when": "In Damascus, about 113 AH",
+   "title": "A soft heart",
+   "art": "ib_mat",
+   "ssrc": "al-Amali of Ibn Sam'un 327; al-Riqqah wa al-Buka' of Ibn Abi al-Dunya 66; al-Zuhd of Ahmad 2283; Jami' al-Tirmidhi 3537; Siyar 5/159–160",
+   "quotes": [
+    {
+     "ar": "رَأَيْتُ رَجُلًا يُصَلِّي، فَلَمَّا رَكَعَ سَجَدَ وَبَكَى، فَاتَّهَمْتُهُ أَنَّهُ يُرَائِي بِبُكَائِهِ، فَحُرِمْتُ الْبُكَاءَ سَنَةً",
+     "en": "I saw a man praying. When he bowed and went down in sujud, he wept. I suspected that he was weeping to show off, and so I was kept from weeping for a year.",
+     "by": "Makhul, as it is told (al-Amali of Ibn Sam'un 327)"
+    },
+    {
+     "ar": "أَرَقُّ النَّاسِ قُلُوبًا أَقَلُّهُمْ ذُنُوبًا",
+     "en": "The people with the softest hearts are those with the fewest sins.",
+     "by": "Makhul (al-Riqqah wa al-Buka' of Ibn Abi al-Dunya 66; also in al-Zuhd of Ahmad 2283)"
+    },
+    {
+     "ar": "إِنَّ اللَّهَ يَقْبَلُ تَوْبَةَ العَبْدِ مَا لَمْ يُغَرْغِرْ",
+     "en": "Allah accepts the repentance of His servant, as long as his soul has not reached his throat.",
+     "by": "The Prophet ﷺ, passed on by Makhul (Jami' al-Tirmidhi 3537, graded hasan)"
+    }
    ],
+   "kid": "Makhul told people about a mistake of his own. It is told that he said: {q} So we should not think badly of others. He also said: {q} And when we do something wrong, we can always turn back to Allah. Makhul passed on these words of the Prophet ﷺ: {q} Makhul died in about 113 AH. People still learn from him today.",
+   "adult": "It is told that he warned people with a story against himself: {q} He had judged what was in another man's heart, and he believed that this was why he could not weep himself. He also said: {q} But the door of Allah's mercy is open, and Makhul was one of those who passed on this hadith: {q} He died in about 113 AH; other books say 112, 114, 116 or 118. His students carried on his teaching in al-Sham. May Allah have mercy on him.",
+   "word": [
+    "Repentance",
+    "Being sorry for a sin, stopping it, and turning back to Allah."
+   ],
+   "think": "How can you think well of other people?",
    "pg": ""
   }
  ],
  "lessons": [
   {
    "t": "Anyone can become a scholar",
-   "d": "A freed slave became the scholar of Syria."
+   "d": "He was once a slave, and he became the scholar of Damascus."
   },
   {
-   "t": "Keep asking until you find out",
-   "d": "He asked in every land."
+   "t": "Keep asking",
+   "d": "He asked one question in every land until he found the answer."
+  },
+  {
+   "t": "Say \"I do not know\"",
+   "d": "Even a great scholar does not know everything."
+  },
+  {
+   "t": "Be humble",
+   "d": "In his circle, a prince sat like everyone else."
+  },
+  {
+   "t": "Think well of others",
+   "d": "He was sorry that he had thought badly of a man who wept in prayer."
   }
  ],
  "quiz": [
   {
    "q": "Where was Makhul set free?",
    "o": [
-    "Egypt",
-    "Yemen",
-    "India",
-    "Spain"
-   ],
-   "a": 0,
-   "why": "Then he travelled to learn."
-  },
-  {
-   "q": "Whose grave did Makhul visit to make dua?",
-   "o": [
-    "Abu Bakr's",
-    "Umar ibn Abd al-Aziz's",
-    "His father's",
-    "Bilal's"
-   ],
-   "a": 1,
-   "why": "He loved him."
-  },
-  {
-   "q": "Which land was Makhul the scholar of?",
-   "o": [
-    "Iraq",
-    "Yemen",
-    "Syria",
-    "Egypt"
+    "In Madinah",
+    "In Iraq",
+    "In Egypt",
+    "In Yemen"
    ],
    "a": 2,
-   "why": "Al-Sham."
+   "why": "Then he stayed there to learn."
+  },
+  {
+   "q": "Who answered the question he had asked in every land?",
+   "o": [
+    "An old man on a chair",
+    "A prince",
+    "A boy in the market",
+    "His student"
+   ],
+   "a": 0,
+   "why": "His name was Ziyad ibn Jariyah."
+  },
+  {
+   "q": "Which Companion did he greet in the mosque of Damascus?",
+   "o": [
+    "Abu Bakr",
+    "Bilal",
+    "Khalid",
+    "Anas ibn Malik"
+   ],
+   "a": 3,
+   "why": "He asked him a question about wudu."
+  },
+  {
+   "q": "What does \"nadanam\" mean?",
+   "o": [
+    "Come and sit",
+    "I do not know",
+    "Thank you",
+    "Peace be upon you"
+   ],
+   "a": 1,
+   "why": "It is Persian, and Makhul often said it."
+  },
+  {
+   "q": "What did he want the prince to learn in his circle?",
+   "o": [
+    "To be humble",
+    "To ride a horse",
+    "To write letters",
+    "To speak Persian"
+   ],
+   "a": 0,
+   "why": "He said: let him sit where he finds a place."
   }
  ],
  "order": [
   {
-   "t": "Every land, one question",
-   "y": "Young"
+   "t": "Set free in Egypt",
+   "y": "When he was young"
   },
   {
-   "t": "A visit to Umar's grave",
-   "y": "About 101 AH"
+   "t": "One question in every land",
+   "y": "On his journeys"
+  },
+  {
+   "t": "A Companion in the mosque!",
+   "y": "In the last years of Anas"
+  },
+  {
+   "t": "A dua for a good man",
+   "y": "After 101 AH"
+  },
+  {
+   "t": "A soft heart",
+   "y": "About 113 AH"
   }
  ],
  "orderShow": [
-  1,
-  0
- ],
- "src": "Hayat al-Tabi'in",
- "tnote": "Retold in simple words from the book حياة التابعين (Hayat al-Tabi'in), Yasir al-Hamadani's selection from Imam al-Dhahabi's سير أعلام النبلاء (Siyar A'lam al-Nubala). These are reports in the books of history, and the Arabic is as the book gives it. All dates are approximate.",
- "born": 40,
- "died": 113,
- "noAge": true,
- "rad": "رحمه الله",
- "name": "Makhul of Damascus",
- "ar": "مكحول الدمشقي"
+  3,
+  0,
+  4,
+  2,
+  1
+ ]
 }

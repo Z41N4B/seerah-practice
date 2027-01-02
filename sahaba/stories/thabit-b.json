@@ -1,140 +1,393 @@
 {
  "short": "Thabit",
+ "name": "Thabit al-Bunani",
+ "ar": "ثابت البناني",
+ "born": 41,
+ "died": 127,
+ "noAge": true,
+ "rad": "رحمه الله",
+ "src": "From Sahih al-Bukhari, Sahih Muslim, al-Tabaqat of Ibn Sa'd, Siyar A'lam al-Nubala, Hilyat al-Awliya and other classical books",
+ "tnote": "Written from the classical books, in simple words: Sahih al-Bukhari (3688, 6247 and 7510), Sahih Muslim (193, 2168, 2482 and 2639), al-Adab al-Mufrad of al-Bukhari (974), Musnad Ahmad (12094), al-Musannaf of Ibn Abi Shaybah (35677 and 35678), the Hadith of Muhammad ibn Abd Allah al-Ansari (63), al-Tabaqat of Ibn Sa'd (volume 7, pages 173–174), Siyar A'lam al-Nubala of al-Dhahabi (volume 5, pages 220–225), Hilyat al-Awliya (volume 2, pages 318–328), al-Fasawi (volume 2, pages 98–99), Siyar al-Salaf al-Salihin (volume 3, pages 715–719) and Tahdhib al-Kamal (volume 4, pages 342–349). The chains of the two reports about kissing the hand of Anas are weak, though the editors of the Musnad accept the first one because of a similar report about another Companion. The saying about twenty years of prayer has a broken chain, and his son, who told of his last words, was a weak narrator. Some people said that Thabit was seen praying in his grave, but that story has no sound source. The books do not give the year of his birth; some say he was 86 when he died. They do not agree on the year of his death: 123 AH, 127 AH, or a few years earlier. The years of the other scenes are only guesses.",
  "cover": {
   "art": "tb_tb",
-  "quotes": [
-   {
-    "ar": "إِنَّ لِلْخَيْرِ مَفَاتِيحَ، وَإِنَّ ثَابِتًا مِنْ مَفَاتِيحِ الخَيْرِ",
-    "en": "Goodness has keys, and Thabit is one of the keys of goodness.",
-    "by": "Anas ibn Malik, the Companion (a report in al-Dhahabi's Siyar A'lam al-Nubala)"
-   }
-  ],
-  "kid": "Meet Thabit al-Bunani! He was born in Basra and spent forty years with the Companion Anas ibn Malik, who had served the Prophet ﷺ. Anas loved him and said: {q}",
-  "adult": "Thabit ibn Aslam al-Bunani of Basra, born in 41 AH, accompanied Anas ibn Malik for forty years and narrated from Ibn Umar, Ibn al-Zubayr and others. Abu Hatim counted him among the most reliable students of Anas. Bakr al-Muzani said: whoever wants to see the greatest worshipper of his time, let him look at Thabit. Anas said: {q}",
+  "quotes": [],
+  "kid": "Meet Thabit al-Bunani! He lived in Basra, in Iraq. His teacher was Anas, who had served the Prophet ﷺ. Thabit loved his teacher, he loved to pray, and he said salam to children. Come and follow his story.",
+  "adult": "Thabit ibn Aslam al-Bunani of Basra was born after the time of the Prophet ﷺ. He kept company with the Companion Anas ibn Malik for forty years and passed on many of his hadith. He was known as one of the greatest worshippers of his city.",
   "facts": [
-   "Student of Anas ibn Malik for forty years",
-   "Famous for his prayer",
-   "Very careful with hadith",
-   "Died about 127 AH"
+   "From Basra, in Iraq",
+   "Forty years with Anas",
+   "Known for his love of prayer",
+   "Died about 123 or 127 AH"
   ]
  },
  "scenes": [
   {
-   "v": 70,
-   "when": "About 60 AH to 93 AH (worked out: before Anas died)",
+   "v": 53,
+   "when": "In Basra, from about 53 AH (worked out)",
    "title": "Forty years with Anas",
    "art": "ib_school",
-   "kid": "Thabit stayed with Anas ibn Malik for forty years, learning the hadith of the Prophet ﷺ. Later, a student tried to test his memory by mixing up the names in the hadith, but Thabit always put them back in the right order!",
-   "adult": "He said: I accompanied Anas ibn Malik for forty years and never saw anyone more devoted in worship. Hammad ibn Salamah said he had heard that storytellers do not memorise hadith, so he used to mix up the chains he read to Thabit, putting Anas in place of Ibn Abi Layla and the reverse, and Thabit would give them back correctly.",
-   "word": [
-    "Sanad",
-    "The chain of people who passed on a hadith."
+   "ssrc": "Siyar 5/222; al-Musannaf of Ibn Abi Shaybah 35678; al-Tabaqat of Ibn Sa'd 7/173",
+   "quotes": [
+    {
+     "ar": "وَصَحِبْتُ أَنَسَ بنَ مَالِكٍ أَرْبَعِيْنَ سَنَةً",
+     "en": "And I kept company with Anas ibn Malik for forty years.",
+     "by": "Thabit (Siyar 5/222)"
+    },
+    {
+     "ar": "إِنَّ ثَابِتًا دُوَيْبَةٌ أُحِبُّهَا",
+     "en": "Thabit is a little creature that I love.",
+     "by": "Anas (Ibn Abi Shaybah 35678)"
+    }
    ],
+   "kid": "Thabit said: {q} On the way to Anas, he stopped to pray in every mosque he passed! When his friends came in, Anas asked: Where is Thabit? Where is Thabit? Then he said fondly: {q}",
+   "adult": "Thabit said: {q} He said that he had never seen anyone who worshipped more than Anas. His friend Humayd told how they used to go to Anas together, and how Thabit went into each mosque on the way and prayed. Anas would ask again and again where Thabit was, and say: {q} These were words of fondness.",
+   "word": [
+    "Fond",
+    "Loving someone in a warm way."
+   ],
+   "think": "Who is happy when you come to visit?",
    "pg": ""
   },
   {
-   "v": 95,
-   "when": "About 70 AH to 127 AH (the book gives no single date)",
-   "title": "Twenty years of struggle, twenty of joy",
-   "art": "ab_mosque",
+   "v": 65,
+   "when": "In Basra, before Anas died",
+   "title": "The hand that touched his hand",
+   "art": "uh_perfume",
+   "ssrc": "al-Adab al-Mufrad 974; Musnad Ahmad 12094; Hadith of al-Ansari 63",
    "quotes": [
     {
-     "ar": "كَابَدْتُ الصَّلَاةَ عِشْرِينَ سَنَةً، وَتَنَعَّمْتُ بِهَا عِشْرِينَ سَنَةً",
-     "en": "For twenty years I struggled with the prayer, and for twenty years I enjoyed it.",
-     "by": "Thabit al-Bunani (a report in al-Dhahabi's Siyar A'lam al-Nubala)"
+     "ar": "أَمَسَسْتَ النَّبِيَّ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ بِيَدِكَ",
+     "en": "Did you touch the Prophet ﷺ with your hand?",
+     "by": "Thabit to Anas, as it is told (al-Adab al-Mufrad 974, weak chain)"
+    },
+    {
+     "ar": "يَدٌ مَسَّتْ يَدَ رَسُولِ اللَّهِ",
+     "en": "A hand that touched the hand of the Messenger of Allah ﷺ.",
+     "by": "Thabit, as it is told (Hadith of al-Ansari 63, weak chain)"
     }
    ],
-   "kid": "Thabit said: {q} At first it was hard to pray long and with full attention. But he kept going, and then prayer became the thing he loved most! If prayer feels hard for you, keep trying. One day it will feel sweet.",
-   "adult": "He said: {q} He used to pray: O Allah, if You have given anyone the prayer in his grave, give me the prayer in my grave. He would weep in the night prayer, repeating: Have you disbelieved in He who created you from dust and then from a sperm-drop and then proportioned you as a man? (al-Kahf 18:37, Sahih International).",
+   "kid": "Thabit never met the Prophet ﷺ, but his teacher had. It is told that he asked Anas: {q} Anas said yes, and Thabit kissed his hand. It is also told that Anas put scent on his hands before Thabit came, because Thabit would kiss them and say: {q}",
+   "adult": "It is told that Thabit asked Anas: {q} Anas said yes, and Thabit kissed it. A woman of Anas's house, Jamilah, told that when Thabit came, Anas would ask her for some scent to put on his hand, since Thabit was not content until he had kissed it, saying: {q}",
    "word": [
-    "Mujahadah",
-    "Trying hard, even when it is difficult."
+    "Scent",
+    "Something that smells nice."
    ],
+   "think": "How do you show love to your teachers?",
+   "pg": ""
+  },
+  {
+   "v": 75,
+   "when": "In Basra, before Anas died",
+   "title": "A key to good",
+   "art": "ah_door",
+   "ssrc": "Siyar 5/224; Sahih Muslim 193; Sahih al-Bukhari 7510",
+   "quotes": [
+    {
+     "ar": "إِنَّ لِلْخَيْرِ مَفَاتِيْحَ، وَإِنَّ ثَابِتاً مِنْ مَفَاتِيْحِ الخَيْرِ",
+     "en": "Good has keys, and Thabit is one of the keys of good.",
+     "by": "Anas, as it is told (Siyar 5/224)"
+    },
+    {
+     "ar": "يَا أَبَا حَمْزَةَ! إِنَّ إِخْوَانَكَ مِنْ أَهْلِ الْبَصْرَةِ يَسْأَلُونَكَ أَنْ تُحَدِّثَهُمْ حَدِيثَ الشَّفَاعَةِ",
+     "en": "Abu Hamzah, your brothers from Basra ask you to tell them the hadith of intercession.",
+     "by": "Thabit to Anas (Sahih Muslim 193)"
+    }
+   ],
+   "kid": "It is told that Anas said: {q} Once some people wanted to learn from Anas, so they asked Thabit to help. He went to the door and asked if they could come in. Anas sat Thabit right beside him. Thabit said: {q} And Anas taught them all.",
+   "adult": "It is told that Anas said: {q} Some people of Basra wanted to hear a hadith from Anas, and asked Thabit to speak for them. They found Anas praying the Duha prayer. Thabit asked leave for them, and Anas seated him beside him on his couch. Thabit said, using another name for Anas: {q} Anas then told them how, on the Day of Judgement, the Prophet ﷺ will ask Allah for his people.",
+   "word": [
+    "Intercession",
+    "Asking Allah for good for someone else."
+   ],
+   "think": "How can you open a door to good for a friend?",
+   "pg": ""
+  },
+  {
+   "v": 80,
+   "when": "In Basra, before Anas died",
+   "title": "A secret kept for life",
+   "art": "ae_lamp",
+   "ssrc": "Sahih Muslim 2482",
+   "quotes": [
+    {
+     "ar": "لَا تُحَدِّثَنَّ بِسِرِّ رَسُولِ اللَّهِ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ أَحَدًا",
+     "en": "Never tell the secret of the Messenger of Allah ﷺ to anyone.",
+     "by": "The mother of Anas (Sahih Muslim 2482)"
+    },
+    {
+     "ar": "لَوْ حَدَّثْتُ بِهِ أَحَدًا لَحَدَّثْتُكَ، يَا ثَابِتُ",
+     "en": "If I told it to anyone, I would have told you, Thabit!",
+     "by": "Anas (Sahih Muslim 2482)"
+    }
+   ],
+   "kid": "Anas told Thabit a story. When Anas was a boy, he was playing with his friends. The Prophet ﷺ came, said salam, and sent him to do something. He got home late, and his mother asked what it was. Anas said it was a secret. She said: {q} Anas was old now, and he still kept the secret! He said: {q}",
+   "adult": "Anas told Thabit how the Prophet ﷺ had once found him playing with other boys, greeted them, and sent him on an errand. When he came home late, his mother asked what the errand was. He told her that it was a secret, and she said: {q} Anas kept it all his life, and now he told his student: {q}",
+   "word": [
+    "Secret",
+    "Something you must not tell."
+   ],
+   "think": "Why is it good to keep a friend's secret?",
+   "pg": ""
+  },
+  {
+   "v": 85,
+   "when": "In Basra, before Anas died",
+   "title": "With those you love",
+   "art": "halaqa",
+   "ssrc": "Sahih al-Bukhari 3688; Sahih Muslim 2639",
+   "quotes": [
+    {
+     "ar": "أَنْتَ مَعَ مَنْ أَحْبَبْتَ",
+     "en": "You are with those you love.",
+     "by": "The Prophet ﷺ (Sahih al-Bukhari 3688)"
+    },
+    {
+     "ar": "فَأَنَا أُحِبُّ النَّبِيَّ ﷺ وَأَبَا بَكْرٍ وَعُمَرَ، وَأَرْجُو أَنْ أَكُونَ مَعَهُمْ بِحُبِّي إِيَّاهُمْ",
+     "en": "I love the Prophet ﷺ and Abu Bakr and Umar, and I hope to be with them because of my love for them.",
+     "by": "Anas (Sahih al-Bukhari 3688)"
+    }
+   ],
+   "kid": "Thabit learned this hadith from Anas. A man asked when the Last Day would come. The Prophet ﷺ asked what he had prepared for it. The man said: nothing, but I love Allah and His Messenger. The Prophet ﷺ said: {q} These words made Anas so happy! He said: {q}",
+   "adult": "Thabit passed on from Anas that a man asked the Prophet ﷺ about the Hour. The Prophet ﷺ asked what he had prepared for it. Nothing, he said, except that he loved Allah and His Messenger. The Prophet ﷺ said: {q} Anas said that nothing had made them as glad as these words. He said: {q} And this was so, he added, even if he had not done deeds like theirs.",
+   "word": [
+    "The Hour",
+    "The Last Day, when this world ends."
+   ],
+   "think": "Who do you love and hope to be with in Paradise?",
+   "pg": ""
+  },
+  {
+   "v": 100,
+   "when": "Walking with his student Sayyar",
+   "title": "Salam to the children",
+   "art": "ah_road",
+   "ssrc": "Sahih Muslim 2168; Sahih al-Bukhari 6247",
+   "quotes": [
+    {
+     "ar": "كُنْتُ أَمْشِي مَعَ ثَابِتٍ الْبُنَانِيِّ. فَمَرَّ بِصِبْيَانٍ فَسَلَّمَ عَلَيْهِمْ",
+     "en": "I was walking with Thabit al-Bunani. He passed by some children, and he said salam to them.",
+     "by": "Sayyar (Sahih Muslim 2168)"
+    },
+    {
+     "ar": "كَانَ النَّبِيُّ ﷺ يَفْعَلُهُ",
+     "en": "The Prophet ﷺ used to do this.",
+     "by": "Anas (Sahih al-Bukhari 6247)"
+    }
+   ],
+   "kid": "A man called Sayyar said: {q} Why did he do that? Because he had once walked with Anas, and Anas said salam to some children. And Anas had walked with the Prophet ﷺ, who said salam to the children! Anas said: {q}",
+   "adult": "Sayyar said: {q} Thabit then told him that he had been walking with Anas when Anas passed some children and greeted them, and that Anas had been walking with the Prophet ﷺ when he passed some children and greeted them. In another report Anas said: {q} So one kind act passed from the Prophet ﷺ to Anas, to Thabit, and to Sayyar.",
+   "word": [
+    "Salam",
+    "Peace. Muslims greet each other with it."
+   ],
+   "think": "Who will you say salam to today?",
+   "pg": ""
+  },
+  {
+   "v": 112,
+   "when": "In Basra, when Thabit was old",
+   "title": "The mixed-up names",
+   "art": "zt_scrolls",
+   "ssrc": "Siyar 5/222; al-Fasawi 2/99",
+   "quotes": [
+    {
+     "ar": "فَيَجِيْءُ بِهَا عَلَى الاسْتِوَاءِ",
+     "en": "And he would bring them back straight.",
+     "by": "Hammad ibn Salamah (Siyar 5/222)"
+    }
+   ],
+   "kid": "Each hadith has a list of the people who passed it on. Thabit also told stories to people, and a student named Hammad had heard that storytellers forget. So he tested Thabit! He mixed up the names on purpose. But Thabit was not tricked. {q}",
+   "adult": "Hammad ibn Salamah had heard that storytellers do not remember hadith well, and Thabit used to tell stories to the people. So Hammad mixed up the names as he read to him, putting Anas in place of Ibn Abi Layla, and the other way round. {q} Thabit would say: no, this one is from so-and-so. Scholars trusted him, and many of his hadith are in al-Bukhari and Muslim.",
+   "word": [
+    "Chain",
+    "The list of people who passed on a hadith, one to the next."
+   ],
+   "think": "How can you remember well what you learn?",
+   "pg": ""
+  },
+  {
+   "v": 115,
+   "when": "In Basra, when Thabit was old",
+   "title": "Twenty years, and twenty more",
+   "art": "ab_mosque",
+   "ssrc": "Siyar 5/224–225; Siyar al-Salaf 3/716",
+   "quotes": [
+    {
+     "ar": "كَابَدْتُ الصَّلاَةَ عِشْرِيْنَ سَنَةً، وَتَنَعَّمْتُ بِهَا عِشْرِيْنَ سَنَةً",
+     "en": "I struggled with the prayer for twenty years, and I enjoyed it for twenty years.",
+     "by": "Thabit, as it is told (Siyar 5/224)"
+    },
+    {
+     "ar": "مَنْ أَرَادَ أَنْ يَنْظُرَ إِلَى أَعْبَدِ أَهْلِ زَمَانِهِ، فَلْيَنْظُرْ إِلَى ثَابِتٍ البُنَانِيِّ",
+     "en": "Whoever wants to look at the greatest worshipper of his time, let him look at Thabit al-Bunani.",
+     "by": "Bakr al-Muzani, as it is told (Siyar 5/224)"
+    }
+   ],
+   "kid": "Was prayer always easy for Thabit? No! It is told that he said: {q} He did not give up, and prayer became his joy. A scholar named Bakr said: {q}",
+   "adult": "It is told that Thabit said: {q} He fasted much, and he said that there was no pillar in the great mosque beside which he had not finished reading the Qur'an. Bakr al-Muzani said: {q} He was also seen in fine clothes, cloaks and turbans.",
+   "word": [
+    "Struggle",
+    "To keep trying when something is hard."
+   ],
+   "think": "What was hard at first, and is a joy for you now?",
+   "pg": ""
+  },
+  {
+   "v": 120,
+   "when": "In Basra, when Thabit was old",
+   "title": "Eyes that weep",
+   "art": "tb_rk",
+   "ssrc": "Siyar 5/224; Hilyat al-Awliya 2/323",
+   "quotes": [
+    {
+     "ar": "فَمَا خَيْرُهُمَا إِذَا لَمْ يَبْكِيَا",
+     "en": "What good are they, if they do not weep?",
+     "by": "Thabit, about his eyes (Siyar 5/224)"
+    }
+   ],
+   "kid": "Thabit often cried when he prayed and read the Qur'an. His eyes became ill. The eye doctor told him to stop crying. Thabit said: {q} That was his way. But the Prophet ﷺ told people to use medicine, so when you are ill, listen to your doctor!",
+   "adult": "He wept so much in his worship that he nearly lost his sight. The eye doctor told him not to weep, and he answered: {q} He would not be treated. This was his own choice. The Prophet ﷺ told people to seek treatment, and that is the example to follow.",
+   "word": [
+    "Weep",
+    "To cry."
+   ],
+   "think": "What makes your heart feel soft?",
    "pg": ""
   },
   {
    "v": 127,
-   "when": "About 127 AH",
-   "title": "Eyes that cry for Allah",
-   "art": "ad_dusk",
-   "kid": "Thabit cried so much from love and fear of Allah that he nearly lost his eyesight. The eye doctor told him to stop crying, but he said: What good are my eyes if they do not cry for Allah? He passed away in about 127 AH, at about eighty-six.",
-   "adult": "Ja'far ibn Sulayman said Thabit wept until his eye was nearly lost, and the eye doctor forbade him to weep. He said: what good are they if they do not weep? and refused treatment. He died in 127 AH, aged eighty-six.",
-   "word": [
-    "Khashyah",
-    "Fear of Allah that comes from knowing Him."
+   "when": "Basra, about 123 or 127 AH",
+   "title": "The prayer he missed",
+   "art": "ar_dusk",
+   "ssrc": "Siyar 5/222–225; al-Musannaf of Ibn Abi Shaybah 35677; Siyar al-Salaf 3/719",
+   "quotes": [
+    {
+     "ar": "يَا إِخْوَتَاهُ، لَمْ أَقْدِرْ أَنْ أُصَلِّيَ البَارِحَةَ كَمَا كُنْتُ أُصَلِّي",
+     "en": "My brothers! Last night I could not pray as I used to pray.",
+     "by": "Thabit, when he was ill (Siyar 5/225)"
+    },
+    {
+     "ar": "اللَّهُمَّ إِنْ كُنْتَ أَعْطَيْتَ أَحَدًا الصَّلَاةَ فِي قَبْرِهِ فَأَعْطِنِي الصَّلَاةَ فِي قَبْرِي",
+     "en": "O Allah, if You have given anyone the prayer in his grave, then give me the prayer in my grave.",
+     "by": "Thabit (Ibn Abi Shaybah 35677)"
+    }
    ],
+   "kid": "Thabit grew old and ill. He told a visitor: {q} He missed his fasting too, and his friends, and remembering Allah with them. He loved prayer so much that he used to ask Allah: {q} Then he died. May Allah have mercy on him.",
+   "adult": "When he was ill he told a visitor: {q} He could not fast, he said, or go down to his friends and remember Allah with them. He used to make this dua: {q} It is told that as he was dying his son came to remind him to say that there is no god but Allah, and that Thabit asked to be left to finish the part of the Qur'an he was reading. Some say he died in 123 AH, and others in 127 AH, aged 86.",
+   "word": [
+    "Dua",
+    "Asking Allah for something."
+   ],
+   "think": "What would you miss most if you were ill?",
    "pg": ""
   }
  ],
  "lessons": [
   {
-   "t": "Stay close to good teachers",
-   "d": "Forty years with Anas."
+   "t": "Love your teachers",
+   "d": "He stayed with Anas for forty years."
+  },
+  {
+   "t": "Say salam to everyone",
+   "d": "He greeted children, as the Prophet ﷺ did."
   },
   {
    "t": "Keep trying in prayer",
-   "d": "Hard at first, sweet later."
+   "d": "It was hard at first, and then it was his joy."
   },
   {
-   "t": "Be a key to goodness",
-   "d": "Help others do good."
+   "t": "Be a key to good",
+   "d": "He helped others to come and learn."
+  },
+  {
+   "t": "Keep a secret",
+   "d": "Anas did not tell his secret even to Thabit."
   }
  ],
  "quiz": [
   {
-   "q": "Who was Thabit's teacher for forty years?",
+   "q": "How long was Thabit with Anas?",
    "o": [
-    "Anas ibn Malik",
-    "Abu Bakr",
-    "Bilal",
-    "Umar"
+    "One year",
+    "Ten years",
+    "Forty years",
+    "One day"
    ],
-   "a": 0,
-   "why": "Anas served the Prophet ﷺ."
+   "a": 2,
+   "why": "He said so himself."
   },
   {
    "q": "What did Anas call Thabit?",
    "o": [
-    "A lion",
-    "One of the keys of goodness",
-    "A king",
-    "A star"
+    "One of the keys of good",
+    "The lion of Basra",
+    "The king of Iraq",
+    "The gate of the city"
    ],
-   "a": 1,
-   "why": "He led people to good."
+   "a": 0,
+   "why": "He said that good has keys."
   },
   {
-   "q": "How did prayer feel for Thabit after twenty years?",
+   "q": "What did Thabit do when he passed some children?",
    "o": [
-    "Boring",
-    "Hard forever",
-    "He enjoyed it",
-    "He stopped"
+    "He hurried away",
+    "He gave them dates",
+    "He raced with them",
+    "He said salam to them"
+   ],
+   "a": 3,
+   "why": "Anas did this too, and so did the Prophet ﷺ."
+  },
+  {
+   "q": "What did Anas not tell Thabit?",
+   "o": [
+    "His name",
+    "A secret of the Prophet ﷺ",
+    "Where he lived",
+    "The hadith of intercession"
+   ],
+   "a": 1,
+   "why": "His mother had told him never to tell it."
+  },
+  {
+   "q": "What happened when Hammad mixed up the names?",
+   "o": [
+    "Thabit got lost",
+    "Thabit was angry",
+    "Thabit put them right",
+    "Thabit fell asleep"
    ],
    "a": 2,
-   "why": "He kept trying."
+   "why": "He remembered well who had passed on each hadith."
   }
  ],
  "order": [
   {
    "t": "Forty years with Anas",
-   "y": "Young"
+   "y": "From about 53 AH"
   },
   {
-   "t": "Eyes that cry for Allah",
-   "y": "About 127 AH"
+   "t": "With those you love",
+   "y": "Before Anas died"
+  },
+  {
+   "t": "Salam to the children",
+   "y": "With his student Sayyar"
+  },
+  {
+   "t": "The mixed-up names",
+   "y": "When he was old"
+  },
+  {
+   "t": "The prayer he missed",
+   "y": "About 123 or 127 AH"
   }
  ],
  "orderShow": [
+  3,
   1,
-  0
- ],
- "src": "Hayat al-Tabi'in",
- "tnote": "Retold in simple words from the book حياة التابعين (Hayat al-Tabi'in), Yasir al-Hamadani's selection from Imam al-Dhahabi's سير أعلام النبلاء (Siyar A'lam al-Nubala). These are reports in the books of history, and the Arabic is as the book gives it. All dates are approximate.",
- "born": 41,
- "died": 127,
- "noAge": true,
- "rad": "رحمه الله",
- "name": "Thabit al-Bunani",
- "ar": "ثابت البناني"
+  4,
+  0,
+  2
+ ]
 }

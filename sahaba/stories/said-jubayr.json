@@ -1,169 +1,431 @@
 {
  "short": "Sa'id ibn Jubayr",
+ "name": "Sa'id ibn Jubayr",
+ "ar": "سعيد بن جبير",
+ "born": 38,
+ "died": 95,
+ "noAge": true,
+ "rad": "رحمه الله",
+ "src": "From Sahih al-Bukhari, al-Tabaqat of Ibn Sa'd, Hilyat al-Awliya, Siyar A'lam al-Nubala, Tarikh al-Tabari and al-Bidayah wa al-Nihayah",
+ "tnote": "Written from the classical books, in simple words: Sahih al-Bukhari (5, 2684, 3364 and 4590), al-Tabaqat of Ibn Sa'd (volume 6, pages 267–277), Hilyat al-Awliya (volume 4, pages 272–295), Tahdhib al-Kamal (volume 10, pages 358–371), Siyar A'lam al-Nubala (volume 4, pages 321–342), Tarikh al-Tabari (volume 6, pages 487–490), Wafayat al-A'yan (volume 2, pages 371–374) and al-Bidayah wa al-Nihayah (volume 12, pages 462–470 and 556). He did not meet the Prophet ﷺ. The story of the rooster is told by a man who lived long after him and does not say who told him, so it is told here as \"it is told\". The report about his little daughter has a weak narrator. There is a long and famous story of his talk with al-Hajjaj, with a monk, lions, jewels and many clever answers. Al-Dhahabi says that it is rejected and not sound, and Ibn Kathir says that most of the strange reports about his death are not sound, so that story is left out. Only the short answers from other reports are used. The books differ about the year he died (94 or 95 AH) and his age (49 or 57). Al-Dhahabi prefers 95 and 57, which would mean he was born about 38 AH. Many scenes have no year in the books, so their order here is only a guess.",
  "cover": {
   "art": "tb_sj",
-  "quotes": [
-   {
-    "ar": "تَسْأَلُونِي وَفِيكُمُ ابْنُ أُمِّ دَهْمَاءَ",
-    "en": "You ask me, when you have Ibn Umm Dahma (Sa'id ibn Jubayr) among you?",
-    "by": "Abdullah ibn Abbas, to the people of Kufa (a report in al-Dhahabi's Siyar A'lam al-Nubala)"
-   }
-  ],
-  "kid": "Meet Sa'id ibn Jubayr! He was born in the time of Ali, and became the top student of Ibn Abbas, the great scholar of the Qur'an. He read the Qur'an beautifully and knew so much that when people from Kufa came to ask Ibn Abbas questions, Ibn Abbas said: {q} He was very brave too: he stood up to the cruel governor al-Hajjaj.",
-  "adult": "Sa'id ibn Jubayr al-Walibi of Kufa, born in the caliphate of Ali, read the Qur'an with Ibn Abbas and became the imam of reciters and commentators; Ali ibn al-Madini said none of Ibn Abbas's students equalled him. It was said he combined the knowledge of Mujahid, Ata, Tawus and Ibn al-Musayyib. When the people of Kufa came to the blind Ibn Abbas with questions, he said: {q}",
+  "quotes": [],
+  "kid": "Meet Sa'id ibn Jubayr! He loved to ask questions. When he had no more paper, he wrote on his sandals! He became a great teacher of the Qur'an, and he was calm and brave in a very hard time. Come and follow his story.",
+  "adult": "Sa'id ibn Jubayr of Kufa was one of the best students of Ibn Abbas, the cousin of the Prophet ﷺ. He taught the Qur'an and its meaning, spent years in hiding, and was killed by order of the governor al-Hajjaj.",
   "facts": [
-   "Top student of Ibn Abbas",
-   "A great reciter and explainer of the Qur'an",
-   "Stood up to al-Hajjaj",
-   "Martyred in 95 AH"
+   "A student of Ibn Abbas and Ibn Umar",
+   "Wrote on his sandals when his paper was full",
+   "Prayed and wept at night",
+   "A great teacher from Kufa"
   ]
  },
  "scenes": [
   {
-   "v": 60,
-   "when": "About 55 AH to 68 AH (worked out: before Ibn Abbas died)",
-   "title": "Ask Sa'id!",
-   "art": "ib_books",
-   "kid": "Sa'id learnt the Qur'an from Ibn Abbas. He became so good that even Ibn Umar, another great Companion, sent people to him! A man asked Ibn Umar about how to share out what someone leaves when they die, and Ibn Umar said: Go to Sa'id ibn Jubayr, he is better at the counting than me.",
-   "adult": "He read the Qur'an and its readings with Ibn Abbas. A man asked Ibn Umar about a question of inheritance, and he said: go to Sa'id ibn Jubayr, for he knows the arithmetic better than I do, and he gives the same answer I would. Al-Zuhri said he used to lead them in prayer, his voice moving with the Qur'an.",
+   "v": 56,
+   "when": "When he was young; the year is not told",
+   "title": "Where are you from?",
+   "art": "ib_doorstep",
+   "ssrc": "al-Tabaqat of Ibn Sa'd 6/267; Siyar 4/321",
+   "quotes": [],
+   "kid": "Sa'id came to learn from Ibn Abbas, the cousin of the Prophet ﷺ. Ibn Abbas asked where he was from. Sa'id said he was not born an Arab of the tribe of Asad. He belonged to them as a mawla: someone who had been freed, or whose family had been freed. Ibn Abbas taught him a kind way to say it: say that you are one of those Allah has been good to!",
+   "adult": "Sa'id was from Kufa in Iraq. He was a mawla of Banu Walibah, a part of the tribe of Asad. This means that he, or his family before him, had been freed from slavery; the books do not say which. He told how Ibn Abbas asked whether he was one of the Arabs of Asad or one of their mawali. He answered: one of their mawali. Ibn Abbas told him to say instead that he was one of those people of Asad whom Allah had been good to.",
    "word": [
-    "Tafsir",
-    "Explaining the meaning of the Qur'an."
+    "Mawla",
+    "A freed person, or someone from a freed family, who belongs with a tribe."
    ],
+   "think": "What good things has Allah given you?",
+   "pg": ""
+  },
+  {
+   "v": 58,
+   "when": "Between Kufa and Ibn Abbas; the year is not told",
+   "title": "I do not know. I will ask!",
+   "art": "sl_road",
+   "ssrc": "Sahih al-Bukhari 2684 and 4590",
+   "quotes": [
+    {
+     "ar": "لَا أَدْرِي، حَتَّى أَقْدَمَ عَلَى حَبْرِ الْعَرَبِ فَأَسْأَلَهُ",
+     "en": "I do not know, until I come to the learned man of the Arabs and ask him.",
+     "by": "Sa'id (Sahih al-Bukhari 2684)"
+    },
+    {
+     "ar": "قَضَى أَكْثَرَهُمَا وَأَطْيَبَهُمَا",
+     "en": "He finished the longer and the better of the two.",
+     "by": "Ibn Abbas, about Musa (Sahih al-Bukhari 2684)"
+    }
+   ],
+   "kid": "A Jewish man asked Sa'id a question. The Prophet Musa had promised to work for eight years, or ten if he wished. Which did he do? Sa'id did not guess! He said: {q} Then he went and asked Ibn Abbas, who said: {q} So Musa worked the full ten years.",
+   "adult": "A Jewish man of al-Hirah, a town near Kufa, asked him which of the two terms Musa, peace be upon him, had completed: eight years or ten. The Qur'an tells of this agreement in Surat al-Qasas. Sa'id was not ashamed to say: {q} When he came to Ibn Abbas and asked, the answer was: {q} Another time the people of Kufa differed about a verse, and Sa'id travelled to Ibn Abbas to ask about that too.",
+   "word": [
+    "Learned",
+    "Knowing a lot after much study."
+   ],
+   "think": "What can you say when you do not know an answer?",
+   "pg": ""
+  },
+  {
+   "v": 60,
+   "when": "With Ibn Abbas; the year is not told",
+   "title": "Writing on his sandals",
+   "art": "zt_pen",
+   "ssrc": "Siyar 4/335; al-Tabaqat of Ibn Sa'd 6/268; Hilyat al-Awliya 4/283",
+   "quotes": [
+    {
+     "ar": "رُبَّمَا أَتَيْتُ ابْنَ عَبَّاسٍ، فَكَتَبْتُ فِي صَحِيْفَتِي حَتَّى أَمْلأَهَا، وَكَتَبْتُ فِي نَعْلِي حَتَّى أَمْلأَهَا، وَكَتَبْتُ فِي كَفِّي",
+     "en": "Sometimes I came to Ibn Abbas and wrote on my sheet until I filled it, and wrote on my sandals until I filled them, and wrote on my palm.",
+     "by": "Sa'id (Siyar 4/335)"
+    },
+    {
+     "ar": "فَإِنْ أَصَبْتَ فَذَاكَ، وَإِنْ أَخْطَأْتَ عَلَّمْتُكَ",
+     "en": "If you are right, that is good. And if you make a mistake, I will teach you.",
+     "by": "Ibn Abbas, to Sa'id (Siyar 4/335)"
+    }
+   ],
+   "kid": "Sa'id wanted to remember everything he learned. He said: {q} One day Ibn Abbas told him to teach. Sa'id was surprised. Teach, while his own teacher was sitting there? Ibn Abbas said it was a gift from Allah: {q}",
+   "adult": "He told how he tried to keep what he heard: {q} When Ibn Abbas told him to teach, he asked how he could do so while Ibn Abbas was there. Ibn Abbas said that this was one of Allah's favours to him: {q} Sa'id loved his teacher so much that he said he would have kissed his head, if Ibn Abbas had let him.",
+   "word": [
+    "Mistake",
+    "Something we get wrong, and can learn from."
+   ],
+   "think": "Who helps you when you make a mistake?",
+   "pg": ""
+  },
+  {
+   "v": 62,
+   "when": "With Ibn Abbas; the year is not told",
+   "title": "Just as I saw him do it",
+   "art": "ib_school",
+   "ssrc": "Sahih al-Bukhari 5",
+   "quotes": [
+    {
+     "ar": "أَنَا أُحَرِّكُهُمَا كَمَا رَأَيْتُ ابْنَ عَبَّاسٍ يُحَرِّكُهُمَا",
+     "en": "I move them as I saw Ibn Abbas move them.",
+     "by": "Sa'id, about his lips (Sahih al-Bukhari 5)"
+    }
+   ],
+   "kid": "When the Qur'an came down, the Prophet ﷺ used to move his lips, so that he would not forget it. Ibn Abbas showed his students how the Prophet ﷺ moved his lips. Then Sa'id showed his own students! He said: {q} Allah told the Prophet ﷺ not to hurry, because Allah Himself would keep the Qur'an in his heart.",
+   "adult": "Ibn Abbas taught that the Prophet ﷺ used to move his lips when revelation came, and he moved his own lips to show how. Sa'id did the same for his students and said: {q} Then the verses of Surat al-Qiyamah (75:16–17) came down, telling the Prophet ﷺ not to hurry with it, for Allah would gather it in his heart. So even a small movement was passed from the Prophet ﷺ to Ibn Abbas, to Sa'id, and on to others.",
+   "word": [
+    "Revelation",
+    "The words of Allah sent to a Prophet."
+   ],
+   "think": "What have you learned by watching someone?",
    "pg": ""
   },
   {
    "v": 65,
-   "when": "About 50 AH to 95 AH (the book gives no single date)",
-   "title": "The rooster",
-   "art": "ab_dusk",
-   "kid": "Sa'id had a rooster that woke him up every night for his night prayer. One night it did not crow until morning, so Sa'id missed his prayer. He was upset and said: What's wrong with it? May Allah cut off its voice! And after that, the rooster never crowed again! His mother said: My son, don't ever make dua against anything again. He also once let a man treat a scorpion sting on his other hand, only so that he would not break a promise he had made to his mother.",
-   "adult": "Asbagh ibn Zayd said Sa'id had a rooster whose crowing woke him for night prayer. One night it did not crow until morning and he missed his prayer, and said: what is wrong with it, may Allah cut off its voice. It was never heard again, and his mother said: my son, do not pray against anything after this. He also said a scorpion stung him and his mother made him swear to have it treated with ruqyah, so he gave the healer his other hand, not wanting to make her oath false. (Reports in the books of history.)",
-   "word": [
-    "Du'a",
-    "Asking Allah. Be careful what you ask for!"
+   "when": "Before 68 AH",
+   "title": "Go and ask Sa'id!",
+   "art": "ib_books",
+   "ssrc": "Siyar 4/325, 335 and 336",
+   "quotes": [
+    {
+     "ar": "تَسْأَلُوْنِي وَفِيْكُم ابْنُ أُمِّ دَهْمَاءَ",
+     "en": "You ask me, when the son of Umm Dahma is among you!",
+     "by": "Ibn Abbas, about Sa'id (Siyar 4/335)"
+    },
+    {
+     "ar": "ائْتِ سَعِيْدَ بنَ جُبَيْرٍ، فَإِنَّهُ أَعْلَمُ بِالحِسَابِ مِنِّي",
+     "en": "Go to Sa'id ibn Jubayr, for he knows the sums better than I do.",
+     "by": "Ibn Umar (Siyar 4/336)"
+    }
    ],
+   "kid": "Ibn Abbas grew old and could no longer see. People came all the way from Kufa to ask him questions. He told them that they had a good teacher at home: {q} He meant Sa'id! Ibn Umar, another Companion, did the same. When a man asked him how to share out what someone had left to their family, he said: {q}",
+   "adult": "After Ibn Abbas lost his sight, people from Kufa still came to him with their questions. He would say: {q} He meant Sa'id, calling him by his mother's name. Once a man asked Ibn Umar about the shares of an inheritance. He said: {q} He added that Sa'id would give the same shares that he himself would give.",
+   "word": [
+    "Inheritance",
+    "What a person leaves to their family when they die."
+   ],
+   "think": "What are you good at, so that you could help others?",
+   "pg": ""
+  },
+  {
+   "v": 67,
+   "when": "A story that Sa'id passed on",
+   "title": "Hajar and the water of Zamzam",
+   "art": "zh_hijr",
+   "ssrc": "Sahih al-Bukhari 3364",
+   "quotes": [
+    {
+     "ar": "إِذَنْ لَا يُضَيِّعَنَا",
+     "en": "Then He will not leave us to be lost.",
+     "by": "Hajar, the mother of Isma'il (Sahih al-Bukhari 3364)"
+    }
+   ],
+   "kid": "Sa'id taught the story of Hajar, which he heard from Ibn Abbas. The Prophet Ibrahim left her and her baby Isma'il in an empty valley, because Allah had told him to. She said: {q} She ran between two hills looking for help. Then an angel came, and the water of Zamzam came out of the ground!",
+   "adult": "Much of what we know about the beginning of Makkah reached us through Sa'id, from Ibn Abbas. Ibrahim, peace be upon him, left Hajar and the baby Isma'il in a valley with no people and no water. She asked if Allah had told him to do this, and he said yes. She answered: {q} She went seven times between al-Safa and al-Marwah, and the Prophet ﷺ said that this is why people walk between them. Then the angel brought out the water of Zamzam.",
+   "word": [
+    "Trust",
+    "Being sure that Allah will take care of you."
+   ],
+   "think": "When did you trust Allah in a hard moment?",
+   "pg": ""
+  },
+  {
+   "v": 70,
+   "when": "At home; the year is not told",
+   "title": "Two stories about his mother",
+   "art": "um_dawn",
+   "ssrc": "Siyar 4/323 and 333; Hilyat al-Awliya 4/274–275",
+   "quotes": [
+    {
+     "ar": "فَأَعْطَيْتُ الرَّاقِي يَدِي الَّتِي لَمْ تُلْدَغْ، وَكَرِهْتُ أَنْ أُحَنِّثَهَا",
+     "en": "I gave the man the hand that had not been stung, because I did not want to make her break her oath.",
+     "by": "Sa'id (Siyar 4/333)"
+    },
+    {
+     "ar": "يَا بُنَيَّ، لاَ تَدْعُ عَلَى شَيْءٍ بَعْدَهَا",
+     "en": "My son, do not pray against anything after this.",
+     "by": "The mother of Sa'id, as it is told (Siyar 4/323)"
+    }
+   ],
+   "kid": "A scorpion stung Sa'id. His mother made an oath that someone must recite over him. Sa'id did not really want that, but he wanted to please her. He said: {q} It is told that he also had a rooster that woke him to pray at night. One night it was quiet, and he missed his prayer. He was upset and said: may Allah cut off its voice! It is told that it never crowed again. His mother said: {q}",
+   "adult": "When a scorpion stung him, his mother swore that he must have someone recite over him. He did not want this for himself, but he would not go against her oath. He said: {q} It is also told that a rooster used to wake him for the night prayer. One night it did not crow, and he missed his prayer. In his upset he said: may Allah cut off its voice! It is told that it was not heard again, and his mother said: {q} This story has a gap in its chain, but its lesson is a good one: be careful with your words.",
+   "word": [
+    "Oath",
+    "A very strong promise, made by the name of Allah."
+   ],
+   "think": "How do you show your mother that you care?",
+   "pg": ""
+  },
+  {
+   "v": 75,
+   "when": "In Kufa; the year is not told",
+   "title": "Nights with the Qur'an",
+   "art": "ms_night",
+   "ssrc": "Siyar 4/324–325, 333–334 and 336; Hilyat al-Awliya 4/279",
+   "quotes": [
+    {
+     "ar": "كَانَ سَعِيْدُ بنُ جُبَيْرٍ يَؤُمُّنَا، يُرَجِّعُ صَوْتَهُ بِالقُرْآنِ",
+     "en": "Sa'id ibn Jubayr used to lead us in prayer, his voice moving gently with the Qur'an.",
+     "by": "A man who prayed behind him (Siyar 4/333)"
+    },
+    {
+     "ar": "اللَّهُمَّ إِنِّي أَسْأَلُكَ صِدْقَ التَّوَكُّلِ عَلَيْكَ، وَحُسْنَ الظَنِّ بِكَ",
+     "en": "O Allah, I ask You for true trust in You, and for thinking well of You.",
+     "by": "A dua of Sa'id (Siyar 4/325)"
+    }
+   ],
+   "kid": "Sa'id loved to pray at night. {q} Sometimes he said one verse again and again, more than twenty times, because he was thinking about it. He often wept. He also prayed for longer because of his son, hoping that Allah would look after him. One of his duas was: {q}",
+   "adult": "One who prayed with him remembered: {q} A student heard him repeat one verse in prayer more than twenty times: the verse about the day when we will be brought back to Allah. He wept at night until his eyes grew weak. He said that he made his prayer longer for the sake of his son, hoping that Allah would look after the boy. He did not let people speak badly of someone who was not there. He used to ask Allah: {q}",
+   "word": [
+    "Recite",
+    "To read the Qur'an aloud."
+   ],
+   "think": "Which verse or surah do you like to say again and again?",
    "pg": ""
   },
   {
    "v": 83,
-   "when": "About 82 AH to 95 AH (worked out: after the uprising against al-Hajjaj)",
-   "title": "Thirteen years in hiding",
+   "when": "In Iraq and far away, from about 82 AH",
+   "title": "Years of hiding",
    "art": "ad_road",
+   "ssrc": "Siyar 4/327 and 337; al-Tabaqat of Ibn Sa'd 6/273–274; Tarikh al-Tabari 6/487–488; al-Bidayah 12/469",
    "quotes": [
     {
-     "ar": "خَرَجْتُ عَنِ امْرَأَتِي وَهِيَ حَامِلٌ، فَجَاءَنِي الَّذِي فِي بَطْنِهَا وَقَدْ خَرَجَ وَجْهُهُ",
-     "en": "I left my wife when she was expecting a baby, and the child who was in her womb has come to me with a beard on his face.",
-     "by": "Sa'id, asked how long he had been hiding from al-Hajjaj (a report in al-Dhahabi's Siyar A'lam al-Nubala)"
+     "ar": "خَرَجْتُ عَنِ امْرَأَتِي وَهِيَ حَامِلٌ، فَجَاءنِي الَّذِي فِي بَطْنِهَا، وَقَدْ خَرَجَ وَجْهُهُ",
+     "en": "I left my wife when she was expecting a baby, and that child has now come to me with hair growing on his face!",
+     "by": "Sa'id, as it is told (Siyar 4/327)"
     }
    ],
-   "kid": "Al-Hajjaj was a very harsh governor in Iraq. Many scholars rose up against him, and Sa'id was one of them. After that, al-Hajjaj hunted for him, so Sa'id had to hide, far away from his family, for thirteen years! When a friend asked how long he had been hiding, he said: {q} His baby had grown up into a young man while he was away.",
-   "adult": "The rising of the reciters against al-Hajjaj was in 82 AH, and al-Dhahabi says they did not seize Sa'id until 95 AH, so he lived thirteen years as a fugitive, far from his family. On the day of Arafah, Wahb asked him how long he had been afraid of al-Hajjaj. He said: {q} He said he and two companions had once asked Allah for martyrdom; both had been given it, and he was still waiting.",
+   "kid": "Al-Hajjaj was the governor of Iraq, and he was very harsh. Many people rose up against him, and Sa'id was with them. It was a sad time, when Muslims fought each other. Al-Hajjaj won, and Sa'id had to hide for about twelve years! A friend asked how long it had been. Sa'id said: {q} His baby had become a young man.",
+   "adult": "In about 82 AH Ibn al-Ash'ath and many others, among them well-known readers of the Qur'an, rose against al-Hajjaj, the harsh governor of Iraq. Sa'id was with them. Other good people stayed out of it. It was a painful time, when Muslims fought Muslims. When the rising was beaten, Sa'id went from place to place for about twelve or thirteen years. It is told that the man over Isfahan was ordered to take him, but did not like to do it, and warned him to move on. One year, on the day of Arafah, a friend asked how long he had been in fear. He said: {q}",
    "word": [
-    "Hijrah",
-    "Leaving a place for the sake of Allah."
+    "Governor",
+    "A person who rules a land for the ruler."
    ],
+   "think": "Who do you miss when you are away from home?",
+   "pg": ""
+  },
+  {
+   "v": 86,
+   "when": "In Persia, then in Kufa",
+   "title": "Nobody asks me anything!",
+   "art": "ib_mat",
+   "ssrc": "Siyar 4/324, 326 and 336",
+   "quotes": [
+    {
+     "ar": "لَيْسَ أَحَدٌ يَسْأَلُنِي عَنْ شَيْءٍ",
+     "en": "Nobody asks me about anything.",
+     "by": "Sa'id, in Persia (Siyar 4/324)"
+    },
+    {
+     "ar": "لأَنْ أَنْشُرَ عِلْمِي، أَحَبُّ إِلَيَّ مِنْ أَنْ أَذْهَبَ بِهِ إِلَى قَبْرِي",
+     "en": "To spread my knowledge is dearer to me than to take it with me to my grave.",
+     "by": "Sa'id (Siyar 4/326)"
+    }
+   ],
+   "kid": "Far from home, in Persia, Sa'id was sad. Why? He said: {q} He wanted to share what he knew! He said: {q} When he could teach, he taught twice a day, after the dawn prayer and after the afternoon prayer. His lessons made people cry, and then, before he got up, they would be laughing.",
+   "adult": "In Persia he was sad, and not only because he was hiding. He said: {q} To him, knowledge was something to give away: {q} A student remembered that he used to teach them twice every day, after Fajr and after Asr. Another said that he would make them weep, and then would hardly get up before they were laughing.",
+   "word": [
+    "Share",
+    "To give others a part of what you have."
+   ],
+   "think": "What could you teach someone today?",
    "pg": ""
   },
   {
    "v": 95,
-   "when": "About 95 AH",
-   "title": "Facing al-Hajjaj",
-   "art": "ib_dusk",
+   "when": "In Makkah, then Kufa, 94 or 95 AH",
+   "title": "No more running",
+   "art": "um_kaaba",
+   "ssrc": "Siyar 4/327 and 337–338; Tarikh al-Tabari 6/488–489",
    "quotes": [
     {
-     "ar": "عَجِبْتُ مِنْ جُرْأَتِكَ عَلَى اللهِ وَحِلْمِهِ عَنْكَ",
-     "en": "I am amazed at how bold you are against Allah, and how patient He is with you.",
-     "by": "Sa'id, to al-Hajjaj (a report in al-Dhahabi's Siyar A'lam al-Nubala)"
+     "ar": "وَاللهِ لَقَدْ فَرَرْتُ حَتَّى اسْتَحْيَيْتُ مِنَ اللهِ",
+     "en": "By Allah, I have fled until I am ashamed before Allah.",
+     "by": "Sa'id, to his friend (Siyar 4/327)"
+    },
+    {
+     "ar": "فَإِذَا هُوَ طَيِّبُ النَّفْسِ، وَبِنْتُهُ فِي حَجْرِهِ",
+     "en": "He was in good spirits, with his daughter in his lap.",
+     "by": "A visitor, as it is told (Siyar 4/338)"
     }
    ],
-   "kid": "In the end, al-Hajjaj's men caught Sa'id. His son cried, but Sa'id said he was not afraid, because everything happens as Allah has written. Al-Hajjaj ordered that he be killed. As Sa'id went out, he smiled. Al-Hajjaj asked why, and he said: {q} He said the shahadah, and asked Allah not to let al-Hajjaj kill anyone else after him. Al-Hajjaj died a few months later, and never killed anyone again.",
-   "adult": "When he was taken, a man wept and Sa'id said: do not weep; this was in the knowledge of Allah, and recited: No disaster strikes upon the earth or among yourselves except that it is in a register before We bring it into being (al-Hadid 57:22, Sahih International). To his weeping son he said: what is left of your father's life after fifty-seven years? Al-Hajjaj ordered him killed, and as he went out he laughed; brought back and asked why, he said: {q} He recited verses of the Qur'an as they turned him away from the qiblah, bore witness that there is no god but Allah and that Muhammad is His servant and messenger, and prayed: O Allah, do not give him power over anyone to kill after me. Al-Hajjaj died soon after, in the same year.",
+   "kid": "Sa'id was living in Makkah. A friend warned him that a new governor was coming, and told him to run. Sa'id said: {q} He stayed, and he was taken to Iraq. It is told that people in Kufa came to see him: {q} She cried when she saw his chain, and he told her not to be afraid. He told a friend who was crying that Allah had always known this would happen.",
+   "adult": "A friend, Abu Hasin, came to him in Makkah and begged him to leave before the new governor arrived. He answered: {q} Soon he was taken and sent towards al-Hajjaj. It is told that visitors found him teaching, and smiling: {q} When the little girl saw the chain on him she wept, and he comforted her, though it was hard for him. To a man who wept he said not to cry, because this had always been in the knowledge of Allah, and he recited a verse of Surat al-Hadid (57:22) about this.",
    "word": [
-    "Shahid",
-    "A martyr."
+    "Comfort",
+    "To help someone feel less sad or afraid."
    ],
+   "think": "How do you help someone who is crying?",
+   "pg": ""
+  },
+  {
+   "v": 95,
+   "when": "In Wasit, Iraq, 94 or 95 AH",
+   "title": "Just as my mother named me",
+   "art": "ib_dusk",
+   "ssrc": "Siyar 4/325, 328, 332 and 341; al-Tabaqat of Ibn Sa'd 6/274–276; al-Bidayah 12/470",
+   "quotes": [
+    {
+     "ar": "فَإِذاً أَنَا كَمَا سَمَّتْنِي أُمِّي",
+     "en": "Then I am just as my mother named me.",
+     "by": "Sa'id, as it is told (Siyar 4/328)"
+    },
+    {
+     "ar": "لَقَدْ مَاتَ سَعِيْدُ بنُ جُبَيْرٍ، وَمَا عَلَى ظَهْرِ الأَرْضِ أَحَدٌ إِلاَّ وَهُوَ مُحْتَاجٌ إِلَى عِلْمِهِ",
+     "en": "Sa'id ibn Jubayr has died, and there is nobody on the face of the earth who does not need his knowledge.",
+     "by": "Maymun ibn Mihran (Siyar 4/325)"
+    }
+   ],
+   "kid": "Al-Hajjaj asked Sa'id why he had stood against him. Sa'id told the truth: he had made a promise. Al-Hajjaj was angry and said he would have him killed. Sa'id stayed calm. His name means happy, and it is told that he said: {q} He died that day, trusting in Allah. People were very sad. A scholar said: {q} Al-Hajjaj died not long after. We still learn from Sa'id today. May Allah have mercy on him.",
+   "adult": "A man who stood there told how al-Hajjaj reminded Sa'id of the work he had once given him, and asked why he had come out against him. Sa'id said that he had been bound by a pledge. Al-Hajjaj grew angry and ordered his death. It is told that Sa'id, whose name means happy, said: {q} He asked to pray two rak'ahs. He was killed in Wasit, and al-Hajjaj himself died within months. Later people told a long story about this meeting, but al-Dhahabi says that it is not sound. Maymun ibn Mihran said: {q} Ibn al-Madini said that none of the students of Ibn Abbas was like him.",
+   "word": [
+    "Calm",
+    "Quiet inside, even when things are hard."
+   ],
+   "think": "What helps you to be calm when things are hard?",
    "pg": ""
   }
  ],
  "lessons": [
   {
-   "t": "Learn the Qur'an well",
-   "d": "He was the top student of Ibn Abbas."
+   "t": "Say \"I do not know\"",
+   "d": "He went and asked someone who knew."
   },
   {
-   "t": "Be careful with your words",
-   "d": "His dua against the rooster came true."
+   "t": "Work hard to learn",
+   "d": "He wrote on his sandals when his paper was full."
   },
   {
-   "t": "Be brave for the truth",
-   "d": "He stood up to al-Hajjaj."
+   "t": "Be kind to your mother",
+   "d": "He did not want her to break her oath."
   },
   {
-   "t": "Trust Allah's plan",
-   "d": "He said everything was already written."
+   "t": "Share what you know",
+   "d": "He was sad when nobody asked him anything."
+  },
+  {
+   "t": "Trust Allah in hard times",
+   "d": "He stayed calm and comforted others."
   }
  ],
  "quiz": [
   {
-   "q": "Who was Sa'id ibn Jubayr's teacher?",
+   "q": "What did Sa'id write on when his paper was full?",
    "o": [
-    "Abu Bakr",
-    "Ibn Abbas",
-    "Khalid ibn al-Walid",
-    "Bilal"
-   ],
-   "a": 1,
-   "why": "He learnt the Qur'an from Ibn Abbas."
-  },
-  {
-   "q": "What did his mother teach him after the rooster?",
-   "o": [
-    "Get a new rooster",
-    "Sleep earlier",
-    "Never make dua against anything",
-    "Buy an alarm"
+    "A wall",
+    "A leaf",
+    "His sandals",
+    "A stone"
    ],
    "a": 2,
-   "why": "Dua is powerful."
+   "why": "And then on the palm of his hand!"
   },
   {
-   "q": "How long did Sa'id hide from al-Hajjaj?",
+   "q": "Who was his great teacher?",
    "o": [
-    "A week",
-    "Thirteen years",
-    "One month",
-    "He never hid"
+    "Ibn Abbas",
+    "Abu Bakr",
+    "Bilal",
+    "Al-Hajjaj"
+   ],
+   "a": 0,
+   "why": "Ibn Abbas was the cousin of the Prophet ﷺ."
+  },
+  {
+   "q": "What did he do when he did not know the answer about Musa?",
+   "o": [
+    "He guessed",
+    "He walked away",
+    "He was cross",
+    "He went and asked"
+   ],
+   "a": 3,
+   "why": "He said: I do not know, until I ask."
+  },
+  {
+   "q": "Why was he sad in Persia?",
+   "o": [
+    "He was hungry",
+    "Nobody asked him about anything",
+    "He lost his sandals",
+    "It was cold"
    ],
    "a": 1,
-   "why": "His baby grew up while he was away."
+   "why": "He wanted to share his knowledge."
+  },
+  {
+   "q": "What does the name Sa'id mean?",
+   "o": [
+    "Strong",
+    "Tall",
+    "Happy",
+    "Brave"
+   ],
+   "a": 2,
+   "why": "He said he was just as his mother named him."
   }
  ],
  "order": [
   {
-   "t": "Ask Sa'id!",
-   "y": "Young"
+   "t": "Writing on his sandals",
+   "y": "With Ibn Abbas"
   },
   {
-   "t": "Thirteen years in hiding",
-   "y": "From 82 AH"
+   "t": "Go and ask Sa'id!",
+   "y": "Before 68 AH"
   },
   {
-   "t": "Facing al-Hajjaj",
-   "y": "About 95 AH"
+   "t": "Years of hiding",
+   "y": "From about 82 AH"
+  },
+  {
+   "t": "No more running",
+   "y": "In Makkah"
+  },
+  {
+   "t": "Just as my mother named me",
+   "y": "94 or 95 AH"
   }
  ],
  "orderShow": [
   2,
+  4,
   0,
+  3,
   1
- ],
- "src": "Hayat al-Tabi'in",
- "tnote": "Retold in simple words from the book حياة التابعين (Hayat al-Tabi'in), Yasir al-Hamadani's selection from Imam al-Dhahabi's سير أعلام النبلاء (Siyar A'lam al-Nubala). These are reports in the books of history, and the Arabic is as the book gives it. All dates are approximate.",
- "born": 38,
- "died": 95,
- "noAge": true,
- "rad": "رحمه الله",
- "name": "Sa'id ibn Jubayr",
- "ar": "سعيد بن جبير"
+ ]
 }

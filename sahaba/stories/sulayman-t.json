@@ -1,133 +1,378 @@
 {
  "short": "Sulayman",
+ "name": "Sulayman al-Taymi",
+ "ar": "سليمان بن طرخان التيمي",
+ "born": 46,
+ "died": 143,
+ "noAge": true,
+ "rad": "رحمه الله",
+ "src": "From Sahih al-Bukhari, Musnad Ibn al-Ja'd, al-Tabaqat of Ibn Sa'd, Hilyat al-Awliya and Siyar A'lam al-Nubala",
+ "tnote": "Written from the classical books, in simple words: Sahih al-Bukhari (3634, 6003, 6221 and 6225), Sahih Muslim (2991), Musnad Ibn al-Ja'd (1305, 1310, 1311, 1318 and 1319), al-Tabaqat of Ibn Sa'd (volume 7, pages 188 and 213), al-Shukr (8) and al-Muhtadarin (26) of Ibn Abi al-Dunya, Hilyat al-Awliya (volume 3, pages 28–32), Siyar A'lam al-Nubala (volume 6, pages 195–202) and Tarikh al-Islam (volume 3, pages 880–881). He did not meet the Prophet ﷺ. The hadith here are in al-Bukhari. The reports about his life are in the books of history. Some are told here as \"it is told\", because no full chain or no grading was found, or someone in the chain is not known: his answer when people praised him, his going to learn with pages in his sleeve, his eighty steps, his words about his debt, and his words about thanking Allah. The report that he was imam of the great mosque of Basra for forty years has a weak chain, so it is left out. The books do not give the year he was born. His son said he was ninety-seven when he died in 143 AH, so it was about 46 AH. Most scenes have no year in the books, so their order here is only a guess.",
  "cover": {
   "art": "tb_st",
-  "quotes": [
-   {
-    "ar": "لَوْ أَخَذْتَ بِرُخْصَةِ كُلِّ عَالِمٍ اجْتَمَعَ فِيكَ الشَّرُّ كُلُّهُ",
-    "en": "If you took the easiest opinion of every scholar, all the bad would come together in you.",
-    "by": "Sulayman al-Taymi (a report in al-Dhahabi's Siyar A'lam al-Nubala)"
-   }
-  ],
-  "kid": "Meet Sulayman al-Taymi of Basra! He learnt from the Companion Anas ibn Malik and from Abu Uthman al-Nahdi. He was the imam of the big mosque of Basra for forty years. He gave this wise advice: {q} He meant: don't just pick the easiest answer every time, follow what is right.",
-  "adult": "Sulayman ibn Tarkhan al-Taymi of Basra, born in 46 AH, narrated from Anas ibn Malik, Abu Uthman al-Nahdi, Tawus, al-Hasan, Thabit and Qatadah. Shu'bah said: the doubt of Ibn Awn and Sulayman al-Taymi is certainty; al-Ijli called him one of the best of the people of Basra. He said: {q}",
+  "quotes": [],
+  "kid": "Meet Sulayman al-Taymi of Basra! He learned from Anas, who had served the Prophet ﷺ. He was truthful and careful, and whenever people came to see him, he was busy with something good. Come and follow his story.",
+  "adult": "Sulayman ibn Tarkhan was a scholar of Basra in the generation after the Companions. He learned from Anas ibn Malik and from Abu Uthman al-Nahdi, and passed on about two hundred hadith. People knew him for his truthfulness, his worship and his fear of Allah.",
   "facts": [
-   "Learnt from Anas ibn Malik",
-   "Imam of the great mosque of Basra for forty years",
-   "Gave something in charity every hour",
-   "Died about 143 AH"
+   "Learned from Anas ibn Malik",
+   "Checked his notes when he was not sure",
+   "Prayed in the mosques at night with his son",
+   "Lived to be ninety-seven"
   ]
  },
  "scenes": [
   {
-   "v": 100,
-   "when": "About 100 AH to 143 AH (the book gives no single date)",
-   "title": "Every hour, a good deed",
-   "art": "ar_purses",
-   "kid": "Sulayman did not let a single hour go by without giving something in charity. If he had nothing to give, he prayed two rak'ahs instead! His son said that for forty years he fasted every other day, and he prayed so much at night that he prayed Fajr with the wudu he had made for Isha.",
-   "adult": "Jarir said: not an hour passed over Sulayman al-Taymi but that he gave something in charity, and if he had nothing, he prayed two rak'ahs. His son Mu'tamir said: my father fasted every other day for forty years and prayed Fajr with the wudu of Isha. Ibn al-Mubarak said he was imam of the great mosque of Basra for forty years.",
-   "word": [
-    "Sadaqah",
-    "Charity: and a prayer is a charity too."
+   "v": 60,
+   "when": "In Basra; the year is not told",
+   "title": "A name from his neighbours",
+   "art": "ut_tent",
+   "ssrc": "Siyar 6/195 and 6/199; al-Tabaqat of Ibn Sa'd 7/188",
+   "quotes": [
+    {
+     "ar": "نَزَلَ فِي بَنِي تَيْمٍ، فَقِيْلَ: التَّيْمِيُّ",
+     "en": "He settled among the family of Taym, so he was called al-Taymi.",
+     "by": "al-Dhahabi (Siyar 6/195)"
+    }
    ],
+   "kid": "Sulayman lived in the city of Basra, in Iraq. His father had been a slave who was working to buy his freedom. People called him al-Taymi, but he was not from the family of Taym. They were his neighbours! {q} Sulayman did not hide this. He told his son to write his name in a truthful way.",
+   "adult": "His father Tarkhan was a slave with an agreement to buy his freedom, and his mother was a freed woman. They were not of the tribe of Taym. {q} Sulayman told his son al-Mu'tamir not to write \"al-Taymi\" after his name, and explained where his parents really came from. But the name stayed with him, and the books still use it.",
+   "word": [
+    "Truthful",
+    "Saying what is true, even about yourself."
+   ],
+   "think": "Why is it good to be honest about yourself?",
+   "pg": ""
+  },
+  {
+   "v": 80,
+   "when": "With Anas ibn Malik, before about 93 AH",
+   "title": "Two men sneezed",
+   "art": "ib_school",
+   "ssrc": "Sahih al-Bukhari 6221 and 6225; Sahih Muslim 2991",
+   "quotes": [
+    {
+     "ar": "إِنَّ هَذَا حَمِدَ اللهَ، وَلَمْ تَحْمَدِ اللهَ",
+     "en": "This man praised Allah, and you did not praise Allah.",
+     "by": "The Prophet ﷺ, passed on by Anas (Sahih al-Bukhari 6225)"
+    }
+   ],
+   "kid": "Anas ibn Malik had served the Prophet ﷺ when he was a boy. Sulayman heard him tell this story. Two men sneezed near the Prophet ﷺ. He made dua for one of them, but not for the other. The other man asked why. The Prophet ﷺ said: {q} So when we sneeze, we say Alhamdulillah!",
+   "adult": "Sulayman said: I heard Anas say that two men sneezed near the Prophet ﷺ, and he made dua for one and not for the other. The man said: Messenger of Allah, you answered him and you did not answer me. He said: {q} Sulayman passed this on to his students, and so it reached al-Bukhari and Muslim, and us.",
+   "word": [
+    "Alhamdulillah",
+    "All praise is for Allah. We say it when we sneeze."
+   ],
+   "think": "What do you say when you sneeze, and what do your friends answer?",
+   "pg": ""
+  },
+  {
+   "v": 85,
+   "when": "With Abu Uthman al-Nahdi in Basra",
+   "title": "Who told you this?",
+   "art": "us_lamp",
+   "ssrc": "Sahih al-Bukhari 3634",
+   "quotes": [
+    {
+     "ar": "ايْمُ اللهِ مَا حَسِبْتُهُ إِلَّا إِيَّاهُ",
+     "en": "By Allah, I thought it was him and no one else.",
+     "by": "Umm Salamah (Sahih al-Bukhari 3634)"
+    },
+    {
+     "ar": "مِمَّنْ سَمِعْتَ هَذَا قَالَ مِنْ أُسَامَةَ بْنِ زَيْدٍ",
+     "en": "\"Who did you hear this from?\" He said: \"From Usamah ibn Zayd.\"",
+     "by": "Sulayman and his teacher Abu Uthman (Sahih al-Bukhari 3634)"
+    }
+   ],
+   "kid": "Sulayman's teacher Abu Uthman told him an amazing story. A visitor came and talked with the Prophet ﷺ. Umm Salamah was there. She was sure it was a man called Dihyah. {q} But it was the angel Jibril! Sulayman wanted to know where the story came from. He asked his teacher, and his teacher told him: {q}",
+   "adult": "Abu Uthman al-Nahdi told him that Jibril came to the Prophet ﷺ while Umm Salamah was with him. The Prophet ﷺ asked her who it was, and she said it was Dihyah, a Companion. She said: {q} Then she heard the Prophet ﷺ tell the people about Jibril. Abu Uthman had not said who told him this, so Sulayman asked: {q} Usamah was a Companion, so now he knew.",
+   "word": [
+    "Jibril",
+    "The angel who brought the Qur'an to the Prophet ﷺ."
+   ],
+   "think": "When you hear a story, how can you find out if it is true?",
+   "pg": ""
+  },
+  {
+   "v": 90,
+   "when": "In Basra; the year is not told",
+   "title": "He looked in his notes",
+   "art": "zt_scrolls",
+   "ssrc": "Sahih al-Bukhari 6003",
+   "quotes": [
+    {
+     "ar": "اللَّهُمَّ ارْحَمْهُمَا فَإِنِّي أَرْحَمُهُمَا",
+     "en": "O Allah, have mercy on them both, for I am merciful to them.",
+     "by": "The Prophet ﷺ, about Usamah and al-Hasan (Sahih al-Bukhari 6003)"
+    },
+    {
+     "ar": "فَنَظَرْتُ فَوَجَدْتُهُ عِنْدِي مَكْتُوبًا فِيمَا سَمِعْتُ",
+     "en": "So I looked, and I found it written with me, among the things I had heard.",
+     "by": "Sulayman al-Taymi (Sahih al-Bukhari 6003)"
+    }
+   ],
+   "kid": "When Usamah was little, the Prophet ﷺ used to sit him on one leg and his grandson al-Hasan on the other. He hugged them both and made dua: {q} Sulayman knew this hadith. But had he heard it from Abu Uthman himself? He was not sure. He did not guess. He said: {q}",
+   "adult": "Usamah ibn Zayd said that the Prophet ﷺ used to sit him on one thigh and al-Hasan on the other, hug them, and say: {q} Sulayman had heard this from Abu Tamimah, who heard it from Abu Uthman. Then he began to wonder: I heard so much from Abu Uthman, did I not hear this from him too? He went to his notes. {q}",
+   "word": [
+    "Notes",
+    "What you write down so that you do not forget."
+   ],
+   "think": "What do you do when you are not sure of something?",
+   "pg": ""
+  },
+  {
+   "v": 100,
+   "when": "Teaching in Basra",
+   "title": "His face changed colour",
+   "art": "ab_mosque",
+   "ssrc": "Siyar 6/196; Musnad Ibn al-Ja'd 1305",
+   "quotes": [
+    {
+     "ar": "كَانَ إِذَا حَدَّثَ عَنِ النَّبِيِّ -صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ- تَغَيَّرَ لَوْنُهُ",
+     "en": "When he told something from the Prophet ﷺ, his colour changed.",
+     "by": "Shu'bah, his student (Siyar 6/196)"
+    },
+    {
+     "ar": "مَا جَلَسْتُ إِلَى رَجُلٍ أَخْوَفَ لِلَّهِ مِنْهُ",
+     "en": "I never sat with a man who feared Allah more than him.",
+     "by": "Yahya al-Qattan, his student (Musnad Ibn al-Ja'd 1305)"
+    }
+   ],
+   "kid": "Sulayman grew up to be a teacher. Shu'bah was his student. He said he never saw anyone more truthful. {q} Sulayman knew that these were the words of the Messenger of Allah ﷺ, and he took them very seriously. Another student said: {q}",
+   "adult": "His student Shu'bah, who was very strict about hadith himself, said that he never saw anyone more truthful than Sulayman. {q} Yahya al-Qattan, another great scholar who learned from him, said: {q}",
+   "word": [
+    "Respect",
+    "Treating something as very important."
+   ],
+   "think": "How do you listen when someone tells you a hadith?",
+   "pg": ""
+  },
+  {
+   "v": 110,
+   "when": "In Basra and Kufa",
+   "title": "Five hadith for everyone",
+   "art": "ib_council",
+   "ssrc": "Musnad Ibn al-Ja'd 1318 and 1319; Siyar 6/200; Tarikh al-Islam 3/881",
+   "quotes": [
+    {
+     "ar": "كَانَ التَّيْمِيُّ يُحَدِّثُ الشَّرِيفَ وَالْوَضِيعَ خَمْسَةً خَمْسَةً",
+     "en": "Al-Taymi used to teach the great and the humble, five each.",
+     "by": "Yahya al-Qattan, his student (Musnad Ibn al-Ja'd 1318)"
+    },
+    {
+     "ar": "لَوْ أَخَذْتَ بِرُخْصَةِ كُلِّ عَالِمٍ أَوْ زَلَّةِ كُلِّ عَالِمٍ اجْتَمَعَ فِيكَ الشَّرُّ كُلُّهُ",
+     "en": "If you took the easy answer of every scholar, or the mistake of every scholar, all that is bad would come together in you.",
+     "by": "Sulayman al-Taymi (Musnad Ibn al-Ja'd 1319)"
+    }
+   ],
+   "kid": "Important people came to learn from Sulayman, and ordinary people came too. Everyone got the same: five hadith! {q} It is told that people said to him: who is like you? He told them not to say that. He also taught them not to choose only the answers they liked best: {q}",
+   "adult": "He did not give an important person more than anyone else. {q} When he visited Kufa, the famous scholar al-A'mash said: you heard from the servant of the Messenger of Allah ﷺ, and you come to sit in my class? I should have come to you! It is told that when people said no one was like him, he told them not to say so, because he did not know how he would stand before Allah. He also warned people not to hunt for the answer that suits them: {q}",
+   "word": [
+    "Humble",
+    "Not thinking that you are better than others."
+   ],
+   "think": "How can you be fair to everyone in a game or a class?",
+   "pg": ""
+  },
+  {
+   "v": 115,
+   "when": "In Basra",
+   "title": "Busy with good",
+   "art": "ar_purses",
+   "ssrc": "Siyar 6/198–199; Hilyat al-Awliya 3/28–29",
+   "quotes": [
+    {
+     "ar": "مَا أَتَيْنَا سُلَيْمَانَ التَّيْمِيَّ فِي سَاعَةٍ يُطَاعُ اللهُ فِيْهَا إِلاَّ وَجَدْنَاهُ مُطِيْعاً",
+     "en": "Whenever we came to Sulayman al-Taymi at a time when Allah is worshipped, we found him worshipping.",
+     "by": "Hammad ibn Salamah, his student (Siyar 6/198)"
+    },
+    {
+     "ar": "لَمْ تَمَرَّ سَاعَةٌ قَطُّ عَلَيْهِ إِلاَّ تَصَدَّقَ بِشَيْءٍ، فَإِنْ لَمْ يَكُنْ شَيْءٌ، صَلَّى رَكْعَتَيْنِ",
+     "en": "No hour ever passed him without him giving something in charity. If there was nothing, he prayed two rak'ahs.",
+     "by": "Jarir ibn Abd al-Hamid (Siyar 6/199)"
+    }
+   ],
+   "kid": "Hammad was one of Sulayman's students. He said: {q} Sometimes Sulayman was praying. Sometimes he was visiting a sick person. And he loved to give! {q} One Eid it began to rain, and people ran into a mosque. A man was standing there in prayer. It was Sulayman!",
+   "adult": "Hammad ibn Salamah said: {q} If it was not time for a prayer, they found him making wudu, visiting the sick, following a funeral or sitting in the mosque. Hammad said it seemed to them that he did not know how to disobey Allah. Another scholar said: {q} One Eid, people were caught in the rain on the way home and ran into a mosque. They saw a man with his head covered, standing in prayer, and it was Sulayman.",
+   "word": [
+    "Charity",
+    "Giving to people in need, to please Allah."
+   ],
+   "think": "What small good deed could you do in the next hour?",
    "pg": ""
   },
   {
    "v": 125,
-   "when": "About 100 AH to 143 AH (the book gives no single date)",
-   "title": "His face changed colour",
-   "art": "ab_mosque",
-   "kid": "Shu'bah said he never saw anyone more truthful than Sulayman. When Sulayman told a hadith of the Prophet ﷺ, his face changed colour, because he was so careful and respectful. Hammad said: Whenever we visited him at a time of worship, we found him worshipping. We felt he did not even know how to disobey Allah!",
-   "adult": "Shu'bah said: I never saw anyone more truthful than Sulayman al-Taymi; when he narrated from the Prophet ﷺ his colour changed. Hammad ibn Salamah said: we never came to him at a time when Allah is obeyed but that we found him obeying, and we used to think he did not know how to disobey Allah. Yahya ibn Sa'id said: I never sat with anyone who feared Allah more.",
-   "word": [
-    "Adab",
-    "Good manners and respect."
+   "when": "In the mosques of Basra at night",
+   "title": "Father and son at night",
+   "art": "ib_mat",
+   "ssrc": "Siyar 6/197; al-Tabaqat of Ibn Sa'd 7/188 and 7/213; Hilyat al-Awliya 3/28",
+   "quotes": [
+    {
+     "ar": "وَكَانَ هُوَ وَابْنُه يَدُورَانِ بِاللَّيْلِ فِي المَسَاجِدِ، فَيُصَلِّيَانِ فِي هَذَا المَسْجِدِ مَرَّةً، وَفِي هَذَا المَسْجِدِ مَرَّةً، حَتَّى يُصْبِحَا",
+     "en": "He and his son used to go round the mosques at night. They prayed once in this mosque and once in that mosque, until morning.",
+     "by": "Ibn Sa'd (Siyar 6/197)"
+    }
    ],
+   "kid": "Sulayman had a son called al-Mu'tamir. When the city was asleep, the two of them went out together. {q} Al-Mu'tamir grew up to be a scholar too. We do not have to pray all night. The Prophet ﷺ prayed for part of the night, and he slept too.",
+   "adult": "His son al-Mu'tamir was born in 106 AH. {q} Al-Mu'tamir told a relative that for forty years his father fasted every other day, and prayed Fajr with the wudu he had made for Isha. This was the strength Allah gave him. The Prophet ﷺ taught us to pray at night and also to sleep, so each person does what they are able to do.",
+   "word": [
+    "Night prayer",
+    "Extra prayer after Isha, before Fajr."
+   ],
+   "think": "What good thing do you like to do with your family?",
+   "pg": ""
+  },
+  {
+   "v": 135,
+   "when": "In Basra, when he was old",
+   "title": "Pages in his sleeve",
+   "art": "ib_books",
+   "ssrc": "Tarikh al-Islam 3/880–881; al-Shukr of Ibn Abi al-Dunya 8; Hilyat al-Awliya 3/32",
+   "quotes": [
+    {
+     "ar": "إِنَّ اللَّهَ أَنْعَمَ عَلَى الْعِبَادِ عَلَى قَدْرِهِ، وَكَلَّفَهُمُ الشُّكْرَ عَلَى قَدْرِهِمْ",
+     "en": "Allah gave His servants blessings that fit His greatness, and He asked them for thanks that they are able to give.",
+     "by": "Sulayman al-Taymi, as it is told (al-Shukr 8)"
+    }
+   ],
+   "kid": "Sulayman became a very old man. Did he stop learning? No! It is told that he still went to learn, with pages tucked in his sleeve. It is told that he had eighty steps to climb, and when he got to the top, he prayed before he sat down. He was thankful to Allah. It is told that he said: {q}",
+   "adult": "It is told that Sufyan ibn Uyaynah saw him as a very old man, with pages in his sleeve, still looking for knowledge, and heard that he climbed eighty steps and prayed at the top before he sat down. It is also told that he once had a debt, and he kept asking Allah for forgiveness. Someone told him to ask Allah to pay the debt. He said: when He forgives me, He will pay my debt. It is told that he said about being thankful: {q}",
+   "word": [
+    "Thankful",
+    "Knowing that every good thing is from Allah, and saying Alhamdulillah."
+   ],
+   "think": "What would you still like to be learning when you are old?",
    "pg": ""
   },
   {
    "v": 143,
-   "when": "About 143 AH",
-   "title": "Afraid of one salam",
-   "art": "ad_dusk",
-   "kid": "When Sulayman was ill, he cried. Someone asked why. He said he had once said salam to a man who spread wrong ideas about Islam, and he was afraid Allah would ask him about it. He passed away in Basra in about 143 AH.",
-   "adult": "When he fell ill he wept, and said: I passed by a Qadari and greeted him, and I fear the reckoning over it. He also said: a man commits a sin and wakes in the morning with its humiliation upon him. He died in 143 AH.",
-   "word": [
-    "Muhasabah",
-    "Checking your own deeds."
+   "when": "In Basra, 143 AH",
+   "title": "Tell me about His mercy",
+   "art": "ib_dusk",
+   "ssrc": "al-Muhtadarin of Ibn Abi al-Dunya 26; Musnad Ibn al-Ja'd 1311; Siyar 6/199 and 6/202",
+   "quotes": [
+    {
+     "ar": "يَا مُعْتَمِرُ، حَدِّثْنِي بِالرُّخَصِ، لَعَلِّي أَلْقَى اللَّهَ وَأَنَا حَسَنُ الظَّنِّ بِهِ",
+     "en": "Mu'tamir, tell me the hadith of ease, so that I may meet Allah thinking well of Him.",
+     "by": "Sulayman al-Taymi, to his son (al-Muhtadarin of Ibn Abi al-Dunya 26)"
+    }
    ],
+   "kid": "Sulayman was ninety-seven years old, and his life was coming to an end. His son al-Mu'tamir was with him. All his life Sulayman had feared Allah. Now he wanted to hear about Allah's kindness. He said: {q} He died in Basra in the year 143 AH. May Allah have mercy on him.",
+   "adult": "People knew him as a man who feared Allah. But when death came near, he asked his son to tell him the hadith that speak of Allah's ease and give hope: {q} He died in Basra in the month of Dhu al-Qa'dah, 143 AH. His son said he was ninety-seven. May Allah have mercy on him.",
+   "word": [
+    "Hope",
+    "Trusting that Allah is kind and forgiving."
+   ],
+   "think": "What do you know about the mercy of Allah?",
    "pg": ""
   }
  ],
  "lessons": [
   {
-   "t": "Do not just pick the easy answer",
-   "d": "Follow what is right."
+   "t": "Say Alhamdulillah when you sneeze",
+   "d": "Sulayman passed on this hadith from Anas."
   },
   {
-   "t": "Do a good deed every hour",
-   "d": "Charity, or two rak'ahs."
+   "t": "Ask and check",
+   "d": "He asked his teacher, and he looked in his notes."
   },
   {
-   "t": "Respect the hadith",
-   "d": "His face changed colour."
+   "t": "Be fair to everyone",
+   "d": "Great or humble, each student got five hadith."
+  },
+  {
+   "t": "Fill your time with good",
+   "d": "He gave charity, or he prayed two rak'ahs."
+  },
+  {
+   "t": "Think well of Allah",
+   "d": "At the end he wanted to hear about His mercy."
   }
  ],
  "quiz": [
   {
-   "q": "What did Sulayman do every hour?",
+   "q": "Why was Sulayman called al-Taymi?",
    "o": [
-    "Gave charity, or prayed two rak'ahs",
-    "Slept",
-    "Ate",
-    "Went to market"
-   ],
-   "a": 0,
-   "why": "No hour without a good deed."
-  },
-  {
-   "q": "Which Companion did Sulayman learn from?",
-   "o": [
-    "Bilal",
-    "Anas ibn Malik",
-    "Umar",
-    "Abu Bakr"
+    "His father was the chief of Taym",
+    "He lived among the family of Taym",
+    "He was born on a ship",
+    "He sold dates to them"
    ],
    "a": 1,
-   "why": "In Basra."
+   "why": "They were his neighbours, not his family."
   },
   {
-   "q": "How long was he the imam of the mosque of Basra?",
+   "q": "Two men sneezed. Why did the Prophet ﷺ make dua for only one of them?",
    "o": [
-    "One year",
-    "Ten years",
-    "Forty years",
-    "One day"
+    "He was older",
+    "He sneezed first",
+    "He was a friend",
+    "He praised Allah"
+   ],
+   "a": 3,
+   "why": "When we sneeze, we say Alhamdulillah."
+  },
+  {
+   "q": "What did Sulayman do when he was not sure about a hadith?",
+   "o": [
+    "He looked in his notes",
+    "He made a guess",
+    "He forgot about it",
+    "He asked a child"
+   ],
+   "a": 0,
+   "why": "He found it written there."
+  },
+  {
+   "q": "How many hadith did each student get?",
+   "o": [
+    "One",
+    "Two",
+    "Five",
+    "A hundred"
    ],
    "a": 2,
-   "why": "A long time!"
+   "why": "Great and humble people got the same."
+  },
+  {
+   "q": "What did he ask his son for at the end of his life?",
+   "o": [
+    "A new house",
+    "Hadith of ease",
+    "A long journey",
+    "Gold coins"
+   ],
+   "a": 1,
+   "why": "He wanted to meet Allah thinking well of Him."
   }
  ],
  "order": [
   {
-   "t": "Every hour, a good deed",
-   "y": "In Basra"
+   "t": "Two men sneezed",
+   "y": "With Anas, before about 93 AH"
   },
   {
-   "t": "Afraid of one salam",
-   "y": "About 143 AH"
+   "t": "His face changed colour",
+   "y": "When he was a teacher"
+  },
+  {
+   "t": "Father and son at night",
+   "y": "After his son had grown"
+  },
+  {
+   "t": "Pages in his sleeve",
+   "y": "When he was very old"
+  },
+  {
+   "t": "Tell me about His mercy",
+   "y": "143 AH"
   }
  ],
  "orderShow": [
-  1,
-  0
- ],
- "src": "Hayat al-Tabi'in",
- "tnote": "Retold in simple words from the book حياة التابعين (Hayat al-Tabi'in), Yasir al-Hamadani's selection from Imam al-Dhahabi's سير أعلام النبلاء (Siyar A'lam al-Nubala). These are reports in the books of history, and the Arabic is as the book gives it. All dates are approximate.",
- "born": 46,
- "died": 143,
- "noAge": true,
- "rad": "رحمه الله",
- "name": "Sulayman al-Taymi",
- "ar": "سليمان بن طرخان التيمي"
+  3,
+  0,
+  4,
+  2,
+  1
+ ]
 }
