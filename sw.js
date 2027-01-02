@@ -3,8 +3,8 @@
 // Song clips: the saved copy first, because the recordings do not change. If a clip is ever replaced,
 // change the number in CLIPS here and in shell.js, so everyone gets the new one.
 const PAGES = 'seerah-pages', CLIPS = 'seerah-clips-v1';
-const CORE = ['/', '/shell.css', '/app.css', '/theme.js', '/shell.js', '/app.js', '/lyrics.js', '/icons.svg', '/favicon.svg', '/manifest.webmanifest', '/offline.json',
-  '/sahaba/', '/sahaba/timeline.css', '/sahaba/people.js', '/sahaba/people.json', '/sahaba/timeline.js', '/sahaba/wavy.js', '/sahaba/icon-192.png', '/sahaba/icon-512.png'];
+const CORE = ['/', '/shell.css', '/app.css', '/theme.js', '/shell.js', '/stories.js', '/app.js', '/lyrics.js', '/icons.svg', '/favicon.svg', '/manifest.webmanifest', '/offline.json',
+  '/sahaba/', '/sahaba/timeline.css', '/sahaba/people.js', '/sahaba/paths.js', '/sahaba/people.json', '/sahaba/timeline.js', '/sahaba/wavy.js', '/sahaba/icon-192.png', '/sahaba/icon-512.png'];
 const FONTS = ['fonts.googleapis.com', 'fonts.gstatic.com'];
 
 self.addEventListener('install', e => {

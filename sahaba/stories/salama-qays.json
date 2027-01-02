@@ -249,7 +249,8 @@
     "To use warm water",
     "To wash in a river"
    ],
-   "a": 1
+   "a": 1,
+   "why": "The Prophet ﷺ taught this, and Salamah remembered it."
   },
   {
    "q": "Where did Salamah hear the four things to remember?",
@@ -259,7 +260,8 @@
     "At Umar's house",
     "At the Farewell Hajj"
    ],
-   "a": 3
+   "a": 3,
+   "why": "It was the last Hajj of the Prophet ﷺ."
   },
   {
    "q": "How did Salamah open the two boxes?",
@@ -269,7 +271,8 @@
     "He broke them by mistake",
     "He never opened them"
    ],
-   "a": 0
+   "a": 0,
+   "why": "He called everyone together, and then he opened them."
   },
   {
    "q": "What did Umar eat with Salamah's messenger?",
@@ -279,7 +282,8 @@
     "Dry bread and oil",
     "Fruit from Persia"
    ],
-   "a": 2
+   "a": 2,
+   "why": "The bread was so hard that the guest could not eat it."
   },
   {
    "q": "Who got the jewels in the end?",
@@ -289,7 +293,8 @@
     "The messenger",
     "A king"
    ],
-   "a": 1
+   "a": 1,
+   "why": "Umar sent them back, because the soldiers had faced the hunger and thirst."
   }
  ],
  "order": [

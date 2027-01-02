@@ -2,7 +2,7 @@
 
      node tools/build.mjs
 
-   Reads:  sahaba/people.js, sahaba/art.js, sahaba/stories/<id>.json, tools/prophet.mjs, clips/
+   Reads:  sahaba/people.js, sahaba/paths.js, sahaba/art.js, sahaba/stories/<id>.json, tools/prophet.mjs, clips/
    Writes: sahaba/<name>/index.html (a page to share for each story), sahaba/stories/index.html (list of stories),
            sahaba/stories/prophet.json, sahaba/people.json, offline.json and sitemap.xml
    Do not edit those by hand: the next run replaces them. */
@@ -34,11 +34,15 @@ const problems = [];
 const slugs = PEOPLE.map(p => p.slug);
 slugs.forEach((s, i) => { if (!s || s === 'stories' || slugs.indexOf(s) !== i) problems.push(`Two people share the address "${s}"`); });
 for (const [id, d] of Object.entries(STORY)) for (const a of [d.cover.art, ...d.scenes.map(s => s.art)]) if (a && !ART[a]) problems.push(`${id}: no picture called ${a}`);
+for (const [id, d] of Object.entries(STORY)) for (const q of d.quiz || []) if (!q.q || !q.why || !q.o?.[q.a]) problems.push(`${id}: the quiz question "${q.q}" has no answer or no reason`);
+const pathCtx = { window: {} };
+vm.runInNewContext(read('sahaba/paths.js'), pathCtx);
+for (const p of pathCtx.window.SAHABA_PATHS) for (const id of p.who) if (!STORY[id]) problems.push(`Learning path ${p.id}: no person called ${id}`);
 if (problems.length) { console.error(problems.join('\n')); process.exit(1); }
 
 const prophet = prophetStory(STORY);
 write('sahaba/stories/prophet.json', JSON.stringify(prophet, null, 1) + '\n');
-write('sahaba/people.json', JSON.stringify(PEOPLE.filter(p => !p.prophet).map(p => ({ id: p.id, slug: p.slug, name: p.en }))) + '\n');
+write('sahaba/people.json', JSON.stringify(PEOPLE.filter(p => !p.prophet).map(p => ({ id: p.id, slug: p.slug, name: p.en, ar: p.ar, q: STORY[p.id].quiz?.length || 0 }))) + '\n');
 
 // ---------- a page for each story ----------
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));

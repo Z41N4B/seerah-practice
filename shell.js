@@ -62,6 +62,17 @@
     const reads = read('sahabaRead', {}), r2 = get('sahabaRead');
     if (isObj(r2)) for (const [k, v] of Object.entries(r2)) if (/^[a-z0-9-]+$/.test(k) && v === 1) reads[k] = 1;
     put('sahabaRead', reads);
+    const days = read('sahabaDays', {}), d2 = get('sahabaDays');
+    if (isObj(d2)) for (const [d, l] of Object.entries(d2)) if (DAY.test(d) && Array.isArray(l)) days[d] = [...new Set([...(Array.isArray(days[d]) ? days[d] : []), ...l.filter(x => /^[a-z0-9-]+$/.test(x))])];
+    put('sahabaDays', days);
+    const quiz = read('sahabaQuiz', {}), z2 = get('sahabaQuiz');
+    if (isObj(z2?.q)) {
+      if (!isObj(quiz.q)) quiz.q = {};
+      for (const [k, v] of Object.entries(z2.q)) if (/^[a-z0-9-]+:\d$/.test(k) && Array.isArray(v) && Number.isInteger(v[0]) && v[0] >= 0 && v[0] < 6 && DAY.test(v[1]) && !quiz.q[k]) quiz.q[k] = [v[0], v[1]];
+      put('sahabaQuiz', quiz);
+    }
+    const path = get('sahabaPath');
+    if (!localStorage.getItem('sahabaPath') && /^[a-z-]+$/.test(path || '')) put('sahabaPath', path);
     const plan = get('seerahPlan');
     if (!localStorage.getItem('seerahPlan') && isObj(plan) && [1, 2, 3, 5].includes(plan.perDay)) put('seerahPlan', { perDay: plan.perDay });
   }
@@ -174,7 +185,15 @@
     d.addEventListener('pointerup', e => { if (down && outside(e)) d.close(); });
   }
 
-  window.Seerah = { icon, toast, share, openSettings, lightDismiss, restore };
+  /* A story was finished, or marked as read: remember the day, for the days in a row on the home page. */
+  function storyDone(id) {
+    const d = new Date().toLocaleDateString('en-CA'), days = read('sahabaDays', {}), list = Array.isArray(days[d]) ? days[d] : [];
+    if (list.includes(id)) return;
+    days[d] = [...list, id];
+    try { localStorage.setItem('sahabaDays', JSON.stringify(days)); } catch {}
+  }
+
+  window.Seerah = { storyDone, icon, toast, share, openSettings, lightDismiss, restore };
   document.addEventListener('click', e => {
     if (e.target.closest('[data-settings]')) openSettings();
     const s = e.target.closest('[data-share]');

@@ -5,6 +5,9 @@
 ## What it does
 
 - The front page has a card for each part of the app: The Seerah Song (with the lines learnt and the streak); an Arabic Seerah poem, Manzumat al-Munirah fi Muhimm 'Ilm as-Sirah (مَنْظُومَةُ الْمُنِيرَةِ فِي مُهِمِّ عِلْمِ السِّيرَةِ), a short poem by Shaykh Dr Salih al-Usaymi, as a YouTube playlist; the Sahaba Timeline; and books to read more: When the Moon Split (the full story of the Seerah) and Shama’il at-Tirmidhi (the Prophet’s character and appearance, peace be upon him), as links to its publisher and to sunnah.com.
+- Today's story: one story each day, picked from those not read yet, with a count of the days in a row.
+- Learning paths: 12 short sets of stories to read in order, such as Start here, The ten promised Paradise, Mothers of the Believers, The Prophet's family, Women of courage, People of the Qur'an and The great imams. At https://seerah.ummahapps.ai/#paths
+- Do you remember? Up to 5 questions a day from the stories already read. They come back after a few days, and sooner when the answer was wrong.
 - The Seerah Song page has today’s practice, the choruses to repeat, the 10 sections and the whole song.
 - Plays the song line by line, section by section, or as a whole.
 - Repeat a line as many times as you like, change the speed, and move between lines. A full-screen player shows the words in large text.

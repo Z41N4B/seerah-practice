@@ -13,6 +13,6 @@
     root.dataset.level = l.dataset.lvl; try { localStorage.setItem('sahabaLevel', l.dataset.lvl); } catch {}
     paint();
   });
-  if (btn) btn.onclick = () => { const r = reads(); if (r[id] === 1) delete r[id]; else r[id] = 1; try { localStorage.setItem('sahabaRead', JSON.stringify(r)); } catch {} paint(); };
+  if (btn) btn.onclick = () => { const r = reads(); if (r[id] === 1) delete r[id]; else { r[id] = 1; window.Seerah?.storyDone(id); } try { localStorage.setItem('sahabaRead', JSON.stringify(r)); } catch {} paint(); };
   paint();
 })();

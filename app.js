@@ -139,12 +139,15 @@ function wordsHtml(key, plain) {
 function setWords(w) { words = w; peeked = new Set(); refresh(); paintNp(true); }
 
 // ---------- pages ----------
-const PAGES = { '': renderHome, '#seerah-song': renderSongHub, '#today': renderToday, '#song': renderSong };
+const PAGES = { '': renderHome, '#seerah-song': renderSongHub, '#today': renderToday, '#song': renderSong, '#paths': renderPaths, '#questions': renderQuestions };
 const TITLE = 'Learn the Seerah';
 const homeTitle = document.title;
+const currentPath = () => pathOf(location.hash.match(/^#path-([a-z-]+)$/)?.[1]);
 function draw() {
   const i = currentSection();
   if (i >= 0) return renderSection(i);
+  const path = currentPath();
+  if (path) return renderPath(path);
   (Object.hasOwn(PAGES, location.hash) ? PAGES[location.hash] : renderHome)();
 }
 function route(first) {
@@ -152,9 +155,9 @@ function route(first) {
   const app = $('app'), i = currentSection();
   draw();
   const h1 = app.querySelector('h1');
-  const home = i < 0 && !(location.hash && Object.hasOwn(PAGES, location.hash));
+  const home = i < 0 && !currentPath() && !(location.hash && Object.hasOwn(PAGES, location.hash));
   document.title = home ? homeTitle : `${h1.textContent.trim()} – ${TITLE}`;
-  const nav = home ? 'home' : location.hash === '#today' ? 'today' : 'song';
+  const nav = home ? 'home' : location.hash === '#today' ? 'today' : currentPath() || /^#(paths|questions)$/.test(location.hash) ? 'sahaba' : 'song';
   document.querySelectorAll('.menu a').forEach(a => a.dataset.nav === nav ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
   if (first !== true) { window.scrollTo(0, 0); app.focus({ preventScroll: true }); }
 }
@@ -199,13 +202,17 @@ function renderHome() {
       <a class="cont" href="${c.href}"><span class="go">${icon(c.ic)}</span><span><small>${c.small}</small><b>${esc(c.big)}</b><span class="x">${esc(c.x)}</span></span></a>
     </section>
     <div class="cards two">
+      ${dayCard()}
       ${todayCard()}
+      ${questionCard()}
+    </div>
+    <h2 class="label">Learn</h2>
+    <div class="cards two">
       <a class="card" href="#seerah-song" style="--c:var(--gold)"><span class="ic">${icon('music')}</span>
         <span><span class="t">The Seerah Song</span><span class="n">by Zain Bikha · ${got} of ${total} lines learnt</span><span class="bar"><i style="width:${100 * got / total}%"></i></span></span>${icon('right')}</a>
       <a class="card" href="/sahaba/" style="--c:var(--teal)"><span class="ic">${icon('people')}</span>
         <span><span class="t">Sahaba Timeline</span><span class="n">The lives of the Companions and those who followed them, on one timeline, with their stories${nRead ? ` · ${nRead} read` : ''}</span></span>${icon('right')}</a>
-      <a class="card" id="pick" href="/sahaba/" style="--c:var(--rose)"><span class="ic">${icon('book')}</span>
-        <span><span class="t">Today’s story</span><span class="n">Read about one Companion today</span></span>${icon('right')}</a>
+      ${pathCard()}
     </div>
     <h2 class="label">Read and listen more</h2>
     <div class="cards two">
@@ -216,24 +223,10 @@ function renderHome() {
       <a class="card" href="https://sunnah.com/shamail" target="_blank" rel="noopener" style="--c:var(--green)"><span class="ic">${icon('book')}</span>
         <span><span class="t">Shama’il at-Tirmidhi</span><span class="n">The Prophet’s ﷺ character and appearance. Read it in Arabic and English on sunnah.com</span></span>${icon('out')}</a>
       <a class="card" href="/sahaba/" style="--c:var(--orange)"><span class="ic">${icon('book')}</span>
-        <span><span class="t">Where the stories come from</span><span class="n">Many are retold from this book:</span><span class="ar" lang="ar" dir="rtl">صُوَرٌ مِنْ حَيَاةِ الصَّحَابَةِ<br>تَأْلِيفُ الدُّكْتُور عَبْد الرَّحْمٰن رَأْفَت البَاشَا</span></span>${icon('right')}</a>
+        <span><span class="t">Where the stories come from</span><span class="n">The classical books of hadith and history. Tap “Sources” on the timeline to see the books and their authors</span></span>${icon('right')}</a>
     </div>`, false);
-  paintPick();
+  paintDay(); paintAsk();
 }
-// A different story each day, from the ones not read yet
-let people = null;
-async function paintPick() {
-  try {
-    people ??= await (await fetch('/sahaba/people.json')).json();
-    const el = $('pick'); if (!el) return;
-    const R = load('sahabaRead', {}), left = people.filter(p => R[p.id] !== 1), from = left.length ? left : people;
-    const n = Math.floor(new Date(dayStr() + 'T12:00').getTime() / 864e5), p = from[(n * 37) % from.length];
-    el.href = `/sahaba/#${p.slug}`;
-    el.querySelector('.t').textContent = p.name;
-    el.querySelector('.n').textContent = 'Today’s story';
-  } catch {}
-}
-
 // The Seerah Song: today's practice, choruses, sections and the whole song
 function renderSongHub() {
   page(`
@@ -564,5 +557,7 @@ window.addEventListener('hashchange', route);
 // A new day, or progress changed in another tab: show the right numbers when coming back
 window.addEventListener('storage', e => { if (/^seerah(Learnt|LearntAt|Log|Plan)$/.test(e.key || '') && pos < 0) location.reload(); });
 let openedOn = dayStr();
+// Coming back from a story with the Back button: show what has just been read
+window.addEventListener('pageshow', e => { if (e.persisted) refresh(); });
 document.addEventListener('visibilitychange', () => { if (!document.hidden && openedOn !== dayStr()) { openedOn = dayStr(); refresh(); } });
 route(true);

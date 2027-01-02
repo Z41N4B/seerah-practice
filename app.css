@@ -38,6 +38,48 @@ a.card:hover{border-color:var(--ink-soft);transform:translateY(-2px)}
 .bar{display:block;height:8px;margin-top:9px;border-radius:9px;background:var(--rule);overflow:hidden}
 .bar i{display:block;height:100%;border-radius:9px;background:var(--gold)}
 
+/* Today's story */
+.card.wide{grid-column:1/-1}
+.card.day{grid-column:1/-1;align-items:stretch;gap:0;padding:0;overflow:hidden}
+.day .pic{flex:none;width:min(44%,440px);background:#cfe8ee}
+.day .pic svg{display:block;width:100%;height:100%;object-fit:cover}
+.day .txt{display:flex;flex-direction:column;justify-content:center;gap:4px;padding:clamp(18px,3vw,32px);min-height:230px}
+.day .eyebrow{margin:0}
+.day .t{font-size:clamp(1.45rem,4vw,2rem)}
+.day .n{font-size:1.02rem;max-width:56ch}
+.day .foot{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;margin-top:10px;font-weight:700}
+.day .go{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:8px 18px;border-radius:14px;background:var(--accent);color:var(--on-accent)}
+.day.done .go{background:var(--accent-soft);color:var(--ink)}
+.day .fire{display:inline-flex;align-items:center;gap:5px;color:var(--gold-text)}
+@media(max-width:640px){.card.day{flex-direction:column}.day .pic{width:100%;aspect-ratio:320/150;overflow:hidden}.day .txt{min-height:210px;justify-content:flex-start}}
+
+/* Learning paths */
+.paths{grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr))}
+.paths .sec{align-items:flex-start}
+.paths .n b{color:var(--ink)}
+.pathbar{display:flex;align-items:center;gap:14px;margin:0 0 18px;white-space:nowrap}
+.pathbar .bar{flex:1;height:10px;margin:0}
+.pathbar .bar i{background:var(--c)}
+.steps{display:grid;gap:10px;margin:0;padding:0;list-style:none}
+.steps .ar{flex:none!important;max-width:42%;font-family:var(--font-ar);font-size:1.2rem;line-height:1.7;text-align:right}
+.steps .now{border:2px solid var(--c)}
+.steps .now .n{color:var(--ink);font-weight:700}
+.steps .sec:not(.now,.read) .num{background:var(--paper-2);color:var(--ink)}
+@media(max-width:480px){.steps .ar{display:none}}
+
+/* Questions that come back */
+.ask{padding:clamp(18px,4vw,28px)}
+.ask h2{margin:0 0 14px;font-size:clamp(1.3rem,4.5vw,1.6rem);outline:none}
+.opts{display:grid;gap:10px}
+.opt{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:54px;padding:12px 16px;border:2px solid var(--rule);border-radius:16px;background:var(--paper);color:var(--ink);text-align:start;font-weight:600}
+.opt:not(:disabled):hover{border-color:var(--ink-soft)}
+.opt:disabled{cursor:default}
+.opt.right{border-color:#237a45;background:#237a45;color:#fff}
+.opt.wrong{border-color:var(--orange)}
+.opt.off{color:var(--ink-soft)}
+.say{margin:16px 0 0}
+.end p{margin:0;color:var(--ink-soft)}
+
 /* Song page */
 .sections{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
 .sec{--ct:color-mix(in oklab,var(--c) 100%,white 0%);display:flex;align-items:center;gap:14px;padding:14px;border:1px solid var(--rule);border-radius:18px;background:var(--sheet);color:var(--ink);text-decoration:none;transition:border-color .15s,transform .12s}

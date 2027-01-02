@@ -317,7 +317,7 @@
   sheetBody.addEventListener('click',function(e){
     var b=e.target.closest('[data-read]'); if(!b){return}
     var id=b.getAttribute('data-read'), R=readSet();
-    if(R[id]===1){delete R[id]}else{R[id]=1}
+    if(R[id]===1){delete R[id]}else{R[id]=1;window.Seerah.storyDone(id)}
     try{localStorage.setItem('sahabaRead',JSON.stringify(R))}catch(err){}
     b.outerHTML=readBtn(id);
     window.dispatchEvent(new Event('sahaba-read'));
@@ -499,10 +499,18 @@
     });
   }
   var pageTitle=document.title;
+  /* A story opened from the home page, a learning path or the questions (?from=…) goes back there when it is closed. */
+  function cameFrom(){var m=/[?&]from=(today|questions|path-[a-z-]+)(&|$)/.exec(location.search);return m&&m[1]}
+  function goBack(){
+    var f=cameFrom();
+    if(!history.state&&history.length>1&&document.referrer.indexOf(location.origin+'/')===0){history.back()}
+    else{location.replace(f==='today'?'/':'/#'+f)}
+  }
   function closeStory(){if(storyEl.open){storyEl.close()}}
   storyEl.addEventListener('close',function(){
     stopSpeak(); document.title=pageTitle;
     if(!location.hash){return}
+    if(cameFrom()){goBack();return}
     if(history.state&&history.state.story){history.back()}else{history.replaceState(null,'',location.pathname)}
   });
   function fromAddress(){
@@ -513,6 +521,7 @@
     openStory(p.id,last&&last.id===p.id&&last.page+1<last.of?last.page:0,true);
   }
   window.addEventListener('popstate',fromAddress);
+  window.addEventListener('pageshow',function(e){if(e.persisted){fromAddress()}});
   function lvlButtons(){
     var b=storyEl.querySelectorAll('[data-lvl]');
     for(var i=0;i<b.length;i++){b[i].setAttribute('aria-pressed',String(b[i].getAttribute('data-lvl')===ST.level))}
@@ -613,7 +622,7 @@
     sPrev.disabled=ST.page===0;
     sNext.textContent=ST.page===ST.pages.length-1?'Finish':'Next';
     /* Reaching the last page counts as having read the story. */
-    if(ST.page===ST.pages.length-1&&ST.id!=='prophet'){var R=readSet();if(R[ST.id]!==1){R[ST.id]=1;try{localStorage.setItem('sahabaRead',JSON.stringify(R))}catch(e){}window.dispatchEvent(new Event('sahaba-read'))}}
+    if(ST.page===ST.pages.length-1&&ST.id!=='prophet'){window.Seerah.storyDone(ST.id);var R=readSet();if(R[ST.id]!==1){R[ST.id]=1;try{localStorage.setItem('sahabaRead',JSON.stringify(R))}catch(e){}window.dispatchEvent(new Event('sahaba-read'))}}
   }
   function goPage(n){stopSpeak();ST.page=Math.max(0,Math.min(ST.pages.length-1,n));ST.msg='';renderStory(true)}
 
@@ -629,7 +638,7 @@
     var act=a.getAttribute('data-act'), d=STORY[ST.id];
     if(act==='listen'){speakNow(ST.speak)}
     else if(act==='from'){stopSpeak();openStory(a.getAttribute('data-id'),Number(a.getAttribute('data-i'))+1)}
-    else if(act==='timeline'){var yr=Number(a.getAttribute('data-v'));storyEl.addEventListener('close',function(){setTimeout(function(){if(!wide.matches){closeSheet()}goYear(yr,true)},60)},{once:true});closeStory()}
+    else if(act==='timeline'){history.replaceState(history.state,'',location.pathname+location.hash);var yr=Number(a.getAttribute('data-v'));storyEl.addEventListener('close',function(){setTimeout(function(){if(!wide.matches){closeSheet()}goYear(yr,true)},60)},{once:true});closeStory()}
     else if(act==='opt'){ST.quiz[Number(a.getAttribute('data-q'))]=Number(a.getAttribute('data-o'));renderStory(false)}
     else if(act==='resetquiz'){ST.quiz={};renderStory(true)}
     else if(act==='ord'){
