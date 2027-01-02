@@ -6,261 +6,280 @@
  "died": 9,
  "noAge": true,
  "rad": "رضي الله عنه",
- "pages": "124–131",
+ "src": "From Sahih al-Bukhari, Sahih Muslim, the Sira of Ibn Hisham, al-Tabaqat of Ibn Sa'd, al-Isabah and Fath al-Bari, with tales from the old books of literature",
+ "tnote": "Written from the classical books, in simple words: Sahih al-Bukhari (4351 and 7432), Sahih Muslim (1064), the Sira of Ibn Hisham (volume 2, pages 577–578), Fath al-Bari (volume 8, page 68), al-Isti'ab (volume 2, page 559), al-Isabah (volume 2, pages 48 and 513–515), al-Tabaqat of Ibn Sa'd (al-Khanji edition, volume 6, pages 212–213) and Tafsir al-Baghawi (volume 3, page 15). Only the hadith about the gold is fully sound. What the Prophet ﷺ said about him, and the story of the fever, come from Ibn Ishaq, without a full chain. The report about hunting is weak. The tale of the lost boy is from a book of literature, not hadith, and its chain is broken: Sharh Shawahid al-Mughni (volume 1, page 484). The books differ about his death: most say on the way home from Madinah, but some say in the time of Umar. They do not say when he was born.",
  "cover": {
   "art": "zk_cover",
-  "kid": "Meet Zayd al-Khayr! Before Islam, people called him Zayd al-Khayl, Zayd of the horses, because he was such a famous horseman of the tribe of Tayy. When he became Muslim, the Prophet ﷺ gave him a better name: Zayd al-Khayr, Zayd of the good. The book begins with these words: {q} Here are two pictures of him: one before Islam, and one after. Come and follow his story, one scene at a time.",
-  "adult": "The book opens with the words: {q} Here are two pictures of a great Companion: the hand of the Jahiliyya drew the first, and the fingertips of Islam made the second beautiful. That Companion is Zayd al-Khayl, as people called him in his Jahiliyya, and Zayd al-Khayr, as the noble Messenger called him after his Islam. The book gives no year for his birth, so this story does not show his age.",
+  "quotes": [],
+  "kid": "Meet Zayd al-Khayr! He was a chief, a poet and a great horseman. People called him Zayd of the horses. Then the Prophet ﷺ gave him a better name. Come and follow his story.",
+  "adult": "Zayd ibn Muhalhil was the chief of Tayy, a big tribe of Arabia. He was known as Zayd al-Khayl, Zayd of the horses. When he became Muslim, the Prophet ﷺ changed one letter and called him Zayd al-Khayr, Zayd of goodness.",
   "facts": [
-   "Of the tribe of Tayy",
-   "A famous horseman and poet",
-   "Renamed by the Prophet ﷺ",
-   "Book pages 124–131"
-  ],
-  "quotes": [
-   {
-    "ar": "الناس معادن، خيارهم في الجاهلية خيارهم في الإسلام",
-    "en": "People are like mines: the best of them before Islam are the best of them in Islam.",
-    "by": "The Prophet ﷺ (a hadith in al-Bukhari and Muslim), at the start of the chapter"
-   }
+   "Chief of the tribe of Tayy",
+   "A horseman and a poet",
+   "Given a new name by the Prophet ﷺ",
+   "Came to Madinah in 9 AH"
   ]
  },
  "scenes": [
   {
    "v": -20,
-   "when": "About 40 BH to 9 AH (worked out: before Islam; the book gives no year)",
-   "pg": "124–126",
-   "title": "A stranger in the tent",
-   "art": "zk_tent",
-   "kid": "An old man from the tribe of Banu Amir told this story. A terrible year came, with no rain, and their crops and animals died. One man of his tribe took his family to al-Hirah, in Iraq, and left them there, promising not to come back until he had money for them, or died trying. He walked for days, until one night he came to a big leather tent, with a young horse tied up beside it. He planned to take the horse, but a voice called out: Leave it and save yourself! So he left it. After seven days he came to a place where camels rested at night, with a great tent beside it. Inside sat a very old man. The stranger crept in and sat behind him without being noticed. At sunset a huge horseman rode up, with two servants and about a hundred camels. The horseman told a servant to milk a camel for the old man. The old man drank a sip or two, and the stranger crept up, took the bowl, and quietly drank the rest. The servant came back and said: Master, he drank it all! The horseman was happy. Then a sheep was cooked, and the horseman fed the old man with his own hands. Everyone went to sleep.",
-   "adult": "As for the first picture, the books of literature tell it. Al-Shaybani related from an old man of Banu Amir, who said: a year of drought struck us, in which crops and udders were destroyed. A man of ours went out with his family to al-Hirah (a city in Iraq between Najaf and Kufa) and left them there, saying to them: wait for me here until I come back to you; and he swore he would not return to them unless he had earned them wealth, or died. Then he took provisions and walked all his day, until when night came he found a tent in front of him, and near it a hobbled colt. He said: this is the first of the spoils; and he went to it and began undoing its hobble, and as soon as he was about to ride it he heard a voice calling him: leave it, and take your life as your gain. So he left it and went on. Then he walked seven days until he reached a place where camels came to rest at night, and beside it a great tent with a dome of leather, which showed wealth and good living. The man said to himself: this resting place must have camels, and this tent must have people. Then he looked into the tent, the sun being near setting, and found a very old man in the middle of it, and sat behind him without his noticing. It was only a little while before the sun set, and a horseman came, the like of whom in size and stature had never been seen, riding a tall horse, with two servants walking on his right and left, and with him about a hundred camels, in front of them a great stallion. The stallion knelt, and the she-camels knelt around it. Here the horseman said to one of his servants: milk this (pointing to a fat she-camel) and give the old man to drink. He milked it until he had filled the bowl, put it in front of the old man and stepped away. The old man drank a mouthful or two and left it. The man said: so I crept towards it, took the bowl and drank all that was in it. The servant came back and took the bowl and said: master, he has drunk it all. The horseman was glad and said: milk this one (pointing to another she-camel), and put the bowl in front of the old man. He did as he was told, and the old man drank one mouthful and left it; I took it and drank half of it, disliking to drink all of it so as not to stir suspicion in the horseman. Then the horseman ordered his second servant to slaughter a sheep; he did, and the horseman went to it, roasted some of it for the old man and fed him with his own hands until he was full, then he and his servants began to eat. It was not long before they all lay down in their beds and slept deeply, snoring.",
-   "word": [
-    "Karam",
-    "Generosity: giving freely and kindly."
-   ],
-   "think": "The horseman cared for the old man with his own hands. What does that tell us about him?"
-  },
-  {
-   "v": -19,
-   "when": "About 40 BH to 9 AH (worked out: before Islam; the book gives no year)",
-   "pg": "126–128",
-   "title": "Three arrows in a knot",
-   "art": "zk_bow",
+   "when": "In the land of Tayy, before Islam",
+   "title": "Zayd of the horses",
+   "art": "zk_cover",
+   "ssrc": "Fath al-Bari 8/68; Simt al-La'ali 1/60; al-Isti'ab 2/559; al-Isabah 2/514",
    "quotes": [
     {
-     "ar": "والله لو كانت هذه الإبل لي لسلمتها إليك، ولكنها لأخت من أخواتي... فأقم عندنا أياماً، فإني على وشك غارة قد أغنم منها",
-     "en": "By Allah, if these camels were mine, I would hand them over to you. But they belong to one of my sisters... So stay with us a few days, for I am about to go on a raid, and I may win some camels in it.",
-     "by": "Zayd al-Khayl, to the stranger"
+     "ar": "وَقِيلَ لَهُ: زَيْدُ الْخَيْلِ لِكَرَائِمِ الْخَيْلِ الَّتِي كَانَتْ لَهُ",
+     "en": "He was called Zayd of the horses, because of the fine horses that he had.",
+     "by": "Ibn Hajar (Fath al-Bari 8/68)"
     }
    ],
-   "kid": "In the night, the stranger untied the great stallion, rode off on it, and all the camels followed. He travelled all night and all morning. Then he saw something far behind him, like a big eagle. It came closer and closer, and it was the horseman, coming for his camels! The stranger made the stallion kneel, put an arrow to his bow, and told the horseman to stay back. The horseman said: Untie the stallion. He said: No! I left hungry women behind in al-Hirah, and I swore not to go back without wealth, or die. The horseman said: Then you are a dead man. Untie it. He refused again. The horseman said: The stallion's rope has three knots in it. Which one do you want my arrow in? He pointed to the middle one. The horseman shot an arrow right into the middle knot, as if he had placed it there with his hand, and then into the second and the third. So the stranger put his arrows away and gave up. The horseman took his sword and bow and said: Ride behind me. What do you think I will do to you? The stranger said: The worst. The horseman asked: Do you think I would hurt you, when you shared Muhalhil's drink and food with him last night? (Muhalhil was his father.) When the stranger heard that name, he asked: Are you Zayd al-Khayl? He said: Yes. And he said: {q} Three days later he raided the tribe of Banu Numayr and won about a hundred camels, and gave them all to the stranger, and sent men to guard him all the way home to al-Hirah.",
-   "adult": "At that I went to the stallion, undid its hobble and rode it; it set off, and the camels followed it. I walked my night through, and when the day dawned I looked in every direction and saw no one following me, so I pushed on until the day was well up. Then I turned and there was something like an eagle or a big bird, and it kept coming closer until I could make it out: a horseman on a horse, and it kept coming towards me until I knew it was my host come looking for his camels. At that I hobbled the stallion, took an arrow from my quiver, set it on my bow, put the camels behind me, and the horseman stopped far off and said to me: untie the stallion's hobble. I said: never. I have left behind me hungry women in al-Hirah, and I swore I would not return to them unless I had wealth or died. He said: you are a dead man; untie the stallion's hobble, may you have no father. I said: I will not untie it. He said: woe to you, you are deceived. Then he said: let down the stallion's rein (it had three knots in it), and asked me in which knot I wanted him to put the arrow. I pointed to the middle one; he shot the arrow and put it in it as if he had placed it with his hand; then he hit the second and the third. At that I returned my arrow to my quiver and stood surrendering. He came near me, took my sword and my bow, and said: ride behind me. I rode behind him. He said: what do you think I will do to you? I said: the worst. He said: and why?! I said: because of what I did to you, and the trouble I brought on you, and Allah has given you victory over me. He said: do you think I would do you harm, when you shared Muhalhil (meaning his father) in his drink and food, and kept him company that night?!!! When I heard the name Muhalhil, I said: are you Zayd al-Khayl? He said: yes. I said: be the best of captors. He said: no harm on you; and went with me to his place and said: {q} It was only three days before he raided Banu Numayr and took about a hundred she-camels, and gave them all to me, and sent men with me from his side to protect me until I reached al-Hirah.",
+   "kid": "Zayd was the chief of his tribe, Tayy. Most people there had only one or two horses, but Zayd had many! {q} One was called al-Hattal and another was called al-Ward. Zayd was very tall. He was brave and generous, and he made poems too.",
+   "adult": "Zayd ibn Muhalhil was of Banu Nabhan, a branch of Tayy. {q} One scholar says that others of his people had a horse or two, while Zayd had many, and he names six of them from Zayd's own poems, such as al-Hattal, al-Kumayt and al-Ward. The books call him a good poet, a fine speaker, brave and generous. It is told that he was so tall that his feet touched the ground when he rode.",
    "word": [
-    "Sakha'",
-    "Being openhanded: giving a lot, happily."
+    "Chief",
+    "The leader of a tribe."
    ],
-   "think": "The stranger tried to steal from Zayd, but Zayd gave him a hundred camels. Why do you think he did that?"
+   "think": "If you had a horse, what would you call it?",
+   "pg": ""
   },
   {
-   "v": 9,
-   "when": "About 9 AH (worked out: the year of delegations; the book gives no year)",
-   "pg": "128–129",
-   "title": "Better for you than al-Uzza",
-   "art": "su_quba",
-   "quotes": [
-    {
-     "ar": "إني خير لكم من العزى، ومن كل ما تعبدون... إني خير لكم من الجمل الأسود الذي تعبدونه من دون الله",
-     "en": "I am better for you than al-Uzza, and everything you worship... I am better for you than the black camel that you worship instead of Allah.",
-     "by": "The Prophet ﷺ · from the books of Seerah; no sound hadith found"
-    },
-    {
-     "ar": "إني لأرى رجلاً ليملكن رقاب العرب، والله لا أجعلنه يملك رقبتي أبداً",
-     "en": "I can see a man who will rule over the necks of the Arabs. By Allah, I will never let him rule over my neck.",
-     "by": "Zurr ibn Sadus, who came with Zayd · from the books of Seerah; no sound hadith found"
-    }
-   ],
-   "kid": "Zayd al-Khayl was a brave chief of the tribe of Tayy. When news of the Prophet ﷺ reached Zayd, he got his camel ready and invited the leaders of his people to visit Madinah and meet the Prophet ﷺ. A big group of the tribe of Tayy rode with him. When they reached Madinah, they went to the mosque and made their camels kneel at its door. The Prophet ﷺ was giving a speech to the Muslims from the minbar. His words amazed the visitors, and they were amazed too at how the Muslims hung on his every word. When the Prophet ﷺ saw them, he said to the Muslims: {q} His words touched Zayd and his companions in different ways. Some accepted the truth, and some turned away proudly. One of them, Zurr ibn Sadus, felt jealous and afraid when he saw the Prophet ﷺ standing there, with believers' hearts all around him. He said to his companions: {q} And he went off to Sham and became a Christian.",
-   "adult": "Zayd al-Khayl was a chief of the tribe of Tayy, famous for his courage. The books of the Sirah tell how he came to Islam. When news of the Prophet ﷺ reached Zayd al-Khayl, and he had learned something of what he called to, he prepared his mount and called the great men of his people to visit Yathrib and meet the Prophet ﷺ. A great delegation of Tayy rode with him, among them Zurr ibn Sadus, Malik ibn Jubayr, Amir ibn Juwayn and others. When they reached Madinah, they headed for the noble Prophet's mosque and made their mounts kneel at its door. It happened that as they went in, the Messenger of Allah ﷺ was giving a speech to the Muslims from the minbar; his words amazed them and stunned them, as did the Muslims' attachment to him, their attention to him and how moved they were by what he said. When the Messenger ﷺ saw them, he said, addressing the Muslims: {q} The Messenger's words fell on Zayd al-Khayl and those with him in two different ways: some answered the truth and came towards it, and some turned away from it and were too proud for it. Some went to the Fire, and some to Paradise. As for Zurr ibn Sadus, as soon as he saw the Messenger of Allah ﷺ in his splendid stand, surrounded by believing hearts and the eyes of the faithful upon him, envy crept into his heart and fear filled his chest, and he said to those with him: {q} Then he went to the lands of Sham, shaved his head and became a Christian.",
+   "v": -15,
+   "when": "Before Islam",
+   "title": "A boy on his own",
+   "art": "ah_camel",
+   "ssrc": "Sharh Shawahid al-Mughni 1/484, from al-Qali",
+   "quotes": [],
+   "kid": "It is told that some boys went out to pick wild food, and they left one boy behind. His name was Bujayr. Zayd found him and asked who he was. Then he put the boy on a camel and sent him home to his father. His father was Zuhayr, a famous poet. He sent Zayd a fine horse to say thank you!",
+   "adult": "This is a tale from the books of literature. Bujayr, the young son of the poet Zuhayr, was left behind by the other boys while they gathered wild food. Zayd came upon him and asked who he was. The boy was from another people, but Zayd set him on a camel and sent him back to his father. Zuhayr wondered how he could repay him, and sent him a fine horse. Later, Zayd said in a poem that he did not want to spoil Zuhayr's kindness.",
    "word": [
-    "Hasad",
-    "Jealousy: being upset that someone else has something good."
+    "Safe",
+    "Away from danger."
    ],
-   "think": "Zurr turned away from the truth because he was jealous. How can jealousy stop us from doing what is right?"
+   "think": "What can you do if you see a child who is lost?",
+   "pg": ""
   },
   {
    "v": 9,
-   "when": "About 9 AH",
-   "pg": "129–130",
-   "title": "Zayd of the good",
-   "art": "ai_cushion",
+   "when": "In Madinah, 9 AH",
+   "title": "The chief comes to Madinah",
+   "art": "ai_camels",
+   "ssrc": "The Sira of Ibn Hisham 2/577; al-Tabaqat of Ibn Sa'd 1/243 and 6/213",
    "quotes": [
     {
-     "ar": "من أنت؟",
-     "en": "Who are you?",
-     "by": "The Prophet ﷺ · from the books of Seerah; no sound hadith found"
-    },
-    {
-     "ar": "بل أنت زيد الخير، لا زيد الخيل. الحمد لله الذي جاء بك من سهلك وجبلك، ورقق قلبك للإسلام",
-     "en": "No: you are Zayd al-Khayr, not Zayd al-Khayl. Praise be to Allah, who brought you from your plains and your mountains, and softened your heart to Islam.",
-     "by": "The Prophet ﷺ · from the books of Seerah; no sound hadith found"
-    },
-    {
-     "ar": "يا زيد، ما وصف لي رجل قط ثم رأيته إلا كان دون ما وصف به إلا أنت",
-     "en": "Zayd, no man has ever been described to me, and then I saw him, without his being less than what was said about him, except you.",
-     "by": "The Prophet ﷺ · from the books of Seerah; no sound hadith found"
-    },
-    {
-     "ar": "أعطني يا رسول الله ثلاثمائة فارس، وأنا كفيل لك بأن أغير بهم على بلاد الروم، وأنال منهم",
-     "en": "Give me three hundred horsemen, O Messenger of Allah, and I promise you I will raid the lands of the Romans with them and win against them.",
-     "by": "Zayd al-Khayr"
-    },
-    {
-     "ar": "لله درك يا زيد... أي رجل أنت؟!",
-     "en": "How excellent you are, Zayd... What a man you are!",
-     "by": "The Prophet ﷺ · from the books of Seerah; no sound hadith found"
+     "ar": "وَعَرَضَ عَلَيْهِمْ رَسُولُ اللَّهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ الْإِسْلَامَ، فَأَسْلَمُوا، فَحَسُنَ إسْلَامُهُمْ",
+     "en": "The Messenger of Allah ﷺ offered them Islam, and they became Muslims, and they were good Muslims.",
+     "by": "Ibn Ishaq (Ibn Hisham 2/577)"
     }
    ],
-   "kid": "As for Zayd, as soon as the Prophet ﷺ finished his speech, he stood up among the Muslims. He was one of the most handsome men, and so tall that when he rode a horse his feet nearly touched the ground. He called out in his strong, clear voice: Muhammad, I bear witness that there is no god but Allah, and that you are the Messenger of Allah. The Prophet ﷺ turned to him and asked: {q} He said: I am Zayd al-Khayl, son of Muhalhil. The Prophet ﷺ said: {q} So from then on he was known as Zayd al-Khayr, Zayd of the good. The Prophet ﷺ took him home, with Umar ibn al-Khattab and some other companions. When they arrived, the Prophet ﷺ threw Zayd a cushion to lean on. Zayd felt it was too great an honour to lean on a cushion in front of the Prophet ﷺ, and gave it back. The Prophet ﷺ gave it to him again, three times. When they were settled, the Prophet ﷺ said: {q} Then Zayd turned to the Prophet ﷺ and said: {q} The Prophet ﷺ was impressed by his courage and said: {q} All of Zayd's companions from his tribe then became Muslim too.",
-   "adult": "As for Zayd and the others, they had another affair. As soon as the Messenger ﷺ finished his speech, Zayd al-Khayl stood among the gathering of the Muslims. He was one of the most handsome of men and most complete in build, and so tall that he would ride a horse and his feet would drag along the ground as if he were riding a donkey. He stood with his slender stature and raised his strong, clear voice and said: Muhammad, I bear witness that there is no god but Allah and that you are the Messenger of Allah. The noble Messenger turned to him and said: {q} He said: I am Zayd al-Khayl, son of Muhalhil. The Messenger of Allah ﷺ said to him: {q} And after that he was known as Zayd al-Khayr. Then the Messenger ﷺ went with him to his house, with Umar ibn al-Khattab and a group of the Companions. When they reached the house, the Messenger of Allah ﷺ threw Zayd a cushion to lean on, but Zayd felt it too great a thing to lean on it in the presence of the Messenger, and gave the cushion back; and the Messenger kept giving it back to him, three times. When they had settled in their places, the Messenger said to Zayd al-Khayr: {q} Then he turned to the Prophet ﷺ and said: {q} The noble Messenger thought highly of his ambition and said to him: {q} Then all who had come with Zayd from his people became Muslim.",
+   "kid": "In the ninth year, many tribes sent people to meet the Prophet ﷺ. Zayd came with the men of Tayy. He was their leader. They talked with the Prophet ﷺ. {q}",
+   "adult": "A group from Tayy came to Madinah, with Zayd as their chief. It is told that there were fifteen of them, and that they tied their camels in the yard of the mosque and went in. {q} It is also told that Zayd praised Allah and said he had never seen better manners than those the Prophet ﷺ called people to. He wondered how they had ever worshipped a stone.",
+   "word": [
+    "Delegation",
+    "A group sent to speak for their people."
+   ],
+   "think": "What would you like to ask if you visited Madinah then?",
+   "pg": ""
+  },
+  {
+   "v": 9,
+   "when": "In Madinah",
+   "title": "A better name",
+   "art": "zt_scrolls",
+   "ssrc": "The Sira of Ibn Hisham 2/577; Tafsir al-Baghawi 3/15",
+   "quotes": [
+    {
+     "ar": "مَا ذُكِرَ لِي رَجُلٌ مِنْ الْعَرَبِ بِفَضْلِ، ثُمَّ جَاءَنِي، إلَّا رَأَيْتُهُ دُونَ مَا يُقَالُ فِيهِ، إلَّا زَيْدَ الْخَيْلِ: فَإِنَّهُ لَمْ يَبْلُغْ كُلَّ مَا كَانَ فِيهِ",
+     "en": "No man of the Arabs was praised to me and then came to me, but I found him less than what was said about him, except Zayd al-Khayl. What was said about him did not tell all the good that was in him.",
+     "by": "The Prophet ﷺ, as it is told (Ibn Hisham 2/577)"
+    },
+    {
+     "ar": "ثُمَّ سَمَّاهُ رَسُولُ اللَّهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ زَيْدَ الْخَيْرِ",
+     "en": "Then the Messenger of Allah ﷺ named him Zayd al-Khayr.",
+     "by": "Ibn Ishaq (Ibn Hisham 2/577)"
+    }
+   ],
+   "kid": "The Prophet ﷺ had heard good things about Zayd. When they met, he said: {q} {q} In Arabic only one letter changed, but now his name meant Zayd of goodness! The Prophet ﷺ also gave him land called Fayd, and had it written down for him.",
+   "adult": "Ibn Ishaq heard from men of Tayy that the Prophet ﷺ said: {q} {q} Khayl means horses and khayr means goodness, so only the last letter changed. He also gave him the land of Fayd and other lands, and had a letter written for him. A weak report adds that Zayd and Adi ibn Hatim told the Prophet ﷺ that their people hunted with dogs and falcons, and asked what was allowed.",
    "word": [
     "Khayr",
-    "Good. The Prophet ﷺ changed his name from Zayd of the horses to Zayd of the good."
+    "The Arabic word for goodness."
    ],
-   "think": "The Prophet ﷺ gave Zayd a better name. Why do good names matter?"
+   "think": "What good word would you like people to use for you?",
+   "pg": ""
   },
   {
    "v": 9,
-   "when": "About 9 AH",
-   "pg": "130–131",
-   "title": "I will not fight a Muslim",
-   "art": "su_road",
+   "when": "In Madinah (the hadith does not give the year)",
+   "title": "Gold from Yemen",
+   "art": "su_cover",
+   "ssrc": "Sahih al-Bukhari 4351 and 7432; Sahih Muslim 1064",
    "quotes": [
     {
-     "ar": "أي رجل هذا!؟ كم سيكون له من الشأن لو سلم من وباء المدينة!!",
-     "en": "What a man this is! How great he would become, if only he stays safe from the sickness of Madinah!!",
-     "by": "The Prophet ﷺ · from the books of Seerah; no sound hadith found"
+     "ar": "إِنَّمَا أَتَأَلَّفُهُمْ",
+     "en": "I only do this to bring their hearts close.",
+     "by": "The Prophet ﷺ (Sahih al-Bukhari 7432)"
     },
     {
-     "ar": "جنبوني بلاد قيس، فقد كانت بيننا حماسات من حماقات الجاهلية، ولا والله لا أقاتل مسلماً حتى ألقى الله عز وجل",
-     "en": "Keep me away from the lands of Qays. There were old fights between us, from the foolishness of the time before Islam. And by Allah, I will not fight a Muslim until I meet Allah, the Mighty and Majestic.",
-     "by": "Zayd al-Khayr"
+     "ar": "أَلَا تَأْمَنُونِي وَأَنَا أَمِينُ مَنْ فِي السَّمَاءِ، يَأْتِينِي خَبَرُ السَّمَاءِ صَبَاحًا وَمَسَاءً",
+     "en": "Will you not trust me, when I am trusted by the One who is above the heaven? News from heaven comes to me morning and evening.",
+     "by": "The Prophet ﷺ (Sahih al-Bukhari 4351)"
     }
    ],
-   "kid": "When Zayd and his companions set off home to Najd, the Prophet ﷺ said goodbye to him and said: {q} At that time, there was a fever spreading in Madinah, and as soon as Zayd left, he caught it. He said to those with him: {q} Zayd carried on towards his family's land in Najd, even though the fever got worse hour by hour. He wished he could meet his people, and that Allah would write Islam for them through him. He was racing against death, and death was racing him, and death won. He breathed his last on the way. There was not enough time between his becoming Muslim and his death for him to do anything wrong.",
-   "adult": "When Zayd set out to return, he and those with him, to their homes in Najd, the Prophet ﷺ said goodbye to him and said: {q} Madinah was then struck with fever, and as soon as Zayd al-Khayr left it, it struck him. He said to those with him: {q} Zayd al-Khayr went on his way towards the homes of his family in Najd, though the attacks of fever grew harder on him hour after hour; for he wished to meet his people, and that Allah would write Islam for them at his hands. He began racing death, and death raced him; but it overtook him, and he breathed his last on part of his way. There was no room between his Islam and his death for him to fall into any sin.",
+   "kid": "Ali was in Yemen, and he sent some gold to the Prophet ﷺ. It still had earth on it! The Prophet ﷺ shared it between four chiefs, and Zayd was one of them. Some people asked why they did not get any. The Prophet ﷺ said: {q} And he said: {q}",
+   "adult": "Ali sent a piece of gold from Yemen in a leather hide, not yet cleaned of its earth. The Prophet ﷺ shared it between four leaders: Uyaynah, al-Aqra', Alqamah and Zayd. Some of Quraysh and the Ansar felt that the chiefs of Najd were being given gifts and they were left out. He explained: {q} And when he heard that someone had said they had more right to it, he said: {q}",
    "word": [
-    "Ukhuwwa",
-    "Brotherhood: all Muslims are brothers and sisters."
+    "Trust",
+    "To believe that someone is honest and will do what is right."
    ],
-   "think": "Zayd promised never to fight a Muslim, even if they had old quarrels. Why is it important to leave old fights behind?"
+   "think": "How can a gift bring hearts close?",
+   "pg": ""
+  },
+  {
+   "v": 9,
+   "when": "On the road home to Najd",
+   "title": "The fever on the road",
+   "art": "su_road",
+   "ssrc": "The Sira of Ibn Hisham 2/577–578; Fath al-Bari 8/68; al-Isti'ab 2/559",
+   "quotes": [
+    {
+     "ar": "فَلَمَّا انْتَهَى مِنْ بَلَدِ نَجْدٍ إلَى مَاءٍ مِنْ مِيَاهِهِ، يُقَالُ لَهُ فَرَدَةَ، أَصَابَتْهُ الْحُمَّى بِهَا فَمَاتَ",
+     "en": "When he came to one of the waters of Najd, called Fardah, the fever took hold of him there, and he died.",
+     "by": "Ibn Ishaq (Ibn Hisham 2/578)"
+    }
+   ],
+   "kid": "Zayd set off for home. There was a fever in Madinah in those days, and the Prophet ﷺ had spoken about it when Zayd left. Zayd became ill on the way. {q} He did not reach his people, but he had met the Prophet ﷺ and become a Muslim. May Allah be pleased with him.",
+   "adult": "Ibn Ishaq tells that when Zayd left, the Prophet ﷺ spoke of whether he would be saved from the fever of Madinah. {q} In his last lines of poetry he asked if his people would ride on in the morning and leave him behind in a tent at Fardah. Ibn Hajar also says that he died while the Prophet ﷺ was alive. Others say that he lived until the end of Umar's time. Allah knows best.",
+   "word": [
+    "Fever",
+    "When you are ill and your body is very hot."
+   ],
+   "think": "What kind thing can you do for someone who is ill?",
+   "pg": ""
+  },
+  {
+   "v": 14,
+   "when": "After the Prophet ﷺ",
+   "title": "The sons of Zayd",
+   "art": "sd_river",
+   "ssrc": "al-Isti'ab 2/559; al-Isabah 2/48, 4/404 and 6/164; al-Tabaqat of Ibn Sa'd 6/213",
+   "quotes": [],
+   "kid": "Zayd had brave sons. Muknif and Hurayth had met the Prophet ﷺ too. When some tribes turned away from Islam, the two brothers stayed true and helped Khalid ibn al-Walid. Their brother Urwah was at the great battle of al-Qadisiyyah. He made poems, just like his father!",
+   "adult": "Zayd was called Abu Muknif after his eldest son. Muknif and Hurayth became Muslims and were Companions, and they stood with Khalid ibn al-Walid when some of the tribes turned back after the death of the Prophet ﷺ. Another son, Urwah, was at al-Qadisiyyah in the time of Umar, and spoke of it in his poetry. Hurayth was a poet too.",
+   "word": [
+    "True",
+    "Keeping to what is right, even when others leave it."
+   ],
+   "think": "What good thing have you learned from your family?",
+   "pg": ""
   }
  ],
  "lessons": [
   {
-   "t": "Good people stay good",
-   "d": "Zayd was generous before Islam, and even better after."
+   "t": "Be known for goodness",
+   "d": "The Prophet ﷺ named him Zayd of goodness."
   },
   {
-   "t": "Answer wrong with generosity",
-   "d": "He gave a hundred camels to the man who stole his."
+   "t": "Help a child who is alone",
+   "d": "It is told that Zayd sent a lost boy safely home."
   },
   {
-   "t": "Don't let jealousy blind you",
-   "d": "Zurr turned away from the truth out of envy."
+   "t": "Be better than people say",
+   "d": "It is told that there was more good in Zayd than people had said."
   },
   {
-   "t": "Good names matter",
-   "d": "The Prophet ﷺ named him Zayd al-Khayr, Zayd of the good."
+   "t": "Say thank you",
+   "d": "Zuhayr sent a fine horse to thank Zayd for his kindness."
   },
   {
-   "t": "Leave old fights behind",
-   "d": "\"I will not fight a Muslim until I meet Allah.\""
+   "t": "Trust the Prophet ﷺ",
+   "d": "He shared the gold in a wise way, to bring hearts close."
   }
  ],
  "quiz": [
   {
-   "q": "What were people calling Zayd before Islam?",
+   "q": "Why was he called Zayd of the horses?",
    "o": [
-    "Zayd the poor",
-    "Zayd al-Khayl, Zayd of the horses",
-    "Zayd the trader",
-    "Zayd the young"
-   ],
-   "a": 1,
-   "why": "He was a famous horseman."
-  },
-  {
-   "q": "What did Zayd do with his arrows to show his skill?",
-   "o": [
-    "Shot them into the knots of the camel's rope",
-    "Hit a bird",
-    "Hit the moon",
-    "Broke them"
-   ],
-   "a": 0,
-   "why": "Three arrows into three knots."
-  },
-  {
-   "q": "What did the Prophet ﷺ rename him?",
-   "o": [
-    "Abd al-Rahman",
-    "Abdullah",
-    "Zayd al-Khayr, Zayd of the good",
-    "Abu Bakr"
+    "He sold horses in Makkah",
+    "He was afraid of horses",
+    "He had many fine horses",
+    "He drew pictures of horses"
    ],
    "a": 2,
-   "why": "No: you are Zayd al-Khayr, not Zayd al-Khayl."
+   "why": "Ibn Hajar says it was because of the fine horses that he had."
   },
   {
-   "q": "What did Zayd do with the Prophet's ﷺ cushion?",
+   "q": "Which tribe was Zayd the chief of?",
    "o": [
-    "Slept on it",
-    "Took it home",
-    "Sat on it at once",
-    "Gave it back out of respect"
-   ],
-   "a": 3,
-   "why": "The Prophet ﷺ gave it to him three times."
-  },
-  {
-   "q": "What did Zayd promise on his way home?",
-   "o": [
-    "Never to fight a Muslim",
-    "To come back soon",
-    "To build a mosque",
-    "To get rich"
+    "Tayy",
+    "Quraysh",
+    "al-Aws",
+    "Daws"
    ],
    "a": 0,
-   "why": "He left the old quarrels of the Jahiliyyah behind."
+   "why": "He came to Madinah as the leader of the men of Tayy."
+  },
+  {
+   "q": "What new name did the Prophet ﷺ give him?",
+   "o": [
+    "Zayd of the camels",
+    "Zayd of the tent",
+    "Zayd of the road",
+    "Zayd of goodness"
+   ],
+   "a": 3,
+   "why": "Zayd al-Khayr means Zayd of goodness."
+  },
+  {
+   "q": "Where did the gold come from?",
+   "o": [
+    "Sham",
+    "Yemen",
+    "Egypt",
+    "Persia"
+   ],
+   "a": 1,
+   "why": "Ali sent it from Yemen."
+  },
+  {
+   "q": "Who were Muknif and Hurayth?",
+   "o": [
+    "Zayd's horses",
+    "Zayd's uncles",
+    "Zayd's sons",
+    "Zayd's teachers"
+   ],
+   "a": 2,
+   "why": "They were his sons, and they were Companions too."
   }
  ],
  "order": [
   {
-   "t": "A stranger in the tent",
+   "t": "Zayd of the horses",
    "y": "Before Islam"
   },
   {
-   "t": "Three arrows in a knot",
-   "y": "Before Islam"
+   "t": "The chief comes to Madinah",
+   "y": "9 AH"
   },
   {
-   "t": "Better for you than al-Uzza",
-   "y": "About 9 AH"
+   "t": "A better name",
+   "y": "9 AH"
   },
   {
-   "t": "Zayd of the good",
-   "y": "About 9 AH"
+   "t": "The fever on the road",
+   "y": "On the way home"
   },
   {
-   "t": "I will not fight a Muslim",
-   "y": "About 9 AH"
+   "t": "The sons of Zayd",
+   "y": "After the Prophet ﷺ"
   }
  ],
  "orderShow": [
-  2,
-  4,
-  0,
   3,
+  0,
+  4,
+  2,
   1
  ]
 }

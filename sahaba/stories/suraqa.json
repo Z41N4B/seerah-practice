@@ -6,287 +6,408 @@
  "died": 24,
  "noAge": true,
  "rad": "رضي الله عنه",
- "pages": "438–447",
+ "src": "From Sahih al-Bukhari, Sahih Muslim, Musnad Ahmad, the Sira of Ibn Hisham and other classical books",
+ "tnote": "Written from the classical books, in simple words: Sahih al-Bukhari (2505, 3615, 3652, 3906, 3908 and 3911), Sahih Muslim (1218 and 2009), Musnad Ahmad (17581, 17587 and 17588), the Sira of Ibn Hisham (volume 1, pages 489–490), Usd al-Ghabah (volume 2, page 414), al-Isti'ab (volume 2, pages 581–582), al-Isabah (volume 3, pages 35–36), al-Sunan al-Kubra of al-Bayhaqi (volume 13, page 315) and al-Bidayah wa al-Nihayah of Ibn Kathir (volume 4, pages 460–463 and volume 10, pages 17–18). The chase is in al-Bukhari and Muslim. His meeting with the Prophet ﷺ at al-Ji'ranah comes from Ibn Ishaq, with a good chain. The verses to Abu Jahl come without a full chain. The story of Umar and the bracelets of Kisra comes only through broken chains, and no sound chain says that the Prophet ﷺ promised them to him. The books do not say when he was born. Most say that he died in 24 AH, and some say that it was after the time of Uthman.",
  "cover": {
   "art": "sq_cover",
-  "kid": "Meet Suraqah ibn Malik! He was a famous horseman and tracker of the tribe of Banu Mudlij. When the Prophet ﷺ left Makkah for Madinah, Quraysh offered a hundred camels to whoever caught him, and Suraqah set off to win them. But on that ride, something happened that he never forgot. Come and follow his story, one scene at a time.",
-  "adult": "Suraqah ibn Malik al-Mudliji was one of the famous horsemen of his people, expert at following tracks. The book gives no year for his birth or his death, so this story does not show his age.",
+  "quotes": [],
+  "kid": "Meet Suraqah ibn Malik! He chased the Prophet ﷺ to win a big prize. By the end of that day, he was keeping him safe. Come and follow his story.",
+  "adult": "Suraqah ibn Malik was a horseman of Banu Mudlij, a people known for reading tracks. He set out to catch the Prophet ﷺ on the Hijra and ended the same day guarding his road. Years later he became Muslim.",
   "facts": [
    "A horseman of Banu Mudlij",
-   "Chased the Prophet ﷺ on the Hijra",
-   "Wore the bracelets of Kisra",
-   "Book pages 438–447"
-  ],
-  "quotes": []
+   "Lived at Qudayd, near the road to Madinah",
+   "Carried a letter of safety from the Prophet ﷺ",
+   "Became Muslim at al-Ji'ranah, 8 AH"
+  ]
  },
  "scenes": [
   {
    "v": 0,
-   "when": "About the Hijra",
-   "pg": "438–440",
-   "title": "The cave of Thawr",
-   "art": "sq_cave",
+   "when": "The Hijra",
+   "title": "A hundred camels",
+   "art": "ai_camels",
+   "ssrc": "Sahih al-Bukhari 3906; the Sira of Ibn Hisham 1/489",
    "quotes": [
     {
-     "ar": "يا رسول الله، لو أن أحدهم نظر إلى موطئ قدميه لرآنا",
-     "en": "O Messenger of Allah, if one of them looked down at where his feet are, he would see us.",
-     "by": "Abu Bakr"
+     "ar": "جَعَلَتْ قُرَيْش فِيهِ مائَة نَاقَةٍ لِمَنْ رَدَّهُ عَلَيْهِمْ",
+     "en": "Quraysh set a hundred camels for whoever brought him back to them.",
+     "by": "Suraqah (Ibn Hisham 1/489)"
     },
     {
-     "ar": "ما ظنك يا أبا بكر باثنين الله ثالثهما؟!",
-     "en": "What do you think, Abu Bakr, of two when Allah is their third?!",
-     "by": "The Prophet ﷺ"
+     "ar": "إِنَّهُمْ لَيْسُوا بِهِمْ، وَلَكِنَّكَ رَأَيْتَ فُلَانًا وَفُلَانًا",
+     "en": "It is not them. You only saw so-and-so and so-and-so.",
+     "by": "Suraqah (Sahih al-Bukhari 3906)"
     }
    ],
-   "kid": "One morning, Quraysh woke up in a panic. News had spread that Muhammad ﷺ had left Makkah, hidden by the dark of night. The leaders of Quraysh could not believe it. They searched for him in every house of Banu Hashim, and in his companions' houses too. They even went to Abu Bakr's house and asked his daughter Asma where her father was. When they were sure he had gone, they gathered their best trackers to follow his footprints. The trackers led them to the cave of Thawr and said: By Allah, your man did not go past this cave. They were right: the Prophet ﷺ and Abu Bakr were inside, with Quraysh standing just above their heads. Abu Bakr saw their feet moving above the cave, and his eyes filled with tears. He whispered that he was not crying for himself, but because he feared harm would come to the Prophet ﷺ. The Prophet ﷺ said to him calmly: Do not be sad, Abu Bakr; Allah is with us. Allah sent calm into Abu Bakr's heart. Then he said: {q} The Prophet ﷺ said: {q} The searchers went away without looking in.",
-   "adult": "Quraysh woke one morning alarmed and frightened, for the news had spread in its gatherings that Muhammad had left Makkah hidden under the wing of darkness, and the leaders of Quraysh could not believe the news. They set about searching for the Prophet in every house of Banu Hashim, and hunting for him in the houses of his companions, until they came to the house of Abu Bakr. His daughter Asma came out to them, and Abu Jahl said: where is your father, girl? She said: I do not know where he is now. He raised his hand and slapped her cheek so hard that her earring flew to the ground. The leaders of Quraysh went mad when they were sure Muhammad had left Makkah. They recruited every tracker they had to find the road he had taken, and went with them searching. When they reached the cave of Thawr, the trackers said: by Allah, your man did not go past this cave. They were not wrong in what they said: Muhammad and his companion were inside the cave, and Quraysh were standing above their heads, until al-Siddiq saw the feet of the people moving above the cave, and his eyes filled with tears. The Messenger looked at him with a look of love, gentleness and reproach. Al-Siddiq whispered: by Allah, I am not weeping for myself, but out of fear that I see something hateful happen to you, O Messenger of Allah. The noble Messenger said to him reassuringly: do not be sad, Abu Bakr, for Allah is with us. Allah sent His calm down into al-Siddiq's heart, and he began watching the people's feet, then said: {q} The Messenger said to him: {q} Here they heard a young man of Quraysh say to the people: come, let us look in the cave. Umayyah ibn Khalaf said to him mockingly: do you not see this spider that has spun its web over its door?! By Allah, it is older than the birth of Muhammad. But Abu Jahl said: by al-Lat and al-Uzza, I think he is near us, hearing what we say and seeing what we do; but his magic has covered our eyes.",
+   "kid": "The Prophet ﷺ had left Makkah, and Quraysh wanted to stop him. {q} A man told Suraqah that he had seen some travellers by the sea. Suraqah knew who they were! But he wanted the prize for himself, so he said: {q} Then he slipped out quietly to his horse.",
+   "adult": "Messengers of Quraysh came to the tribes with a reward for stopping the Prophet ﷺ and Abu Bakr. {q} Suraqah was sitting with his people when a man said that he had seen figures on the coast. Suraqah knew at once that it was them, but he hid it: {q} He waited a while, then had his horse taken behind a hill and left by the back of his house, holding his spear low. Ibn Hajar says that he did not want anyone to see it shine and share the reward.",
    "word": [
-    "Ghar",
-    "A cave. The Prophet ﷺ and Abu Bakr hid in the cave of Thawr on the Hijra."
+    "Reward",
+    "Something given to a person for doing a job."
    ],
-   "think": "The Prophet ﷺ said: Allah is with us. How can remembering that help us when we are afraid?"
+   "think": "What can go wrong when we want a prize too much?",
+   "pg": ""
   },
   {
    "v": 0,
-   "when": "About the Hijra",
-   "pg": "440–441",
-   "title": "A hundred camels",
-   "art": "ub_tents",
+   "when": "The Hijra (on the road)",
+   "title": "The horse stumbles",
+   "art": "sz_road",
+   "ssrc": "Sahih al-Bukhari 3906; the Sira of Ibn Hisham 1/489",
    "quotes": [
     {
-     "ar": "بل هم بنو فلان، مضوا يبحثون عن ناقة لهم أضلوها",
-     "en": "No, that is the tribe of so-and-so. They went off looking for a camel of theirs that they lost.",
-     "by": "Suraqah"
+     "ar": "فَعَثَرَتْ بِي فَرَسِي، فَخَرَرْتُ عَنْهَا",
+     "en": "My horse stumbled with me, and I fell off.",
+     "by": "Suraqah (Sahih al-Bukhari 3906)"
     }
    ],
-   "kid": "Quraysh did not give up. They announced to the tribes along the road between Makkah and Madinah that whoever brought them Muhammad, alive or dead, would get a hundred of the best camels. Suraqah ibn Malik was sitting with his people at Qudayd, near Makkah, when a messenger from Quraysh came and told them about the prize. When Suraqah heard 'a hundred camels', he wanted them badly. But he kept his face still and said nothing, so no one else would get ideas. Before he left, a man came in and said: By Allah, three riders just passed me. I think they were Muhammad, Abu Bakr and their guide. Suraqah said: {q} The man said: Maybe, and went quiet. Suraqah waited a little, so no one would notice. Then he slipped home and quietly told his servant girl to take his horse out secretly to the valley, and his servant boy to get his weapons ready and take them out behind the houses. Suraqah was one of the best horsemen of his people: tall, strong, brilliant at following tracks, and tough on the road. His horse was one of the finest.",
-   "adult": "Quraysh did not shake its hands of finding Muhammad, and its resolve to catch him did not bend. It announced to the tribes spread along the road between Makkah and Madinah that whoever brought them Muhammad alive or dead would have a hundred of the finest camels. Suraqah ibn Malik al-Mudliji was in one of the gatherings of his people at Qudayd, near Makkah, when one of the messengers of Quraysh came in and announced the great prize Quraysh had offered for whoever brought Muhammad alive or dead. Hardly had Suraqah heard of the hundred camels when his greed reached out for them and his desire grew strong; but he controlled himself and did not utter a word, so that the greed of others would not stir. Before Suraqah rose from his gathering, a man of his people came in and said: by Allah, three men just passed me, and I think they were Muhammad, Abu Bakr and their guide. Suraqah said: {q} The man said: perhaps so, and fell silent. Suraqah stayed a little so as not to draw anyone's attention by getting up, and when the people went on to other talk, he slipped out and went quickly to his house, and told his servant girl secretly to take his horse out unnoticed by people and tie it in the bottom of the valley; and he told his servant boy to prepare his weapons and take them out behind the houses so no one would see, and put them near the horse. Suraqah ibn Malik was one of the famous horsemen of his people: tall, of great stature, expert at following tracks, patient on the dangers of the road, and besides all that a sharp-minded man and a poet. His horse was of the finest breed.",
+   "kid": "Suraqah rode fast. Then he came near. {q} He got up and rode on. He did not want to lose the camels.",
+   "adult": "He rode hard until he came near them. {q} He took out the arrows that people used for drawing lots before Islam, to ask whether he should go on. The answer was the one he did not like, but he still hoped for the hundred camels, so he went on. The Qur'an later forbade drawing lots in this way.",
    "word": [
-    "Ji'ala",
-    "A prize or reward offered to whoever does a certain job."
+    "Stumble",
+    "To trip and nearly fall, or fall."
    ],
-   "think": "Suraqah wanted the prize so much that he hid the truth from his people. What can wanting money too much make people do?"
+   "think": "When is it wise to stop and think again?",
+   "pg": ""
   },
   {
    "v": 0,
-   "when": "About the Hijra",
-   "pg": "441–442",
+   "when": "The Hijra (on the road)",
+   "title": "Allah is with us",
+   "art": "us_camel",
+   "ssrc": "Sahih al-Bukhari 3652 and 3615",
+   "quotes": [
+    {
+     "ar": "هَذَا الطَّلَبُ قَدْ لَحِقَنَا يَا رَسُولَ اللهِ",
+     "en": "Those who are chasing us have reached us, Messenger of Allah.",
+     "by": "Abu Bakr (Sahih al-Bukhari 3652)"
+    },
+    {
+     "ar": "لا تَحْزَنْ إِنَّ اللهَ مَعَنَا",
+     "en": "Do not be sad. Allah is with us.",
+     "by": "The Prophet ﷺ (Sahih al-Bukhari 3652; the words are also in the Qur'an, 9:40)"
+    }
+   ],
+   "kid": "Abu Bakr saw the rider coming. He said: {q} The Prophet ﷺ was calm. He said: {q}",
+   "adult": "Abu Bakr told this part himself. They had rested in the shade of a rock and set out again, and of all those who were searching, only Suraqah caught up with them. Abu Bakr said: {q} The Prophet ﷺ answered: {q}",
+   "word": [
+    "Calm",
+    "Quiet inside, and not afraid."
+   ],
+   "think": "What helps you when you are worried?",
+   "pg": ""
+  },
+  {
+   "v": 0,
+   "when": "The Hijra (on the road)",
    "title": "The horse sinks",
    "art": "sq_sand",
+   "ssrc": "Sahih al-Bukhari 3906, 3615 and 3908; Sahih Muslim 2009",
    "quotes": [
     {
-     "ar": "يا هذان، ادعوا لي ربكما أن يطلق قوائم فرسي، ولكما علي أن أكف عنكما",
-     "en": "You two, pray to your Lord for me to set my horse's legs free, and I promise you I will leave you alone.",
-     "by": "Suraqah"
+     "ar": "سَاخَتْ يَدَا فَرَسِي فِي الْأَرْضِ، حَتَّى بَلَغَتَا الرُّكْبَتَيْنِ",
+     "en": "My horse's front legs sank into the ground, up to the knees.",
+     "by": "Suraqah (Sahih al-Bukhari 3906)"
+    },
+    {
+     "ar": "ادْعُ اللهَ لِي وَلَا أَضُرُّكَ",
+     "en": "Pray to Allah for me, and I will not harm you.",
+     "by": "Suraqah (Sahih al-Bukhari 3908)"
     }
    ],
-   "kid": "Suraqah put on his armour, took his weapons, jumped on his horse and raced off to catch Muhammad ﷺ before anyone else did. But soon his horse stumbled and he fell off. He took it as a bad sign. He got back on, but the horse stumbled again. He thought of turning back, but the hundred camels kept pulling him on. Not far from there, he saw the Prophet ﷺ and his companions, and reached for his bow. But his hand froze. He saw his horse's legs sinking into the ground, and smoke rising in front of it, covering his eyes and the horse's. He pushed the horse, but it was stuck fast, as if it had been nailed to the ground with iron nails. He turned to the Prophet ﷺ and his companion and called out: {q} The Prophet ﷺ prayed for him, and Allah set the horse's legs free. But Suraqah's greed came back, and he pushed the horse towards them again. This time its legs sank even deeper. He called out again for help, and offered them his food, belongings and weapons, and promised by Allah to turn back anyone coming after them. They said they did not need his things, only that he keep people away from them. The Prophet ﷺ prayed for him, and his horse was set free.",
-   "adult": "Suraqah put on his armour, girded on his weapons, mounted the seat of his horse and set off at speed to catch Muhammad before anyone else took him and won the prize of Quraysh. Suraqah set off covering the ground fast, but it was not long before his horse stumbled with him and he fell from its back. He took that as a bad omen and said: what is this?! Ruin to you, horse! He mounted its back again, but had not gone far before it stumbled with him a second time, and his sense of ill omen grew, and he thought of turning back; but nothing turned him from his aim except his greed for the hundred camels. Suraqah had not gone far from where his horse stumbled before he saw Muhammad and his two companions, and he stretched his hand to his bow, but his hand froze in its place. That was because he saw the legs of his horse sinking into the ground, and smoke rising from in front of it, covering his eyes and its eyes. He urged the horse on, but it was fixed in the ground as if nailed in it with nails of iron. He turned to the Messenger and his companion and called in a pleading voice: {q} The Messenger prayed for him, and Allah set free the legs of his horse. But his greed soon stirred again, and he pushed his horse towards them, and its legs sank this time more than before. He called on them for help and said: here are my provisions, my belongings and my weapons; take them, and you have my promise before Allah that I will turn back from you whoever is behind me of the people. They said to him: we have no need of your provisions and belongings; just turn the people back from us. Then the Messenger prayed for him, and his horse was set free.",
+   "kid": "Suraqah was so near that he could hear the Prophet ﷺ reciting. The Prophet ﷺ prayed to Allah. Suddenly: {q} Dust rose up like smoke! Suraqah called out: {q} The Prophet ﷺ prayed for him, and he was free.",
+   "adult": "Suraqah came so close that he heard the Prophet ﷺ reciting. The Prophet ﷺ did not turn round, while Abu Bakr looked back again and again. The Prophet ﷺ prayed to Allah to stop the rider, and Suraqah says: {q} When the horse struggled up, dust rose from the place like smoke. He understood that it was because of the prayer, and asked: {q} The Prophet ﷺ prayed for him, and he was freed.",
    "word": [
-    "Mu'jiza",
-    "A miracle: something amazing that Allah makes happen to show His power."
+    "Sink",
+    "To go down into something soft."
    ],
-   "think": "Twice the horse sank, and twice the Prophet ﷺ prayed for Suraqah. What does that show about the Prophet's ﷺ mercy?"
+   "think": "The Prophet ﷺ prayed for the man who chased him. What does that teach us?",
+   "pg": ""
   },
   {
    "v": 0,
-   "when": "About the Hijra",
-   "pg": "443",
-   "title": "A promise written on bone",
-   "art": "sq_bone",
+   "when": "The Hijra (on the road)",
+   "title": "A letter of safety",
+   "art": "zt_cover",
+   "ssrc": "Sahih al-Bukhari 3906; Sahih Muslim 2009",
    "quotes": [
     {
-     "ar": "تريثوا أكلمكم، فوالله لا يأتيكم مني شيء تكرهونه",
-     "en": "Wait, let me speak to you. By Allah, nothing you dislike will come to you from me.",
-     "by": "Suraqah"
+     "ar": "وَوَقَعَ فِي نَفْسِي حِينَ لَقِيتُ مَا لَقِيتُ مِنَ الْحَبْسِ عَنْهُمْ، أَنْ سَيَظْهَرُ أَمْرُ رَسُولِ اللهِ",
+     "en": "When I saw how I was held back from them, it came into my mind that the cause of the Messenger of Allah ﷺ would win.",
+     "by": "Suraqah (Sahih al-Bukhari 3906)"
+    },
+    {
+     "ar": "أَخْفِ عَنَّا",
+     "en": "Keep our news hidden.",
+     "by": "The Prophet ﷺ (Sahih al-Bukhari 3906)"
     }
    ],
-   "kid": "As Suraqah was about to turn back, he called out to them: {q} They asked: What do you want from us? He said: By Allah, Muhammad, I know that your religion will win and your cause will rise. So promise me that when I come to you in your kingdom, you will treat me kindly, and write it down for me. The Prophet ﷺ told Abu Bakr to write it for him on a flat piece of bone, and he gave it to Suraqah. Suraqah rode back and met people coming to look for the Prophet ﷺ. He told them: Go back. I have searched this land from top to bottom, and you know how good I am at tracking. So they went back. He kept the news of the Prophet ﷺ and his companion secret until he was sure they had reached Madinah safely.",
-   "adult": "When he was about to turn back, he called to them: {q} They said to him: what do you want from us?! He said: by Allah, Muhammad, I know that your religion will prevail and your cause will rise; so promise me that if I come to you in your kingdom you will honour me, and write that for me. The Messenger ﷺ ordered al-Siddiq, and he wrote it for him on a tablet of bone and handed it to him. Suraqah went back the way he had come and found people coming in search of the Messenger of Allah ﷺ. He said to them: go back, for I have searched the land thoroughly for him, and you are not unaware how skilled I am at tracking; so they went back. Then he kept secret his news of Muhammad and his companion until he was sure they had reached Madinah and were safe from the aggression of Quraysh; only then did he make it known.",
+   "kid": "Now Suraqah understood. {q} He told them what Quraysh were planning, and offered them food. They took nothing. The Prophet ﷺ only said: {q} Suraqah asked for a letter to say that he would be safe. Amir ibn Fuhayrah wrote it for him on a piece of leather.",
+   "adult": "He called out that he meant no harm, and they stopped for him. {q} He warned them about the reward and offered them food and goods, and in Muslim's report even his camels further along the road. They took nothing. The Prophet ﷺ asked only this: {q} Suraqah asked for a letter of safety, and the Prophet ﷺ told Amir ibn Fuhayrah to write it on a piece of leather. Ibn Ishaq's version says that Abu Bakr wrote it, but al-Bukhari's report is the stronger one.",
    "word": [
-    "Kisra",
-    "The title of the kings of Persia, the greatest empire near Arabia at that time."
+    "Safety",
+    "When no one will hurt you."
    ],
-   "think": "Suraqah could see that Islam would win, even while the Prophet ﷺ was being chased. What made him so sure?"
+   "think": "Suraqah offered help when he saw that he was wrong. How can we put things right?",
+   "pg": ""
+  },
+  {
+   "v": 0,
+   "when": "The same day",
+   "title": "From hunter to guard",
+   "art": "ad_road",
+   "ssrc": "Sahih al-Bukhari 3911 and 3615; Sahih Muslim 2009",
+   "quotes": [
+    {
+     "ar": "فَكَانَ أَوَّلَ النَّهَارِ جَاهِدًا عَلَى نَبِيِّ اللهِ ﷺ، وَكَانَ آخِرَ النَّهَارِ مَسْلَحَةً لَهُ",
+     "en": "At the start of the day he was striving against the Prophet of Allah ﷺ, and at the end of the day he was a guard for him.",
+     "by": "Anas ibn Malik (Sahih al-Bukhari 3911)"
+    },
+    {
+     "ar": "وَوَفَى لَنَا",
+     "en": "And he kept his word to us.",
+     "by": "Abu Bakr (Sahih al-Bukhari 3615)"
+    }
+   ],
+   "kid": "On the way back, Suraqah met other people who were searching. He turned every one of them back! {q} Abu Bakr said: {q}",
+   "adult": "Suraqah had promised to turn back those who were searching. Whoever he met, he told that he had already looked that way, and he sent them all back. Anas said: {q} And Abu Bakr said of him: {q}",
+   "word": [
+    "Guard",
+    "Someone who keeps others safe."
+   ],
+   "think": "Whom can you help to keep safe?",
+   "pg": ""
   },
   {
    "v": 1,
-   "when": "About the Hijra (worked out: after the Prophet ﷺ reached Madinah)",
-   "pg": "443–444",
-   "title": "A poem for Abu Jahl",
-   "art": "ad_road",
+   "when": "After the Hijra",
+   "title": "Verses for Abu Jahl",
+   "art": "zt_scrolls",
+   "ssrc": "al-Bidayah wa al-Nihayah 4/462–463; al-Isti'ab 2/582",
    "quotes": [
     {
-     "ar": "أبا حكم، والله لو كنت شاهداً ... لأمر جوادي إذ تسوخ قوائمه / علمت ولم تشكك بأن محمداً ... رسول ببرهان، فمن ذا يقاومه؟!",
-     "en": "Abu al-Hakam, by Allah, had you been there... at what happened to my horse when its legs sank in, / you would have known, without a doubt, that Muhammad... is a Messenger with clear proof. So who can stand against him?!",
-     "by": "Suraqah, in a poem to Abu Jahl"
+     "ar": "أَبَا حَكَمٍ وَاللَّهِ لَوْ كُنْتَ شَاهِدًا … لِأَمْرِ جَوَادِي إِذْ تَسُوخُ قَوَائِمُهْ عَجِبْتَ وَلَمْ تَشْكُكْ بِأَنَّ مُحَمَّدًا … رَسُولٌ وَبُرْهَانٌ فَمَنْ ذَا يُقَاوِمُهْ",
+     "en": "Abu Hakam, by Allah, if you had been there to see my horse when its legs were sinking, you would have wondered, and not doubted that Muhammad is a Messenger and a clear proof. So who can stand against him?",
+     "by": "Suraqah, as it is told (al-Bidayah 4/462–463)"
     }
    ],
-   "kid": "When Abu Jahl heard what had happened between Suraqah and the Prophet ﷺ, he blamed him for being weak and cowardly, and for missing his chance. Suraqah answered him with a poem: {q} Abu al-Hakam was what Quraysh called Abu Jahl.",
-   "adult": "When Abu Jahl heard Suraqah's news with the Prophet ﷺ and his stand towards him, he blamed him for his failure and cowardice and for letting the chance slip. Suraqah answered his blame with: {q}",
+   "kid": "It is told that Suraqah began to tell people what he had seen. Abu Jahl, a leader of Quraysh, was angry with him. Suraqah was a poet, so he answered with a poem: {q}",
+   "adult": "Ibn Kathir writes that once the Prophet ﷺ was safe in Madinah, Suraqah told people what had happened to his horse, and that the leaders of Quraysh feared that many would become Muslim because of it. It is told that Abu Jahl, who was called Abu al-Hakam, blamed him, and that he answered in verse: {q} The verses have no full chain, and their words differ a little from book to book. Suraqah was not yet a Muslim.",
    "word": [
-    "Burhan",
-    "A clear proof."
+    "Poet",
+    "Someone who writes poems."
    ],
-   "think": "Suraqah saw the miracle with his own eyes. Why do you think he did not become Muslim straight away?"
+   "think": "Is it easy to tell the truth when someone important is angry?",
+   "pg": ""
   },
   {
    "v": 8,
-   "when": "About 8 AH (worked out: al-Ji'ranah, after Makkah was opened)",
-   "pg": "444–445",
+   "when": "At al-Ji'ranah, 8 AH",
    "title": "A day of keeping promises",
    "art": "tf_tents",
+   "ssrc": "The Sira of Ibn Hisham 1/490; Usd al-Ghabah 2/414",
    "quotes": [
     {
-     "ar": "اذهبوا فأنتم الطلقاء",
-     "en": "Go, for you are free.",
-     "by": "The Prophet ﷺ, to Quraysh"
+     "ar": "هَذَا كِتَابُكَ لِي، وَأَنَا سُرَاقَةُ بْنُ مَالِكِ بْنِ جُعْشُمٍ",
+     "en": "This is your letter to me, and I am Suraqah ibn Malik ibn Ju'shum.",
+     "by": "Suraqah (Usd al-Ghabah 2/414)"
     },
     {
-     "ar": "يا رسول الله... أنا سراقة بن مالك... وهذا كتابك لي",
-     "en": "O Messenger of Allah... I am Suraqah ibn Malik... and this is your letter to me.",
-     "by": "Suraqah"
-    },
-    {
-     "ar": "ادن مني يا سراقة، ادن... هذا يوم وفاء وبر",
-     "en": "Come close to me, Suraqah, come close... This is a day of keeping promises and doing good.",
-     "by": "The Prophet ﷺ · a weak report"
+     "ar": "يَوْمُ وَفَاءٍ وَبِرٍّ، ادْنُهْ",
+     "en": "A day of keeping promises and of goodness. Come near.",
+     "by": "The Prophet ﷺ (Ibn Hisham 1/490, with a good chain)"
     }
    ],
-   "kid": "Time went round. The same Muhammad ﷺ who had left Makkah hunted and alone in the dark of night came back to it as a leader, opening it, with thousands of men around him. The leaders of Quraysh, who had filled the land with their pride, came to him afraid, begging for kindness, asking: What do you think you will do with us? He said, with the forgiveness of the prophets: {q} Then Suraqah got his camel ready and went to announce his Islam in front of the Prophet ﷺ, taking with him the letter written for him ten years before. He said: I came to the Prophet ﷺ at al-Ji'ranah. I went into a troop of the Ansar, and they began poking me with the ends of their spears, saying: Get back! What do you want?! I kept pushing through the rows until I was close to the Prophet ﷺ on his camel. I held up the letter and said: {q} The Prophet ﷺ said: {q} So I came to him and announced my Islam in front of him, and I received his kindness and goodness.",
-   "adult": "Days turned their turn: Muhammad, who had left Makkah driven out, a fugitive, hidden under the wing of darkness, returned to it as a master and conqueror, surrounded by thousands of white swords and brown spears. The leaders of Quraysh, who had filled the earth with arrogance and haughtiness, came to him afraid and with pounding hearts, asking him for gentleness and saying: what do you mean to do with us?! He said to them with the forgiveness of the prophets: {q} At that Suraqah ibn Malik prepared his mount and went to the Messenger of Allah to announce his Islam before him, with the promise he had written for him over ten years before. Suraqah said: I came to the Prophet ﷺ at al-Ji'ranah (a place between Makkah and al-Ta'if, nearer to Makkah), and went into a troop of the Ansar, and they began hitting me with the butts of their spears and saying: away, away! What do you want?! I kept splitting their ranks until I came near the Messenger of Allah, who was on his camel, and raised my hand with the letter and said: {q} The Messenger ﷺ said: {q} So I came to him and announced my Islam before him, and received of his goodness and kindness.",
+   "kid": "Years passed. Suraqah still had the letter! He went to meet the Prophet ﷺ. Some horsemen tried to send him away, but he held the letter up high. {q} The Prophet ﷺ said: {q} Suraqah came near, and he became a Muslim.",
+   "adult": "After Makkah was opened and the Prophet ﷺ had finished at Hunayn and al-Ta'if, Suraqah set out with the letter and found him at al-Ji'ranah. Horsemen of the Ansar pushed him back with their spears and asked what he wanted. He came close, raised his hand with the letter and said: {q} The Prophet ﷺ said: {q} He came near and became Muslim. Ibn Ishaq tells this from Suraqah's own family.",
    "word": [
-    "Wafa'",
-    "Keeping a promise, even many years later."
+    "Promise",
+    "Words that you must keep."
    ],
-   "think": "The Prophet ﷺ kept a promise from ten years before. Why is keeping promises so important?"
+   "think": "Which promise have you kept for a long time?",
+   "pg": ""
   },
   {
-   "v": 22,
-   "when": "About 16 AH to 23 AH (the book says: near the end of Umar's caliphate)",
-   "pg": "445–447",
-   "title": "Kisra's crown",
-   "art": "sq_crown",
+   "v": 10,
+   "when": "The Farewell Hajj, 10 AH",
+   "title": "This year, or for ever?",
+   "art": "zh_kaaba",
+   "ssrc": "Sahih Muslim 1218; Sahih al-Bukhari 2505",
    "quotes": [
     {
-     "ar": "بخ بخ... أعيرابي من بني مدلج على رأسه تاج كسرى... وفي يديه سواراه!!",
-     "en": "How wonderful, how wonderful!... A little Bedouin of Banu Mudlij, with the crown of Kisra on his head... and Kisra's bracelets on his arms!!",
-     "by": "Umar ibn al-Khattab"
+     "ar": "أَلِعَامِنَا هَذَا أَمْ لِأَبَدٍ",
+     "en": "Is it for this year of ours, or for ever?",
+     "by": "Suraqah (Sahih Muslim 1218)"
     },
     {
-     "ar": "اللهم إنك منعت هذا المال رسولك، وكان أحب إليك مني وأكرم عليك... ومنعته أبا بكر، وكان أحب إليك مني وأكرم عليك... وأعطيتنيه، فأعوذ بك أن تكون قد أعطيتنيه لتمكر بي",
-     "en": "O Allah, You kept this wealth from Your Messenger, who was dearer to You than me and more honoured by You... and You kept it from Abu Bakr, who was dearer to You than me and more honoured by You... and You have given it to me. I seek refuge with You from Your having given it to me to test me with it.",
-     "by": "Umar ibn al-Khattab"
+     "ar": "لَا بَلْ لِأَبَدٍ أَبَدٍ",
+     "en": "No, it is for ever and ever.",
+     "by": "The Prophet ﷺ (Sahih Muslim 1218)"
     }
    ],
-   "kid": "Time went round again, and Umar became the leader of the Muslims. The Muslim armies swept into the kingdom of Persia like a storm, until Allah took the kingdom away from the Kisras. Near the end of Umar's time, messengers from Sa'd ibn Abi Waqqas came to Madinah with the good news of victory, carrying a fifth of the treasure for the Muslims' treasury. Umar looked at it in amazement: the crown of Kisra, covered in pearls, his clothes woven with gold thread, his jewelled sash, and his two bracelets, more beautiful than anything anyone had seen. Umar turned them over with a stick and said: The people who handed this over are truly trustworthy! Ali ibn Abi Talib said: You kept your hands clean, so your people kept theirs clean. If you had helped yourself, they would have too. Then Umar called Suraqah ibn Malik, dressed him in Kisra's shirt, trousers, cloak and boots, put his sword and belt on him, the crown on his head, and the bracelets on his arms. Yes, his bracelets! The Muslims shouted: Allahu akbar! Allahu akbar! Umar turned to Suraqah and said: {q} Then Umar looked up to the sky and said: {q} And he did not leave his seat until he had shared it all out among the Muslims.",
-   "adult": "Then days turned their turn again, and the rule of the Muslims passed to al-Faruq. In his blessed time the armies of the Muslims swept over the kingdom of Persia like a hurricane, toppling forts, defeating armies, overturning thrones and taking spoils, until Allah took away the rule of the Kisras by their hands. One day in the last days of Umar's caliphate, messengers of Sa'd ibn Abi Waqqas came to Madinah bringing the caliph of the Muslims the good news of the conquest, carrying to the treasury of the Muslims the fifth of the spoils the fighters had won in the way of Allah. When the spoils were placed before Umar, he looked at them in astonishment: among them was the crown of Kisra, studded with pearls, his clothes woven with threads of gold, his sash strung with gems, his two bracelets the like of which eyes had never seen, and countless other precious things. Umar began turning this precious treasure over with a stick in his hand, then turned to those around him and said: the people who handed this over are trustworthy. Ali ibn Abi Talib, who was present, said: you were chaste, so your people were chaste, O Commander of the Believers; had you grazed freely, they would have grazed. Here al-Faruq called Suraqah ibn Malik and dressed him in Kisra's shirt, his trousers, his outer robe and his boots, girded him with his sword and his belt, put his crown on his head, and dressed him in his bracelets... yes, his bracelets. At that the Muslims cried: Allahu akbar... Allahu akbar. Then Umar turned to Suraqah and said: {q} Then he raised his head to the sky and said: {q} Then he did not rise from his seat until he had divided it among the Muslims.",
+   "kid": "Suraqah was with the Prophet ﷺ at Hajj. The Prophet ﷺ taught the people that they could make umrah in the days of Hajj too. Suraqah asked: {q} The Prophet ﷺ joined his fingers together and said: {q}",
+   "adult": "At the Farewell Hajj the Prophet ﷺ told those who had not brought animals for sacrifice to make their visit an umrah first. Suraqah stood up and asked: {q} The Prophet ﷺ linked the fingers of his two hands, said twice that umrah had entered into Hajj, and then: {q} Muslims still learn from the answer to his question.",
    "word": [
-    "Amana",
-    "Honesty and trustworthiness with what belongs to others."
+    "Umrah",
+    "A visit to the Ka'bah to worship Allah, shorter than Hajj."
    ],
-   "think": "The Prophet's ﷺ promise came true years after he died. How did Suraqah feel, do you think, wearing those bracelets?"
+   "think": "What good question could you ask today?",
+   "pg": ""
+  },
+  {
+   "v": 11,
+   "when": "In Madinah, in the Prophet's ﷺ last illness",
+   "title": "Water for a lost camel",
+   "art": "dd_well",
+   "ssrc": "Musnad Ahmad 17588 and 17587",
+   "quotes": [
+    {
+     "ar": "أَرَأَيْتَ الضَّالَّةَ تَرِدُ عَلَى حَوْضِ إِبِلِي، هَلْ لِي أَجْرٌ أَنْ أَسْقِيَهَا",
+     "en": "If a lost camel comes to my camels' water, is there a reward for me if I give it a drink?",
+     "by": "Suraqah (Musnad Ahmad 17588, graded sound)"
+    },
+    {
+     "ar": "نَعَمْ، فِي الْكَبِدِ الْحَرَّى أَجْرٌ",
+     "en": "Yes. For every thirsty living thing there is a reward.",
+     "by": "The Prophet ﷺ (Musnad Ahmad 17588, graded sound)"
+    }
+   ],
+   "kid": "Suraqah kept camels, and he filled a trough with water for them. Sometimes a lost camel came to drink too. He asked the Prophet ﷺ: {q} The Prophet ﷺ said: {q}",
+   "adult": "Suraqah visited the Prophet ﷺ in his last illness and asked him one thing after another. One of his questions was: {q} The Prophet ﷺ answered: {q} Ibn Ishaq's version puts this question on the day Suraqah became Muslim, but the chain that puts it here is stronger.",
+   "word": [
+    "Trough",
+    "A long open box that animals drink from."
+   ],
+   "think": "Which animal could you give water to?",
+   "pg": ""
+  },
+  {
+   "v": 16,
+   "when": "Under Umar, about 16 AH",
+   "title": "The bracelets of Kisra",
+   "art": "sq_crown",
+   "ssrc": "al-Bidayah wa al-Nihayah 10/17–18; al-Sunan al-Kubra of al-Bayhaqi 13/315; al-Isti'ab 2/581–582",
+   "quotes": [
+    {
+     "ar": "الْحَمْدُ لِلَّهِ، سِوَارَيْ كِسْرَى بْنِ هُرْمُزَ فِي يَدَيْ سُرَاقَةَ بْنِ مَالِكِ بْنِ جُعْشُمٍ، أَعْرَابِيٍّ مِنْ بَنِي مُدْلِجٍ",
+     "en": "Praise be to Allah! The bracelets of Kisra, son of Hurmuz, on the arms of Suraqah ibn Malik ibn Ju'shum, a desert Arab of Banu Mudlij!",
+     "by": "Umar, as it is told (al-Bidayah 10/17)"
+    }
+   ],
+   "kid": "When Umar was the leader, the treasure of Kisra, the king of Persia, came to Madinah. It is told that Umar gave Kisra's two gold bracelets to Suraqah to put on. They went right up his arms! Umar said: {q} We are not sure that it happened just like this. Suraqah died in the time of Uthman.",
+   "adult": "It is told that when Kisra's treasure was brought to Umar, he gave the two bracelets to Suraqah, who put them on, and they reached up to his shoulders. Umar said: {q} This comes from al-Hasan al-Basri and from scholars whom al-Shafi'i does not name. None of them was there, so the chains are broken. Some books add that the Prophet ﷺ had told Suraqah long before that he would wear these bracelets. That part has no sound chain, and it is not in the accounts of the Hijra in al-Bukhari and Muslim. Suraqah died in 24 AH, early in the time of Uthman, though some say later.",
+   "word": [
+    "Kisra",
+    "The name that Arabs gave to the kings of Persia."
+   ],
+   "think": "How can we tell a story honestly when we are not sure of it?",
+   "pg": ""
   }
  ],
  "lessons": [
   {
-   "t": "Allah is with us",
-   "d": "In the cave, the Prophet ﷺ said: what do you think of two when Allah is their third?"
+   "t": "Do not let a prize lead you",
+   "d": "A hundred camels nearly led him to a great wrong."
   },
   {
-   "t": "Greed can blind us",
-   "d": "A hundred camels made Suraqah chase the Prophet ﷺ."
+   "t": "Trust Allah",
+   "d": "The Prophet ﷺ said: Allah is with us."
   },
   {
-   "t": "Answer harm with mercy",
-   "d": "The Prophet ﷺ prayed for the man who was chasing him."
+   "t": "Change when you see the truth",
+   "d": "He began the day as a hunter and ended it as a guard."
   },
   {
-   "t": "Keep your promises",
-   "d": "\"This is a day of keeping promises and doing good.\""
+   "t": "Keep your word",
+   "d": "He turned the searchers back, and the Prophet ﷺ honoured the letter."
   },
   {
-   "t": "Be honest with what belongs to others",
-   "d": "The Muslims brought all of Kisra's treasure to Umar."
+   "t": "Be kind to animals",
+   "d": "There is a reward for giving water to a thirsty animal."
   }
  ],
  "quiz": [
   {
-   "q": "What prize did Quraysh offer for catching the Prophet ﷺ?",
+   "q": "What did Quraysh offer as a reward?",
    "o": [
     "A house",
+    "A garden",
     "A hundred camels",
-    "A sword",
-    "A horse"
+    "A sword"
    ],
-   "a": 1,
-   "why": "A hundred of the best camels, for whoever brought him."
+   "a": 2,
+   "why": "Suraqah wanted to win them."
   },
   {
    "q": "What happened to Suraqah's horse?",
    "o": [
     "Its legs sank into the ground",
     "It ran away",
-    "It flew",
-    "It fell asleep"
+    "It fell asleep",
+    "It went home"
    ],
    "a": 0,
-   "why": "Its legs sank, as if nailed to the ground."
+   "why": "The Prophet ﷺ prayed, and Allah stopped the rider."
   },
   {
-   "q": "What did Abu Bakr write the promise for Suraqah on?",
+   "q": "Who wrote the letter of safety, in al-Bukhari?",
    "o": [
-    "Paper",
-    "A flat piece of bone",
-    "A stone",
-    "Leather"
-   ],
-   "a": 1,
-   "why": "Suraqah kept it, and showed it to the Prophet ﷺ years later."
-  },
-  {
-   "q": "What did Suraqah show the Prophet ﷺ at al-Ji'ranah?",
-   "o": [
-    "His sword",
-    "His horse",
-    "A poem",
-    "The letter written for him"
+    "Umar",
+    "Bilal",
+    "Anas",
+    "Amir ibn Fuhayrah"
    ],
    "a": 3,
-   "why": "The Prophet ﷺ said: this is a day of keeping promises."
+   "why": "He wrote it on a piece of leather."
   },
   {
-   "q": "Who put Kisra's bracelets on Suraqah?",
+   "q": "What did Suraqah hold up at al-Ji'ranah?",
    "o": [
-    "Umar ibn al-Khattab",
-    "Abu Bakr",
-    "Sa'd ibn Abi Waqqas",
-    "Ali"
+    "A flag",
+    "The letter",
+    "A bowl",
+    "A bracelet"
    ],
-   "a": 0,
-   "why": "Umar dressed him in Kisra's clothes, crown and bracelets."
+   "a": 1,
+   "why": "He had kept it for years."
+  },
+  {
+   "q": "What did he ask about a lost camel?",
+   "o": [
+    "Who owns it?",
+    "Can I sell it?",
+    "Is there a reward for giving it water?",
+    "Can I ride it?"
+   ],
+   "a": 2,
+   "why": "The Prophet ﷺ said yes."
   }
  ],
  "order": [
   {
-   "t": "The cave of Thawr",
+   "t": "A hundred camels",
    "y": "The Hijra"
   },
   {
    "t": "The horse sinks",
-   "y": "The Hijra"
+   "y": "On the road"
+  },
+  {
+   "t": "From hunter to guard",
+   "y": "The same day"
   },
   {
    "t": "A day of keeping promises",
-   "y": "About 8 AH"
+   "y": "8 AH"
   },
   {
-   "t": "Kisra's crown",
-   "y": "In Umar's time"
+   "t": "This year, or for ever?",
+   "y": "10 AH"
   }
  ],
  "orderShow": [
   2,
+  4,
   0,
   3,
   1

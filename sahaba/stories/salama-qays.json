@@ -6,266 +6,312 @@
  "died": 40,
  "noAge": true,
  "rad": "رضي الله عنه",
- "pages": "489–496",
+ "src": "From Sahih Muslim, Jami' al-Tirmidhi, Musnad Ahmad, the report of Sa'id ibn Mansur in al-Muntazam, Tarikh al-Tabari and al-Isabah",
+ "tnote": "Written from the classical books, in simple words: Jami' al-Tirmidhi (27), Musnad Ahmad (18817, 18989 and 18990), Sahih Muslim (1731, for the Prophet's ﷺ rules to his armies), al-Muntazam of Ibn al-Jawzi (volume 4, pages 276–279), Tarikh al-Tabari (volume 4, pages 186–190), al-Isabah of Ibn Hajar (volume 3, page 128) and al-Tabaqat of Ibn Sa'd (volume 6, page 108). Very little is known about Salamah. The books I read do not say when he was born, became Muslim or died. The story of the two boxes was told by the man he sent, whose name is not given. It comes from the Sunan of Sa'id ibn Mansur, as al-Muntazam copies it, and Ibn Hajar called its chain sound. al-Tabari also tells it, with a weaker chain, and puts it in 23 AH. Only a weak copy says that the army met Kurds, and the books I read do not name al-Ahwaz.",
  "cover": {
-  "art": "sk_mountains",
-  "kid": "Meet Salamah ibn Qays al-Ashja'i! He was a Companion of the Prophet ﷺ, and Umar chose him to lead an army to al-Ahwaz, a land of steep mountains in Persia. He looked after his soldiers with kind reminders and the Qur'an, and when they won, he tried to send a gift of jewels to Umar. But Umar taught him a big lesson about fairness. When Umar gave him the banner, he said: {q} Come and follow his story, one scene at a time.",
-  "adult": "Salamah ibn Qays al-Ashja'i was one of the Companions of the Messenger of Allah ﷺ whom al-Faruq, after a sleepless night, chose to carry the banner over the army heading to open al-Ahwaz. He led his men through hard mountains, eased their hardship with admonition and the Qur'an, and won a clear victory. When Umar handed him the banner and advised him, he said: {q} The book gives no year for his birth or his death, so this story does not show his age.",
+  "art": "sk_box",
+  "quotes": [],
+  "kid": "Meet Salamah ibn Qays! He learned from the Prophet ﷺ. Later, Umar chose him to lead an army. One day he found two boxes full of jewels. Who should have them? Come and follow his story.",
+  "adult": "Salamah ibn Qays al-Ashja'i was a Companion who settled in al-Kufah. He passed on a few hadith, and led an army to a part of Persia for Umar. The books tell us very little more, but one report about him, and two boxes of jewels, teaches much about honesty and fairness.",
   "facts": [
    "Of the tribe of Ashja'",
-   "Led the army to al-Ahwaz in Umar's time",
-   "Learned a lesson in fairness from Umar",
-   "Book pages 489–496"
-  ],
-  "quotes": [
-   {
-    "ar": "سمعاً وطاعة يا أمير المؤمنين",
-    "en": "I hear and I obey, Commander of the Believers.",
-    "by": "Salamah ibn Qays, to Umar"
-   }
+   "Lived in al-Kufah, in Iraq",
+   "Passed on a few hadith",
+   "Led an army in the time of Umar"
   ]
  },
  "scenes": [
   {
-   "v": 23,
-   "when": "About 23 AH (Ibn Kathir tells it among the events of 23 AH; the book gives no year)",
-   "pg": "489",
-   "title": "Umar's choice",
-   "art": "night",
+   "v": 9,
+   "when": "The books do not say when",
+   "title": "A lesson about wudu",
+   "art": "ib_jug",
+   "ssrc": "Jami' al-Tirmidhi 27; Musnad Ahmad 18817; al-Tabaqat of Ibn Sa'd 6/108",
    "quotes": [
     {
-     "ar": "ظفرت به... نعم ظفرت به إن شاء الله",
-     "en": "I have found him... yes, I have found him, if Allah wills!",
-     "by": "Umar ibn al-Khattab"
+     "ar": "إِذَا تَوَضَّأْتَ فَانْتَثِرْ",
+     "en": "When you make wudu, blow the water out of your nose.",
+     "by": "The Prophet ﷺ (al-Tirmidhi 27, graded good and sound)"
     }
    ],
-   "kid": "Umar, the Commander of the Believers, spent one night awake, walking around the neighbourhoods of Madinah to guard them, so that people could sleep in peace. As he walked among the houses and markets, he went through, in his mind, the brave and noble Companions of the Messenger of Allah ﷺ, to choose one of them to carry the banner over the army going to open al-Ahwaz. Then suddenly he called out: {q} In the morning, he called Salamah ibn Qays al-Ashja'i.",
-   "adult": "Al-Faruq spent that night of his awake, patrolling the quarters of Madinah, so that people might sleep their fill, safe and at peace. During his rounds among the houses and the markets, he was reviewing in his mind the brave and glorious men among the Companions of the Messenger of Allah, to tie the banner for one of them over the army going to open al-Ahwaz. Then before long he called out: {q} When morning rose on him, he called Salamah ibn Qays al-Ashja'i.",
+   "kid": "Salamah was from the tribe of Ashja'. We do not know when he became Muslim. But he learned from the Prophet ﷺ, and he remembered even small things. The Prophet ﷺ said: {q}",
+   "adult": "Salamah ibn Qays was from Ashja', a part of the large tribe of Ghatafan. The books do not say when he became Muslim. He later lived in al-Kufah, where he taught people what he had heard. One hadith from him is about being clean. The Prophet ﷺ said: {q}",
    "word": [
-    "Liwa'",
-    "A banner given to the leader of an army."
+    "Wudu",
+    "Washing before prayer."
    ],
-   "think": "Umar stayed awake guarding people so they could sleep in peace. What does that show about how he cared for them?"
+   "think": "Which part of wudu do you do with the most care?",
+   "pg": ""
+  },
+  {
+   "v": 10,
+   "when": "The Farewell Hajj, 10 AH",
+   "title": "Four things to remember",
+   "art": "ms_arafa",
+   "ssrc": "Musnad Ahmad 18989 and 18990",
+   "quotes": [
+    {
+     "ar": "إِنَّمَا هُنَّ أَرْبَعٌ: لَا تُشْرِكُوا بِاللهِ شَيْئًا، وَلَا تَقْتُلُوا النَّفْسَ الَّتِي حَرَّمَ اللهُ إِلَّا بِالْحَقِّ، وَلَا تَسْرِقُوا",
+     "en": "They are only four: do not worship anything with Allah, do not take a life that Allah has made sacred, except by right, and do not steal.",
+     "by": "The Prophet ﷺ (Musnad Ahmad 18989, graded sound)"
+    },
+    {
+     "ar": "فَمَا أَنَا بِأَشَحَّ عَلَيْهِنَّ مِنِّي إِذْ سَمِعْتُهُنَّ مِنْ رَسُولِ اللهِ",
+     "en": "I have never held on to them more tightly than when I heard them from the Messenger of Allah.",
+     "by": "Salamah (Musnad Ahmad 18990, graded sound)"
+    }
+   ],
+   "kid": "Salamah heard the Prophet ﷺ speak at his last Hajj. He said: {q} The fourth was to keep marriage pure. Salamah held on to these words from the very first day. He said: {q}",
+   "adult": "At the Farewell Hajj Salamah heard the Prophet ﷺ name four great things to keep away from: {q} The fourth, in the same hadith, is zina, which means breaking the rules of marriage. Salamah took the words to heart as soon as he heard them: {q}",
+   "word": [
+    "Farewell Hajj",
+    "The Prophet's ﷺ last Hajj."
+   ],
+   "think": "What good words do you always want to remember?",
+   "pg": ""
   },
   {
    "v": 23,
-   "when": "About 23 AH (Ibn Kathir tells it among the events of 23 AH; the book gives no year)",
-   "pg": "489–490",
-   "title": "Umar's orders",
+   "when": "About 23 AH, in the time of Umar",
+   "title": "Rules for an army",
    "art": "sd_banner",
+   "ssrc": "al-Muntazam 4/277; Tarikh al-Tabari 4/186; Sahih Muslim 1731",
    "quotes": [
     {
-     "ar": "إني وليتك على الجيش المتوجه إلى الأهواز، فسر باسم الله، وقاتل في سبيل الله من كفر بالله. وإذا لقيتم عدوكم من المشركين فادعوهم إلى الإسلام؛ فإن أسلموا: فإما أن يختاروا البقاء في ديارهم ولا يشتركوا معكم في حرب غيرهم، فليس عليهم إلا الزكاة، وليس لهم في الفيء نصيب، وإما أن يختاروا أن يقاتلوا معكم فلهم مثل الذي لكم، وعليهم مثل الذي عليكم. فإن أبوا الإسلام فادعوهم إلى إعطاء الجزية، ودعوهم وشأنهم، واحموهم من عدوهم، ولا تكلفوهم فوق ما يطيقون. فإن أبوا فقاتلوهم؛ فإن الله ناصركم عليهم. وإذا تحصنوا بحصن، ثم طلبوا منكم أن ينزلوا على حكم الله ورسوله فلا تقبلوا منهم ذلك؛ فإنكم لا تدرون ما حكم الله ورسوله. وإذا طلبوا منكم أن ينزلوا على ذمة الله ورسوله فلا تعطوهم ذمة الله ورسوله، وإنما أعطوهم ذممكم أنتم... فإذا ظفرتم في القتال فلا تسرفوا، ولا تغدروا، ولا تمثلوا، ولا تقتلوا وليداً",
-     "en": "I have made you leader of the army going to al-Ahwaz. So go, in the name of Allah, and fight in the way of Allah against those who disbelieve in Allah. When you meet your enemy from the idolaters, invite them to Islam. If they become Muslim, they may choose to stay in their homes and not join you in fighting others; then they only have to pay zakah, and they get no share of the spoils. Or they may choose to fight with you; then they have what you have, and owe what you owe. If they refuse Islam, invite them to pay the jizyah; then leave them alone, protect them from their enemy, and do not burden them with more than they can bear. If they refuse, fight them, for Allah will give you victory over them. If they shut themselves in a fort and ask you to let them come out under the judgement of Allah and His Messenger, do not accept that from them, for you do not know what the judgement of Allah and His Messenger is. And if they ask you to let them come out under the protection of Allah and His Messenger, do not give them the protection of Allah and His Messenger; give them your own protection... When you win in battle, do not go too far, do not betray, do not mutilate, and do not kill a child.",
-     "by": "Umar ibn al-Khattab, to Salamah"
+     "ar": "وَلا تَقْتُلُوا امْرَأَةً وَلا صَبِيًّا وَلا شَيْخًا",
+     "en": "Do not kill a woman, or a child, or an old man.",
+     "by": "Umar (al-Muntazam 4/277, graded sound by Ibn Hajar)"
+    },
+    {
+     "ar": "فَإِنْ قَبِلُوا فَضَعْ عَلَيْهِمْ بِقَدْرِ طَاقَتِهِمْ",
+     "en": "If they accept, ask from them only as much as they can bear.",
+     "by": "Umar (al-Muntazam 4/277, graded sound by Ibn Hajar)"
     }
    ],
-   "kid": "Umar said to him: {q} Salamah said: I hear and I obey, Commander of the Believers. Umar said goodbye to him warmly, shook his hand firmly, and made dua for him humbly. He knew how heavy the job was that he had put on Salamah's shoulders. Al-Ahwaz was a land of mountains with hard paths and strong forts, between Basra and the borders of Persia, and fierce Kurdish tribes lived there. The Muslims had to open it or take control of it, to protect their backs from Persian attacks from Basra, and to stop the Persians using it as a base to threaten Iraq.",
-   "adult": "He said to him: {q} Salamah said: I hear and obey, Commander of the Believers. Umar bid him farewell warmly, shook his hand firmly, and prayed for him humbly. For he understood the size of the heavy task he had put on his shoulders. Al-Ahwaz was a mountainous region with rough paths and strong forts, lying between Basra and the borders of Persia, inhabited by fierce Kurdish tribes. The Muslims had no choice but to open it or take control of it, to protect their backs from Persian attacks on Basra, and to prevent them from taking it as a field for their soldiers from which to threaten the safety of Iraq.",
+   "kid": "Umar was the leader of the Muslims. He sent an army to a part of Persia, and Salamah led it. Umar gave him rules, like the rules of the Prophet ﷺ. He said: {q} They had to talk first. If the people agreed to pay a tax and be kept safe, Umar said: {q}",
+   "adult": "It is told that Umar chose men of knowledge to lead his armies. He put Salamah over an army going to a part of Persia. His orders were like those the Prophet ﷺ gave to his own leaders: do not cheat, and do not break a promise. Umar said: {q} They were to invite people to Islam first. If the people chose to keep their religion, they could pay a tax and be protected. About this he said: {q}",
    "word": [
-    "Jizya",
-    "A tax paid by non-Muslims under Muslim rule, in return for protection."
+    "Tax",
+    "Money that people pay to their rulers."
    ],
-   "think": "Umar told the army: do not betray, and do not kill a child. Why does Islam set rules even in war?"
+   "think": "Why do we need rules, even when people fight?",
+   "pg": ""
   },
   {
    "v": 23,
-   "when": "About 23 AH (Ibn Kathir tells it among the events of 23 AH; the book gives no year)",
-   "pg": "491–492",
-   "title": "Through the mountains",
-   "art": "sk_mountains",
-   "kid": "Salamah ibn Qays set off at the head of his army, fighting in the way of Allah. As soon as they went a little way into al-Ahwaz, they found themselves in a hard struggle with its harsh nature. The army struggled up its rocky mountains, and fought through its swamps full of disease, and faced its deadly snakes and scorpions. But Salamah's believing soul was like wings spread over his soldiers, making the hardship feel sweet and the rough ground feel easy. He kept reminding them with words that moved their hearts, and filled their nights with the beautiful scent of the Qur'an. So they were lost in its light, swimming in its blessings, and forgot their tiredness and hardship. Salamah obeyed the caliph's orders. When he met the people of al-Ahwaz, he invited them to enter the religion of Allah, but they turned away and refused. He invited them to pay the jizyah, but they refused proudly. So there was nothing left for the Muslims but to fight. The battles were fierce, and both sides fought with great courage. In the end, the battles ended in a clear victory for the believers who strove to make the word of Allah highest.",
-   "adult": "Salamah ibn Qays went off at the head of his army, fighting in the way of Allah; but they had hardly gone a little way into the land of al-Ahwaz before they entered into a bitter struggle with its harsh nature. The army began to suffer from its rugged mountains as it climbed, to struggle with its disease-ridden swamps as it went down into the plain, and to wrestle with its deadly snakes and scorpions, awake and asleep. But the gentle believing spirit of Salamah ibn Qays was spreading its wings over his soldiers, so that the torment became sweet and the rough became smooth. He used to keep them in mind with admonition that stirred their souls deeply, and fill their nights with the fragrance of the Qur'an, so that they were immersed in its light, swimming in its blessings, forgetting what had touched them of hardship and fatigue. Salamah ibn Qays carried out the order of the caliph of the Muslims. Hardly had he met the people of al-Ahwaz before he offered them entry into the religion of Allah, but they turned away and fled; he called them to give the jizyah, but they refused and were arrogant. Nothing was left before the Muslims but to ride the spearheads. So they rode them, striving in the way of Allah, desiring the good reward with Him. The battles turned, hot in their fire, full of evil, and both sides showed in them a fierceness in fighting that wars have seldom seen. Then before long the battles cleared away with a mighty victory for the believers striving to raise the word of Allah, and a crushing defeat for the idolaters, the enemies of Allah.",
-   "word": [
-    "Mawʿiza",
-    "A kind reminder that softens the heart."
-   ],
-   "think": "Salamah helped his soldiers through hard times with the Qur'an and kind words. How can the Qur'an help us when things are hard?"
-  },
-  {
-   "v": 23,
-   "when": "About 23 AH (Ibn Kathir tells it among the events of 23 AH; the book gives no year)",
-   "pg": "492–493",
-   "title": "A gift for Umar",
+   "when": "About 23 AH, in the time of Umar",
+   "title": "Two sealed boxes",
    "art": "sk_box",
+   "ssrc": "al-Muntazam 4/277",
    "quotes": [
     {
-     "ar": "إن هذه الحلية لو قسمت بينكم لما فعلت معكم شيئاً... فهل تطيب أنفسكم إذا بعثنا بها إلى أمير المؤمنين؟",
-     "en": "If these jewels were shared out among you, they would not do much for any of you... Would you be happy if we sent them to the Commander of the Believers?",
-     "by": "Salamah ibn Qays, to his soldiers"
+     "ar": "مَا أَحْسَبُهُمْ طَبَعُوا إِلا عَلَى أَمْرٍ نَفِيسٍ",
+     "en": "I think they would only have put a seal on something precious.",
+     "by": "Salamah (al-Muntazam 4/277, graded sound by Ibn Hajar)"
+    },
+    {
+     "ar": "فَامْضِ بِهِمَا إِلَيْهِ، وَاصْدُقْهُ الْخَبَرَ ثُمَّ ارْجِعْ إِلَيَّ بِمَا يَقُولُ لَكَ",
+     "en": "Take them to him, and tell him the truth. Then come back to me with what he says to you.",
+     "by": "Salamah, to his messenger (al-Muntazam 4/277, graded sound by Ibn Hajar)"
     }
    ],
-   "kid": "When the war was over, Salamah hurried to share out the spoils among his soldiers. Among them he found some precious jewellery, and he wanted to give it as a gift to the Commander of the Believers. So he said to his soldiers: {q} They said: Yes. So he put the jewellery in a small box, and chose a man from his own tribe, Banu Ashja', and said to him: Go to Madinah, you and your servant. Give the Commander of the Believers the good news of the victory, and give him these jewels as a gift. The man from Ashja' had a story with Umar ibn al-Khattab, full of lessons and wisdom. Let us let him tell us the story himself.",
-   "adult": "When the war had laid down its burdens, Salamah ibn Qays hurried to share out the spoils among his soldiers. He found among them some precious jewellery, and loved to present it to the Commander of the Believers; so he said to his soldiers: {q} They said: yes. So he put the jewellery in a small box, and chose a man of his people, Banu Ashja', and said to him: go to Madinah, you and your servant, give the Commander of the Believers the good news of the victory, and present him with this jewellery. The Ashja'i man had a story with Umar ibn al-Khattab in which there are lessons and admonitions; let us leave him to tell us his news himself.",
+   "kid": "The two sides did not agree, and there was a battle. The Muslims won. Then Salamah saw two closed boxes. He said: {q} He called everyone and opened them in front of them. They were full of jewels! Salamah asked if they would like to give them to Umar. They all said yes. He told a man: {q}",
+   "adult": "The people did not accept what was offered, and there was a battle, which the Muslims won. In a house where the Persians kept a fire for their worship, Salamah saw two boxes, closed with the seals of many kings. He said: {q} He did not open them alone. He called the Muslims and opened them in front of everyone, and they were full of jewels. He asked if they would gladly give them to Umar, to help him in his work, and they all agreed. Then he chose a messenger and said: {q}",
    "word": [
-    "Ghanima",
-    "The spoils of war, shared fairly among the soldiers."
+    "Seal",
+    "A mark that shows if something has been opened."
    ],
-   "think": "Salamah asked his soldiers before sending away something that was theirs. Why is it good to ask people before using what belongs to them?"
+   "think": "Why did Salamah open the boxes in front of everyone?",
+   "pg": ""
   },
   {
    "v": 23,
-   "when": "About 23 AH (Ibn Kathir tells it among the events of 23 AH; the book gives no year)",
-   "pg": "493–494",
+   "when": "About 23 AH, in the time of Umar",
    "title": "Umar's simple meal",
-   "art": "si_dough",
+   "art": "ai_cushion",
+   "ssrc": "al-Muntazam 4/278",
    "quotes": [
     {
-     "ar": "الحمد لله الذي أطعمنا فأشبعنا، وسقانا فأروانا",
-     "en": "Praise be to Allah, who has fed us and filled us, and given us drink and quenched our thirst.",
-     "by": "Umar ibn al-Khattab"
+     "ar": "الْحَمْدُ للَّه الَّذِي أَطْعَمَنَا وَسَقَانَا فَأَرْوَانَا",
+     "en": "Praise be to Allah, who fed us, and gave us drink until we were no longer thirsty.",
+     "by": "Umar (al-Muntazam 4/278, graded sound by Ibn Hajar)"
     }
    ],
-   "kid": "The man from Ashja' said: My servant and I went to Basra and bought two camels with what Salamah ibn Qays gave us, and loaded them with food for the journey. Then we headed for Madinah. When we arrived, I looked for the Commander of the Believers. I found him standing, feeding the Muslims, leaning on his stick like a shepherd. He was going round the big dishes, saying to his servant Yarfa': Yarfa', give these people more meat... Yarfa', give these people more bread... Yarfa', give these people more broth. When I came up to him, he said: Sit down. So I sat with the people nearest to me, and food was brought to me and I ate. When the people had finished, he said: Yarfa', pick up your dishes. Then he went, and I followed him. When he went into his house, I asked permission to come in, and he let me. He was sitting on a mat made of hair, leaning on two leather cushions stuffed with palm fibre. He threw one of them to me, and I sat on it. Behind him was a curtain. He turned towards it and said: Umm Kulthum, our lunch. I said to myself: What special food could the Commander of the Believers keep for himself?! She handed him a piece of bread with a little olive oil on it, and some salt that had not even been ground. He turned to me and said: Eat. So I obeyed, and ate a little, and he ate too, and I never saw anyone eat more politely. Then he said: Give us something to drink. They brought him a bowl of barley drink. He said: Give it to the man first. So I took the bowl and drank a little, because my own barley drink was nicer and better than it. Then he took it and drank until he had enough, and said: {q}",
-   "adult": "The Ashja'i man said: I went with my servant to Basra, and we bought two mounts with what Salamah ibn Qays had given us, and loaded them with provisions. Then we turned towards Madinah. When we reached it, I looked for the Commander of the Believers, and found him standing, feeding the Muslims, leaning on his stick as the shepherd does. He was going round the bowls saying to his servant Yarfa': Yarfa', give these more meat... Yarfa', give these more bread... Yarfa', give these more broth. When I came up to him, he said: sit; so I sat among the nearest of the people, and food was put before me and I ate. When the people had finished their food, he said: Yarfa', lift your bowls. Then he went off and I followed him. When he entered his house, I asked permission to come in, and he gave it. There he was, sitting on a patch of hair, leaning on two leather cushions stuffed with palm fibre; he threw one of them to me and I sat on it. Behind him was a curtain; he turned towards it and said: Umm Kulthum, our lunch. I said to myself: what might the food be that the Commander of the Believers has kept for himself?! She handed him a piece of bread with oil on it, and salt not ground. He turned to me and said: eat; so I obeyed and ate a little, and he ate, and I have never seen anyone eat better than him. Then he said: give us drink; and they brought him a cup with barley sawiq drink in it. He said: give the man first. So I took the cup and drank a little of it, for my own sawiq was better and finer than it. Then he took it and drank until he was satisfied, then said: {q}",
+   "kid": "The messenger came to Madinah. Umar was walking among the people, giving them food. Then he took the messenger home and gave him his own cushion. The food was dry bread and oil. It was so hard that the guest could not eat it! Umar ate it and said: {q}",
+   "adult": "The messenger found Umar leaning on a stick, serving a meal to the people. He followed him home. Umar gave the guest the cushion he had been leaning on, which was filled with palm fibre. The meal was dry bread with oil, and a rough barley drink. The guest could not swallow the bread, but Umar ate it well. Then he said: {q}",
    "word": [
-    "Qana'a",
-    "Being content with what Allah has given you."
+    "Simple",
+    "Plain, with nothing extra."
    ],
-   "think": "The leader of the Muslims fed everyone meat, but ate plain bread himself. What does that teach us about leadership?"
+   "think": "What food do you thank Allah for?",
+   "pg": ""
   },
   {
    "v": 23,
-   "when": "About 23 AH (Ibn Kathir tells it among the events of 23 AH; the book gives no year)",
-   "pg": "494–495",
+   "when": "About 23 AH, in the time of Umar",
    "title": "How are the Muslims?",
    "art": "ib_council",
+   "ssrc": "al-Muntazam 4/278",
    "quotes": [
     {
-     "ar": "فإن اللحم شجرة العرب، ولا تصلح العرب إلا بشجرتها",
-     "en": "Meat is the tree of the Arabs, and the Arabs only do well with their tree.",
-     "by": "Umar ibn al-Khattab"
+     "ar": "كَيْفَ تَرَكْتَ سَلَمَةَ بْنَ قَيْسٍ؟ كَيْفَ الْمُسْلِمُونَ؟ مَا صَنَعْتُمْ؟ كَيْفَ حَالُكُمْ",
+     "en": "How was Salamah ibn Qays when you left him? How are the Muslims? What did you do? How are you all?",
+     "by": "Umar (al-Muntazam 4/278, graded sound by Ibn Hajar)"
     }
    ],
-   "kid": "Then I turned to him and said: I have brought you a message, Commander of the Believers. He asked: From whom? I said: From Salamah ibn Qays. He said: Welcome to Salamah ibn Qays, and welcome to his messenger. Tell me about the Muslim army. I said: It is as you would love, Commander of the Believers: safe, and victorious over their enemy and Allah's enemy. I gave him the good news of the victory, and told him all about the army. He said: Praise be to Allah. He gave, and was generous; He blessed, and gave a lot. Then he asked: Did you pass through Basra? I said: Yes. He asked: How are the Muslims? I said: Well, by the grace of Allah. He asked: How are the prices? I said: Very cheap. He asked: And how is the meat? {q} I said: There is plenty of meat.",
-   "adult": "At that I turned to him and said: I have come to you with a message, Commander of the Believers. He said: from whom? I said: from Salamah ibn Qays. He said: welcome to Salamah ibn Qays, and welcome to his messenger; tell me about the army of the Muslims. I said: as you would love, Commander of the Believers: safety, and victory over their enemy and the enemy of Allah; and I gave him the good news of the victory and told him the news of the army in general and in detail. He said: praise be to Allah; He gave and favoured, and blessed and gave abundantly. Then he said: did you pass by Basra? I said: yes, Commander of the Believers. He said: how are the Muslims? I said: well, by the grace of Allah. He said: how are the prices? I said: their prices are the cheapest of prices. He said: and how is the meat? {q} I said: the meat is plentiful and abundant.",
+   "kid": "The man said that Salamah had sent him. Umar moved close to him and asked: {q} He was told that one Muslim had died. Umar was sad, and he made dua for that man for a long time.",
+   "adult": "When Umar heard that the man came from Salamah, he moved closer to him and asked: {q} The messenger told him that one Muslim had been killed. Umar said the words we say at a loss, that we belong to Allah and return to Him, and he asked Allah for a long time to have mercy on that man.",
    "word": [
-    "Ra'iyya",
-    "The people a leader is responsible for."
+    "Mercy",
+    "Kindness and forgiveness."
    ],
-   "think": "Umar asked about prices and food for ordinary people. Why should a leader care about everyday things?"
+   "think": "How do you show people that you care about them?",
+   "pg": ""
   },
   {
    "v": 23,
-   "when": "About 23 AH (Ibn Kathir tells it among the events of 23 AH; the book gives no year)",
-   "pg": "495–496",
-   "title": "Share it with the soldiers",
-   "art": "uh_jewels",
+   "when": "About 23 AH, in the time of Umar",
+   "title": "Take them back",
+   "art": "ai_camels",
+   "ssrc": "al-Muntazam 4/279",
    "quotes": [
     {
-     "ar": "أما والله لئن تفرق الجند قبل أن يقسم فيهم هذا الحلي لأفعلن بك وبصاحبك الفاقرة",
-     "en": "By Allah, if the army breaks up before these jewels are shared out among them, I will deal with you and your master very severely!",
-     "by": "Umar ibn al-Khattab"
+     "ar": "ارْجِعْ بِمَا جِئْتَ بِهِ فَلا حَاجَةَ لِي فِيهِ",
+     "en": "Go back with what you brought. I have no need of it.",
+     "by": "Umar (al-Muntazam 4/279, graded sound by Ibn Hajar)"
+    },
+    {
+     "ar": "فَانْظُرْ أَحْوَجَ مَنْ تَرَى مِنَ الْمُسْلِمِينَ فَادْفَعْ إِلَيْهِ النَّاقَتَيْنِ",
+     "en": "Look for the one you see who is most in need among the Muslims, and give him the two camels.",
+     "by": "Umar (al-Muntazam 4/279, graded sound by Ibn Hajar)"
     }
    ],
-   "kid": "Then he looked at the box I had with me and asked: What is this in your hand?! I said: When Allah gave us victory over our enemy, we gathered the spoils. Salamah saw some jewellery among them, and said to the soldiers: If these were shared out among you, they would not do much for any of you. Would you be happy if I sent them to the Commander of the Believers? They said: Yes. Then I handed him the box. When he opened it and saw the jewels inside, red, yellow and green, he jumped up from where he was sitting, put his hands on his hips, and was very angry. He told me to gather them up and go. Then I said: Let me have something to ride, to carry my servant and me back to al-Ahwaz, because your servant took my camels. He said: Yarfa', give him two camels from the charity camels for him and his servant. Then he said to me: When you have finished with them, and you find someone who needs them more than you, give them to him. I said: I will, Commander of the Believers, if Allah wills. Then he turned to me and said: {q} I went straight back to Salamah, and told him: Allah did not bless me in what you chose me for. Share these jewels among the soldiers before trouble comes to you and me! And I told him what happened. And he did not leave his seat until he had shared them out among them.",
-   "adult": "Then he turned to the box that was with me and said: what is this in your hand?! I said: when Allah gave us victory over our enemy, we gathered the spoils, and Salamah saw jewellery among them, and said to the soldiers: if this were shared among you it would not amount to anything for you; would you be content if I sent it to the Commander of the Believers? They said: yes. Then I handed him the box. When he opened it and looked at the stones in it, red, yellow and green, he leapt up from his seat, put his hand on his side, and threw the box on the ground, and what was in it scattered right and left. The women thought I wanted to assassinate him, and came towards the curtain. Then he turned to me and said: gather it up; and he said to his servant Yarfa': strike him and hurt him; so I began gathering what had scattered from the box while Yarfa' struck me. Then he said: get up, blameworthy, both you and your master. I said: give me a mount to carry me and my servant to al-Ahwaz, for your servant has taken my two mounts. He said: Yarfa', give him two mounts from the charity camels for him and his servant. Then he said to me: when you have finished your need with them, and you find someone more in need of them than you, give them to him. I said: I will, Commander of the Believers, yes, I will, if Allah wills. Then he turned to me and said: {q} I went off at once until I came to Salamah, and said: Allah did not bless me in what you singled me out for; share out this jewellery among the soldiers before disaster comes down on me and you; and I told him the news. He did not leave his seat until he had shared it out among them.",
+   "kid": "Then the messenger showed Umar the boxes. Umar was not happy at all! The soldiers were the ones who faced hunger and thirst. The jewels were for them, not for him. He said: {q} He gave the man and his friend two strong camels for the road. At the end of the journey, he said: {q}",
+   "adult": "When the messenger spoke of the boxes, Umar was very upset. How could he take the jewels, when the soldiers faced hunger and thirst while he was at home with his family? He said: {q} He lent the messenger and his companion two strong camels from the charity herd, and even these were to help someone at the end: {q}",
    "word": [
-    "Adl",
-    "Justice: giving everyone their fair share."
+    "Charity",
+    "Help that we give to people in need."
    ],
-   "think": "Umar would not take a gift that belonged to the soldiers. Why is it so important to be fair with what belongs to others?"
+   "think": "When is it right to say no to a gift?",
+   "pg": ""
+  },
+  {
+   "v": 23,
+   "when": "About 23 AH, in the time of Umar",
+   "title": "Shared with everyone",
+   "art": "uh_jewels",
+   "ssrc": "al-Muntazam 4/279; al-Isabah 3/128",
+   "quotes": [
+    {
+     "ar": "فَاقْتَسِمُوا عَلَى بَرَكَةِ اللَّهِ",
+     "en": "So share them, with the blessing of Allah.",
+     "by": "Salamah (al-Muntazam 4/279, graded sound by Ibn Hajar)"
+    }
+   ],
+   "kid": "Salamah listened to Umar. He called the soldiers and told them that the boxes were theirs. He said: {q} He counted the people and he counted the stones. Everyone got a share. Some stones were even cut in two! The books tell us no more about his life. May Allah be pleased with him.",
+   "adult": "Salamah called the soldiers together and told them that Umar saw they had more right to the boxes than he did. He said: {q} They thought the jewels should be valued first, but he would not let them leave until everyone had a share. He counted the people and the stones. Some got two stones, and some stones were split between two people. After this the books are silent. They do not say when or where Salamah died. May Allah be pleased with him.",
+   "word": [
+    "Share",
+    "A part that is given to each person."
+   ],
+   "think": "How do you share so that it is fair?",
+   "pg": ""
   }
  ],
  "lessons": [
   {
-   "t": "Fight fairly",
-   "d": "Umar told the army: do not betray, and do not kill a child."
+   "t": "Small things matter",
+   "d": "He remembered a lesson about wudu and taught it."
   },
   {
-   "t": "The Qur'an gives strength",
-   "d": "Salamah helped his soldiers through hardship with it."
+   "t": "Act on what you learn",
+   "d": "He held on to the Prophet's ﷺ words from the first day."
   },
   {
-   "t": "Leaders should live simply",
-   "d": "Umar fed others meat and ate bread with oil."
+   "t": "Be open and honest",
+   "d": "He opened the boxes in front of everyone."
   },
   {
-   "t": "Care for ordinary people",
-   "d": "Umar asked about prices and food in Basra."
+   "t": "Put others first",
+   "d": "Umar sent the jewels back to the soldiers."
   },
   {
-   "t": "Be fair with what belongs to others",
-   "d": "The jewels belonged to the soldiers, not to Umar."
+   "t": "Put things right",
+   "d": "When Umar said no, Salamah shared the jewels at once."
   }
  ],
  "quiz": [
   {
-   "q": "Where did Umar send Salamah with an army?",
+   "q": "What did Salamah teach about wudu?",
    "o": [
-    "Egypt",
-    "Al-Ahwaz",
-    "Yemen",
-    "Sham"
+    "To wash only the hands",
+    "To blow the water out of the nose",
+    "To use warm water",
+    "To wash in a river"
    ],
-   "a": 1,
-   "why": "It was a land of steep mountains near Persia."
+   "a": 1
   },
   {
-   "q": "How did Salamah help his tired soldiers?",
+   "q": "Where did Salamah hear the four things to remember?",
    "o": [
-    "He gave them gold",
-    "He let them rest for months",
-    "With kind reminders and the Qur'an",
-    "He sent them home"
+    "In Persia",
+    "In al-Kufah",
+    "At Umar's house",
+    "At the Farewell Hajj"
    ],
-   "a": 2,
-   "why": "They forgot their tiredness."
+   "a": 3
   },
   {
-   "q": "What did Umar eat for lunch?",
+   "q": "How did Salamah open the two boxes?",
    "o": [
-    "Bread with a little oil and salt",
-    "Meat",
-    "Rice",
-    "Sweets"
+    "In front of everyone",
+    "Alone at night",
+    "He broke them by mistake",
+    "He never opened them"
    ],
-   "a": 0,
-   "why": "He fed the people meat, but lived simply himself."
+   "a": 0
   },
   {
-   "q": "What did Salamah send to Umar?",
+   "q": "What did Umar eat with Salamah's messenger?",
    "o": [
-    "A horse",
-    "A letter only",
-    "A sword",
-    "A box of jewels"
+    "Honey and dates",
+    "Roast meat",
+    "Dry bread and oil",
+    "Fruit from Persia"
    ],
-   "a": 3,
-   "why": "Umar said they belonged to the soldiers."
+   "a": 2
   },
   {
-   "q": "What did Umar tell them to do with the jewels?",
+   "q": "Who got the jewels in the end?",
    "o": [
-    "Share them among the soldiers",
-    "Keep them",
-    "Sell them",
-    "Bury them"
+    "Umar",
+    "The soldiers",
+    "The messenger",
+    "A king"
    ],
-   "a": 0,
-   "why": "It was the soldiers' right."
+   "a": 1
   }
  ],
  "order": [
   {
-   "t": "Umar's choice",
-   "y": "One night"
+   "t": "Four things to remember",
+   "y": "10 AH"
   },
   {
-   "t": "Through the mountains",
-   "y": "In al-Ahwaz"
+   "t": "Rules for an army",
+   "y": "About 23 AH"
   },
   {
-   "t": "A gift for Umar",
-   "y": "After the victory"
+   "t": "Two sealed boxes",
+   "y": "In Persia"
   },
   {
-   "t": "Umar's simple meal",
+   "t": "Take them back",
    "y": "In Madinah"
   },
   {
-   "t": "Share it with the soldiers",
-   "y": "Back in al-Ahwaz"
+   "t": "Shared with everyone",
+   "y": "With the army again"
   }
  ],
  "orderShow": [

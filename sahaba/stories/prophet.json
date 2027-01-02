@@ -5,14 +5,14 @@
  "rad": "صلى الله عليه وسلم",
  "born": -53,
  "died": 11,
- "tnote": "Each scene is taken from one Companion's story in this timeline, retold from the book صور من حياة الصحابة or from the English book Companions of the Prophet by Abdul Wahid Hamid, or written from the classical books of hadith and history. Tap the button under a scene to read that Companion's whole story.",
+ "tnote": "Each scene is taken from one Companion's story in this timeline, retold from the book صور من حياة الصحابة, or written from the classical books of hadith and history. Tap the button under a scene to read that Companion's whole story.",
  "cover": {
   "art": "pr_cover",
   "kid": "This is the story of the Prophet ﷺ, told through the Companions who were with him. In each scene you meet one of them: a boy who looked after sheep, a young archer, a mother waiting for news, a soldier holding a banner. Put together, their stories follow the life of the Prophet ﷺ from Makkah to Madinah. Come and follow it, one scene at a time.",
   "adult": "These are the scenes from the Companions' stories in which they are with the Prophet ﷺ, set in time order. Together they tell the Seerah through the people who lived it beside him: in Makkah before and after the revelation, on the Hijra, and in Madinah up to his last years. Each scene is retold from that Companion's story, and its date is worked out from what the story tells, so the dates are approximate.",
   "facts": [
-   "541 scenes",
-   "From 118 Companions' stories",
+   "546 scenes",
+   "From 119 Companions' stories",
    "In time order"
   ],
   "quotes": []
@@ -2073,87 +2073,105 @@
   },
   {
    "from": "suraqa",
-   "fi": 1,
+   "fi": 2,
    "fname": "Suraqah ibn Malik",
    "v": 0,
-   "when": "About the Hijra",
-   "art": "ub_tents",
+   "when": "The Hijra (on the road)",
+   "art": "us_camel",
    "parts": [
     {
      "v": 0,
-     "when": "About the Hijra",
-     "pg": "440–441",
-     "title": "A hundred camels",
-     "art": "ub_tents",
+     "when": "The Hijra (on the road)",
+     "title": "Allah is with us",
+     "art": "us_camel",
+     "ssrc": "Sahih al-Bukhari 3652 and 3615",
      "quotes": [
       {
-       "ar": "بل هم بنو فلان، مضوا يبحثون عن ناقة لهم أضلوها",
-       "en": "No, that is the tribe of so-and-so. They went off looking for a camel of theirs that they lost.",
-       "by": "Suraqah"
-      }
-     ],
-     "kid": "Quraysh did not give up. They announced to the tribes along the road between Makkah and Madinah that whoever brought them Muhammad, alive or dead, would get a hundred of the best camels. Suraqah ibn Malik was sitting with his people at Qudayd, near Makkah, when a messenger from Quraysh came and told them about the prize. When Suraqah heard 'a hundred camels', he wanted them badly. But he kept his face still and said nothing, so no one else would get ideas. Before he left, a man came in and said: By Allah, three riders just passed me. I think they were Muhammad, Abu Bakr and their guide. Suraqah said: {q} The man said: Maybe, and went quiet. Suraqah waited a little, so no one would notice. Then he slipped home and quietly told his servant girl to take his horse out secretly to the valley, and his servant boy to get his weapons ready and take them out behind the houses. Suraqah was one of the best horsemen of his people: tall, strong, brilliant at following tracks, and tough on the road. His horse was one of the finest.",
-     "adult": "Quraysh did not shake its hands of finding Muhammad, and its resolve to catch him did not bend. It announced to the tribes spread along the road between Makkah and Madinah that whoever brought them Muhammad alive or dead would have a hundred of the finest camels. Suraqah ibn Malik al-Mudliji was in one of the gatherings of his people at Qudayd, near Makkah, when one of the messengers of Quraysh came in and announced the great prize Quraysh had offered for whoever brought Muhammad alive or dead. Hardly had Suraqah heard of the hundred camels when his greed reached out for them and his desire grew strong; but he controlled himself and did not utter a word, so that the greed of others would not stir. Before Suraqah rose from his gathering, a man of his people came in and said: by Allah, three men just passed me, and I think they were Muhammad, Abu Bakr and their guide. Suraqah said: {q} The man said: perhaps so, and fell silent. Suraqah stayed a little so as not to draw anyone's attention by getting up, and when the people went on to other talk, he slipped out and went quickly to his house, and told his servant girl secretly to take his horse out unnoticed by people and tie it in the bottom of the valley; and he told his servant boy to prepare his weapons and take them out behind the houses so no one would see, and put them near the horse. Suraqah ibn Malik was one of the famous horsemen of his people: tall, of great stature, expert at following tracks, patient on the dangers of the road, and besides all that a sharp-minded man and a poet. His horse was of the finest breed.",
-     "word": [
-      "Ji'ala",
-      "A prize or reward offered to whoever does a certain job."
-     ],
-     "think": "Suraqah wanted the prize so much that he hid the truth from his people. What can wanting money too much make people do?",
-     "from": "suraqa",
-     "fi": 1,
-     "fname": "Suraqah ibn Malik"
-    },
-    {
-     "v": 0,
-     "when": "About the Hijra",
-     "pg": "441–442",
-     "title": "The horse sinks",
-     "art": "sq_sand",
-     "quotes": [
+       "ar": "هَذَا الطَّلَبُ قَدْ لَحِقَنَا يَا رَسُولَ اللهِ",
+       "en": "Those who are chasing us have reached us, Messenger of Allah.",
+       "by": "Abu Bakr (Sahih al-Bukhari 3652)"
+      },
       {
-       "ar": "يا هذان، ادعوا لي ربكما أن يطلق قوائم فرسي، ولكما علي أن أكف عنكما",
-       "en": "You two, pray to your Lord for me to set my horse's legs free, and I promise you I will leave you alone.",
-       "by": "Suraqah"
+       "ar": "لا تَحْزَنْ إِنَّ اللهَ مَعَنَا",
+       "en": "Do not be sad. Allah is with us.",
+       "by": "The Prophet ﷺ (Sahih al-Bukhari 3652; the words are also in the Qur'an, 9:40)"
       }
      ],
-     "kid": "Suraqah put on his armour, took his weapons, jumped on his horse and raced off to catch Muhammad ﷺ before anyone else did. But soon his horse stumbled and he fell off. He took it as a bad sign. He got back on, but the horse stumbled again. He thought of turning back, but the hundred camels kept pulling him on. Not far from there, he saw the Prophet ﷺ and his companions, and reached for his bow. But his hand froze. He saw his horse's legs sinking into the ground, and smoke rising in front of it, covering his eyes and the horse's. He pushed the horse, but it was stuck fast, as if it had been nailed to the ground with iron nails. He turned to the Prophet ﷺ and his companion and called out: {q} The Prophet ﷺ prayed for him, and Allah set the horse's legs free. But Suraqah's greed came back, and he pushed the horse towards them again. This time its legs sank even deeper. He called out again for help, and offered them his food, belongings and weapons, and promised by Allah to turn back anyone coming after them. They said they did not need his things, only that he keep people away from them. The Prophet ﷺ prayed for him, and his horse was set free.",
-     "adult": "Suraqah put on his armour, girded on his weapons, mounted the seat of his horse and set off at speed to catch Muhammad before anyone else took him and won the prize of Quraysh. Suraqah set off covering the ground fast, but it was not long before his horse stumbled with him and he fell from its back. He took that as a bad omen and said: what is this?! Ruin to you, horse! He mounted its back again, but had not gone far before it stumbled with him a second time, and his sense of ill omen grew, and he thought of turning back; but nothing turned him from his aim except his greed for the hundred camels. Suraqah had not gone far from where his horse stumbled before he saw Muhammad and his two companions, and he stretched his hand to his bow, but his hand froze in its place. That was because he saw the legs of his horse sinking into the ground, and smoke rising from in front of it, covering his eyes and its eyes. He urged the horse on, but it was fixed in the ground as if nailed in it with nails of iron. He turned to the Messenger and his companion and called in a pleading voice: {q} The Messenger prayed for him, and Allah set free the legs of his horse. But his greed soon stirred again, and he pushed his horse towards them, and its legs sank this time more than before. He called on them for help and said: here are my provisions, my belongings and my weapons; take them, and you have my promise before Allah that I will turn back from you whoever is behind me of the people. They said to him: we have no need of your provisions and belongings; just turn the people back from us. Then the Messenger prayed for him, and his horse was set free.",
+     "kid": "Abu Bakr saw the rider coming. He said: {q} The Prophet ﷺ was calm. He said: {q}",
+     "adult": "Abu Bakr told this part himself. They had rested in the shade of a rock and set out again, and of all those who were searching, only Suraqah caught up with them. Abu Bakr said: {q} The Prophet ﷺ answered: {q}",
      "word": [
-      "Mu'jiza",
-      "A miracle: something amazing that Allah makes happen to show His power."
+      "Calm",
+      "Quiet inside, and not afraid."
      ],
-     "think": "Twice the horse sank, and twice the Prophet ﷺ prayed for Suraqah. What does that show about the Prophet's ﷺ mercy?",
+     "think": "What helps you when you are worried?",
+     "pg": "",
      "from": "suraqa",
      "fi": 2,
      "fname": "Suraqah ibn Malik"
     },
     {
      "v": 0,
-     "when": "About the Hijra",
-     "pg": "443",
-     "title": "A promise written on bone",
-     "art": "sq_bone",
+     "when": "The Hijra (on the road)",
+     "title": "The horse sinks",
+     "art": "sq_sand",
+     "ssrc": "Sahih al-Bukhari 3906, 3615 and 3908; Sahih Muslim 2009",
      "quotes": [
       {
-       "ar": "تريثوا أكلمكم، فوالله لا يأتيكم مني شيء تكرهونه",
-       "en": "Wait, let me speak to you. By Allah, nothing you dislike will come to you from me.",
-       "by": "Suraqah"
+       "ar": "سَاخَتْ يَدَا فَرَسِي فِي الْأَرْضِ، حَتَّى بَلَغَتَا الرُّكْبَتَيْنِ",
+       "en": "My horse's front legs sank into the ground, up to the knees.",
+       "by": "Suraqah (Sahih al-Bukhari 3906)"
+      },
+      {
+       "ar": "ادْعُ اللهَ لِي وَلَا أَضُرُّكَ",
+       "en": "Pray to Allah for me, and I will not harm you.",
+       "by": "Suraqah (Sahih al-Bukhari 3908)"
       }
      ],
-     "kid": "As Suraqah was about to turn back, he called out to them: {q} They asked: What do you want from us? He said: By Allah, Muhammad, I know that your religion will win and your cause will rise. So promise me that when I come to you in your kingdom, you will treat me kindly, and write it down for me. The Prophet ﷺ told Abu Bakr to write it for him on a flat piece of bone, and he gave it to Suraqah. Suraqah rode back and met people coming to look for the Prophet ﷺ. He told them: Go back. I have searched this land from top to bottom, and you know how good I am at tracking. So they went back. He kept the news of the Prophet ﷺ and his companion secret until he was sure they had reached Madinah safely.",
-     "adult": "When he was about to turn back, he called to them: {q} They said to him: what do you want from us?! He said: by Allah, Muhammad, I know that your religion will prevail and your cause will rise; so promise me that if I come to you in your kingdom you will honour me, and write that for me. The Messenger ﷺ ordered al-Siddiq, and he wrote it for him on a tablet of bone and handed it to him. Suraqah went back the way he had come and found people coming in search of the Messenger of Allah ﷺ. He said to them: go back, for I have searched the land thoroughly for him, and you are not unaware how skilled I am at tracking; so they went back. Then he kept secret his news of Muhammad and his companion until he was sure they had reached Madinah and were safe from the aggression of Quraysh; only then did he make it known.",
+     "kid": "Suraqah was so near that he could hear the Prophet ﷺ reciting. The Prophet ﷺ prayed to Allah. Suddenly: {q} Dust rose up like smoke! Suraqah called out: {q} The Prophet ﷺ prayed for him, and he was free.",
+     "adult": "Suraqah came so close that he heard the Prophet ﷺ reciting. The Prophet ﷺ did not turn round, while Abu Bakr looked back again and again. The Prophet ﷺ prayed to Allah to stop the rider, and Suraqah says: {q} When the horse struggled up, dust rose from the place like smoke. He understood that it was because of the prayer, and asked: {q} The Prophet ﷺ prayed for him, and he was freed.",
      "word": [
-      "Kisra",
-      "The title of the kings of Persia, the greatest empire near Arabia at that time."
+      "Sink",
+      "To go down into something soft."
      ],
-     "think": "Suraqah could see that Islam would win, even while the Prophet ﷺ was being chased. What made him so sure?",
+     "think": "The Prophet ﷺ prayed for the man who chased him. What does that teach us?",
+     "pg": "",
      "from": "suraqa",
      "fi": 3,
      "fname": "Suraqah ibn Malik"
+    },
+    {
+     "v": 0,
+     "when": "The Hijra (on the road)",
+     "title": "A letter of safety",
+     "art": "zt_cover",
+     "ssrc": "Sahih al-Bukhari 3906; Sahih Muslim 2009",
+     "quotes": [
+      {
+       "ar": "وَوَقَعَ فِي نَفْسِي حِينَ لَقِيتُ مَا لَقِيتُ مِنَ الْحَبْسِ عَنْهُمْ، أَنْ سَيَظْهَرُ أَمْرُ رَسُولِ اللهِ",
+       "en": "When I saw how I was held back from them, it came into my mind that the cause of the Messenger of Allah ﷺ would win.",
+       "by": "Suraqah (Sahih al-Bukhari 3906)"
+      },
+      {
+       "ar": "أَخْفِ عَنَّا",
+       "en": "Keep our news hidden.",
+       "by": "The Prophet ﷺ (Sahih al-Bukhari 3906)"
+      }
+     ],
+     "kid": "Now Suraqah understood. {q} He told them what Quraysh were planning, and offered them food. They took nothing. The Prophet ﷺ only said: {q} Suraqah asked for a letter to say that he would be safe. Amir ibn Fuhayrah wrote it for him on a piece of leather.",
+     "adult": "He called out that he meant no harm, and they stopped for him. {q} He warned them about the reward and offered them food and goods, and in Muslim's report even his camels further along the road. They took nothing. The Prophet ﷺ asked only this: {q} Suraqah asked for a letter of safety, and the Prophet ﷺ told Amir ibn Fuhayrah to write it on a piece of leather. Ibn Ishaq's version says that Abu Bakr wrote it, but al-Bukhari's report is the stronger one.",
+     "word": [
+      "Safety",
+      "When no one will hurt you."
+     ],
+     "think": "Suraqah offered help when he saw that he was wrong. How can we put things right?",
+     "pg": "",
+     "from": "suraqa",
+     "fi": 4,
+     "fname": "Suraqah ibn Malik"
     }
    ],
-   "title": "A hundred camels · The horse sinks · A promise written on bone",
-   "pg": "440–443"
+   "title": "Allah is with us · The horse sinks · A letter of safety",
+   "pg": ""
   },
   {
    "from": "abu-ayyub",
@@ -3968,6 +3986,32 @@
     "Money paid to set a prisoner free."
    ],
    "think": "What would you give to help someone in your family?"
+  },
+  {
+   "from": "suhayl",
+   "fi": 1,
+   "fname": "Suhayl ibn Amr",
+   "v": 2,
+   "when": "Badr, 2 AH",
+   "art": "ub_badr",
+   "parts": null,
+   "title": "Leave him",
+   "pg": "",
+   "ssrc": "al-Bayhaqi, Dala'il al-Nubuwwah 6/367; al-Mustadrak 3/318 (5228); the Sira of Ibn Hisham 1/649; Siyar 1/193",
+   "quotes": [
+    {
+     "ar": "دَعْهَا، فَلَعَلَّهَا أَنْ تَسُرَّكَ يَوْمًا",
+     "en": "Leave them (his teeth). Perhaps they will make you glad one day.",
+     "by": "The Prophet ﷺ, to Umar (al-Bayhaqi, Dala'il 6/367; the chain is broken, but editors of al-Mustadrak call the report good)"
+    }
+   ],
+   "kid": "Suhayl came to Badr to fight the Muslims, and he was caught. Umar wanted to take out his front teeth, so that he could never make speeches against Islam again. The Prophet ﷺ said no: {q}",
+   "adult": "Suhayl marched to Badr with Quraysh. His son Abdullah came with him, hiding his faith, and crossed over to the Muslims. Suhayl was taken prisoner. Umar asked to take out his front teeth, so that he could never again stand and speak against the Prophet ﷺ. The Prophet ﷺ would not allow a prisoner to be treated like that. It is told that he said: {q} Suhayl went home when his ransom was paid, still an enemy.",
+   "word": [
+    "Prisoner",
+    "Someone caught and held by the other side."
+   ],
+   "think": "How should we treat someone who has been against us?"
   },
   {
    "from": "fatimah",
@@ -8237,21 +8281,34 @@
   },
   {
    "from": "suhayl",
-   "fi": 0,
+   "fi": 2,
    "fname": "Suhayl ibn Amr",
    "v": 6,
-   "when": "About 6 AH (the book says: the end of the sixth year)",
+   "when": "Al-Hudaybiyah, 6 AH",
    "art": "sh_cover",
    "parts": null,
-   "title": "Coming in peace",
+   "title": "Made easy",
    "pg": "",
-   "kid": "In the sixth year after the Hijrah, the Prophet ﷺ and about fifteen hundred Companions set out from Madinah to Makkah to do umrah. To show they came in peace, they carried only travellers' swords, and they brought animals to sacrifice. But Quraysh swore they would never let them into Makkah. They sent men to find out why the Muslims had come. One of them, Urwah ibn Mas'ud, went back amazed at how much the Companions loved and respected the Prophet ﷺ. He told Quraysh: I have seen Kisra and Caesar in their kingdoms, but I have never seen a king among his people like Muhammad among his companions.",
-   "adult": "Towards the end of the sixth year, the Prophet ﷺ and about fifteen hundred Companions left Madinah for Makkah to perform umrah. To show they came in peace they carried only travellers' swords, and they drove sacrificial animals with them. Quraysh vowed never to let them enter Makkah and sent Khalid ibn al-Walid with cavalry to cut them off, but a guide took the Muslims by another route, and the Prophet ﷺ camped at al-Hudaybiyah. Quraysh sent envoys: Budayl ibn Warqa', then al-Hulays, chief of the Ahabish, who seeing the sacrificial animals said these people must not be kept from the House, and then Urwah ibn Mas'ud of Ta'if. Urwah saw how the Companions hurried to obey the Prophet ﷺ, lowered their voices before him and would not look him in the eye out of respect, and he told Quraysh: I have been to Kisra and to Caesar, but I have never seen a king among his people like Muhammad among his companions (Sahih al-Bukhari 2731–2732).",
-   "word": [
-    "Umrah",
-    "The lesser pilgrimage to Makkah."
+   "ssrc": "Sahih al-Bukhari 2731–2732; Sahih Muslim 1784",
+   "quotes": [
+    {
+     "ar": "لَقَدْ سَهُلَ لَكُمْ مِنْ أَمْرِكُمْ",
+     "en": "Your matter has been made easy for you.",
+     "by": "The Prophet ﷺ, as Ikrimah told it (Sahih al-Bukhari 2731–2732)"
+    },
+    {
+     "ar": "وَاللهِ إِنِّي لَرَسُولُ اللهِ وَإِنْ كَذَّبْتُمُونِي، اكْتُبْ مُحَمَّدُ بْنُ عَبْدِ اللهِ",
+     "en": "By Allah, I am the Messenger of Allah, even if you deny me. Write: Muhammad ibn Abdullah.",
+     "by": "The Prophet ﷺ (Sahih al-Bukhari 2731–2732)"
+    }
    ],
-   "think": "Urwah was amazed at how the Companions loved the Prophet ﷺ. How can we show our love for him today?"
+   "kid": "The Muslims came to visit the Ka'bah, and Quraysh stopped them. Then Quraysh sent Suhayl to make peace. His name is like the Arabic word for easy! The Prophet ﷺ said: {q} They began to write. Suhayl did not want the words \"Messenger of Allah\". The Prophet ﷺ said: {q}",
+   "adult": "When Suhayl was seen coming, the Prophet ﷺ found good hope in his name, which comes from the word for easy: {q} Suhayl argued over the words. He would not have \"ar-Rahman\", so they wrote \"In Your name, O Allah\". He would not have \"the Messenger of Allah\", and said that if Quraysh believed that, they would not have kept him from the House. The Prophet ﷺ said: {q} He had promised to agree to anything that honoured what Allah has made sacred.",
+   "word": [
+    "Treaty",
+    "A written promise of peace."
+   ],
+   "think": "When is it wise to give way for the sake of peace?"
   },
   {
    "from": "mughirah",
@@ -8365,28 +8422,34 @@
   },
   {
    "from": "suhayl",
-   "fi": 1,
+   "fi": 3,
    "fname": "Suhayl ibn Amr",
    "v": 6,
-   "when": "About 6 AH",
-   "art": "th_letter",
+   "when": "The same day",
+   "art": "hb_chain",
    "parts": null,
-   "title": "The Treaty of Hudaybiyyah",
+   "title": "His own son",
    "pg": "",
+   "ssrc": "Sahih al-Bukhari 2731–2732; Musnad Ahmad 18910",
    "quotes": [
     {
-     "ar": "والله إني لرسول الله، وإن كذبتموني، اكتب محمد بن عبد الله",
-     "en": "By Allah, I am the Messenger of Allah even if you deny me. Write: Muhammad son of Abdullah.",
-     "by": "The Prophet ﷺ (Sahih al-Bukhari 2731)"
+     "ar": "هَذَا يَا مُحَمَّدُ أَوَّلُ مَا أُقَاضِيكَ عَلَيْهِ أَنْ تَرُدَّهُ إِلَيَّ",
+     "en": "This, Muhammad, is the first thing I hold you to: give him back to me.",
+     "by": "Suhayl (Sahih al-Bukhari 2731–2732)"
+    },
+    {
+     "ar": "يَا أَبَا جَنْدَلٍ اصْبِرْ وَاحْتَسِبْ، فَإِنَّ اللهَ عَزَّ وَجَلَّ جَاعِلٌ لَكَ وَلِمَنْ مَعَكَ مِنَ الْمُسْتَضْعَفِينَ فَرَجًا وَمَخْرَجًا",
+     "en": "Abu Jandal, be patient and hope for the reward of Allah. Allah will make a way out for you, and for the weak ones with you.",
+     "by": "The Prophet ﷺ (Musnad Ahmad 18910, graded good)"
     }
    ],
-   "kid": "Then Quraysh sent Suhayl ibn Amr to make peace. When the Prophet ﷺ saw him coming, he knew Quraysh wanted an agreement. They talked for a long time and agreed: no fighting for ten years, and the Muslims would go home this year and come back for umrah the next year. Then Ali began to write. The Prophet ﷺ said: Write, Bismillah ir-Rahman ir-Rahim. Suhayl said: We don't know ar-Rahman. Write, Bismika Allahumma (In Your name, O Allah). The Prophet ﷺ agreed. Then he said: Write, this is what Muhammad, the Messenger of Allah, has agreed. Suhayl said: If we believed you were the Messenger of Allah, we would not have stopped you! Write your name and your father's name. The Prophet ﷺ said: {q} Some Companions, like Umar, were upset by the terms, but the Prophet ﷺ was patient, and later the treaty turned out to be a great opening for Islam.",
-   "adult": "Quraysh then sent Suhayl ibn Amr to negotiate, chosen for his persuasiveness, toughness and alertness. Seeing him approach, the Prophet ﷺ understood that Quraysh now wanted a settlement. After long talks they agreed in principle: war would be suspended for ten years; the Muslims would return this year and come for umrah the next; anyone of Quraysh who came to Muhammad without his guardian's permission would be sent back, but anyone who went from Muhammad to Quraysh would not be returned. Umar and others were deeply upset, seeing the terms as harmful; the Prophet ﷺ assured them he would not go against Allah's command. When Ali began to write Bismillah ir-Rahman ir-Rahim, Suhayl objected that he did not know ar-Rahman, and asked for Bismika Allahumma; the Prophet ﷺ agreed. When he dictated, this is what Muhammad the Messenger of Allah has agreed, Suhayl said that if they believed he was the Messenger of Allah they would not have barred him from the House, and asked for his name and his father's name. The Prophet ﷺ said: {q} Even Suhayl's own son, Abu Jandal, who had become Muslim, came to the camp in chains that day, and under the treaty had to be sent back (Sahih al-Bukhari 2731). Suhayl had won what he could for Quraysh, helped by the Prophet's ﷺ generous patience.",
+   "kid": "Then a young man came in, walking in chains. It was Abu Jandal, Suhayl's own son! He was a Muslim, and he had got away. Suhayl said: {q} The Prophet ﷺ asked for him to stay, but Suhayl said no. The Prophet ﷺ told Abu Jandal: {q} Later, he did get free.",
+   "adult": "Suhayl had just asked for a rule: anyone who came from Makkah must be sent back, even a Muslim. At that moment his son Abu Jandal came in, in chains, and threw himself among the Muslims. Suhayl said: {q} The Prophet ﷺ asked him to let this one go. He refused, and would have no peace without it. The Muslims were very sad. The Prophet ﷺ kept his word, and told Abu Jandal: {q} Later Abu Jandal escaped, and in time he reached Madinah.",
    "word": [
-    "Sulh",
-    "A peace treaty."
+    "Patience",
+    "Staying strong when things are hard."
    ],
-   "think": "The Prophet ﷺ let some words be changed to make peace. Why can giving way on small things lead to something better?"
+   "think": "Why did the Prophet ﷺ keep his promise, even when it was hard?"
   },
   {
    "from": "umm-salama",
@@ -11354,193 +11417,136 @@
   },
   {
    "from": "suhayl",
-   "fi": 2,
+   "fi": 4,
    "fname": "Suhayl ibn Amr",
    "v": 8,
-   "when": "About 8 AH (worked out: the opening of Makkah)",
-   "art": "um_kaaba",
+   "when": "Makkah is opened, 8 AH",
+   "art": "ah_door",
    "parts": null,
-   "title": "\"Go, you are free\"",
+   "title": "He is safe",
    "pg": "",
+   "ssrc": "al-Maghazi of al-Waqidi 2/846–847; the Sira of Ibn Hisham 2/407",
    "quotes": [
     {
-     "ar": "اذهبوا فأنتم الطلقاء",
-     "en": "Go, for you are free.",
-     "by": "The Prophet ﷺ, to Quraysh (a weak report, in Sirat Ibn Hisham)"
+     "ar": "هُوَ آمِنٌ بِأَمَانِ اللهِ، فَلْيَظْهَرْ",
+     "en": "He is safe, with the safety of Allah, so let him come out.",
+     "by": "The Prophet ﷺ, as it is told (al-Waqidi 2/847)"
+    },
+    {
+     "ar": "كَانَ وَاَللهِ بَرّا، صَغِيرًا وَكَبِيرًا",
+     "en": "By Allah, he was good to people, when he was young and when he was older!",
+     "by": "Suhayl, as it is told (al-Waqidi 2/847)"
     }
    ],
-   "kid": "Two years later, Quraysh broke the treaty by helping an attack on the Prophet's ﷺ allies. So the Prophet ﷺ marched on Makkah with ten thousand Muslims, and the city gave in without a battle. The leaders of Quraysh, who had hurt and fought the Muslims for years, waited to hear what would happen to them. The Prophet ﷺ asked: People of Quraysh, what do you think I will do with you? Suhayl said: Good! You are a noble brother, and the son of a noble brother. The Prophet ﷺ smiled and said: {q} Suhayl was so moved by this forgiveness that he became Muslim.",
-   "adult": "Two years into the treaty, in 8 AH, Quraysh broke its terms by backing Banu Bakr in an attack on Khuza'ah, the Prophet's ﷺ allies. The Prophet ﷺ marched on Makkah with ten thousand Muslims in Ramadan, and the city surrendered. Those who had persecuted the Muslims, driven them from their homes and made war on them were at his mercy. He asked: people of Quraysh, what do you think I will do with you? The English book says it was Suhayl who answered: good; a noble brother, son of a noble brother. The Prophet ﷺ said: {q} At this moment of forgiveness Suhayl announced his Islam; not, as his later life showed, the Islam of a defeated man, but of a man won over by the greatness of the Prophet ﷺ and his religion. Those who became Muslim that day were called at-tulaqa', the freed ones.",
+   "kid": "The Muslims came back to Makkah. It is told that Suhayl ran into his house and shut the door. He was afraid, for he remembered all he had done. He asked his son Abdullah to help him. The Prophet ﷺ said: {q} When Suhayl heard this, he said: {q}",
+   "adult": "That morning Suhayl was among those who gathered men to fight the Muslims. Then, it is told, he shut himself in his house and sent to Abdullah, the son he had once tied up, to ask for safety. He thought that no one had done worse to the Prophet ﷺ than he had. The Prophet ﷺ said: {q} He also told those around him not to stare hard at Suhayl when they met him, for he was a man of sense and honour. Suhayl said of him: {q}",
    "word": [
-    "Afw",
-    "Forgiveness, even when you could punish."
+    "Safety",
+    "Being free from harm."
    ],
-   "think": "The Prophet ﷺ forgave the people who had hurt him for years. How can forgiving someone change their heart?"
+   "think": "How can you help someone who is ashamed of what they did?"
   },
   {
    "from": "ikrima",
-   "fi": 2,
+   "fi": 4,
    "fname": "Ikrimah ibn Abi Jahl",
    "v": 8,
-   "when": "About 8 AH (worked out: Makkah was opened)",
-   "art": "ad_road",
+   "when": "Back to the Prophet ﷺ",
+   "art": "zh_door",
    "parts": [
     {
      "v": 8,
-     "when": "About 8 AH (worked out: Makkah was opened)",
-     "pg": "117",
-     "title": "Running to Yemen",
-     "art": "ad_road",
-     "kid": "On the day the Prophet ﷺ came to open Makkah, Quraysh knew they could not fight him, so they agreed to let him in. The Prophet ﷺ told his army to fight only those who fought them. But Ikrimah and a few others went out to fight the great army anyway. Khalid ibn al-Walid beat them in a small battle, and some of them were killed. Ikrimah ran away. Now Makkah had no place for him. The Prophet ﷺ forgave the people of Quraysh for all they had done, except for a few men he named. Ikrimah was one of them. So he slipped secretly out of Makkah and headed for Yemen, because he had nowhere else to go.",
-     "adult": "On the day of the Opening, Quraysh saw it had no power against Muhammad and his companions, so it resolved to leave the way to Makkah open for him; what helped it reach this decision was knowing that the Messenger had ordered his commanders to fight only those of the people of Makkah who fought them. But Ikrimah ibn Abi Jahl and a small band went out against the consensus of Quraysh and confronted the great army, and Khalid ibn al-Walid defeated them in a small battle in which some of them were killed, and those who could flee fled; Ikrimah was among those who fled. At that, Ikrimah was at a loss. Makkah had no place left for him after it submitted to the Muslims. The Messenger had pardoned what Quraysh had done to him in the past, but he excepted a group of them whom he named, and ordered them killed even if they were found under the covers of the Ka'bah. At the head of this group was Ikrimah ibn Abi Jahl; so he slipped secretly out of Makkah and headed towards Yemen, for he had no refuge but there.",
-     "word": [
-      "Fath Makka",
-      "The opening of Makkah, when the Muslims entered it in 8 AH."
-     ],
-     "think": "Ikrimah ran away because he thought there was no hope for him. Was he right?",
-     "from": "ikrima",
-     "fi": 2,
-     "fname": "Ikrimah ibn Abi Jahl"
-    },
-    {
-     "v": 8,
-     "when": "About 8 AH",
-     "pg": "118",
-     "title": "He is safe",
+     "when": "Back to the Prophet ﷺ",
+     "title": "Welcome!",
      "art": "zh_door",
+     "ssrc": "The Muwatta' of Malik 2/545; Jami' al-Tirmidhi 2735",
      "quotes": [
       {
-       "ar": "مرحباً بك",
-       "en": "Welcome to you.",
-       "by": "The Prophet ﷺ, to Hind bint Utbah · a weak report"
+       "ar": "وَثَبَ إِلَيْهِ فَرِحًا، وَمَا عَلَيْهِ رِدَاءٌ حَتَّى بَايَعَهُ",
+       "en": "He jumped up to him in joy, with no cloak on his shoulders, until he had taken his pledge.",
+       "by": "al-Zuhri, as it is told (the Muwatta' 2/545)"
       },
       {
-       "ar": "وزيادة أيضاً",
-       "en": "And more besides.",
-       "by": "The Prophet ﷺ · a weak report"
-      },
-      {
-       "ar": "يا رسول الله، قد هرب منك عكرمة إلى اليمن خوفاً من أن تقتله فأمنه أمنك الله",
-       "en": "O Messenger of Allah, Ikrimah has fled from you to Yemen, afraid that you will kill him. So give him safety, may Allah give you safety.",
-       "by": "Umm Hakim, Ikrimah's wife"
-      },
-      {
-       "ar": "هو آمن",
-       "en": "He is safe.",
-       "by": "The Prophet ﷺ · a weak report"
+       "ar": "مَرْحَبًا بِالرَّاكِبِ المُهَاجِرِ",
+       "en": "Welcome to the rider who migrates!",
+       "by": "The Prophet ﷺ, as it is told (al-Tirmidhi 2735, who said its chain is not sound)"
       }
      ],
-     "kid": "Then Umm Hakim, Ikrimah's wife, went to the Prophet ﷺ with Hind bint Utbah, the wife of Abu Sufyan, and ten other women, to give him their pledge. Two of his wives, his daughter Fatimah and some women of his family were with him. Hind had covered her face. She said: Praise be to Allah who made the religion He chose win. I ask you to be good to me for the sake of our family ties, for I am a believing woman. Then she uncovered her face and said who she was. The Prophet ﷺ said: {q} Hind said that once there had been no house on earth she wanted more to be humbled than his, and now there was no house on earth she wanted more to be honoured. The Prophet ﷺ said: {q} Then Umm Hakim stood up, became Muslim, and said: {q} The Prophet ﷺ said: {q}",
-     "adult": "At that, Umm Hakim, the wife of Ikrimah ibn Abi Jahl, and Hind bint Utbah (the wife of Abu Sufyan, and the mother of Mu'awiyah) went to the lodging of the Messenger of Allah ﷺ with ten women, to pledge allegiance to the Prophet. They went in to him, and with him were two of his wives, his daughter Fatimah and women of Banu Abd al-Muttalib. Hind spoke while veiled (she had put the face veil on out of shame before the Messenger of Allah ﷺ for having had his uncle Hamzah mutilated on the day of Uhud), and said: O Messenger of Allah, praise be to Allah who made victorious the religion He chose for Himself. I ask you to let your kinship touch me with good (to treat me well because of the kinship between us), for I am a believing woman who affirms the truth. Then she uncovered her face and said: Hind bint Utbah, O Messenger of Allah. The Messenger said to her: {q} She said: by Allah, O Messenger of Allah, there was no house on the face of the earth I would have loved more to see humbled than your house; and now there is no house on the face of the earth I love more to see honoured than your house. The Messenger of Allah said: {q} Then Umm Hakim, Ikrimah's wife, stood, became Muslim, and said: {q} He said: {q}",
+     "kid": "Was the Prophet ﷺ angry when he saw Ikrimah? No! {q} It is told that he said: {q}",
+     "adult": "He came back to the man he had fought for so long. Of the Prophet ﷺ it is told: {q} It is also told that he said: {q}",
      "word": [
-      "Aman",
-      "A promise of safety."
+      "Welcome",
+      "Showing someone you are glad they came."
      ],
-     "think": "Ikrimah had fought the Prophet ﷺ for years, and still he forgave him with two words. What does that show?",
-     "from": "ikrima",
-     "fi": 3,
-     "fname": "Ikrimah ibn Abi Jahl"
-    },
-    {
-     "v": 8,
-     "when": "About 8 AH",
-     "pg": "118–120",
-     "title": "At the edge of the sea",
-     "art": "ik_cover",
-     "quotes": [
-      {
-       "ar": "يا ابن عم، جئتك من عند أفضل الناس، وأبر الناس، وخير الناس... من عند محمد بن عبد الله... وقد استأمنت لك منه فأمنك، فلا تهلك نفسك",
-       "en": "Cousin, I have come to you from the best of people, the most righteous of people, the most good of people... from Muhammad ibn Abdullah... I asked him for safety for you, and he gave you safety. So do not destroy yourself.",
-       "by": "Umm Hakim, to Ikrimah"
-      }
-     ],
-     "kid": "Umm Hakim set out at once to find him, with a servant. On the way the servant behaved badly towards her, so she kept him waiting with false hopes until they reached some Arabs, who tied him up and kept him there. She went on until she found Ikrimah on the coast of the Red Sea, talking to a Muslim sailor about taking him across. The sailor said: Be sincere, and I will take you. Ikrimah asked: How can I be sincere? He said: Say: I bear witness that there is no god but Allah and that Muhammad is the Messenger of Allah. Ikrimah said: That is exactly what I am running away from! Just then Umm Hakim came up and said: {q} He asked: Did you speak to him? She said: Yes, I spoke to him, and he gave you safety. She kept reassuring him until he came back with her.",
-     "adult": "She went out at once in search of him, with a Roman servant boy of theirs. When they had gone far along the way, the boy tried to seduce her, and she kept him hoping and putting him off until she came to a tribe of the Arabs, and asked their help against him; they tied him up and left him with them. She went on her way until she caught up with Ikrimah at the seashore in the region of Tihamah (the coastal plain along the Red Sea, between it and the Sarat mountains), while he was bargaining with a Muslim sailor to carry him, and the sailor was saying to him: be sincere so I can carry you across. Ikrimah said: how do I become sincere? He said: you say: I bear witness that there is no god but Allah and that Muhammad is the Messenger of Allah. Ikrimah said: I fled from nothing but this. While they were like that, Umm Hakim came up to Ikrimah and said: {q} He said: you spoke to him? She said: yes, I spoke to him and he gave you safety. She kept reassuring him and calming him until he went back with her. Then she told him about their Roman servant, and he passed by him and killed him before becoming Muslim. While they were in a stopping place on the way, Ikrimah wanted to be alone with his wife, but she refused utterly and said: I am a Muslim woman and you are an idolater. He was full of wonder and said: a matter that comes between you and me being alone is a great matter.",
-     "word": [
-      "Ikhlas",
-      "Sincerity: doing something truly and only for Allah."
-     ],
-     "think": "Umm Hakim travelled far to bring her husband back to safety. What does that show about her?",
+     "think": "How can you welcome someone who was once unkind?",
+     "pg": "",
      "from": "ikrima",
      "fi": 4,
      "fname": "Ikrimah ibn Abi Jahl"
     },
     {
      "v": 8,
-     "when": "About 8 AH",
-     "pg": "120",
+     "when": "In front of the Prophet ﷺ",
      "title": "You are safe",
      "art": "sl_cloak",
+     "ssrc": "al-Mustadrak 5057",
      "quotes": [
       {
-       "ar": "صدقت، فأنت آمن",
-       "en": "She told the truth, so you are safe.",
-       "by": "The Prophet ﷺ · from the books of Seerah; no sound hadith found"
+       "ar": "أَنْتَ آمِنٌ",
+       "en": "You are safe.",
+       "by": "The Prophet ﷺ, as it is told (al-Mustadrak 5057)"
       },
       {
-       "ar": "أدعوك إلى أن تشهد أن لا إله إلا الله وأني عبد الله ورسوله، وأن تقيم الصلاة وأن تؤتي الزكاة...",
-       "en": "I call you to bear witness that there is no god but Allah and that I am the servant of Allah and His Messenger, and to establish the prayer and to give zakat...",
-       "by": "The Prophet ﷺ · from the books of Seerah; no sound hadith found"
+       "ar": "وَأَنْتَ أَبَرُّ النَّاسِ، وَأَصْدَقُ النَّاسِ، وَأَوْفَى النَّاسِ",
+       "en": "You are the kindest of people, the most truthful of people, and the best of people at keeping promises.",
+       "by": "Ikrimah, as it is told (al-Mustadrak 5057)"
       },
       {
-       "ar": "والله ما دعوت إلا إلى حق، وما أمرت إلا بخير... قد كنت فينا ــ والله ــ قبل أن تدعو إلى ما دعوت إليه وأنت أصدقنا حديثاً وأبرنا براً",
-       "en": "By Allah, you have called to nothing but the truth, and ordered nothing but good... By Allah, you were among us, before you called to what you call to, the most truthful of us in speech and the most righteous of us in goodness.",
-       "by": "Ikrimah"
+       "ar": "أَقُولُ ذَلِكَ وَإِنِّي لَمُطَأْطِئِ رَأْسِي اسْتِحْيَاءً مِنْهُ",
+       "en": "I was saying this with my head lowered, for I felt shy before him.",
+       "by": "Ikrimah, as it is told (al-Mustadrak 5057)"
       }
      ],
-     "kid": "Soon Ikrimah and his wife arrived where the Prophet ﷺ was sitting. When the Prophet ﷺ saw him, he jumped up to greet him without even his outer cloak, he was so happy. When the Prophet ﷺ sat down, Ikrimah stood in front of him and said: Muhammad, Umm Hakim told me you gave me safety. The Prophet ﷺ said: {q} Ikrimah asked: What do you call people to, Muhammad? He said: {q} and he listed all the pillars of Islam. Ikrimah said: {q} Then he held out his hand and said: I bear witness that there is no god but Allah, and I bear witness that you are His servant and His Messenger.",
-     "adult": "It was only a little while before Ikrimah and his wife arrived where the Messenger of Allah ﷺ was sitting. When the Prophet ﷺ saw him, he jumped up to him without his outer cloak, out of joy at him. When the Messenger of Allah sat, Ikrimah stood before him and said: Muhammad, Umm Hakim has told me that you gave me safety. The Prophet ﷺ said: {q} Ikrimah said: to what do you call, Muhammad? He said: {q} until he had counted all the pillars of Islam. Ikrimah said: {q} Then he stretched out his hand and said: I bear witness that there is no god but Allah, and I bear witness that you are His servant and His Messenger.",
+     "kid": "Ikrimah asked if he was really safe. The Prophet ﷺ said: {q} Ikrimah said the words of faith. Then he said: {q} He was so shy about the past! {q} The Prophet ﷺ asked Allah to forgive him.",
+     "adult": "He said that his wife had told him he was safe. The Prophet ﷺ answered: {q} Ikrimah said the testimony of faith, and: {q} He remembered: {q} He asked the Prophet ﷺ to pray for his forgiveness, and the Prophet ﷺ asked Allah to forgive him every act of enmity.",
      "word": [
-      "Shahada",
-      "The words a person says to become Muslim: there is no god but Allah, and Muhammad is the Messenger of Allah."
+      "Forgive",
+      "To stop being angry with someone who did wrong."
      ],
-     "think": "Ikrimah had fought the Prophet ﷺ for years, but he was welcomed with joy. What does that teach us about forgiving?",
+     "think": "How does it feel when someone forgives you?",
+     "pg": "",
      "from": "ikrima",
      "fi": 5,
      "fname": "Ikrimah ibn Abi Jahl"
     },
     {
      "v": 8,
-     "when": "About 8 AH",
-     "pg": "120–121",
+     "when": "The same day",
      "title": "Double for Allah",
      "art": "ik_hands",
+     "ssrc": "al-Mustadrak 5057",
      "quotes": [
       {
-       "ar": "تقول: أشهد أن لا إله إلا الله، وأن محمداً عبده ورسوله",
-       "en": "You say: I bear witness that there is no god but Allah, and that Muhammad is His servant and His Messenger.",
-       "by": "The Prophet ﷺ · from the books of Seerah; no sound hadith found"
-      },
-      {
-       "ar": "تقول: أشهد الله، وأشهد من حضر أني مسلم مجاهد مهاجر",
-       "en": "You say: I call Allah to witness, and I call all who are here to witness, that I am a Muslim, a mujahid and an emigrant.",
-       "by": "The Prophet ﷺ · from the books of Seerah; no sound hadith found"
-      },
-      {
-       "ar": "اليوم لا تسألني شيئاً أعطيه أحداً إلا أعطيتكه",
-       "en": "Today you will not ask me for anything I would give anyone without my giving it to you.",
-       "by": "The Prophet ﷺ · from the books of Seerah; no sound hadith found"
-      },
-      {
-       "ar": "أما والله يا رسول الله لا أدع نفقة كنت أنفقتها في صد عن سبيل الله إلا أنفقت ضعفها في سبيل الله، ولا قتالاً قاتلته صداً عن سبيل الله إلا قاتلت ضعفه في سبيل الله",
-       "en": "By Allah, O Messenger of Allah, I will not leave any money I spent to block the way of Allah without spending double it in the way of Allah, nor any fighting I did to block the way of Allah without fighting double it in the way of Allah.",
-       "by": "Ikrimah"
+       "ar": "لَا أَدَعُ نَفَقَةً كُنْتُ أَنْفَقْتُهَا فِي الصَّدِّ عَنْ سَبِيلِ اللَّهِ إِلَّا أَنْفَقْتُ ضِعْفَهَا فِي سَبِيلِ اللَّهِ",
+       "en": "Whatever I spent to turn people away from the path of Allah, I will spend double in the path of Allah.",
+       "by": "Ikrimah, as it is told (al-Mustadrak 5057)"
       }
      ],
-     "kid": "Ikrimah said: O Messenger of Allah, teach me the best thing I can say. He said: {q} Ikrimah asked: Then what? The Prophet ﷺ said: {q} Ikrimah said it. Then the Prophet ﷺ said: {q} Ikrimah said: {q}",
-     "adult": "Then he said: O Messenger of Allah, teach me the best thing I can say. He said: {q} Ikrimah said: then what? The Messenger of Allah ﷺ said: {q} Ikrimah said that. At this the Messenger ﷺ said to him: {q} Ikrimah said: {q}",
+     "kid": "Ikrimah had used his money against Islam. Now he wanted to put things right. He made a big promise: {q}",
+     "adult": "He did not only say sorry. He wanted to make up for what he had done, and promised the Prophet ﷺ: {q} He said the same about his fighting. In another report he says \"the same\" and not \"double\".",
      "word": [
-      "Istighfar",
-      "Asking Allah to forgive."
+      "Double",
+      "Two times as much."
      ],
-     "think": "Ikrimah promised to give double the good for all the bad he had done. How can we make up for mistakes we have made?",
+     "think": "How can you make up for a mistake?",
+     "pg": "",
      "from": "ikrima",
      "fi": 6,
      "fname": "Ikrimah ibn Abi Jahl"
     }
    ],
-   "title": "Running to Yemen · He is safe · At the edge of the sea · You are safe · Double for Allah",
-   "pg": "117–121"
+   "title": "Welcome! · You are safe · Double for Allah",
+   "pg": ""
   },
   {
    "from": "tufayl",
@@ -11932,38 +11938,34 @@
   },
   {
    "from": "suraqa",
-   "fi": 5,
+   "fi": 7,
    "fname": "Suraqah ibn Malik",
    "v": 8,
-   "when": "About 8 AH (worked out: al-Ji'ranah, after Makkah was opened)",
+   "when": "At al-Ji'ranah, 8 AH",
    "art": "tf_tents",
    "parts": null,
    "title": "A day of keeping promises",
-   "pg": "444–445",
+   "pg": "",
+   "ssrc": "The Sira of Ibn Hisham 1/490; Usd al-Ghabah 2/414",
    "quotes": [
     {
-     "ar": "اذهبوا فأنتم الطلقاء",
-     "en": "Go, for you are free.",
-     "by": "The Prophet ﷺ, to Quraysh"
+     "ar": "هَذَا كِتَابُكَ لِي، وَأَنَا سُرَاقَةُ بْنُ مَالِكِ بْنِ جُعْشُمٍ",
+     "en": "This is your letter to me, and I am Suraqah ibn Malik ibn Ju'shum.",
+     "by": "Suraqah (Usd al-Ghabah 2/414)"
     },
     {
-     "ar": "يا رسول الله... أنا سراقة بن مالك... وهذا كتابك لي",
-     "en": "O Messenger of Allah... I am Suraqah ibn Malik... and this is your letter to me.",
-     "by": "Suraqah"
-    },
-    {
-     "ar": "ادن مني يا سراقة، ادن... هذا يوم وفاء وبر",
-     "en": "Come close to me, Suraqah, come close... This is a day of keeping promises and doing good.",
-     "by": "The Prophet ﷺ · a weak report"
+     "ar": "يَوْمُ وَفَاءٍ وَبِرٍّ، ادْنُهْ",
+     "en": "A day of keeping promises and of goodness. Come near.",
+     "by": "The Prophet ﷺ (Ibn Hisham 1/490, with a good chain)"
     }
    ],
-   "kid": "Time went round. The same Muhammad ﷺ who had left Makkah hunted and alone in the dark of night came back to it as a leader, opening it, with thousands of men around him. The leaders of Quraysh, who had filled the land with their pride, came to him afraid, begging for kindness, asking: What do you think you will do with us? He said, with the forgiveness of the prophets: {q} Then Suraqah got his camel ready and went to announce his Islam in front of the Prophet ﷺ, taking with him the letter written for him ten years before. He said: I came to the Prophet ﷺ at al-Ji'ranah. I went into a troop of the Ansar, and they began poking me with the ends of their spears, saying: Get back! What do you want?! I kept pushing through the rows until I was close to the Prophet ﷺ on his camel. I held up the letter and said: {q} The Prophet ﷺ said: {q} So I came to him and announced my Islam in front of him, and I received his kindness and goodness.",
-   "adult": "Days turned their turn: Muhammad, who had left Makkah driven out, a fugitive, hidden under the wing of darkness, returned to it as a master and conqueror, surrounded by thousands of white swords and brown spears. The leaders of Quraysh, who had filled the earth with arrogance and haughtiness, came to him afraid and with pounding hearts, asking him for gentleness and saying: what do you mean to do with us?! He said to them with the forgiveness of the prophets: {q} At that Suraqah ibn Malik prepared his mount and went to the Messenger of Allah to announce his Islam before him, with the promise he had written for him over ten years before. Suraqah said: I came to the Prophet ﷺ at al-Ji'ranah (a place between Makkah and al-Ta'if, nearer to Makkah), and went into a troop of the Ansar, and they began hitting me with the butts of their spears and saying: away, away! What do you want?! I kept splitting their ranks until I came near the Messenger of Allah, who was on his camel, and raised my hand with the letter and said: {q} The Messenger ﷺ said: {q} So I came to him and announced my Islam before him, and received of his goodness and kindness.",
+   "kid": "Years passed. Suraqah still had the letter! He went to meet the Prophet ﷺ. Some horsemen tried to send him away, but he held the letter up high. {q} The Prophet ﷺ said: {q} Suraqah came near, and he became a Muslim.",
+   "adult": "After Makkah was opened and the Prophet ﷺ had finished at Hunayn and al-Ta'if, Suraqah set out with the letter and found him at al-Ji'ranah. Horsemen of the Ansar pushed him back with their spears and asked what he wanted. He came close, raised his hand with the letter and said: {q} The Prophet ﷺ said: {q} He came near and became Muslim. Ibn Ishaq tells this from Suraqah's own family.",
    "word": [
-    "Wafa'",
-    "Keeping a promise, even many years later."
+    "Promise",
+    "Words that you must keep."
    ],
-   "think": "The Prophet ﷺ kept a promise from ten years before. Why is keeping promises so important?"
+   "think": "Which promise have you kept for a long time?"
   },
   {
    "from": "hakim",
@@ -12041,6 +12043,32 @@
    ],
    "title": "The upper hand · The good you did before",
    "pg": ""
+  },
+  {
+   "from": "suhayl",
+   "fi": 5,
+   "fname": "Suhayl ibn Amr",
+   "v": 8,
+   "when": "Al-Ji'ranah, 8 AH",
+   "art": "ai_camels",
+   "parts": null,
+   "title": "His heart is won",
+   "pg": "",
+   "ssrc": "al-Tabaqat of Ibn Sa'd 6/9 and 7/284; the Sira of Ibn Hisham 2/493; Siyar 1/194",
+   "quotes": [
+    {
+     "ar": "ثُمَّ حَسُنَ إِسْلاَمُهُ",
+     "en": "Then his Islam became good.",
+     "by": "al-Dhahabi (Siyar 1/194)"
+    }
+   ],
+   "kid": "Suhayl was safe, and no one forced him to become a Muslim. A few weeks later, at a place called al-Ji'ranah, he became a Muslim himself. The Prophet ﷺ gave him a hundred camels! {q}",
+   "adult": "Ibn Sa'd says that Suhayl went out to Hunayn with the Prophet ﷺ while he still worshipped idols, and became Muslim at al-Ji'ranah on the way back. He was given a hundred camels there, as were other leaders of Quraysh whose hearts were being won. Some books say only that he became Muslim when Makkah was opened. al-Dhahabi adds: {q}",
+   "word": [
+    "Generous",
+    "Happy to give a lot."
+   ],
+   "think": "How can kindness change a heart?"
   },
   {
    "from": "abu-dharr",
@@ -12847,314 +12875,232 @@
   },
   {
    "from": "adi",
-   "fi": 1,
+   "fi": 2,
    "fname": "Adi ibn Hatim at-Ta'i",
    "v": 9,
-   "when": "About 9 AH (the book says: the ninth year of the Hijra)",
-   "art": "ai_camels",
+   "when": "In Madinah",
+   "art": "ms_lamp",
    "parts": [
     {
      "v": 9,
-     "when": "About 9 AH (the book says: the ninth year of the Hijra)",
-     "pg": "133–134",
-     "title": "Running away to Sham",
-     "art": "ai_camels",
-     "quotes": [
-      {
-       "ar": "يا مولاي، ما كنت تنوي أن تصنعه إذا وطئت أرضك خيل محمد فاصنعه الآن... إني قد رأيت رايات تجوس خلال الديار، فسألت عنها، فقيل لي: هذه جيوش محمد",
-       "en": "Master, whatever you meant to do if Muhammad's horsemen ever came into your land, do it now... I have seen banners moving between the homes, and I asked about them, and was told: these are the armies of Muhammad.",
-       "by": "Adi's servant"
-      }
-     ],
-     "kid": "When the Prophet's ﷺ power grew, and his armies went out east and west across Arabia, Adi said to a servant boy who looked after his camels: Get ready some strong, fat, gentle camels of mine, and tie them up close to me. If you hear that an army of Muhammad has come into this land, tell me. One morning the boy came to him and said: {q} Adi said: Bring me the camels I told you to get ready. Then he got up at once, called his wife and children to leave the land they loved, and hurried towards Sham, to join the people of his religion, the Christians. He was in such a rush that he did not gather all his family. When he was past the danger, he realised he had left his sister behind in Najd. There was no way back. So he went on to Sham and lived among the people of his religion. As for his sister, what he had feared happened to her.",
-     "adult": "When the Messenger's affair grew great and his power increased, and his armies and troops went east and west across the land of the Arabs, I said to a servant boy of mine who grazed my camels: good lad, prepare for me some of my camels, fat, easy to lead, and tie them up near me; and if you hear of an army of Muhammad or a troop of his that has entered this land, tell me. One morning my servant came to me and said: {q} I said: why?! May your mother lose you. He said that, and I said to him: bring me the camels I ordered you to prepare, and bring them near me. Then I rose at once, called my family and children to leave the land we loved, and began hurrying towards the land of Sham to join the people of my religion among the Christians and settle among them. My haste kept me from gathering all my family, and when I had passed the places of danger I checked my family, and found I had left a sister of mine in our homes in Najd with those of Tayy who remained there. I had no way of going back to her, so I went on with those with me until I reached Sham and settled there among the people of my religion. As for my sister, what I had expected and feared came down on her.",
-     "word": [
-      "Hijra",
-      "Leaving home. Adi ran away from Islam, but later he ran towards it."
-     ],
-     "think": "Adi was in such a hurry that he left his sister behind. What happens when we act out of fear?",
-     "from": "adi",
-     "fi": 1,
-     "fname": "Adi ibn Hatim at-Ta'i"
-    },
-    {
-     "v": 9,
-     "when": "About 9 AH",
-     "pg": "134–135",
-     "title": "Hatim's daughter",
+     "when": "In Madinah",
+     "title": "A brave request",
      "art": "ms_lamp",
+     "ssrc": "The Sira of Ibn Hisham 2/579",
      "quotes": [
       {
-       "ar": "يا رسول الله، هلك الوالد، وغاب الوافد، فامنن علي من الله عليك",
-       "en": "O Messenger of Allah, my father has died, and the one who should speak for me is gone. So be kind to me, and may Allah be kind to you.",
-       "by": "Adi's sister"
+       "ar": "هَلَكَ الْوَالِدُ، وَغَابَ الْوَافِدُ، فَامْنُنْ عَلَيَّ مَنَّ اللَّهُ عَلَيْكَ",
+       "en": "My father has died, and the one who should speak for me is away. Be kind to me, and may Allah be kind to you.",
+       "by": "Adi's sister, as it is told (Ibn Hisham 2/579)"
       },
       {
-       "ar": "ومن وافدك؟",
-       "en": "And who is the one who should speak for you?",
-       "by": "The Prophet ﷺ · from the books of Seerah; no sound hadith found"
-      },
-      {
-       "ar": "الفار من الله ورسوله؟!",
-       "en": "The one who ran away from Allah and His Messenger?!",
-       "by": "The Prophet ﷺ · from the books of Seerah; no sound hadith found"
-      },
-      {
-       "ar": "قد فعلت",
-       "en": "I have done it.",
-       "by": "The Prophet ﷺ · from the books of Seerah; no sound hadith found"
-      },
-      {
-       "ar": "ولكن لا تعجلي بالخروج حتى تجدي من تثقين به من قومك ليبلغك بلاد الشام، فإذا وجدت الثقة فأعلميني",
-       "en": "But do not hurry to leave until you find someone from your people you trust, to take you to the land of Sham. When you have found someone you trust, let me know.",
-       "by": "The Prophet ﷺ · from the books of Seerah; no sound hadith found"
+       "ar": "قَدْ فَعَلْتُ، فَلَا تَعْجَلِي بِخُرُوجِ حَتَّى تَجِدِي مِنْ قَوْمِكَ مَنْ يَكُونُ لَكَ ثِقَةً",
+       "en": "I have done so. But do not hurry to leave until you find someone from your people whom you can trust.",
+       "by": "The Prophet ﷺ, as it is told (Ibn Hisham 2/579)"
       }
      ],
-     "kid": "Adi heard, while he was in Sham, that Muhammad's horsemen had come into their land, and that his sister had been taken with the other prisoners to Madinah. She was kept in an enclosure by the door of the mosque. The Prophet ﷺ walked past, and she stood up and said: {q} He asked: {q} She said: Adi ibn Hatim. He said: {q} And he walked on. The next day the same thing happened. On the third day she had given up hope, and said nothing, until a man behind the Prophet ﷺ signalled to her to stand and speak. So she said it again. This time the Prophet ﷺ said: {q} She said she wanted to go to her family in Sham. He said: {q} When he had gone, she asked who the man was who had told her to speak, and was told: Ali ibn Abi Talib. She waited until some trusted people arrived, and told the Prophet ﷺ. He gave her new clothes, a camel to ride and money for the journey, and she set off with them.",
-     "adult": "While I was in the lands of Sham, it reached me that Muhammad's horsemen had raided our homes and taken my sister among those they took captive, and that she had been driven with the captives to Yathrib. There she was placed with the captives in an enclosure by the door of the Mosque. The Prophet ﷺ passed by her, and she stood up to him and said: {q} He said: {q} She said: Adi ibn Hatim. He said: {q} Then the Messenger of Allah ﷺ went on and left her. When the next day came, he passed by her, and she said to him the same as the day before, and he said to her the same. When the day after that came, he passed by her and she had despaired of him, so she said nothing, until a man behind him signalled to her to stand to him and speak to him. She stood to him and said: O Messenger of Allah, my father has died and the one who should speak for me is gone, so be kind to me, may Allah be kind to you. He said: {q} She said: I want to join my family in Sham. He said: {q} When the Messenger ﷺ left, she asked about the man who had signalled to her to speak, and was told: he is Ali ibn Abi Talib, may Allah be pleased with him. Then she stayed until a group of riders came among whom were people she trusted, and she came to the Messenger of Allah ﷺ and said: O Messenger of Allah, a group of my people has come, in whom I have trust and the means to reach home. So the Messenger ﷺ clothed her, gave her a she-camel to carry her, gave her money to suffice her, and she went out with the riders.",
+     "kid": "Adi's sister was taken to Madinah with others. She stood up and said to the Prophet ﷺ: {q} She asked again the next day, and on the third day he said: {q} She was free! He gave her clothes, something to ride and money for the road.",
+     "adult": "Adi's sister was brought to Madinah with other captives. Ibn Ishaq calls her a woman of good sense. She stood before the Prophet ﷺ and said: {q} She asked on three days. On the third she had lost hope, but Ali signed to her to speak once more. The Prophet ﷺ said: {q} When travellers from her people came, he gave her clothes, something to ride and money for the journey to al-Sham. Another report says that it was Adi's aunt who asked.",
      "word": [
-      "Karam",
-      "Generosity: giving freely and kindly."
+      "Freedom",
+      "Not being held by anyone."
      ],
-     "think": "The Prophet ﷺ gave clothes, a camel and money to the sister of a man who had run away from him. What does that show about him?",
+     "think": "When did you have to ask more than once?",
+     "pg": "",
      "from": "adi",
      "fi": 2,
      "fname": "Adi ibn Hatim at-Ta'i"
     },
     {
      "v": 9,
-     "when": "About 9 AH",
-     "pg": "135–136",
-     "title": "His sister's advice",
-     "art": "ar_howdah",
-     "quotes": [
-      {
-       "ar": "أرى ــ والله ــ أن تلحق به سريعاً، فإن يكن نبياً فللسابق إليه فضله، وإن يكن ملكاً فلن تذل عنده وأنت أنت",
-       "en": "By Allah, I think you should go to him quickly. If he is a prophet, then the one who comes to him first will have the greater honour. And if he is a king, you will not be humbled with him, being who you are.",
-       "by": "Adi's sister"
-      }
-     ],
-     "kid": "Adi said: After that, we kept following her news bit by bit, waiting for her to arrive. We could hardly believe what we heard about how good Muhammad had been to her, after the way I had treated him. By Allah, I was sitting with my family when I saw a woman in a camel howdah coming towards us. I said: The daughter of Hatim! And it was her. When she reached us, she burst out: You cut off your own family, you wrongdoer! You took your wife and children, and left behind the rest of your father's family, who were in your care! I said: Little sister, say only good things. I kept trying to calm her until she was happy with me again, and she told me her story. Then, since she was a wise, sensible woman, I asked her: What do you think about this man? She said: {q}",
-     "adult": "Adi said: after that we kept following her news bit by bit, and waiting for her to arrive; and we could hardly believe what was told us of Muhammad's treatment of her and his kindness to her, given what I had done towards him. By Allah, I was sitting among my family when I saw a woman in her howdah (a carriage with a dome, put on a she-camel for a woman to ride in) heading towards us. I said: the daughter of Hatim! And there she was. When she stood over us, she rushed at me saying: the one who cuts off his family, the wrongdoer! You carried off your family and your children, and left behind the rest of your father's family and those in your care. I said: little sister, say nothing but good. And I set about pleasing her until she was pleased, and she told me her news, and it was just as it had reached me. Then I said to her, for she was a sensible, wise woman: what do you think about this man (meaning Muhammad ﷺ)? She said: {q}",
-     "word": [
-      "Nasiha",
-      "Good advice: telling someone what is really best for them."
-     ],
-     "think": "Adi's sister was angry with him, but still gave him good advice. How can we give good advice even when we are upset?",
-     "from": "adi",
-     "fi": 3,
-     "fname": "Adi ibn Hatim at-Ta'i"
-    },
-    {
-     "v": 9,
-     "when": "About 9 AH",
-     "pg": "136–137",
-     "title": "This is not how a king behaves",
+     "when": "In Madinah",
+     "title": "Not like a king",
      "art": "ai_cushion",
+     "ssrc": "The Sira of Ibn Hisham 2/580; Jami' al-Tirmidhi 2953; Musnad Ahmad 18260 and 19381",
      "quotes": [
       {
-       "ar": "من الرجل؟",
-       "en": "Who is the man?",
-       "by": "The Prophet ﷺ · from the books of Seerah; no sound hadith found"
+       "ar": "فَوَقَفَ لَهَا طَوِيلًا تُكَلِّمُهُ فِي حَاجَتِهَا",
+       "en": "He stood with her for a long time while she spoke to him about what she needed.",
+       "by": "Adi, as it is told (Ibn Hisham 2/580)"
       },
       {
-       "ar": "اجلس على هذه",
-       "en": "Sit on this.",
-       "by": "The Prophet ﷺ · from the books of Seerah; no sound hadith found"
-      },
-      {
-       "ar": "بل أنت",
-       "en": "No, you.",
-       "by": "The Prophet ﷺ · from the books of Seerah; no sound hadith found"
-      },
-      {
-       "ar": "والله ما هذا بأمر ملك",
-       "en": "By Allah, this is not how a king behaves.",
-       "by": "Adi, to himself"
-      },
-      {
-       "ar": "إيه يا عدي بن حاتم، ألم تكن ركوسياً تدين بدين بين النصرانية والصابئة؟",
-       "en": "Well, Adi ibn Hatim, were you not a Rakusi, following a religion somewhere between Christianity and the Sabians?",
-       "by": "The Prophet ﷺ · from the books of Seerah; no sound hadith found"
-      },
-      {
-       "ar": "ألم تكن تسير في قومك بالمرباع، فتأخذ منهم ما لا يحل لك في دينك؟!",
-       "en": "Did you not take the quarter among your people, taking from them what your own religion did not allow you?!",
-       "by": "The Prophet ﷺ · from the books of Seerah; no sound hadith found"
+       "ar": "فَأَسْلَمْتُ، فَرَأَيْتُ وَجْهَهُ اسْتَبْشَرَ",
+       "en": "So I became a Muslim, and I saw his face fill with joy.",
+       "by": "Adi, as it is told (Musnad Ahmad 19381)"
       }
      ],
-     "kid": "Adi got ready and set off. He came to the Prophet ﷺ in Madinah with no promise of safety and no letter. But he had heard that the Prophet ﷺ had said he hoped Allah would put Adi's hand in his. Adi went into the mosque and greeted him. The Prophet ﷺ asked: {q} He said: Adi ibn Hatim. The Prophet ﷺ stood up, took him by the hand and walked him to his house. On the way, a weak old woman with a small child stopped the Prophet ﷺ and spoke to him about something she needed. He stood with her until he had helped her, while Adi stood waiting. Adi said to himself: By Allah, this is no king. Then they reached the house. The Prophet ﷺ took a leather cushion stuffed with palm fibre, put it down for him and said: {q} Adi was shy and said: No, you sit on it. The Prophet ﷺ said: {q} So Adi sat on it, and the Prophet ﷺ sat on the floor, because there was nothing else in the house to sit on. Adi said to himself: {q} Then the Prophet ﷺ turned to him and said: {q} Adi said: Yes. He said: {q} Adi said: Yes. And I knew that he was a prophet sent by Allah.",
-     "adult": "Adi said: so I prepared my provisions and went on until I came to the Messenger of Allah ﷺ in Madinah without any promise of safety or letter. It had reached me that he had said: I hope that Allah will put Adi's hand in my hand. I went in to him while he was in the Mosque and greeted him. He said: {q} I said: Adi ibn Hatim. He stood up for me, took my hand and went with me towards his house. By Allah, as he was going with me to the house, a weak old woman with a small child met him, and stopped him, and began speaking to him about something she needed; he stayed with them until he had finished their need while I stood there. I said to myself: by Allah, this is not a king. Then he took my hand and went on with me until he came to his house. He took a leather cushion stuffed with palm fibre and threw it to me, and said: {q} I was shy of him and said: rather, you sit on it. He said: {q} So I obeyed and sat on it, and the Prophet ﷺ sat on the ground, since there was nothing else in the house. I said to myself: {q} Then he turned to me and said: {q} I said: yes. He said: {q} I said: yes; and I knew that he was a prophet sent by Allah.",
+     "kid": "The Prophet ﷺ took Adi to his home. On the way an old woman stopped him. {q} Adi thought: a king does not do this! At home there was one leather cushion, and the Prophet ﷺ gave it to Adi and sat on the ground. They talked about Allah, the only God. Adi said: {q}",
+     "adult": "The people called out Adi's name when he came. The Prophet ﷺ led him home, and on the way a weak old woman stopped him. {q} Adi said to himself that this was no king. In Ibn Ishaq's story the Prophet ﷺ gave Adi the only cushion, leather filled with palm fibre, and sat on the ground. In al-Tirmidhi's, a woman and a boy stopped him, and he took Adi by the hand. He told Adi that a chief's quarter of the spoils was not allowed even in Adi's own religion, and Adi knew that this was true. He asked Adi whether he knew of any god but Allah. Adi said: {q}",
      "word": [
-      "Tawadu'",
-      "Humility: not thinking you are better than others."
+      "Humble",
+      "Not acting as if you are better than others."
      ],
-     "think": "The Prophet ﷺ helped an old woman and sat on the floor so his guest could have the cushion. Why did that show Adi he was not just a king?",
+     "think": "What does a person show when they stop to listen?",
+     "pg": "",
      "from": "adi",
      "fi": 4,
      "fname": "Adi ibn Hatim at-Ta'i"
     },
     {
      "v": 9,
-     "when": "About 9 AH",
-     "pg": "137–138",
+     "when": "In Madinah",
      "title": "Three promises",
-     "art": "ai_white",
+     "art": "ar_caravan",
+     "ssrc": "Sahih al-Bukhari 3595; Musnad Ahmad 18260",
      "quotes": [
       {
-       "ar": "لعلك يا عدي إنما يمنعك من الدخول في هذا الدين ما تراه من حاجة المسلمين وفقرهم، فوالله ليوشكن المال أن يفيض فيهم حتى لا يوجد من يأخذه",
-       "en": "Perhaps, Adi, what stops you from entering this religion is the need and poverty you see in the Muslims. By Allah, soon wealth will overflow among them until no one can be found to take it.",
-       "by": "The Prophet ﷺ · a Seerah telling; Sahih al-Bukhari 3595 has these promises in other words"
+       "ar": "فَإِنْ طَالَتْ بِكَ حَيَاةٌ لَتَرَيَنَّ الظَّعِينَةَ تَرْتَحِلُ مِنَ الْحِيرَةِ حَتَّى تَطُوفَ بِالْكَعْبَةِ لَا تَخَافُ أَحَدًا إِلَّا اللهَ",
+       "en": "If you live long, you will see a woman travel from al-Hirah until she goes around the Ka'bah, fearing no one but Allah.",
+       "by": "The Prophet ﷺ (Sahih al-Bukhari 3595)"
       },
       {
-       "ar": "ولعلك يا عدي إنما يمنعك من الدخول في هذا الدين ما ترى من قلة المسلمين وكثرة عدوهم، فوالله ليوشكن أن تسمع بالمرأة تخرج من القادسية على بعيرها حتى تزور هذا البيت لا تخاف أحداً إلا الله",
-       "en": "And perhaps, Adi, what stops you from entering this religion is how few the Muslims are and how many their enemies. By Allah, soon you will hear of a woman setting out from al-Qadisiyyah on her camel to visit this House, afraid of no one but Allah.",
-       "by": "The Prophet ﷺ · a Seerah telling; Sahih al-Bukhari 3595 has these promises in other words"
+       "ar": "وَلَئِنْ طَالَتْ بِكَ حَيَاةٌ لَتُفْتَحَنَّ كُنُوزُ كِسْرَى",
+       "en": "And if you live long, the treasures of Kisra will be opened.",
+       "by": "The Prophet ﷺ (Sahih al-Bukhari 3595)"
       },
       {
-       "ar": "ولعلك إنما يمنعك من الدخول في هذا الدين أنك ترى أن الملك والسلطان في غير المسلمين، وايم الله ليوشكن أن تسمع بالقصور البيض من أرض بابل قد فتحت عليهم، وأن كنوز كسرى بن هرمز قد صارت إليهم",
-       "en": "And perhaps what stops you from entering this religion is that you see that kingship and power belong to others than the Muslims. By Allah, soon you will hear that the white palaces of the land of Babil have been opened to them, and that the treasures of Kisra son of Hurmuz have become theirs.",
-       "by": "The Prophet ﷺ · a Seerah telling; Sahih al-Bukhari 3595 has these promises in other words"
-      },
-      {
-       "ar": "كنوز كسرى بن هرمز؟!",
-       "en": "The treasures of Kisra son of Hurmuz?!",
-       "by": "Adi"
-      },
-      {
-       "ar": "نعم، كنوز كسرى بن هرمز",
-       "en": "Yes, the treasures of Kisra son of Hurmuz.",
-       "by": "The Prophet ﷺ · a Seerah telling; Sahih al-Bukhari 3595 has these promises in other words"
+       "ar": "لَتَرَيَنَّ الرَّجُلَ يُخْرِجُ مِلْءَ كَفِّهِ مِنْ ذَهَبٍ أَوْ فِضَّةٍ يَطْلُبُ مَنْ يَقْبَلُهُ مِنْهُ",
+       "en": "You will see a man bring out a handful of gold or silver, looking for someone to take it from him.",
+       "by": "The Prophet ﷺ (Sahih al-Bukhari 3595)"
       }
      ],
-     "kid": "Then the Prophet ﷺ said to him: {q} He went on: {q} And he said: {q} Adi asked in amazement: {q} The Prophet ﷺ said: {q} Adi said: At that, I said the shahada of truth, and became Muslim.",
-     "adult": "Then he said to me: {q} {q} {q} I said: {q} He said: {q} Adi said: at that I bore the testimony of truth and became Muslim.",
+     "kid": "One man told the Prophet ﷺ that he was poor. Another said there were robbers on the road. The Prophet ﷺ turned to Adi and made three promises. Safe roads: {q} Great treasure: {q} And money for all: {q} But no one would need it! Adi was amazed.",
+     "adult": "A man complained to the Prophet ﷺ of need, and another of robbers. He asked Adi whether he had seen al-Hirah, a town in Iraq. Then he said: {q} Adi wondered to himself where the robbers of his own tribe would be then. {q} Adi asked: Kisra, the son of Hurmuz? Yes, he said, the king of Persia himself. {q} And he would find no one to take it.",
      "word": [
-      "Bisharah",
-      "Good news, especially news of something good that will happen."
+      "Kisra",
+      "The name for the king of Persia."
      ],
-     "think": "The Muslims were poor and few, but the Prophet ﷺ promised that things would change. How did he know?",
+     "think": "Which of the three promises would you most like to see?",
+     "pg": "",
      "from": "adi",
      "fi": 5,
      "fname": "Adi ibn Hatim at-Ta'i"
+    },
+    {
+     "v": 9,
+     "when": "In Madinah",
+     "title": "Half a date, or a kind word",
+     "art": "ub_dates",
+     "ssrc": "Sahih al-Bukhari 6023 and 1417",
+     "quotes": [
+      {
+       "ar": "اتَّقُوا النَّارَ وَلَوْ بِشِقِّ تَمْرَةٍ، فَإِنْ لَمْ تَجِدْ فَبِكَلِمَةٍ طَيِّبَةٍ",
+       "en": "Protect yourselves from the Fire, even with half a date. And if you do not find that, then with a kind word.",
+       "by": "The Prophet ﷺ (Sahih al-Bukhari 6023)"
+      }
+     ],
+     "kid": "Adi remembered these words of the Prophet ﷺ and taught them to others: {q} So even a very small gift counts, and everyone can say something kind.",
+     "adult": "Adi, the son of the great giver, passed on a hadith about the smallest gifts. The Prophet ﷺ spoke of the Fire and asked Allah for protection from it. Then he said: {q} No one is too poor to give.",
+     "word": [
+      "Sadaqah",
+      "Something good that you give for the sake of Allah."
+     ],
+     "think": "What kind word can you give someone today?",
+     "pg": "",
+     "from": "adi",
+     "fi": 6,
+     "fname": "Adi ibn Hatim at-Ta'i"
     }
    ],
-   "title": "Running away to Sham · Hatim's daughter · His sister's advice · This is not how a king behaves · Three promises",
-   "pg": "133–138"
+   "title": "A brave request · Not like a king · Three promises · Half a date, or a kind word",
+   "pg": ""
   },
   {
    "from": "zayd-khayr",
    "fi": 2,
    "fname": "Zayd al-Khayr",
    "v": 9,
-   "when": "About 9 AH (worked out: the year of delegations; the book gives no year)",
-   "art": "su_quba",
+   "when": "In Madinah, 9 AH",
+   "art": "ai_camels",
    "parts": [
     {
      "v": 9,
-     "when": "About 9 AH (worked out: the year of delegations; the book gives no year)",
-     "pg": "128–129",
-     "title": "Better for you than al-Uzza",
-     "art": "su_quba",
+     "when": "In Madinah, 9 AH",
+     "title": "The chief comes to Madinah",
+     "art": "ai_camels",
+     "ssrc": "The Sira of Ibn Hisham 2/577; al-Tabaqat of Ibn Sa'd 1/243 and 6/213",
      "quotes": [
       {
-       "ar": "إني خير لكم من العزى، ومن كل ما تعبدون... إني خير لكم من الجمل الأسود الذي تعبدونه من دون الله",
-       "en": "I am better for you than al-Uzza, and everything you worship... I am better for you than the black camel that you worship instead of Allah.",
-       "by": "The Prophet ﷺ · from the books of Seerah; no sound hadith found"
-      },
-      {
-       "ar": "إني لأرى رجلاً ليملكن رقاب العرب، والله لا أجعلنه يملك رقبتي أبداً",
-       "en": "I can see a man who will rule over the necks of the Arabs. By Allah, I will never let him rule over my neck.",
-       "by": "Zurr ibn Sadus, who came with Zayd · from the books of Seerah; no sound hadith found"
+       "ar": "وَعَرَضَ عَلَيْهِمْ رَسُولُ اللَّهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ الْإِسْلَامَ، فَأَسْلَمُوا، فَحَسُنَ إسْلَامُهُمْ",
+       "en": "The Messenger of Allah ﷺ offered them Islam, and they became Muslims, and they were good Muslims.",
+       "by": "Ibn Ishaq (Ibn Hisham 2/577)"
       }
      ],
-     "kid": "Zayd al-Khayl was a brave chief of the tribe of Tayy. When news of the Prophet ﷺ reached Zayd, he got his camel ready and invited the leaders of his people to visit Madinah and meet the Prophet ﷺ. A big group of the tribe of Tayy rode with him. When they reached Madinah, they went to the mosque and made their camels kneel at its door. The Prophet ﷺ was giving a speech to the Muslims from the minbar. His words amazed the visitors, and they were amazed too at how the Muslims hung on his every word. When the Prophet ﷺ saw them, he said to the Muslims: {q} His words touched Zayd and his companions in different ways. Some accepted the truth, and some turned away proudly. One of them, Zurr ibn Sadus, felt jealous and afraid when he saw the Prophet ﷺ standing there, with believers' hearts all around him. He said to his companions: {q} And he went off to Sham and became a Christian.",
-     "adult": "Zayd al-Khayl was a chief of the tribe of Tayy, famous for his courage. The books of the Sirah tell how he came to Islam. When news of the Prophet ﷺ reached Zayd al-Khayl, and he had learned something of what he called to, he prepared his mount and called the great men of his people to visit Yathrib and meet the Prophet ﷺ. A great delegation of Tayy rode with him, among them Zurr ibn Sadus, Malik ibn Jubayr, Amir ibn Juwayn and others. When they reached Madinah, they headed for the noble Prophet's mosque and made their mounts kneel at its door. It happened that as they went in, the Messenger of Allah ﷺ was giving a speech to the Muslims from the minbar; his words amazed them and stunned them, as did the Muslims' attachment to him, their attention to him and how moved they were by what he said. When the Messenger ﷺ saw them, he said, addressing the Muslims: {q} The Messenger's words fell on Zayd al-Khayl and those with him in two different ways: some answered the truth and came towards it, and some turned away from it and were too proud for it. Some went to the Fire, and some to Paradise. As for Zurr ibn Sadus, as soon as he saw the Messenger of Allah ﷺ in his splendid stand, surrounded by believing hearts and the eyes of the faithful upon him, envy crept into his heart and fear filled his chest, and he said to those with him: {q} Then he went to the lands of Sham, shaved his head and became a Christian.",
+     "kid": "In the ninth year, many tribes sent people to meet the Prophet ﷺ. Zayd came with the men of Tayy. He was their leader. They talked with the Prophet ﷺ. {q}",
+     "adult": "A group from Tayy came to Madinah, with Zayd as their chief. It is told that there were fifteen of them, and that they tied their camels in the yard of the mosque and went in. {q} It is also told that Zayd praised Allah and said he had never seen better manners than those the Prophet ﷺ called people to. He wondered how they had ever worshipped a stone.",
      "word": [
-      "Hasad",
-      "Jealousy: being upset that someone else has something good."
+      "Delegation",
+      "A group sent to speak for their people."
      ],
-     "think": "Zurr turned away from the truth because he was jealous. How can jealousy stop us from doing what is right?",
+     "think": "What would you like to ask if you visited Madinah then?",
+     "pg": "",
      "from": "zayd-khayr",
      "fi": 2,
      "fname": "Zayd al-Khayr"
     },
     {
      "v": 9,
-     "when": "About 9 AH",
-     "pg": "129–130",
-     "title": "Zayd of the good",
-     "art": "ai_cushion",
+     "when": "In Madinah",
+     "title": "A better name",
+     "art": "zt_scrolls",
+     "ssrc": "The Sira of Ibn Hisham 2/577; Tafsir al-Baghawi 3/15",
      "quotes": [
       {
-       "ar": "من أنت؟",
-       "en": "Who are you?",
-       "by": "The Prophet ﷺ · from the books of Seerah; no sound hadith found"
+       "ar": "مَا ذُكِرَ لِي رَجُلٌ مِنْ الْعَرَبِ بِفَضْلِ، ثُمَّ جَاءَنِي، إلَّا رَأَيْتُهُ دُونَ مَا يُقَالُ فِيهِ، إلَّا زَيْدَ الْخَيْلِ: فَإِنَّهُ لَمْ يَبْلُغْ كُلَّ مَا كَانَ فِيهِ",
+       "en": "No man of the Arabs was praised to me and then came to me, but I found him less than what was said about him, except Zayd al-Khayl. What was said about him did not tell all the good that was in him.",
+       "by": "The Prophet ﷺ, as it is told (Ibn Hisham 2/577)"
       },
       {
-       "ar": "بل أنت زيد الخير، لا زيد الخيل. الحمد لله الذي جاء بك من سهلك وجبلك، ورقق قلبك للإسلام",
-       "en": "No: you are Zayd al-Khayr, not Zayd al-Khayl. Praise be to Allah, who brought you from your plains and your mountains, and softened your heart to Islam.",
-       "by": "The Prophet ﷺ · from the books of Seerah; no sound hadith found"
-      },
-      {
-       "ar": "يا زيد، ما وصف لي رجل قط ثم رأيته إلا كان دون ما وصف به إلا أنت",
-       "en": "Zayd, no man has ever been described to me, and then I saw him, without his being less than what was said about him, except you.",
-       "by": "The Prophet ﷺ · from the books of Seerah; no sound hadith found"
-      },
-      {
-       "ar": "أعطني يا رسول الله ثلاثمائة فارس، وأنا كفيل لك بأن أغير بهم على بلاد الروم، وأنال منهم",
-       "en": "Give me three hundred horsemen, O Messenger of Allah, and I promise you I will raid the lands of the Romans with them and win against them.",
-       "by": "Zayd al-Khayr"
-      },
-      {
-       "ar": "لله درك يا زيد... أي رجل أنت؟!",
-       "en": "How excellent you are, Zayd... What a man you are!",
-       "by": "The Prophet ﷺ · from the books of Seerah; no sound hadith found"
+       "ar": "ثُمَّ سَمَّاهُ رَسُولُ اللَّهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ زَيْدَ الْخَيْرِ",
+       "en": "Then the Messenger of Allah ﷺ named him Zayd al-Khayr.",
+       "by": "Ibn Ishaq (Ibn Hisham 2/577)"
       }
      ],
-     "kid": "As for Zayd, as soon as the Prophet ﷺ finished his speech, he stood up among the Muslims. He was one of the most handsome men, and so tall that when he rode a horse his feet nearly touched the ground. He called out in his strong, clear voice: Muhammad, I bear witness that there is no god but Allah, and that you are the Messenger of Allah. The Prophet ﷺ turned to him and asked: {q} He said: I am Zayd al-Khayl, son of Muhalhil. The Prophet ﷺ said: {q} So from then on he was known as Zayd al-Khayr, Zayd of the good. The Prophet ﷺ took him home, with Umar ibn al-Khattab and some other companions. When they arrived, the Prophet ﷺ threw Zayd a cushion to lean on. Zayd felt it was too great an honour to lean on a cushion in front of the Prophet ﷺ, and gave it back. The Prophet ﷺ gave it to him again, three times. When they were settled, the Prophet ﷺ said: {q} Then Zayd turned to the Prophet ﷺ and said: {q} The Prophet ﷺ was impressed by his courage and said: {q} All of Zayd's companions from his tribe then became Muslim too.",
-     "adult": "As for Zayd and the others, they had another affair. As soon as the Messenger ﷺ finished his speech, Zayd al-Khayl stood among the gathering of the Muslims. He was one of the most handsome of men and most complete in build, and so tall that he would ride a horse and his feet would drag along the ground as if he were riding a donkey. He stood with his slender stature and raised his strong, clear voice and said: Muhammad, I bear witness that there is no god but Allah and that you are the Messenger of Allah. The noble Messenger turned to him and said: {q} He said: I am Zayd al-Khayl, son of Muhalhil. The Messenger of Allah ﷺ said to him: {q} And after that he was known as Zayd al-Khayr. Then the Messenger ﷺ went with him to his house, with Umar ibn al-Khattab and a group of the Companions. When they reached the house, the Messenger of Allah ﷺ threw Zayd a cushion to lean on, but Zayd felt it too great a thing to lean on it in the presence of the Messenger, and gave the cushion back; and the Messenger kept giving it back to him, three times. When they had settled in their places, the Messenger said to Zayd al-Khayr: {q} Then he turned to the Prophet ﷺ and said: {q} The noble Messenger thought highly of his ambition and said to him: {q} Then all who had come with Zayd from his people became Muslim.",
+     "kid": "The Prophet ﷺ had heard good things about Zayd. When they met, he said: {q} {q} In Arabic only one letter changed, but now his name meant Zayd of goodness! The Prophet ﷺ also gave him land called Fayd, and had it written down for him.",
+     "adult": "Ibn Ishaq heard from men of Tayy that the Prophet ﷺ said: {q} {q} Khayl means horses and khayr means goodness, so only the last letter changed. He also gave him the land of Fayd and other lands, and had a letter written for him. A weak report adds that Zayd and Adi ibn Hatim told the Prophet ﷺ that their people hunted with dogs and falcons, and asked what was allowed.",
      "word": [
       "Khayr",
-      "Good. The Prophet ﷺ changed his name from Zayd of the horses to Zayd of the good."
+      "The Arabic word for goodness."
      ],
-     "think": "The Prophet ﷺ gave Zayd a better name. Why do good names matter?",
+     "think": "What good word would you like people to use for you?",
+     "pg": "",
      "from": "zayd-khayr",
      "fi": 3,
      "fname": "Zayd al-Khayr"
     },
     {
      "v": 9,
-     "when": "About 9 AH",
-     "pg": "130–131",
-     "title": "I will not fight a Muslim",
-     "art": "su_road",
+     "when": "In Madinah (the hadith does not give the year)",
+     "title": "Gold from Yemen",
+     "art": "su_cover",
+     "ssrc": "Sahih al-Bukhari 4351 and 7432; Sahih Muslim 1064",
      "quotes": [
       {
-       "ar": "أي رجل هذا!؟ كم سيكون له من الشأن لو سلم من وباء المدينة!!",
-       "en": "What a man this is! How great he would become, if only he stays safe from the sickness of Madinah!!",
-       "by": "The Prophet ﷺ · from the books of Seerah; no sound hadith found"
+       "ar": "إِنَّمَا أَتَأَلَّفُهُمْ",
+       "en": "I only do this to bring their hearts close.",
+       "by": "The Prophet ﷺ (Sahih al-Bukhari 7432)"
       },
       {
-       "ar": "جنبوني بلاد قيس، فقد كانت بيننا حماسات من حماقات الجاهلية، ولا والله لا أقاتل مسلماً حتى ألقى الله عز وجل",
-       "en": "Keep me away from the lands of Qays. There were old fights between us, from the foolishness of the time before Islam. And by Allah, I will not fight a Muslim until I meet Allah, the Mighty and Majestic.",
-       "by": "Zayd al-Khayr"
+       "ar": "أَلَا تَأْمَنُونِي وَأَنَا أَمِينُ مَنْ فِي السَّمَاءِ، يَأْتِينِي خَبَرُ السَّمَاءِ صَبَاحًا وَمَسَاءً",
+       "en": "Will you not trust me, when I am trusted by the One who is above the heaven? News from heaven comes to me morning and evening.",
+       "by": "The Prophet ﷺ (Sahih al-Bukhari 4351)"
       }
      ],
-     "kid": "When Zayd and his companions set off home to Najd, the Prophet ﷺ said goodbye to him and said: {q} At that time, there was a fever spreading in Madinah, and as soon as Zayd left, he caught it. He said to those with him: {q} Zayd carried on towards his family's land in Najd, even though the fever got worse hour by hour. He wished he could meet his people, and that Allah would write Islam for them through him. He was racing against death, and death was racing him, and death won. He breathed his last on the way. There was not enough time between his becoming Muslim and his death for him to do anything wrong.",
-     "adult": "When Zayd set out to return, he and those with him, to their homes in Najd, the Prophet ﷺ said goodbye to him and said: {q} Madinah was then struck with fever, and as soon as Zayd al-Khayr left it, it struck him. He said to those with him: {q} Zayd al-Khayr went on his way towards the homes of his family in Najd, though the attacks of fever grew harder on him hour after hour; for he wished to meet his people, and that Allah would write Islam for them at his hands. He began racing death, and death raced him; but it overtook him, and he breathed his last on part of his way. There was no room between his Islam and his death for him to fall into any sin.",
+     "kid": "Ali was in Yemen, and he sent some gold to the Prophet ﷺ. It still had earth on it! The Prophet ﷺ shared it between four chiefs, and Zayd was one of them. Some people asked why they did not get any. The Prophet ﷺ said: {q} And he said: {q}",
+     "adult": "Ali sent a piece of gold from Yemen in a leather hide, not yet cleaned of its earth. The Prophet ﷺ shared it between four leaders: Uyaynah, al-Aqra', Alqamah and Zayd. Some of Quraysh and the Ansar felt that the chiefs of Najd were being given gifts and they were left out. He explained: {q} And when he heard that someone had said they had more right to it, he said: {q}",
      "word": [
-      "Ukhuwwa",
-      "Brotherhood: all Muslims are brothers and sisters."
+      "Trust",
+      "To believe that someone is honest and will do what is right."
      ],
-     "think": "Zayd promised never to fight a Muslim, even if they had old quarrels. Why is it important to leave old fights behind?",
+     "think": "How can a gift bring hearts close?",
+     "pg": "",
      "from": "zayd-khayr",
      "fi": 4,
      "fname": "Zayd al-Khayr"
     }
    ],
-   "title": "Better for you than al-Uzza · Zayd of the good · I will not fight a Muslim",
-   "pg": "128–131"
+   "title": "The chief comes to Madinah · A better name · Gold from Yemen",
+   "pg": ""
   },
   {
    "from": "thabit-q",
@@ -14661,6 +14607,32 @@
    "think": "How can we be generous and careful too?"
   },
   {
+   "from": "ikrima",
+   "fi": 7,
+   "fname": "Ikrimah ibn Abi Jahl",
+   "v": 9,
+   "when": "After he became Muslim",
+   "art": "th_pillar",
+   "parts": null,
+   "title": "Do not hurt the living",
+   "pg": "",
+   "ssrc": "Jami' al-Tirmidhi 1982; Tahdhib al-Kamal 20/247",
+   "quotes": [
+    {
+     "ar": "لَا تَسُبُّوا الأَمْوَاتَ فَتُؤْذُوا الأَحْيَاءَ",
+     "en": "Do not speak ill of the dead, and so hurt the living.",
+     "by": "The Prophet ﷺ (al-Tirmidhi 1982, graded sound)"
+    }
+   ],
+   "kid": "It is told that people kept calling him \"the son of Abu Jahl\", and he complained about it. The Prophet ﷺ told them to stop. He taught us: {q}",
+   "adult": "It is told that people kept pointing him out as the son of Abu Jahl, and that when he complained, the Prophet ﷺ told them not to hurt the living because of the dead. A sound hadith, which does not name Ikrimah, teaches the same: {q}",
+   "word": [
+    "Hurt",
+    "To make someone feel pain or sadness."
+   ],
+   "think": "What names or words should we stop using?"
+  },
+  {
    "from": "usayd",
    "fi": 12,
    "fname": "Usayd ibn Hudayr",
@@ -15344,6 +15316,125 @@
    "think": "Why should a messenger be kept safe?"
   },
   {
+   "from": "adi",
+   "fi": 7,
+   "fname": "Adi ibn Hatim at-Ta'i",
+   "v": 10,
+   "when": "In Madinah",
+   "art": "sd_cover",
+   "parts": null,
+   "title": "Asking when he did not know",
+   "pg": "",
+   "ssrc": "Sahih al-Bukhari 1916, 7397 and 5476; Sahih Muslim 1090 and 1929",
+   "quotes": [
+    {
+     "ar": "إِنَّمَا ذَلِكَ سَوَادُ اللَّيْلِ وَبَيَاضُ النَّهَارِ",
+     "en": "That is only the blackness of the night and the whiteness of the day.",
+     "by": "The Prophet ﷺ (Sahih al-Bukhari 1916)"
+    },
+    {
+     "ar": "إِذَا أَرْسَلْتَ كِلَابَكَ الْمُعَلَّمَةَ، وَذَكَرْتَ اسْمَ اللهِ، فَأَمْسَكْنَ فَكُلْ",
+     "en": "When you send your trained dogs, and you say the name of Allah, and they catch something, then eat.",
+     "by": "The Prophet ﷺ (Sahih al-Bukhari 7397)"
+    }
+   ],
+   "kid": "The Qur'an says to eat before the fast until you can tell the white thread from the black thread. Adi put a white cord and a black cord under his pillow! In the night he looked and looked, but he could not tell them apart. In the morning he told the Prophet ﷺ, who said: {q} Adi also asked about hunting with dogs. The answer was: {q}",
+   "adult": "Adi heard the verse about the white thread and the black thread (al-Baqarah 2:187). He put two cords under his pillow and kept looking at them in the dark. In the morning he asked, and the Prophet ﷺ explained: {q} Adi's land was a land of hunting, so he asked about that as well: {q} But if the dog eats from it, he was told, then do not eat, because it caught it for itself.",
+   "word": [
+    "Dawn",
+    "The first light of the day."
+   ],
+   "think": "What do you do when you do not understand something?"
+  },
+  {
+   "from": "suraqa",
+   "fi": 8,
+   "fname": "Suraqah ibn Malik",
+   "v": 10,
+   "when": "The Farewell Hajj, 10 AH",
+   "art": "zh_kaaba",
+   "parts": null,
+   "title": "This year, or for ever?",
+   "pg": "",
+   "ssrc": "Sahih Muslim 1218; Sahih al-Bukhari 2505",
+   "quotes": [
+    {
+     "ar": "أَلِعَامِنَا هَذَا أَمْ لِأَبَدٍ",
+     "en": "Is it for this year of ours, or for ever?",
+     "by": "Suraqah (Sahih Muslim 1218)"
+    },
+    {
+     "ar": "لَا بَلْ لِأَبَدٍ أَبَدٍ",
+     "en": "No, it is for ever and ever.",
+     "by": "The Prophet ﷺ (Sahih Muslim 1218)"
+    }
+   ],
+   "kid": "Suraqah was with the Prophet ﷺ at Hajj. The Prophet ﷺ taught the people that they could make umrah in the days of Hajj too. Suraqah asked: {q} The Prophet ﷺ joined his fingers together and said: {q}",
+   "adult": "At the Farewell Hajj the Prophet ﷺ told those who had not brought animals for sacrifice to make their visit an umrah first. Suraqah stood up and asked: {q} The Prophet ﷺ linked the fingers of his two hands, said twice that umrah had entered into Hajj, and then: {q} Muslims still learn from the answer to his question.",
+   "word": [
+    "Umrah",
+    "A visit to the Ka'bah to worship Allah, shorter than Hajj."
+   ],
+   "think": "What good question could you ask today?"
+  },
+  {
+   "from": "suhayl",
+   "fi": 7,
+   "fname": "Suhayl ibn Amr",
+   "v": 10,
+   "when": "The Farewell Hajj, 10 AH",
+   "art": "ms_arafa",
+   "parts": null,
+   "title": "What Abu Bakr saw",
+   "pg": "",
+   "ssrc": "al-Maghazi of al-Waqidi 2/610",
+   "quotes": [
+    {
+     "ar": "وَأَنْظُرُ إلَى سُهَيْلٍ يَلْقُطُ مِنْ شَعَرِهِ، وَأَرَاهُ يَضَعُهُ عَلَى عَيْنَيْهِ",
+     "en": "I looked at Suhayl picking up some of his hair, and I saw him put it on his eyes.",
+     "by": "Abu Bakr, as it is told (al-Waqidi 2/610)"
+    }
+   ],
+   "kid": "It is told that Suhayl went on Hajj with the Prophet ﷺ and helped him. When the Prophet's ﷺ hair was cut, Abu Bakr watched: {q} Abu Bakr remembered how Suhayl used to be, and he praised Allah for guiding him.",
+   "adult": "al-Waqidi tells that Abu Bakr saw Suhayl at the Hajj, bringing the camels to the Prophet ﷺ for the sacrifice. Then the Prophet's ﷺ head was shaved: {q} Abu Bakr remembered the day of al-Hudaybiyah, when this same man would not let \"the Messenger of Allah\" be written, and he praised Allah for guiding him to Islam.",
+   "word": [
+    "Guide",
+    "To show someone the right way."
+   ],
+   "think": "How have you changed for the better?"
+  },
+  {
+   "from": "salama-qays",
+   "fi": 1,
+   "fname": "Salamah ibn Qays al-Ashja'i",
+   "v": 10,
+   "when": "The Farewell Hajj, 10 AH",
+   "art": "ms_arafa",
+   "parts": null,
+   "title": "Four things to remember",
+   "pg": "",
+   "ssrc": "Musnad Ahmad 18989 and 18990",
+   "quotes": [
+    {
+     "ar": "إِنَّمَا هُنَّ أَرْبَعٌ: لَا تُشْرِكُوا بِاللهِ شَيْئًا، وَلَا تَقْتُلُوا النَّفْسَ الَّتِي حَرَّمَ اللهُ إِلَّا بِالْحَقِّ، وَلَا تَسْرِقُوا",
+     "en": "They are only four: do not worship anything with Allah, do not take a life that Allah has made sacred, except by right, and do not steal.",
+     "by": "The Prophet ﷺ (Musnad Ahmad 18989, graded sound)"
+    },
+    {
+     "ar": "فَمَا أَنَا بِأَشَحَّ عَلَيْهِنَّ مِنِّي إِذْ سَمِعْتُهُنَّ مِنْ رَسُولِ اللهِ",
+     "en": "I have never held on to them more tightly than when I heard them from the Messenger of Allah.",
+     "by": "Salamah (Musnad Ahmad 18990, graded sound)"
+    }
+   ],
+   "kid": "Salamah heard the Prophet ﷺ speak at his last Hajj. He said: {q} The fourth was to keep marriage pure. Salamah held on to these words from the very first day. He said: {q}",
+   "adult": "At the Farewell Hajj Salamah heard the Prophet ﷺ name four great things to keep away from: {q} The fourth, in the same hadith, is zina, which means breaking the rules of marriage. Salamah took the words to heart as soon as he heard them: {q}",
+   "word": [
+    "Farewell Hajj",
+    "The Prophet's ﷺ last Hajj."
+   ],
+   "think": "What good words do you always want to remember?"
+  },
+  {
    "from": "uqbah",
    "fi": 7,
    "fname": "Uqbah ibn Amir al-Juhani",
@@ -15404,6 +15495,37 @@
     "Given good by Allah."
    ],
    "think": "What good news have you shared?"
+  },
+  {
+   "from": "suraqa",
+   "fi": 9,
+   "fname": "Suraqah ibn Malik",
+   "v": 11,
+   "when": "In Madinah, in the Prophet's ﷺ last illness",
+   "art": "dd_well",
+   "parts": null,
+   "title": "Water for a lost camel",
+   "pg": "",
+   "ssrc": "Musnad Ahmad 17588 and 17587",
+   "quotes": [
+    {
+     "ar": "أَرَأَيْتَ الضَّالَّةَ تَرِدُ عَلَى حَوْضِ إِبِلِي، هَلْ لِي أَجْرٌ أَنْ أَسْقِيَهَا",
+     "en": "If a lost camel comes to my camels' water, is there a reward for me if I give it a drink?",
+     "by": "Suraqah (Musnad Ahmad 17588, graded sound)"
+    },
+    {
+     "ar": "نَعَمْ، فِي الْكَبِدِ الْحَرَّى أَجْرٌ",
+     "en": "Yes. For every thirsty living thing there is a reward.",
+     "by": "The Prophet ﷺ (Musnad Ahmad 17588, graded sound)"
+    }
+   ],
+   "kid": "Suraqah kept camels, and he filled a trough with water for them. Sometimes a lost camel came to drink too. He asked the Prophet ﷺ: {q} The Prophet ﷺ said: {q}",
+   "adult": "Suraqah visited the Prophet ﷺ in his last illness and asked him one thing after another. One of his questions was: {q} The Prophet ﷺ answered: {q} Ibn Ishaq's version puts this question on the day Suraqah became Muslim, but the chain that puts it here is stronger.",
+   "word": [
+    "Trough",
+    "A long open box that animals drink from."
+   ],
+   "think": "Which animal could you give water to?"
   },
   {
    "from": "maymunah",

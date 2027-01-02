@@ -6,345 +6,464 @@
  "died": 68,
  "noAge": true,
  "rad": "رضي الله عنه",
- "pages": "132–139",
+ "src": "From Sahih al-Bukhari, Sahih Muslim, Musnad Ahmad, Jami' al-Tirmidhi, the Sira of Ibn Hisham, al-Tabaqat of Ibn Sa'd and Siyar A'lam al-Nubala",
+ "tnote": "Written from the classical books, in simple words: Sahih al-Bukhari (1417, 1916, 3595, 4394, 5476, 6023 and 7397), Sahih Muslim (1090, 1929 and 2523), Musnad Ahmad (316, 18260 and 19381), Jami' al-Tirmidhi (2953), the Sira of Ibn Hisham (volume 2, pages 578–581), al-Tabaqat of Ibn Sa'd (volume 2, page 124, and its added volume on the later Companions, volume 2, pages 641–660), al-Kuna of al-Dulabi (896), Makarim al-Akhlaq of al-Tabarani (189), Siyar A'lam al-Nubala (volume 3, pages 162–165) and Usd al-Ghabah (volume 4, pages 8–10). The story of his flight, his sister and her advice comes from Ibn Ishaq without a chain; in Musnad Ahmad it is his aunt who asks for her freedom, in a report whose chain is also not strong. Ibn Ishaq does not name the sister; others call her Saffanah. The books differ about who sat on the cushion. What Adi said to those who asked him to keep back the zakah, and the stories of the cooking pots and the ants, have weak chains. Most books say that he became Muslim in 9 or 10 AH, though some say 7. He died between 66 and 69 AH. Some say he was 120 years old and others say more, so no age is shown here.",
  "cover": {
   "art": "ai_cover",
-  "kid": "Meet Adi ibn Hatim! He was the son of Hatim at-Ta'i, the most famous generous man of the Arabs, and he was a king of the tribe of Tayy. For about twenty years he hated Islam. Then he came to the Prophet ﷺ, and saw things that changed his mind. Umar ibn al-Khattab said to him: {q} Come and follow his story, one scene at a time.",
-  "adult": "In the ninth year of the Hijra, a king of the kings of the Arabs submitted to Islam after running away from it, softened towards faith after turning his back on it, and gave obedience to the Messenger ﷺ after refusing it. That was Adi ibn Hatim at-Ta'i, whose father was the proverbial example of generosity. At the head of the chapter are the words of Umar ibn al-Khattab to him: {q} The book gives no year for his birth or his death, so this story does not show his age.",
+  "quotes": [],
+  "kid": "Meet Adi ibn Hatim! He was a chief, and the son of the most generous man of the Arabs. He ran far away from the Prophet ﷺ. Then he came to see for himself. Come and follow his story.",
+  "adult": "Adi ibn Hatim was a Christian chief of the tribe of Tayy, and the son of Hatim, whose generosity was a proverb. He fled to al-Sham, came back to look for the truth, and became one of the most faithful of his people. He heard three promises from the Prophet ﷺ, and lived to see two of them come true.",
   "facts": [
-   "Son of Hatim at-Ta'i, famous for generosity",
-   "A king of the tribe of Tayy",
-   "Saw the Prophet's ﷺ promises come true",
-   "Book pages 132–139"
-  ],
-  "quotes": [
-   {
-    "ar": "أنت آمنت إذ كفروا، وعرفت إذ أنكروا، ووفيت إذ غدروا، وأقبلت إذ أدبروا",
-    "en": "You believed when they disbelieved, you recognised the truth when they denied it, you kept your word when they betrayed, and you came forward when they turned away.",
-    "by": "Umar ibn al-Khattab, to Adi"
-   }
+   "Son of Hatim at-Ta'i, famous for giving",
+   "A chief of the tribe of Tayy",
+   "Heard three promises from the Prophet ﷺ",
+   "Kept his people's zakah safe"
   ]
  },
  "scenes": [
   {
    "v": -5,
-   "when": "About 13 BH to 9 AH (the book says: nearly twenty years)",
-   "pg": "132–133",
+   "when": "Before he became Muslim",
    "title": "The son of Hatim",
-   "art": "ai_cover",
+   "art": "us_cover",
+   "ssrc": "Siyar A'lam al-Nubala 3/163; the Sira of Ibn Hisham 2/578; Musnad Ahmad 19384",
    "quotes": [
     {
-     "ar": "ما من رجل من العرب كان أشد مني كراهة لرسول الله ﷺ حين سمعت به، فقد كنت امرأ شريفاً، وكنت نصرانياً، وكنت أسير في قومي بالمرباع، فآخذ الربع من غنائمهم كما كان يفعل غيري من ملوك العرب",
-     "en": "There was no man among the Arabs who hated the Messenger of Allah ﷺ more than I did when I heard of him. I was a man of high rank, I was a Christian, and among my people I took the quarter: I took a quarter of their spoils, as other kings of the Arabs did.",
-     "by": "Adi ibn Hatim"
+     "ar": "وَلَدُ حَاتِمِ طَيٍّ الَّذِي يُضْرَبُ بِجُوْدِهِ المَثَلُ",
+     "en": "The son of Hatim of Tayy, whose generosity is a proverb.",
+     "by": "al-Dhahabi, about Adi (Siyar A'lam al-Nubala 3/163)"
     }
    ],
-   "kid": "Adi took over the leadership of the tribe of Tayy from his father. His people made him their king and gave him a quarter of everything they won in battle. When the Prophet ﷺ began calling people to guidance and truth, and Arab tribes began to follow him one after another, Adi was afraid he would lose his kingdom. So he became a bitter enemy of the Prophet ﷺ, before he had even seen him, and stayed against Islam for nearly twenty years, until Allah opened his heart. Adi told the story himself: {q}",
-   "adult": "Adi inherited leadership from his father, and Tayy made him their king and set aside for him a quarter of their spoils, and gave him command over them. When the noble Messenger openly proclaimed the call of guidance and truth, and the Arabs followed him tribe after tribe, Adi saw in the Prophet's call a leadership that would end his own leadership, and a headship that would soon remove his headship. So he took the Messenger of Allah ﷺ as his fiercest enemy, and hated him with the greatest hatred, without knowing him and before seeing him. He stayed hostile to Islam for nearly twenty years, until Allah opened his chest to the call of guidance and truth. Adi ibn Hatim's Islam is a story not to be forgotten, so let us leave the man himself to tell his story, for he is the most fitting to tell it and the most deserving to relate it. Adi said: {q}",
+   "kid": "Adi's father was Hatim. Everyone knew how much he gave to guests. One writer called Adi: {q} Adi was a chief, and he was a Christian. When he heard about the Prophet ﷺ, he did not like him at all. But he had never met him!",
+   "adult": "Hatim of Tayy fed every guest, and the Arabs made a proverb of it. al-Dhahabi calls Adi: {q} Adi led his people, and as chief he took a quarter of all that they won in raids. He was a Christian. He said himself that when the Prophet ﷺ was sent, he disliked him more than anything. He had not yet met him.",
    "word": [
-    "Malik",
-    "A king."
+    "Generous",
+    "Happy to give to others."
    ],
-   "think": "Adi hated the Prophet ﷺ before he had even met him. Why is it unfair to hate someone you have not met?"
+   "think": "Is it fair to dislike someone you have never met?",
+   "pg": ""
   },
   {
    "v": 9,
-   "when": "About 9 AH (the book says: the ninth year of the Hijra)",
-   "pg": "133–134",
-   "title": "Running away to Sham",
+   "when": "About 9 AH, in the land of Tayy",
+   "title": "Running away",
    "art": "ai_camels",
+   "ssrc": "The Sira of Ibn Hisham 2/578–579",
    "quotes": [
     {
-     "ar": "يا مولاي، ما كنت تنوي أن تصنعه إذا وطئت أرضك خيل محمد فاصنعه الآن... إني قد رأيت رايات تجوس خلال الديار، فسألت عنها، فقيل لي: هذه جيوش محمد",
-     "en": "Master, whatever you meant to do if Muhammad's horsemen ever came into your land, do it now... I have seen banners moving between the homes, and I asked about them, and was told: these are the armies of Muhammad.",
-     "by": "Adi's servant"
+     "ar": "فَإِنِّي قَدْ رَأَيْتُ رَايَاتٍ، فَسَأَلْتُ عَنْهَا، فَقَالُوا: هَذِهِ جُيُوشُ مُحَمَّدٍ",
+     "en": "I have seen banners. I asked about them, and they said: These are the armies of Muhammad.",
+     "by": "The boy who looked after Adi's camels, as it is told (Ibn Hisham 2/578)"
     }
    ],
-   "kid": "When the Prophet's ﷺ power grew, and his armies went out east and west across Arabia, Adi said to a servant boy who looked after his camels: Get ready some strong, fat, gentle camels of mine, and tie them up close to me. If you hear that an army of Muhammad has come into this land, tell me. One morning the boy came to him and said: {q} Adi said: Bring me the camels I told you to get ready. Then he got up at once, called his wife and children to leave the land they loved, and hurried towards Sham, to join the people of his religion, the Christians. He was in such a rush that he did not gather all his family. When he was past the danger, he realised he had left his sister behind in Najd. There was no way back. So he went on to Sham and lived among the people of his religion. As for his sister, what he had feared happened to her.",
-   "adult": "When the Messenger's affair grew great and his power increased, and his armies and troops went east and west across the land of the Arabs, I said to a servant boy of mine who grazed my camels: good lad, prepare for me some of my camels, fat, easy to lead, and tie them up near me; and if you hear of an army of Muhammad or a troop of his that has entered this land, tell me. One morning my servant came to me and said: {q} I said: why?! May your mother lose you. He said that, and I said to him: bring me the camels I ordered you to prepare, and bring them near me. Then I rose at once, called my family and children to leave the land we loved, and began hurrying towards the land of Sham to join the people of my religion among the Christians and settle among them. My haste kept me from gathering all my family, and when I had passed the places of danger I checked my family, and found I had left a sister of mine in our homes in Najd with those of Tayy who remained there. I had no way of going back to her, so I went on with those with me until I reached Sham and settled there among the people of my religion. As for my sister, what I had expected and feared came down on her.",
+   "kid": "Adi kept some strong, gentle camels ready. One morning the boy who looked after them came and said: {q} Adi put his wife and children on the camels and hurried away to al-Sham. But he left his sister behind.",
+   "adult": "It is told that Adi had asked the boy to keep good camels close by, and to warn him if an army came. One morning the boy said: {q} Adi took his wife and children and went to live among the Christians of al-Sham, the people of his religion. In his hurry he left a daughter of Hatim, his sister, behind.",
    "word": [
-    "Hijra",
-    "Leaving home. Adi ran away from Islam, but later he ran towards it."
+    "Al-Sham",
+    "The land around Syria, Jordan and Palestine."
    ],
-   "think": "Adi was in such a hurry that he left his sister behind. What happens when we act out of fear?"
+   "think": "What can go wrong when we hurry because we are afraid?",
+   "pg": ""
   },
   {
    "v": 9,
-   "when": "About 9 AH",
-   "pg": "134–135",
-   "title": "Hatim's daughter",
+   "when": "In Madinah",
+   "title": "A brave request",
    "art": "ms_lamp",
+   "ssrc": "The Sira of Ibn Hisham 2/579",
    "quotes": [
     {
-     "ar": "يا رسول الله، هلك الوالد، وغاب الوافد، فامنن علي من الله عليك",
-     "en": "O Messenger of Allah, my father has died, and the one who should speak for me is gone. So be kind to me, and may Allah be kind to you.",
-     "by": "Adi's sister"
+     "ar": "هَلَكَ الْوَالِدُ، وَغَابَ الْوَافِدُ، فَامْنُنْ عَلَيَّ مَنَّ اللَّهُ عَلَيْكَ",
+     "en": "My father has died, and the one who should speak for me is away. Be kind to me, and may Allah be kind to you.",
+     "by": "Adi's sister, as it is told (Ibn Hisham 2/579)"
     },
     {
-     "ar": "ومن وافدك؟",
-     "en": "And who is the one who should speak for you?",
-     "by": "The Prophet ﷺ · from the books of Seerah; no sound hadith found"
-    },
-    {
-     "ar": "الفار من الله ورسوله؟!",
-     "en": "The one who ran away from Allah and His Messenger?!",
-     "by": "The Prophet ﷺ · from the books of Seerah; no sound hadith found"
-    },
-    {
-     "ar": "قد فعلت",
-     "en": "I have done it.",
-     "by": "The Prophet ﷺ · from the books of Seerah; no sound hadith found"
-    },
-    {
-     "ar": "ولكن لا تعجلي بالخروج حتى تجدي من تثقين به من قومك ليبلغك بلاد الشام، فإذا وجدت الثقة فأعلميني",
-     "en": "But do not hurry to leave until you find someone from your people you trust, to take you to the land of Sham. When you have found someone you trust, let me know.",
-     "by": "The Prophet ﷺ · from the books of Seerah; no sound hadith found"
+     "ar": "قَدْ فَعَلْتُ، فَلَا تَعْجَلِي بِخُرُوجِ حَتَّى تَجِدِي مِنْ قَوْمِكَ مَنْ يَكُونُ لَكَ ثِقَةً",
+     "en": "I have done so. But do not hurry to leave until you find someone from your people whom you can trust.",
+     "by": "The Prophet ﷺ, as it is told (Ibn Hisham 2/579)"
     }
    ],
-   "kid": "Adi heard, while he was in Sham, that Muhammad's horsemen had come into their land, and that his sister had been taken with the other prisoners to Madinah. She was kept in an enclosure by the door of the mosque. The Prophet ﷺ walked past, and she stood up and said: {q} He asked: {q} She said: Adi ibn Hatim. He said: {q} And he walked on. The next day the same thing happened. On the third day she had given up hope, and said nothing, until a man behind the Prophet ﷺ signalled to her to stand and speak. So she said it again. This time the Prophet ﷺ said: {q} She said she wanted to go to her family in Sham. He said: {q} When he had gone, she asked who the man was who had told her to speak, and was told: Ali ibn Abi Talib. She waited until some trusted people arrived, and told the Prophet ﷺ. He gave her new clothes, a camel to ride and money for the journey, and she set off with them.",
-   "adult": "While I was in the lands of Sham, it reached me that Muhammad's horsemen had raided our homes and taken my sister among those they took captive, and that she had been driven with the captives to Yathrib. There she was placed with the captives in an enclosure by the door of the Mosque. The Prophet ﷺ passed by her, and she stood up to him and said: {q} He said: {q} She said: Adi ibn Hatim. He said: {q} Then the Messenger of Allah ﷺ went on and left her. When the next day came, he passed by her, and she said to him the same as the day before, and he said to her the same. When the day after that came, he passed by her and she had despaired of him, so she said nothing, until a man behind him signalled to her to stand to him and speak to him. She stood to him and said: O Messenger of Allah, my father has died and the one who should speak for me is gone, so be kind to me, may Allah be kind to you. He said: {q} She said: I want to join my family in Sham. He said: {q} When the Messenger ﷺ left, she asked about the man who had signalled to her to speak, and was told: he is Ali ibn Abi Talib, may Allah be pleased with him. Then she stayed until a group of riders came among whom were people she trusted, and she came to the Messenger of Allah ﷺ and said: O Messenger of Allah, a group of my people has come, in whom I have trust and the means to reach home. So the Messenger ﷺ clothed her, gave her a she-camel to carry her, gave her money to suffice her, and she went out with the riders.",
+   "kid": "Adi's sister was taken to Madinah with others. She stood up and said to the Prophet ﷺ: {q} She asked again the next day, and on the third day he said: {q} She was free! He gave her clothes, something to ride and money for the road.",
+   "adult": "Adi's sister was brought to Madinah with other captives. Ibn Ishaq calls her a woman of good sense. She stood before the Prophet ﷺ and said: {q} She asked on three days. On the third she had lost hope, but Ali signed to her to speak once more. The Prophet ﷺ said: {q} When travellers from her people came, he gave her clothes, something to ride and money for the journey to al-Sham. Another report says that it was Adi's aunt who asked.",
    "word": [
-    "Karam",
-    "Generosity: giving freely and kindly."
+    "Freedom",
+    "Not being held by anyone."
    ],
-   "think": "The Prophet ﷺ gave clothes, a camel and money to the sister of a man who had run away from him. What does that show about him?"
+   "think": "When did you have to ask more than once?",
+   "pg": ""
   },
   {
    "v": 9,
-   "when": "About 9 AH",
-   "pg": "135–136",
-   "title": "His sister's advice",
+   "when": "In al-Sham",
+   "title": "Good advice",
    "art": "ar_howdah",
+   "ssrc": "The Sira of Ibn Hisham 2/580; Musnad Ahmad 18260",
    "quotes": [
     {
-     "ar": "أرى ــ والله ــ أن تلحق به سريعاً، فإن يكن نبياً فللسابق إليه فضله، وإن يكن ملكاً فلن تذل عنده وأنت أنت",
-     "en": "By Allah, I think you should go to him quickly. If he is a prophet, then the one who comes to him first will have the greater honour. And if he is a king, you will not be humbled with him, being who you are.",
-     "by": "Adi's sister"
+     "ar": "أَنْ تَلْحَقَ بِهِ سَرِيعًا، فَإِنْ يَكُنْ الرَّجُلُ نَبِيًّا فَلِلسَّابِقِ إلَيْهِ فَضْلُهُ",
+     "en": "Go and join him quickly. If the man is a prophet, then whoever reaches him first has that honour.",
+     "by": "Adi's sister, as it is told (Ibn Hisham 2/580)"
+    },
+    {
+     "ar": "فَإِنْ كَانَ كَاذِبًا لَمْ يَضُرَّنِي، وَإِنْ كَانَ صَادِقًا عَلِمْتُ",
+     "en": "If he is a liar, it will not harm me. And if he is truthful, I will know.",
+     "by": "Adi (Musnad Ahmad 18260, graded good)"
     }
    ],
-   "kid": "Adi said: After that, we kept following her news bit by bit, waiting for her to arrive. We could hardly believe what we heard about how good Muhammad had been to her, after the way I had treated him. By Allah, I was sitting with my family when I saw a woman in a camel howdah coming towards us. I said: The daughter of Hatim! And it was her. When she reached us, she burst out: You cut off your own family, you wrongdoer! You took your wife and children, and left behind the rest of your father's family, who were in your care! I said: Little sister, say only good things. I kept trying to calm her until she was happy with me again, and she told me her story. Then, since she was a wise, sensible woman, I asked her: What do you think about this man? She said: {q}",
-   "adult": "Adi said: after that we kept following her news bit by bit, and waiting for her to arrive; and we could hardly believe what was told us of Muhammad's treatment of her and his kindness to her, given what I had done towards him. By Allah, I was sitting among my family when I saw a woman in her howdah (a carriage with a dome, put on a she-camel for a woman to ride in) heading towards us. I said: the daughter of Hatim! And there she was. When she stood over us, she rushed at me saying: the one who cuts off his family, the wrongdoer! You carried off your family and your children, and left behind the rest of your father's family and those in your care. I said: little sister, say nothing but good. And I set about pleasing her until she was pleased, and she told me her news, and it was just as it had reached me. Then I said to her, for she was a sensible, wise woman: what do you think about this man (meaning Muhammad ﷺ)? She said: {q}",
+   "kid": "Adi's sister came to him. She was cross that he had left her, and he said he had no excuse. Then he asked what she thought about the Prophet ﷺ. She said: {q} Adi was not happy so far away. He thought: {q} So he set off for Madinah.",
+   "adult": "She blamed him for leaving her, and he did not argue: he said that he had no excuse. He asked what she thought, because she was a woman of sound judgement. Her advice was: {q} Adi himself said that he had come to dislike the place he had fled to even more than what he had fled from. He thought: {q} So he went to Madinah to see for himself.",
    "word": [
-    "Nasiha",
-    "Good advice: telling someone what is really best for them."
+    "Advice",
+    "What someone wise tells you to do."
    ],
-   "think": "Adi's sister was angry with him, but still gave him good advice. How can we give good advice even when we are upset?"
+   "think": "Who gives you good advice?",
+   "pg": ""
   },
   {
    "v": 9,
-   "when": "About 9 AH",
-   "pg": "136–137",
-   "title": "This is not how a king behaves",
+   "when": "In Madinah",
+   "title": "Not like a king",
    "art": "ai_cushion",
+   "ssrc": "The Sira of Ibn Hisham 2/580; Jami' al-Tirmidhi 2953; Musnad Ahmad 18260 and 19381",
    "quotes": [
     {
-     "ar": "من الرجل؟",
-     "en": "Who is the man?",
-     "by": "The Prophet ﷺ · from the books of Seerah; no sound hadith found"
+     "ar": "فَوَقَفَ لَهَا طَوِيلًا تُكَلِّمُهُ فِي حَاجَتِهَا",
+     "en": "He stood with her for a long time while she spoke to him about what she needed.",
+     "by": "Adi, as it is told (Ibn Hisham 2/580)"
     },
     {
-     "ar": "اجلس على هذه",
-     "en": "Sit on this.",
-     "by": "The Prophet ﷺ · from the books of Seerah; no sound hadith found"
-    },
-    {
-     "ar": "بل أنت",
-     "en": "No, you.",
-     "by": "The Prophet ﷺ · from the books of Seerah; no sound hadith found"
-    },
-    {
-     "ar": "والله ما هذا بأمر ملك",
-     "en": "By Allah, this is not how a king behaves.",
-     "by": "Adi, to himself"
-    },
-    {
-     "ar": "إيه يا عدي بن حاتم، ألم تكن ركوسياً تدين بدين بين النصرانية والصابئة؟",
-     "en": "Well, Adi ibn Hatim, were you not a Rakusi, following a religion somewhere between Christianity and the Sabians?",
-     "by": "The Prophet ﷺ · from the books of Seerah; no sound hadith found"
-    },
-    {
-     "ar": "ألم تكن تسير في قومك بالمرباع، فتأخذ منهم ما لا يحل لك في دينك؟!",
-     "en": "Did you not take the quarter among your people, taking from them what your own religion did not allow you?!",
-     "by": "The Prophet ﷺ · from the books of Seerah; no sound hadith found"
+     "ar": "فَأَسْلَمْتُ، فَرَأَيْتُ وَجْهَهُ اسْتَبْشَرَ",
+     "en": "So I became a Muslim, and I saw his face fill with joy.",
+     "by": "Adi, as it is told (Musnad Ahmad 19381)"
     }
    ],
-   "kid": "Adi got ready and set off. He came to the Prophet ﷺ in Madinah with no promise of safety and no letter. But he had heard that the Prophet ﷺ had said he hoped Allah would put Adi's hand in his. Adi went into the mosque and greeted him. The Prophet ﷺ asked: {q} He said: Adi ibn Hatim. The Prophet ﷺ stood up, took him by the hand and walked him to his house. On the way, a weak old woman with a small child stopped the Prophet ﷺ and spoke to him about something she needed. He stood with her until he had helped her, while Adi stood waiting. Adi said to himself: By Allah, this is no king. Then they reached the house. The Prophet ﷺ took a leather cushion stuffed with palm fibre, put it down for him and said: {q} Adi was shy and said: No, you sit on it. The Prophet ﷺ said: {q} So Adi sat on it, and the Prophet ﷺ sat on the floor, because there was nothing else in the house to sit on. Adi said to himself: {q} Then the Prophet ﷺ turned to him and said: {q} Adi said: Yes. He said: {q} Adi said: Yes. And I knew that he was a prophet sent by Allah.",
-   "adult": "Adi said: so I prepared my provisions and went on until I came to the Messenger of Allah ﷺ in Madinah without any promise of safety or letter. It had reached me that he had said: I hope that Allah will put Adi's hand in my hand. I went in to him while he was in the Mosque and greeted him. He said: {q} I said: Adi ibn Hatim. He stood up for me, took my hand and went with me towards his house. By Allah, as he was going with me to the house, a weak old woman with a small child met him, and stopped him, and began speaking to him about something she needed; he stayed with them until he had finished their need while I stood there. I said to myself: by Allah, this is not a king. Then he took my hand and went on with me until he came to his house. He took a leather cushion stuffed with palm fibre and threw it to me, and said: {q} I was shy of him and said: rather, you sit on it. He said: {q} So I obeyed and sat on it, and the Prophet ﷺ sat on the ground, since there was nothing else in the house. I said to myself: {q} Then he turned to me and said: {q} I said: yes. He said: {q} I said: yes; and I knew that he was a prophet sent by Allah.",
+   "kid": "The Prophet ﷺ took Adi to his home. On the way an old woman stopped him. {q} Adi thought: a king does not do this! At home there was one leather cushion, and the Prophet ﷺ gave it to Adi and sat on the ground. They talked about Allah, the only God. Adi said: {q}",
+   "adult": "The people called out Adi's name when he came. The Prophet ﷺ led him home, and on the way a weak old woman stopped him. {q} Adi said to himself that this was no king. In Ibn Ishaq's story the Prophet ﷺ gave Adi the only cushion, leather filled with palm fibre, and sat on the ground. In al-Tirmidhi's, a woman and a boy stopped him, and he took Adi by the hand. He told Adi that a chief's quarter of the spoils was not allowed even in Adi's own religion, and Adi knew that this was true. He asked Adi whether he knew of any god but Allah. Adi said: {q}",
    "word": [
-    "Tawadu'",
-    "Humility: not thinking you are better than others."
+    "Humble",
+    "Not acting as if you are better than others."
    ],
-   "think": "The Prophet ﷺ helped an old woman and sat on the floor so his guest could have the cushion. Why did that show Adi he was not just a king?"
+   "think": "What does a person show when they stop to listen?",
+   "pg": ""
   },
   {
    "v": 9,
-   "when": "About 9 AH",
-   "pg": "137–138",
+   "when": "In Madinah",
    "title": "Three promises",
-   "art": "ai_white",
+   "art": "ar_caravan",
+   "ssrc": "Sahih al-Bukhari 3595; Musnad Ahmad 18260",
    "quotes": [
     {
-     "ar": "لعلك يا عدي إنما يمنعك من الدخول في هذا الدين ما تراه من حاجة المسلمين وفقرهم، فوالله ليوشكن المال أن يفيض فيهم حتى لا يوجد من يأخذه",
-     "en": "Perhaps, Adi, what stops you from entering this religion is the need and poverty you see in the Muslims. By Allah, soon wealth will overflow among them until no one can be found to take it.",
-     "by": "The Prophet ﷺ · a Seerah telling; Sahih al-Bukhari 3595 has these promises in other words"
+     "ar": "فَإِنْ طَالَتْ بِكَ حَيَاةٌ لَتَرَيَنَّ الظَّعِينَةَ تَرْتَحِلُ مِنَ الْحِيرَةِ حَتَّى تَطُوفَ بِالْكَعْبَةِ لَا تَخَافُ أَحَدًا إِلَّا اللهَ",
+     "en": "If you live long, you will see a woman travel from al-Hirah until she goes around the Ka'bah, fearing no one but Allah.",
+     "by": "The Prophet ﷺ (Sahih al-Bukhari 3595)"
     },
     {
-     "ar": "ولعلك يا عدي إنما يمنعك من الدخول في هذا الدين ما ترى من قلة المسلمين وكثرة عدوهم، فوالله ليوشكن أن تسمع بالمرأة تخرج من القادسية على بعيرها حتى تزور هذا البيت لا تخاف أحداً إلا الله",
-     "en": "And perhaps, Adi, what stops you from entering this religion is how few the Muslims are and how many their enemies. By Allah, soon you will hear of a woman setting out from al-Qadisiyyah on her camel to visit this House, afraid of no one but Allah.",
-     "by": "The Prophet ﷺ · a Seerah telling; Sahih al-Bukhari 3595 has these promises in other words"
+     "ar": "وَلَئِنْ طَالَتْ بِكَ حَيَاةٌ لَتُفْتَحَنَّ كُنُوزُ كِسْرَى",
+     "en": "And if you live long, the treasures of Kisra will be opened.",
+     "by": "The Prophet ﷺ (Sahih al-Bukhari 3595)"
     },
     {
-     "ar": "ولعلك إنما يمنعك من الدخول في هذا الدين أنك ترى أن الملك والسلطان في غير المسلمين، وايم الله ليوشكن أن تسمع بالقصور البيض من أرض بابل قد فتحت عليهم، وأن كنوز كسرى بن هرمز قد صارت إليهم",
-     "en": "And perhaps what stops you from entering this religion is that you see that kingship and power belong to others than the Muslims. By Allah, soon you will hear that the white palaces of the land of Babil have been opened to them, and that the treasures of Kisra son of Hurmuz have become theirs.",
-     "by": "The Prophet ﷺ · a Seerah telling; Sahih al-Bukhari 3595 has these promises in other words"
-    },
-    {
-     "ar": "كنوز كسرى بن هرمز؟!",
-     "en": "The treasures of Kisra son of Hurmuz?!",
-     "by": "Adi"
-    },
-    {
-     "ar": "نعم، كنوز كسرى بن هرمز",
-     "en": "Yes, the treasures of Kisra son of Hurmuz.",
-     "by": "The Prophet ﷺ · a Seerah telling; Sahih al-Bukhari 3595 has these promises in other words"
+     "ar": "لَتَرَيَنَّ الرَّجُلَ يُخْرِجُ مِلْءَ كَفِّهِ مِنْ ذَهَبٍ أَوْ فِضَّةٍ يَطْلُبُ مَنْ يَقْبَلُهُ مِنْهُ",
+     "en": "You will see a man bring out a handful of gold or silver, looking for someone to take it from him.",
+     "by": "The Prophet ﷺ (Sahih al-Bukhari 3595)"
     }
    ],
-   "kid": "Then the Prophet ﷺ said to him: {q} He went on: {q} And he said: {q} Adi asked in amazement: {q} The Prophet ﷺ said: {q} Adi said: At that, I said the shahada of truth, and became Muslim.",
-   "adult": "Then he said to me: {q} {q} {q} I said: {q} He said: {q} Adi said: at that I bore the testimony of truth and became Muslim.",
+   "kid": "One man told the Prophet ﷺ that he was poor. Another said there were robbers on the road. The Prophet ﷺ turned to Adi and made three promises. Safe roads: {q} Great treasure: {q} And money for all: {q} But no one would need it! Adi was amazed.",
+   "adult": "A man complained to the Prophet ﷺ of need, and another of robbers. He asked Adi whether he had seen al-Hirah, a town in Iraq. Then he said: {q} Adi wondered to himself where the robbers of his own tribe would be then. {q} Adi asked: Kisra, the son of Hurmuz? Yes, he said, the king of Persia himself. {q} And he would find no one to take it.",
    "word": [
-    "Bisharah",
-    "Good news, especially news of something good that will happen."
+    "Kisra",
+    "The name for the king of Persia."
    ],
-   "think": "The Muslims were poor and few, but the Prophet ﷺ promised that things would change. How did he know?"
+   "think": "Which of the three promises would you most like to see?",
+   "pg": ""
   },
   {
-   "v": 50,
-   "when": "About 15 AH to 68 AH (the book gives no year)",
-   "pg": "138–139",
-   "title": "Two came true, and the third will too",
-   "art": "su_road",
+   "v": 9,
+   "when": "In Madinah",
+   "title": "Half a date, or a kind word",
+   "art": "ub_dates",
+   "ssrc": "Sahih al-Bukhari 6023 and 1417",
    "quotes": [
     {
-     "ar": "لقد تحققت اثنتان وبقيت الثالثة، وإنها ــ والله ــ لا بد كائنة؛ فقد رأيت المرأة تخرج من القادسية على بعيرها لا تخاف شيئاً حتى تبلغ هذا البيت، وكنت في أول خيل أغارت على كنوز كسرى وأخذتها، وأحلف بالله لتجيئن الثالثة",
-     "en": "Two have come true, and the third is left, and by Allah it must come. I have seen the woman setting out from al-Qadisiyyah on her camel, afraid of nothing, until she reaches this House. And I was among the first horsemen who charged on the treasures of Kisra and took them. And I swear by Allah, the third will come.",
-     "by": "Adi ibn Hatim"
+     "ar": "اتَّقُوا النَّارَ وَلَوْ بِشِقِّ تَمْرَةٍ، فَإِنْ لَمْ تَجِدْ فَبِكَلِمَةٍ طَيِّبَةٍ",
+     "en": "Protect yourselves from the Fire, even with half a date. And if you do not find that, then with a kind word.",
+     "by": "The Prophet ﷺ (Sahih al-Bukhari 6023)"
     }
    ],
-   "kid": "Adi lived a long life, and he used to say: {q} And Allah made His Prophet's ﷺ words come true. The third promise came in the time of the good caliph Umar ibn Abd al-Aziz. There was so much wealth among the Muslims that his caller would go around asking who would take zakat money for the poor Muslims, and he could not find anyone. The Prophet ﷺ spoke the truth, and Adi ibn Hatim kept his oath.",
-   "adult": "Adi ibn Hatim, may Allah be pleased with him, lived a long life, and used to say: {q} Allah willed to make the word of His Prophet, upon him the best of blessings and the purest peace, come true. The third came in the time of the ascetic, devoted caliph Umar ibn Abd al-Aziz, when wealth overflowed among the Muslims until he had his caller call out for who would take the zakat money for the poor Muslims, and he found no one. The Messenger of Allah ﷺ spoke the truth, and Adi ibn Hatim kept his oath.",
+   "kid": "Adi remembered these words of the Prophet ﷺ and taught them to others: {q} So even a very small gift counts, and everyone can say something kind.",
+   "adult": "Adi, the son of the great giver, passed on a hadith about the smallest gifts. The Prophet ﷺ spoke of the Fire and asked Allah for protection from it. Then he said: {q} No one is too poor to give.",
    "word": [
-    "Zakat",
-    "Money the rich must give to the poor every year, as Allah commanded."
+    "Sadaqah",
+    "Something good that you give for the sake of Allah."
    ],
-   "think": "All three promises came true. What does that teach us about the words of the Prophet ﷺ?"
+   "think": "What kind word can you give someone today?",
+   "pg": ""
+  },
+  {
+   "v": 10,
+   "when": "In Madinah",
+   "title": "Asking when he did not know",
+   "art": "sd_cover",
+   "ssrc": "Sahih al-Bukhari 1916, 7397 and 5476; Sahih Muslim 1090 and 1929",
+   "quotes": [
+    {
+     "ar": "إِنَّمَا ذَلِكَ سَوَادُ اللَّيْلِ وَبَيَاضُ النَّهَارِ",
+     "en": "That is only the blackness of the night and the whiteness of the day.",
+     "by": "The Prophet ﷺ (Sahih al-Bukhari 1916)"
+    },
+    {
+     "ar": "إِذَا أَرْسَلْتَ كِلَابَكَ الْمُعَلَّمَةَ، وَذَكَرْتَ اسْمَ اللهِ، فَأَمْسَكْنَ فَكُلْ",
+     "en": "When you send your trained dogs, and you say the name of Allah, and they catch something, then eat.",
+     "by": "The Prophet ﷺ (Sahih al-Bukhari 7397)"
+    }
+   ],
+   "kid": "The Qur'an says to eat before the fast until you can tell the white thread from the black thread. Adi put a white cord and a black cord under his pillow! In the night he looked and looked, but he could not tell them apart. In the morning he told the Prophet ﷺ, who said: {q} Adi also asked about hunting with dogs. The answer was: {q}",
+   "adult": "Adi heard the verse about the white thread and the black thread (al-Baqarah 2:187). He put two cords under his pillow and kept looking at them in the dark. In the morning he asked, and the Prophet ﷺ explained: {q} Adi's land was a land of hunting, so he asked about that as well: {q} But if the dog eats from it, he was told, then do not eat, because it caught it for itself.",
+   "word": [
+    "Dawn",
+    "The first light of the day."
+   ],
+   "think": "What do you do when you do not understand something?",
+   "pg": ""
+  },
+  {
+   "v": 11,
+   "when": "After the Prophet ﷺ died, 11 AH",
+   "title": "He kept his word",
+   "art": "ms_night",
+   "ssrc": "al-Tabaqat of Ibn Sa'd (added volume) 2/653–655; Usd al-Ghabah 4/9; Sahih Muslim 2523",
+   "quotes": [
+    {
+     "ar": "مَا كُنْتُ لِأَفْعَلَ حَتَّى أَدْفَعَهُ إِلَى أَبِي بَكْرِ بْنِ أَبِي قُحَافَةَ",
+     "en": "I would not do that. I will hand it over to Abu Bakr, the son of Abu Quhafah.",
+     "by": "Adi, as it is told (Ibn Sa'd, added volume 2/653)"
+    }
+   ],
+   "kid": "The Prophet ﷺ had died, and some tribes stopped giving zakah. People told Adi to keep it too. He said: {q} He brought the camels of zakah all the way to Madinah. He talked to his people, and they stayed Muslims.",
+   "adult": "The Prophet ﷺ had put Adi in charge of the zakah of his people. When he died, some tribes turned back, and Adi was told to hold on to what he had collected. It is told that he answered: {q} He brought it to Abu Bakr at a very hard time. Ibn al-Athir says that Adi stood firm and his people stood firm with him. It is also told that he asked for time to talk to those of Tayy who were wavering, and that they came back without a fight.",
+   "word": [
+    "Zakah",
+    "The share of their wealth that Muslims give to people in need each year."
+   ],
+   "think": "When is it hard to keep a promise?",
+   "pg": ""
+  },
+  {
+   "v": 16,
+   "when": "Iraq, about 16 AH",
+   "title": "Two promises come true",
+   "art": "ai_white",
+   "ssrc": "Sahih al-Bukhari 3595; Musnad Ahmad 18260",
+   "quotes": [
+    {
+     "ar": "فَرَأَيْتُ الظَّعِينَةَ تَرْتَحِلُ مِنَ الْحِيرَةِ حَتَّى تَطُوفَ بِالْكَعْبَةِ لَا تَخَافُ إِلَّا اللهَ",
+     "en": "I have seen the woman travel from al-Hirah until she goes around the Ka'bah, fearing no one but Allah.",
+     "by": "Adi (Sahih al-Bukhari 3595)"
+    },
+    {
+     "ar": "وَكُنْتُ فِيمَنِ افْتَتَحَ كُنُوزَ كِسْرَى بْنِ هُرْمُزَ",
+     "en": "And I was among those who opened the treasures of Kisra, the son of Hurmuz.",
+     "by": "Adi (Sahih al-Bukhari 3595)"
+    },
+    {
+     "ar": "لَتَكُونَنَّ الثَّالِثَةُ، لِأَنَّ رَسُولَ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ قَدْ قَالَهَا",
+     "en": "The third will surely come, because the Messenger of Allah ﷺ has said it.",
+     "by": "Adi (Musnad Ahmad 18260, graded good)"
+    }
+   ],
+   "kid": "Years went by. Adi said: {q} That was the first promise. Then the second: {q} And the third? Adi was sure: {q}",
+   "adult": "Adi lived to see it. {q} He was there when the cities of Kisra were opened: {q} He told people that if they lived long they would see the rest, and he swore: {q} Some scholars say that it came true in the days of Umar ibn Abd al-Aziz, when it was hard to find a poor person to take charity.",
+   "word": [
+    "Certain",
+    "Completely sure."
+   ],
+   "think": "What helps you to trust a promise?",
+   "pg": ""
+  },
+  {
+   "v": 17,
+   "when": "In the time of Umar",
+   "title": "I know you",
+   "art": "ib_council",
+   "ssrc": "Sahih al-Bukhari 4394; Musnad Ahmad 316; Sahih Muslim 2523",
+   "quotes": [
+    {
+     "ar": "بَلَى أَسْلَمْتَ إِذْ كَفَرُوا، وَأَقْبَلْتَ إِذْ أَدْبَرُوا، وَوَفَيْتَ إِذْ غَدَرُوا، وَعَرَفْتَ إِذْ أَنْكَرُوا",
+     "en": "Yes! You became Muslim when they disbelieved, you came forward when they turned away, you were faithful when they broke their word, and you knew the truth when they denied it.",
+     "by": "Umar ibn al-Khattab (Sahih al-Bukhari 4394)"
+    },
+    {
+     "ar": "إِنَّ أَوَّلَ صَدَقَةٍ بَيَّضَتْ وَجْهَ رَسُولِ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ وَوُجُوهَ أَصْحَابِهِ صَدَقَةُ طَيِّئٍ",
+     "en": "The first zakah that made the face of the Messenger of Allah ﷺ and the faces of his Companions shine with joy was the zakah of Tayy.",
+     "by": "Umar ibn al-Khattab (Musnad Ahmad 316, graded sound)"
+    }
+   ],
+   "kid": "Adi came to see Umar with some of his people. Umar called the others one by one. Adi asked: Do you not know me? Umar said: {q} He also said: {q} Adi said: Then I do not mind.",
+   "adult": "Adi came to Umar with a group of his people, and Umar was calling them one by one by name. Adi asked whether he did not know him. Umar answered: {q} In another report he laughed, and added: {q} He explained that he had been giving to those in greater need. Adi said: Then I do not mind.",
+   "word": [
+    "Faithful",
+    "Keeping your word, even when it is hard."
+   ],
+   "think": "What good thing would you like to be known for?",
+   "pg": ""
+  },
+  {
+   "v": 20,
+   "when": "In al-Kufah",
+   "title": "Full pots, and crumbs for the ants",
+   "art": "jf_home",
+   "ssrc": "al-Tabarani, Makarim al-Akhlaq 189; al-Tabaqat of Ibn Sa'd (added volume) 2/659–660",
+   "quotes": [
+    {
+     "ar": "إِنَّا لَا نُعِيرُهَا فَارِغَةً",
+     "en": "We do not lend them empty.",
+     "by": "Adi, as it is told (al-Tabarani, Makarim al-Akhlaq 189)"
+    },
+    {
+     "ar": "إِنَّهُنَّ جَارَاتٌ، وَلَهُنَّ حَقٌّ",
+     "en": "They are neighbours, and they have a right.",
+     "by": "Adi, about the ants, as it is told (Ibn Sa'd, added volume 2/660)"
+    }
+   ],
+   "kid": "A man asked to borrow the big cooking pots of Adi's father. Adi sent them full of food! The man said he only wanted empty pots. Adi said: {q} It is told that he even crumbled bread for the ants. He said: {q}",
+   "adult": "Adi lived in al-Kufah, in Iraq. It is told that al-Ash'ath ibn Qays asked to borrow the cooking pots of Hatim. Adi had them filled, and men carried them over. When al-Ash'ath said that he had wanted them empty, Adi answered: {q} It is also told that he was seen crumbling bread for the ants, and that he said: {q}",
+   "word": [
+    "Neighbour",
+    "Someone who lives near you."
+   ],
+   "think": "How can you be kind to small creatures?",
+   "pg": ""
+  },
+  {
+   "v": 68,
+   "when": "In al-Kufah, about 68 AH",
+   "title": "Always ready to pray",
+   "art": "ib_jug",
+   "ssrc": "al-Dulabi, al-Kuna 896; Siyar A'lam al-Nubala 3/164–165",
+   "quotes": [
+    {
+     "ar": "مَا أُقِيمَتِ الصَّلَاةُ مُنْذُ أَسْلَمْتُ إِلَّا وَأَنَا عَلَى وُضُوءٍ",
+     "en": "Since I became a Muslim, the prayer has never been called to begin without my having wudu.",
+     "by": "Adi, as it is told (al-Dulabi, al-Kuna 896)"
+    }
+   ],
+   "kid": "Adi loved to pray. He said: {q} He lived to be very old, and he died in about the year 68. The man who once ran away had stayed faithful all his life.",
+   "adult": "Adi said about himself: {q} It is also told that he longed for each prayer before its time came in. He lived to a great age. Most say that he died in al-Kufah. Some say 68 AH, and others a year or two before or after.",
+   "word": [
+    "Wudu",
+    "Washing before the prayer."
+   ],
+   "think": "How do you get ready to pray?",
+   "pg": ""
   }
  ],
  "lessons": [
   {
-   "t": "Do not hate without knowing",
-   "d": "Adi hated the Prophet ﷺ for years before he met him."
-  },
-  {
-   "t": "Be kind to the family of your enemy",
-   "d": "The Prophet ﷺ clothed and freed Adi's sister."
+   "t": "Go and see for yourself",
+   "d": "He disliked the Prophet ﷺ until he met him."
   },
   {
    "t": "Listen to good advice",
    "d": "His sister told him to go quickly."
   },
   {
-   "t": "Be humble",
-   "d": "The Prophet ﷺ helped an old woman and sat on the floor."
+   "t": "Ask when you do not know",
+   "d": "He asked about the threads and about hunting."
   },
   {
-   "t": "The Prophet's ﷺ words come true",
-   "d": "Safety, the treasures of Kisra, and wealth for everyone."
+   "t": "Keep your word when it is hard",
+   "d": "He brought his people's zakah to Abu Bakr."
+  },
+  {
+   "t": "Small gifts count",
+   "d": "Half a date, or a kind word."
   }
  ],
  "quiz": [
   {
-   "q": "Who was Adi's father?",
+   "q": "What was Adi's father, Hatim, famous for?",
    "o": [
-    "Hatim at-Ta'i, famous for generosity",
-    "Abu Jahl",
-    "Abu Talib",
-    "Kisra"
-   ],
-   "a": 0,
-   "why": "His father was the example of generosity among the Arabs."
-  },
-  {
-   "q": "Where did Adi run to?",
-   "o": [
-    "Yemen",
-    "Sham",
-    "Abyssinia",
-    "Egypt"
-   ],
-   "a": 1,
-   "why": "He went to live among the Christians, the people of his religion."
-  },
-  {
-   "q": "What did the Prophet ﷺ give Adi's sister?",
-   "o": [
-    "Nothing",
-    "A letter",
-    "Clothes, a camel and money",
-    "A house"
+    "His poems",
+    "His ships",
+    "His generosity",
+    "His garden"
    ],
    "a": 2,
-   "why": "And he made sure she travelled with people she trusted."
+   "why": "People made a proverb of it."
   },
   {
-   "q": "Where did the Prophet ﷺ sit when Adi had the cushion?",
+   "q": "Who told Adi to go quickly to the Prophet ﷺ?",
    "o": [
-    "On a throne",
-    "On a chair",
-    "On a camel",
-    "On the floor"
-   ],
-   "a": 3,
-   "why": "Adi said: this is not how a king behaves."
-  },
-  {
-   "q": "Which promise came true in the time of Umar ibn Abd al-Aziz?",
-   "o": [
-    "So much wealth that no one would take zakat",
-    "The opening of Makkah",
-    "The fall of Persia",
-    "Rain in the desert"
+    "His sister",
+    "His son",
+    "A king",
+    "A trader"
    ],
    "a": 0,
-   "why": "His caller could find no one to take the zakat."
+   "why": "Ibn Ishaq tells it."
+  },
+  {
+   "q": "What can you give if you do not have even half a date?",
+   "o": [
+    "A horse",
+    "A house",
+    "A letter",
+    "A kind word"
+   ],
+   "a": 3,
+   "why": "Al-Bukhari tells it."
+  },
+  {
+   "q": "What did the white thread and the black thread mean?",
+   "o": [
+    "Two roads",
+    "Day and night",
+    "Two flags",
+    "Milk and dates"
+   ],
+   "a": 1,
+   "why": "The Prophet ﷺ explained it to Adi."
+  },
+  {
+   "q": "What did Adi bring to Abu Bakr?",
+   "o": [
+    "His people's zakah",
+    "The treasures of Kisra",
+    "A cushion",
+    "A hunting dog"
+   ],
+   "a": 0,
+   "why": "He kept it safe when others held theirs back."
   }
  ],
  "order": [
   {
-   "t": "The son of Hatim",
-   "y": "Before 9 AH"
-  },
-  {
-   "t": "Running away to Sham",
+   "t": "Running away",
    "y": "About 9 AH"
   },
   {
-   "t": "Hatim's daughter",
-   "y": "About 9 AH"
+   "t": "Three promises",
+   "y": "In Madinah"
   },
   {
-   "t": "This is not how a king behaves",
-   "y": "About 9 AH"
+   "t": "He kept his word",
+   "y": "11 AH"
   },
   {
-   "t": "Two came true, and the third will too",
-   "y": "Later"
+   "t": "Two promises come true",
+   "y": "About 16 AH"
+  },
+  {
+   "t": "Always ready to pray",
+   "y": "About 68 AH"
   }
  ],
  "orderShow": [
   2,
-  4,
   0,
-  3,
-  1
+  4,
+  1,
+  3
  ]
 }
