@@ -6,294 +6,434 @@
  "died": 33,
  "noAge": true,
  "rad": "رضي الله عنه",
- "pages": "106–113",
+ "src": "From Sahih al-Bukhari, Sahih Muslim, the Musnad of Ahmad, the Sira of Ibn Hisham and Siyar A'lam al-Nubala",
+ "tnote": "Written from the classical books, in simple words: Sahih al-Bukhari (1968, 3946, 3947, 4897 and a chapter heading in the book of sales), Sahih Muslim (2546), the Musnad of Ahmad (23737 and 23711), the Sira of Ibn Hisham (volume 1, pages 214–221 and volume 2, page 224), Siyar A'lam al-Nubala (volume 1, pages 505–557), Fath al-Bari (volume 7, pages 392–393) and al-Isabah (volume 3, pages 118–120). Salman's long search is told in his own words to Ibn Abbas, in a report graded good. Other tellings of it differ, and we have left them out. That the Trench was his idea is told by the old historians, without a full chain. The reports of his simple life have gaps in their chains. The saying “Salman is one of us, the people of the House” has a very weak chain as words of the Prophet ﷺ, so it is not in the story. Some books say he lived 250 or even 350 years. al-Dhahabi looked for proof, found none, and thought he lived seventy or eighty years or so; Ibn Hajar did not rule out a longer life. No book gives his birth year, so the dates before the Hijra are only guesses. He died in the time of Uthman: the books say 32, 33, 34, 36 or 37 AH.",
  "cover": {
   "art": "sl_cover",
-  "kid": "Meet Salman al-Farisi, Salman the Persian! He grew up far away in Persia, looking after a fire that his people worshipped. But Salman wanted the truth, and he searched for it across many lands, from teacher to teacher, until he found the Prophet ﷺ in Madinah. Salman tells his story himself. Come and follow his story, one scene at a time.",
-  "adult": "This is the story of one who ran after the truth, searching for Allah: the story of Salman al-Farisi. The book lets Salman tell the events of his story himself, for his feeling for them is deeper and his telling more exact and more truthful. The book gives no year for Salman's birth, so this story does not show his age.",
+  "quotes": [],
+  "kid": "Meet Salman al-Farisi, Salman the Persian! He left his home to look for the truth. He went from land to land and from teacher to teacher, until he found the Prophet ﷺ in Madinah. Come and follow his story.",
+  "adult": "Salman came from Persia. He left a comfortable home to search for the truth, learned from one Christian teacher after another, was cheated and sold as a slave, and at last met the Prophet ﷺ in Madinah. He told the story himself to Ibn Abbas.",
   "facts": [
-   "From a village near Isfahan, in Persia",
-   "Son of the village chief",
-   "Searched for the truth",
-   "Book pages 106–113"
-  ],
-  "quotes": []
+   "From Persia",
+   "Searched many lands for the truth",
+   "Knew the Prophet ﷺ by three signs",
+   "Lived simply, even as a governor"
+  ]
  },
  "scenes": [
   {
    "v": -40,
-   "when": "About some years before Islam (the book gives no date)",
-   "pg": "106",
-   "title": "Keeper of the fire",
+   "when": "In Persia, before Islam (no date is given)",
+   "title": "The fire and the church",
    "art": "sl_fire",
-   "kid": "Salman was a Persian boy from a village called Jayy, near the city of Isfahan. His father was the chief of the village, the richest and most important man there. He loved Salman more than anyone, so much that he kept him at home and did not let him go out. Salman's people worshipped fire. Salman worked so hard at it that he became the keeper of the fire, and it was his job never to let it go out, day or night.",
-   "adult": "Salman said that he was a Persian youth from the people of Isfahan, from a village called Jayy. His father was the dihqan (the chief) of the village, the richest of its people and the highest in standing. He was the dearest of Allah's creatures to his father from the day he was born, and his father's love for him kept growing stronger as the days went on, until he kept him in the house for fear for him, as girls are kept. He worked hard in Magianism (a religion whose people worship fire or the sun) until he became the keeper of the fire they worshipped; he was given the task of lighting it so that it did not go out for an hour of night or day.",
-   "word": [
-    "Majus",
-    "Fire worshippers: people who worshipped fire, as Salman's people did."
-   ],
-   "think": "Salman worked hard at what his people did. What made him start to wonder if it was true?"
-  },
-  {
-   "v": -38,
-   "when": "About some years before Islam (the book gives no date)",
-   "pg": "106–107",
-   "title": "Voices from a church",
-   "art": "sl_church",
+   "ssrc": "Musnad Ahmad 23737; Sahih al-Bukhari 3947",
    "quotes": [
     {
-     "ar": "والله هذا خير من الذي نحن عليه",
-     "en": "By Allah, this is better than what we follow.",
-     "by": "Salman"
-    }
-   ],
-   "kid": "Salman's father had a big farm. One day he was too busy to go, so he sent Salman to look after it. On the way, Salman passed a church of the Christians and heard their voices praying. He had never known anything about other religions, because his father had kept him at home. He went in to see what they were doing. He liked their prayer, and said to himself: {q} He stayed with them until sunset and never reached his father's farm. He asked them where their religion came from. They said: from al-Sham. When he got home and told his father, his father was alarmed. He said their own religion was better. Salman said: No, by Allah, their religion is better than ours! His father was afraid Salman would leave his religion, so he kept him in the house with a chain on his feet.",
-   "adult": "His father had a great estate that brought them a large harvest, and his father looked after it and gathered its crops. One day something kept him from going out to the village, so he told Salman that he was too busy with the estate, as he could see, and asked him to go and see to it for him today. Salman set out for the estate, and on the way he passed a church of the Christians, heard their voices praying in it, and that caught his attention. He had known nothing of the Christians' religion or of other religions, because his father had kept him from people in the house for so long. When he heard their voices he went in to see what they were doing. When he looked closely, their prayer pleased him and he was drawn to their religion, and he said: {q} He did not leave them until the sun had set, and never went to his father's estate. He asked them where this religion came from; they said: in the land of al-Sham. When night came he went home; his father met him and asked what he had done. He told him he had passed people praying in a church, and was so pleased by what he saw of their religion that he stayed with them until sunset. His father was alarmed, and said that there was no good in that religion; his religion and his fathers' religion were better. Salman said: no, by Allah, their religion is better than ours. His father feared he would turn from his religion, so he kept him in the house and put a chain on his feet.",
-   "word": [
-    "Kanisa",
-    "A church: a place where Christians pray."
-   ],
-   "think": "Salman followed what he thought was true, even when it was hard. Why is that brave?"
-  },
-  {
-   "v": -36,
-   "when": "About some years before Islam (the book gives no date)",
-   "pg": "108–109",
-   "title": "Seven jars of gold",
-   "art": "sl_jars",
-   "quotes": [
+     "ar": "وَكَانَ أَبِي دِهْقَانَ قَرْيَتِهِ، وَكُنْتُ أَحَبَّ خَلْقِ اللهِ إِلَيْهِ",
+     "en": "My father was the headman of his village, and I was the dearest of Allah's creation to him.",
+     "by": "Salman (Musnad Ahmad 23737, graded good)"
+    },
     {
-     "ar": "إن صاحبكم كان رجل سوء يأمركم بالصدقة ويرغبكم فيها، فإذا جئتموه بها اكتنزها لنفسه، ولم يعط المساكين منها شيئاً",
-     "en": "Your friend was a bad man. He told you to give charity and made you want to give it, but when you brought it to him, he hoarded it for himself and gave none of it to the poor.",
-     "by": "Salman, to the Christians"
+     "ar": "فَلَمَّا رَأَيْتُهُمْ أَعْجَبَنِي صَلَاتُهُمْ، وَرَغِبْتُ فِي أَمْرِهِمْ",
+     "en": "When I saw them, I liked their prayer, and I wanted to know their way.",
+     "by": "Salman (Musnad Ahmad 23737, graded good)"
     }
    ],
-   "kid": "Salman sent a message to the Christians: when a caravan going to al-Sham comes, let me know. Soon one came. Salman broke free of his chain, slipped away with them, and reached al-Sham. There he asked who the best person in this religion was. They said: the bishop, who looks after the church. Salman went to him and asked to stay, serve him, learn from him and pray with him. But soon Salman found out that he was a bad man. He told people to give charity, but kept it all for himself and gave nothing to the poor, until he had seven big jars of gold. When the bishop died, Salman told the people: {q} He showed them the hidden treasure. They took out seven jars full of gold and silver. They were so angry that they would not bury the bishop.",
-   "adult": "When he got the chance, he sent word to the Christians that if a caravan wanting to go to al-Sham came to them, they should tell him. Before long a caravan bound for al-Sham came, and they told him. He managed to loosen his chain until he undid it, and went out with them in secret until they reached al-Sham. When they arrived, he asked who was the best man of this religion. They said: the bishop (a rank of Christian clergy above the priests and below the metropolitan), the shepherd of the church. He went to him and said he wanted Christianity, and would love to stay with him, serve him, learn from him and pray with him. He said: come in. He went in and served him. But before long he learned that the man was a bad man: he told his followers to give charity and made them want its reward, and when they gave him some to spend in the way of Allah he hoarded it for himself and gave nothing of it to the poor and needy, until he had gathered seven great jars of gold. Salman came to hate him strongly for what he saw of him. Before long he died, and the Christians gathered to bury him. Salman said to them: {q} They asked how he knew that; he said he would show them his treasure. They said: yes, show us. He showed them its place, and they brought out seven jars full of gold and silver. When they saw them they said that, by Allah, they would not bury him; they crucified him and stoned him.",
+   "kid": "Salman grew up in Persia. He said: {q} His people kept a holy fire, and Salman's job was to never let it go out. One day he passed a church and heard people praying. He went in to look. {q}",
+   "adult": "Salman came from Jayy, near Isfahan; he also said that he was from Ramhurmuz. {q} In the religion of his people he worked so hard that he became the keeper of the fire, which was never left to die down. Sent one day to see to his father's land, he heard Christians praying in a church, went in, and stayed until sunset. {q}",
    "word": [
-    "Sadaqa",
-    "Charity: giving to people in need for the sake of Allah."
+    "Headman",
+    "The leader of a village."
    ],
-   "think": "The bishop told others to give but kept everything himself. Why is it important to do what we tell others to do?"
+   "think": "What makes you stop and want to know more?",
+   "pg": ""
   },
   {
    "v": -30,
-   "when": "About some years before Islam (the book gives no date)",
-   "pg": "109–110",
+   "when": "Al-Sham and other lands (no date is given)",
    "title": "From teacher to teacher",
    "art": "sl_road",
-   "kid": "Then the people put a good man in the bishop's place. Salman had never seen anyone who cared less for this world, or more for the next, or who worshipped more, day and night. Salman loved him very much and stayed with him a long time. When he was dying, Salman asked him who he should go to next. He sent him to a man in Mosul. When that man was dying, he sent Salman to a man in Nusaybin. And when he was dying, he sent Salman to a man in Amuriya, in the land of the Romans. Salman stayed with him, and worked and earned some cows and a few sheep.",
-   "adult": "Not long after, they put another man in his place. Salman stayed with him, and he had never seen a man who wanted this world less, or longed more for the Hereafter, or was more constant in worship night and day. He loved him with a great love and stayed with him for a long time. When death came to him, Salman asked him to whom he advised him to go, and who he should be with after him. He said that he knew no one still following what he had followed except a man in Mosul, so-and-so, who had not changed or altered; he should join him. When his companion died, he joined the man in Mosul, told him his story, and he told him to stay with him; he found him in the best state. When death came to him too, Salman asked whom he should go to, and he sent him to a man in Nusaybin; and when that man was dying, he sent him to a man in Amuriya (Amorium, in the land of the Romans). Salman joined him and told him his story; he told him to stay, and Salman stayed with a man who was, by Allah, on the guidance of his companions. He earned while he was with him some cows and a few sheep.",
-   "word": [
-    "Mu'allim",
-    "A teacher: someone who helps you learn."
-   ],
-   "think": "Salman travelled from teacher to teacher. What would you travel far to learn?"
-  },
-  {
-   "v": -25,
-   "when": "About some years before Islam (the book gives no date)",
-   "pg": "110",
-   "title": "Signs of a Prophet",
-   "art": "sl_palms",
+   "ssrc": "Musnad Ahmad 23737",
    "quotes": [
     {
-     "ar": "يا بني - والله - ما أعلم أن هناك أحداً من الناس بقي على ظهر الأرض مستمسكاً بما كنا عليه... ولكنه قد أظل زمان يخرج فيه بأرض العرب نبي يبعث بدين إبراهيم ثم يهاجر من أرضه إلى أرض ذات نخل بين حرتين، وله علامات لا تخفى، فهو يأكل الهدية، ولا يأكل الصدقة، وبين كتفيه خاتم النبوة، فإن استطعت أن تلحق بتلك البلاد فافعل",
-     "en": "My son, by Allah, I do not know of anyone left on the face of the earth holding on to what we followed... But a time has come near when a prophet will appear in the land of the Arabs, sent with the religion of Ibrahim. Then he will move from his land to a land of palm trees between two stretches of black stones. He has signs that cannot be hidden: he eats from a gift, but does not eat from charity, and between his shoulders is the seal of prophethood. If you can reach that land, then do it.",
-     "by": "The teacher in Amuriya, as he was dying"
+     "ar": "فَأَحْبَبْتُهُ حُبًّا لَمْ أُحِبَّهُ مَنْ قَبْلَهُ",
+     "en": "I loved him as I had never loved anyone before him.",
+     "by": "Salman, about one of his teachers (Musnad Ahmad 23737, graded good)"
     }
    ],
-   "kid": "Then the teacher in Amuriya became ill and was about to die. Salman asked him who he should go to now. He said: {q} Then the teacher died. Salman stayed in Amuriya for a while, waiting, until some Arab traders from the tribe of Kalb passed through.",
-   "adult": "Salman had travelled from teacher to teacher in search of the true religion. Then, by the command of Allah, death came to his teacher in Amuriyah as it had come to the ones before. When death came to him, Salman said that he knew his situation well, so to whom did he advise him to go, and what did he tell him to do? He said: {q} (Harra is land of black, porous stones.) Then the appointed time took him. Salman stayed in Amuriya for a time after him, until a group of Arab traders of the tribe of Kalb passed by.",
+   "kid": "Salman's father was afraid to lose him and locked him in. But Salman got away and travelled to al-Sham to learn. His first teacher was not honest: he kept the money that was meant for the poor. The next one was a very good man. {q} When each good teacher was dying, he told Salman where to find another.",
+   "adult": "His father, afraid of losing him, shut him in the house, but Salman joined a caravan to al-Sham. The first church leader he served kept the people's charity for himself. The man who came after him cared little for wealth and prayed night and day. {q} When that teacher was dying he sent Salman to a good man in Mosul. From there he was sent to Nasibin, and then to Ammuriyah in the land of the Romans.",
    "word": [
-    "Khatam al-nubuwwa",
-    "The seal of prophethood: a mark between the Prophet's ﷺ shoulders."
+    "Honest",
+    "Telling the truth and not cheating."
    ],
-   "think": "The teacher gave Salman three signs to look for. What were they?"
+   "think": "Who is a good teacher in your life?",
+   "pg": ""
+  },
+  {
+   "v": -20,
+   "when": "Ammuriyah (no date is given)",
+   "title": "Three signs",
+   "art": "sl_palms",
+   "ssrc": "Musnad Ahmad 23737",
+   "quotes": [
+    {
+     "ar": "قَدْ أَظَلَّكَ زَمَانُ نَبِيٍّ هُوَ مَبْعُوثٌ بِدِينِ إِبْرَاهِيمَ يَخْرُجُ بِأَرْضِ الْعَرَبِ، مُهَاجِرًا إِلَى أَرْضٍ بَيْنَ حَرَّتَيْنِ بَيْنَهُمَا نَخْلٌ",
+     "en": "The time of a prophet has come near you. He is sent with the religion of Ibrahim. He will appear in the land of the Arabs and move to a land between two stretches of black stone, with palm trees between them.",
+     "by": "Salman's last teacher (Musnad Ahmad 23737, graded good)"
+    },
+    {
+     "ar": "يَأْكُلُ الْهَدِيَّةَ، وَلَا يَأْكُلُ الصَّدَقَةَ، بَيْنَ كَتِفَيْهِ خَاتَمُ النُّبُوَّةِ",
+     "en": "He eats what is given as a gift, he does not eat charity, and between his shoulders is the seal of prophethood.",
+     "by": "Salman's last teacher (Musnad Ahmad 23737, graded good)"
+    }
+   ],
+   "kid": "Salman's last teacher was dying too. He knew nobody else to send him to. But he had big news! {q} He told Salman three signs to look for: {q}",
+   "adult": "In Ammuriyah Salman worked until he owned some cows and sheep. His teacher there, as he was dying, knew of no one left who held to their way, but told him: {q} Then he gave him the signs: {q}",
+   "word": [
+    "Sign",
+    "Something that helps you know."
+   ],
+   "think": "What would you ask a wise teacher?",
+   "pg": ""
   },
   {
    "v": -6,
-   "when": "About 13 BH to 1 BH (worked out: the Prophet ﷺ was calling his people in Makkah)",
-   "pg": "111",
-   "title": "Sold on the way",
+   "when": "On the road to Arabia (no date is given)",
+   "title": "Cheated and sold",
    "art": "sl_valley",
-   "kid": "Salman told the traders: take me with you to the land of the Arabs, and I will give you my cows and my sheep. They agreed and took him. But when they reached Wadi al-Qura, a valley between Madinah and al-Sham, they cheated him and sold him as a slave to a Jewish man. Salman served him. Then a cousin of that man, from Banu Qurayza, bought him and took him to Yathrib, the city that would become Madinah. As soon as Salman saw the palm trees, he knew it was the land his teacher had described! At that time the Prophet ﷺ was calling his people in Makkah, but Salman, busy working as a slave, heard nothing about him.",
-   "adult": "He told them that if they carried him with them to the land of the Arabs he would give them his cows and his sheep. They said: yes, we will carry you. He gave them the animals and they carried him with them, until when they reached Wadi al-Qura (a valley between Madinah and al-Sham) they betrayed him and sold him to a Jewish man. He joined him in his service. Before long a cousin of his from Banu Qurayza visited him, bought Salman from him and moved with him to Yathrib. There he saw the palm trees his companion in Amuriya had mentioned to him, and recognised Madinah by the description he had been given of it, and he stayed there with him. The Prophet was then calling his people in Makkah, but Salman heard no mention of him, because he was so busy with what slavery required of him.",
-   "word": [
-    "Raqiq",
-    "A slave: someone owned by another person and made to work for them."
+   "ssrc": "Musnad Ahmad 23737; Sahih al-Bukhari 3946 and the book of sales",
+   "quotes": [
+    {
+     "ar": "وَكَانَ حُرًّا فَظَلَمُوهُ وَبَاعُوهُ",
+     "en": "He was a free man, and they wronged him and sold him.",
+     "by": "al-Bukhari, in a chapter heading (Sahih al-Bukhari, the book of sales)"
+    }
    ],
-   "think": "Salman was cheated and sold, but he still reached the right place. How did Allah look after him?"
+   "kid": "Salman gave some traders all his cows and sheep to take him to Arabia. But they cheated him! They sold him as a slave. {q} He was sold again, and taken to a town full of palm trees. It was Madinah! He knew it at once from his teacher's words.",
+   "adult": "Traders agreed to take him to Arabia for all his animals, but in Wadi al-Qura they sold him as a slave. {q} Salman said that more than ten owners had passed him from one to the next. At last a man of Banu Qurayzah bought him and took him to Madinah, and the moment he saw it he knew it from his teacher's description.",
+   "word": [
+    "Wronged",
+    "Treated in an unfair way."
+   ],
+   "think": "How can you help someone who is treated unfairly?",
+   "pg": ""
   },
   {
    "v": 1,
-   "when": "About 1 AH (the Hijra)",
-   "pg": "111",
+   "when": "Madinah, 1 AH (the Hijra)",
    "title": "News at the top of a palm tree",
    "art": "sl_palmtop",
+   "ssrc": "Musnad Ahmad 23737",
    "quotes": [
     {
-     "ar": "قاتل الله بني قيلة، والله إنهم الآن لمجتمعون بقباء على رجل قدم عليهم اليوم من مكة يزعم أنه نبي",
-     "en": "May Allah ruin Banu Qayla! By Allah, they are gathered right now at Quba around a man who came to them today from Makkah, claiming he is a prophet.",
-     "by": "The cousin of Salman's master"
+     "ar": "فَلَمَّا سَمِعْتُهَا أَخَذَتْنِي الْعُرَوَاءُ، حَتَّى ظَنَنْتُ سَأَسْقُطُ عَلَى سَيِّدِي",
+     "en": "When I heard it I began to shake, until I thought I would fall on my master.",
+     "by": "Salman (Musnad Ahmad 23737, graded good)"
     }
    ],
-   "kid": "Soon the Prophet ﷺ moved to Yathrib. Salman was at the top of a palm tree, working for his master, who was sitting underneath it. Then his master's cousin came and said: {q} When Salman heard this, he started shaking as if he had a fever, so hard that he was scared he would fall on his master! He climbed down quickly and asked: What did you say? Tell me again! His master got angry, punched him hard, and told him to mind his own business and get back to work.",
-   "adult": "Before long the Messenger emigrated to Yathrib. By Allah, Salman was at the top of a palm tree of his master's, doing some work, with his master sitting under it, when a cousin of his came up and said to him: {q} (Banu Qayla are al-Aws and al-Khazraj.) As soon as Salman heard what he said, something like fever struck him and he shook so violently that he feared he would fall on his master. He hurried down from the palm and began asking the man: what are you saying?! Tell me the news again. His master grew angry, punched him hard, and said: what has this to do with you?! Go back to the work you were doing.",
+   "kid": "Salman was working high up in a palm tree. Below, a man brought news: people were gathering at Quba around a man from Makkah who said he was a prophet! {q} He climbed down quickly and asked: what are you saying? His master was angry and sent him back to work.",
+   "adult": "As a slave he had heard nothing of the Prophet ﷺ in all the years in Makkah. He was up a palm tree when his master's cousin came and said that the people were gathering in Quba around a man from Makkah who said he was a prophet. {q} He came down asking about it, but his angry master told him to mind his work.",
    "word": [
-    "Quba",
-    "A village on the edge of Madinah, where the Prophet ﷺ first stopped after the Hijra."
+    "News",
+    "Something new that you hear."
    ],
-   "think": "Salman shook with excitement when he heard the news. How would you feel if your long search was almost over?"
+   "think": "What news would make you shake with joy?",
+   "pg": ""
   },
   {
    "v": 1,
-   "when": "About 1 AH (worked out)",
-   "pg": "112",
-   "title": "Charity, and a gift",
+   "when": "Quba and Madinah, 1 AH",
+   "title": "Charity, then a gift",
    "art": "sl_dates",
+   "ssrc": "Musnad Ahmad 23737",
    "quotes": [
     {
-     "ar": "إنه قد بلغني أنك رجل صالح، ومعك أصحاب لك غرباء ذوو حاجة، وهذا شيء كان عندي للصدقة فرأيتكم أحق به من غيركم",
-     "en": "I have heard that you are a good man, and that you have companions with you who are strangers here and in need. This is something I had kept for charity, and I see that you have more right to it than anyone else.",
-     "by": "Salman, to the Prophet ﷺ"
-    },
-    {
-     "ar": "كلوا...",
-     "en": "Eat...",
-     "by": "The Prophet ﷺ, to his companions"
+     "ar": "إِنِّي رَأَيْتُكَ لَا تَأْكُلُ الصَّدَقَةَ، وَهَذِهِ هَدِيَّةٌ أَكْرَمْتُكَ بِهَا",
+     "en": "I saw that you do not eat charity. This is a gift, to honour you with.",
+     "by": "Salman to the Prophet ﷺ (Musnad Ahmad 23737, graded good)"
     }
    ],
-   "kid": "That evening Salman took some dates he had saved and went to where the Prophet ﷺ was staying. He went in and said: {q} He put the dates in front of him. The Prophet ﷺ said to his companions: {q} But he held back his own hand and did not eat. Salman said to himself: That is one sign! Later, when the Prophet ﷺ had moved from Quba into Madinah, Salman brought more dates and said: I saw that you do not eat charity, so this is a gift to honour you. The Prophet ﷺ ate from it, and told his companions to eat with him. Salman said to himself: That is the second sign!",
-   "adult": "When evening came he took some dates he had gathered and set off for where the Messenger was staying. He went in to him and said: {q} Then he brought it near him, and he said to his companions: {q} and held back his own hand and did not eat. Salman said to himself: this is one. Then he went away and gathered some more dates, and when the Messenger moved from Quba to Madinah he came to him and said that he had seen that he does not eat charity, and this was a gift with which he honoured him. He ate from it and told his companions to eat, and they ate with him. Salman said to himself: this is the second.",
+   "kid": "That evening Salman took some food to the Prophet ﷺ and said it was charity. The Prophet ﷺ gave it to his friends, but did not eat. That is one sign, thought Salman! Another day he came again: {q} This time the Prophet ﷺ ate, and his friends ate too. That is two!",
+   "adult": "In the evening he took what he had saved to Quba and offered it as charity. The Prophet ﷺ told his Companions to eat and did not eat himself. “That is one,” Salman said to himself. Later, in Madinah, he brought something more: {q} The Prophet ﷺ ate from it with his Companions. “These are two.”",
    "word": [
-    "Hadiyya",
-    "A gift: something given to show love or respect."
+    "Gift",
+    "Something you give to show love or honour."
    ],
-   "think": "Salman tested the signs carefully. Why did he want to be sure?"
+   "think": "How can you check if something is true?",
+   "pg": ""
   },
   {
    "v": 1,
-   "when": "About 1 AH (worked out)",
-   "pg": "112–113",
+   "when": "The graveyard of al-Baqi', Madinah",
    "title": "The seal between his shoulders",
    "art": "sl_cloak",
-   "quotes": [],
-   "kid": "Then Salman came to the Prophet ﷺ at Baqi' al-Gharqad, where he was burying one of his companions. The Prophet ﷺ was sitting there wearing two cloaks. Salman greeted him, then walked around behind him, hoping to see the seal his teacher had described. When the Prophet ﷺ saw him looking at his back, he understood what Salman wanted, and let his cloak slip down from his back. Salman saw the seal and knew it. He bent over it, kissing it and crying. Then Salman told him his whole story. The Prophet ﷺ was amazed, and he wanted his companions to hear it from Salman too. So Salman told them, and they were amazed and very happy. Peace be on Salman, who searched for the truth everywhere, and who found it and believed!",
-   "adult": "Then he came to the Messenger of Allah while he was at Baqi' al-Gharqad (a place in Madinah made into a burial ground), where he was burying one of his companions. He saw him sitting wearing two cloaks; he greeted him, then turned to look at his back, hoping to see the seal his companion in Amuriya had described to him. When the Prophet saw him looking at his back, he knew what he wanted, and let his cloak fall from his back. Salman looked and saw the seal and recognised it, and bent over it, kissing it and weeping. Then he told the Messenger of Allah ﷺ his story; he was amazed by it, and was glad for his companions to hear it from him. He told it to them, and they were astonished at it and delighted with it. The book ends: peace be on Salman al-Farisi on the day he rose to search for the truth everywhere; peace be on Salman al-Farisi on the day he knew the truth and believed in it with the firmest faith; and peace be on him on the day he died and on the day he will be raised alive.",
-   "word": [
-    "Baqi'",
-    "Baqi' al-Gharqad: the burial ground of Madinah."
+   "ssrc": "Musnad Ahmad 23737",
+   "quotes": [
+    {
+     "ar": "فَأَلْقَى رِدَاءَهُ عَنْ ظَهْرِهِ، فَنَظَرْتُ إِلَى الْخَاتَمِ فَعَرَفْتُهُ",
+     "en": "He let his cloak fall from his back, and I looked at the seal and knew it.",
+     "by": "Salman (Musnad Ahmad 23737, graded good)"
+    }
    ],
-   "think": "Salman searched for years, and found the truth in the end. What does his story teach us about not giving up?"
+   "kid": "Only one sign was left. Salman walked around behind the Prophet ﷺ to look. The Prophet ﷺ understood what he wanted! {q} Salman bent down and kissed it, crying. His long search was over. The Prophet ﷺ asked him to come round, and Salman told him his whole story.",
+   "adult": "The Prophet ﷺ had followed a funeral to al-Baqi' and was sitting with his Companions. Salman greeted him and went round behind him, and the Prophet ﷺ understood that he was making sure of something. {q} He bent over him, kissing the seal and weeping. Then he told his story, and the Prophet ﷺ was pleased for his Companions to hear it.",
+   "word": [
+    "Seal",
+    "A special mark."
+   ],
+   "think": "What is worth searching for, for a long time?",
+   "pg": ""
+  },
+  {
+   "v": 4,
+   "when": "Madinah, between Uhud and the Trench",
+   "title": "Three hundred palm trees",
+   "art": "sa_garden",
+   "ssrc": "Musnad Ahmad 23737",
+   "quotes": [
+    {
+     "ar": "أَعِينُوا أَخَاكُمْ",
+     "en": "Help your brother.",
+     "by": "The Prophet ﷺ (Musnad Ahmad 23737, graded good)"
+    },
+    {
+     "ar": "مَا مَاتَتْ مِنْهَا وَدِيَّةٌ وَاحِدَةٌ",
+     "en": "Not one of them died.",
+     "by": "Salman, about the young palms (Musnad Ahmad 23737, graded good)"
+    }
+   ],
+   "kid": "Salman was still a slave, so he had missed Badr and Uhud. To be free he had to plant three hundred palm trees and pay a lot of money. The Prophet ﷺ told his friends: {q} One brought thirty young trees, another twenty, another ten. Salman dug the holes, and the Prophet ﷺ planted the trees with his own hand! {q} Then the Prophet ﷺ gave him gold to pay the rest, and Salman was free!",
+   "adult": "On the advice of the Prophet ﷺ he agreed a price for his freedom: three hundred young palms, planted, and a payment of forty measures. {q} Each man brought what he could. Salman and his friends dug the holes and the Prophet ﷺ set the trees in with his own hand. {q} Later the Prophet ﷺ gave him a piece of gold the size of an egg, and it was enough to pay all the rest.",
+   "word": [
+    "Free",
+    "Not owned by anyone."
+   ],
+   "think": "What can many people do together?",
+   "pg": ""
+  },
+  {
+   "v": 5,
+   "when": "The Trench, 5 AH",
+   "title": "An idea from Persia",
+   "art": "nu_trench",
+   "ssrc": "The Sira of Ibn Hisham 2/224; Fath al-Bari 7/392–393; Musnad Ahmad 23737",
+   "quotes": [
+    {
+     "ar": "إِنَّا كُنَّا بِفَارِسٍ إِذَا حُوصِرْنَا خَنْدَقْنَا عَلَيْنَا",
+     "en": "In Persia, when we were surrounded, we used to dig a trench around us.",
+     "by": "Salman, as the old historians tell it (Fath al-Bari 7/393)"
+    }
+   ],
+   "kid": "A huge army was coming to Madinah. What could the Muslims do? The old historians tell that Salman had an idea: {q} So they dug a long trench, and the Prophet ﷺ dug with them. The trench kept the big army out! It was the first time Salman stood with the Prophet ﷺ in battle.",
+   "adult": "When the armies gathered against Madinah in 5 AH, a trench was dug to protect it. Ibn Hisham writes that “it is said” that this was Salman's advice, and the historian Abu Ma'shar tells his words, without a full chain: {q} The Prophet ﷺ worked on it himself. Salman, now free, was there, and he missed no battle with the Prophet ﷺ after it.",
+   "word": [
+    "Trench",
+    "A long, deep ditch."
+   ],
+   "think": "When did an idea from far away help you?",
+   "pg": ""
+  },
+  {
+   "v": 6,
+   "when": "Madinah (no date is given)",
+   "title": "Give each one their right",
+   "art": "sd_bowl",
+   "ssrc": "Sahih al-Bukhari 1968",
+   "quotes": [
+    {
+     "ar": "إِنَّ لِرَبِّكَ عَلَيْكَ حَقًّا، وَلِنَفْسِكَ عَلَيْكَ حَقًّا، وَلِأَهْلِكَ عَلَيْكَ حَقًّا، فَأَعْطِ كُلَّ ذِي حَقٍّ حَقَّهُ",
+     "en": "Your Lord has a right over you, your own self has a right over you, and your family has a right over you. So give each one their right.",
+     "by": "Salman (Sahih al-Bukhari 1968)"
+    },
+    {
+     "ar": "صَدَقَ سَلْمَانُ",
+     "en": "Salman has spoken the truth.",
+     "by": "The Prophet ﷺ (Sahih al-Bukhari 1968)"
+    }
+   ],
+   "kid": "The Prophet ﷺ made Salman and Abu al-Darda' brothers. Abu al-Darda' fasted and prayed so much that he had little time for his family. Salman visited. He got him to eat, and told him to sleep first. Near the end of the night they prayed together. Salman said: {q} The Prophet ﷺ said: {q}",
+   "adult": "The Prophet ﷺ joined Salman and Abu al-Darda' as brothers. On a visit Salman found that his brother was wearing himself out with fasting and prayer and had no time for the things of this life. He would not eat until his host ate with him, sent him back to bed twice, and woke him near the end of the night to pray. {q} When the Prophet ﷺ was told, he said: {q}",
+   "word": [
+    "Right",
+    "What someone should be given."
+   ],
+   "think": "Who needs some of your time today?",
+   "pg": ""
+  },
+  {
+   "v": 7,
+   "when": "Madinah, about 7 AH or later (worked out)",
+   "title": "As far as the stars",
+   "art": "us_night",
+   "ssrc": "Sahih al-Bukhari 4897; Sahih Muslim 2546",
+   "quotes": [
+    {
+     "ar": "لَوْ كَانَ الْإِيمَانُ عِنْدَ الثُّرَيَّا، لَنَالَهُ رِجَالٌ، أَوْ رَجُلٌ، مِنْ هَؤُلَاءِ",
+     "en": "If faith were at the Pleiades, men from these people, or a man, would reach it.",
+     "by": "The Prophet ﷺ (Sahih al-Bukhari 4897)"
+    }
+   ],
+   "kid": "One day a verse came about people who would join the Muslims later. Who are they? the friends asked. The Prophet ﷺ put his hand on Salman and said: {q} The Pleiades are a group of stars, very far away!",
+   "adult": "Surat al-Jumu'ah was revealed, with its words about “others” who had not yet joined the believers. Abu Hurayrah says that they asked who these were, and the third time the Prophet ﷺ put his hand on Salman and said: {q} Another wording, in Sahih Muslim, names the people: the sons of Persia.",
+   "word": [
+    "Pleiades",
+    "A small group of stars, close together in the sky."
+   ],
+   "think": "How far would you go to learn something good?",
+   "pg": ""
+  },
+  {
+   "v": 20,
+   "when": "Al-Mada'in in Iraq, in the time of Umar",
+   "title": "The governor who made baskets",
+   "art": "sd_jubba",
+   "ssrc": "Siyar A'lam al-Nubala 1/546–547",
+   "quotes": [
+    {
+     "ar": "فَأُعِيْدُ دِرْهَماً فِيْهِ، وَأُنْفِقُ دِرْهَماً عَلَى عِيَالِي، وَأَتَصَدَّقُ بِدِرْهَمٍ",
+     "en": "I put one dirham back into the work, I spend one on my family, and I give one in charity.",
+     "by": "Salman, as it is told (Siyar 1/547)"
+    }
+   ],
+   "kid": "Salman became governor of a great city, al-Mada'in. But he lived simply. It is told that he gave all his pay away, and wove palm leaves to earn his food. He sold his work for three coins: {q} Once a man took him for a porter and gave him a load. Salman carried it all the way to the man's house!",
+   "adult": "As governor of al-Mada'in he was over some thirty thousand people. It is told that he gave speeches in a plain cloak, gave his whole pay away, and lived from weaving palm leaves. He bought leaves for one dirham and sold his work for three: {q} It is also told that a stranger in the market once gave him a load to carry. When the man learned who he was he asked him to put it down, but Salman would not until they reached the man's house.",
+   "word": [
+    "Governor",
+    "A person who looks after a city or a land."
+   ],
+   "think": "What kind work could you do without telling anyone?",
+   "pg": ""
+  },
+  {
+   "v": 33,
+   "when": "Al-Mada'in, in the time of Uthman, about 33 AH",
+   "title": "Like the food of a rider",
+   "art": "su_river",
+   "ssrc": "Siyar A'lam al-Nubala 1/552–555; Musnad Ahmad 23711",
+   "quotes": [
+    {
+     "ar": "لِيَكُنْ بَلاَغُ أَحَدِكُم مِنَ الدُّنْيَا كَزَادِ الرَّاكِبِ",
+     "en": "Let what one of you has of this world be like the food a rider carries.",
+     "by": "The Prophet ﷺ, as Salman told it (Siyar 1/552, graded sound)"
+    }
+   ],
+   "kid": "When Salman was dying, his friends Sa'd and Ibn Mas'ud came to see him. He was crying. He was worried that he had not kept to what the Prophet ﷺ told them: {q} But when they looked at what he owned, it was worth only a few coins!",
+   "adult": "Anas tells that Sa'd and Ibn Mas'ud visited Salman as he was dying, and found him weeping. He said that the Prophet ﷺ had given them a charge, and he feared they had not kept it: {q} All that he left was worth only some twenty or thirty dirhams. He died in al-Mada'in, in the time of Uthman.",
+   "word": [
+    "Rider",
+    "Someone travelling, who takes only a little."
+   ],
+   "think": "What do you really need?",
+   "pg": ""
   }
  ],
  "lessons": [
   {
    "t": "Search for the truth",
-   "d": "Salman left his home, his riches and his comfort to find the true religion."
+   "d": "He crossed many lands to find it."
   },
   {
-   "t": "Never give up",
-   "d": "He went from teacher to teacher, and even after being sold as a slave he kept hoping."
+   "t": "Check what you hear",
+   "d": "He looked for all three signs."
   },
   {
-   "t": "Be honest about wrong",
-   "d": "He told the people the truth about the bishop who hid the charity."
+   "t": "Help one another",
+   "d": "Many friends brought trees to set him free."
   },
   {
-   "t": "Learn from good people",
-   "d": "Each good teacher sent him on to the next."
+   "t": "Give each one their right",
+   "d": "Allah, yourself and your family."
   },
   {
-   "t": "Check carefully",
-   "d": "He waited to see each of the three signs before he was sure."
+   "t": "Live simply",
+   "d": "He gave away his pay and worked with his hands."
   }
  ],
  "quiz": [
   {
-   "q": "What did Salman's people worship?",
+   "q": "What was Salman's job when he was young?",
    "o": [
-    "Fire",
-    "The moon",
-    "Trees",
-    "Stones"
-   ],
-   "a": 0,
-   "why": "His people were fire worshippers, and Salman was the keeper of the fire."
-  },
-  {
-   "q": "What did the bad bishop do with the charity?",
-   "o": [
-    "Gave it to the poor",
-    "Kept it for himself in jars",
-    "Built a church",
-    "Sent it to Rome"
-   ],
-   "a": 1,
-   "why": "He hoarded it until he had seven jars of gold."
-  },
-  {
-   "q": "Which of these was NOT a sign the teacher told Salman about?",
-   "o": [
-    "He eats from a gift",
-    "He does not eat charity",
-    "He wears a golden crown",
-    "The seal between his shoulders"
+    "Looking after camels",
+    "Selling cloth",
+    "Keeping the fire burning",
+    "Making swords"
    ],
    "a": 2,
-   "why": "The three signs were the gift, the charity and the seal of prophethood."
+   "why": "His people never let it go out."
   },
   {
-   "q": "Where was Salman when he heard the Prophet ﷺ had arrived?",
+   "q": "Which of these was one of the three signs?",
    "o": [
-    "In the market",
-    "At the mosque",
-    "On a ship",
-    "At the top of a palm tree"
+    "He does not eat charity",
+    "He rides a white horse",
+    "He lives by the sea",
+    "He wears a gold ring"
+   ],
+   "a": 0,
+   "why": "He eats a gift, but not charity."
+  },
+  {
+   "q": "How many palm trees were planted to set him free?",
+   "o": [
+    "Thirty",
+    "One hundred",
+    "Two hundred",
+    "Three hundred"
    ],
    "a": 3,
-   "why": "He was working at the top of his master's palm tree."
+   "why": "The Prophet ﷺ planted them with his own hand."
   },
   {
-   "q": "What did Salman do when he saw the seal of prophethood?",
+   "q": "Who became his brother in Madinah?",
    "o": [
-    "He ran away",
-    "He kissed it and cried",
-    "He laughed",
-    "He said nothing"
+    "Bilal",
+    "Abu al-Darda'",
+    "Mus'ab",
+    "Anas"
    ],
    "a": 1,
-   "why": "He bent over it, kissing it and weeping."
+   "why": "Al-Bukhari tells of his visit."
+  },
+  {
+   "q": "How did he earn his food when he was governor?",
+   "o": [
+    "By trading in gold",
+    "By fishing",
+    "By weaving palm leaves",
+    "By growing wheat"
+   ],
+   "a": 2,
+   "why": "It is told that he gave all his pay away."
   }
  ],
  "order": [
   {
-   "t": "Keeper of the fire",
-   "y": "Some years before Islam"
+   "t": "The fire and the church",
+   "y": "In Persia"
   },
   {
-   "t": "Seven jars of gold",
-   "y": "Some years before Islam"
-  },
-  {
-   "t": "Sold on the way",
-   "y": "About 13 BH to 1 BH"
-  },
-  {
-   "t": "News at the top of a palm tree",
-   "y": "About 1 AH"
+   "t": "Cheated and sold",
+   "y": "Before the Hijra"
   },
   {
    "t": "The seal between his shoulders",
-   "y": "About 1 AH"
+   "y": "1 AH"
+  },
+  {
+   "t": "An idea from Persia",
+   "y": "5 AH"
+  },
+  {
+   "t": "Like the food of a rider",
+   "y": "About 33 AH"
   }
  ],
  "orderShow": [
-  3,
-  0,
-  4,
   2,
+  4,
+  0,
+  3,
   1
  ]
 }

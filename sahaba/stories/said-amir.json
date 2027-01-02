@@ -6,266 +6,419 @@
  "died": 20,
  "noAge": true,
  "rad": "رضي الله عنه",
- "pages": "7–14",
+ "src": "From al-Zuhd of Abu Dawud, al-Mustadrak of al-Hakim, al-Amwal of Abu Ubayd, al-Tabaqat of Ibn Sa'd and other classical books",
+ "tnote": "Written from the classical books, in simple words. Very little about Sa'id is in al-Bukhari and Muslim, and most reports about him have a gap in the chain: the person telling it never met him. So they are told here as \"it is told\". The sources are al-Zuhd of Abu Dawud (356 and 357), al-Zuhd of al-Mu'afa ibn Imran (42, a weak chain), al-Amwal of Abu Ubayd (115), al-Mustadrak (5254; the editors of a newer printing call this report sound, though al-Dhahabi thought it weak), al-Tabaqat of Ibn Sa'd (al-Khanji printing, volume 5, pages 90–93), Usd al-Ghabah (volume 2, pages 483–484, weak), al-Mu'jam al-Kabir of al-Tabarani (5510, weak), al-Bidayah wa al-Nihayah (volume 5, page 510, and volume 10, pages 104–105), Tarikh al-Islam (volume 3, pages 187 and 214–216) and Futuh al-Buldan. The words of Khubayb are from Sahih al-Bukhari (3045), and the hadith about gifts is from Sahih al-Bukhari (1473). The fainting is told by Ibn Ishaq and al-Waqidi, both with weak chains. The famous story of the four complaints of the people of Homs is left out, because the only chain we found for it goes through al-Haytham ibn Adi, whom the scholars of hadith called a liar. The books do not agree on when he died (18, 19, 20 or 21 AH; most say 20) or where (Homs, Caesarea or al-Raqqah). They do not say when he was born; some say he was forty when he died. They give few years for the scenes, so the order of the scenes under Umar is our own.",
  "cover": {
   "art": "si_cover",
-  "kid": "Meet Sa'id ibn Amir al-Jumahi! As a young man of Quraysh, he watched a Muslim called Khubayb give his life for Allah, and he never forgot it. He became Muslim, and later Umar made him governor of the city of Homs. Even as governor, he lived so simply that some days no fire was lit in his house. Historians say about him: {q} Come and follow his story, one scene at a time.",
-  "adult": "Sa'id ibn Amir al-Jumahi was one of the thousands who went out to al-Tan'im, outside Makkah, at the call of the leaders of Quraysh, to watch the killing of Khubayb ibn Adi, one of the companions of Muhammad, whom they had captured by treachery. Historians say about him: {q} The book gives no year for his birth or his death, so this story does not show his age.",
-  "facts": [
-   "Of Banu Jumah, of Quraysh",
-   "Governor of Homs for Umar",
-   "Lived very simply and gave everything away",
-   "Book pages 7–14"
-  ],
   "quotes": [
    {
-    "ar": "سعيد بن عامر رجل اشترى الآخرة بالدنيا، وآثر الله ورسوله على سواهما",
-    "en": "Sa'id ibn Amir was a man who bought the Hereafter with this world, and put Allah and His Messenger before everything else.",
-    "by": "The historians"
+    "ar": "وَكَانَ مِنَ الزُّهَّادِ الْعُبَّادِ",
+    "en": "He was one of those who wanted little of this world and worshipped Allah much.",
+    "by": "Ibn Kathir (al-Bidayah wa al-Nihayah 10/104)"
    }
+  ],
+  "kid": "Meet Sa'id ibn Amir! He was the governor of a big city, but he gave his money away. Ibn Kathir wrote: {q} Come and follow his story.",
+  "adult": "Sa'id ibn Amir al-Jumahi was a man of Quraysh who became Muslim before Khaybar. Umar made him governor of Homs, in al-Sham. Ibn Kathir wrote of him: {q}",
+  "facts": [
+   "Of Banu Jumah, of Quraysh",
+   "Became Muslim before Khaybar",
+   "Governor of Homs for Umar",
+   "Gave his money to the poor"
   ]
  },
  "scenes": [
   {
    "v": 4,
-   "when": "About 4 AH (worked out: Khubayb's death; the book gives no year)",
-   "pg": "7–8",
-   "title": "What Khubayb said",
-   "art": "su_road",
+   "when": "About 4 AH, outside Makkah",
+   "title": "In the crowd",
+   "art": "zh_sun",
+   "ssrc": "Sahih al-Bukhari 3045; al-Bidayah wa al-Nihayah 5/510",
    "quotes": [
     {
-     "ar": "والله ما أحب أن أكون آمناً وادعاً في أهلي وولدي، وأن محمداً يوخز بشوكة",
-     "en": "By Allah, I would not love to be safe and at ease among my family and children, while Muhammad is pricked by a thorn.",
-     "by": "Khubayb ibn Adi"
+     "ar": "ذَرُونِي أَرْكَعْ رَكْعَتَيْنِ",
+     "en": "Let me pray two rak'ahs.",
+     "by": "Khubayb ibn Adi (Sahih al-Bukhari 3045)"
     }
    ],
-   "kid": "Quraysh had captured a Muslim called Khubayb ibn Adi by a trick, and they took him outside Makkah to al-Tan'im to kill him, as revenge for their men killed at Badr. Thousands went to watch, and Sa'id ibn Amir, a strong young man, was among them. He pushed to the front, near the leaders of Quraysh like Abu Sufyan and Safwan ibn Umayyah. He saw Khubayb, in chains, ask calmly to pray two rak'as before he died. He prayed them facing the Ka'bah, beautifully and completely. Then Khubayb said: By Allah, if you would not think I made my prayer long because I was afraid of death, I would have prayed more. Quraysh hurt him terribly, and asked him: Would you like Muhammad to be in your place, and you to be safe? With his blood flowing, Khubayb said: {q} People waved their hands and shouted. Then Sa'id saw Khubayb look up at the sky and make dua against them, and then he breathed his last.",
-   "adult": "Sa'id's youth and great strength allowed him to push through the people with his shoulders until he stood level with the elders of Quraysh, such as Abu Sufyan ibn Harb and Safwan ibn Umayyah, and others at the head of the crowd. That let him see the prisoner of Quraysh in his chains, with the hands of the women, the boys and the young men pushing him towards the place of death, so that they could take revenge on Muhammad through him, and avenge their dead at Badr by killing him. When this great crowd and its prisoner reached the place prepared for his killing, the young man Sa'id ibn Amir al-Jumahi stood tall, looking down on Khubayb as he was brought to the wooden cross, and heard his steady, calm voice among the shouting of the women and boys saying: if you will let me pray two rak'as before my death, then do so. Then he looked at him as he faced the Ka'bah and prayed two rak'as; how beautiful they were, and how complete. Then he saw him turn to the leaders of the people and say: by Allah, were it not that you would think I made the prayer long out of fear of death, I would have prayed more. Then Sa'id saw with his own eyes his people mutilating Khubayb while he was alive, cutting from his body one piece after another and saying to him: would you love Muhammad to be in your place while you are saved? And he would say, with the blood flowing from him: {q} People waved their hands in the air, and their cries rose: kill him... kill him. Then Sa'id saw Khubayb raise his eyes to the sky from on top of the cross and say: O Allah, count them in number, kill them scattered, and leave none of them. Then he breathed his last, with more wounds from swords and spears than could be counted.",
+   "kid": "Sa'id was not a Muslim yet. Quraysh had caught a Muslim called Khubayb, and they took him out of Makkah to kill him. Khubayb asked: {q} He prayed calmly. It is told that Sa'id was in the crowd that day, and that he heard Khubayb's prayer. He never forgot it.",
+   "adult": "Khubayb ibn Adi, of the Ansar, had been captured by a broken promise and sold in Makkah. When Quraysh took him outside the sacred area to put him to death, he said: {q} It is told that Sa'id, who was not yet a Muslim, was among those who were there and heard Khubayb call on Allah. Years later he spoke about that day.",
    "word": [
-    "Sabr",
-    "Patience: staying strong when things are very hard."
+    "Calm",
+    "Quiet and not afraid."
    ],
-   "think": "Khubayb loved the Prophet ﷺ more than his own safety. How does that make you feel?"
+   "think": "What helps you to stay calm when something is hard?",
+   "pg": ""
   },
   {
-   "v": 5,
-   "when": "About 4 AH to 7 AH (the book gives no year)",
-   "pg": "8–9",
-   "title": "What Khubayb taught him",
-   "art": "hd_dawn",
-   "kid": "Quraysh went back to Makkah and soon forgot Khubayb among all the big events. But the young man Sa'id ibn Amir never forgot him for a moment. He saw him in his dreams when he slept, and in his imagination when he was awake. He saw him praying his two calm rak'as in front of the wooden post, and heard his voice making dua against Quraysh, and he was afraid that a thunderbolt or a rock from the sky would fall on him. Khubayb had taught Sa'id things he had not known before. He taught him that real life is believing in something true and striving for it until death. He taught him that strong faith does amazing things. And he taught him that the man whose companions loved him this much could only be a prophet helped from the sky. So Allah opened Sa'id's heart to Islam. He stood up in front of people and declared that he was free of the sins of Quraysh, threw away its idols, and entered the religion of Allah. Then he moved to Madinah and stayed close to the Prophet ﷺ, and was with him at Khaybar and the battles after it. After the Prophet ﷺ passed away, he was like a sword drawn in the hands of Abu Bakr and Umar.",
-   "adult": "Quraysh returned to Makkah, and in the press of great events forgot Khubayb and his death. But the young man Sa'id ibn Amir al-Jumahi, close to manhood, did not let Khubayb leave his thoughts for a moment. He saw him in his dream when he slept, and in his imagination when he was awake. He pictured him before him praying his two calm, peaceful rak'as in front of the wooden cross, and heard the ring of his voice in his ears as he prayed against Quraysh, and feared a thunderbolt would strike him or a rock fall on him from the sky. Then Khubayb taught Sa'id what he had not known before. He taught him that true life is a belief, and striving in the way of that belief until death. He taught him too that firm faith does wonders and works miracles. And he taught him another thing: that the man whose companions love him with all this love can only be a prophet supported from the sky. At that Allah opened Sa'id ibn Amir's chest to Islam. He stood in a gathering of people, declared that he was free of the sins and burdens of Quraysh, cast off its idols and statues, and announced his entry into the religion of Allah. Sa'id ibn Amir emigrated to Madinah and kept close to the Messenger of Allah ﷺ, and was present with him at Khaybar and the battles after it. When the noble Prophet moved to the nearness of his Lord, pleased with him, he remained after him a drawn sword in the hands of his two caliphs, Abu Bakr and Umar, and lived as a unique example of the believer who bought the Hereafter with this world, and put the pleasure of Allah and His reward before all the desires of the self and the body.",
+   "v": 7,
+   "when": "7 AH, at Khaybar",
+   "title": "A Muslim at last",
+   "art": "jf_khaybar",
+   "ssrc": "al-Tabaqat of Ibn Sa'd 5/90; al-Isabah 3/93",
+   "quotes": [],
+   "kid": "Then Sa'id became a Muslim! He left Makkah and moved to Madinah. He was with the Prophet ﷺ at Khaybar, and at the battles after it. The books do not tell us what made him believe.",
+   "adult": "Ibn Sa'd says that he became Muslim before Khaybar, moved to Madinah, and was with the Messenger of Allah ﷺ at Khaybar and the battles that came after it. He adds that no house of Sa'id's was known in Madinah. The books do not say in which year he became Muslim, or what led him to it. Ibn Hajar counts him among the great and excellent Companions.",
    "word": [
-    "Iman",
-    "Faith: believing in Allah with your heart, and showing it in what you do."
+    "Move",
+    "To go and live in a new place."
    ],
-   "think": "Sa'id became Muslim because of what he saw in Khubayb. How can our good actions show others what Islam is?"
+   "think": "What would be hard about moving to a new town?",
+   "pg": ""
   },
   {
    "v": 13,
-   "when": "About 13 AH (the book says: at the start of Umar's caliphate)",
-   "pg": "9–10",
+   "when": "Under Umar (the books give no year)",
    "title": "Advice for Umar",
    "art": "ib_council",
+   "ssrc": "al-Zuhd of Abu Dawud 356",
    "quotes": [
     {
-     "ar": "يا عمر، أوصيك أن تخشى الله في الناس، ولا تخش الناس في الله، وألا يخالف قولك فعلك، فإن خير القول ما صدقه الفعل... يا عمر، أقم وجهك لمن ولاك الله أمره من بعيد المسلمين وقريبهم، وأحب لهم ما تحب لنفسك وأهل بيتك، واكره لهم ما تكره لنفسك وأهل بيتك، وخض الغمرات إلى الحق، ولا تخف في الله لومة لائم",
-     "en": "Umar, I advise you to fear Allah about the people, and not to fear the people about Allah, and for your words never to go against your actions, for the best words are those that actions prove true... Umar, give your full attention to the Muslims Allah has put in your care, far and near. Love for them what you love for yourself and your family, and hate for them what you hate for yourself and your family. Go through any hardship to reach the truth, and do not fear the blame of anyone when it comes to Allah.",
-     "by": "Sa'id ibn Amir, to Umar"
-    }
-   ],
-   "kid": "Abu Bakr and Umar both knew how truthful and God-fearing Sa'id was, and they listened to his advice. At the start of Umar's time as leader, Sa'id came to him and said: {q} Umar asked: Who can do all that, Sa'id? He said: A man like you can, whom Allah has put in charge of the Ummah of Muhammad, with no one between him and Allah.",
-   "adult": "The two caliphs of the Messenger of Allah ﷺ knew Sa'id ibn Amir's truthfulness and taqwa, and listened to his advice and heeded his words. He came in to Umar ibn al-Khattab at the start of his caliphate and said: {q} Umar said: and who can do that, Sa'id?! He said: a man like you can, whom Allah has put in charge of the affair of the Ummah of Muhammad, with no one between him and Allah.",
-   "word": [
-    "Nasiha",
-    "Sincere advice, given because you want good for someone."
-   ],
-   "think": "Sa'id told the leader of the Muslims exactly what he needed to hear. Why is it brave to give honest advice?"
-  },
-  {
-   "v": 14,
-   "when": "About 13 AH to 23 AH (worked out: Umar's caliphate)",
-   "pg": "10",
-   "title": "Governor of Homs",
-   "art": "si_homs",
-   "quotes": [
+     "ar": "أُوصِيكَ أَنْ تَخْشَى اللَّهَ فِي النَّاسِ، وَلَا تَخْشَى النَّاسَ فِي اللَّهِ",
+     "en": "I advise you to fear Allah in how you treat people, and not to fear people when you obey Allah.",
+     "by": "Sa'id to Umar, as it is told (al-Zuhd of Abu Dawud 356)"
+    },
     {
-     "ar": "وما أفعل به يا أمير المؤمنين؟! فإن عطائي من بيت المال يزيد عن حاجتي",
-     "en": "And what would I do with it, Commander of the Believers?! My share from the treasury is already more than I need.",
-     "by": "Sa'id ibn Amir, to Umar"
+     "ar": "وَأَحِبَّ لَهُمْ مَا تُحِبُّ لِنَفْسِكَ وَأَهْلِ بَيْتِكَ",
+     "en": "Love for them what you love for yourself and your family.",
+     "by": "Sa'id to Umar, as it is told (al-Zuhd of Abu Dawud 356)"
     }
    ],
-   "kid": "Then Umar called Sa'id to help him, and said: Sa'id, I am making you governor of the people of Homs. Sa'id said: Umar, I beg you by Allah, do not test me with this! Umar became angry and said: Shame on you all! You put this job of leading on my neck, and then leave me alone with it?! By Allah, I will not let you off. So he made him governor of Homs, and asked: Shall we give you a salary? Sa'id said: {q} Then he set off for Homs.",
-   "adult": "At that Umar ibn al-Khattab called Sa'id to help him and said: Sa'id, we are appointing you over the people of Homs. He said: Umar, I implore you by Allah not to put me to the test (by making me busy with the world). Umar became angry and said: woe to you all! You put this affair (the caliphate) on my neck, then you abandon me?! By Allah, I will not let you go. Then he appointed him over Homs and said: shall we not set a salary for you? He said: {q} Then he went on to Homs.",
+   "kid": "Umar was now the leader of all the Muslims. It is told that Sa'id came to give him advice. He said: {q} And he said: {q} Umar was not angry. He asked: who can do all that? Sa'id told him: someone like you!",
+   "adult": "It is told that Sa'id asked to advise Umar, and Umar welcomed it. Sa'id said: {q} He told him that the best words are those followed by deeds, and that he should care for Muslims near and far: {q} Umar asked who was able to do that. Sa'id answered: someone like you, whom Allah has put in charge of the community of Muhammad ﷺ. Umar said that Allah is the One whose help we seek.",
    "word": [
-    "Wali",
-    "A governor: someone in charge of a city or land."
+    "Advice",
+    "Kind words that help someone do what is right."
    ],
-   "think": "Sa'id did not want to be in charge, because he knew it was a heavy responsibility. Why is being a leader a test?"
-  },
-  {
-   "v": 16,
-   "when": "About 13 AH to 23 AH (worked out: Umar's caliphate)",
-   "pg": "11–12",
-   "title": "A thousand dinars",
-   "art": "ar_purses",
-   "quotes": [
-    {
-     "ar": "دخلت علي الدنيا لتفسد آخرتي، وحلت الفتنة في بيتي",
-     "en": "This world has come in to me to ruin my Hereafter, and a test has landed in my house.",
-     "by": "Sa'id ibn Amir, to his wife"
-    }
-   ],
-   "kid": "Before long, some trusted people of Homs came to Umar. He said: Write me the names of your poor, so that I can help them. They gave him a list, and on it he read: so-and-so, and so-and-so, and Sa'id ibn Amir. He asked: Who is Sa'id ibn Amir? They said: Our governor! He asked: Your governor is poor?! They said: Yes. By Allah, long days go by without a fire being lit in his house. Umar cried until his tears wet his beard. Then he put a thousand dinars in a bag and said: Give him my salam, and tell him the Commander of the Believers has sent this money to help with his needs. When Sa'id looked into the bag and saw dinars, he pushed it away, saying: To Allah we belong and to Him we return, as if something terrible had happened. His wife rushed in, frightened: What is it, Sa'id? Has the Commander of the Believers died? He said: Something bigger. Have the Muslims been beaten in a battle? Something bigger than that. What could be bigger? He said: {q} She said: Get rid of it. (She did not know about the dinars.) He asked: Will you help me? She said yes. So he took the dinars, put them in little bags, and gave them out to the poor Muslims.",
-   "adult": "It was only a little while before some people of Homs whom the Commander of the Believers trusted came to him. He said to them: write me the names of your poor so that I can meet their need. They raised a list to him, and in it was: so-and-so, and so-and-so, and Sa'id ibn Amir. He said: and who is Sa'id ibn Amir?! They said: our governor. He said: your governor is poor?! They said: yes; by Allah, long days pass over him without a fire being lit in his house. Umar wept until his tears wet his beard. Then he took a thousand dinars, put them in a purse, and said: give him my salam, and say to him: the Commander of the Believers has sent you this money to help you with your needs. The delegation came to Sa'id with the purse; he looked into it and saw it was dinars, and began pushing it away from him, saying: to Allah we belong and to Him we return, as if a disaster had come down on him or a calamity had struck his courtyard. His wife jumped up in alarm and said: what is the matter, Sa'id?! Has the Commander of the Believers died?! He said: rather, something greater than that. She said: have the Muslims been struck in a battle?! He said: rather, greater than that. She said: and what is greater than that?! He said: {q} She said: free yourself of it (not knowing anything about the dinars). He said: will you help me with that? She said: yes. So he took the dinars, put them in small bags, and shared them out among the poor Muslims.",
-   "word": [
-    "Fitna",
-    "A test or trial: something that could pull us away from Allah."
-   ],
-   "think": "Sa'id was scared of money, because it might pull him away from the Hereafter. How can we use money without letting it take over our hearts?"
+   "think": "How can you give advice in a kind way?",
+   "pg": ""
   },
   {
    "v": 18,
-   "when": "About 17 AH to 23 AH (worked out: Umar visited Sham)",
-   "pg": "12–13",
-   "title": "Four complaints",
-   "art": "si_dough",
+   "when": "Under Umar (the books give no year)",
+   "title": "Do not put me to this test",
+   "art": "us_split",
+   "ssrc": "al-Zuhd of al-Mu'afa ibn Imran 42",
    "quotes": [
     {
-     "ar": "شهدت مصرع خبيب بن عدي وأنا مشرك، ورأيت قريشاً تقطع جسده وهي تقول: أتحب أن يكون محمد مكانك؟ فيقول: والله ما أحب أن أكون آمناً في أهلي وولدي، وأن محمداً تشوكه شوكة... وإني والله ما ذكرت ذلك اليوم، وكيف أني تركت نصرته، إلا ظننت أن الله لا يغفر لي... وأصابتني تلك الغشية",
-     "en": "I saw Khubayb ibn Adi killed when I was still an idolater. I saw Quraysh cutting his body and saying: Would you like Muhammad to be in your place? And he said: By Allah, I would not love to be safe among my family and children while Muhammad is pricked by a thorn... And by Allah, every time I remember that day, and how I did not help him, I think Allah will never forgive me... and that fainting comes over me.",
-     "by": "Sa'id ibn Amir, to Umar"
+     "ar": "اتَّقِ اللَّهَ يَا عُمَرُ، وَلَا تَفْتِنِّي",
+     "en": "Fear Allah, Umar, and do not put me to this test.",
+     "by": "Sa'id, as it is told, with a weak chain (al-Zuhd of al-Mu'afa 42)"
+    },
+    {
+     "ar": "جَعَلْتُمُوهَا فِي عُنُقِي، ثُمَّ تَخَلَّيْتُمْ عَنِّي",
+     "en": "You put this on my neck, and then you left me alone!",
+     "by": "Umar, as it is told, with a weak chain (al-Zuhd of al-Mu'afa 42)"
     }
    ],
-   "kid": "Not long after, Umar came to Sham to check on how people were. When he reached Homs, the people complained to him about their governor. Umar said: I brought them together with him, and prayed to Allah not to let me down about him, because I trusted him so much. He asked them: What is your complaint? They said: He doesn't come out to us until the sun is high. Sa'id said: I did not want to say this, but my family has no servant. So every morning I knead their dough, wait a little until it rises, bake their bread, then make wudu and go out to the people. They said: He doesn't answer anyone at night. He said: I did not want to say this either, but I have given the day to them and the night to Allah, the Mighty and Majestic. They said: One day each month he doesn't come out at all. He said: I have no servant, Commander of the Believers, and I have no clothes but the ones I am wearing. I wash them once a month and wait for them to dry, then I go out at the end of the day. They said: Sometimes he faints, and does not know who is with him. Sa'id said: {q} Umar said: Praise be to Allah, who did not let me down about him.",
-   "adult": "It was not long before Umar ibn al-Khattab came to the lands of Sham to check on their affairs. When he stopped at Homs (which was called the little Kufa, likening it to Kufa because of how much its people complained about their officials and governors, as the people of Kufa did), its people met him to greet him. He said: how have you found your governor? They complained to him about him and mentioned four of his deeds, each greater than the other. Umar said: I brought them and him together, and prayed to Allah not to disappoint my good opinion of him, for I had great trust in him. When they and their governor were with me in the morning, I said: what do you complain of in your governor? They said: he does not come out to us until the day is well up. I said: what do you say to that, Sa'id? He was silent a little, then said: by Allah, I did not like to say this, but since there is no avoiding it: my family has no servant, so I get up every morning and knead their dough for them, then wait a little until it rises, then bake it for them, then make wudu and go out to the people. I said: what else do you complain of in him? They said: he answers no one at night. I said: and what do you say to that, Sa'id? He said: by Allah, I did not like to make this known too: I have made the day for them and the night for Allah, Mighty and Majestic. I said: and what else do you complain of in him? They said: he does not come out to us one day in the month. I said: and what is this, Sa'id? He said: I have no servant, Commander of the Believers, and no clothes but the ones I am wearing; I wash them once a month and wait for them to dry, then go out to them at the end of the day. Then I said: what else do you complain of in him? They said: from time to time a fainting comes over him, and he does not know who is in his gathering. I said: and what is this, Sa'id?! He said: {q} At that Umar said: praise be to Allah, who did not disappoint my good opinion of him.",
+   "kid": "Umar wanted Sa'id to be a leader. But Sa'id did not want to be in charge. It is told that he said: {q} Umar needed help from good people. He said: {q} Umar would not let him say no.",
+   "adult": "It is told that when Umar chose him for a post, Sa'id did not want it: {q} Umar would not let him go: {q} He told him that he was not being sent to hurt people or to shame them, and that he was not better than the people he would lead. Umar offered him pay, but Sa'id said that the share he already had was enough.",
    "word": [
-    "Zuhd",
-    "Not letting the things of this world take over your heart."
+    "Test",
+    "Something hard that shows what we are like inside."
    ],
-   "think": "Every complaint about Sa'id turned out to be something good. Why is it wise to hear both sides before judging someone?"
+   "think": "Why might a good person not want to be in charge?",
+   "pg": ""
   },
   {
-   "v": 19,
-   "when": "About 17 AH to 23 AH (worked out: Umar visited Sham)",
-   "pg": "14",
-   "title": "A good loan to Allah",
-   "art": "kh_box",
+   "v": 18,
+   "when": "About 18 to 20 AH, in al-Sham",
+   "title": "With the armies of al-Sham",
+   "art": "ub_sham",
+   "ssrc": "Futuh al-Buldan 173; Tarikh al-Islam 3/187 and 216",
+   "quotes": [],
+   "kid": "Sa'id went far away, to the green land of al-Sham. He helped to lead the Muslim armies there. One of the cities that opened to them was Caesarea, by the sea.",
+   "adult": "The historians name him among the commanders in al-Sham. Al-Waqidi says that he led the right side of the army when Iyad ibn Ghanm marched to al-Jazirah in 18 AH. Khalifah says that he was one of two commanders when Caesarea, on the coast, was opened in 19 AH; Ibn Ishaq says that this was in 20 AH.",
+   "word": [
+    "Commander",
+    "A person who leads an army."
+   ],
+   "think": "What makes someone a good leader?",
+   "pg": ""
+  },
+  {
+   "v": 20,
+   "when": "About 20 AH, in Homs",
+   "title": "Governor of Homs",
+   "art": "si_homs",
+   "ssrc": "al-Tabaqat of Ibn Sa'd 5/90; al-Bidayah wa al-Nihayah 10/104",
+   "quotes": [],
+   "kid": "Umar made Sa'id the governor of a city called Homs. It is told that Umar wrote him a letter. Fear Allah, it said, do what is right, and be gentle with the people. Sa'id wrote back that he would.",
+   "adult": "When Iyad ibn Ghanm died, Umar put Sa'id in charge of Homs and the land around it. Al-Waqidi tells, from a man of Sa'id's own family, that Umar wrote to him to fear Allah, to work hard, to do what was right and to be gentle with the people, and that Sa'id answered in the same way. A historian of Homs says that he was governor there for only half a year.",
+   "word": [
+    "Governor",
+    "A person who looks after a city or a land."
+   ],
+   "think": "If you looked after a city, what would you do first?",
+   "pg": ""
+  },
+  {
+   "v": 20,
+   "when": "As governor of Homs",
+   "title": "Waiting for the harvest",
+   "art": "th_cover",
+   "ssrc": "al-Amwal of Abu Ubayd 115",
    "quotes": [
     {
-     "ar": "ندفعها إلى من يأتينا بها، ونحن أحوج ما نكون إليها... نقرضها الله قرضاً حسناً",
-     "en": "We give it to the One who will bring it back to us when we need it most... We lend it to Allah as a good loan.",
-     "by": "Sa'id ibn Amir, to his wife"
+     "ar": "وَلَكِنَّا نُؤَخِّرُهُمْ إِلَى غَلَّاتِهِمْ",
+     "en": "But we wait for them until their harvests come in.",
+     "by": "Sa'id, as it is told (al-Amwal of Abu Ubayd 115)"
+    },
+    {
+     "ar": "لَا عَزَلْتُكَ مَا حَيِيتُ",
+     "en": "I will not remove you as long as I live.",
+     "by": "Umar, as it is told (al-Amwal of Abu Ubayd 115)"
     }
    ],
-   "kid": "Then Umar sent him another thousand dinars to help him with his needs. When his wife saw it, she said: Praise be to Allah, who has saved us from having to serve you. Buy us food, and hire us a servant. He said: Would you like something better than that? She asked: What is that? He said: {q} She said: Yes, and may you be rewarded with good. Before he left his seat, he had put the dinars into little bags and said to one of his family: Take this to the widow of so-and-so, and to the orphans of so-and-so, and to the poor of the family of so-and-so, and to the needy of the family of so-and-so. May Allah be pleased with Sa'id ibn Amir al-Jumahi. He was one of those who put others before themselves, even when they were in great need.",
-   "adult": "Then he sent him a thousand dinars to help him with his needs. When his wife saw them, she said to him: praise be to Allah, who has made us free of your serving us; buy us provisions and hire us a servant. He said to her: and would you like something better than that? She said: and what is that?! He said: {q} She said: yes, and may you be rewarded with good. He did not leave his seat before he had put the dinars in small bags, and said to one of his family: take them to the widow of so-and-so, and to the orphans of so-and-so, and to the poor of the family of so-and-so, and to the needy of the family of so-and-so. May Allah be pleased with Sa'id ibn Amir al-Jumahi, for he was one of those who prefer others above themselves, even if they are in great need.",
+   "kid": "The farmers had to pay a tax, and Sa'id sent it late. Umar was not happy. Why so slow? Sa'id said that he never asked the farmers for more than he should. {q} Then they had something to pay with! Umar was pleased. He said: {q}",
+   "adult": "It is told that Umar was displeased with him because the land tax came late. Sa'id answered patiently. Umar had told them not to take more than four dinars from the farmers, and they did not take more. {q} Umar said: {q} Abu Ubayd, who passed this on, says that the reason for waiting was to be gentle with the farmers.",
    "word": [
-    "Ithar",
-    "Putting others before yourself, even when you need something too."
+    "Harvest",
+    "The time when farmers gather their crops."
    ],
-   "think": "Sa'id called giving to the poor 'a loan to Allah'. What do you think he meant?"
+   "think": "When has someone waited kindly for you?",
+   "pg": ""
+  },
+  {
+   "v": 20,
+   "when": "As governor, with Umar",
+   "title": "Why do they love you?",
+   "art": "kh_box",
+   "ssrc": "al-Mustadrak 5254; Sahih al-Bukhari 1473",
+   "quotes": [
+    {
+     "ar": "وَأُرِيدُ أَنْ يَكُونَ عَمَلِي صَدَقَةً عَلَى الْمُسْلِمِينَ",
+     "en": "I want my work to be a gift of charity to the Muslims.",
+     "by": "Sa'id (al-Mustadrak 5254, called sound by its later editors)"
+    },
+    {
+     "ar": "خُذْهُ، إِذَا جَاءَكَ مِنْ هَذَا الْمَالِ شَيْءٌ، وَأَنْتَ غَيْرُ مُشْرِفٍ وَلَا سَائِلٍ، فَخُذْهُ، وَمَا لَا، فَلَا تُتْبِعْهُ نَفْسَكَ",
+     "en": "Take it. When some of this wealth comes to you, and you are not longing for it or asking for it, take it. If not, do not let your heart run after it.",
+     "by": "The Prophet ﷺ to Umar (Sahih al-Bukhari 1473)"
+    }
+   ],
+   "kid": "Umar asked Sa'id: why do the people of al-Sham love you? Sa'id said that he looked after them and shared with them. Umar gave him a lot of money, but he gave it back. He said: {q} Umar told him that he had once said the same thing to the Prophet ﷺ. The Prophet ﷺ told Umar: {q}",
+   "adult": "Umar asked him why the people of al-Sham loved him, and Sa'id said that he looked after them and shared with them. Umar gave him ten thousand. He gave it back, saying that he was well off: {q} Umar answered that the Prophet ﷺ had once given him money, and that he too had tried to refuse it. In al-Bukhari, the Prophet's ﷺ words to Umar are: {q}",
+   "word": [
+    "Share",
+    "To give others a part of what you have."
+   ],
+   "think": "What do you like to share?",
+   "pg": ""
+  },
+  {
+   "v": 20,
+   "when": "In Homs, as it is told",
+   "title": "A name on the list of the poor",
+   "art": "ad_house",
+   "ssrc": "Usd al-Ghabah 2/483–484",
+   "quotes": [
+    {
+     "ar": "كَيْفَ يَكُونُ أَمِيرُكُمْ فَقِيرًا",
+     "en": "How can your governor be poor?",
+     "by": "Umar, as it is told, with a weak chain (Usd al-Ghabah 2/484)"
+    },
+    {
+     "ar": "الدُّنْيَا أَتَتْنِي، الْفِتْنَةُ أَتَتْنِي",
+     "en": "The world has come to me! A trial has come to me!",
+     "by": "Sa'id, as it is told, with a weak chain (Usd al-Ghabah 2/484)"
+    }
+   ],
+   "kid": "It is told that Umar came to Homs and asked for a list of the poor people. One name was Sa'id ibn Amir. Who is he? Our governor, they said! Umar was surprised: {q} They said: he keeps nothing. Umar cried, and sent him a thousand gold coins. But Sa'id was worried. He said to his wife: {q}",
+   "adult": "One report, with a weak chain, says that Umar asked the people of Homs to write down the names of their poor, and found their own governor on the list. {q} They told him that he kept nothing for himself. Umar wept and sent him a thousand dinars. When Sa'id saw the gold he was so troubled that his wife asked if the Commander of the Believers had been hurt. He said: {q} She agreed to help him, and he gave it all away.",
+   "word": [
+    "Trial",
+    "A test from Allah."
+   ],
+   "think": "Why do you think the money worried Sa'id?",
+   "pg": ""
+  },
+  {
+   "v": 20,
+   "when": "In his house, as it is told",
+   "title": "Something better",
+   "art": "ar_purses",
+   "ssrc": "al-Zuhd of Abu Dawud 357; al-Tabaqat of Ibn Sa'd 5/93",
+   "quotes": [
+    {
+     "ar": "أَوَ لَا أَدُلُّكِ عَلَى خَيْرٍ مِنْ ذَلِكَ؟ نُعْطِي هَذَا الْمَالَ مَنْ يَتَّجِرُ لَنَا فِيهِ",
+     "en": "Shall I show you something better than that? We give this money to one who will trade with it for us.",
+     "by": "Sa'id to his wife, as it is told (al-Zuhd of Abu Dawud 357)"
+    }
+   ],
+   "kid": "The story of the thousand gold coins is also told in another way. Sa'id's wife wanted to buy food. He said: {q} She said yes. He bought some food, and then he gave the rest to poor people! When she found out, she cried. But later she was content.",
+   "adult": "Hassan ibn Atiyyah, who did not meet him, tells it differently. Umar heard that Sa'id was in great need and sent him a thousand dinars. His wife thought of buying food. He said: {q} She agreed. He bought food and what they needed, and shared out the rest among the poor and the needy. She wept when she learned of it, and then was content. Ibn Sa'd also passes on that Umar gave him a thousand dinars, and that he was known for his charity.",
+   "word": [
+    "Charity",
+    "Giving to people in need, for the sake of Allah."
+   ],
+   "think": "What could you give to someone who needs it?",
+   "pg": ""
+  },
+  {
+   "v": 20,
+   "when": "With Umar, as it is told",
+   "title": "The day he could not forget",
+   "art": "ms_night",
+   "ssrc": "al-Bidayah wa al-Nihayah 5/510; the Sira of Ibn Hisham 2/173–174",
+   "quotes": [
+    {
+     "ar": "وَلَكِنِّي كُنْتُ فِيمَنْ حَضَرَ خُبَيْبَ بْنَ عَدِيٍّ حِينَ قُتِلَ وَسَمِعْتُ دَعْوَتَهُ، فَوَاللَّهِ مَا خَطَرَتْ عَلَى قَلْبِي وَأَنَا فِي مَجْلِسٍ قَطُّ إِلَّا غُشِيَ عَلَيَّ",
+     "en": "But I was among those who were there when Khubayb ibn Adi was killed, and I heard his prayer. By Allah, whenever it comes to my heart while I am sitting with people, I faint.",
+     "by": "Sa'id to Umar, as it is told, with a weak chain (al-Bidayah wa al-Nihayah 5/510)"
+    }
+   ],
+   "kid": "It is told that sometimes Sa'id fainted when he was sitting with people. Umar asked him what was wrong. Sa'id said that he was not ill. {q} After that, Umar thought even more of him.",
+   "adult": "Ibn Ishaq tells, from people he does not name, that Sa'id would sometimes faint among his people, and that some thought he was ill. Umar asked him about it. He said that nothing was wrong with him: {q} This raised him in Umar's eyes.",
+   "word": [
+    "Faint",
+    "To fall asleep suddenly for a short time, without wanting to."
+   ],
+   "think": "Who can you talk to when a memory makes you sad?",
+   "pg": ""
+  },
+  {
+   "v": 20,
+   "when": "As governor of Homs",
+   "title": "The first ones in",
+   "art": "tl_field",
+   "ssrc": "al-Mu'jam al-Kabir of al-Tabarani 5510; al-Zuhd of al-Mu'afa 42; Sahih Muslim 2979",
+   "quotes": [
+    {
+     "ar": "فَيُقَالُ لَهُمْ: قِفُوا لِلْحِسَابِ، فَيَقُولُونَ: مَا أَعْطَيْتُمُونَا شَيْئًا فَتُحَاسِبُونَا عَلَيْهِ، فَيَدْخُلُونَ الْجَنَّةَ قَبْلَ النَّاسِ بِأَرْبَعِينَ سَنَةً",
+     "en": "They will be told: Stop for the reckoning! They will say: You gave us nothing that you could ask us about. So they will enter Paradise forty years before the other people.",
+     "by": "The Prophet ﷺ, as it is told through Sa'id, with a weak chain (al-Tabarani 5510)"
+    }
+   ],
+   "kid": "When Sa'id got his money, he kept what his family needed and gave the rest away. Where is it? people asked. I have lent it, he said. It is told that he had heard the Prophet ﷺ speak about poor Muslims on the Last Day: {q} Sa'id wanted to be with them.",
+   "adult": "It is told that when his share of money came, he set aside food for his family and gave away the rest. If he was asked where it was, he said that he had lent it. He did not want to be left behind by the first group, because of what he had heard from the Prophet ﷺ about poor Muslims on the Day of Judgement: {q} The chain of this report is weak, but Sahih Muslim (2979) has a hadith with a similar meaning about the poor among the Emigrants.",
+   "word": [
+    "Lend",
+    "To give something now and get it back later."
+   ],
+   "think": "What good deed would you like to find waiting for you?",
+   "pg": ""
+  },
+  {
+   "v": 20,
+   "when": "20 AH, in al-Sham",
+   "title": "Goodbye to the governor",
+   "art": "ib_dusk",
+   "ssrc": "al-Mustadrak 5253; al-Tabaqat of Ibn Sa'd 5/93; Futuh al-Buldan 176",
+   "quotes": [],
+   "kid": "Sa'id died while he was still looking after the people of al-Sham. He had been governor for only a short time. He left no children. But people still remember how kind and giving he was.",
+   "adult": "Most of the historians say that he died in 20 AH, while Umar was caliph and while he was still in his post. Others say 18, 19 or 21. Many say that he died in Homs; others say Caesarea, or al-Raqqah, where some said his grave is. He had been governor of Homs for only a short time, and Umayr ibn Sa'd came after him. He left no children.",
+   "word": [
+    "Remember",
+    "To keep someone in your mind and heart."
+   ],
+   "think": "What will you remember about Sa'id?",
+   "pg": ""
   }
  ],
  "lessons": [
   {
-   "t": "Good examples change hearts",
-   "d": "Khubayb's faith brought Sa'id to Islam."
+   "t": "Give good advice kindly",
+   "d": "He advised Umar, and Umar listened."
   },
   {
-   "t": "Give honest advice",
-   "d": "He told Umar to fear Allah, not people."
+   "t": "Be gentle with people who work hard",
+   "d": "He waited for the farmers until their harvest."
   },
   {
-   "t": "Leadership is a trust",
-   "d": "He did not want to be governor, and served his people humbly."
+   "t": "Do not run after money",
+   "d": "He saw money as a test."
   },
   {
-   "t": "Hear both sides",
-   "d": "Every complaint about Sa'id was really something good."
+   "t": "Share what you have",
+   "d": "The people loved him because he looked after them."
   },
   {
-   "t": "Lend to Allah",
-   "d": "He gave his money to the widows, orphans and poor."
+   "t": "It is never too late to change",
+   "d": "Once he stood in the crowd of Quraysh. Later he was a great Companion."
   }
  ],
  "quiz": [
   {
-   "q": "Whose courage made Sa'id want to become Muslim?",
+   "q": "Whose prayer did Sa'id never forget?",
    "o": [
-    "Abu Sufyan",
-    "Khubayb ibn Adi",
-    "Safwan",
-    "Umar"
+    "Bilal",
+    "Khubayb",
+    "Hamzah",
+    "Salman"
    ],
    "a": 1,
-   "why": "Khubayb loved the Prophet ﷺ more than his own life."
+   "why": "It is told that he was in the crowd that day."
   },
   {
-   "q": "Which city did Sa'id govern?",
+   "q": "At which battle was he first with the Prophet ﷺ?",
+   "o": [
+    "Badr",
+    "Uhud",
+    "The Trench",
+    "Khaybar"
+   ],
+   "a": 3,
+   "why": "He became Muslim before it."
+  },
+  {
+   "q": "Which city did he look after?",
    "o": [
     "Homs",
     "Makkah",
-    "Kufa",
-    "Cairo"
+    "Basra",
+    "Damascus"
    ],
    "a": 0,
-   "why": "Umar made him governor of Homs."
+   "why": "Umar made him its governor."
   },
   {
-   "q": "Why did Sa'id come out late in the morning?",
+   "q": "Why did he send the tax late?",
    "o": [
-    "He was asleep",
-    "He was lazy",
-    "He kneaded and baked bread for his family",
+    "He forgot it",
+    "He lost it",
+    "He waited for the harvest",
     "He was travelling"
    ],
    "a": 2,
-   "why": "His family had no servant."
+   "why": "He was gentle with the farmers."
   },
   {
-   "q": "What did Sa'id do with the thousand dinars?",
+   "q": "What did he do with most of the thousand gold coins?",
    "o": [
-    "Bought a house",
-    "Kept it",
-    "Sent it back",
-    "Gave it to the poor"
+    "He hid them",
+    "He gave them to people in need",
+    "He built a palace",
+    "He sent them to Makkah"
    ],
-   "a": 3,
-   "why": "He called it a good loan to Allah."
-  },
-  {
-   "q": "Why did Sa'id sometimes faint?",
-   "o": [
-    "Remembering he did not help Khubayb",
-    "He was hungry",
-    "He was ill",
-    "He was tired"
-   ],
-   "a": 0,
-   "why": "He feared Allah would not forgive him."
+   "a": 1,
+   "why": "He bought some food and gave the rest away."
   }
  ],
  "order": [
   {
-   "t": "What Khubayb said",
+   "t": "In the crowd",
    "y": "About 4 AH"
   },
   {
-   "t": "What Khubayb taught him",
-   "y": "Soon after"
+   "t": "A Muslim at last",
+   "y": "7 AH"
+  },
+  {
+   "t": "Advice for Umar",
+   "y": "Under Umar"
   },
   {
    "t": "Governor of Homs",
-   "y": "In Umar's time"
+   "y": "About 20 AH"
   },
   {
-   "t": "Four complaints",
-   "y": "Later"
+   "t": "Goodbye to the governor",
+   "y": "20 AH"
   }
  ],
  "orderShow": [
   2,
+  4,
   0,
   3,
   1

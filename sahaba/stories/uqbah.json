@@ -6,249 +6,449 @@
  "died": 58,
  "noAge": true,
  "rad": "رضي الله عنه",
- "pages": "301–306",
+ "src": "From Sahih al-Bukhari, Sahih Muslim, Musnad Ahmad, Sunan Abi Dawud, al-Mustadrak, the books of al-Tabarani and al-Tahawi, and Siyar A'lam al-Nubala",
+ "tnote": "Written from the classical books, in simple words: Sahih al-Bukhari (2300 and 4042), Sahih Muslim (234, 803, 814, 1918 and 1919), Musnad Ahmad (17296, 17337, 17452, 17454 and 17455), Sunan Abi Dawud (1462), al-Mustadrak (641 and 5969), al-Mu'jam al-Kabir of al-Tabarani (volume 17, pages 268 and 336), Sharh Mushkil al-Athar of al-Tahawi (1724), Siyar A'lam al-Nubala (volume 2, pages 467–469), Tarikh al-Islam (volume 4, pages 272–273) and al-Tabaqat of Ibn Sa'd (volume 7, page 345). These are told with weak or broken chains, so the story says \"it is told\": how he left his sheep, how Umar wept, Abu Ayyub's ride to Egypt, his last advice and the number of his bows. The books do not say when he was born. Most say that he died in 58 AH, but one report says 52. The years of many scenes are not told, so their order is a guess.",
  "cover": {
   "art": "uq_sheep",
-  "kid": "Meet Uqbah ibn Amir al-Juhani! He was a poor young shepherd who loved his few sheep. When the Prophet ﷺ came to Madinah, he left his sheep to be near him, and the Prophet ﷺ taught him two very special suras. Uqbah grew up to be a reciter with a beautiful voice, a scholar, a brave fighter, and even the governor of Egypt. Come and follow his story, one scene at a time.",
-  "adult": "Here is the Messenger of Allah ﷺ reaching the heights around Yathrib after a long wait and watching. The good people of Madinah crowd the streets and the rooftops, saying la ilaha illallah and Allahu akbar with joy at meeting the Prophet of mercy and his companion al-Siddiq. The little girls of Madinah come out with drums in their hands, singing with longing in their eyes. But Uqbah ibn Amir al-Juhani did not see the Messenger's procession as he entered Madinah, nor have the joy of welcoming him with the others. The book gives no year for his birth, so this story does not show his age.",
+  "quotes": [],
+  "kid": "Meet Uqbah ibn Amir! He left his sheep to be near the Prophet ﷺ. He led the Prophet's ﷺ mount on journeys, and learned two special surahs on the way. Come and follow his story.",
+  "adult": "Uqbah ibn Amir was from the tribe of Juhaynah. He came to Madinah when the Prophet ﷺ arrived, lived among the poor in the mosque, and grew into a scholar with a beautiful voice for the Qur'an. Later he was governor of Egypt.",
   "facts": [
-   "Of the tribe of Juhaynah",
-   "A shepherd who became a scholar and reciter",
-   "Governor of Egypt",
-   "Book pages 301–306"
-  ],
-  "quotes": []
+   "From the tribe of Juhaynah",
+   "Led the Prophet's ﷺ mount on journeys",
+   "Had a beautiful voice for the Qur'an",
+   "Buried at al-Muqattam in Egypt"
+  ]
  },
  "scenes": [
   {
    "v": 1,
-   "when": "About 1 AH (worked out: when the Prophet ﷺ arrived in Madinah)",
-   "pg": "301–303",
-   "title": "Twelve shepherds",
+   "when": "When the Prophet ﷺ came to Madinah",
+   "title": "He left his sheep",
    "art": "uq_sheep",
+   "ssrc": "Sharh Mushkil al-Athar 1724; Siyar 2/448",
    "quotes": [
     {
-     "ar": "ويحك! أمن أجل غنيمات لا تسمن ولا تغني تفوت على نفسك صحبة رسول الله ﷺ، والأخذ عنه مشافهة من غير واسطة؟!",
-     "en": "Come on! For the sake of a few little sheep that are no real use, are you going to miss being with the Messenger of Allah ﷺ, and learning from his own mouth with no one in between?!",
-     "by": "Uqbah ibn Amir, to himself"
+     "ar": "بَايَعْتُ رَسُوْلَ اللهِ عَلَى الهِجْرَةِ، وَأَقَمْتُ مَعَهُ",
+     "en": "I pledged to the Messenger of Allah to make the hijrah, and I stayed with him.",
+     "by": "Uqbah, as it is told (Siyar 2/448)"
     }
    ],
-   "kid": "When the Prophet ﷺ arrived in Madinah, everyone came out to welcome him. But Uqbah ibn Amir was not there. He had taken his little flock of sheep out into the desert to graze, because there was a famine and he was afraid they would die, and they were everything he owned in the world. But the joy spread all over Madinah and the desert around it, and the good news reached Uqbah far out with his sheep. He told the story himself: When the news reached me, I left my sheep and went to the Prophet ﷺ. When I met him, I said: Will you take my pledge, O Messenger of Allah? He asked who I was, and I told him. He let me choose the pledge of a desert Arab or the pledge of Hijra, and I chose the pledge of Hijra. So he took my pledge, the same pledge he took from the Muhajirun. I stayed one night with him, and then went back to my sheep. There were twelve of us who had become Muslim, living far from Madinah to graze our sheep. Some of us said: There is no good in us if we do not go to the Messenger of Allah ﷺ day after day to learn our religion and hear the revelation. So let one of us go to Madinah each day, and leave his sheep with us to graze. I said: You go one by one, and whoever goes can leave his sheep with me. I was very careful with my own sheep, and did not want to leave them with anyone else. So every morning one of my friends went, and left me his sheep. When he came back, I learned from him what he had heard and understood. But soon I came back to myself and said: {q} So I left my sheep and went to live in Madinah, in the mosque, next to the Messenger of Allah ﷺ.",
-   "adult": "Uqbah ibn Amir had gone out to the desert with his little flock of sheep to graze them there, after hunger had grown severe on them and he feared they would die; and they were all he owned of the goods of this world. But the joy that flooded Madinah soon spread to its desert, near and far, and lit up every corner of its good land, and its good news reached Uqbah ibn Amir al-Juhani while he was far off in the open lands with his sheep. Let us leave the talk to Uqbah ibn Amir to tell us the story of his meeting with the Messenger of Allah ﷺ. Uqbah said: the Messenger of Allah ﷺ came to Madinah while I was with a flock of mine, grazing it. When news of his coming reached me, I left it and went to him without stopping for anything. When I met him I said: will you take my pledge, O Messenger of Allah? He asked who I was, and I told him. He let me choose between the pledge of a desert Arab and the pledge of Hijra, and I chose the pledge of Hijra. So the Messenger of Allah ﷺ took my pledge on what he took the pledge of the Muhajirun on, and I stayed with him a night, then went on to my sheep. We were twelve men who had become Muslim, staying far from Madinah to graze our sheep in its desert. Some of us said to others: there is no good in us if we do not come to the Messenger of Allah ﷺ day after day, to teach us our religion and let us hear what comes down to him of revelation from the sky. So let one of us go each day to Yathrib and leave his sheep for us to graze. I said: go to the Messenger of Allah ﷺ one after another, and let the one who goes leave his sheep with me; for I was very anxious about my little flock and did not want to leave it with anyone. Then my companions began going to the Messenger of Allah ﷺ one after another, leaving me his sheep to graze; and when he came back, I took from him what he had heard, and learned from him what he had understood. But before long I came back to myself and said: {q} Then I left my little flock and went to Madinah to stay in the mosque, next to the Messenger of Allah ﷺ.",
+   "kid": "It is told that Uqbah was out with his few sheep when he heard the news: the Prophet ﷺ had come to Madinah! He left the sheep and went to him. He said: {q}",
+   "adult": "It is told that Uqbah was with a little flock when news came that the Prophet ﷺ had reached Madinah. He left it and went to make his pledge. The Prophet ﷺ asked if he wanted the pledge of a desert Arab, who could go back home, or the pledge of hijrah, which meant staying in Madinah. He chose hijrah. He said: {q}",
    "word": [
-    "Bay'ah",
-    "A pledge: a promise of loyalty to the Prophet ﷺ."
+    "Pledge",
+    "A serious promise."
    ],
-   "think": "Uqbah chose being near the Prophet ﷺ over his sheep, though they were all he had. What would you give up to learn from the best teacher?"
+   "think": "What would you leave to go and learn something good?",
+   "pg": ""
   },
   {
-   "v": 3,
-   "when": "About 1 AH to 10 AH (the book gives no year)",
-   "pg": "303–304",
-   "title": "Two suras like no others",
-   "art": "af_mule",
+   "v": 1,
+   "when": "In the first days",
+   "title": "What am I missing?",
+   "art": "ai_camels",
+   "ssrc": "al-Mu'jam al-Kabir of al-Tabarani 17/336; Sahih Muslim 234",
    "quotes": [
     {
-     "ar": "يا عقبة، ألا تركب؟!",
-     "en": "Uqbah, won't you ride?!",
-     "by": "The Prophet ﷺ"
+     "ar": "لَعَلِّي مَغْبُونٌ يَسْمَعُ أَصْحَابِي مَا لَمْ أَسْمَعْ وَيَتَعَلَّمُونَ مَا لَمْ أَتَعَلَّمْ مِنْ نَبِيِّ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ",
+     "en": "Perhaps I am losing out. My friends hear what I do not hear, and learn from the Prophet of Allah ﷺ what I do not learn.",
+     "by": "Uqbah, as it is told (al-Tabarani 17/336)"
     },
     {
-     "ar": "يا عقبة، ألا أعلمك سورتين لم ير مثلهن قط؟",
-     "en": "Uqbah, shall I not teach you two suras, the like of which have never been seen?",
-     "by": "The Prophet ﷺ"
+     "ar": "أَشْهَدُ أَنْ لَا إِلَهَ إِلَّا اللَّهُ وَأَنَّ مُحَمَّدًا عَبْدُ اللَّهِ وَرَسُولُهُ",
+     "en": "I bear witness that there is no god but Allah, and that Muhammad is the servant of Allah and His Messenger.",
+     "by": "The Prophet ﷺ, as Umar told Uqbah (Sahih Muslim 234)"
     },
     {
-     "ar": "اقرأهما كلما نمت وكلما قمت",
-     "en": "Recite them every time you go to sleep and every time you get up.",
-     "by": "The Prophet ﷺ"
+     "ar": "فُتِحَتْ لَهُ أَبْوَابُ الْجَنَّةِ الثَّمَانِيَةُ، يَدْخُلُ مِنْ أَيِّهَا شَاءَ",
+     "en": "The eight gates of Paradise are opened for him, and he may enter by whichever he likes.",
+     "by": "The Prophet ﷺ, as Umar told Uqbah (Sahih Muslim 234)"
     }
    ],
-   "kid": "When Uqbah made that decision, he had no idea that one day he would be a great scholar, a top reciter of the Qur'an, a leader of armies and a governor. He did not know he would be at the front of the army that opened Damascus, or that he would be governor of Egypt and live near the Muqattam hills. Only Allah knew that. Uqbah stayed as close to the Prophet ﷺ as his shadow. He held the reins of the Prophet's ﷺ mule wherever he went, and walked in front of it. Often the Prophet ﷺ let him ride behind him, until people called him the Prophet's ﷺ riding partner. Sometimes the Prophet ﷺ even got down so that Uqbah could ride while he himself walked. Uqbah said: I was holding the reins of the Prophet's ﷺ mule among the trees on the edge of Madinah, and he said to me: {q} I was about to say no, but I worried that would be disobeying him, so I said yes. The Prophet ﷺ got down from the mule, and I got on, to obey him, and he walked. Soon I got down, and he got back on. Then he said to me: {q} I said: Yes, O Messenger of Allah. So he taught me Qul a'udhu bi-rabbil-falaq and Qul a'udhu bi-rabbin-nas. Then the iqamah was called, and he led the prayer and recited them both in it. And he said to me: {q} Uqbah said: And I have kept reciting them as long as I have lived.",
-   "adult": "When Uqbah ibn Amir al-Juhani took this firm decision, it did not cross his mind that after a decade of time he would become a scholar among the great scholars of the Companions, a reciter among the leading reciters, a commander among the famous commanders of conquest, and a governor among the notable governors of Islam. Nor did he imagine, as he left his little flock and went to Allah and His Messenger, that he would be at the head of the army that opened the mother of the world, Damascus, and would take for himself a house among its fresh gardens by Bab Tuma; or that he would be one of the commanders who would open the emerald of the universe, green Egypt, and would become its governor, and take for himself a house on the slope of its mountain, al-Muqattam. All those were things hidden in the unseen, which no one knows but Allah. Uqbah ibn Amir al-Juhani kept to the Messenger of Allah ﷺ as the shadow keeps to its owner. He would take the rein of his mule wherever he went, and walk in front of him wherever he headed. The Messenger of Allah ﷺ often let him ride behind him, until he was called the riding partner of the Messenger of Allah; and sometimes the noble Prophet got down from his mule so that Uqbah would ride and he would walk. Uqbah said: I was leading the mule of the Messenger of Allah ﷺ by its rein in one of the thickets of Madinah, and he said to me: {q} I was about to say no, but I feared that would be disobedience to the Messenger of Allah; so I said: yes, Prophet of Allah. The Messenger got down from his mule and I rode, obeying his command, and he walked. Before long I got down, and the Prophet ﷺ rode; then he said to me: {q} I said: yes, O Messenger of Allah. So he taught me Qul a'udhu bi-rabbil-falaq and Qul a'udhu bi-rabbin-nas. Then the prayer was called, and he went forward and prayed with them, and said: {q} Uqbah said: I have not stopped reciting them as long as life has lasted for me.",
+   "kid": "Uqbah came with a group of riders. He looked after the camels while his friends went to learn. Then he thought: {q} One evening he brought the camels back and went to listen. He heard something wonderful about wudu and prayer. Umar told him there was something even better! It was about someone who makes wudu well and then says: {q} The Prophet ﷺ said: {q}",
+   "adult": "It is told that he came with a group of riders, twelve in all, and minded the camels while the others learned. After some days he thought: {q} Sahih Muslim tells that they took turns with the camels. One evening, after his turn, he found the Prophet ﷺ speaking, and heard that Paradise is due to anyone who makes wudu well and prays two rak'ahs with heart and face turned to them. Uqbah said how fine that was. Umar, in front of him, said that what came before it was finer. It was about anyone who makes a full wudu and then says: {q} The Prophet ﷺ had said: {q}",
    "word": [
-    "Al-Mu'awwidhatayn",
-    "The two suras of seeking protection: al-Falaq and an-Nas."
+    "Wudu",
+    "Washing before prayer."
    ],
-   "think": "The Prophet ﷺ told Uqbah to recite al-Falaq and an-Nas every time he slept and woke. Can you make that a habit too?"
+   "think": "What do you say after wudu?",
+   "pg": ""
   },
   {
-   "v": 10,
-   "when": "About 1 AH to 58 AH (the book gives no year)",
-   "pg": "304–305",
-   "title": "Knowledge and the Qur'an",
-   "art": "sa_cover",
+   "v": 2,
+   "when": "In the mosque of Madinah",
+   "title": "Better than two fine camels",
+   "art": "ab_mosque",
+   "ssrc": "Sahih Muslim 803; Siyar 2/448",
    "quotes": [
     {
-     "ar": "اعرض علي شيئاً من كتاب الله يا عقبة",
-     "en": "Recite something of the Book of Allah to me, Uqbah.",
-     "by": "Umar ibn al-Khattab"
+     "ar": "أَفَلَا يَغْدُو أَحَدُكُمْ إِلَى الْمَسْجِدِ فَيَعْلَمُ أَوْ يَقْرَأُ آيَتَيْنِ مِنْ كِتَابِ اللَّهِ عَزَّ وَجَلَّ خَيْرٌ لَهُ مِنْ نَاقَتَيْنِ",
+     "en": "Will one of you not go to the mosque in the morning and learn, or recite, two verses of the Book of Allah? That is better for him than two she-camels.",
+     "by": "The Prophet ﷺ (Sahih Muslim 803)"
     }
    ],
-   "kid": "Uqbah gave his heart to two things: learning, and striving for Allah. In learning, he drank so deeply from the sweet spring of the Prophet ﷺ that he became a reciter of the Qur'an, a teller of hadith, a scholar of fiqh, an expert in how inheritance is shared out, a fine speaker and a poet. He had one of the most beautiful voices for reciting the Qur'an. When the night was calm and he began to recite, the companions' hearts listened, their hearts became soft, and tears of awe of Allah poured from their eyes. One day Umar ibn al-Khattab called him and said: {q} Uqbah said: I hear and obey, Commander of the Believers. He recited what he could, and Umar cried until his beard was wet with tears. Uqbah also left a copy of the Qur'an that he had written out in his own handwriting. It stayed in Egypt until not long ago, in the big mosque known as the mosque of Uqbah ibn Amir. It was one of the oldest copies of the Qur'an in the world, but it was lost.",
-   "adult": "Uqbah ibn Amir al-Juhani gave his attention to two things: knowledge and jihad, and devoted himself to them with his soul and body, and gave to them the most generous and noble giving. In the field of knowledge, he drank deeply from the sweet springs of the Messenger of Allah ﷺ until he became a reciter, a narrator of hadith, a jurist, an expert in inheritance, a man of letters, eloquent, and a poet. He was one of the most beautiful of people in voice with the Qur'an. When the night was still and the universe calm, and he turned to the Book of Allah reciting its clear verses, the hearts of the noble Companions listened to its recitation, softened to it, and their eyes overflowed with tears from awe of Allah. Umar ibn al-Khattab called him one day and said: {q} He said: I hear and obey, Commander of the Believers. Then he began reciting to him what was easy for him of the verses of the Wise Reminder, and Umar wept until his tears wet his beard. Uqbah left a mushaf written in his own hand. This mushaf was still, until not long ago, present in Egypt in the great mosque known as the mosque of Uqbah ibn Amir, and at its end was written: Uqbah ibn Amir al-Juhani wrote it. Uqbah's mushaf was one of the oldest mushafs found on the face of the earth; but it was lost among what we have lost of our precious heritage, while we were heedless of it.",
+   "kid": "Uqbah lived with the poor people who stayed in the mosque. One day the Prophet ﷺ asked them: who would like two big, fine camels every day? They all would! Then he said: {q}",
+   "adult": "Uqbah was one of the people of the Suffah, the shaded place in the mosque where poor Muslims stayed. The Prophet ﷺ came out and asked which of them would like to go out each morning and come back with two fine she-camels, without doing any wrong. They said that they would love that. He said: {q} Three verses, he said, are better than three camels, and four are better than four.",
    "word": [
-    "Qari'",
-    "A reciter of the Qur'an."
+    "Suffah",
+    "A shaded place in the Prophet's ﷺ mosque where poor Muslims lived."
    ],
-   "think": "Uqbah's recitation made Umar cry. Why do you think the Qur'an moves people's hearts?"
+   "think": "Which two verses could you learn this week?",
+   "pg": ""
+  },
+  {
+   "v": 5,
+   "when": "On a journey (the year is not told)",
+   "title": "Uqbah, will you not ride?",
+   "art": "us_camel",
+   "ssrc": "Musnad Ahmad 17296",
+   "quotes": [
+    {
+     "ar": "يَا عُقْبَ، أَلَا تَرْكَبُ",
+     "en": "Uqbah, will you not ride?",
+     "by": "The Prophet ﷺ (Musnad Ahmad 17296, graded sound)"
+    },
+    {
+     "ar": "اقْرَأْ بِهِمَا كُلَّمَا نِمْتَ وَكُلَّمَا قُمْتَ",
+     "en": "Recite them every time you sleep and every time you get up.",
+     "by": "The Prophet ﷺ (Musnad Ahmad 17296, graded sound)"
+    }
+   ],
+   "kid": "Uqbah used to walk in front and lead the Prophet's ﷺ mount. On a mountain path the Prophet ﷺ said: {q} Uqbah felt shy to ride the Prophet's ﷺ own mount. When he was asked again, he did as he was told. The Prophet ﷺ got down, and Uqbah rode for a little while. Then the Prophet ﷺ taught him two surahs, al-Falaq and an-Nas. He said: {q}",
+   "adult": "Uqbah was leading the Prophet's ﷺ mount along a mountain path when he was asked: {q} He felt it was too great a thing to ride there. Asked a second time, he feared that saying no would be disobeying. So the Prophet ﷺ got down and Uqbah rode for a short while. When the Prophet ﷺ was riding again, he taught him al-Falaq and an-Nas, and then led the prayer with them. Passing by Uqbah, he asked how he had found them, and said: {q}",
+   "word": [
+    "Mount",
+    "An animal that a person rides."
+   ],
+   "think": "When could you let someone else have a turn?",
+   "pg": ""
+  },
+  {
+   "v": 5,
+   "when": "In those years",
+   "title": "Two surahs like no others",
+   "art": "hd_dawn",
+   "ssrc": "Sahih Muslim 814; Musnad Ahmad 17455; Sunan Abi Dawud 1462",
+   "quotes": [
+    {
+     "ar": "أَلَمْ تَرَ آيَاتٍ أُنْزِلَتِ اللَّيْلَةَ لَمْ يُرَ مِثْلُهُنَّ قَطُّ",
+     "en": "Have you not seen verses that were sent down tonight? The like of them has never been seen.",
+     "by": "The Prophet ﷺ (Sahih Muslim 814)"
+    },
+    {
+     "ar": "لَنْ تَقْرَأَ شَيْئًا أَبْلَغَ عِنْدَ اللهِ مِنْ قُلْ أَعُوذُ بِرَبِّ الْفَلَقِ",
+     "en": "You will not recite anything that reaches further with Allah than \"Say: I seek refuge with the Lord of the daybreak\".",
+     "by": "The Prophet ﷺ (Musnad Ahmad 17455, graded sound)"
+    }
+   ],
+   "kid": "The Prophet ﷺ told Uqbah about al-Falaq and an-Nas: {q} Another time Uqbah asked him for a long surah. The Prophet ﷺ said: {q} A short surah can be very great!",
+   "adult": "Sahih Muslim has these words of his about al-Falaq and an-Nas: {q} In Sunan Abi Dawud the Prophet ﷺ saw that Uqbah was not very excited by two such short surahs, so he led the dawn prayer with them, and turned to ask him what he thought now. Another time Uqbah followed him as he rode, put his hand on his foot, and asked to be taught Surat Hud or Surat Yusuf. He was told: {q}",
+   "word": [
+    "Refuge",
+    "A safe place."
+   ],
+   "think": "When do you recite al-Falaq and an-Nas?",
+   "pg": ""
+  },
+  {
+   "v": 7,
+   "when": "In Madinah (the year is not told)",
+   "title": "One little goat was left",
+   "art": "nm_sheep",
+   "ssrc": "Sahih al-Bukhari 2300",
+   "quotes": [
+    {
+     "ar": "ضَحِّ أَنْتَ",
+     "en": "Sacrifice it yourself.",
+     "by": "The Prophet ﷺ (Sahih al-Bukhari 2300)"
+    }
+   ],
+   "kid": "The Prophet ﷺ gave Uqbah some sheep to share out among the Companions. He gave them all out. One young goat was left. He did not just keep it. He told the Prophet ﷺ, who said: {q}",
+   "adult": "The Prophet ﷺ trusted him with a flock to share out among the Companions for the sacrifice. When it was done, one young goat was left. Uqbah did not decide for himself, but told the Prophet ﷺ about it. He said: {q}",
+   "word": [
+    "Trust",
+    "When people know that you will do the right thing."
+   ],
+   "think": "What do you do when something is left over?",
+   "pg": ""
+  },
+  {
+   "v": 8,
+   "when": "In Madinah (the year is not told)",
+   "title": "Three pieces of advice",
+   "art": "halaqa",
+   "ssrc": "Musnad Ahmad 17452",
+   "quotes": [
+    {
+     "ar": "صِلْ مَنْ قَطَعَكَ، وَأَعْطِ مَنْ حَرَمَكَ، وَاعْفُ عَمَّنْ ظَلَمَكَ",
+     "en": "Join with the one who cuts you off, give to the one who keeps things from you, and forgive the one who wrongs you.",
+     "by": "The Prophet ﷺ (Musnad Ahmad 17452, graded good)"
+    },
+    {
+     "ar": "فَمَا أَتَتْ عَلَيَّ لَيْلَةٌ إِلَّا قَرَأْتُهُنَّ فِيهَا",
+     "en": "No night has come to me without my reciting them in it.",
+     "by": "Uqbah (Musnad Ahmad 17452, graded good)"
+    }
+   ],
+   "kid": "One day the Prophet ﷺ met Uqbah and gave him advice: {q} He also told him to take care of his tongue, and to recite al-Ikhlas, al-Falaq and an-Nas every night. Did Uqbah do it? He said: {q}",
+   "adult": "The Prophet ﷺ met him and said: {q} Another time he told him to control his tongue, to weep over his mistakes, and to be content in his own home. A third time he told him to let no night pass without al-Ikhlas, al-Falaq and an-Nas. Uqbah said: {q}",
+   "word": [
+    "Forgive",
+    "To stop being angry with someone who hurt you."
+   ],
+   "think": "Who could you be kind to, even if they were not kind to you?",
+   "pg": ""
+  },
+  {
+   "v": 11,
+   "when": "Near the end of the Prophet's ﷺ life",
+   "title": "The last look",
+   "art": "ar_uhud",
+   "ssrc": "Sahih al-Bukhari 4042",
+   "quotes": [
+    {
+     "ar": "وَإِنَّ مَوْعِدَكُمُ الْحَوْضُ، وَإِنِّي لَأَنْظُرُ إِلَيْهِ مِنْ مَقَامِي هَذَا",
+     "en": "Your meeting place is the Pool, and I am looking at it from where I stand now.",
+     "by": "The Prophet ﷺ (Sahih al-Bukhari 4042)"
+    },
+    {
+     "ar": "فَكَانَتْ آخِرَ نَظْرَةٍ نَظَرْتُهَا إِلَى رَسُولِ اللهِ",
+     "en": "It was the last look I had at the Messenger of Allah ﷺ.",
+     "by": "Uqbah (Sahih al-Bukhari 4042)"
+    }
+   ],
+   "kid": "The Prophet ﷺ prayed for those who had died at Uhud. It was as if he was saying goodbye. Then he stood up in front of the people and said: {q} Uqbah never forgot that day. He said: {q}",
+   "adult": "Eight years after Uhud, the Prophet ﷺ prayed for those who had died there, like someone saying goodbye to the living and the dead. Then he went up to the pulpit and said that he would go ahead of them: {q} He did not fear that they would worship others beside Allah, but that they would compete with each other for the things of this world. Uqbah said: {q}",
+   "word": [
+    "The Pool",
+    "The Prophet's ﷺ pool on the Day of Rising, where his people will meet him."
+   ],
+   "think": "What would you like to ask the Prophet ﷺ?",
+   "pg": ""
   },
   {
    "v": 14,
-   "when": "About 3 AH to 14 AH (worked out: Uhud, then the opening of Damascus)",
-   "pg": "305",
-   "title": "Eight days to Madinah",
+   "when": "After the opening of Damascus",
+   "title": "From Friday to Friday",
    "art": "sz_damascus",
-   "kid": "As for striving for Allah, it is enough to know that Uqbah fought beside the Prophet ﷺ at Uhud and the battles after it. He was one of the bravest of those brave fighters who did great things on the day Damascus was opened. Abu Ubaydah ibn al-Jarrah rewarded him by sending him to Madinah to give Umar ibn al-Khattab the good news of the victory. Uqbah travelled for eight days and nights without stopping, from one Friday to the next, until he gave Umar the great news.",
-   "adult": "As for the field of jihad, it is enough for us to know that Uqbah ibn Amir al-Juhani was present with the Messenger of Allah ﷺ at Uhud and the battles after it, and that he was one of the fierce, brave champions who did their very best on the day of the opening of Damascus. Abu Ubaydah ibn al-Jarrah rewarded him for his effort by sending him as a bringer of good news to Umar ibn al-Khattab in Madinah, to give him the good news of the opening. He spent eight days and their nights, from Friday to Friday, travelling fast without stopping, until he gave al-Faruq the good news of the great opening.",
-   "word": [
-    "Bashir",
-    "A bringer of good news."
+   "ssrc": "al-Mustadrak 641; Siyar 2/467",
+   "quotes": [
+    {
+     "ar": "خَرَجْتُ مِنَ الشَّامِ إِلَى الْمَدِينَةِ يَوْمَ الْجُمُعَةِ، فَدَخَلْتُ الْمَدِينَةَ يَوْمَ الْجُمُعَةِ",
+     "en": "I left Sham for Madinah on a Friday, and I came into Madinah on a Friday.",
+     "by": "Uqbah (al-Mustadrak 641, graded sound)"
+    }
    ],
-   "think": "Uqbah travelled eight days without stopping to bring good news. How can we be people who bring good news to others?"
+   "kid": "After the Prophet ﷺ died, Uqbah went with the army to Sham. When the great city of Damascus was opened, he carried the news to Umar in Madinah. It was a very long way. He said: {q}",
+   "adult": "When Abu Bakr called people to go to Sham, Uqbah went out, and was there as its cities were opened. al-Dhahabi says that it was he who brought Umar the news of the opening of Damascus. Uqbah said of a journey to Umar: {q}",
+   "word": [
+    "Sham",
+    "The land of Syria and the countries around it."
+   ],
+   "think": "What good news could you take to someone?",
+   "pg": ""
   },
   {
-   "v": 44,
-   "when": "About 44 AH to 47 AH (worked out: Mu'awiyah's time; the book gives no year)",
-   "pg": "305–306",
-   "title": "Governor of Egypt",
-   "art": "uq_nile",
-   "kid": "Uqbah was also one of the commanders of the Muslim armies that opened Egypt. Mu'awiyah ibn Abi Sufyan, the leader of the believers, rewarded him by making him governor of Egypt for three years, and then sent him to fight at the island of Rhodes in the Mediterranean Sea. Uqbah loved striving for Allah so much that he learned the hadiths about it by heart and was especially known for telling them to the Muslims. He also kept practising archery, so that whenever he wanted to relax, he relaxed by shooting arrows.",
-   "adult": "Then he was one of the commanders of the Muslim armies that opened Egypt, and the Commander of the Believers Mu'awiyah ibn Abi Sufyan rewarded him by making him its governor for three years, then sent him to campaign at the island of Rhodes in the Mediterranean Sea. Uqbah ibn Amir al-Juhani's love of jihad was such that he took into his heart the hadiths about jihad and was especially known for narrating them to the Muslims, and that he kept up archery practice so that, whenever he wanted to amuse himself, he amused himself with shooting.",
-   "word": [
-    "Rimaya",
-    "Archery: shooting arrows with a bow."
+   "v": 15,
+   "when": "In the time of Umar (the year is not told)",
+   "title": "Umar wept",
+   "art": "ms_books",
+   "ssrc": "Siyar 2/448; al-Riqqah wa al-Buka' 76",
+   "quotes": [
+    {
+     "ar": "كَانَ مِنْ أَحْسَنِ النَّاسِ صَوْتاً بِالقُرْآنِ",
+     "en": "He had one of the most beautiful voices for the Qur'an.",
+     "by": "Abu Abd al-Rahman al-Hubuli, as it is told (Siyar 2/448)"
+    },
+    {
+     "ar": "اعْرِضْ عَلَيَّ",
+     "en": "Recite to me.",
+     "by": "Umar, as it is told (Siyar 2/448)"
+    }
    ],
-   "think": "Even when he relaxed, Uqbah practised something useful. What useful thing could you do for fun?"
+   "kid": "People loved to hear Uqbah recite. {q} It is told that Umar said to him: {q} Uqbah recited, and Umar wept.",
+   "adult": "Uqbah was a scholar and a teacher of the Qur'an. It is told of him: {q} Umar said to him: {q} He recited Surat at-Tawbah, and Umar wept hard. It is told that Umar said he had not thought that it had been sent down. al-Dhahabi explains that Uqbah recited it so beautifully that it was as if Umar had never heard it before.",
+   "word": [
+    "Recite",
+    "To read the Qur'an aloud, with care."
+   ],
+   "think": "Whose recitation do you love to hear?",
+   "pg": ""
+  },
+  {
+   "v": 47,
+   "when": "In Egypt, about 44 to 47 AH",
+   "title": "A visitor from Madinah",
+   "art": "uq_nile",
+   "ssrc": "al-Mustadrak 5969; Musnad Ahmad 17454",
+   "quotes": [
+    {
+     "ar": "مَنْ سَتَرَ مُؤْمِنًا فِي الدُّنْيَا عَلَى عَوْرَةٍ سَتَرَهُ اللهُ يَوْمَ الْقِيَامَةِ",
+     "en": "Whoever covers a fault of a believer in this world, Allah will cover him on the Day of Rising.",
+     "by": "The Prophet ﷺ, told by Uqbah (Musnad Ahmad 17454; these words are sound through other chains)"
+    }
+   ],
+   "kid": "Uqbah went to live in Egypt, by the river Nile, and became its governor. It is told that Abu Ayyub rode all the way from Madinah just to ask him about one saying of the Prophet ﷺ. Uqbah told him: {q} Then Abu Ayyub turned round and rode home!",
+   "adult": "Uqbah was there when Egypt was opened, built a house there, and was made its governor in 44 AH, for about three years. It is told, with a broken chain, that Abu Ayyub came to him from Madinah to ask about one hadith, because only the two of them were left who had heard it. Uqbah said: {q} Then Abu Ayyub went back, without even unpacking his camel.",
+   "word": [
+    "Governor",
+    "The leader of a land."
+   ],
+   "think": "How can you keep a friend's mistake private?",
+   "pg": ""
+  },
+  {
+   "v": 50,
+   "when": "In his old age",
+   "title": "An old man and his bow",
+   "art": "sd_bows",
+   "ssrc": "Sahih Muslim 1918 and 1919",
+   "quotes": [
+    {
+     "ar": "سَتُفْتَحُ عَلَيْكُمْ أَرَضُونَ. وَيَكْفِيكُمُ اللَّهُ. فَلَا يَعْجِزُ أَحَدُكُمْ أَنْ يَلْهُوَ بِأَسْهُمِهِ",
+     "en": "Lands will be opened to you, and Allah will be enough for you. So let none of you fail to play with his arrows.",
+     "by": "The Prophet ﷺ, told by Uqbah (Sahih Muslim 1918)"
+    }
+   ],
+   "kid": "Uqbah was old now, but he still practised with his bow. He walked up and down between two targets. A man said that it must be hard for him. Uqbah said he did it because of what he had heard from the Prophet ﷺ. This is one thing he heard: {q}",
+   "adult": "A man saw him going back and forth between two targets and said that he was old, and that it was hard for him. Uqbah answered that he would not put himself to it but for words he had heard from the Messenger of Allah ﷺ: that whoever learns archery and then leaves it has done wrong. He also passed on these words: {q}",
+   "word": [
+    "Archery",
+    "Shooting with a bow and arrows."
+   ],
+   "think": "What skill do you want to keep practising?",
+   "pg": ""
   },
   {
    "v": 58,
-   "when": "About 58 AH (the timeline's date; the book gives no year)",
-   "pg": "306",
-   "title": "Three pieces of advice",
-   "art": "sd_bows",
+   "when": "In Egypt, 58 AH",
+   "title": "His last advice",
+   "art": "jh_book",
+   "ssrc": "al-Mu'jam al-Kabir of al-Tabarani 17/268; Musnad Ahmad 17337; Tarikh al-Islam 4/272–273",
    "quotes": [
     {
-     "ar": "يا بني، إني أنهاكم عن ثلاث فاحتفظوا بهن: لا تقبلوا الحديث عن رسول الله ﷺ إلا من ثقة، ولا تستدينوا ولو لبستم العباء، ولا تكتبوا شعراً فتشغلوا به قلوبكم عن القرآن",
-     "en": "My sons, I forbid you three things, so keep to them: do not accept a hadith of the Messenger of Allah ﷺ except from someone trustworthy; do not get into debt, even if you have to wear rough cloaks; and do not write poetry and let it distract your hearts from the Qur'an.",
-     "by": "Uqbah ibn Amir, to his sons"
+     "ar": "وَلَا تَدَّيَّنُوا وَإِنْ لَبِسْتُمُ الْعَبَاءَ، وَلَا تَكْتُبُوا شِعْرًا تُشْغِلُوا بِهِ قُلُوبَكُمْ عَنِ الْقُرْآنِ",
+     "en": "Do not take on debts, even if you have to wear rough cloaks. And do not write poetry that keeps your hearts busy and away from the Qur'an.",
+     "by": "Uqbah, to his sons, as it is told (al-Tabarani 17/268)"
     }
    ],
-   "kid": "When Uqbah was ill with his last illness in Egypt, he gathered his sons and gave them his advice: {q} When he died, they buried him on the slope of the Muqattam hills. Then they went through what he had left behind, and found more than seventy bows, each with its bow case and arrows. He had asked for them to be given to people striving in the way of Allah. May Allah make the face of the reciter, scholar and fighter Uqbah ibn Amir al-Juhani shine, and reward him with the best reward for Islam and the Muslims.",
-   "adult": "When Uqbah ibn Amir al-Juhani fell ill with the illness of his death, in Egypt, he gathered his sons and advised them, saying: {q} When death came to him, they buried him on the slope of al-Muqattam, then went back to his estate to go through it. They found he had left more than seventy bows, with each bow a horn case and arrows, and he had instructed that they be given in the way of Allah. May Allah make the face of the reciter, scholar and fighter Uqbah ibn Amir al-Juhani shine, and reward him with the best reward for Islam and the Muslims.",
+   "kid": "When he was dying, it is told that Uqbah gave his sons some advice. He told them to take the Prophet's ﷺ words only from people they could trust. Then he said: {q} He left many bows, to be used for the sake of Allah. He also left a Qur'an that he had written out with his own hand.",
+   "adult": "It is told that on his deathbed he told his sons to accept a hadith of the Messenger of Allah ﷺ only from someone trustworthy, and then said: {q} It is told that he left more than sixty or seventy bows, each with its arrows, to be used in the way of Allah. He was buried at al-Muqattam. Nearly three hundred years later the historian Ibn Yunus saw in Egypt a Qur'an with words at the end saying that Uqbah ibn Amir had written it with his own hand.",
    "word": [
-    "Wasiyya",
-    "Advice given before someone dies, or instructions for after they die."
+    "Debt",
+    "Money that you must pay back."
    ],
-   "think": "Uqbah warned his sons to check that a hadith comes from someone trustworthy. Why is that so important?"
+   "think": "What good thing would you like to leave for others?",
+   "pg": ""
   }
  ],
  "lessons": [
   {
-   "t": "Choose the best company",
-   "d": "Uqbah left his sheep to be near the Prophet ﷺ."
+   "t": "Go and learn",
+   "d": "He did not want to miss what his friends were hearing."
   },
   {
-   "t": "Recite al-Falaq and an-Nas",
-   "d": "Every time you sleep and every time you wake."
+   "t": "Two verses are a treasure",
+   "d": "They are better than two fine camels."
   },
   {
-   "t": "Love the Qur'an",
-   "d": "His beautiful recitation made Umar cry."
+   "t": "Recite the short surahs",
+   "d": "He recited al-Ikhlas, al-Falaq and an-Nas every night."
   },
   {
-   "t": "Use your free time well",
-   "d": "Even for fun, he practised archery."
+   "t": "Forgive",
+   "d": "The Prophet ﷺ told him to forgive the one who wrongs him."
   },
   {
-   "t": "Check where knowledge comes from",
-   "d": "Only accept a hadith from someone trustworthy."
+   "t": "Keep practising",
+   "d": "He still used his bow when he was old."
   }
  ],
  "quiz": [
   {
-   "q": "What was Uqbah doing when the Prophet ﷺ arrived in Madinah?",
+   "q": "What was Uqbah looking after when he heard that the Prophet ﷺ had come?",
    "o": [
-    "Trading",
-    "Looking after his sheep in the desert",
-    "Travelling to Sham",
-    "Sleeping"
-   ],
-   "a": 1,
-   "why": "He had taken his sheep out to graze in a time of famine."
-  },
-  {
-   "q": "Which two suras did the Prophet ﷺ teach Uqbah?",
-   "o": [
-    "Al-Falaq and an-Nas",
-    "Al-Fatihah and al-Ikhlas",
-    "Yasin and al-Mulk",
-    "Al-Kahf and Maryam"
-   ],
-   "a": 0,
-   "why": "He said: recite them every time you sleep and every time you wake."
-  },
-  {
-   "q": "Why did Umar cry when Uqbah recited?",
-   "o": [
-    "He was sad about news",
-    "He was ill",
-    "Uqbah's recitation of the Qur'an moved him",
-    "He was tired"
+    "A shop",
+    "A garden",
+    "A few sheep",
+    "A well"
    ],
    "a": 2,
-   "why": "Uqbah had one of the most beautiful voices."
+   "why": "It is told that he left them and went to Madinah."
   },
   {
-   "q": "Which land did Uqbah become governor of?",
+   "q": "How many gates of Paradise are in the hadith that Umar told him?",
+   "o": [
+    "Eight",
+    "Two",
+    "Five",
+    "Twelve"
+   ],
+   "a": 0,
+   "why": "Sahih Muslim tells it."
+  },
+  {
+   "q": "Which two surahs did he learn on a journey?",
+   "o": [
+    "Hud and Yusuf",
+    "Al-Kahf and Maryam",
+    "Ya-Sin and al-Mulk",
+    "Al-Falaq and an-Nas"
+   ],
+   "a": 3,
+   "why": "He was told to recite them when he slept and when he got up."
+  },
+  {
+   "q": "What did he do with the young goat that was left?",
+   "o": [
+    "He sold it",
+    "He told the Prophet ﷺ about it",
+    "He hid it",
+    "He let it go"
+   ],
+   "a": 1,
+   "why": "Then the Prophet ﷺ told him to sacrifice it himself."
+  },
+  {
+   "q": "Which land was he governor of?",
    "o": [
     "Yemen",
     "Iraq",
-    "Sham",
-    "Egypt"
+    "Egypt",
+    "Persia"
    ],
-   "a": 3,
-   "why": "Mu'awiyah made him governor for three years."
-  },
-  {
-   "q": "What did Uqbah leave behind when he died?",
-   "o": [
-    "More than seventy bows, to be given in the way of Allah",
-    "Lots of gold",
-    "A palace",
-    "Nothing"
-   ],
-   "a": 0,
-   "why": "He asked for them to be given to people striving for Allah."
+   "a": 2,
+   "why": "He became its governor in 44 AH."
   }
  ],
  "order": [
   {
-   "t": "Twelve shepherds",
+   "t": "He left his sheep",
    "y": "About 1 AH"
   },
   {
-   "t": "Two suras like no others",
-   "y": "In Madinah"
+   "t": "The last look",
+   "y": "Near the end of the Prophet's ﷺ life"
   },
   {
-   "t": "Eight days to Madinah",
-   "y": "Damascus opened"
+   "t": "From Friday to Friday",
+   "y": "After Damascus was opened"
   },
   {
-   "t": "Governor of Egypt",
-   "y": "In Mu'awiyah's time"
+   "t": "A visitor from Madinah",
+   "y": "In Egypt"
   },
   {
-   "t": "Three pieces of advice",
-   "y": "At the end"
+   "t": "His last advice",
+   "y": "58 AH"
   }
  ],
  "orderShow": [
-  2,
+  3,
+  1,
   4,
   0,
-  3,
-  1
+  2
  ]
 }

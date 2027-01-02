@@ -6,297 +6,427 @@
  "died": 22,
  "noAge": true,
  "rad": "رضي الله عنه",
- "pages": "238–253",
+ "src": "From Musnad Ahmad, Sahih Muslim, al-Musannaf of Abd al-Razzaq, the Sira of Ibn Hisham, al-Maghazi of al-Waqidi and Siyar A'lam al-Nubala",
+ "tnote": "Written from the classical books, in simple words: Musnad Ahmad (15330 and 15332), Sahih Muslim (2613), al-Musannaf of Abd al-Razzaq (18303 and 18304), the Sira of Ibn Hisham (volume 1, pages 519–520), al-Maghazi of al-Waqidi (volume 3, page 1005), the Tafsir of al-Tabari (volume 11, pages 569–576), al-Tabaqat of Ibn Sa'd (volume 4, pages 277–278), al-Isti'ab (volume 3, pages 1215–1216), al-Isabah (volume 4, pages 596–597) and Siyar A'lam al-Nubala (volume 2, pages 103–105 and 557–562). The report about the people in the sun is sound. The story of his stepfather comes from Urwah, Ibn Sirin, Ibn Ishaq and al-Waqidi, who did not see it. The books also name other people for the verse (al-Tawbah 9:74), and al-Tabari says we cannot be sure. Some scholars say the boy and the governor were two different men; many say they were one. The well-known story that he walked from Homs to Madinah with only a bag and a bowl is not told here, because its chains are very weak and al-Dhahabi rejected it. No book we read gives the year he was born or died. Some say he died under Umar, some under Uthman, and some under Mu'awiyah.",
  "cover": {
-  "art": "ur_cover",
-  "kid": "Meet Umayr ibn Sa'd al-Ansari! He lost his father when he was little, and grew up poor. As a boy, he did something very brave and very hard for the sake of Allah. As a man, he became governor of Homs, and came back with nothing but a bag, a bowl and a water skin. Umar ibn al-Khattab said about him: {q} Come and follow his story, one scene at a time.",
-  "adult": "At the head of the chapter are the words of Umar ibn al-Khattab: {q} The book gives no year for his birth or his death, so this story does not show his age.",
+  "art": "si_homs",
+  "quotes": [],
+  "kid": "Meet Umayr ibn Sa'd! As a boy, he told the truth when it was very hard. When he grew up, he became a governor who listened. Come and follow his story.",
+  "adult": "Umayr ibn Sa'd was of al-Aws in Madinah. He is remembered for telling a hard truth as a boy, for his simple life, and for governing in al-Sham under Umar.",
   "facts": [
    "Of the Ansar, from al-Aws",
-   "A brave, honest boy",
+   "An orphan raised by his stepfather",
    "Governor of Homs for Umar",
-   "Book pages 238–253"
-  ],
-  "quotes": [
-   {
-    "ar": "عمير بن سعد نسيج وحده",
-    "en": "Umayr ibn Sa'd is one of a kind.",
-    "by": "Umar ibn al-Khattab"
-   }
+   "Known for his simple life"
   ]
  },
  "scenes": [
   {
    "v": 2,
-   "when": "About 1 BH to 8 AH (worked out: before Tabuk; the book gives no year)",
-   "pg": "238–239",
+   "when": "In Madinah. The year is not known",
    "title": "A kind stepfather",
    "art": "sa_garden",
-   "kid": "Umayr ibn Sa'd tasted being an orphan and being poor from when he was very small. His father died without leaving him any money. But his mother soon married a rich man of the tribe of al-Aws called al-Julas ibn Suwayd, who took care of her son Umayr. Al-Julas was so kind and caring to Umayr that the boy almost forgot he was an orphan. Umayr loved al-Julas like a father, and al-Julas loved Umayr like his own son. The older Umayr grew, the more al-Julas loved and admired him, because he could see how clever, good, honest and trustworthy he was in everything he did. Umayr became Muslim when he was still a young boy, not much older than ten. Faith found an empty place in his fresh heart and settled there. Even though he was young, he never missed a prayer behind the Prophet ﷺ, and his mother was overjoyed every time she saw him going to or coming from the mosque, sometimes with her husband and sometimes on his own.",
-   "adult": "The boy Umayr ibn Sa'd al-Ansari drank the cup of being an orphan and of poverty from the softness of his nails (from early childhood). His father went to his Lord without leaving him wealth or a provider. But his mother soon married a rich man of al-Aws called al-Julas ibn Suwayd, who took care of her son Umayr and took him to himself. Umayr found such kindness, good care and gentleness from al-Julas that it made him forget he was an orphan. Umayr loved al-Julas with a son's love for his father, and al-Julas was devoted to Umayr with a father's devotion to his child. Whenever Umayr grew and became a young man, al-Julas's love and admiration for him grew, for the signs of intelligence and nobility he saw in every one of his deeds, and the qualities of trustworthiness and truthfulness that showed in everything he did. The young Umayr ibn Sa'd became Muslim when he was small, little over ten years of age. Faith found in his fresh heart an empty place and took hold of it, and Islam found in his pure, clear soul fertile soil and spread its roots in it. Despite his young age he never fell behind in a prayer behind the Messenger of Allah ﷺ, and his mother was overjoyed whenever she saw him going to the mosque or coming back from it, sometimes with her husband and sometimes alone.",
-   "word": [
-    "Yatim",
-    "An orphan: a child whose father has died."
+   "ssrc": "al-Maghazi of al-Waqidi 3/1005; the Sira of Ibn Hisham 1/519",
+   "quotes": [
+    {
+     "ar": "فَكَانَ يَكْفُلُهُ وَيُحْسِنُ إلَيْهِ",
+     "en": "He looked after him and was good to him.",
+     "by": "al-Waqidi, as it is told (al-Maghazi 3/1005)"
+    }
    ],
-   "think": "Al-Julas was so kind to Umayr that he almost forgot he was an orphan. How can we be kind to children who have lost a parent?"
+   "kid": "Umayr's father died when he was small, and he had no money. His mother married a man named al-Julas. {q}",
+   "adult": "Umayr was an orphan with no money of his own. His mother had married al-Julas ibn Suwayd after his father's death, and Umayr grew up in his care. Al-Waqidi says of al-Julas: {q}",
+   "word": [
+    "Orphan",
+    "A child whose father has died."
+   ],
+   "think": "Who looks after you?",
+   "pg": ""
   },
   {
    "v": 9,
-   "when": "About 9 AH (the book says: the ninth year of the Hijra, the battle of Tabuk)",
-   "pg": "239–240",
-   "title": "Getting ready for Tabuk",
-   "art": "uh_jewels",
-   "kid": "Umayr's life went on calmly and happily, until Allah tested him with one of the hardest tests a young boy could face. In the ninth year after the Hijra, the Prophet ﷺ announced that he was going to fight the Romans at Tabuk, and told the Muslims to get ready. Usually the Prophet ﷺ did not say where he was going, but this time he did, because the journey was so long, the hardship so great, and the enemy so strong. It was summer, the heat was fierce, and the dates were ripening, so people wanted to stay at home in the shade. But the Muslims answered their Prophet ﷺ and got ready. The hypocrites, though, tried to make people lose heart, spread doubts, and mocked the Prophet ﷺ in their private meetings. One day Umayr came home from the mosque full of the wonderful things he had seen. Women of the Muhajirun and the Ansar had taken off their jewellery and put it in front of the Prophet ﷺ to help the army. He had seen Uthman ibn Affan bring a bag of a thousand gold dinars. He had seen Abd al-Rahman ibn Awf carry two hundred uqiyas of gold on his shoulder. He had even seen a man offering his own bed for sale to buy a sword to fight with for Allah.",
-   "adult": "The life of the boy Umayr ibn Sa'd went on in this calm, peaceful way, its clearness disturbed by nothing, until Allah willed to expose this boy close to manhood to one of the hardest of trials and test him with a test that seldom comes to a boy of his age. In the ninth year of the Hijra the Messenger ﷺ announced his resolve to fight the Romans at Tabuk, and ordered the Muslims to prepare. When he wanted to make a campaign, he would not usually state it openly, and would give the impression of a direction other than the one he intended, except at the battle of Tabuk, which he made clear to people, because of the distance, the great hardship and the strength of the enemy, so that people would be clear about their affair and prepare its equipment. Though summer had come, the heat had grown fierce, the fruits had ripened and the shade had become pleasant, and though souls had settled into rest and slackness, the Muslims answered the call of their Prophet and began to prepare. But a group of the hypocrites began weakening resolve, stirring doubts, mocking the Messenger ﷺ and letting out in their private gatherings words that revealed their disbelief. One of these days that came before the army set off, the boy Umayr ibn Sa'd went back to his house after praying in the mosque, his soul filled with a set of radiant pictures of the Muslims' giving and sacrifice that he had seen with his eyes and heard with his ears. He had seen the women of the Muhajirun and the Ansar coming to the Messenger of Allah ﷺ, taking off their jewellery and throwing it before him, to equip the army fighting in the way of Allah. He had seen with his own eyes Uthman ibn Affan coming with a bag of a thousand gold dinars and giving it to the Prophet ﷺ, and Abd al-Rahman ibn Awf carrying on his shoulder two hundred uqiyas of gold and throwing them before the noble Prophet. And he had even seen a man offering his bed for sale, to buy with its price a sword to fight with in the way of Allah.",
+   "when": "The time of Tabuk, 9 AH",
+   "title": "The call to Tabuk",
+   "art": "ar_tabuk",
+   "ssrc": "al-Tabaqat of Ibn Sa'd 4/278; the Sira of Ibn Hisham 1/519",
+   "quotes": [],
+   "kid": "The Prophet ﷺ called the Muslims to a long, hot journey to Tabuk. It was a hard test. At this time, al-Julas said something very wrong about the message of the Prophet ﷺ. Umayr heard it.",
+   "adult": "The march to Tabuk was a hard test for everyone in Madinah. In those days al-Julas spoke words of doubt about what the Prophet ﷺ taught, and Umayr heard them. The books differ on whether al-Julas stayed behind or went on the journey.",
    "word": [
-    "Sadaqa",
-    "Charity: giving to help, for the sake of Allah."
+    "Test",
+    "Something hard that shows what we are like."
    ],
-   "think": "The Muslims gave even their jewellery and beds to help. What could you give to help others?"
+   "think": "What is a hard thing you have had to do?",
+   "pg": ""
   },
   {
    "v": 9,
-   "when": "About 9 AH",
-   "pg": "240–242",
-   "title": "A terrible thing to hear",
+   "when": "The time of Tabuk, 9 AH",
+   "title": "A very hard choice",
    "art": "ah_door",
+   "ssrc": "The Sira of Ibn Hisham 1/519–520",
    "quotes": [
     {
-     "ar": "والله يا جلاس ما كان على ظهر الأرض أحد بعد محمد بن عبد الله أحب إلي منك، فأنت آثر الناس عندي، وأجلهم يداً علي، ولقد قلت مقالة إن ذكرتها فضحتك، وإن أخفيتها خنت أمانتي وأهلكت نفسي وديني، وقد عزمت على أن أمضي إلى رسول الله ﷺ وأخبره بما قلت، فكن على بينة من أمرك",
-     "en": "By Allah, Julas, after Muhammad ibn Abdullah there is no one on earth dearer to me than you. You are the person I love most, and the one who has done me the most good. But you have said something that, if I tell it, will shame you; and if I hide it, I will have betrayed my trust and ruined myself and my religion. I have decided to go to the Messenger of Allah ﷺ and tell him what you said. So be clear about where you stand.",
-     "by": "Umayr ibn Sa'd, to al-Julas"
+     "ar": "وَاَللَّهِ يَا جُلَاسُ، إنَّكَ لَأَحَبُّ النَّاسِ إلَيَّ، وَأَحْسَنُهُمْ عِنْدِي يَدًا",
+     "en": "By Allah, Julas, you are the dearest of people to me, and the kindest of them to me.",
+     "by": "Umayr, as it is told (Ibn Hisham 1/519)"
+    },
+    {
+     "ar": "وَلَقَدْ قُلْتَ مَقَالَةً لَئِنْ رَفَعْتُهَا عَلَيْكَ لَأَفْضَحَنَّكَ، وَلَئِنْ صَمَتُّ عَلَيْهَا لَيَهْلِكَنَّ دِينِي، وَلَإِحْدَاهُمَا أَيْسَرُ عَلَيَّ مِنْ الْأُخْرَى",
+     "en": "But you have said something. If I report it, I will shame you. If I keep silent about it, my faith will be ruined. And one of the two is easier for me than the other.",
+     "by": "Umayr, as it is told (Ibn Hisham 1/519–520)"
     }
    ],
-   "kid": "Umayr told al-Julas all about these wonderful things, as if he wanted to stir up his stepfather's courage. He noticed that al-Julas was slow to get ready to go with the Prophet ﷺ, even though he was rich. He also told him about the poor believers who had come to the Prophet ﷺ asking to join the army, and had to be turned away because there was nothing for them to ride; they left with tears pouring from their eyes. But as soon as al-Julas heard this, he said something that shocked the young believer: If Muhammad is telling the truth about being a prophet, then we are worse than donkeys! Umayr was stunned. He could not believe that a man as wise and grown-up as al-Julas could say something that throws a person out of faith in one go. Umayr's clever mind started working out what to do. He saw that keeping quiet would be betraying Allah and His Messenger ﷺ and harming Islam. But he also saw that telling it would be like turning against the man who had been a father to him and taken him in. He had to choose between two very bitter things, and he chose quickly. He turned to al-Julas and said: {q}",
-   "adult": "Umayr began going over these wonderful, unique pictures, and was amazed at al-Julas's slowness in preparing to set off with the Messenger ﷺ, and his delay in giving despite his ability and his wealth. As if Umayr wanted to stir al-Julas's resolve and awaken his zeal, he began telling him what he had heard and seen, especially the news of those believers who had come to the Messenger of Allah ﷺ in eagerness to be joined to the army fighting in the way of Allah, and the Prophet turned them back because he could not find riding animals to carry them, and they went away with their eyes overflowing with tears, sad that they could not find a way to reach their wish in jihad and fulfil their longing for martyrdom. But al-Julas had hardly heard this from Umayr before a word came from his mouth that dazed the young believer: he heard him say: if Muhammad is truthful in what he claims of prophethood, then we are worse than donkeys. Umayr was stunned by what he heard; he had not thought that a man of al-Julas's mind and age could let slip from his mouth a word like this, which takes its speaker out of faith at a stroke and puts him into disbelief by its widest door. And as precise calculating machines start working on the problems given to them, the mind of the young Umayr ibn Sa'd set to thinking about what he had to do. He saw that keeping silent about al-Julas and covering for him would be betrayal of Allah and His Messenger and harm to Islam, which the hypocrites were plotting against; and that spreading what he had heard would be disloyalty to the man who had taken the place of a father in his heart, and a bad reward for his kindness to him, for he had sheltered him from orphanhood, enriched him from poverty and made up to him the loss of his father. The young man had to choose between two things, each more bitter than the other; and how quickly he chose. He turned to al-Julas and said: {q}",
+   "kid": "Umayr loved al-Julas. He told him: {q} But he could not hide what he had heard. He said: {q}",
+   "adult": "It is told that Umayr spoke to him face to face first: {q} Then he said what troubled him: {q}",
    "word": [
-    "Amana",
-    "A trust: something you must be honest about and not hide or betray."
+    "Honest",
+    "Telling the truth."
    ],
-   "think": "Umayr loved al-Julas, but he could not hide something so wrong. Why was it so hard for him?"
+   "think": "When is it hard to tell the truth?",
+   "pg": ""
   },
   {
    "v": 9,
-   "when": "About 9 AH",
-   "pg": "242–245",
-   "title": "Allah confirmed what he heard",
-   "art": "ms_lamp",
+   "when": "The time of Tabuk, 9 AH",
+   "title": "What a good father he is to me",
+   "art": "ab_mosque",
+   "ssrc": "al-Musannaf of Abd al-Razzaq 18303",
    "quotes": [
     {
-     "ar": "ما مقالة سمعها منك عمير بن سعد؟!",
-     "en": "What is this that Umayr ibn Sa'd heard you say?!",
-     "by": "The Prophet ﷺ · from the books of Seerah; no sound hadith found"
-    },
-    {
-     "ar": "اللهم أنزل على نبيك بيان ما تكلمت به... اللهم أنزل على نبيك بيان ما تكلمت به",
-     "en": "O Allah, send down to Your Prophet the truth of what I said... O Allah, send down to Your Prophet the truth of what I said.",
-     "by": "Umayr ibn Sa'd"
-    },
-    {
-     "ar": "وفت أذنك ــ يا غلام ــ ما سمعت، وصدقك ربك",
-     "en": "Your ear heard truly, young man, and your Lord has confirmed what you said.",
-     "by": "The Prophet ﷺ · from the books of Seerah; no sound hadith found"
+     "ar": "وَلَنِعْمَ الْأَبُ هُوَ لِي",
+     "en": "And what a good father he is to me!",
+     "by": "Umayr, as it is told (al-Musannaf 18303)"
     }
    ],
-   "kid": "Umayr went to the mosque and told the Prophet ﷺ what he had heard al-Julas say. The Prophet ﷺ kept him there and sent a companion to call al-Julas. Al-Julas came, greeted the Prophet ﷺ and sat in front of him. The Prophet ﷺ asked him: {q} and told him what it was. Al-Julas said: He has lied about me, O Messenger of Allah, and made it up. I never said anything like that. The companions looked from al-Julas to Umayr and back, trying to read on their faces what was in their hearts. Some whispered: A boy who repays the man who was good to him with harm! Others said: No, he grew up obeying Allah, and his face shows he is telling the truth. The Prophet ﷺ turned to Umayr. His face had gone red, and tears were pouring down his cheeks onto his chest, and he was saying: {q} Al-Julas jumped in: What I told you is the truth, O Messenger of Allah. If you like, we can both swear an oath in front of you. As soon as he had finished swearing, everyone's eyes turned to Umayr, until the stillness of revelation came over the Prophet ﷺ. The companions knew it was revelation, and stayed perfectly still, their eyes fixed on him. Allah sent down a verse about it (Surat at-Tawbah 9:74). Al-Julas shook with fear at what he heard, and turned to the Prophet ﷺ: No, I will repent, O Messenger of Allah! Umayr told the truth, and I was one of the liars. I ask Allah to accept my repentance. Then the Prophet ﷺ turned to young Umayr, whose face was wet with tears of joy and shining with faith. He reached out and held his ear gently, and said: {q} Al-Julas came back to Islam and became a good Muslim. And whenever Umayr was mentioned, al-Julas would say: May Allah reward him with good for me. He saved me from disbelief and freed my neck from the Fire.",
-   "adult": "The young Umayr ibn Sa'd went to the mosque and told the Prophet ﷺ what he had heard from al-Julas ibn Suwayd. The Messenger ﷺ kept him with him and sent one of his companions to call al-Julas. It was only a little while before al-Julas came, greeted the Messenger of Allah ﷺ and sat before him. The Prophet ﷺ said to him: {q} and told him what he had said. He said: he has lied about me, O Messenger of Allah, and made it up; I did not utter anything of that. The Companions began moving their eyes between al-Julas and his stepson Umayr, as if they wanted to read on the pages of their faces what their chests were hiding, and they began whispering. One of those in whose hearts was sickness said: a disobedient boy who would only do harm to the one who did him good. Others said: rather, he is a boy who grew up in obedience to Allah, and the features of his face speak of his truthfulness. The Messenger ﷺ turned to Umayr and saw that his face had filled with blood and the tears were pouring from his eyes, falling on his cheeks and his chest, while he said: {q} Al-Julas came forward and said: what I mentioned to you, O Messenger of Allah, is the truth; and if you wish, we will swear oaths before you, and I swear by Allah that I did not say anything of what Umayr told you. As soon as he finished his oath, people's eyes began moving from him to Umayr ibn Sa'd, until the stillness of revelation came over the Messenger of Allah ﷺ. The Companions knew it was revelation, so they kept to their places, their limbs still, silent, their eyes fixed on the Prophet ﷺ. Here fear and alarm appeared on al-Julas, and eagerness and longing on Umayr, and all remained so until the revelation lifted from the Messenger of Allah ﷺ, and he recited the words of Allah, Majestic and Mighty (Surat at-Tawbah 9:74). Al-Julas trembled from the dread of what he heard, and his tongue nearly tied from fear; then he turned to the Messenger of Allah ﷺ and said: rather, I repent, O Messenger of Allah... rather, I repent. Umayr spoke the truth, O Messenger of Allah, and I was one of the liars. I ask Allah to accept my repentance, may I be your ransom, O Messenger of Allah. Here the Messenger ﷺ turned to the young Umayr ibn Sa'd, and tears of joy were wetting his face, shining with the light of faith. The Messenger stretched out his noble hand to his ear, held it gently and said: {q} Al-Julas returned to the fold of Islam, and his Islam was good. The Companions recognised the goodness of his state from the generosity he poured on Umayr; and whenever Umayr was mentioned, he would say: may Allah reward him with good for me, for he saved me from disbelief and freed my neck from the Fire.",
+   "kid": "Umayr was afraid to keep quiet about something so wrong. Still, he said of al-Julas: {q} Then he went and told the Prophet ﷺ.",
+   "adult": "Urwah ibn al-Zubayr tells that Umayr feared he would share in the wrong if he hid it. Even so, he said of his stepfather: {q} Then he told the Prophet ﷺ.",
    "word": [
-    "Tawba",
-    "Turning back to Allah, sorry for a wrong, and leaving it."
+    "Fair",
+    "Seeing the good in someone, even when they make a mistake."
    ],
-   "think": "Because Umayr told the truth, al-Julas repented and was saved. How can telling the truth sometimes be the kindest thing?"
+   "think": "How can you be fair to someone who did wrong?",
+   "pg": ""
   },
   {
-   "v": 20,
-   "when": "About 13 AH to 22 AH (worked out: Umar's caliphate)",
-   "pg": "246–247",
-   "title": "Justice is the gate",
-   "art": "si_homs",
+   "v": 9,
+   "when": "The time of Tabuk, 9 AH",
+   "title": "Everyone fell silent",
+   "art": "ms_dusk",
+   "ssrc": "al-Musannaf of Abd al-Razzaq 18303; the Tafsir of al-Tabari 11/569–572",
    "quotes": [
     {
-     "ar": "أيها الناس، إن الإسلام حصن منيع، وباب وثيق، وحصن الإسلام العدل وبابه الحق... فإذا دك الحصن وحطم الباب، استبيح حمى هذا الدين... وإن الإسلام ما يزال منيعاً ما اشتد السلطان... وليست شدة السلطان ضرباً بالسوط، ولا قتلاً بالسيف، ولكن قضاء بالعدل وأخذاً بالحق",
-     "en": "People, Islam is a strong fort and a sturdy gate. The fort of Islam is justice, and its gate is truth... If the fort is knocked down and the gate smashed, this religion is left open to attack... Islam stays strong as long as its ruler is strong... But a strong ruler does not mean beating with the whip or killing with the sword. It means judging with justice and taking with truth.",
-     "by": "Umayr ibn Sa'd, to the people of Homs"
+     "ar": "فَسَكَتُوا فَلَمْ يَتَحَرَّكْ أَحَدٌ",
+     "en": "They fell silent, and no one moved.",
+     "by": "Urwah ibn al-Zubayr, as it is told (al-Musannaf 18303)"
+    },
+    {
+     "ar": "فَإِنْ يَتُوبُوا يَكُ خَيْرًا لَهُمْ",
+     "en": "If they repent, it will be better for them.",
+     "by": "Allah, in the Qur'an: Surat al-Tawbah 9:74"
     }
    ],
-   "kid": "That was a bright picture of Umayr as a boy. Here is a picture of him as a man. The people of Homs used to complain a lot about their governors. Whoever came, they found faults in him and sent complaints to Umar, wishing for someone better. So Umar decided to send them a governor they could not find any fault in. He went through his men one by one, like checking arrows, and found no one better than Umayr ibn Sa'd. Umayr was leading an army in the lands near Sham at that time, freeing cities and building mosques. But Umar called him and made him governor of Homs. Umayr did not want the job, because he loved striving for Allah more than anything, but he accepted. When he reached Homs, he called people to the mosque. After the prayer he praised Allah, sent blessings on the Prophet ﷺ, and said: {q} Then he went off to do the job he had explained in his short speech.",
-   "adult": "We stood a short while ago on a unique, radiant picture from the life of the great Companion Umayr ibn Sa'd in his childhood; come now and stand on a wonderful, radiant picture from his life in his manhood. The people of Homs were very hard on their governors, and complained much about them. No governor came to them but they found faults in him, counted his sins and raised his matter to the caliph of the Muslims, hoping he would replace him with someone better. So al-Faruq resolved to send them a governor in whom they would find nothing to criticise and in whose conduct they would see no fault. He spread out his quiver of men before him and tried them, stick by stick, and found no one better than Umayr ibn Sa'd. Though Umayr was then leading his army raiding in the land of al-Jazira, in the lands of Sham, freeing cities, subduing tribes and setting up mosques in every land his feet trod, the Commander of the Believers called him and entrusted him with the governorship of Homs, and ordered him to go to it. He obeyed the order despite his dislike of it, for he preferred nothing to jihad in the way of Allah. Umayr reached Homs and called people to a congregational prayer. When the prayer was done, he addressed the people. He praised Allah and extolled Him, blessed His Prophet Muhammad, then said: {q} Then he went to his work, to carry out what he had laid down for them as a constitution in his short speech.",
+   "kid": "The Prophet ﷺ called al-Julas. Al-Julas swore that he had not said it. Then revelation came to the Prophet ﷺ. {q} The verse showed that the words had been said. It also opened a door: {q}",
+   "adult": "The Prophet ﷺ sent for al-Julas, who swore that he had not said it, while Umayr swore that he had. Then revelation came. {q} The verse spoke of people who swear they did not say a wrong thing when they did, and it left the way back open: {q} Other books link this verse to other people, and al-Tabari says we cannot be sure.",
    "word": [
-    "Adl",
-    "Justice: treating everyone fairly."
+    "Revelation",
+    "The words that Allah sent down to the Prophet ﷺ."
    ],
-   "think": "Umayr said a strong leader is fair, not cruel. What makes a leader truly strong?"
+   "think": "Why is it good that Allah lets us say sorry?",
+   "pg": ""
+  },
+  {
+   "v": 9,
+   "when": "The time of Tabuk, 9 AH",
+   "title": "Your ear was true",
+   "art": "ms_lamp",
+   "ssrc": "al-Musannaf of Abd al-Razzaq 18304",
+   "quotes": [
+    {
+     "ar": "وَفَتْ أُذُنُكَ يَا عُمَيْرُ وَصَدَّقَكَ رَبُّكَ",
+     "en": "Your ear was true, Umayr, and your Lord has shown that you told the truth.",
+     "by": "The Prophet ﷺ, as Ibn Sirin tells it (al-Musannaf 18304)"
+    }
+   ],
+   "kid": "It is told that the Prophet ﷺ took hold of Umayr's ear and said: {q}",
+   "adult": "Ibn Sirin, who lived later, tells that when the verse came down the Prophet ﷺ took hold of Umayr's ear and said: {q}",
+   "word": [
+    "True",
+    "Right, not false."
+   ],
+   "think": "How do you feel when someone believes you?",
+   "pg": ""
+  },
+  {
+   "v": 9,
+   "when": "The time of Tabuk, 9 AH",
+   "title": "Al-Julas turns back to Allah",
+   "art": "hd_dawn",
+   "ssrc": "al-Musannaf of Abd al-Razzaq 18303; the Tafsir of al-Tabari 11/576; the Sira of Ibn Hisham 1/520",
+   "quotes": [
+    {
+     "ar": "اسْتَتِبْ لِي رَبِّي، فَإِنِّي أَتُوبُ إِلَى اللَّهِ وَأَشْهَدُ لَقَدْ صَدَقَ",
+     "en": "Ask my Lord to accept my repentance, for I turn back to Allah, and I bear witness that he told the truth.",
+     "by": "al-Julas, as it is told (al-Musannaf 18303)"
+    },
+    {
+     "ar": "تَابَ فَحَسُنَتْ تَوْبَتُهُ، حَتَّى عُرِفَ مِنْهُ الْخَيْرُ وَالْإِسْلَامُ",
+     "en": "He repented, and his repentance was good, until goodness and Islam were known of him.",
+     "by": "Ibn Ishaq, as it is told (Ibn Hisham 1/520)"
+    }
+   ],
+   "kid": "Al-Julas did something brave too. He said that he was wrong: {q} And he really changed. {q}",
+   "adult": "Al-Julas did not argue any more. He said: {q} It is told that the Prophet ﷺ accepted this from him. Ibn Ishaq says: {q}",
+   "word": [
+    "Repent",
+    "To be sorry, stop, and turn back to Allah."
+   ],
+   "think": "What can you do after you make a mistake?",
+   "pg": ""
+  },
+  {
+   "v": 9,
+   "when": "Afterwards, in Madinah",
+   "title": "Still kind to each other",
+   "art": "sl_dates",
+   "ssrc": "al-Musannaf of Abd al-Razzaq 18303; al-Isti'ab 3/1215",
+   "quotes": [
+    {
+     "ar": "فَمَا سَمِعَ عُمَيْرٌ مِنَ الْجُلَاسِ شَيْئًا يَكْرَهُهُ بَعْدَهَا",
+     "en": "After that, Umayr never heard anything from al-Julas that he disliked.",
+     "by": "Ibn Sirin, as it is told (al-Musannaf 18303)"
+    }
+   ],
+   "kid": "Al-Julas went on caring for Umayr and being good to him. {q}",
+   "adult": "It is told that al-Julas had sworn to stop spending on Umayr. When he repented, he went back to looking after him, and people knew by this that his repentance was real. {q}",
+   "word": [
+    "Forgive",
+    "To stop being angry with someone who did wrong."
+   ],
+   "think": "How do you make peace after a quarrel?",
+   "pg": ""
+  },
+  {
+   "v": 14,
+   "when": "In al-Sham, about 14 AH",
+   "title": "On the road to Damascus",
+   "art": "sz_damascus",
+   "ssrc": "Siyar A'lam al-Nubala 2/557",
+   "quotes": [
+    {
+     "ar": "وَكَانَ مِمَّنْ شَهِدَ فَتْحَ دِمَشْقَ مَعَ أَبِي عُبَيْدَةَ",
+     "en": "He was one of those who were there when Damascus was opened, with Abu Ubaydah.",
+     "by": "al-Dhahabi (Siyar 2/557)"
+    }
+   ],
+   "kid": "Umayr grew up and went far away to al-Sham with the Muslims. {q}",
+   "adult": "After the Prophet ﷺ died, Umayr went to al-Sham. Al-Dhahabi says of him: {q}",
+   "word": [
+    "Al-Sham",
+    "The lands north of Arabia, around Syria today."
+   ],
+   "think": "What far place would you like to see?",
+   "pg": ""
   },
   {
    "v": 21,
-   "when": "About 13 AH to 22 AH (worked out: Umar's caliphate)",
-   "pg": "248–249",
-   "title": "Everything I own",
-   "art": "ur_cover",
+   "when": "In Homs, about 21 AH",
+   "title": "One of a kind",
+   "art": "si_homs",
+   "ssrc": "Siyar A'lam al-Nubala 2/105 and 2/559",
    "quotes": [
     {
-     "ar": "معي جرابي وضعت فيه زادي، ومعي قصعتي آكل فيها، وأغسل عليها رأسي وثيابي، ومعي قربة لوضوئي وشرابي... ثم إن الدنيا كلها ــ يا أمير المؤمنين ــ تبع لمتاعي هذا، وفضلة لا حاجة لي ولا لأحد غيري فيها",
-     "en": "I have my bag, with my food in it; my bowl, which I eat from and wash my head and clothes in; and a water skin for my wudu and my drink... And all the rest of the world, Commander of the Believers, is just extra to these things of mine, which neither I nor anyone else needs.",
-     "by": "Umayr ibn Sa'd, to Umar"
+     "ar": "كَانَ عُمَرُ مِنْ عُجْبِهِ بِعُمَيْرِ بنِ سَعْدٍ يُسَمِّيْهِ: نَسِيْجَ وَحْدِهِ",
+     "en": "Umar admired Umayr ibn Sa'd so much that he used to call him \"one of a kind\".",
+     "by": "Ibn Sirin, as it is told (Siyar 2/105)"
     }
    ],
-   "kid": "Umayr spent a whole year in Homs without writing a single letter to Umar, and without sending a single dirham or dinar to the treasury. Umar began to worry, because he was very afraid of his governors being tested by power; only the Prophet ﷺ was protected from mistakes. So he wrote to Umayr: When this letter reaches you, leave Homs and come to me, and bring the money you have collected for the Muslims. Umayr took his food bag, put his bowl and his water skin on his shoulder, took his spear, and walked all the way to Madinah. By the time he arrived, he was pale and thin, his hair was long, and he looked worn out from the journey. Umar was shocked and asked: What has happened to you, Umayr? He said: Nothing, Commander of the Believers. I am healthy, praise be to Allah, and I am carrying the whole world with me. Umar asked: What world? (He thought he had brought money for the treasury.) Umayr said: {q} Umar asked: Did you come on foot? Yes. Weren't you given an animal to ride? They did not give me one, and I did not ask. Where is the money for the treasury? I have brought nothing. Why? When I reached Homs, I gathered its good people and put them in charge of collecting, and every time they collected something, I discussed it with them and spent it on the people who needed it. Umar said to his writer: Write a new appointment for Umayr as governor of Homs. Umayr said: Never! I do not want that, and I will not work for you or anyone after you, Commander of the Believers. Then he asked permission to go to a village near Madinah where his family lived, and Umar let him go.",
-   "adult": "Umayr ibn Sa'd spent a full year in Homs without writing a letter to the Commander of the Believers, and without sending a dirham or a dinar of the Muslims' revenue to the treasury. Doubts began to circle in Umar, for he was very afraid for his governors of the trial of authority; no one was protected from error, in his eyes, except the Messenger of Allah ﷺ. He said to his writer: write to Umayr ibn Sa'd and say to him: when the letter of the Commander of the Believers reaches you, leave Homs and come to him, and bring with you what you have collected of the revenue of the Muslims. Umayr received Umar's letter. He took his food bag, carried on his shoulder his bowl and his water vessel, took his spear in his hand, left Homs and its governorship behind him, and set off walking on his feet to Madinah. Umayr had hardly reached Madinah before his colour had changed, his body grown thin, his hair long, and the hardship of travel showed on him. Umayr went in to the Commander of the Believers, Umar ibn al-Khattab, and al-Faruq was astonished at his state and said: what is wrong with you, Umayr?! He said: nothing is wrong with me, Commander of the Believers; I am healthy and well, praise be to Allah, carrying with me all the world, dragging it by its horns. He said: and what of the world do you have with you? (He thought he was carrying money for the treasury of the Muslims.) He said: {q} He said: and did you come walking?! He said: yes, Commander of the Believers. He said: were you not given, from your governorship, an animal to ride? He said: they did not give me, and I did not ask them. He said: and where is what you have brought for the treasury? He said: I have not brought anything. He said: and why?! He said: when I reached Homs, I gathered the good people of its folk and put them in charge of collecting its revenue; whenever they collected something of it, I consulted them about it, and put it in its places, and spent it on the deserving among them. Umar said to his writer: renew a contract for Umayr over the governorship of Homs. Umayr said: far from it! That is something I do not want, and I will not work for you or for anyone after you, Commander of the Believers. Then he asked permission to go to a village on the outskirts of Madinah where his family lived, and he permitted him.",
+   "kid": "When Sa'id ibn Amir died, Umar made Umayr the governor of the city of Homs. {q}",
+   "adult": "Umar made Umayr governor of Homs after the death of Sa'id ibn Amir. {q} The Arabic words mean a cloth woven on its own, with no other like it.",
    "word": [
-    "Qana'a",
-    "Being content with only what you need."
+    "Governor",
+    "A person who looks after a city or land."
    ],
-   "think": "Umayr walked all the way back, carrying only a bag, a bowl and a water skin. What did he really need?"
+   "think": "What makes you one of a kind?",
+   "pg": ""
+  },
+  {
+   "v": 21,
+   "when": "In Homs",
+   "title": "Justice is the wall",
+   "art": "mj_cover",
+   "ssrc": "al-Tabaqat of Ibn Sa'd 4/277",
+   "quotes": [],
+   "kid": "It is told that Umayr stood up and taught the people. He said that Islam is like a strong wall with a firm gate. The wall is justice, and the gate is truth.",
+   "adult": "Ibn Sa'd has a report, with a weak chain, that Umayr compared Islam to a strong wall with a firm gate: the wall is justice and the gate is truth. He said that a ruler is strong by judging with truth and being fair, not by the sword or the whip.",
+   "word": [
+    "Justice",
+    "Being fair to everyone."
+   ],
+   "think": "How can you be fair today?",
+   "pg": ""
+  },
+  {
+   "v": 21,
+   "when": "In al-Sham, under Umar",
+   "title": "Let them go",
+   "art": "kh_sun",
+   "ssrc": "Musnad Ahmad 15332; Sahih Muslim 2613",
+   "quotes": [
+    {
+     "ar": "مَنْ عَذَّبَ النَّاسَ فِي الدُّنْيَا، عَذَّبَهُ اللهُ تَبَارَكَ وَتَعَالَى",
+     "en": "Whoever hurts people in this world, Allah, Blessed and Most High, will punish him.",
+     "by": "The Prophet ﷺ, told by Hisham ibn Hakim (Musnad Ahmad 15332, graded sound)"
+    },
+    {
+     "ar": "خَلُّوا عَنْهُمْ",
+     "en": "Let them go.",
+     "by": "Umayr (Musnad Ahmad 15332, graded sound)"
+    }
+   ],
+   "kid": "Some people who were not Muslims were made to stand in the hot sun because of a tax. A Companion named Hisham saw them. He went to Umayr, the governor, and told him what the Prophet ﷺ had said: {q} Umayr listened and said at once: {q}",
+   "adult": "Hisham ibn Hakim saw people under Muslim protection made to stand in the sun over a tax. He went in to Umayr, who was in charge there, and told him that he had heard the Prophet ﷺ say: {q} Umayr did not argue. He said: {q}",
+   "word": [
+    "Listen",
+    "To hear, think, and do what is right."
+   ],
+   "think": "What do you do when someone tells you that something is wrong?",
+   "pg": ""
   },
   {
    "v": 22,
-   "when": "About 13 AH to 22 AH (worked out: Umar's caliphate)",
-   "pg": "249–252",
-   "title": "Saved for a better day",
-   "art": "ar_purses",
+   "when": "Later. The year he died is not known",
+   "title": "Remembered with love",
+   "art": "ub_sham",
+   "ssrc": "Siyar A'lam al-Nubala 2/559; al-Isabah 4/596",
    "quotes": [
     {
-     "ar": "ادخرتها لنفسي لأنتفع بها في يوم لا ينفع فيه مال ولا بنون",
-     "en": "I have saved them for myself, to benefit from them on a day when neither wealth nor children will be of any use.",
-     "by": "Umayr ibn Sa'd, to Umar"
-    }
-   ],
-   "kid": "Some time later, Umar wanted to test his friend and make sure about him. He said to a trusted man called al-Harith: Go to Umayr ibn Sa'd and stay with him as if you were a guest. If you see signs of comfort, come back. If you find him in hardship, give him these dinars. And he gave him a bag of a hundred dinars. Al-Harith reached Umayr's village. Umayr welcomed him, and asked about the Muslims and about Umar. Al-Harith stayed three nights as his guest, and each night Umayr brought out just one barley loaf. On the third day, a man of the village said to al-Harith: You have made things hard for Umayr and his family. That loaf is all they have, and they are giving it to you, though they are hungry themselves. Then al-Harith brought out the dinars and gave them to Umayr. Umayr said: What is this? The Commander of the Believers has sent it to you. Umayr said: Give it back to him with my salam, and tell him Umayr does not need it. His wife, who had heard, called out: Take it, Umayr! If you need it, you can spend it; if not, you can give it where it is needed, and there are many in need here. So al-Harith put the dinars down and left. Umayr put them in small bags, and before he slept that night he had shared them all out among those in need, especially the children of martyrs. When al-Harith got back, Umar asked what he had found, and said: What did he do with the dinars? I don't know, but I don't think he kept a single dirham for himself. So Umar wrote to Umayr: When this letter reaches you, do not put it down until you have come to me. When Umayr came, Umar welcomed him, sat him close, and asked: What did you do with the dinars, Umayr? Umayr said: What is it to you, Umar, now that you have given them away to me? Umar said: I insist that you tell me. Umayr said: {q} Umar's eyes filled with tears, and he said: I bear witness that you are one of those who put others before themselves, even when they are in great need. Then he ordered food and two garments for him. Umayr said: As for the food, we do not need it, Commander of the Believers; I left my family two measures of barley, and by the time we have eaten them, Allah will have sent us more. As for the two garments, I will take them for my wife; her dress has worn out, and she has almost nothing left to wear.",
-   "adult": "Not long after Umayr went to his village, Umar wanted to test his companion and be sure of his affair. He said to one of his trusted men, called al-Harith: go, Harith, to Umayr ibn Sa'd and stay with him as if you were a guest; if you see on him signs of good living, come back as you came; and if you find him in hard circumstances, give him these dinars. And he handed him a purse with a hundred dinars in it. Al-Harith went on until he reached Umayr's village, asked about him and was directed to him. When he met him he said: peace be upon you and the mercy of Allah. He said: and upon you be peace and the mercy of Allah and His blessings; where have you come from? He said: from Madinah. He said: how did you leave the Muslims? He said: well. He said: how is the Commander of the Believers? He said: healthy and well. He said: does he not carry out the legal punishments? He said: yes, he struck a son of his for a shameful deed he did, and he died from the beating. He said: O Allah, help Umar; I know nothing of him but great love for You. Al-Harith stayed as Umayr ibn Sa'd's guest for three nights, and each night he brought him out a barley loaf. On the third day a man of the people said to al-Harith: you have exhausted Umayr and his family; they have only this loaf, which they prefer you to have over themselves, and hunger and hardship have harmed them; if you see fit to move away from them to me, do so. At that al-Harith brought out the dinars and handed them to Umayr. He said: what is this?! He said: the Commander of the Believers sent it to you. He said: give it back to him, and give him my salam, and say to him: Umayr has no need of it. His wife cried out, for she had been listening to what went on between her husband and his guest, and said: take it, Umayr; if you need it, spend it; and if not, put it in its places, for the needy here are many. When al-Harith heard her words, he threw the dinars in front of Umayr and left. Umayr took them, put them in small bags, and did not sleep that night until he had shared them among the needy, singling out the children of the martyrs among them. Al-Harith returned to Madinah, and Umar said to him: what did you see, Harith? He said: a very hard state, Commander of the Believers. He said: did you give him the dinars? He said: yes. He said: and what did he do with them?! He said: I do not know, and I do not think he kept a single dirham of them for himself. Al-Faruq wrote to Umayr: when this letter of mine reaches you, do not put it out of your hand until you come to me. Umayr ibn Sa'd went to Madinah and went in to the Commander of the Believers, who greeted him, welcomed him and seated him near him, then said to him: what did you do with the dinars, Umayr?! He said: and what concern of yours are they, Umar, after you gave them away to me?!!! He said: I insist that you tell me what you did with them. He said: {q} Umar's eyes filled with tears, and he said: I bear witness that you are of those who prefer others above themselves, even if they are in great need. Then he ordered for him a camel-load of food and two garments. He said: as for the food, we have no need of it, Commander of the Believers; I left with my family two measures of barley, and by the time we have eaten them, Allah, Mighty and Majestic, will have brought us provision. As for the two garments, I will take them for the mother of so-and-so (meaning his wife), for her dress has worn out and she is nearly without clothes.",
-   "word": [
-    "Ithar",
-    "Putting others before yourself, even when you need something too."
-   ],
-   "think": "Umayr gave away every dinar, though his family had only a barley loaf. Where did his trust in Allah come from?"
-  },
-  {
-   "v": 22,
-   "when": "About 13 AH to 23 AH (worked out: in Umar's lifetime)",
-   "pg": "253",
-   "title": "Men like Umayr",
-   "art": "hd_dawn",
-   "quotes": [
+     "ar": "مَا كَانَ مِنَ المُسْلِمِيْنَ رَجُلٌ مِنْ أَصْحَابِ النَّبِيِّ -صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ- أَفْضَلَ مِنْ أَبِيْكَ",
+     "en": "There was no man among the Muslims, of the Prophet's ﷺ Companions, better than your father.",
+     "by": "Ibn Umar, to Umayr's son (Siyar 2/559, graded good by Ibn Hajar)"
+    },
     {
-     "ar": "وددت أن لي رجالاً مثل عمير بن سعد أستعين بهم في أعمال المسلمين",
-     "en": "I wish I had men like Umayr ibn Sa'd to help me with the work of the Muslims.",
-     "by": "Umar ibn al-Khattab"
+     "ar": "وَلَنِعْمَ العُمَيْرُ كَانَ",
+     "en": "And what a good man Umayr was!",
+     "by": "Mu'awiyah, speaking in Homs, as it is told (Siyar 2/559)"
     }
    ],
-   "kid": "Not long after that meeting between Umar and his friend, Allah let Umayr ibn Sa'd join his Prophet Muhammad ﷺ, whom he had longed to meet for so long. Umayr went on the road to the Hereafter with a calm heart and light steps, with nothing of this world weighing him down. He took nothing with him but his light, his good deeds and his taqwa. When the news of his death reached Umar, his face was covered with sadness and his heart was squeezed with grief, and he said: {q} May Allah be pleased with Umayr ibn Sa'd. He was one of a kind, a top student in the school of Muhammad ibn Abdullah ﷺ.",
-   "adult": "Not long passed after that meeting between al-Faruq and his companion before Allah permitted Umayr ibn Sa'd to join his Prophet Muhammad ibn Abdullah and cool his eyes with meeting him, after his longing to meet him had grown long. Umayr went on the road of the Hereafter, calm of soul, sure of step, his back burdened with nothing of the loads of this world. He went on with nothing with him but his light, his guidance, his scrupulousness and his taqwa. When the news of his death reached al-Faruq, sadness covered his face and grief squeezed his heart, and he said: {q} May Allah be pleased with Umayr ibn Sa'd and please him, for he was a unique kind among men, and an outstanding student in the school of Muhammad ibn Abdullah.",
+   "kid": "People did not forget Umayr. Ibn Umar told Umayr's son: {q} Mu'awiyah, who was governor after him, told the people of Homs: {q}",
+   "adult": "Ibn Umar said to Umayr's son: {q} In another wording he was speaking of those in al-Sham. Mu'awiyah, who governed after him, praised the governors before him in Homs and said: {q} It is also told that Umar wished for more men like Umayr to help him. The books do not agree on when or where he died.",
    "word": [
-    "Taqwa",
-    "Being mindful of Allah, and careful to do what pleases Him."
+    "Remember",
+    "To keep someone in your heart and mind."
    ],
-   "think": "Umar wished he had more men like Umayr. What would make you someone people wish there were more of?"
+   "think": "What would you like people to remember about you?",
+   "pg": ""
   }
  ],
  "lessons": [
   {
    "t": "Tell the truth, even when it is hard",
-   "d": "Umayr spoke up, though he loved al-Julas."
+   "d": "He spoke up, though he loved al-Julas."
   },
   {
-   "t": "Truth can save people",
-   "d": "Al-Julas repented, and thanked Umayr for saving him."
+   "t": "Be fair to people who make mistakes",
+   "d": "He still said, \"What a good father he is to me!\""
   },
   {
-   "t": "Lead with justice",
-   "d": "A strong ruler is a fair one, not a cruel one."
+   "t": "It is never shameful to turn back",
+   "d": "Al-Julas said he was wrong, and he changed."
   },
   {
-   "t": "Be content",
-   "d": "A bag, a bowl and a water skin were all he needed."
+   "t": "Keep being kind",
+   "d": "Al-Julas went on caring for Umayr."
   },
   {
-   "t": "Put others first",
-   "d": "He gave every dinar to those in need."
+   "t": "Listen and put things right",
+   "d": "As governor he said at once, \"Let them go.\""
   }
  ],
  "quiz": [
   {
-   "q": "Who looked after Umayr when his father died?",
+   "q": "Who looked after Umayr when he was a boy?",
    "o": [
-    "His uncle",
-    "His stepfather, al-Julas",
-    "The Prophet ﷺ",
-    "Umar"
+    "His uncle Abbas",
+    "His stepfather al-Julas",
+    "His brother Bilal",
+    "Abu Ubaydah"
    ],
    "a": 1,
-   "why": "Al-Julas was like a father to him."
+   "why": "His father had died, and his mother married al-Julas."
   },
   {
-   "q": "What did Umayr do when he heard al-Julas say something terrible?",
+   "q": "What did Umayr do when he heard something very wrong?",
    "o": [
-    "Told the Prophet ﷺ",
-    "Kept it secret",
-    "Shouted at him",
-    "Ran away"
-   ],
-   "a": 0,
-   "why": "Hiding it would have been betraying his trust."
-  },
-  {
-   "q": "What did the Prophet ﷺ do to Umayr when Allah confirmed him?",
-   "o": [
-    "Gave him a horse",
-    "Made him a leader",
-    "Held his ear gently",
-    "Gave him gold"
-   ],
-   "a": 2,
-   "why": "He said: your ear heard truly, young man."
-  },
-  {
-   "q": "What did Umayr bring back from Homs?",
-   "o": [
-    "Lots of money",
-    "A camel",
-    "Fine clothes",
-    "A bag, a bowl and a water skin"
+    "He laughed",
+    "He ran away",
+    "He kept it secret",
+    "He told the truth about it"
    ],
    "a": 3,
-   "why": "He had given the money to the people who needed it."
+   "why": "It was hard, because he loved al-Julas."
   },
   {
-   "q": "What did Umayr do with the hundred dinars Umar sent?",
+   "q": "What did al-Julas do in the end?",
    "o": [
-    "Gave them all to people in need",
-    "Bought a house",
-    "Saved them",
-    "Sent them back"
+    "He repented and changed",
+    "He left Madinah",
+    "He stayed angry",
+    "He forgot about it"
    ],
    "a": 0,
-   "why": "He said he saved them for a day when wealth will not help."
+   "why": "It is told that his repentance was good."
+  },
+  {
+   "q": "Which city did Umayr govern for Umar?",
+   "o": [
+    "Makkah",
+    "Kufah",
+    "Homs",
+    "Basrah"
+   ],
+   "a": 2,
+   "why": "He came after Sa'id ibn Amir."
+  },
+  {
+   "q": "What did Umayr say about the people standing in the sun?",
+   "o": [
+    "Let them wait",
+    "Let them go",
+    "Send them away",
+    "Ask me tomorrow"
+   ],
+   "a": 1,
+   "why": "He listened to the words of the Prophet ﷺ."
   }
  ],
  "order": [
   {
    "t": "A kind stepfather",
-   "y": "As a boy"
+   "y": "In Madinah"
   },
   {
-   "t": "A terrible thing to hear",
-   "y": "About 9 AH"
+   "t": "A very hard choice",
+   "y": "9 AH"
   },
   {
-   "t": "Justice is the gate",
-   "y": "In Umar's time"
+   "t": "Al-Julas turns back to Allah",
+   "y": "9 AH"
   },
   {
-   "t": "Everything I own",
-   "y": "A year later"
+   "t": "On the road to Damascus",
+   "y": "About 14 AH"
   },
   {
-   "t": "Men like Umayr",
-   "y": "At the end"
+   "t": "One of a kind",
+   "y": "About 21 AH"
   }
  ],
  "orderShow": [
-  2,
-  4,
-  0,
   3,
+  0,
+  4,
+  2,
   1
  ]
 }

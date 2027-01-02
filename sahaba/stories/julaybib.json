@@ -6,175 +6,312 @@
  "died": 7,
  "noAge": true,
  "rad": "رضي الله عنه",
+ "src": "From Sahih Muslim, Musnad Ahmad, Musnad Abi Ya'la and the classical books of lives",
+ "tnote": "Written from the classical books, in simple words: Sahih Muslim (2472), Musnad Ahmad (12393, 19778, 19784 and 19810), Musnad Abi Ya'la (3343), Sahih Ibn Hibban, al-Isabah (volume 1, pages 600–601) and Usd al-Ghabah (volume 2, page 550). Very little is told about Julaybib, so this story is short. The books do not name his father, his wife or her parents. They do not name the battle or its year, so his place on the timeline is only a guess. Scholars differ about two reports. Some call the chain of \"you are not unwanted with Allah\" sound, and others found a mistake in it. The chain of the dua for his wife is graded sound by the editor of the Musnad, and others say a name is missing from it. Ibn Hajar found no connected report that verse 33:36 came down about this marriage, so it is not told here.",
  "cover": {
-  "art": "jb_cover",
-  "kid": "Meet Julaybib! He was a Companion who was small and short, and people did not think he was handsome. Nobody knew who his parents were or which tribe he came from, so some people did not treat him kindly. But the Prophet ﷺ cared about him, found him a good wife, and when Julaybib was martyred, said about him: {q} Come and follow his story, one scene at a time.",
-  "adult": "His name was unusual and incomplete: Julaybib, a diminutive, suggesting he was small and short. He is described as damim, unattractive in appearance, and his lineage was unknown: no record of his mother, his father or his tribe, a grave disability in a society that placed great weight on family ties. All that was known was that he was an Arab and, in the community of Islam, one of the Ansar. Yet the Prophet ﷺ gave him dignity and hope, and said of him: {q} His dates are not known, so this story does not show his age.",
+  "art": "pr_cover",
+  "quotes": [],
+  "kid": "Meet Julaybib! The books tell us only a little about him. But they tell us that when he was missing, the Prophet ﷺ noticed. Come and follow his story.",
+  "adult": "Julaybib was one of the Ansar, the Muslims of Madinah. The books do not name his father or his family, and only a few moments of his life are told. In them we see how much he mattered to the Prophet ﷺ.",
   "facts": [
-   "One of the Ansar",
-   "His family and tribe were unknown",
-   "Married with the Prophet's ﷺ help",
-   "Martyred in battle"
-  ],
-  "quotes": [
-   {
-    "ar": "قَتَلَ سَبْعَةً ثُمَّ قَتَلُوهُ، هَذَا مِنِّي وَأَنَا مِنْهُ، هَذَا مِنِّي وَأَنَا مِنْهُ",
-    "en": "He killed seven, and then they killed him. He is from me and I am from him. He is from me and I am from him.",
-    "by": "The Prophet ﷺ (Sahih Muslim 2472)"
-   }
+   "One of the Ansar of Madinah",
+   "The Prophet ﷺ found him a wife",
+   "The Prophet ﷺ prayed for her",
+   "Gave his life for Islam"
   ]
  },
  "scenes": [
   {
    "v": 2,
-   "when": "About 1 AH to 7 AH (worked out: in Madinah; the book gives no year)",
-   "title": "A man people ignored",
-   "art": "jb_cover",
-   "kid": "In Madinah, some people teased Julaybib and laughed at him because of how he looked and because he had no family to protect him. One man even told his wife not to let Julaybib come into their house. Would anyone care about someone like Julaybib? The Prophet ﷺ was busy with the biggest matters of the Muslims, but he still noticed the people others ignored, and he cared about every one of them.",
-   "adult": "Julaybib's disabilities would have been enough to have him mocked and shunned in any society, and in fact one man of the tribe of Aslam forbade him from entering his home, telling his wife not to let Julaybib come in among them. Perhaps because he was teased in the company of men, he would keep away from it. Was there any hope of his being treated with respect, of finding a home and a family like others? Just as the Prophet ﷺ was aware of the great matters of life and destiny, he was also aware of the needs and feelings of his humblest companions.",
-   "word": [
-    "Karamah",
-    "Dignity: the honour Allah gives every human being."
+   "when": "In Madinah (the books give no year)",
+   "title": "Not unwanted with Allah",
+   "art": "uh_cover",
+   "ssrc": "Musnad Abi Ya'la 3343; Musnad Ahmad 19810",
+   "quotes": [
+    {
+     "ar": "أَنَّ جُلَيْبِيبًا كَانَ مِنَ الْأَنْصَارِ",
+     "en": "Julaybib was one of the Ansar.",
+     "by": "Abu Barzah (Musnad Ahmad 19810, graded sound)"
+    },
+    {
+     "ar": "غَيْرَ أَنَّكَ عِنْدَ اللَّهِ لَسْتَ بِكَاسِدٍ",
+     "en": "But with Allah, you are not unwanted.",
+     "by": "The Prophet ﷺ, as it is told (Musnad Abi Ya'la 3343; scholars differ about its chain)"
+    }
    ],
-   "think": "Some people made fun of Julaybib because of how he looked. How should we treat people who look different from us?",
+   "kid": "Abu Barzah, a friend of the Prophet ﷺ, tells us: {q} It is told that the Prophet ﷺ asked Julaybib if he would like to marry. People did not think Julaybib was handsome, and he said that he would be found unwanted. The Prophet ﷺ told him: {q}",
+   "adult": "Abu Barzah said: {q} His name is a small form of the word for a cloak. It is told that he was not thought handsome, and that when the Prophet ﷺ offered to help him marry, he answered that he would be found unwanted, using a word for goods that nobody buys. The Prophet ﷺ replied: {q}",
+   "word": [
+    "Worth",
+    "How much someone matters."
+   ],
+   "think": "What makes a person dear to Allah?",
    "pg": ""
   },
   {
    "v": 3,
-   "when": "About 1 AH to 7 AH (in Madinah; the book gives no year)",
-   "title": "A bride for Julaybib",
-   "art": "ae_cover",
+   "when": "In Madinah (the books give no year)",
+   "title": "For Julaybib",
+   "art": "zh_door",
+   "ssrc": "Musnad Ahmad 19784 and 12393",
    "quotes": [
     {
-     "ar": "أتردون على رسول الله ﷺ أمره؟ ادفعوني، فإنه لم يضيعني",
-     "en": "Will you refuse the command of the Messenger of Allah ﷺ? Give me in marriage, for he will not let me come to harm.",
-     "by": "The young woman of the Ansar (Musnad Ahmad 19784)"
+     "ar": "إِنِّي لَسْتُ أُرِيدُهَا لِنَفْسِي",
+     "en": "I do not want her for myself.",
+     "by": "The Prophet ﷺ (Musnad Ahmad 19784, graded sound)"
     },
     {
-     "ar": "اللَّهُمَّ صُبَّ عَلَيْهَا الْخَيْرَ صَبًّا، وَلاَ تَجْعَلْ عَيْشَهَا كَدًّا كَدًّا",
-     "en": "O Allah, pour goodness on her in abundance, and do not make her life one of toil and hardship.",
-     "by": "The Prophet ﷺ (Musnad Ahmad 19784; al-Arna'ut said its chain is sahih)"
+     "ar": "يَا رَسُولَ اللهِ، أُشَاوِرُ أُمَّهَا",
+     "en": "Messenger of Allah, I will ask her mother.",
+     "by": "The father (Musnad Ahmad 19784, graded sound)"
     }
    ],
-   "kid": "With Julaybib in mind, the Prophet ﷺ went to a man of the Ansar and said: I want your daughter to be married. The man was delighted, thinking the Prophet ﷺ wanted to marry her himself. But the Prophet ﷺ said: It is for Julaybib. The man said he would ask the girl's mother. Her mother cried out: No, never to Julaybib! But their daughter heard, and said: {q} She agreed to marry Julaybib, because she trusted the Prophet ﷺ completely. The Prophet ﷺ made dua for her: {q} And it is said that among the Ansar there was no bride more generous and well off than she became.",
-   "adult": "With Julaybib in mind, the Prophet ﷺ went to a man of the Ansar and said: I want your daughter to be married. The man was overjoyed, thinking the Prophet ﷺ meant to marry her himself; but the Prophet ﷺ said: I do not want her for myself. For whom, then? For Julaybib. The man, shocked, said he would consult her mother, who was thrilled at first and then horrified: to Julaybib? No, never! As her father went to tell the Prophet ﷺ, the daughter, who had heard, asked who had proposed, and when she learned it was the Prophet's ﷺ request, said: {q} (It is said she recited to her parents the verse of Surat al-Ahzab 33:36, that when Allah and His Messenger have decided a matter, no believing man or woman has any choice in it.) The Prophet ﷺ heard of her reply and prayed for her: {q} And it is said that among the Ansar there was no widow afterwards more sought after than she. The Prophet ﷺ married her to Julaybib, and they lived together until he was killed.",
+   "kid": "The Prophet ﷺ asked a man of the Ansar if his daughter could be married. The man was very happy. Then the Prophet ﷺ said: {q} It was for Julaybib! The father said: {q}",
+   "adult": "The Prophet ﷺ asked a man of the Ansar for his daughter's hand. \"Yes, with honour,\" the man said. The Prophet ﷺ explained: {q} It was for Julaybib. The father answered: {q} The Prophet ﷺ agreed that he should. Her mother did not accept at first.",
    "word": [
-    "Tawakkul",
-    "Trusting Allah and His Messenger ﷺ completely."
+    "Ask",
+    "To find out what someone thinks before you decide."
    ],
-   "think": "The young woman trusted the Prophet's ﷺ choice more than what people thought. Why was her choice so brave?",
+   "think": "Who do you ask before a big choice?",
+   "pg": ""
+  },
+  {
+   "v": 3,
+   "when": "The same day",
+   "title": "She trusted the Prophet ﷺ",
+   "art": "aj_house",
+   "ssrc": "Musnad Ahmad 19784 and 12393",
+   "quotes": [
+    {
+     "ar": "أَتَرُدُّونَ عَلَى رَسُولِ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ أَمْرَهُ؟ ادْفَعُونِي؛ فَإِنَّهُ لَمْ يُضَيِّعْنِي",
+     "en": "Will you turn down what the Messenger of Allah ﷺ has asked? Let me go to him, for he will not let me be lost.",
+     "by": "The young woman (Musnad Ahmad 19784, graded sound)"
+    },
+    {
+     "ar": "إِنْ كَانَ قَدْ رَضِيَهُ لَكُمْ، فَأَنْكِحُوهُ",
+     "en": "If he is pleased with him for you, then let the marriage be made.",
+     "by": "The young woman, in the words of Anas (Musnad Ahmad 12393, graded sound)"
+    }
+   ],
+   "kid": "Their daughter was listening. She asked who had sent the proposal. Then she said: {q} Anas tells us that she also said: {q} Her parents told her she was right.",
+   "adult": "The young woman heard her parents talking, and asked who had proposed. When her mother told her, she said: {q} In the version told by Anas, she said: {q} Her parents answered, \"You are right.\" The books do not tell us her name.",
+   "word": [
+    "Trust",
+    "To be sure that someone will do what is good for you."
+   ],
+   "think": "Who do you trust to want good for you?",
+   "pg": ""
+  },
+  {
+   "v": 3,
+   "when": "In Madinah (the books give no year)",
+   "title": "A marriage and a dua",
+   "art": "jb_cover",
+   "ssrc": "Musnad Ahmad 12393 and 19784",
+   "quotes": [
+    {
+     "ar": "فَإِنِّي قَدْ رَضِيتُهُ",
+     "en": "I am pleased with him.",
+     "by": "The Prophet ﷺ (Musnad Ahmad 12393, graded sound)"
+    },
+    {
+     "ar": "اللهُمَّ صُبَّ عَلَيْهَا الْخَيْرَ صَبًّا، وَلَا تَجْعَلْ عَيْشَهَا كَدًّا كَدًّا",
+     "en": "O Allah, pour good upon her in plenty, and do not make her life hard toil.",
+     "by": "The Prophet ﷺ (Musnad Ahmad 19784, graded sound by its editor; others say a name is missing from the chain of this dua)"
+    }
+   ],
+   "kid": "Her father went back. He said that if the Prophet ﷺ was pleased with Julaybib, then they were pleased too. The Prophet ﷺ said: {q} So they were married. It is told that the Prophet ﷺ made this dua for her: {q}",
+   "adult": "Her father told the Prophet ﷺ that if he was pleased with Julaybib, the family was pleased with him too. He said: {q} So Julaybib and the young woman were married. It is told that the Prophet ﷺ made this dua for her: {q}",
+   "word": [
+    "Dua",
+    "Asking Allah for something."
+   ],
+   "think": "What good thing could you ask Allah to give someone else?",
    "pg": ""
   },
   {
    "v": 7,
-   "when": "About 7 AH (worked out: a campaign with the Prophet ﷺ; the book gives no year)",
-   "title": "\"He is from me and I am from him\"",
-   "art": "ar_dusk",
+   "when": "On a campaign (the books do not name it)",
+   "title": "But I miss Julaybib",
+   "art": "ib_tents",
+   "ssrc": "Sahih Muslim 2472; Musnad Ahmad 19784 and 12393",
    "quotes": [
     {
-     "ar": "لَكِنِّي أَفْقِدُ جُلَيْبِيبًا، فَاطْلُبُوهُ",
-     "en": "But I have lost Julaybib. Look for him.",
+     "ar": "هَلْ تَفْقِدُونَ مِنْ أَحَدٍ",
+     "en": "Are you missing anyone?",
      "by": "The Prophet ﷺ (Sahih Muslim 2472)"
     },
     {
-     "ar": "قَتَلَ سَبْعَةً ثُمَّ قَتَلُوهُ، هَذَا مِنِّي وَأَنَا مِنْهُ، هَذَا مِنِّي وَأَنَا مِنْهُ",
-     "en": "He killed seven, and then they killed him. He is from me and I am from him. He is from me and I am from him.",
-     "by": "The Prophet ﷺ (Sahih Muslim 2472)"
+     "ar": "لَكِنِّي أَفْقِدُ جُلَيْبِيبًا",
+     "en": "But I miss Julaybib.",
+     "by": "The Prophet ﷺ (Musnad Ahmad 19784, graded sound; also in Sahih Muslim 2472)"
     }
    ],
-   "kid": "Julaybib went with the Prophet ﷺ on a campaign. After the battle, the Prophet ﷺ asked his Companions: Have you lost anyone? They named their relatives and friends who had been killed. He asked again, and they named others. Then the Prophet ﷺ said: {q} They found Julaybib on the battlefield, beside seven enemy fighters he had faced before he was martyred. The Prophet ﷺ came and stood over him and said: {q} Then the Prophet ﷺ lifted him in his own arms, and his only bed was the arms of the Messenger of Allah ﷺ, while a grave was dug. Then the Prophet ﷺ placed him in it himself. The man nobody wanted was the man the Prophet ﷺ himself missed and honoured.",
-   "adult": "Julaybib went on a campaign with the Prophet ﷺ, and there was a battle with the idolaters. When it was over, the Prophet ﷺ asked his companions: have you lost anyone? They named relatives and close friends who had been killed. He asked again, and they named others. Then he said: {q} They searched, and found him beside seven of the enemy whom he had struck down before he met his end. The Prophet ﷺ came and stood over him and said: {q} Then he carried him on his forearms, which were his only bier, while a grave was dug, and placed him in it himself. He was not washed, for martyrs are not washed (Sahih Muslim 2472). In Julaybib we see how a man treated almost as an outcast was given confidence and dignity by the Prophet ﷺ, and was able to perform acts of courage worthy of his praise.",
+   "kid": "Julaybib went out with the Prophet ﷺ on a campaign. When the fighting was over, the Prophet ﷺ asked: {q} The people said some names. He asked again, until they said there was nobody else. Then he said: {q} He told them to look for him.",
+   "adult": "After a battle, the Prophet ﷺ asked his Companions: {q} They named several people. He asked again, until they said that nobody else was missing. He said: {q} And he told them to search for him. The books do not name the battle. Anas tells it more shortly: there was an alarm in Madinah, and Julaybib rode out.",
    "word": [
-    "Shahid",
-    "A martyr: someone who gives his life in the way of Allah."
+    "Notice",
+    "To see what others may not see."
    ],
-   "think": "Nobody else noticed Julaybib was missing, but the Prophet ﷺ did. How can we notice people who might be forgotten?",
+   "think": "How can you notice when someone is missing?",
+   "pg": ""
+  },
+  {
+   "v": 7,
+   "when": "The same day",
+   "title": "He is of me and I am of him",
+   "art": "ar_dusk",
+   "ssrc": "Sahih Muslim 2472; Musnad Ahmad 19784",
+   "quotes": [
+    {
+     "ar": "هَذَا مِنِّي وَأَنَا مِنْهُ",
+     "en": "He is of me and I am of him.",
+     "by": "The Prophet ﷺ (Sahih Muslim 2472)"
+    },
+    {
+     "ar": "مَا لَهُ سَرِيرٌ إِلَّا سَاعِدَا رَسُولِ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ",
+     "en": "He had no bier but the arms of the Messenger of Allah ﷺ.",
+     "by": "Abu Barzah (Musnad Ahmad 19784, graded sound)"
+    }
+   ],
+   "kid": "They found Julaybib. He had been very brave, and he had been killed. The Prophet ﷺ stood beside him and said: {q} He said it again. Then he held Julaybib in his own arms while the grave was made ready. {q} The Prophet ﷺ laid him in the grave himself.",
+   "adult": "They found him where he had fallen, after facing seven of the enemy. The Prophet ﷺ came, stood beside him and said, more than once: {q} al-Nawawi explains that this shows how fully they shared one way, in obeying Allah. He then carried Julaybib on his forearms while the grave was dug. {q} (A bier is what the dead are carried on.) He placed him in the grave himself.",
+   "word": [
+    "Martyr",
+    "Someone who gives their life for the sake of Allah."
+   ],
+   "think": "How did the Prophet ﷺ show that Julaybib mattered to him?",
+   "pg": ""
+  },
+  {
+   "v": 7,
+   "when": "Afterwards, in Madinah",
+   "title": "The good that stayed with her",
+   "art": "hn_cover",
+   "ssrc": "Musnad Ahmad 12393 and 19784; Usd al-Ghabah 2/550",
+   "quotes": [
+    {
+     "ar": "فَلَقَدْ رَأَيْتُهَا وَإِنَّهَا لَمِنْ أَنْفَقِ ثَيِّبٍ فِي الْمَدِينَةِ",
+     "en": "I saw her, and she was one of the most generous in spending of the widows in Madinah.",
+     "by": "Anas (Musnad Ahmad 12393, graded sound)"
+    }
+   ],
+   "kid": "Julaybib's wife was now a widow. Anas remembered her. He said: {q} She had trusted the Prophet ﷺ, and she had much good to share.",
+   "adult": "Anas later said of Julaybib's widow: {q} Ibn al-Athir understood that she was among the most well off of the Ansar, and spent the most. The Arabic word can also mean that many people wished to marry her.",
+   "word": [
+    "Widow",
+    "A woman whose husband has died."
+   ],
+   "think": "What good things can you share with others?",
    "pg": ""
   }
  ],
  "lessons": [
   {
-   "t": "Never judge by looks",
-   "d": "Allah looks at our hearts and deeds."
+   "t": "Looks do not decide our worth",
+   "d": "What matters is how we are with Allah."
   },
   {
-   "t": "Notice the forgotten",
-   "d": "The Prophet ﷺ cared for Julaybib when others ignored him."
+   "t": "Notice the people others miss",
+   "d": "The Prophet ﷺ asked until Julaybib was found."
   },
   {
-   "t": "Trust Allah and His Messenger",
-   "d": "The young woman trusted the Prophet's ﷺ choice."
+   "t": "Trust Allah and His Messenger ﷺ",
+   "d": "The young woman trusted, and said yes."
   },
   {
-   "t": "Be brave",
-   "d": "Julaybib fought bravely until he was martyred."
+   "t": "Speak up kindly for what is right",
+   "d": "She spoke, and her parents agreed."
+  },
+  {
+   "t": "Pray for others",
+   "d": "The Prophet ﷺ asked Allah to give her good."
   }
  ],
  "quiz": [
   {
-   "q": "Why did some people tease Julaybib?",
+   "q": "Which people of Madinah did Julaybib belong to?",
    "o": [
-    "He was rich",
-    "Because of how he looked and his unknown family",
-    "He was a poet",
-    "He was a stranger from Persia"
+    "The travellers from Persia",
+    "The Ansar",
+    "The people of Ta'if",
+    "The people of Yemen"
    ],
    "a": 1,
-   "why": "But the Prophet ﷺ honoured him."
+   "why": "Abu Barzah tells us so."
   },
   {
-   "q": "What did the young woman say when she heard the Prophet ﷺ had asked?",
+   "q": "Who asked for a bride for Julaybib?",
    "o": [
-    "She refused",
-    "She ran away",
-    "She said she would not be harmed by his choice",
-    "She asked for gold"
+    "His father",
+    "Abu Bakr",
+    "The Prophet ﷺ",
+    "Anas"
    ],
    "a": 2,
-   "why": "She trusted the Prophet ﷺ completely."
+   "why": "He asked a man of the Ansar."
   },
   {
-   "q": "What did the Prophet ﷺ say after the battle?",
+   "q": "Why did the young woman say yes?",
    "o": [
-    "But I have lost Julaybib",
-    "We have won",
-    "Go home",
-    "Count the spoils"
+    "She trusted the Prophet ﷺ",
+    "She wanted gold",
+    "She wished to travel",
+    "Her mother asked her to"
    ],
    "a": 0,
-   "why": "He noticed Julaybib was missing."
+   "why": "She said he would not let her be lost."
   },
   {
-   "q": "What did the Prophet ﷺ say about Julaybib?",
+   "q": "Who noticed that Julaybib was missing?",
    "o": [
-    "He was brave",
-    "He was kind",
-    "He was poor",
-    "He is from me and I am from him"
+    "A shepherd",
+    "His neighbour",
+    "Abu Barzah",
+    "The Prophet ﷺ"
    ],
    "a": 3,
-   "why": "He said it more than once."
+   "why": "He said: But I miss Julaybib."
+  },
+  {
+   "q": "What did the Prophet ﷺ say about him?",
+   "o": [
+    "He is a poet",
+    "He is of me and I am of him",
+    "He is a leader",
+    "He is a good trader"
+   ],
+   "a": 1,
+   "why": "Sahih Muslim tells it."
   }
  ],
  "order": [
   {
-   "t": "A man people ignored",
+   "t": "For Julaybib",
    "y": "In Madinah"
   },
   {
-   "t": "A bride for Julaybib",
-   "y": "Later"
+   "t": "She trusted the Prophet ﷺ",
+   "y": "The same day"
   },
   {
-   "t": "\"He is from me and I am from him\"",
-   "y": "About 7 AH"
+   "t": "A marriage and a dua",
+   "y": "In Madinah"
+  },
+  {
+   "t": "But I miss Julaybib",
+   "y": "On a campaign"
+  },
+  {
+   "t": "He is of me and I am of him",
+   "y": "The same day"
   }
  ],
  "orderShow": [
-  2,
+  3,
+  1,
+  4,
   0,
-  1
- ],
- "src": "Hamid's book",
- "tnote": "Retold in simple words from Abdul Wahid Hamid's English book Companions of the Prophet. Where the Arabic words were found in the books of hadith and seerah, they are shown too."
+  2
+ ]
 }
