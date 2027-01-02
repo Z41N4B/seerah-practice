@@ -1,118 +1,342 @@
 {
  "short": "Abu Uthman",
+ "name": "Abu Uthman al-Nahdi",
+ "ar": "أبو عثمان النهدي",
+ "born": -33,
+ "died": 100,
+ "noAge": true,
+ "rad": "رحمه الله",
+ "src": "From Sahih al-Bukhari, Sahih Muslim, al-Musannaf of Ibn Abi Shaybah, al-Tabaqat of Ibn Sa'd and Siyar A'lam al-Nubala",
+ "tnote": "Written from the classical books, in simple words: Sahih al-Bukhari (1178, 3946, 3947, 5441 and 5828), Sahih Muslim (663 and 2069), al-Musannaf of Ibn Abi Shaybah (3530, 33874, 33907, 33914, 34664 and 35378), al-Tabaqat of Ibn Sa'd (volume 7, pages 68–69), al-Isti'ab (volume 2, page 854), Siyar A'lam al-Nubala (volume 4, pages 175–178), Tahdhib al-Kamal (volume 17, pages 424–430), Tarikh Baghdad, Tarikh Dimashq (volume 35) and al-Isabah. Abu Uthman was not a Companion: he became Muslim in the lifetime of the Prophet ﷺ but never met him. The report that he brought the news of Nahawand to Umar has a weak narrator, and the reports that he set out to find the Prophet ﷺ and that orphans ate with him have a little-known narrator or a gap in their chains, so they are told as they have been passed down. The year he was born is not known. He said himself that he had reached about 130 years, counted in moon years; others said 140. The books give 95 or 100 AH for his death, and some give other years; many scholars say 100. Most of the scenes have no date in the books, so their years are a guess.",
  "cover": {
   "art": "tb_au",
-  "quotes": [
-   {
-    "ar": "أَتَتْ عَلَيَّ ثَلَاثُونَ وَمِائَةُ سَنَةٍ، وَمَا شَيْءٌ إِلَّا وَقَدْ أَنْكَرْتُهُ، خَلَا أَمَلِي فَإِنَّهُ كَمَا هُوَ",
-    "en": "I have lived a hundred and thirty years, and everything in me has changed, except my hope, which is just as it was.",
-    "by": "Abu Uthman al-Nahdi (a report in al-Dhahabi's Siyar A'lam al-Nubala)"
-   }
-  ],
-  "kid": "Meet Abu Uthman al-Nahdi! He grew up before Islam worshipping stones. He became Muslim in the time of the Prophet ﷺ but never got to meet him. He fought in the great battles, spent twelve years with Salman al-Farisi, and lived to be about a hundred and thirty! He said: {q}",
-  "adult": "Abd al-Rahman ibn Mull, Abu Uthman al-Nahdi, of Quda'ah, lived in the Jahiliyyah and became Muslim in the time of the Prophet ﷺ without seeing him. He narrated from Umar, Ali, Ibn Mas'ud, Ubayy, Bilal, Abu Hurayrah, Sa'd, Salman and others, and Ali ibn al-Madini and Abu Zur'ah declared him trustworthy. He said: {q}",
+  "quotes": [],
+  "kid": "Meet Abu Uthman al-Nahdi! When he was young, his people prayed to a stone. He became a Muslim while the Prophet ﷺ was alive, but he never met him. He learnt from the Companions instead, and he lived to be about 130! Come and follow his story.",
+  "adult": "Abd al-Rahman ibn Mull, known as Abu Uthman al-Nahdi, came from Nahd, a branch of the tribe of Quda'ah. He became Muslim in the lifetime of the Prophet ﷺ but did not meet him. He came to Madinah when Umar became leader, learnt from many Companions, and taught in al-Basrah until he was very old.",
   "facts": [
-   "Lived before Islam and after",
-   "Became Muslim in the Prophet's ﷺ time, but never saw him",
-   "Fought at Yarmouk and Qadisiyyah",
-   "Lived about 130 years"
+   "Became Muslim in the Prophet's ﷺ lifetime, but never met him",
+   "Spent twelve years with Salman",
+   "Loved long prayers at night",
+   "Lived to be about 130"
   ]
  },
  "scenes": [
   {
-   "v": -20,
-   "when": "About 30 BH to 8 AH (before Islam)",
+   "v": -15,
+   "when": "In the land of his tribe, before Islam",
    "title": "A god made of stone",
-   "art": "sl_fire",
-   "kid": "Before Islam, Abu Uthman's tribe worshipped a stone. One day they heard someone shout: Your god is lost! Go and find another one! So they rode off on their camels. Then they heard someone shout: We have found your god, or one like it! They came and found... just another stone! And they sacrificed camels to it. Later Abu Uthman laughed at how silly it was, and thanked Allah for Islam.",
-   "adult": "He said: in the Jahiliyyah we used to worship a stone. We heard a caller cry: people of the camps, your lord has perished, so look for a lord! We set out on every kind of mount, and then heard a caller cry: we have found your lord, or something like him; and there was a stone, and we slaughtered camels over it. He also saw the idol Yaghuth, made of lead and carried on a camel; wherever the camel knelt in a valley, they said: your lord has chosen this valley for you.",
-   "word": [
-    "Shirk",
-    "Worshipping something other than Allah."
-   ],
-   "pg": ""
-  },
-  {
-   "v": 20,
-   "when": "About 13 AH to 22 AH (the conquests)",
-   "title": "Good news for Umar",
-   "art": "zh_banner",
+   "art": "sl_valley",
+   "ssrc": "Siyar 4/176; al-Musannaf of Ibn Abi Shaybah 33914; al-Isti'ab 2/854",
    "quotes": [
     {
-     "ar": "أَتَيْتُ عُمَرَ بِالبِشَارَةِ يَوْمَ نَهَاوَنْدَ",
-     "en": "I brought Umar the good news on the day of Nahawand.",
-     "by": "Abu Uthman al-Nahdi (a report in al-Dhahabi's Siyar A'lam al-Nubala)"
+     "ar": "كُنَّا فِي الجَاهِلِيَّةِ نَعْبُدُ حَجَراً",
+     "en": "In the time before Islam, we used to worship a stone.",
+     "by": "Abu Uthman (Siyar 4/176)"
+    },
+    {
+     "ar": "فَجِئْنَا، فَإِذَا حَجَرٌ",
+     "en": "We came, and there was a stone!",
+     "by": "Abu Uthman (Siyar 4/176)"
     }
    ],
-   "kid": "Abu Uthman fought in many of the great battles in the time of Umar: Yarmouk, Qadisiyyah, Jalula, Tustar and Nahawand. He said: {q} He also stayed with the Companion Salman al-Farisi for twelve years, learning from him.",
-   "adult": "He took part in many campaigns under Umar and after: Yarmouk, Qadisiyyah, Jalula, Tustar, Nahawand, Azerbaijan and others. He said: {q} and: I accompanied Salman al-Farisi for twelve years.",
+   "kid": "Abu Uthman remembered the days before Islam. He said: {q} One day someone shouted that their god was lost! Everyone rode out to look for it. Then someone shouted that it had been found, or one just like it. {q}",
+   "adult": "When he was old, he told his students how it had been: {q} They carried a stone with them on a camel, and if they saw a nicer one, they threw the first away. Once a voice called out that their lord was lost, and they rode off in every direction. Then a voice called that he had been found, or something like him. {q} He also remembered an idol of lead called Yaghuth. Wherever its camel knelt down, the people said that their lord had chosen that valley for them.",
    "word": [
-    "Bisharah",
-    "Good news."
+    "Idol",
+    "A thing that people made and worshipped."
    ],
+   "think": "Can a stone hear you or help you?",
    "pg": ""
   },
   {
-   "v": 70,
-   "when": "About 61 AH to 100 AH (in Basra)",
-   "title": "Standing at night",
-   "art": "ah_night",
-   "kid": "Abu Uthman worshipped Allah all through his long life. He prayed at night, fasted in the day, and went on Hajj and Umrah sixty times! He was so sad when al-Husayn, the grandson of the Prophet ﷺ, was killed that he left Kufa and moved to Basra. He passed away in about 100 AH.",
-   "adult": "Sulayman al-Taymi said: I think Abu Uthman never sinned; his night was in prayer and his day in fasting, and he would pray until he fainted. He made sixty Hajjs and Umrahs. When al-Husayn was killed he moved from Kufa to Basra, saying: I will not live in a town where the son of the daughter of the Messenger of Allah ﷺ was killed. He died in about 100 AH.",
-   "word": [
-    "Qiyam al-layl",
-    "Praying at night."
+   "v": 9,
+   "when": "In the land of his tribe, in the time of the Prophet ﷺ",
+   "title": "He never met the Prophet ﷺ",
+   "art": "ms_sheep",
+   "ssrc": "Siyar 4/176–177; al-Tabaqat of Ibn Sa'd 7/68; Tarikh Dimashq 35/473",
+   "quotes": [
+    {
+     "ar": "وَأَدَّيْتُ إِلَيْهِ ثَلاَثَ صَدَقَاتٍ، وَلَمْ أَلْقَهُ",
+     "en": "I paid zakah to him three times, but I did not meet him.",
+     "by": "Abu Uthman (Siyar 4/177)"
+    }
    ],
+   "kid": "The message of Islam reached Abu Uthman, and he became a Muslim. He lived far from Madinah. People came from the Prophet ﷺ to collect the zakah, and Abu Uthman gave it. He said: {q} It is told that he set out to find the Prophet ﷺ, but the Prophet ﷺ had already died.",
+   "adult": "He became Muslim in the lifetime of the Prophet ﷺ, but he lived far away and did not meet him. Each year he gave his zakah to those whom the Prophet ﷺ sent to collect it. Asked about it later, he said: {q} It is told that he then set out to look for the Prophet ﷺ, and found that he had died. He did not see Abu Bakr either. He came to Madinah when Umar became leader, in 13 AH. Because he never met the Prophet ﷺ, he is not counted as a Companion, but among the tabi'in, those who learnt from the Companions.",
+   "word": [
+    "Zakah",
+    "The part of their wealth that Muslims must give to help others."
+   ],
+   "think": "How can you love someone you have never met?",
+   "pg": ""
+  },
+  {
+   "v": 21,
+   "when": "From Nahawand to Madinah, 21 AH",
+   "title": "Good news and sad news",
+   "art": "zh_banner",
+   "ssrc": "Siyar 4/177; al-Musannaf of Ibn Abi Shaybah 3530 and 33907",
+   "quotes": [
+    {
+     "ar": "أَتَيْتُ عُمَرَ -رَضِيَ اللهُ عَنْهُ- بِالبِشَارَةِ يَوْمَ نَهَاوَنْدَ",
+     "en": "I brought Umar the good news on the day of Nahawand.",
+     "by": "Abu Uthman, as it is told (Siyar 4/177)"
+    },
+    {
+     "ar": "فَوَضَعَ يَدَهُ عَلَى رَأْسِهِ وَجَعَلَ يَبْكِي",
+     "en": "He put his hand on his head and began to weep.",
+     "by": "Abu Uthman, about Umar, as it is told (al-Musannaf of Ibn Abi Shaybah 33907)"
+    }
+   ],
+   "kid": "Abu Uthman came to Madinah when Umar was the leader, and then travelled far with the army. At Nahawand, the Muslims won a hard battle. It is told that Abu Uthman took the news to Umar. He said: {q} But there was sad news too. The leader of the army, al-Nu'man, had died. Abu Uthman said about Umar: {q}",
+   "adult": "In Madinah, Abu Uthman was one of those whom Umar stood in front of him to make the prayer row straight. He then went out with the armies, and named al-Yarmuk, al-Qadisiyyah, Jalula, Tustar, Nahawand and Azerbaijan among the places where he had been. It is told that Abu Uthman carried the news of Nahawand to Umar: {q} He also had to tell Umar that the leader of the army, al-Nu'man ibn Muqarrin, had been killed. He said of Umar: {q} Both reports come through a weak narrator, but that Umar wept for al-Nu'man is told in other ways too.",
+   "word": [
+    "News",
+    "What has just happened, told to others."
+   ],
+   "think": "How would you tell someone sad news?",
+   "pg": ""
+  },
+  {
+   "v": 22,
+   "when": "In Azerbaijan, in the time of Umar",
+   "title": "A letter from Umar",
+   "art": "ub_letter",
+   "ssrc": "Sahih Muslim 2069; Sahih al-Bukhari 5828",
+   "quotes": [
+    {
+     "ar": "أَتَانَا كِتَابُ عُمَرَ وَنَحْنُ مَعَ عُتْبَةَ بْنِ فَرْقَدٍ بِأَذْرَبِيجَانَ",
+     "en": "Umar's letter came to us when we were with Utbah ibn Farqad in Azerbaijan.",
+     "by": "Abu Uthman (Sahih al-Bukhari 5828)"
+    },
+    {
+     "ar": "فَأَشْبِعِ الْمُسْلِمِينَ فِي رِحَالِهِمْ، مِمَّا تَشْبَعُ مِنْهُ فِي رَحْلِكَ",
+     "en": "Feed the Muslims in their homes until they are full, from the same food that fills you in your home.",
+     "by": "Umar, in his letter (Sahih Muslim 2069)"
+    }
+   ],
+   "kid": "Abu Uthman was with the army in a land far to the north. He said: {q} Utbah was their leader. Umar wrote to him: {q} A leader must not keep the best food for himself!",
+   "adult": "Umar watched over his governors, even the ones far away. Abu Uthman said: {q} In it Umar reminded Utbah that the wealth in his hands had not come from his own hard work, nor from his father's or his mother's. {q} He also told them to keep away from a life of luxury.",
+   "word": [
+    "Luxury",
+    "Costly things that we do not need."
+   ],
+   "think": "What can you share so that everyone has the same?",
+   "pg": ""
+  },
+  {
+   "v": 24,
+   "when": "In Iraq, with Salman al-Farisi",
+   "title": "Twelve years with Salman",
+   "art": "sl_palms",
+   "ssrc": "Siyar 4/177; Sahih al-Bukhari 3946 and 3947; al-Musannaf of Ibn Abi Shaybah 34664",
+   "quotes": [
+    {
+     "ar": "صَحِبْتُ سَلْمَانَ الفَارِسِيَّ ثِنْتَيْ عَشْرَةَ سَنَةً",
+     "en": "I kept the company of Salman al-Farisi for twelve years.",
+     "by": "Abu Uthman (Siyar 4/177)"
+    },
+    {
+     "ar": "صَوْتٌ مَعْرُوفٌ مِنِ امْرِئٍ ضَعِيفٍ",
+     "en": "This is a voice we know, from a weak man.",
+     "by": "The angels, in the words of Salman (al-Musannaf of Ibn Abi Shaybah 34664, graded sound)"
+    }
+   ],
+   "kid": "Abu Uthman had missed meeting the Prophet ﷺ, so he stayed close to his Companions. He said: {q} Salman taught him to remember Allah when life is easy. Then, when trouble comes and we call on Allah, the angels say: {q} And they ask Allah to help.",
+   "adult": "He said: {q} From Salman he heard about his home in Persia, and how he had passed from one master to another, more than ten of them, before he was free. Salman also taught him that if someone remembers Allah and praises Him in good times, and then is hurt and calls on Him, the angels say: {q} Then they speak to Allah for him. These are Salman's own words, and Abu Uthman passed them on.",
+   "word": [
+    "Company",
+    "Being with someone and spending time together."
+   ],
+   "think": "Who do you learn good things from?",
+   "pg": ""
+  },
+  {
+   "v": 30,
+   "when": "In the house of Abu Hurayrah",
+   "title": "Seven nights as a guest",
+   "art": "ah_night",
+   "ssrc": "Sahih al-Bukhari 5441 and 1178",
+   "quotes": [
+    {
+     "ar": "تَضَيَّفْتُ أَبَا هُرَيْرَةَ سَبْعًا",
+     "en": "I was a guest of Abu Hurayrah for seven nights.",
+     "by": "Abu Uthman (Sahih al-Bukhari 5441)"
+    },
+    {
+     "ar": "فَكَانَ هُوَ وَامْرَأَتُهُ وَخَادِمُهُ يَعْتَقِبُونَ اللَّيْلَ أَثْلَاثًا، يُصَلِّي هَذَا، ثُمَّ يُوقِظُ هَذَا",
+     "en": "He, his wife and his servant took turns through the night in three parts. One would pray, then wake the next.",
+     "by": "Abu Uthman (Sahih al-Bukhari 5441)"
+    }
+   ],
+   "kid": "Abu Uthman said: {q} He saw something beautiful in that house. There was always someone awake and praying! He said: {q}",
+   "adult": "He said: {q} He watched how the family lived, and told others about it: {q} Abu Hurayrah told him of a day when the Prophet ﷺ shared out dates and he was given seven. Abu Uthman also passed on the three things that the Prophet ﷺ had advised Abu Hurayrah to do: to fast three days of every month, to pray the Duha prayer, and to pray witr before sleeping.",
+   "word": [
+    "Guest",
+    "Someone who visits or stays in another person's home."
+   ],
+   "think": "What good things would a guest see in your home?",
+   "pg": ""
+  },
+  {
+   "v": 61,
+   "when": "In al-Basrah, after 61 AH",
+   "title": "Every step is written",
+   "art": "ib_school",
+   "ssrc": "Sahih Muslim 663; Siyar 4/175–178",
+   "quotes": [
+    {
+     "ar": "لَوِ اشْتَرَيْتَ حِمَارًا تَرْكَبُهُ فِي الظَّلْمَاءِ وَفِي الرَّمْضَاءِ",
+     "en": "If only you bought a donkey to ride in the dark and in the heat!",
+     "by": "Said to the man, by Ubayy ibn Ka'b or someone else (Sahih Muslim 663)"
+    },
+    {
+     "ar": "إِنِّي أُرِيدُ أَنْ يُكْتَبَ لِي مَمْشَايَ إِلَى الْمَسْجِدِ. وَرُجُوعِي إِذَا رَجَعْتُ إِلَى أَهْلِي",
+     "en": "I want my walking to the mosque to be written for me, and my going back when I return to my family.",
+     "by": "A man who lived far from the mosque (Sahih Muslim 663)"
+    }
+   ],
+   "kid": "After al-Husayn, the grandson of the Prophet ﷺ, was killed, Abu Uthman moved from al-Kufah to al-Basrah. There he taught many students. He told them about a man who lived very far from the mosque but never missed a prayer. People said to him: {q} He said: {q} The Prophet ﷺ told him that Allah had given him all of that.",
+   "adult": "He had lived in al-Kufah. After al-Husayn, the grandson of the Prophet ﷺ, was killed, he moved to al-Basrah. Students came to him for the hadith he had learnt from Umar, Ali, Ibn Mas'ud, Ubayy, Salman and many others, and all six of the best-known hadith books have reports from him. One came from Ubayy ibn Ka'b, about a man whose house was the farthest from the mosque, and who never missed a prayer. Someone said to him: {q} He answered that he would not like to live beside the mosque: {q} The Prophet ﷺ told him that Allah had gathered all of that for him.",
+   "word": [
+    "Reward",
+    "The good that Allah gives for doing good."
+   ],
+   "think": "What good deed could you walk to?",
+   "pg": ""
+  },
+  {
+   "v": 80,
+   "when": "In al-Basrah",
+   "title": "When my Lord remembers me",
+   "art": "tb_tb",
+   "ssrc": "Siyar 4/177; al-Musannaf of Ibn Abi Shaybah 35378; Tahdhib al-Kamal 17/428",
+   "quotes": [
+    {
+     "ar": "كَانَ لَيْلَهُ قَائِماً، وَنَهَارَهُ صَائِماً",
+     "en": "He spent his night standing in prayer and his day fasting.",
+     "by": "Sulayman al-Taymi, his student (Siyar 4/177)"
+    },
+    {
+     "ar": "إِنِّي لَأَعْلَمُ حِينَ يَذْكُرُنِي رَبِّي",
+     "en": "I know when my Lord remembers me.",
+     "by": "Abu Uthman (al-Musannaf of Ibn Abi Shaybah 35378)"
+    },
+    {
+     "ar": "فَإِذَا ذَكَرْتُ اللَّهَ ذَكَرَنِي",
+     "en": "So when I remember Allah, He remembers me.",
+     "by": "Abu Uthman (al-Musannaf of Ibn Abi Shaybah 35378)"
+    }
+   ],
+   "kid": "Abu Uthman loved to pray. His student said: {q} One day Abu Uthman said: {q} They asked him how that could be. He told them that Allah promises it in the Qur'an. He said: {q}",
+   "adult": "Sulayman al-Taymi, who was known for his own worship, was said to have learnt it from him. He said of Abu Uthman: {q} It is told that orphans used to come and eat with him, and when they died in a plague he said that his friends had died. One day he said: {q} They asked how that could be. He recited the verse in which Allah tells us to remember Him, and promises to remember us (Qur'an 2:152), and said: {q}",
+   "word": [
+    "Remember Allah",
+    "To think of Allah and say His name."
+   ],
+   "think": "When do you like to remember Allah?",
+   "pg": ""
+  },
+  {
+   "v": 100,
+   "when": "In al-Basrah, about 100 AH",
+   "title": "Hope that never grew old",
+   "art": "hd_dawn",
+   "ssrc": "Siyar 4/176–178; al-Tabaqat of Ibn Sa'd 7/68",
+   "quotes": [
+    {
+     "ar": "أَتَتْ عَلَيَّ ثَلاَثُوْنَ وَمائَةُ سَنَةٍ، وَمَا شَيْءٌ إِلاَّ وَقَدْ أَنْكَرْتُهُ، خَلاَ أَمَلِي، فَإِنَّهُ كَمَا هُوَ",
+     "en": "A hundred and thirty years have passed over me. I find that everything has changed, except my hope. It is just as it was.",
+     "by": "Abu Uthman (Siyar 4/177)"
+    }
+   ],
+   "kid": "Abu Uthman became very, very old. Much had changed for him. He said: {q} He died in al-Basrah. He never met the Prophet ﷺ, but he helped to pass his words on to us.",
+   "adult": "He had seen the days of the idols, the time of the Prophet ﷺ, and the whole time of the Companions after him. He said: {q} al-Dhahabi notes that this would make him older than Anas, Ibn Abbas and Aishah. He died in al-Basrah, in 95 AH or, as many scholars say, in 100 AH. Ibn Hajar called him trustworthy, firm and a great worshipper.",
+   "word": [
+    "Hope",
+    "Looking forward to good things."
+   ],
+   "think": "What do you hope for?",
    "pg": ""
   }
  ],
  "lessons": [
   {
-   "t": "Thank Allah for Islam",
-   "d": "He once worshipped stones."
+   "t": "Worship Allah alone",
+   "d": "He saw that a stone is only a stone."
   },
   {
-   "t": "Learn from good people",
-   "d": "Twelve years with Salman."
+   "t": "It is never too late to learn",
+   "d": "He missed the Prophet ﷺ, so he learnt from his Companions."
   },
   {
-   "t": "Never lose hope",
-   "d": "Even at 130, his hope was young."
+   "t": "Share what you have",
+   "d": "Umar's letter told the leader to feed others as he fed himself."
+  },
+  {
+   "t": "Remember Allah",
+   "d": "He was sure that Allah remembers those who remember Him."
+  },
+  {
+   "t": "Keep your hope",
+   "d": "At about 130, his hope was still young."
   }
  ],
  "quiz": [
   {
-   "q": "What did Abu Uthman's tribe worship before Islam?",
+   "q": "What did Abu Uthman's people worship before Islam?",
    "o": [
     "The sun",
+    "A fire",
     "A stone",
-    "Fire",
-    "The moon"
-   ],
-   "a": 1,
-   "why": "Then Allah guided him."
-  },
-  {
-   "q": "Which Companion did he stay with for twelve years?",
-   "o": [
-    "Salman al-Farisi",
-    "Bilal",
-    "Abu Dharr",
-    "Khalid"
-   ],
-   "a": 0,
-   "why": "He learnt from him."
-  },
-  {
-   "q": "How old did Abu Uthman live to be?",
-   "o": [
-    "Fifty",
-    "Eighty",
-    "About 130",
-    "Twenty"
+    "A tree"
    ],
    "a": 2,
-   "why": "A very long life."
+   "why": "He told his students about it when he was old."
+  },
+  {
+   "q": "Did Abu Uthman meet the Prophet ﷺ?",
+   "o": [
+    "No, never",
+    "Yes, in Makkah",
+    "Yes, at Badr",
+    "Yes, every day"
+   ],
+   "a": 0,
+   "why": "He became Muslim in his lifetime and gave his zakah, but did not meet him."
+  },
+  {
+   "q": "With whom did he spend twelve years?",
+   "o": [
+    "Bilal",
+    "Khalid",
+    "Anas",
+    "Salman al-Farisi"
+   ],
+   "a": 3,
+   "why": "He learnt many things from Salman."
+  },
+  {
+   "q": "What did he see in Abu Hurayrah's house at night?",
+   "o": [
+    "A big feast",
+    "The family taking turns to pray",
+    "Everyone asleep",
+    "Many lamps"
+   ],
+   "a": 1,
+   "why": "One would pray, then wake the next."
+  },
+  {
+   "q": "What did he say had not changed when he was very old?",
+   "o": [
+    "His hair",
+    "His house",
+    "His hope",
+    "His camel"
+   ],
+   "a": 2,
+   "why": "He said it was just as it was."
   }
  ],
  "order": [
@@ -121,25 +345,27 @@
    "y": "Before Islam"
   },
   {
-   "t": "Good news for Umar",
-   "y": "About 21 AH"
+   "t": "Good news and sad news",
+   "y": "21 AH"
   },
   {
-   "t": "Standing at night",
-   "y": "Later"
+   "t": "A letter from Umar",
+   "y": "About 22 AH"
+  },
+  {
+   "t": "Every step is written",
+   "y": "After 61 AH"
+  },
+  {
+   "t": "Hope that never grew old",
+   "y": "About 100 AH"
   }
  ],
  "orderShow": [
   2,
+  4,
   0,
+  3,
   1
- ],
- "src": "Hayat al-Tabi'in",
- "tnote": "Retold in simple words from the book حياة التابعين (Hayat al-Tabi'in), Yasir al-Hamadani's selection from Imam al-Dhahabi's سير أعلام النبلاء (Siyar A'lam al-Nubala). These are reports in the books of history, and the Arabic is as the book gives it. All dates are approximate.",
- "born": -33,
- "died": 100,
- "noAge": true,
- "rad": "رحمه الله",
- "name": "Abu Uthman al-Nahdi",
- "ar": "أبو عثمان النهدي"
+ ]
 }

@@ -47,7 +47,7 @@ export default function prophetStory(STORY){
     [8,'usama 4; numan 3; abbas 1 2; khalid 1; zayd-h 11; khalid 2; jafar 10 11; saad 7; masud 11; talha 6; asma 7; abu-ubayda 4; umm-habiba 5'],
     [8,'suhayb 7; abu-sufyan-h 3 4; suhayl 4; ikrima 4 5 6; tufayl 7; salim 5; abu-sufyan-h 5 6; abbas-am 1; usama 5 6 7; rumaysa 9 10 11; abu-musa 5; suraqa 7; hakim 6 7; suhayl 5'],
     [8,'abu-dharr 7 8 9 10; abu-hurayra 3 4; ibn-umar 3; aisha 8; fatimah 10; sawdah 4; juwayriyah 8; safiyyah-h 6; maymunah 2 3; asma-yazid 7; miqdad 8; said 8; hasan 1; ibn-zubayr 1; husayn 1; abu-ayyub 7; abu-talha 8; bara 3; rabia 6; uqbah 6'],
-    [9,'salim 6; talha 7 8; adi 2 4 5 6; zayd-khayr 2 3 4; thabit-q 7 8 9; abu-hurayra 5 6; juwayriyah 9; abu-ubayda 5 6; abu-dharr 11; muadh 6; wahshi 2 3; maslamah 5; usayd 10'],
+    [9,'salim 6; talha 7 8; adi 2 4 5 6; zayd-khayr 2 3 4; thabit-q 7 8 9; abu-hurayra 5 6; juwayriyah 9; abu-ubayda 5 6; abu-dharr 11; muadh 6; wahshi 3 4; maslamah 5; usayd 10'],
     [9,'uthman 3; abu-bakr 4; ali 4; mughirah 3; abdurrahman 8; umayr-s 1 2 3 4 5 6; talha 9; hudhayfa 7'],
     [9,'umm-kulthum 6; najashi 12; uways 1; zayd-arqam 7; ibn-umar 4; abu-musa 6 7; aisha 9 10; maymunah 4 5; safiyyah-h 7; abu-sufyan-h 7; hakim 8; abu-said 4; abbas-am 2; muawiyah 1; umm-habiba 6 7; ibn-hudhafa 5; abbas 3 4; habib 2; muadh 7; ikrima 7'],
     [10,'usayd 12; abbas 5; usama 8; salim 7; hafsah 8; jarir 0 1; mughirah 8; muadh 8 9; abu-talha 9; habib 3; saad 8; sawdah 5; ibn-hudhafa 6; safiyyah-h 8; maymunah 6; abu-musa 8; asma 8; fayruz 1 2 3; numan 4; nuaym 8; adi 7; suraqa 8; suhayl 7; salama-qays 1'],
@@ -84,7 +84,7 @@ export default function prophetStory(STORY){
     });
     sc=grouped;
     STORY.prophet={short:'the Prophet ﷺ',name:'The Prophet Muhammad ﷺ',ar:'مُحَمَّدُ بْنُ عَبْدِ اللَّهِ',rad:'صلى الله عليه وسلم',born:-53,died:11,
-      tnote:'Each scene is taken from one Companion\'s story in this timeline, retold from the book صور من حياة الصحابة, or written from the classical books of hadith and history. Tap the button under a scene to read that Companion\'s whole story.',
+      tnote:'Each scene is taken from one Companion\'s story in this timeline, written from the classical books of hadith and history. Tap the button under a scene to read that Companion\'s whole story.',
       cover:{art:'pr_cover',
         kid:'This is the story of the Prophet ﷺ, told through the Companions who were with him. In each scene you meet one of them: a boy who looked after sheep, a young archer, a mother waiting for news, a soldier holding a banner. Put together, their stories follow the life of the Prophet ﷺ from Makkah to Madinah. Come and follow it, one scene at a time.',
         adult:'These are the scenes from the Companions\' stories in which they are with the Prophet ﷺ, set in time order. Together they tell the Seerah through the people who lived it beside him: in Makkah before and after the revelation, on the Hijra, and in Madinah up to his last years. Each scene is retold from that Companion\'s story, and its date is worked out from what the story tells, so the dates are approximate.',

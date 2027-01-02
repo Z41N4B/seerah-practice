@@ -1,95 +1,319 @@
 {
  "short": "Abu al-Aliyah",
+ "name": "Abu al-Aliyah",
+ "ar": "أبو العالية رفيع بن مهران",
+ "born": -5,
+ "died": 93,
+ "noAge": true,
+ "rad": "رحمه الله",
+ "src": "From Sahih al-Bukhari, al-Darimi, al-Zuhd of Ahmad, al-Tabaqat of Ibn Sa'd and Siyar A'lam al-Nubala",
+ "tnote": "Written from the classical books, in simple words: Sahih al-Bukhari (6345; also Sahih Muslim 2730), al-Darimi (437, 563 and 583), al-Zuhd of Ahmad (1209 and 1742), al-Tabaqat of Ibn Sa'd (volume 7, pages 79–84), al-Ma'rifah wa al-Tarikh of al-Fasawi (volume 3, pages 23–24), al-Shukr of Ibn Abi al-Dunya (88), Hilyat al-Awliya (volume 2, pages 217–224), Tahdhib al-Kamal (volume 9, pages 214–218), Tarikh Dimashq (volume 18, pages 159–191) and Siyar A'lam al-Nubala (volume 4, pages 207–213). He did not meet the Prophet ﷺ. Al-Dhahabi and Ibn al-Jazari call the report that he read the Qur'an to Umar three times sound; another report says four. The saying of Ibn Abbas about knowledge and the slave comes through a weak narrator, but that Ibn Abbas seated him beside himself is told in other ways too. The books do not say when he was born, and they differ about the year he died: his student said 90 AH, and al-Bukhari said 93 AH.",
  "cover": {
   "art": "tb_aa",
-  "quotes": [
-   {
-    "ar": "تَعَلَّمُوا القُرْآنَ خَمْسَ آيَاتٍ خَمْسَ آيَاتٍ، فَإِنَّهُ أَحْفَظُ عَلَيْكُمْ",
-    "en": "Learn the Qur'an five verses at a time, for that way you will remember it best.",
-    "by": "Abu al-Aliyah (a report in al-Dhahabi's Siyar A'lam al-Nubala)"
-   }
-  ],
-  "kid": "Meet Abu al-Aliyah! He became Muslim when Abu Bakr was caliph, and learnt the Qur'an from the great Companions Ubayy ibn Ka'b and Umar ibn al-Khattab. He gave this good advice: {q} Try it!",
-  "adult": "Rufay' ibn Mihran, Abu al-Aliyah al-Riyahi of Basra, became Muslim in the caliphate of Abu Bakr and met him. He heard from Umar, Ali, Ubayy, Abu Dharr, Ibn Mas'ud, Aishah and Ibn Abbas, and read the Qur'an with Ubayy, Zayd and Ibn Abbas. Abu Bakr ibn Abi Dawud said no one after the Companions knew the Qur'an better than he did. He said: {q} for Jibril brought it down five verses at a time.",
+  "quotes": [],
+  "kid": "Meet Abu al-Aliyah! He was once a slave. He learned the Qur'an at night and became one of its great teachers. Come and follow his story.",
+  "adult": "Rufay' ibn Mihran, Abu al-Aliyah al-Riyahi, became Muslim soon after the Prophet ﷺ died. He was a slave who learned the Qur'an from the Companions, was set free, and became one of the great scholars of al-Basrah.",
   "facts": [
-   "Became Muslim in the time of Abu Bakr",
-   "Read the Qur'an to Ubayy ibn Ka'b",
-   "A great teacher of the Qur'an",
-   "Died about 93 AH"
+   "His own name was Rufay'",
+   "Became Muslim under Abu Bakr",
+   "Read the Qur'an to Umar",
+   "Lived in al-Basrah"
   ]
  },
  "scenes": [
   {
-   "v": 20,
-   "when": "About 12 AH to 23 AH (worked out: in the time of Umar)",
-   "title": "Reading to Umar",
-   "art": "zt_scrolls",
-   "kid": "Abu al-Aliyah learnt the whole Qur'an by heart and read it to the Companion Ubayy ibn Ka'b, one of the best reciters. He told Hafsah bint Sirin that he even read the whole Qur'an to Umar ibn al-Khattab three times!",
-   "adult": "He memorised the Qur'an and read it to Ubayy ibn Ka'b. Abu Amr al-Dani said he took the reading from Ubayy, Zayd and Ibn Abbas, and it is said he read to Umar; Hafsah bint Sirin reported him saying: I read the Qur'an to Umar three times.",
-   "word": [
-    "Qira'ah",
-    "Reading the Qur'an aloud correctly."
-   ],
-   "pg": ""
-  },
-  {
-   "v": 50,
-   "when": "About 30 AH to 93 AH (the book gives no single date)",
-   "title": "Watching how he prays",
-   "art": "ad_road",
+   "v": 12,
+   "when": "About two years after the Prophet ﷺ died",
+   "title": "He came a little later",
+   "art": "ab_mosque",
+   "ssrc": "Siyar 4/207; Tahdhib al-Kamal 9/215–216",
    "quotes": [
     {
-     "ar": "كُنْتُ أَرْحَلُ إِلَى الرَّجُلِ مَسِيرَةَ أَيَّامٍ لِأَسْمَعَ مِنْهُ، فَأَتَفَقَّدُ صَلَاتَهُ، فَإِنْ وَجَدْتُهُ يُحْسِنُهَا أَقَمْتُ عَلَيْهِ، وَإِنْ وَجَدْتُهُ يُضَيِّعُهَا رَحَلْتُ وَلَمْ أَسْمَعْ مِنْهُ",
-     "en": "I would travel for days to a man to learn from him, and first I would look at his prayer. If he prayed well, I stayed with him. If he did not take care of it, I left without learning from him.",
-     "by": "Abu al-Aliyah (a report in al-Dhahabi's Siyar A'lam al-Nubala)"
+     "ar": "أَسْلَمَ فِي خِلاَفَةِ أَبِي بَكْرٍ الصِّدِّيْقِ، وَدَخَلَ عَلَيْهِ",
+     "en": "He became Muslim when Abu Bakr al-Siddiq was caliph, and went in to see him.",
+     "by": "al-Dhahabi (Siyar 4/207)"
     }
    ],
-   "kid": "Abu al-Aliyah travelled far to learn from teachers. But before learning from someone, he watched how they prayed. He said: {q} He said that a person who does not look after his prayer will not look after other things either.",
-   "adult": "He said: {q} and I said: he will neglect other things even more.",
+   "kid": "Abu al-Aliyah never met the Prophet ﷺ. He became Muslim about two years after he died. {q} Later he prayed behind Umar too.",
+   "adult": "Someone asked him if he had seen the Prophet ﷺ. He said no: he had become Muslim two years after his death. Al-Dhahabi says: {q} He also prayed behind Umar ibn al-Khattab.",
    "word": [
-    "Salah",
-    "The prayer: the first thing to look after."
+    "Tabi'i",
+    "A Muslim who met the Companions, but not the Prophet ﷺ."
    ],
+   "think": "Who would you like to have met?",
    "pg": ""
   },
   {
-   "v": 93,
-   "when": "About 93 AH",
-   "title": "A long life of teaching",
-   "art": "ad_dusk",
-   "kid": "Abu al-Aliyah taught the Qur'an in Basra for many years, and great reciters learnt from him. He passed away in about 93 AH.",
-   "adult": "Abu Zur'ah and Abu Hatim declared him trustworthy, and Abu Amr ibn al-Ala read the Qur'an with him. He died in about 93 AH, as al-Bukhari and others said.",
-   "word": [
-    "Mu'allim",
-    "A teacher."
+   "v": 17,
+   "when": "While he was a slave",
+   "title": "Learning at night",
+   "art": "zt_pen",
+   "ssrc": "Siyar 4/209–210; al-Tabaqat of Ibn Sa'd 7/80",
+   "quotes": [
+    {
+     "ar": "تَعَلَّمْتُ الكِتَابَةَ وَالقُرْآنَ، فَمَا شَعَرَ بِي أَهْلِي، وَلاَ رُئِيَ فِي ثَوْبِي مِدَادٌ قَطُّ",
+     "en": "I learned writing and the Qur'an, and my people did not notice. No ink was ever seen on my clothes.",
+     "by": "Abu al-Aliyah (Siyar 4/210)"
+    },
+    {
+     "ar": "فَعَلَّمُوْنَا أَنْ نَخْتِمَ كُلَّ جُمُعَةٍ، فَصَلَّيْنَا، وَنِمْنَا، وَلَمْ يَشُقَّ عَلَيْنَا",
+     "en": "They taught us to finish the Qur'an every week. So we prayed and we slept, and it was not hard for us.",
+     "by": "Abu al-Aliyah (Siyar 4/209)"
+    }
    ],
+   "kid": "Abu al-Aliyah was a slave and had to work. But he learned quietly: {q} He and his friends read the whole Qur'an every night, and it was too hard. So the Companions helped them: {q}",
+   "adult": "He served the people who owned him, and still he learned: {q} He and other slaves used to finish the whole Qur'an every night, until they complained to each other of how hard it was. Then they met some of the Companions: {q}",
+   "word": [
+    "Steady",
+    "Doing a little, again and again, without stopping."
+   ],
+   "think": "What could you do a little of every day?",
+   "pg": ""
+  },
+  {
+   "v": 20,
+   "when": "In the mosque; the year is not told",
+   "title": "Set free",
+   "art": "ab_dusk",
+   "ssrc": "Siyar 4/212; al-Tabaqat of Ibn Sa'd 7/79–80",
+   "quotes": [
+    {
+     "ar": "اشْتَرَتْنِي امْرَأَةٌ، فَأَرَادَتْ أَنْ تُعْتِقَنِي",
+     "en": "A woman bought me, and she wanted to set me free.",
+     "by": "Abu al-Aliyah (Siyar 4/212)"
+    }
+   ],
+   "kid": "One day his life changed. He said: {q} Her cousins did not like it. But she took him to the mosque and set him free!",
+   "adult": "She was from Banu Riyah, a family of the tribe of Tamim, and from them he is called al-Riyahi. He said: {q} Her cousins said that he would go away and be lost to them. She took him to the mosque and freed him all the same, and kept no claim on him.",
+   "word": [
+    "Free",
+    "Not owned by anyone."
+   ],
+   "think": "Why is it good to set people free?",
+   "pg": ""
+  },
+  {
+   "v": 21,
+   "when": "When Umar was caliph",
+   "title": "Reading to Umar",
+   "art": "zt_scrolls",
+   "ssrc": "Siyar 4/208",
+   "quotes": [
+    {
+     "ar": "قَرَأْتُ القُرْآنَ عَلَى عُمَرَ -رَضِيَ اللهُ عَنْهُ- ثَلاَثَ مِرَارٍ",
+     "en": "I read the Qur'an to Umar, may Allah be pleased with him, three times.",
+     "by": "Abu al-Aliyah (Siyar 4/208, graded sound by al-Dhahabi)"
+    }
+   ],
+   "kid": "He read the Qur'an aloud to great Companions, and they listened and taught him. One of them was the caliph himself! He said: {q}",
+   "adult": "He learned the Qur'an by reading it aloud to Ubayy ibn Ka'b, Zayd ibn Thabit and Ibn Abbas. He told Hafsah bint Sirin: {q} He said that he knew the Qur'an about ten years after the Prophet ﷺ died.",
+   "word": [
+    "Recite",
+    "To read the Qur'an aloud."
+   ],
+   "think": "Who listens to you when you read the Qur'an?",
+   "pg": ""
+  },
+  {
+   "v": 30,
+   "when": "On the road to learn",
+   "title": "First, how does he pray?",
+   "art": "ms_night",
+   "ssrc": "al-Darimi 437 and 583; Siyar 4/209",
+   "quotes": [
+    {
+     "ar": "فَلَمْ نَرْضَ، حَتَّى رَكِبْنَا إِلَى الْمَدِينَةِ، فَسَمِعْنَاهَا مِنْ أَفْوَاهِهِمْ",
+     "en": "We were not content until we rode to Madinah and heard it from their own mouths.",
+     "by": "Abu al-Aliyah (al-Darimi 583, graded sound)"
+    },
+    {
+     "ar": "كُنْتُ أَرْحَلُ إِلَى الرَّجُلِ مَسِيْرَةَ أَيَّامٍ لأَسْمَعَ مِنْهُ، فَأَتَفَقَّدُ صَلاَتَهُ، فَإِنْ وَجَدْتُهُ يُحْسِنُهَا، أَقَمْتُ عَلَيْهِ",
+     "en": "I would travel for days to a man to hear from him. I would look at his prayer, and if I found that he prayed well, I stayed with him.",
+     "by": "Abu al-Aliyah, as it is told (Siyar 4/209)"
+    }
+   ],
+   "kid": "In al-Basrah people told him words of the Prophet ﷺ that they had from the Companions. He wanted to hear the Companions himself! {q} And before he learned from a teacher, he watched him pray: {q} If the man was careless in his prayer, he went home.",
+   "adult": "In al-Basrah they used to hear hadith passed on from the Companions. He said: {q} It is told that he also tested a teacher first: {q} If the man neglected his prayer, he left without hearing anything, and said that such a man would be more careless still with other things.",
+   "word": [
+    "Hadith",
+    "Words that tell us what the Prophet ﷺ said or did."
+   ],
+   "think": "What makes a good teacher?",
+   "pg": ""
+  },
+  {
+   "v": 38,
+   "when": "In al-Basrah, when Ibn Abbas was governor",
+   "title": "A seat beside Ibn Abbas",
+   "art": "ib_school",
+   "ssrc": "Siyar 4/208–210; al-Tabaqat of Ibn Sa'd 7/81",
+   "quotes": [
+    {
+     "ar": "كُنْتُ آتِي ابْنَ عَبَّاسٍ، وَهُوَ أَمِيْرُ البَصْرَةِ، فَيُجْلِسُنِي عَلَى السَّرِيْرِ، وَقُرَيْشٌ أَسْفَلُ",
+     "en": "I used to come to Ibn Abbas when he was governor of al-Basrah. He would seat me on the raised seat, while Quraysh were lower down.",
+     "by": "Abu al-Aliyah (Siyar 4/209)"
+    },
+    {
+     "ar": "هَكَذَا العِلْمُ يَزِيْدُ الشَّرِيْفَ شَرَفاً، وَيُجْلِسُ المَمْلُوْكَ عَلَى الأَسِرَّةِ",
+     "en": "This is how knowledge is: it adds honour to the noble, and it seats the slave on high seats.",
+     "by": "Ibn Abbas, as it is told (Siyar 4/208)"
+    }
+   ],
+   "kid": "Ibn Abbas was the governor. He gave Abu al-Aliyah his hand and sat him right beside him! {q} Some people were surprised that a man who had been a slave sat so high. It is told that Ibn Abbas said: {q}",
+   "adult": "Ibn Abbas, the cousin of the Prophet ﷺ, used to take his hand and seat him beside himself. He said: {q} It is told that some men made signs to each other about it, and one said that he was only a freed slave, and that Ibn Abbas answered: {q} In those years Muslims fought one another. Abu al-Aliyah once got ready to go, then thought again, went home and took no part.",
+   "word": [
+    "Honour",
+    "Respect that you show to someone."
+   ],
+   "think": "How can you show respect to someone others forget?",
+   "pg": ""
+  },
+  {
+   "v": 45,
+   "when": "Learning from Ibn Abbas",
+   "title": "Words for a hard time",
+   "art": "ib_dusk",
+   "ssrc": "al-Darimi 563; Sahih al-Bukhari 6345; Sahih Muslim 2730",
+   "quotes": [
+    {
+     "ar": "لَا، وَلَكِنْ لَا آمَنُ أَنْ تَذْهَبُوا وَنَبْقَى",
+     "en": "No, but I fear that you will go, and we will be left.",
+     "by": "Abu al-Aliyah, to Ibn Abbas (al-Darimi 563, graded sound)"
+    },
+    {
+     "ar": "لَا إِلَهَ إِلَّا اللهُ الْعَظِيمُ الْحَلِيمُ، لَا إِلَهَ إِلَّا اللهُ رَبُّ السَّمَاوَاتِ وَالْأَرْضِ رَبُّ الْعَرْشِ الْعَظِيمِ",
+     "en": "There is no god but Allah, the Great, the Forbearing. There is no god but Allah, Lord of the heavens and the earth, Lord of the Great Throne.",
+     "by": "The Prophet ﷺ, passed on by Ibn Abbas (Sahih al-Bukhari 6345)"
+    }
+   ],
+   "kid": "Abu al-Aliyah asked Ibn Abbas a question. Ibn Abbas asked if he wanted to be the one who gives people answers. He said: {q} Ibn Abbas said he was right. And he taught him what the Prophet ﷺ used to say in a very hard time: {q}",
+   "adult": "When he asked about something, Ibn Abbas said: do you want to be a mufti? He answered: {q} Ibn Abbas said that he had spoken the truth. One of the things he kept and passed on from Ibn Abbas is what the Prophet ﷺ used to say in distress: {q}",
+   "word": [
+    "Distress",
+    "A time of great worry or sadness."
+   ],
+   "think": "When could you say these words?",
+   "pg": ""
+  },
+  {
+   "v": 60,
+   "when": "Teaching in al-Basrah",
+   "title": "Five verses at a time",
+   "art": "tb_aa",
+   "ssrc": "Siyar 4/208 and 4/211; Hilyat al-Awliya 2/219–220",
+   "quotes": [
+    {
+     "ar": "تَعَلَّمُوا القُرْآنَ خَمْسَ آيَاتٍ، خَمْسَ آيَاتٍ، فَإِنَّهُ أَحْفَظُ عَلَيْكُم",
+     "en": "Learn the Qur'an five verses at a time, five verses at a time. It will stay better in your memory.",
+     "by": "Abu al-Aliyah (Siyar 4/211)"
+    }
+   ],
+   "kid": "Now people came to learn from him. He gave them good advice: {q}",
+   "adult": "He taught the Qur'an for many years. His advice was: {q} Abu Bakr ibn Abi Dawud, a later scholar, said that after the Companions no one knew the Qur'an better than he did.",
+   "word": [
+    "Memory",
+    "The part of you that keeps what you learn."
+   ],
+   "think": "How many verses can you learn at a time?",
+   "pg": ""
+  },
+  {
+   "v": 75,
+   "when": "At the market and with friends",
+   "title": "Honest and simple",
+   "art": "ar_coins2",
+   "ssrc": "al-Fasawi 3/23–24; al-Zuhd of Ahmad 1209 and 1742",
+   "quotes": [
+    {
+     "ar": "رُدَّ عَلَيْنَا دَرَاهِمَنَا بَارَكَ اللَّهُ فِيكَ",
+     "en": "Give us our silver coins back, may Allah bless you.",
+     "by": "Abu al-Aliyah, to Shu'ayb (al-Fasawi 3/23–24)"
+    },
+    {
+     "ar": "أَطْعِمُونَا مِنْ طَعَامِ الْبَيْتِ وَلَا تَتَكَلَّفُوا",
+     "en": "Feed us from the food you have in the house, and do not go to any trouble.",
+     "by": "Abu al-Aliyah (al-Zuhd of Ahmad 1742)"
+    }
+   ],
+   "kid": "He bought some cloth from a man called Shu'ayb. People told him it was worth more than he had paid. So he took it back! {q} When he visited Shu'ayb's home, he did not want a big meal: {q}",
+   "adult": "He bought cloth from Shu'ayb ibn al-Habhab, and people told him that it was worth more than his money. He went back and said: {q} When he came to Shu'ayb's house as a guest, he said: {q} He did not like a crowd around him either: it is told that if more than four people sat with him, he got up.",
+   "word": [
+    "Honest",
+    "Fair and true, even when you could gain."
+   ],
+   "think": "What would you do if you paid too little?",
+   "pg": ""
+  },
+  {
+   "v": 90,
+   "when": "In the last years of his life",
+   "title": "Two good things",
+   "art": "ad_dusk",
+   "ssrc": "al-Shukr of Ibn Abi al-Dunya 88; al-Tabaqat of Ibn Sa'd 7/80–84; Siyar 4/212–213",
+   "quotes": [
+    {
+     "ar": "إِنِّي لَأَرْجُو أَنْ لَا يَهْلِكَ عَبْدٌ بَيْنَ اثْنَتَيْنِ: نِعْمَةٍ يَحْمَدُ اللَّهَ عَلَيْهَا، وَذَنْبٍ يَسْتَغْفِرُ مِنْهُ",
+     "en": "I hope that no servant of Allah will be lost between two things: a blessing for which he praises Allah, and a sin for which he asks forgiveness.",
+     "by": "Abu al-Aliyah (al-Shukr of Ibn Abi al-Dunya 88)"
+    }
+   ],
+   "kid": "He said: {q} He sent his zakah to the family of the Prophet ﷺ in Madinah, so that they could give it to people in need. When he was ill, he still prayed, sitting on his bed. He died in the month of Shawwal, and people still learn from him.",
+   "adult": "He left people these hopeful words: {q} He used to send the zakah of his wealth to the family of the Prophet ﷺ in Madinah, to give out. When he was ill he prayed sitting on his bed. His student Abu Khaldah said that he died on a Monday in Shawwal, 90 AH. Al-Bukhari and others said 93 AH.",
+   "word": [
+    "Blessing",
+    "A good thing that Allah gives you."
+   ],
+   "think": "What can you thank Allah for today?",
    "pg": ""
   }
  ],
  "lessons": [
   {
-   "t": "Learn a little at a time",
-   "d": "Five verses at a time."
+   "t": "A little at a time",
+   "d": "Five verses are easier to remember."
   },
   {
    "t": "Look after your prayer",
-   "d": "He chose teachers who prayed well."
+   "d": "He looked at a teacher's prayer first."
+  },
+  {
+   "t": "Learning brings honour",
+   "d": "A freed slave sat beside the governor."
+  },
+  {
+   "t": "Be fair when you buy",
+   "d": "He took the cloth back."
+  },
+  {
+   "t": "Say thank You, and say sorry",
+   "d": "Praise Allah for good, and ask Him to forgive."
   }
  ],
  "quiz": [
   {
-   "q": "How many verses at a time did he say to learn?",
+   "q": "When did Abu al-Aliyah become Muslim?",
    "o": [
-    "One hundred",
-    "Five",
-    "Fifty",
-    "A whole surah"
+    "Before the Hijra",
+    "At Badr",
+    "In the time of Uthman",
+    "About two years after the Prophet ﷺ died"
    ],
-   "a": 1,
-   "why": "So you remember them well."
+   "a": 3,
+   "why": "Abu Bakr was caliph."
   },
   {
-   "q": "What did Abu al-Aliyah look at before learning from a teacher?",
+   "q": "When he was a slave, how often did the Companions tell him to finish the Qur'an?",
+   "o": [
+    "Every night",
+    "Every week",
+    "Every month",
+    "Every year"
+   ],
+   "a": 1,
+   "why": "So he could pray and sleep too."
+  },
+  {
+   "q": "What did he look at before learning from a teacher?",
    "o": [
     "His prayer",
     "His clothes",
@@ -100,37 +324,55 @@
    "why": "Prayer comes first."
   },
   {
-   "q": "When did Abu al-Aliyah become Muslim?",
+   "q": "Who seated him beside himself on the raised seat?",
    "o": [
-    "Before the Prophet ﷺ",
-    "In the time of Uthman",
-    "In the time of Abu Bakr",
-    "In 93 AH"
+    "Umar",
+    "Anas",
+    "Ibn Abbas",
+    "Ubayy"
    ],
    "a": 2,
-   "why": "Soon after the Prophet ﷺ passed away."
+   "why": "He was governor of al-Basrah."
+  },
+  {
+   "q": "How many verses at a time did he say to learn?",
+   "o": [
+    "One",
+    "Five",
+    "Twenty",
+    "A hundred"
+   ],
+   "a": 1,
+   "why": "It stays better in your memory."
   }
  ],
  "order": [
   {
-   "t": "Reading to Umar",
-   "y": "About 20 AH"
+   "t": "He came a little later",
+   "y": "About 12 AH"
   },
   {
-   "t": "A long life of teaching",
-   "y": "About 93 AH"
+   "t": "Reading to Umar",
+   "y": "When Umar was caliph"
+  },
+  {
+   "t": "A seat beside Ibn Abbas",
+   "y": "In al-Basrah"
+  },
+  {
+   "t": "Five verses at a time",
+   "y": "As a teacher"
+  },
+  {
+   "t": "Two good things",
+   "y": "His last years"
   }
  ],
  "orderShow": [
-  1,
-  0
- ],
- "src": "Hayat al-Tabi'in",
- "tnote": "Retold in simple words from the book حياة التابعين (Hayat al-Tabi'in), Yasir al-Hamadani's selection from Imam al-Dhahabi's سير أعلام النبلاء (Siyar A'lam al-Nubala). These are reports in the books of history, and the Arabic is as the book gives it. All dates are approximate.",
- "born": -5,
- "died": 93,
- "noAge": true,
- "rad": "رحمه الله",
- "name": "Abu al-Aliyah",
- "ar": "أبو العالية رفيع بن مهران"
+  2,
+  4,
+  0,
+  3,
+  1
+ ]
 }

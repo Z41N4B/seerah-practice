@@ -1,158 +1,373 @@
 {
  "short": "Shurayh",
+ "name": "Shurayh the Judge",
+ "ar": "شريح بن الحارث القاضي",
+ "born": -32,
+ "died": 78,
+ "noAge": true,
+ "rad": "رحمه الله",
+ "src": "From Sunan al-Nasa'i, the Musannaf of Ibn Abi Shaybah, al-Tabaqat of Ibn Sa'd, Akhbar al-Qudat of Waki', Siyar A'lam al-Nubala and al-Bidayah wa al-Nihayah",
+ "tnote": "Written from the classical books, in simple words: Sunan al-Nasa'i (5399), the Musannaf of Ibn Abi Shaybah (21862, 22599, 22976, 23187, 25758, 25805 and 36006), al-Tabaqat of Ibn Sa'd (volume 6, pages 182–193), Akhbar al-Qudat of Waki' (volume 2, pages 189–392), Siyar A'lam al-Nubala (volume 4, pages 100–106), Tahdhib al-Kamal (volume 12, pages 435–445) and al-Bidayah wa al-Nihayah (volume 12, page 411). These are reports about Shurayh from people who came after the Companions, not hadith. Most books say that he never met the Prophet ﷺ; a report from his own family says he did, but al-Dhahabi says it is not sound. Umar's letter has a sound chain. The story of the horse comes from al-Sha'bi, who knew Shurayh but never met Umar, so its chain is broken. Two well-known stories are not told here because their chains are very weak: Ali's lost coat of armour, and Shurayh thanking Allah four times in trouble. The books do not agree about how long he was a judge, how old he was (106 to 120) or when he died (78 or 80 AH, and other years), so no age is shown here.",
  "cover": {
   "art": "tb_shr",
-  "quotes": [
-   {
-    "ar": "اذْهَبْ فَأَنْتَ أَقْضَى العَرَبِ",
-    "en": "Go, for you are the best judge of the Arabs.",
-    "by": "Ali ibn Abi Talib, to Shurayh (a report in al-Dhahabi's Siyar A'lam al-Nubala)"
-   }
-  ],
-  "kid": "Meet Shurayh! He became Muslim in Yemen while the Prophet ﷺ was alive, but never met him. Umar ibn al-Khattab made him the judge of Kufa, and he judged there for about sixty years! He was so fair that Ali ibn Abi Talib said to him: {q}",
-  "adult": "Shurayh ibn al-Harith al-Kindi became Muslim in the lifetime of the Prophet ﷺ and moved from Yemen in the time of Abu Bakr. Umar appointed him judge of Kufa, where he served about sixty years, and a year in Basra, so he was called the judge of the two cities. Ali said to him: {q}",
+  "quotes": [],
+  "kid": "Meet Shurayh! He was a judge for about sixty years. He was fair to everyone, even when it was his own son who was wrong. And he liked to make people smile. Come and follow his story.",
+  "adult": "Shurayh ibn al-Harith came from Yemen and was counted with the tribe of Kindah. He became Muslim in the lifetime of the Prophet ﷺ but, most books say, never met him. Umar made him the judge of al-Kufah, and he judged there for about sixty years.",
   "facts": [
-   "Became Muslim in Yemen, but never met the Prophet ﷺ",
-   "Judge of Kufa for about sixty years",
-   "Appointed by Umar ibn al-Khattab",
-   "Lived to about 110"
+   "Came from Yemen",
+   "Made a judge by Umar",
+   "Judge of al-Kufah for about 60 years",
+   "Known for being fair, and for his humour"
   ]
  },
  "scenes": [
   {
-   "v": 20,
-   "when": "About 18 AH to 23 AH (worked out: in the caliphate of Umar)",
-   "title": "Umar's letter",
-   "art": "ub_letter",
-   "kid": "When Umar made Shurayh a judge, he wrote him a letter: First look in the Book of Allah. If the answer is not there, look in the Sunnah of the Messenger of Allah ﷺ. If it is not there, look at how the rightly guided leaders judged. If it is still not there, you may think hard yourself, or ask me. Shurayh followed this all his life.",
-   "adult": "Al-Sha'bi said Umar wrote to Shurayh: if a matter comes to you that is in the Book of Allah, judge by it; if it is not in the Book but in the Sunnah of the Messenger of Allah ﷺ, judge by that; if it is in neither, judge as the leaders of guidance judged; and if not, you may choose: strive with your own judgement if you wish, or consult me, and I think consulting me is safer for you.",
-   "word": [
-    "Qadi",
-    "A judge."
+   "v": 12,
+   "when": "In the time of Abu Bakr",
+   "title": "From Yemen",
+   "art": "tb_amm",
+   "ssrc": "Siyar A'lam al-Nubala 4/100–101; al-Tabaqat of Ibn Sa'd 6/182–183",
+   "quotes": [
+    {
+     "ar": "مِمَّنْ أَنْعَمَ اللهُ عَلَيْهِ بِالإِسْلاَمِ",
+     "en": "One of those whom Allah has blessed with Islam.",
+     "by": "Shurayh (Siyar A'lam al-Nubala 4/101)"
+    }
    ],
+   "kid": "Shurayh lived in Yemen. He became Muslim while the Prophet ﷺ was alive, but most books say that he never met him. Later he left Yemen. When people asked who his family were, he said: {q} One man went away saying: This judge does not know who his own people are!",
+   "adult": "Shurayh became Muslim in Yemen in the lifetime of the Prophet ﷺ, and left in the time of Abu Bakr. Most books say that he never met the Prophet ﷺ. Some say he was of Kindah by birth, and others that his family were Persians who had settled in Yemen. When Ibn Sirin asked him who his people were, he said: {q} Then he added that he was counted with Kindah. A desert Arab once got the first part of that answer, and went out saying that this judge did not know who his own people were.",
+   "word": [
+    "Blessing",
+    "A good gift from Allah."
+   ],
+   "think": "Which blessing are you most thankful for?",
    "pg": ""
   },
   {
-   "v": 45,
-   "when": "About 23 AH to 77 AH (the book gives no single date)",
-   "title": "Half the people are angry",
-   "art": "hf_court",
-   "kid": "When people asked Shurayh how he was in the morning, he joked: I woke up with half the people angry with me! Because when a judge decides, one side always loses. But he never got angry with the people in front of him, and he never helped one side by telling them what to say. He was fair to everyone.",
-   "adult": "Ibn Sirin said that when Shurayh was asked how he was, he would say: I woke up with half the people angry with me. He said: I never clenched my jaw against a litigant, nor ever prompted a litigant with an argument. Once a man confessed before him and then denied it, and Shurayh said: the son of your aunt's sister has testified against you, meaning the man himself.",
-   "word": [
-    "Adl",
-    "Justice."
+   "v": 18,
+   "when": "In the time of Umar",
+   "title": "The horse that was hurt",
+   "art": "jr_cover",
+   "ssrc": "The Musannaf of Ibn Abi Shaybah 36006 and 22599; al-Tabaqat of Ibn Sa'd 6/183; Akhbar al-Qudat 2/189",
+   "quotes": [
+    {
+     "ar": "خُذْ بِمَا ابْتَعْتَ أَوْ رُدَّ كَمَا أَخَذْتَ",
+     "en": "Take what you bought, or give it back as you took it.",
+     "by": "Shurayh to Umar, as al-Sha'bi tells it (Musannaf Ibn Abi Shaybah 36006)"
+    },
+    {
+     "ar": "وَهَلِ الْقَضَاءُ إِلَّا عَلَى هَذَا",
+     "en": "Is judging anything but this?",
+     "by": "Umar ibn al-Khattab, as al-Sha'bi tells it (Musannaf Ibn Abi Shaybah 36006)"
+    }
    ],
+   "kid": "Umar was the leader of all the Muslims. He wanted to buy a horse, and he rode it to try it. But the horse got hurt! Umar told the man to take it back. The man said no. They asked Shurayh to judge. He told Umar: {q} Umar liked that answer. He said: {q} He sent Shurayh to be the judge of al-Kufah.",
+   "adult": "It is told that Umar was buying a horse and rode it to try it, and it was hurt. He asked the owner to take it back, but the owner refused, so they agreed on a judge. The owner chose Shurayh, whom Umar did not know. Shurayh judged against the Commander of the Believers: {q} Umar said: {q} Then he sent him to al-Kufah as its judge. Another report says that someone else was riding the horse for Umar.",
+   "word": [
+    "Judge",
+    "Someone who listens to both sides and decides what is fair."
+   ],
+   "think": "Why was Umar pleased with Shurayh?",
+   "pg": ""
+  },
+  {
+   "v": 18,
+   "when": "In the time of Umar",
+   "title": "Umar's letter",
+   "art": "ub_letter",
+   "ssrc": "Sunan al-Nasa'i 5399; Siyar A'lam al-Nubala 4/101",
+   "quotes": [
+    {
+     "ar": "اقْضِ بِمَا فِي كِتَابِ اللهِ، فَإِنْ لَمْ يَكُنْ فِي كِتَابِ اللهِ فَبِسُنَّةِ رَسُولِ اللهِ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ",
+     "en": "Judge by what is in the Book of Allah. If it is not in the Book of Allah, then by the Sunnah of the Messenger of Allah ﷺ.",
+     "by": "Umar ibn al-Khattab, in his letter (Sunan al-Nasa'i 5399, graded sound)"
+    },
+    {
+     "ar": "وَلَا أَرَى التَّأَخُّرَ إِلَّا خَيْرًا لَكَ",
+     "en": "And I think that waiting is only better for you.",
+     "by": "Umar ibn al-Khattab, in his letter (Sunan al-Nasa'i 5399, graded sound)"
+    }
+   ],
+   "kid": "How should a judge decide? Shurayh wrote to ask Umar. Umar wrote back: {q} After that, he should look at how good people judged before him. And if he still found no answer, he could go ahead, or he could wait. Umar said: {q}",
+   "adult": "Shurayh wrote to Umar to ask how he should judge. Umar answered: {q} If it was in neither, he should judge as the righteous had judged. If even they had not judged on it, he could go ahead if he wished, or wait if he wished. Umar ended: {q}",
+   "word": [
+    "Sunnah",
+    "What the Prophet ﷺ said, did and agreed to."
+   ],
+   "think": "When is it better to wait before you decide?",
+   "pg": ""
+  },
+  {
+   "v": 22,
+   "when": "In al-Kufah (the books give no year)",
+   "title": "Whose kitten is it?",
+   "art": "ah_kitten",
+   "ssrc": "Siyar A'lam al-Nubala 4/105; Tahdhib al-Kamal 12/440–441",
+   "quotes": [
+    {
+     "ar": "أَلْقِهَا مَعَ هَذِهِ، فَإِنْ هِيَ قَرَّتْ وَدَرَّتْ وَاسْبَطَرَّتْ فَهِي لَهَا، وَإِنْ هِيَ هَرَّتْ وَفَرَّتْ وَاقْشَعَرَّتْ، فَلَيْسَ لَهَا",
+     "en": "Put it with this one. If she settles, gives milk and stretches out, it is hers. If she growls, runs off and bristles, it is not hers.",
+     "by": "Shurayh, as Mujahid tells it (Siyar A'lam al-Nubala 4/105)"
+    }
+   ],
+   "kid": "Two women came with a kitten. One said: It is my cat's kitten! The other said: No, it is my cat's! How could the judge know? Shurayh had a clever idea. He said: {q} The mother cat would show them the answer.",
+   "adult": "Two women came to Shurayh about a kitten. Each said that her own cat was its mother. Shurayh let the cat give the answer: {q} A mother cat lies down to feed her own kitten.",
+   "word": [
+    "Proof",
+    "Something that shows what is true."
+   ],
+   "think": "What other clues could help to find the real mother?",
+   "pg": ""
+  },
+  {
+   "v": 30,
+   "when": "In al-Kufah (the books give no year)",
+   "title": "Half the people are angry",
+   "art": "ib_council",
+   "ssrc": "Siyar A'lam al-Nubala 4/105; Akhbar al-Qudat 2/241; the Musannaf of Ibn Abi Shaybah 22976",
+   "quotes": [
+    {
+     "ar": "أَصْبَحْتُ وَشَطْرُ النَّاسِ عَلَيَّ غِضَابٌ",
+     "en": "I woke up with half the people angry with me.",
+     "by": "Shurayh (Siyar A'lam al-Nubala 4/105)"
+    },
+    {
+     "ar": "إِنَّ الظَّالِمَ يَنْتَظِرُ الْعِقَابَ، وَإِنَّ الْمَظْلُومَ يَنْتَظِرُ النَّصْرَ",
+     "en": "The wrongdoer is waiting for punishment, and the one who was wronged is waiting for help.",
+     "by": "Shurayh (Musannaf Ibn Abi Shaybah 22976)"
+    }
+   ],
+   "kid": "People asked Shurayh: How are you this morning? He joked: {q} Why? Because when two people come to a judge, one of them loses! But he did not speak harshly to them, and he did not help one side to win. He told them all: {q}",
+   "adult": "When Shurayh was asked how he was, he would say: {q} He explained that anyone he had judged against was angry. He also said that he never spoke harshly to people in a case, and never told one side what to argue. To those who came before him he said: {q} Once a man admitted something and then denied it. Shurayh told him that the son of his aunt's sister had spoken against him. He meant the man himself!",
+   "word": [
+    "Fair",
+    "Treating both sides in the right way."
+   ],
+   "think": "Is it hard to be fair when someone may get angry?",
+   "pg": ""
+  },
+  {
+   "v": 34,
+   "when": "In al-Kufah (the books give no year)",
+   "title": "Against his own son",
+   "art": "hd_lock",
+   "ssrc": "al-Tabaqat of Ibn Sa'd 6/184–185; the Musannaf of Ibn Abi Shaybah 21862",
+   "quotes": [
+    {
+     "ar": "حَبَسَ ابْنَهُ عَبْدَ اللَّهِ فِي كَفَالَةٍ لِرَجُلٍ كَفَلَ لَهُ بِنَفْسِهِ",
+     "en": "He locked up his son Abdullah because he had promised to bring a man, and was answerable for him.",
+     "by": "Habib, who stood by Shurayh in court (Musannaf Ibn Abi Shaybah 21862)"
+    }
+   ],
+   "kid": "Shurayh's son had a quarrel with some people. He asked his father: Am I right? Shurayh said: Take them to court. Then he judged against his own son! He told him that he loved him more than a whole earth full of people like them, but Allah was dearer to him. Another time, his son promised that a man would come to court, and the man ran away. A helper in the court said: {q}",
+   "adult": "Shurayh's son told him about a dispute and asked whether he should go to court. Shurayh told him to go, and then judged against him. His son said that he had been shamed. Shurayh answered that he loved him more than an earth full of people like the others, but that Allah was dearer to him. He had feared that, if he had warned him, his son would make a deal with them and take away part of their right. Another time his son gave his word that a man would appear, and the man ran away. Habib, who stood by Shurayh in court, said: {q}",
+   "word": [
+    "Honest",
+    "Telling the truth, even when it is hard."
+   ],
+   "think": "Why did Shurayh not warn his son?",
+   "pg": ""
+  },
+  {
+   "v": 38,
+   "when": "In al-Kufah, in the time of Ali",
+   "title": "The last one still asking",
+   "art": "tb_ms",
+   "ssrc": "Siyar A'lam al-Nubala 4/102; Akhbar al-Qudat 2/195",
+   "quotes": [
+    {
+     "ar": "اذْهَبْ، فَأَنْتَ أَقْضَى العَرَبِ",
+     "en": "Go, for you are the best judge of the Arabs.",
+     "by": "Ali ibn Abi Talib to Shurayh (Siyar A'lam al-Nubala 4/102)"
+    }
+   ],
+   "kid": "Ali was now the leader of the Muslims. He sat with the people of al-Kufah, and they asked him question after question. In the end, they had nothing more to ask. Only Shurayh was left. He knelt down and kept on asking! Ali said to him: {q}",
+   "adult": "Ali gathered the people in the open square of al-Kufah, and they asked him questions until they had no more. Only Shurayh stayed, kneeling and asking. In one report Ali told him to repeat all that he had learnt, and he did. Ali said: {q} Shurayh was already a judge, but he still wanted to learn.",
+   "word": [
+    "Learn",
+    "To find out something you did not know."
+   ],
+   "think": "What question would you like to ask a wise person?",
+   "pg": ""
+  },
+  {
+   "v": 50,
+   "when": "In al-Kufah (the books give no year)",
+   "title": "A good neighbour",
+   "art": "tb_sh",
+   "ssrc": "The Musannaf of Ibn Abi Shaybah 23187 and 25758; al-Tabaqat of Ibn Sa'd 6/191–192; Akhbar al-Qudat 2/302",
+   "quotes": [
+    {
+     "ar": "لَمْ يَكُنْ لَهُ مَثْعَبٌ إِلَّا فِي جَوْفِ دَارِهِ",
+     "en": "He had no water channel except inside his own house.",
+     "by": "Abu Hayyan al-Taymi, from his father (Musannaf Ibn Abi Shaybah 23187)"
+    },
+    {
+     "ar": "مَا الْتَقَى رَجُلَانِ قَطُّ، إِلَّا كَانَ أَوْلَاهُمَا بِاللَّهِ الَّذِي يَبْدَأُ بِالسَّلَامِ",
+     "en": "Two people never meet but the one nearer to Allah is the one who begins with salam.",
+     "by": "Shurayh (Musannaf Ibn Abi Shaybah 25758)"
+    }
+   ],
+   "kid": "Shurayh did not want to bother his neighbours. When it rained, the water from his roof did not run into the street. People said: {q} If his cat died, he buried it in his own yard. And he always said salam first! One man tried again and again to say it before him, but he never could. Shurayh said: {q}",
+   "adult": "Shurayh took care that nothing from his house should harm the people outside. Sa'id ibn Hayyan, who knew him, said: {q} When a cat of his died, it was buried inside his own house too. Isa ibn al-Harith said that he was never able to greet Shurayh first. He would meet him in the lane and think: Now! But Shurayh seemed not to notice, then looked up when he was near and said salam. He used to say: {q}",
+   "word": [
+    "Salam",
+    "Peace: the greeting of Muslims."
+   ],
+   "think": "Who can you say salam to first today?",
    "pg": ""
   },
   {
    "v": 60,
-   "when": "About 23 AH to 77 AH (the book gives no single date)",
-   "title": "Thanking Allah four times",
-   "art": "ab_mosque",
+   "when": "In al-Kufah (the books give no year)",
+   "title": "In a blessing",
+   "art": "zh_home",
+   "ssrc": "The Musannaf of Ibn Abi Shaybah 25805; Siyar A'lam al-Nubala 4/105; al-Tabaqat of Ibn Sa'd 6/190–191; Akhbar al-Qudat 2/224",
    "quotes": [
     {
-     "ar": "إِنِّي لَأُصَابُ بِالمُصِيبَةِ فَأَحْمَدُ اللهَ عَلَيْهَا أَرْبَعَ مَرَّاتٍ",
-     "en": "When something bad happens to me, I praise Allah for it four times.",
-     "by": "Shurayh (a report in al-Dhahabi's Siyar A'lam al-Nubala)"
+     "ar": "كَانَ لِشُرَيْحٍ بَيْتٌ يَخْلُو فِيْهِ يَوْمَ الجُمُعَةِ، لاَ يَدْرِي النَّاسُ مَا يَصْنَعُ فِيْهِ",
+     "en": "Shurayh had a room where he was alone on Fridays. People did not know what he did there.",
+     "by": "Mughirah (Siyar A'lam al-Nubala 4/105)"
     }
    ],
-   "kid": "Shurayh said: {q} Once because it was not something worse; once because Allah gave him patience; once because Allah helped him say Inna lillahi wa inna ilayhi raji'un and hope for reward; and once because it did not harm his religion.",
-   "adult": "Al-Sha'bi reported him saying: {q} I praise Him that it was not greater; that He gave me patience over it; that He helped me say the istirja' in hope of reward; and that He did not make it in my religion. He also had a room where he went alone on Fridays, and no one knew what he did there.",
+   "kid": "When someone asked: How are you? Shurayh often said: In a blessing! And he pointed one finger up to the sky. He liked to say: Come, let us look at the camels and how they were made. And he had a quiet time of his own. People said: {q} Some thought that he was praying.",
+   "adult": "Al-Sha'bi said that when Shurayh was asked how he was, he would answer that he was in a blessing, and point his finger to the sky. He would invite those with him to come and look at the camels and how they were created. He also kept some of his time to himself: {q} Another report says that he would close his door after the prayer until about midday, and it was thought that he was praying.",
    "word": [
-    "Shukr",
-    "Thanking Allah."
+    "Thankful",
+    "Glad for what Allah has given you."
    ],
+   "think": "What do you say when someone asks how you are?",
    "pg": ""
   },
   {
    "v": 78,
-   "when": "About 78 AH",
-   "title": "A long life",
-   "art": "ad_dusk",
-   "kid": "Shurayh was kind to his wife and said so in a poem. A year before he died, he asked to stop being a judge. He lived to about a hundred and ten years old, and passed away in Kufa.",
-   "adult": "Lines of poetry are reported from him praising his wife Zaynab and condemning men who strike their wives. It is said he asked to be relieved of judging a year before he died, having lived a hundred and ten years. He died in Kufa in about 78 AH.",
-   "word": [
-    "Rahmah",
-    "Kindness and mercy."
+   "when": "In al-Kufah, about 78 AH",
+   "title": "The old judge",
+   "art": "aj_cover",
+   "ssrc": "al-Bidayah wa al-Nihayah 12/411; Siyar A'lam al-Nubala 4/106; Tahdhib al-Kamal 12/437–445; Akhbar al-Qudat 2/200",
+   "quotes": [
+    {
+     "ar": "وَكَانَ عَالِمًا عَادِلًا كَثِيرَ الْخَيْرِ، حَسَنَ الْأَخْلَاقِ، فِيهِ دُعَابَةٌ كَثِيرَةٌ",
+     "en": "He was learned and just, full of good, with fine manners, and there was much playfulness in him.",
+     "by": "Ibn Kathir (al-Bidayah wa al-Nihayah 12/411)"
+    }
    ],
+   "kid": "Shurayh grew very, very old. Some say he was more than a hundred! It is told that he asked to stop being a judge, and that he died about a year later. He asked that people should not be called to his funeral, and that no one should cry out loudly for him. Ibn Kathir wrote about him: {q}",
+   "adult": "Shurayh judged until he was a very old man. It is told that he asked to be let off a year before he died. He asked that nobody be called to his funeral and that no one wail for him. Many say that he died in 78 AH and others say 80, and some give other years. They put his age at 108, 110 or 120. Ibn Kathir wrote: {q}",
+   "word": [
+    "Just",
+    "Always fair and right."
+   ],
+   "think": "What would you like people to remember about you?",
    "pg": ""
   }
  ],
  "lessons": [
   {
-   "t": "Follow the Qur'an and Sunnah",
-   "d": "Umar told him to look there first."
+   "t": "Be fair to everyone",
+   "d": "He judged against Umar, and against his own son."
   },
   {
-   "t": "Be fair",
-   "d": "He did not take sides."
+   "t": "Look in the Qur'an and the Sunnah first",
+   "d": "Umar's letter told him to."
   },
   {
-   "t": "Thank Allah even in hard times",
-   "d": "He praised Allah four times."
+   "t": "Keep asking and learning",
+   "d": "He was still asking Ali when everyone else had stopped."
+  },
+  {
+   "t": "Take care of your neighbours",
+   "d": "He kept the water from his roof inside his own house."
+  },
+  {
+   "t": "Say salam first",
+   "d": "No one could greet him before he greeted them."
   }
  ],
  "quiz": [
   {
-   "q": "Who made Shurayh a judge?",
+   "q": "What did Umar and the man argue about?",
    "o": [
-    "Umar ibn al-Khattab",
-    "Abu Bakr",
-    "Uthman",
-    "Mu'awiyah"
+    "A house",
+    "A horse",
+    "A coat",
+    "A well"
    ],
-   "a": 0,
-   "why": "Umar made him judge of Kufa."
+   "a": 1,
+   "why": "Al-Sha'bi tells it."
   },
   {
    "q": "Where should a judge look first?",
    "o": [
-    "His own ideas",
-    "The Book of Allah",
     "Old poems",
-    "What people want"
+    "What his friends say",
+    "What people want",
+    "The Book of Allah"
    ],
-   "a": 1,
-   "why": "Then the Sunnah."
+   "a": 3,
+   "why": "It is in Umar's letter, in Sunan al-Nasa'i."
   },
   {
-   "q": "How many times did Shurayh praise Allah for a hardship?",
+   "q": "How did Shurayh find out whose kitten it was?",
    "o": [
-    "Once",
-    "Never",
-    "Four times",
-    "Ten times"
+    "He let the cat show them",
+    "He asked a child",
+    "He kept it",
+    "He sold it"
+   ],
+   "a": 0,
+   "why": "A mother cat settles down to feed her own kitten."
+  },
+  {
+   "q": "Why were half the people angry with him?",
+   "o": [
+    "He was always late",
+    "He shouted at them",
+    "One side always loses in a case",
+    "He was never in court"
    ],
    "a": 2,
-   "why": "For four reasons."
+   "why": "He said it as a joke."
+  },
+  {
+   "q": "What did Shurayh always try to do first when he met someone?",
+   "o": [
+    "Say salam",
+    "Ask a riddle",
+    "Tell a story",
+    "Ask their name"
+   ],
+   "a": 0,
+   "why": "He said the one who begins is nearer to Allah."
   }
  ],
  "order": [
   {
+   "t": "From Yemen",
+   "y": "About 12 AH"
+  },
+  {
+   "t": "The horse that was hurt",
+   "y": "About 18 AH"
+  },
+  {
    "t": "Umar's letter",
-   "y": "About 20 AH"
+   "y": "In the time of Umar"
   },
   {
-   "t": "Half the people are angry",
-   "y": "As a judge"
+   "t": "The last one still asking",
+   "y": "In the time of Ali"
   },
   {
-   "t": "A long life",
+   "t": "The old judge",
    "y": "About 78 AH"
   }
  ],
  "orderShow": [
-  1,
+  3,
+  0,
+  4,
   2,
-  0
- ],
- "src": "Hayat al-Tabi'in",
- "tnote": "Retold in simple words from the book حياة التابعين (Hayat al-Tabi'in), Yasir al-Hamadani's selection from Imam al-Dhahabi's سير أعلام النبلاء (Siyar A'lam al-Nubala). These are reports in the books of history, and the Arabic is as the book gives it. All dates are approximate.",
- "born": -32,
- "died": 78,
- "noAge": true,
- "rad": "رحمه الله",
- "name": "Shurayh the Judge",
- "ar": "شريح بن الحارث القاضي"
+  1
+ ]
 }

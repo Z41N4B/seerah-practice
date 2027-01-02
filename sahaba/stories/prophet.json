@@ -5,7 +5,7 @@
  "rad": "صلى الله عليه وسلم",
  "born": -53,
  "died": 11,
- "tnote": "Each scene is taken from one Companion's story in this timeline, retold from the book صور من حياة الصحابة, or written from the classical books of hadith and history. Tap the button under a scene to read that Companion's whole story.",
+ "tnote": "Each scene is taken from one Companion's story in this timeline, written from the classical books of hadith and history. Tap the button under a scene to read that Companion's whole story.",
  "cover": {
   "art": "pr_cover",
   "kid": "This is the story of the Prophet ﷺ, told through the Companions who were with him. In each scene you meet one of them: a boy who looked after sheep, a young archer, a mother waiting for news, a soldier holding a banner. Put together, their stories follow the life of the Prophet ﷺ from Makkah to Madinah. Come and follow it, one scene at a time.",
@@ -4797,53 +4797,61 @@
    "fi": 0,
    "fname": "Wahshi ibn Harb",
    "v": 3,
-   "when": "About 2 AH to 3 AH (worked out: between Badr and Uhud)",
-   "art": "wh_spear",
+   "when": "In Makkah, between Badr and Uhud",
+   "art": "ub_makkah",
    "parts": [
     {
      "v": 3,
-     "when": "About 2 AH to 3 AH (worked out: between Badr and Uhud)",
-     "pg": "333–334",
+     "when": "In Makkah, between Badr and Uhud",
      "title": "A promise of freedom",
-     "art": "wh_spear",
+     "art": "ub_makkah",
+     "ssrc": "Sahih al-Bukhari 4072; the Sira of Ibn Hisham 2/61 and 2/71; al-Bidayah wa al-Nihayah 5/363",
      "quotes": [
       {
-       "ar": "إن قتلت حمزة بن عبد المطلب عم محمد بعمي طعيمة بن عدي، فأنت عتيق",
-       "en": "If you kill Hamzah ibn Abd al-Muttalib, Muhammad's uncle, in revenge for my uncle Tu'aymah ibn Adi, you will be free.",
-       "by": "Jubayr ibn Mut'im, to Wahshi"
+       "ar": "وَكُنْتُ رَجُلًا حَبَشِيًّا أَقْذِفُ بِالْحَرْبَةِ قَذْفَ الْحَبَشَةِ، قَلَّمَا أُخْطِئُ بِهَا شَيْئًا",
+       "en": "I was an Abyssinian man. I threw the spear as the Abyssinians do, and I seldom missed.",
+       "by": "Wahshi (al-Bidayah wa al-Nihayah 5/363, with a strong chain)"
+      },
+      {
+       "ar": "إِنْ قَتَلْتَ حَمْزَةَ بِعَمِّي فَأَنْتَ حُرٌّ",
+       "en": "If you kill Hamzah for my uncle, you are free.",
+       "by": "Jubayr ibn Mut'im (Sahih al-Bukhari 4072)"
       }
      ],
-     "kid": "Wahshi told his own story: I was a young slave belonging to Jubayr ibn Mut'im, one of the leaders of Quraysh. Jubayr's uncle Tu'aymah had been killed at Badr by Hamzah ibn Abd al-Muttalib. Jubayr was very upset, and swore by al-Lat and al-Uzza to take revenge for his uncle by killing the man who killed him, and he kept waiting for his chance. Before long Quraysh decided to march to Uhud, to finish Muhammad and take revenge for their dead at Badr. Abu Sufyan led the army, and he took with him some women of Quraysh whose fathers, sons or brothers had died at Badr, to stir up the soldiers to fight and stop the men from running away. One of them was his wife, Hind bint Utbah, whose father, brother and uncle had all been killed at Badr. As the army was about to leave, Jubayr turned to me and said: Abu Dasmah, would you like to free yourself from slavery? I said: Who can do that for me?! He said: {q} I asked: Who will make sure you keep your promise? He said: Whoever you like, and I will make everyone witness it. I said: I will do it. I was an Abyssinian, and I could throw a spear the way the Abyssinians do, and I hardly ever missed.",
-     "adult": "Wahshi said: I was a young slave of Jubayr ibn Mut'im, one of the masters of Quraysh. His uncle Tu'aymah had been killed on the day of Badr at the hands of Hamzah ibn Abd al-Muttalib. He grieved for him with the deepest grief, and swore by al-Lat and al-Uzza to take revenge for his uncle and kill his killer, and began waiting for his chance at Hamzah. It was not long before Quraysh made up its mind to go out to Uhud to finish Muhammad ibn Abdullah and take revenge for its dead at Badr. It organised its battalions, gathered its allies, prepared its equipment, then handed its leadership to Abu Sufyan ibn Harb. Abu Sufyan saw fit to put in the army a group of the ladies of Quraysh whose fathers, sons, brothers or relatives had been killed at Badr, to stir the army to fight and to stand between the men and fleeing. In the vanguard of the women who went out with him was his wife Hind bint Utbah, whose father, uncle and brother had all been killed at Badr. When the army was about to set off, Jubayr ibn Mut'im turned to me and said: would you like, Abu Dasmah, to save yourself from slavery? I said: and who will do that for me?! He said: I will do it for you. I said: how?! He said: {q} I said: and who guarantees me that you will keep it? He said: whoever you wish, and I will make all the people witness it. I said: I will do it, and I am up to it. Wahshi said: I was an Abyssinian man who threw the spear the way the Abyssinians throw it, and hardly missed anything I aimed at.",
+     "kid": "Wahshi was a slave in Makkah. He belonged to a man called Jubayr. Wahshi said: {q} Jubayr's uncle had died fighting against the Muslims at Badr, and Jubayr wanted revenge on Hamzah, the uncle of the Prophet ﷺ. He told Wahshi: {q}",
+     "adult": "Wahshi was a young Abyssinian, the slave of Jubayr ibn Mut'im. He told his own story when he was old: {q} Hamzah had killed Jubayr's uncle, Tu'aymah, in the battle of Badr. When Quraysh set out for Uhud, Jubayr made Wahshi an offer: {q} Neither Jubayr nor Wahshi was a Muslim then.",
      "word": [
-      "Riqq",
-      "Slavery: being owned by someone, and not free."
+      "Revenge",
+      "Hurting someone because they hurt you or your family."
      ],
-     "think": "Wahshi wanted to be free so much that he agreed to a terrible deal. Why is it wrong to do something bad, even for something we want very much?",
+     "think": "Is it right to do something wrong to get something good?",
+     "pg": "",
      "from": "wahshi",
      "fi": 0,
      "fname": "Wahshi ibn Harb"
     },
     {
      "v": 3,
-     "when": "About 3 AH (worked out: Uhud)",
-     "pg": "335–337",
-     "title": "Uhud",
+     "when": "Uhud, 3 AH",
+     "title": "A sad day at Uhud",
      "art": "ar_uhud",
-     "kid": "Wahshi said: I took my spear and went with the army, walking at the back near the women, because I had no interest in fighting. All I wanted was Hamzah. When the two armies met at Uhud, I went looking for him. I knew him from before, and you could not miss him, because he wore an ostrich feather on his head, as the bravest Arab warriors did. Soon I saw him in the middle of the crowds like a great grey camel, cutting through the enemy with his sword so that no one could stand against him. I hid from him behind a tree and waited for him to come near. When he came close enough, I aimed my spear carefully and threw it, and it hit him. He took a few heavy steps towards me, then fell, and Hamzah, the Prophet's ﷺ uncle, died as a martyr. I took back my spear and went back to the tents and sat down, because I had nothing to do with anyone else. I had only killed him to be set free. After the battle, Hind and some other women treated the bodies of the dead Muslims cruelly, and Hind gave me her golden necklace and earrings as a reward. When the war was over, I went back to Makkah, and Jubayr kept his promise and set me free.",
-     "adult": "Wahshi said: so I took my spear and went with the army, walking at its back near the women, for I had no interest in fighting. Whenever I passed Hind, the wife of Abu Sufyan, or she passed me and saw my spear shining in my hand in the light of the sun, she said: Abu Dasmah, heal our hearts and heal yourself (take revenge for us on Muhammad and his family). When we reached Uhud and the two crowds met, I went looking for Hamzah ibn Abd al-Muttalib. I knew him from before, and Hamzah was not hidden from anyone, because he put an ostrich feather on his head, as the brave champions of the Arabs did, so that his rivals would know him. It was not long before I saw Hamzah raging among the crowds like the great grey camel, cutting through the people with his sword; nothing stood before him and nothing held firm. While I was preparing for him, hiding from him behind a tree or a rock waiting for him to come near me, a horseman of Quraysh called Siba' ibn Abd al-Uzza came forward to him and said: fight me, Hamzah... fight me. Hamzah came out to him, saying: come to me, son of the idolater woman; and quickly struck him with his sword, and he fell dead in his blood before him. At that I stood before Hamzah where I was pleased, and shook my spear until I was steady with it, then threw it at him; it struck him in the lower belly and came out between his legs. He walked heavily two steps towards me, then fell, and the spear in his body. I left him until I was sure he had died, then came to him and pulled my spear out, and went back to the tents and sat in them; for I had no need of anyone else, and I had only killed him to be freed. Then the battle grew hot, and the charging and fleeing grew many; but the defeat soon turned on the companions of Muhammad, and many of them were killed. At that Hind bint Utbah went to the dead of the Muslims, with women behind her, and they began mutilating them: splitting their bellies, gouging their eyes, cutting off their noses and ears. Then Hind made of the noses and ears a necklace and earrings and adorned herself with them, and gave me her own necklace and two golden earrings and said: these are yours, Abu Dasmah... these are yours; keep them, for they are precious. When the war laid down its burdens, I went back with the army to Makkah; Jubayr ibn Mut'im kept his promise to me and freed my neck, and I became free.",
+     "ssrc": "Sahih al-Bukhari 4072; the Sira of Ibn Hisham 2/71–72",
+     "quotes": [],
+     "kid": "Wahshi went to Uhud with the army of Quraysh. He did not want to fight anyone else. He hid behind a rock and threw his spear, and Hamzah died as a martyr. The Prophet ﷺ loved his uncle, and he was very sad.",
+     "adult": "Wahshi went out with Quraysh, but he had no interest in the battle itself. He hid behind a rock, and when Hamzah came near he threw his spear, and Hamzah was martyred. Wahshi said that he did it only to be free, and that he went back and sat in the camp. The Prophet ﷺ grieved deeply for his uncle. You can read about Hamzah in his own story.",
      "word": [
-      "Shahid",
-      "A martyr. Hamzah is called the master of the martyrs."
+      "Martyr",
+      "Someone who dies for the sake of Allah."
      ],
-     "think": "Hamzah was the Prophet's ﷺ beloved uncle. How do you think the Prophet ﷺ felt when he lost him?",
+     "think": "Whom do you miss, and what good things do you remember about them?",
+     "pg": "",
      "from": "wahshi",
      "fi": 1,
      "fname": "Wahshi ibn Harb"
     }
    ],
-   "title": "A promise of freedom · Uhud",
-   "pg": "333–337"
+   "title": "A promise of freedom · A sad day at Uhud",
+   "pg": ""
   },
   {
    "from": "talha",
@@ -13421,63 +13429,75 @@
   },
   {
    "from": "wahshi",
-   "fi": 2,
+   "fi": 3,
    "fname": "Wahshi ibn Harb",
    "v": 9,
-   "when": "About 8 AH to 9 AH (worked out: after Makkah was opened)",
-   "art": "su_road",
+   "when": "In Madinah, about 9 AH",
+   "art": "ms_lamp",
    "parts": [
     {
      "v": 9,
-     "when": "About 8 AH to 9 AH (worked out: after Makkah was opened)",
-     "pg": "337",
-     "title": "Nowhere to run",
-     "art": "su_road",
+     "when": "In Madinah, about 9 AH",
+     "title": "Before the Prophet ﷺ",
+     "art": "ms_lamp",
+     "ssrc": "Sahih al-Bukhari 4072; the Sira of Ibn Hisham 2/72; Fath al-Bari 7/371",
      "quotes": [
       {
-       "ar": "ويحك يا وحشي، إن محمداً ــ والله ــ ما يقتل أحداً من الناس إذا دخل في دينه، وتشهد بشهادة الحق",
-       "en": "Wahshi, by Allah, Muhammad does not kill anyone who enters his religion and says the shahada of truth.",
-       "by": "A man who gave Wahshi good advice"
+       "ar": "آنْتَ وَحْشِيٌّ",
+       "en": "Are you Wahshi?",
+       "by": "The Prophet ﷺ (Sahih al-Bukhari 4072)"
+      },
+      {
+       "ar": "فَهَلْ تَسْتَطِيعُ أَنْ تُغَيِّبَ وَجْهَكَ عَنِّي",
+       "en": "Could you keep your face away from me?",
+       "by": "The Prophet ﷺ (Sahih al-Bukhari 4072)"
       }
      ],
-     "kid": "Wahshi, who had killed Hamzah at Uhud, said: Muhammad's cause grew day by day, and the Muslims grew more and more. The stronger it became, the more worried and frightened I was. I stayed like that until Muhammad ﷺ entered Makkah with his huge army and opened it. Then I ran away to al-Ta'if, looking for safety there. But it was not long before the people of al-Ta'if became open to Islam, and got a group ready to go to Muhammad ﷺ and declare that they were Muslim. Then I was completely lost, and the whole wide earth felt too small for me. I said: Shall I go to Sham, or Yemen, or somewhere else? While I was full of worry, a man who wanted good for me said: {q}",
-     "adult": "Wahshi, who had killed Hamzah at Uhud, told what happened later. Muhammad's affair began to grow day after day, and the Muslims to increase hour after hour. Whenever Muhammad's affair grew great, distress grew heavy on me, and fear and terror took hold of me. I remained in this state of mine until Muhammad entered Makkah with his great army as a conqueror. At that I fled to al-Ta'if, seeking safety in it. But the people of al-Ta'if had not delayed long before they softened to Islam, and prepared a delegation of theirs to meet Muhammad and declare their entry into his religion. At that I was at a loss, the earth became narrow for me for all its wideness, and the ways were blocked before me, and I said: shall I go to Sham, or Yemen, or some other land? By Allah, while I was in the depths of my worry, a sincere man was kind to me and said: {q}",
+     "kid": "Wahshi came to Madinah and said the words of faith. The Prophet ﷺ saw him and asked: {q} He said yes. The Prophet ﷺ asked if he was the one who had killed Hamzah, and Wahshi did not hide it. The Prophet ﷺ did not punish him. He accepted him as a Muslim. But it was hard for him to see the man who had killed his uncle. So he asked him: {q} Wahshi did as he was asked.",
+     "adult": "Wahshi stood before the Prophet ﷺ and said the words of faith. The Prophet ﷺ asked him: {q} and then whether he had killed Hamzah. Wahshi answered that it was as he had heard. The Prophet ﷺ took no revenge. He only asked: {q} This was grief for Hamzah, and not hatred. Ibn Hajar explains that a person may find it hard to see someone who harmed a loved one, and that this is not the kind of turning away that Islam forbids. Wahshi says that from then on he kept out of the sight of the Prophet ﷺ, until the Prophet ﷺ died.",
      "word": [
-      "Amn",
-      "Safety: being free from fear."
+      "Grief",
+      "The deep sadness we feel when we lose someone we love."
      ],
-     "think": "Wahshi thought there was no hope for him, but someone told him about the Prophet's ﷺ mercy. Why is it good to give people hope?",
+     "think": "Can we forgive someone and still feel sad?",
+     "pg": "",
      "from": "wahshi",
-     "fi": 2,
+     "fi": 3,
      "fname": "Wahshi ibn Harb"
     },
     {
      "v": 9,
-     "when": "About 9 AH (worked out: after the delegation of al-Ta'if)",
-     "pg": "337–338",
-     "title": "Hide your face from me",
-     "art": "ms_lamp",
+     "when": "The books give no date for this",
+     "title": "A verse of hope",
+     "art": "ab_pages",
+     "ssrc": "Sahih al-Bukhari 4810; Fath al-Bari 7/371 and 8/550",
      "quotes": [
       {
-       "ar": "أوحشي أنت؟!!",
-       "en": "Are you Wahshi?!!",
-       "by": "The Prophet ﷺ"
+       "ar": "لَوْ تُخْبِرُنَا أَنَّ لِمَا عَمِلْنَا كَفَّارَةً",
+       "en": "If only you would tell us that there is a way to make up for what we did!",
+       "by": "Some people, to the Prophet ﷺ (Sahih al-Bukhari 4810)"
+      },
+      {
+       "ar": "أَنَّ الْإِسْلَامَ يَهْدِمُ مَا قَبْلَهُ",
+       "en": "That Islam wipes out what came before it.",
+       "by": "Ibn Hajar, on what we learn from Wahshi's story (Fath al-Bari 7/371)"
       }
      ],
-     "kid": "Wahshi said: As soon as I heard this, I set off for Yathrib, looking for Muhammad ﷺ. When I arrived, I found out that he was in the mosque. I went in to him quietly and carefully, walked up to him until I was standing over him, and said: I bear witness that there is no god but Allah, and that Muhammad is His servant and His Messenger. When he heard the shahada, he looked up at me, and when he recognised me, he looked away and said: {q} He asked if I was the one who had killed Hamzah, and I said it was as he had been told. Then he asked me if I could keep my face away from him. From that day on, I kept out of the Prophet's ﷺ sight. Whenever the companions sat in front of him, I sat behind him. And I stayed like that until the Prophet ﷺ passed away.",
-     "adult": "As soon as I heard his words, I set out heading for Yathrib, looking for Muhammad. When I reached it, I felt out his news and learned that he was in the mosque. I went in to him quietly and carefully, and went towards him until I was standing over his head, and said: I bear witness that there is no god but Allah and that Muhammad is His servant and Messenger. When he heard the two testimonies, he raised his eyes to me, and when he recognised me, he turned his gaze from me and said: {q} He asked whether it was I who had killed Hamzah, and I said that it was as he had been told. Then he asked whether I could keep my face away from him (Sahih al-Bukhari 4072). From that day I began to avoid the noble Prophet's eyes falling on me: if the Companions sat in front of him, I took my place behind him. I remained so until the Messenger of Allah ﷺ was taken to the nearness of his Lord.",
+     "kid": "Once, some people who had done very wrong things came to the Prophet ﷺ. They liked what he taught, but they were worried. They said: {q} Then verses of the Qur'an came down. One of them is verse 53 of Surah al-Zumar. It tells people not to lose hope in Allah's mercy. It is told that Wahshi was the one who asked, but we are not sure. The scholar Ibn Hajar wrote down what this story teaches us: {q}",
+     "adult": "Ibn Abbas said that some idol-worshippers who had killed many people came to the Prophet ﷺ. They said that what he called to was good, and then: {q} Verses came down, and among them was al-Zumar 39:53, which tells those who have wronged themselves not to despair of Allah's mercy. Another report says that it was Wahshi who asked, and that the verse is for all Muslims. Its chain is weak, and al-Bukhari's report does not name him. But the hope in the verse is for everyone who turns back to Allah. Among the lessons that Ibn Hajar takes from Wahshi's story is this one: {q}",
      "word": [
-      "Huzn",
-      "Sadness. The Prophet ﷺ still felt the pain of losing his uncle."
+      "Mercy",
+      "Kindness and forgiveness, even to someone who did wrong."
      ],
-     "think": "The Prophet ﷺ accepted Wahshi's Islam, even though he could not bear to see his face. What does that teach us about forgiveness?",
+     "think": "What can we do when we have done something wrong?",
+     "pg": "",
      "from": "wahshi",
-     "fi": 3,
+     "fi": 4,
      "fname": "Wahshi ibn Harb"
     }
    ],
-   "title": "Nowhere to run · Hide your face from me",
-   "pg": "337–338"
+   "title": "Before the Prophet ﷺ · A verse of hope",
+   "pg": ""
   },
   {
    "from": "maslamah",

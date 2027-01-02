@@ -1,133 +1,415 @@
 {
  "short": "al-Rabi'",
+ "name": "al-Rabi' ibn Khuthaym",
+ "ar": "الربيع بن خثيم",
+ "born": -10,
+ "died": 63,
+ "noAge": true,
+ "rad": "رحمه الله",
+ "src": "From Sahih al-Bukhari, al-Zuhd of Imam Ahmad, Siyar A'lam al-Nubala, al-Tabaqat of Ibn Sa'd and other classical books",
+ "tnote": "Written from the classical books, in simple words: Sahih al-Bukhari (6130, 6404 and 6417), al-Zuhd of Imam Ahmad, with his son's additions (1924, 1936, 1938, 1943, 1950, 1952, 1964, 1969, 1972, 1979, 1990, 1995, 1996 and 1998), Siyar A'lam al-Nubala (volume 4, pages 258–262), al-Tabaqat of Ibn Sa'd (volume 6, pages 219–228), al-Ma'rifah of al-Fasawi (volume 2, pages 563–573), al-Thiqat of al-Ijli (page 154) and al-Thiqat of Ibn Hibban (volume 4, page 225). Apart from the hadith in al-Bukhari, these are reports about al-Rabi' told by his students and family. Ibn Mas'ud's words to him come in several ways, each with a gap; al-Haythami said the narrators of one are trustworthy. The story of the stolen horse also comes in several ways, each with a weakness, and the words of the dua differ. The servant girl's words at the door have no chain. The books do not say when he was born, and they give the year of his death as 61, 63, 64 or 65 AH. They do not date the other events, so the years here are only a guess.",
  "cover": {
   "art": "tb_rk",
-  "quotes": [
-   {
-    "ar": "يَا أَبَا يَزِيدَ، لَوْ رَآكَ رَسُولُ اللهِ لَأَحَبَّكَ، وَمَا رَأَيْتُكَ إِلَّا ذَكَرْتُ المُخْبِتِينَ",
-    "en": "Abu Yazid, if the Messenger of Allah had seen you, he would have loved you. Whenever I see you, I remember the humble ones.",
-    "by": "Abdullah ibn Mas'ud, to al-Rabi' (al-Tabarani, al-Kabir; al-Haythami said its narrators are trustworthy) (a report in al-Dhahabi's Siyar A'lam al-Nubala)"
-   }
-  ],
-  "kid": "Meet al-Rabi' ibn Khuthaym! He lived at the time of the Prophet ﷺ, but never met him. He was the student of Abdullah ibn Mas'ud in Kufa, who loved him and said: {q}",
-  "adult": "Al-Rabi' ibn Khuthaym al-Thawri of Kufa lived in the time of the Prophet ﷺ and narrated from Ibn Mas'ud and Abu Ayyub; he narrated little, but was of great standing. Al-Sha'bi said he was the most scrupulous of the companions of Ibn Mas'ud. Ibn Mas'ud said to him: {q}",
+  "quotes": [],
+  "kid": "Meet al-Rabi' ibn Khuthaym! He never met the Prophet ﷺ, but his teacher was the Prophet's ﷺ friend Ibn Mas'ud. He shared his sweets, spoke kind words, and made dua for a thief. Come and follow his story.",
+  "adult": "Al-Rabi' ibn Khuthaym al-Thawri of al-Kufah lived in the time of the Prophet ﷺ but did not meet him. He was one of the closest students of Abdullah ibn Mas'ud, and was known for his worship, his careful words and his quiet kindness.",
   "facts": [
-   "Student of Ibn Mas'ud",
-   "Lived in the Prophet's ﷺ time, but never met him",
-   "Gave away his money",
-   "Died about 63 AH"
+   "A student of Ibn Mas'ud",
+   "Lived in al-Kufah",
+   "Careful with every word",
+   "Hid his good deeds"
   ]
  },
  "scenes": [
   {
-   "v": 40,
-   "when": "About 20 AH to 63 AH (the book gives no single date)",
-   "title": "But Allah knows",
-   "art": "jf_pot",
-   "kid": "One day al-Rabi' was feeding a sweet dessert to a man who was ill in his mind. Someone said: Why give him something so nice? He doesn't even know what he is eating! Al-Rabi' said: But Allah knows. He also gave away his money as soon as he got it, keeping only what he needed.",
-   "adult": "Mundhir al-Thawri said al-Rabi' was feeding a man who was afflicted in his mind khabis, a sweet dish. He was asked: what does he know of what he is eating? He said: but Allah knows. When he received his stipend, he gave it away and kept only what would suffice him.",
-   "word": [
-    "Ihsan",
-    "Doing good as if you see Allah."
+   "v": 25,
+   "when": "In al-Kufah (the year is not known)",
+   "title": "At his teacher's door",
+   "art": "ah_door",
+   "ssrc": "Siyar 4/258; al-Thiqat of al-Ijli, page 154",
+   "quotes": [
+    {
+     "ar": "لَوْ رَآكَ رَسُوْلُ اللهِ -صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ- لأَحَبَّكَ",
+     "en": "If the Messenger of Allah ﷺ had seen you, he would have loved you.",
+     "by": "Ibn Mas'ud, to al-Rabi' (Siyar 4/258; al-Haythami said its narrators are trustworthy)"
+    },
+    {
+     "ar": "وَمَا رَأَيْتُكَ إِلاَّ ذَكَرْتُ المُخْبِتِيْنَ",
+     "en": "Whenever I see you, I remember the humble ones.",
+     "by": "Ibn Mas'ud, to al-Rabi' (Siyar 4/258)"
+    }
    ],
+   "kid": "Al-Rabi' kept his eyes down so well that, it is told, a servant girl at his teacher's door thought he was blind! His teacher Ibn Mas'ud loved him and told him: {q} {q}",
+   "adult": "When al-Rabi' visited Ibn Mas'ud, no one else was let in until the two had finished. It is told that the servant girl used to say, \"That blind man is at the door\", because he always lowered his gaze, and Ibn Mas'ud told her that he was not blind. Ibn Mas'ud said to him: {q} {q}",
+   "word": [
+    "Humble",
+    "Not thinking you are better than others."
+   ],
+   "think": "Who is a teacher you love to visit?",
    "pg": ""
   },
   {
-   "v": 55,
-   "when": "About 20 AH to 63 AH (the book gives no single date)",
-   "title": "\"How can I sleep?\"",
-   "art": "ah_night",
-   "kid": "Al-Rabi's daughter used to see him praying at night and say: Father, won't you go to sleep? He would answer that he was afraid of death coming at night before he was ready. When someone asked him how he was in the morning, he said: Weak, with sins, eating the food Allah gives us, and waiting for our time to come.",
-   "adult": "His daughter said: I used to say, father, will you not sleep? and he would say: how can one sleep who fears being overtaken at night? When asked how he was in the morning, he said: weak and sinful, eating our provision and awaiting our appointed time.",
-   "word": [
-    "Muhasabah",
-    "Checking yourself."
+   "v": 28,
+   "when": "In al-Kufah, before 32 AH",
+   "title": "A square and a line",
+   "art": "ib_school",
+   "ssrc": "Sahih al-Bukhari 6417 and 6404; Siyar 4/261",
+   "quotes": [
+    {
+     "ar": "هَذَا الْإِنْسَانُ وَهَذَا أَجَلُهُ مُحِيطٌ بِهِ",
+     "en": "This is man, and this is the end of his life, all around him.",
+     "by": "The Prophet ﷺ, as Ibn Mas'ud told al-Rabi' (Sahih al-Bukhari 6417)"
+    },
+    {
+     "ar": "وَهَذَا الَّذِي هُوَ خَارِجٌ أَمَلُهُ",
+     "en": "And this part that goes outside is his hope.",
+     "by": "The Prophet ﷺ, as Ibn Mas'ud told al-Rabi' (Sahih al-Bukhari 6417)"
+    }
    ],
+   "kid": "Ibn Mas'ud told al-Rabi' about a day when the Prophet ﷺ drew a square, with a line inside that went out past the edge. He said: {q} {q} Our hopes are long, so we should do good today. Al-Rabi' remembered this and taught it to others.",
+   "adult": "Ibn Mas'ud told him how the Prophet ﷺ once drew a square, a line from its middle that went out beyond it, and small lines beside that line for the things that happen to people. He said: {q} {q} Al-Rabi' passed this on, and it is in Sahih al-Bukhari because of him. He did not narrate much, but al-Sha'bi, who learned from him, called him one of the mines of truthfulness.",
+   "word": [
+    "Hope",
+    "Something you wish for in the days ahead."
+   ],
+   "think": "What good thing can you do today, without waiting?",
+   "pg": ""
+  },
+  {
+   "v": 40,
+   "when": "At home, at night",
+   "title": "Father, will you not sleep?",
+   "art": "ah_night",
+   "ssrc": "Siyar 4/260; al-Zuhd of Ahmad 1979",
+   "quotes": [
+    {
+     "ar": "يَا أَبَتَاهُ، أَلاَ تَنَامُ",
+     "en": "Father, will you not sleep?",
+     "by": "His daughter (Siyar 4/260)"
+    },
+    {
+     "ar": "يَا بُنَيَّةُ إِنَّ أَبَاكِ يَخَافُ السَّيِّئَاتِ",
+     "en": "My dear girl, your father is afraid of bad deeds.",
+     "by": "al-Rabi', as it is told (al-Zuhd of Ahmad 1979)"
+    }
+   ],
+   "kid": "At night, al-Rabi' stood and prayed for a long time. His little girl asked: {q} It is told that he answered: {q} So he stayed awake to pray.",
+   "adult": "He prayed long into the night, and once he repeated a single verse until morning. His daughter used to ask: {q} In one report he answered: {q}",
+   "word": [
+    "Forgive",
+    "To pardon someone for a wrong."
+   ],
+   "think": "When do you like to talk to Allah?",
+   "pg": ""
+  },
+  {
+   "v": 42,
+   "when": "At home, with guests",
+   "title": "May I go and play?",
+   "art": "ae_dolls",
+   "ssrc": "al-Zuhd of Ahmad 1938; al-Tabaqat of Ibn Sa'd 6/224",
+   "quotes": [
+    {
+     "ar": "اذْهَبِي فَقُولِي خَيْرًا",
+     "en": "Go, and say something good.",
+     "by": "al-Rabi', to his daughter (al-Zuhd of Ahmad 1938)"
+    }
+   ],
+   "kid": "One day his daughter asked, \"Father, may I go and play?\" Al-Rabi' was very careful about every word he said. He told her gently: {q} Playing is fun, and good words make it even better!",
+   "adult": "His daughter asked to go and play while his friends were with him, and they asked him to let her. He did not want the words \"go and play\" written in his own record, so he said: {q} This was his own great care about his words. Aishah played with her dolls in the Prophet's ﷺ house, and he sent her friends in to play with her (al-Bukhari 6130).",
+   "word": [
+    "Gently",
+    "In a soft and kind way."
+   ],
+   "think": "What kind words can you say when you play?",
+   "pg": ""
+  },
+  {
+   "v": 45,
+   "when": "At his front door",
+   "title": "Give him sugar",
+   "art": "us_cover",
+   "ssrc": "al-Zuhd of Ahmad 1924; al-Tabaqat of Ibn Sa'd 6/224–225",
+   "quotes": [
+    {
+     "ar": "أَطْعِمُوهُ سُكَّرًا فَإِنَّ الرَّبِيعَ يُحِبُّ السُّكَّرَ",
+     "en": "Give him sugar, for al-Rabi' loves sugar.",
+     "by": "al-Rabi' (al-Zuhd of Ahmad 1924)"
+    }
+   ],
+   "kid": "A poor man came to the door to ask for food. Al-Rabi' said to give him sugar! His family said a piece of bread would do. But he said: {q} He gave away the thing he liked best.",
+   "adult": "When a poor man came asking, al-Rabi' told his family to give him sugar. They said that the man only wanted a piece of bread. He said: {q} A woman of his household said that he used to recall the verse which praises those who give food though they love it (al-Insan 76:8).",
+   "word": [
+    "Share",
+    "To give some of what you have."
+   ],
+   "think": "What do you love that you could share?",
+   "pg": ""
+  },
+  {
+   "v": 47,
+   "when": "At home in al-Kufah",
+   "title": "But Allah knows",
+   "art": "zk2_cover",
+   "ssrc": "al-Zuhd of Ahmad 1952; Siyar 4/259–260",
+   "quotes": [
+    {
+     "ar": "مَا يَدْرِي هَذَا مَا أَكَلَ",
+     "en": "This man does not know what he ate!",
+     "by": "His family (al-Zuhd of Ahmad 1952)"
+    },
+    {
+     "ar": "لَكِنَّ اللهَ يَدْرِي",
+     "en": "But Allah knows.",
+     "by": "al-Rabi' (Siyar 4/260)"
+    }
+   ],
+   "kid": "Al-Rabi' hardly ever asked for special food. One day he asked his family to make a sweet dish. Then he gave it to a neighbour whose mind was ill! His family said: {q} Al-Rabi' said: {q}",
+   "adult": "He hardly ever asked his family for anything, so when he asked for khabis, a sweet dish, they made it for him. He sent for a neighbour who was ill in his mind, and gave it to him. They said: {q} He answered: {q}",
+   "word": [
+    "Neighbour",
+    "Someone who lives near you."
+   ],
+   "think": "What kind thing can you do that only Allah will know about?",
+   "pg": ""
+  },
+  {
+   "v": 50,
+   "when": "A theft",
+   "title": "A dua for the thief",
+   "art": "zk_cover",
+   "ssrc": "al-Zuhd of Ahmad 1936, 1939 and 1998; al-Thiqat of Ibn Hibban 4/225",
+   "quotes": [
+    {
+     "ar": "اللَّهُمَّ إِنْ كَانَ غَنِيًّا فَأَقْبِلْ بِقَلْبِهِ وَإِنْ كَانَ فَقِيرًا فَأَغْنِهِ",
+     "en": "O Allah, if he is rich, turn his heart to You. And if he is poor, make him rich.",
+     "by": "al-Rabi', as it is told (al-Zuhd of Ahmad 1936)"
+    },
+    {
+     "ar": "ذَرُوهُ لَعَلَّهُ يَتُوبُ فَيَتُوبَ اللَّهُ عَلَيْهِ",
+     "en": "Leave him. Perhaps he will repent, and Allah will accept his repentance.",
+     "by": "al-Rabi', about another thief (al-Zuhd of Ahmad 1998)"
+    }
+   ],
+   "kid": "It is told that someone stole al-Rabi's horse. His friends said, \"Pray against the thief!\" But al-Rabi' prayed for him: {q} Another time his mule was taken. He said: {q}",
+   "adult": "It is told that a valuable horse of his was stolen, and that his friends asked him to pray against the thief. He said that he would pray for him instead: {q} The report comes in several ways, and the words differ a little. When his mule was taken from outside a mosque, he said: {q}",
+   "word": [
+    "Repent",
+    "To be sorry, stop, and turn back to Allah."
+   ],
+   "think": "How could you pray for someone who was unkind to you?",
+   "pg": ""
+  },
+  {
+   "v": 53,
+   "when": "In al-Kufah",
+   "title": "Twenty years of good words",
+   "art": "hd_lock",
+   "ssrc": "Siyar 4/259; al-Zuhd of Ahmad 1950, 1969",
+   "quotes": [
+    {
+     "ar": "مَا سَمِعْتُ مِنْهُ كَلِمَةً تُعَابُ",
+     "en": "I never heard from him one word to be blamed.",
+     "by": "A man who spent twenty years with him (Siyar 4/259)"
+    },
+    {
+     "ar": "مَا أَنَا عَنْ نَفْسِي بِرَاضٍ فَأَتَفَرَّغَ مِنْ ذَمِّهَا إِلَى ذَمِّ النَّاسِ",
+     "en": "I am not so pleased with myself that I can stop blaming it and start blaming people.",
+     "by": "al-Rabi', as it is told (al-Zuhd of Ahmad 1969)"
+    }
+   ],
+   "kid": "A man spent twenty years with al-Rabi'. He said: {q} When people talked about someone, al-Rabi' did not join in. He said he had his own mistakes to mend: {q}",
+   "adult": "One of his companions of twenty years said: {q} When a man was mentioned in front of him, he said: {q} Abu Wa'il, another student of Ibn Mas'ud, said that he himself was older in years, but al-Rabi' was greater in good sense.",
+   "word": [
+    "Blame",
+    "To say that someone did wrong."
+   ],
+   "think": "What can you say when others talk badly about someone?",
+   "pg": ""
+  },
+  {
+   "v": 56,
+   "when": "At home in al-Kufah",
+   "title": "The covered book",
+   "art": "tb_sj",
+   "ssrc": "al-Zuhd of Ahmad 1943 and 1990; Siyar 4/259 and 4/261",
+   "quotes": [
+    {
+     "ar": "كَانَ عَمَلُ الرَّبِيعِ كُلُّهُ سِرًّا",
+     "en": "All that al-Rabi' did was in secret.",
+     "by": "A woman of his household (al-Zuhd of Ahmad 1943)"
+    },
+    {
+     "ar": "إِنِّي أُحِبُّ أَنْ آخُذَ بِنَصِيبِي مِنَ الْمِهْنَةِ",
+     "en": "I like to take my share of the work.",
+     "by": "al-Rabi' (al-Zuhd of Ahmad 1990)"
+    }
+   ],
+   "kid": "When a visitor came in while al-Rabi' was reading the Qur'an, he covered it with his clothes. He did not want to show off. {q} He even cleaned the toilet at home himself! He said: {q}",
+   "adult": "A woman of his household said: {q} If someone came in while the mushaf was open, he would cover it with his garment. When his pay came, he gave it out and kept what was enough for him. He cleaned the toilet himself, and when told that others could do it, he said: {q}",
+   "word": [
+    "Secret",
+    "Something you do not tell others."
+   ],
+   "think": "What job at home can you share?",
+   "pg": ""
+  },
+  {
+   "v": 60,
+   "when": "When he was ill",
+   "title": "Held up by two men",
+   "art": "tb_ab",
+   "ssrc": "al-Zuhd of Ahmad 1995; Siyar 4/260",
+   "quotes": [
+    {
+     "ar": "إِنَّهُ كَمَا تَقُولُونَ وَلَكِنِّي سَمِعْتُهُ يُنَادِي حَيَّ عَلَى الْفَلَاحِ",
+     "en": "It is as you say. But I heard him call: Come to success!",
+     "by": "al-Rabi' (al-Zuhd of Ahmad 1995)"
+    }
+   ],
+   "kid": "Al-Rabi' became ill, and one side of his body was weak. Two men held him up so that he could walk to the mosque. His friends said, \"You may pray at home.\" He said: {q}",
+   "adult": "An illness left one side of his body weak, and he used to go to the mosque held up between two men. The students of Ibn Mas'ud told him that he was excused and could pray at home. He agreed with them, but he loved to answer the call: {q}",
+   "word": [
+    "Excused",
+    "Allowed not to do something."
+   ],
+   "think": "How do you feel when you hear the call to prayer?",
    "pg": ""
   },
   {
    "v": 63,
-   "when": "About 63 AH",
-   "title": "The best of their time",
-   "art": "ad_dusk",
-   "kid": "Al-Sha'bi said he had never seen people with more knowledge, more gentleness, or less love of this world than the students of Ibn Mas'ud, and al-Rabi' was the most careful of them all. He passed away in Kufa in about 63 AH.",
-   "adult": "Al-Sha'bi said: I never saw people of more knowledge, greater forbearance, or more restraint from this world than the companions of Abdullah ibn Mas'ud; were it not for the Companions' precedence, we would put no one before them. He died in about 63 AH.",
-   "word": [
-    "Hilm",
-    "Gentleness and patience."
+   "when": "In al-Kufah, between 61 and 65 AH",
+   "title": "Good news",
+   "art": "tb_sh",
+   "ssrc": "al-Zuhd of Ahmad 1964, 1972 and 1996; al-Tabaqat of Ibn Sa'd 6/227",
+   "quotes": [
+    {
+     "ar": "رَضِيتُ بِاللَّهِ رَبًّا وَبِمُحَمَّدٍ نَبِيًّا وَبِالْإِسْلَامِ دِينًا",
+     "en": "I am pleased with Allah as my Lord, with Muhammad as Prophet, and with Islam as my religion.",
+     "by": "al-Rabi', in his will (al-Zuhd of Ahmad 1964)"
+    },
+    {
+     "ar": "يَا بُشْرَايَ الْيَوْمَ يَلْقَى أَبِي الْخَيْرَ",
+     "en": "Good news! Today my father meets what is good.",
+     "by": "The words al-Rabi' taught his daughter (al-Zuhd of Ahmad 1972)"
+    }
    ],
+   "kid": "Before he died, al-Rabi' left a message: {q} His daughter cried. He told her not to cry, but to say: {q} He passed away in al-Kufah.",
+   "adult": "In his will he wrote: {q} He also promised to wish good for all the Muslims. When his daughter wept beside him, he told her not to weep, but to say: {q} He asked for a quiet burial, without people being called. The books give the year as 61, 63, 64 or 65 AH.",
+   "word": [
+    "Will",
+    "What a person asks for after they die."
+   ],
+   "think": "What good message would you like to leave for your family?",
    "pg": ""
   }
  ],
  "lessons": [
   {
-   "t": "Do good even if no one knows",
-   "d": "Allah knows."
+   "t": "Give what you love",
+   "d": "He gave away the sugar and the sweet dish that he liked himself."
   },
   {
-   "t": "Be ready for death",
-   "d": "He prayed at night."
+   "t": "Allah knows your good deeds",
+   "d": "Even if no one else sees them or thanks you."
   },
   {
-   "t": "Give what you don't need",
-   "d": "He kept only enough."
+   "t": "Pray for people who do wrong",
+   "d": "He asked Allah to guide the thief and help him."
+  },
+  {
+   "t": "Be careful with your words",
+   "d": "In twenty years, a friend never heard him say a bad word."
+  },
+  {
+   "t": "Take your share of the work",
+   "d": "He cleaned at home himself."
   }
  ],
  "quiz": [
   {
    "q": "Who was al-Rabi's teacher?",
    "o": [
-    "Ibn Mas'ud",
-    "Abu Bakr",
-    "Khalid",
-    "Bilal"
-   ],
-   "a": 0,
-   "why": "In Kufa."
-  },
-  {
-   "q": "What did al-Rabi' say when told the man did not know what he was eating?",
-   "o": [
-    "Then stop",
-    "But Allah knows",
-    "Give him bread",
-    "Ask him"
-   ],
-   "a": 1,
-   "why": "He did good for Allah."
-  },
-  {
-   "q": "What did al-Rabi' do with his money?",
-   "o": [
-    "Kept it all",
-    "Buried it",
-    "Gave it away, keeping what he needed",
-    "Lost it"
+    "Khalid ibn al-Walid",
+    "Bilal",
+    "Abdullah ibn Mas'ud",
+    "Abu Sufyan"
    ],
    "a": 2,
-   "why": "He did not love this world."
+   "why": "Ibn Mas'ud told him that the Prophet ﷺ would have loved him."
+  },
+  {
+   "q": "Why did al-Rabi' give the poor man sugar?",
+   "o": [
+    "There was no bread",
+    "Because he loved sugar himself",
+    "The man asked for sugar",
+    "The sugar was old"
+   ],
+   "a": 1,
+   "why": "He gave away the thing he liked best."
+  },
+  {
+   "q": "His family said the ill neighbour did not know what he ate. What did al-Rabi' say?",
+   "o": [
+    "But Allah knows",
+    "Then give him bread",
+    "Ask him again",
+    "Take it back"
+   ],
+   "a": 0,
+   "why": "He did good for Allah, not for thanks."
+  },
+  {
+   "q": "What did al-Rabi' do when his horse was stolen?",
+   "o": [
+    "He chased the thief",
+    "He took another horse",
+    "He shouted",
+    "He made dua for the thief"
+   ],
+   "a": 3,
+   "why": "He asked Allah to turn his heart, or to make him rich if he was poor."
+  },
+  {
+   "q": "What did al-Rabi' do when a visitor came while he was reading the Qur'an?",
+   "o": [
+    "He read louder",
+    "He covered it",
+    "He went outside",
+    "He asked the visitor to leave"
+   ],
+   "a": 1,
+   "why": "He did not want to show off his good deeds."
   }
  ],
  "order": [
   {
-   "t": "But Allah knows",
-   "y": "In Kufa"
+   "t": "At his teacher's door",
+   "y": "Before 32 AH"
   },
   {
-   "t": "The best of their time",
-   "y": "About 63 AH"
+   "t": "Father, will you not sleep?",
+   "y": "At home in al-Kufah"
+  },
+  {
+   "t": "A dua for the thief",
+   "y": "Later in al-Kufah"
+  },
+  {
+   "t": "Held up by two men",
+   "y": "When he was ill"
+  },
+  {
+   "t": "Good news",
+   "y": "Between 61 and 65 AH"
   }
  ],
  "orderShow": [
-  1,
-  0
- ],
- "src": "Hayat al-Tabi'in",
- "tnote": "Retold in simple words from the book حياة التابعين (Hayat al-Tabi'in), Yasir al-Hamadani's selection from Imam al-Dhahabi's سير أعلام النبلاء (Siyar A'lam al-Nubala). These are reports in the books of history, and the Arabic is as the book gives it. All dates are approximate.",
- "born": -10,
- "died": 63,
- "noAge": true,
- "rad": "رحمه الله",
- "name": "al-Rabi' ibn Khuthaym",
- "ar": "الربيع بن خثيم"
+  3,
+  0,
+  4,
+  2,
+  1
+ ]
 }
